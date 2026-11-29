@@ -1,0 +1,2237 @@
+YouTube transcript
+Video ID: lhmkPfC4DO4
+Language: en-US
+Captions: authored or unspecified
+
+[0:07] Good morning and welcome to the RIC
+[0:09] Session on Risk informing license renewal.
+[0:11] Exploring the potential we like to think
+[0:13] they saved the best session for last.
+[0:16] My name is Brian Smith and I'm the
+[0:18] director for the division of New and
+[0:21] renewed licenses here at the NRC.
+[0:22] My division is responsible for
+[0:24] leading the reviews of both license
+[0:26] renewals and sentiment license
+[0:28] renewals as well as new light water,
+[0:30] small modular reactors.
+[0:33] Before we get started,
+[0:34] I want to acknowledge the actions
+[0:36] the Commission recently took.
+[0:38] With regard to subsequent license renewal.
+[0:40] Video Dan Dohrman addressed this
+[0:42] in his remarks yesterday morning,
+[0:45] and I want to reiterate some of those now.
+[0:48] The staff is working through the Commission's
+[0:50] direction as we chart a path forward.
+[0:53] As the Commission noted,
+[0:54] there's ample time to apply the decisions
+[0:57] to our review process before any plants.
+[1:00] Initial Renew license would expire.
+[1:03] The staff will continue engaging with
+[1:05] current and potential subsequent license
+[1:07] renewal applicants as we address this issue.
+[1:09] The Commission also noted that
+[1:11] their decisions do not affect the
+[1:13] safety reviews and those that are
+[1:15] currently under review will continue.
+[1:19] Now back to the topic at hand.
+[1:21] Like many other areas in the NRC,
+[1:23] we are starting to consider how to
+[1:26] best risk inform license renewal.
+[1:28] Lauren will provide some thoughts
+[1:29] that we have in her presentation,
+[1:31] but we thought it be best to raise this
+[1:33] topic here to Rick and get some feedback
+[1:36] before we get too far into our efforts.
+[1:38] Our effort to risk informed license
+[1:40] renewal is also not impacted by
+[1:43] the Commission's recent decisions.
+[1:44] In our session today.
+[1:46] Beautiful 4 presentations which will be
+[1:49] followed by a question and answer period.
+[1:51] As you listen to the presentations,
+[1:53] please submit your questions via the Q&amp;amp;A
+[1:56] tab on the right side of your screen.
+[1:59] You will also have two polling questions.
+[2:01] Lauren will introduce those during her
+[2:03] presentation and we will see the results
+[2:06] at the end of the four presentations.
+[2:08] Here with me today are long dips and Lauren
+[2:12] is the chief of the license rule from Chase,
+[2:14] which here at the NRC.
+[2:16] Previously,
+[2:16] she served as a project manager for Flood
+[2:20] Hazard Reevaluations as part of the
+[2:22] post Fukushima lessons Learned Division,
+[2:25] a communications project manager
+[2:26] for that division.
+[2:28] As an acting branch chief for federal,
+[2:30] state, and tribal liaison branch.
+[2:33] And as a qualified licensing
+[2:35] project manager in the division
+[2:37] of Operating reactor licensing,
+[2:39] she's also worked as a reactor systems
+[2:41] engineer and a management analyst.
+[2:45] We have Brett Titus from the
+[2:48] Nuclear Energy Institute.
+[2:49] During his twenty year career in the
+[2:51] nuclear in the field of nuclear power,
+[2:53] Brett has held several positions
+[2:55] in the industry with the regulator
+[2:57] and now as the licensing director
+[2:59] at the Nuclear Energy Institute.
+[3:02] In this role, he serves as the NEI lead
+[3:04] for the license Renewal Task Force,
+[3:07] which includes a focus group
+[3:09] dedicated to leveraging risk,
+[3:11] insights and aging management.
+[3:14] We also have Jessica Bach who is with
+[3:16] Xamarin at their Callaway nuclear plant.
+[3:19] Jessica.
+[3:20] Is there cable and transformer
+[3:23] programs engineer.
+[3:24] She received her electrical
+[3:26] engineering degree from Missouri
+[3:28] University of Science and Technology
+[3:30] and has 10 years of electrical
+[3:32] engineering and's in the fields of
+[3:35] nuclear substations and designs.
+[3:36] Since July 2020,
+[3:37] Jessica has supported Epiri with
+[3:39] a pilot on averaging risk insights
+[3:41] on medium voltage cables in scope
+[3:44] of the license renewal.
+[3:45] Inaccessible non EQ cable
+[3:48] aging management program.
+[3:51] And finally we have Drew Richards
+[3:53] from the South Texas Project Nuclear
+[3:55] Operating Company where he is
+[3:57] apparently the regulatory affairs manager.
+[3:59] Join the South Texas project in
+[4:02] 1990 in the licensing department.
+[4:04] Since then he has worked in various groups,
+[4:07] including thermal hydraulic analysis,
+[4:10] probabilistic risk assessment and operations.
+[4:14] During this time.
+[4:15] In the during his time,
+[4:17] the PRA Group drew was involved in
+[4:19] the development and approval of
+[4:21] the industry's first risk informed
+[4:23] technical specification application.
+[4:25] He is the chairman of the PWR
+[4:28] owners Group Licensing Committee
+[4:29] and is also a member of the
+[4:32] Technical Specification Task Force.
+[4:33] Thank you all in advance for repairing
+[4:36] these presentations and being here
+[4:38] today and now for our first presentation.
+[4:40] I will pass it to Lauren Gibson.
+[4:42] She will discuss intercede,
+[4:43] views on risk, informing,
+[4:45] license rule.
+[4:48] Thank you Brian and good morning to everyone.
+[4:51] We just a moment for my slides to come up.
+[5:00] Will continue without them.
+[5:03] I'm excited about exploring
+[5:05] the potential here.
+[5:07] The NRC has been moving towards becoming.
+[5:10] A modern risk informed regulator in
+[5:12] so many areas and now it's time to
+[5:14] consider it for license renewal.
+[5:16] Yay, there's my slides.
+[5:18] Thank you very much.
+[5:19] Today I'm focused on the
+[5:21] opportunities that can happen
+[5:23] during the licensing phase.
+[5:25] Next slide, please.
+[5:29] This is the basic question for us.
+[5:32] Can licensees use formal risk
+[5:35] insights such as probabilistic risk
+[5:37] assessment or 10 CFR 5069 as part
+[5:41] of the license renewal application?
+[5:44] The answer is yes,
+[5:45] they can do so in limited ways.
+[5:47] Next slide please.
+[5:53] One of the most common questions
+[5:55] I get about this topic is,
+[5:57] is it license renewal a deterministic rule?
+[6:00] Yes, yes it is. But probabilistic risk
+[6:04] assessment may play a role as the NRC
+[6:07] discussed in the original statements
+[6:08] of consideration for the rule,
+[6:10] which are shown here on the slide.
+[6:12] However, it cannot be used to
+[6:15] avoid managing the aging of a
+[6:19] structure system or component.
+[6:21] This point was reiterated in the statements
+[6:24] of consideration for 10 CFR 5069.
+[6:26] Which stated that components could
+[6:28] not be excluded from the scope.
+[6:31] Without the risk information
+[6:33] could be used to justify why an
+[6:36] alternative treatment meets the
+[6:38] criteria for managing aging.
+[6:40] Next slide, please.
+[6:45] Here are the ways that I can envision
+[6:47] using risk information in licensing.
+[6:51] There's the assessment of aging
+[6:53] management review line items.
+[6:55] There's the enhancements or exceptions
+[6:57] within the aging management programs.
+[7:00] And then there scoping and screening.
+[7:02] I'll note that using it for scoping and
+[7:05] screening would require an exemption.
+[7:08] We'll go into more detail in each
+[7:09] one of these in the next few slides.
+[7:11] Next slide, please.
+[7:16] First, aging management review line items.
+[7:20] An agent management review line
+[7:23] item already considers the material
+[7:25] aging effect and the environment.
+[7:28] Why not add the risk
+[7:30] significance of the component?
+[7:32] There would be a few challenges.
+[7:34] Applicants may not have already
+[7:36] categorized all the structures,
+[7:38] systems, or components that are
+[7:40] in scope for license renewal.
+[7:42] So this would be additional work.
+[7:44] And not every item would necessarily
+[7:47] fit neatly into a category.
+[7:50] The potential benefit is that the NRC
+[7:52] could consider the risk categorization
+[7:54] when determining the depth of our
+[7:56] review for that particular line item.
+[7:59] For example,
+[8:00] maybe we don't ask the third round orei
+[8:02] on something of low risk significance.
+[8:05] However, and it is a big however.
+[8:09] Exactly how applicable is PRA to
+[8:12] the period of extended operation?
+[8:15] We'd really want to dig into that further.
+[8:18] Next slide, please.
+[8:23] Next are the aging management programs.
+[8:26] This is something that can be done,
+[8:28] in my opinion more easily.
+[8:31] Using risk information to support
+[8:34] enhancements or exceptions.
+[8:35] The aging effect would
+[8:37] still have to be managed.
+[8:38] But exactly how it is managed may differ.
+[8:42] It could be used to either
+[8:44] justify more or fewer inspections.
+[8:49] From what I've seen, I think risk,
+[8:51] insights and engineering judgment
+[8:53] are already used in many of
+[8:56] the requests for exemptions.
+[8:59] Exceptions for example.
+[9:00] Operating experience could be
+[9:02] used to have a one time inspection
+[9:05] instead of multiple inspections.
+[9:07] So using risk information is not that far
+[9:09] off from what is currently happening.
+[9:12] This approach, the risk information
+[9:15] can be reviewed by the NRC right
+[9:17] now under our current framework.
+[9:20] More difficult, however,
+[9:21] is what's on the next slide.
+[9:23] Please.
+[9:26] Next slide, please. Thank you and
+[9:28] that is the scoping and screening.
+[9:32] After all, the deterministic
+[9:33] process for smoking and screening
+[9:35] is actually part of the pool.
+[9:37] However, an applicant could
+[9:39] request an exemption from the rule.
+[9:41] They could request a narrow exemption
+[9:43] for a particular structure,
+[9:45] system, or component.
+[9:46] Or they could request an alternate
+[9:49] method of scoping and screening entirely.
+[9:52] That would have a big effect on
+[9:55] the application if approved.
+[9:58] Either exemption approach would
+[10:00] probably take a lot of effort.
+[10:02] Both from the licensee to justify
+[10:05] and from the NRC to review.
+[10:07] In my opinion,
+[10:08] it would be less effort to
+[10:10] simply risk inform how the
+[10:13] aging effects are managed.
+[10:15] Next slide, please.
+[10:21] Again, these are the potential
+[10:23] areas that we brainstormed.
+[10:25] Right now, under our current framework,
+[10:27] we are only prepared to review applications
+[10:30] that include the middle option.
+[10:32] Please click again and we'll
+[10:34] see if the animation works.
+[10:41] That's the underlined one right there.
+[10:44] So we're prepared to do
+[10:46] that next slide, please.
+[10:51] But wait, what if the renewed
+[10:53] license has already been issued?
+[10:55] Has the opportunity passed the licensee by?
+[10:59] Not necessarily consistent with the
+[11:02] conditions of the renewed license.
+[11:04] Licensees can evaluate whether
+[11:06] or not the changes can be made
+[11:09] using the criteria in 5059.
+[11:12] This would then be subject to
+[11:15] inspections commensurate with how we
+[11:17] treat our other 5059 evaluations,
+[11:19] so wouldn't necessarily be too late.
+[11:22] If the license has already been issued.
+[11:24] Next slide, please.
+[11:30] So what do we do next?
+[11:32] The NRC has formed a team and
+[11:34] we're staying up to date with what
+[11:36] NEI in the licensees are doing.
+[11:38] We're looking at the recent letter
+[11:39] that was submitted by any I.
+[11:41] I believe you may hear a little
+[11:42] bit more about that later.
+[11:45] Right now we're going to do
+[11:46] what the agency does best.
+[11:48] We are going to ask questions.
+[11:51] So there are two live polling
+[11:53] questions in this session.
+[11:55] You can see those right next to where
+[11:57] you would input your questions.
+[11:59] There's another tab that says polls
+[12:00] so you can go there and pull it up.
+[12:03] You should be able to find those there.
+[12:04] We're asking.
+[12:05] First of all, do you think we should
+[12:07] risk informed license renewal?
+[12:08] And if we should,
+[12:09] what's the best way to do it
+[12:12] with the best use of resources?
+[12:14] We please answer these questions.
+[12:16] We're going to be using them to
+[12:18] help us gauge interest and to
+[12:20] help inform our path forward.
+[12:22] We'll look at the results of
+[12:23] those polls later in the session
+[12:25] after the other presentations.
+[12:26] Speaking of the other presentations.
+[12:28] Next slide please.
+[12:35] This is our necessary disclaimer.
+[12:38] The NRC has not formally reviewed
+[12:40] or approved the processes described
+[12:43] in the industry presentations today.
+[12:46] With that, I'll wrap up my
+[12:48] presentation now so we can hear about
+[12:50] the industry's plans. Thank you.
+[12:54] Alright, thank you Lauren.
+[12:55] Our next presentation is from Brett Titus,
+[12:58] who will present on leveraging
+[13:01] risk insights and license renewal.
+[13:03] Very much for the introduction Brian and
+[13:06] the great presentation Lauren to set
+[13:08] the stage for the conversation today.
+[13:09] We're really pleased to
+[13:11] be invited to speak here.
+[13:12] We definitely applaud the NRC's
+[13:15] efforts to become a more modern
+[13:17] and risk informed regulator,
+[13:18] and we think that the the area of
+[13:22] license renewal is ripe for that or
+[13:25] for infusing some some risk insights.
+[13:28] So during our presentation today,
+[13:30] we're going to focus on essentially the
+[13:32] second path that Lauren was discussing.
+[13:35] Kind of risk informing at the implementation
+[13:38] stage with within aging management.
+[13:41] Next slide, please.
+[13:43] If you look kind of at the
+[13:45] conglomerate of Olrik activities and
+[13:47] topics that are ongoing right now,
+[13:49] a lot of the emphasis is around new reactors.
+[13:53] Small modular reactors in
+[13:54] the future of nuclear power.
+[13:56] We absolutely support that,
+[13:58] and but there's a essentially a bridge
+[14:01] of time between now and when those
+[14:04] reactors are going to be ready for operation.
+[14:08] And a lot of climate goals and carbon
+[14:12] reduction goals are on more aggressive
+[14:15] timelines than the than then.
+[14:18] The small modular reactors and
+[14:20] advanced reactors coming to power so.
+[14:23] The gap that we intend or that we see
+[14:25] to fill in that space is essentially
+[14:28] the renewal of our operating license.
+[14:30] Light water reactors,
+[14:32] and So what I've decided to start
+[14:35] with here is a is.
+[14:37] A quote from the DOSA Light Water
+[14:40] Reactor Sustainability program
+[14:42] talking about how reliably and
+[14:45] economically nuclear power has
+[14:47] served the country in the past.
+[14:49] It remains the single largest
+[14:51] contributor of non greenhouse gas
+[14:53] emitting electric power in the United
+[14:56] States and extending the operating
+[14:58] lifetimes of these plants is going
+[15:00] to be essential to support the
+[15:03] nation's energy needs of supply,
+[15:05] reliability and diversity.
+[15:06] So using that as the backdrop and
+[15:10] you have to look no further than
+[15:12] the current news.
+[15:14] Energy that surrounds the energy
+[15:15] sector and what's going on in the
+[15:18] United States to know that we
+[15:19] have a finite amount of resources?
+[15:21] And we think that risk informing
+[15:23] license renewal and the continued
+[15:25] operation of these plants is the
+[15:27] best way to use our resources on
+[15:29] the most safety significant.
+[15:32] Plant equipment. Next slide, please.
+[15:38] So what I've got here is a
+[15:40] snapshot of license renewal status,
+[15:42] and these slides were prepared a little
+[15:45] bit in advance of the the decision
+[15:47] that Brian spoke about at the at
+[15:49] the beginning of the presentation,
+[15:51] but essentially what it shows
+[15:54] is that the majority of of.
+[15:58] Operating reactors in the United
+[15:59] States have already gone through
+[16:01] the license renewal process and we
+[16:03] are making plans for the for the
+[16:05] rest of the fleet as they look at
+[16:08] subsequent license renewal and moving
+[16:10] forward with extending the operation.
+[16:13] So for each one of these plants,
+[16:15] you know, as Lauren mentioned,
+[16:17] there is an opportunity for ones
+[16:19] that have already gone through first
+[16:21] license renewal to look back and use
+[16:23] the 5059 process to further enhance the
+[16:26] implementation of their aging management.
+[16:28] Programs and focus those finite resources
+[16:30] that I spoke about onto the most safety,
+[16:33] significant or risk significant SSCS.
+[16:38] So, but this is just kind of a picture
+[16:41] of what licensees have viewed in the
+[16:43] future of plans that plan to submit.
+[16:46] Subsequent license renewal
+[16:48] applications and you know,
+[16:50] we we do look forward to a timely
+[16:52] resolution of the environmental
+[16:53] aspects that were brought up earlier,
+[16:56] but in the meantime, we'll just kind
+[16:57] of focus on the the safety piece.
+[17:00] So next slide please.
+[17:06] What you see here is a snapshot,
+[17:09] also of the history of how risk
+[17:12] insights have developed over the years.
+[17:15] So you see that since 1995 we know that
+[17:18] the NRC has made serious strides to become
+[17:20] a more modern and risk informed regulator,
+[17:23] and the industry has definitely
+[17:24] been supportive of those efforts.
+[17:26] You know, a lot of the key elements here,
+[17:28] like the maintenance rule and risk
+[17:30] informed license amendment requests,
+[17:32] etc, have really bolstered.
+[17:34] Our knowledge about which components at
+[17:37] the plants are the most risk significant,
+[17:40] where we should be spending our resources,
+[17:43] and how how we looked at the importance of
+[17:46] these of these particular SSD's in the past.
+[17:50] So I I thought it was interesting.
+[17:51] As Lauren mentioned 5069 in particular,
+[17:54] we know that there is some symbiosis
+[17:56] between the statements and
+[17:58] consideration in part 54 and 5069.
+[18:00] So here you've got kind of
+[18:02] a graphic representation of
+[18:04] where we see the opportunities.
+[18:06] We use risk insights from 5069 for
+[18:09] those non safety related high safety
+[18:12] significance or safety related
+[18:14] low safety significant elements.
+[18:17] As you see from the next bullet there,
+[18:19] there's there's also opportunities
+[18:20] to take insights from risk informed
+[18:23] technical specifications for risk
+[18:24] informed fire Fire Protection efforts,
+[18:27] and NFPA 805.
+[18:28] Again,
+[18:28] each one of these efforts has led
+[18:31] us to new conclusions about SSC's,
+[18:34] and there are risk insights that
+[18:36] have been largely unrealized.
+[18:38] That could be leveraged in aging
+[18:41] management program implementation.
+[18:43] So you know that the licensees and
+[18:46] the industry have heavily invested
+[18:47] on site specific PRA models and that
+[18:50] adds to the quality and the level of
+[18:52] detail over the last 30 or so years.
+[18:55] And while the focus of each risk
+[18:57] informed application may be different,
+[18:59] there are insights indirect through
+[19:01] direct and indirect links that
+[19:02] have to do with aging management.
+[19:04] A lot of people you know recognize that
+[19:07] aging management in and of itself and
+[19:09] aging mechanisms are not modeled within PRA,
+[19:12] but we do believe that there
+[19:13] are insights to be gained.
+[19:15] We believe that there every has
+[19:17] developed a framework that we're going
+[19:19] to talk about a little bit here on.
+[19:21] That allows risk insights to
+[19:23] be looked at and.
+[19:26] And and as Lauren mentioned
+[19:27] at the implementation stage,
+[19:29] perhaps changing the frequency of
+[19:31] inspections or or using other mechanisms
+[19:34] to focus those safety resources.
+[19:37] There were actually 2 pilot
+[19:39] plant evaluations.
+[19:40] Jessica is going to speak about one
+[19:42] of them during her presentation,
+[19:44] and there was another on selective
+[19:47] leaching that showed both a business
+[19:49] case and a focus on safety that
+[19:53] leverages these risk insights.
+[19:56] Next slide,
+[19:56] please.
+[20:01] So again, this is a a pretty busy
+[20:03] slide with a lot of information in
+[20:06] this particular flow chart that was
+[20:08] developed by our technical folks
+[20:09] at EPRI and some of our subject
+[20:12] matter experts within the industry.
+[20:13] I'm not going to go through it in detail,
+[20:15] but it essentially lays out the same
+[20:18] process that that Lauren was talking about,
+[20:20] that there is the scoping and screening
+[20:22] and aging management aspects.
+[20:24] We definitely support more
+[20:25] conversations on there.
+[20:27] Up until now, the industry has
+[20:30] primarily focused its efforts.
+[20:32] On the implementation process, UM,
+[20:34] that's some place that we we know we can
+[20:37] expand the use of risk insights without,
+[20:40] perhaps, you know,
+[20:41] rulemaking and and some of those
+[20:43] other regulatory processes that that
+[20:45] would involve more of a significant
+[20:48] investment in time and resources.
+[20:49] But you see that the different
+[20:51] red boxes that call out there.
+[20:53] What we're really looking at is how
+[20:55] can we leverage those risk insights
+[20:57] to determine how significant the the
+[21:00] contribution of that particular SSC is?
+[21:02] What is the information we can glean
+[21:05] that from these existing Pra's and other
+[21:08] risk programs that we won't need to
+[21:12] invest a lot of changes to the Pra's?
+[21:16] So you see,
+[21:16] down there at the bottom at
+[21:17] the AMP implementation stage.
+[21:19] That's where we focused our efforts.
+[21:21] That's where we see a kind of a more
+[21:24] immediate bang for the buck if you will.
+[21:27] And and we think that there's
+[21:29] an opportunity to to continue
+[21:31] putting our resources on the most
+[21:34] risk significant elements.
+[21:35] Next slide,
+[21:36] please.
+[21:40] This is a visual representation,
+[21:43] essentially of the intersection
+[21:44] of all of these concepts coming
+[21:47] together to make the holistic risk
+[21:49] informed aging management program.
+[21:51] You know, decision making kind of
+[21:53] matrix that we're going to talk about.
+[21:55] And each of the individual amps you
+[21:57] know it's important to understand all
+[21:59] of the concepts that play in the role,
+[22:01] the scope, and how they they overlap
+[22:04] between the different pieces of
+[22:06] risk information and and how we can
+[22:08] modify those amps in a safety focused
+[22:11] and resource focused manner such to
+[22:14] get the essentially most efficient
+[22:17] implementation of those aging management
+[22:19] programs that have been approved.
+[22:22] The intent is not to take PRA,
+[22:26] it results in or risk informed ISI
+[22:29] directly into this particular.
+[22:32] New aging management approach,
+[22:34] but to adapt it and and just use
+[22:37] those things that we already know.
+[22:39] And the insights that are already there
+[22:42] in a matter that is technically adequate.
+[22:45] Next slide.
+[22:49] So when in both the Drew
+[22:53] and Jessica presentations,
+[22:54] you'll see very specific examples
+[22:57] of how these principles were
+[22:59] implemented and but here on this
+[23:02] slide is the essentially the output
+[23:04] of the generic every process,
+[23:06] and in framework it's essentially a
+[23:09] heat map that has the ability to take
+[23:13] different aging management programs
+[23:14] and and to develop them into these
+[23:17] heat maps where you can look at.
+[23:19] Uh, what the risk significances and and
+[23:23] the likelihood of failure for different escs.
+[23:26] These were developed.
+[23:27] Again as I mentioned for the pilot
+[23:29] plants looking at the medium,
+[23:31] voltage cables,
+[23:32] non EQ cables and selective leaching
+[23:35] and those are insights we're used
+[23:37] to tweak and and Taylor the aging
+[23:40] management programs to achieve
+[23:41] some some relief if you will,
+[23:43] or some reduction and and ensure
+[23:45] that the safety of those aging
+[23:48] management programs was still.
+[23:50] Realized,
+[23:50] but with a a more focused on the
+[23:54] safety significance of the components.
+[23:57] Next slide,
+[23:57] please.
+[24:01] So Lauren had mentioned that yes,
+[24:03] in fact, based on these two pilot plants,
+[24:06] we did submit some markups to the NRC
+[24:09] guidance documents that have to do with
+[24:13] selective leaching and inaccessible cables,
+[24:15] and we look forward to more
+[24:17] conversation about those.
+[24:18] As Lauren mentioned,
+[24:19] you know there's there's no
+[24:20] regulatory decisions here made today,
+[24:21] but we think this is a great
+[24:24] opportunity for sessions like
+[24:25] this at the Rick to talk about,
+[24:27] you know where,
+[24:28] where we start in the conversation,
+[24:30] and where we have the ability
+[24:31] to go in the future.
+[24:32] I really am encouraged by the
+[24:35] conversation around licensing,
+[24:36] scoping and screening those
+[24:38] aspects of risk informing,
+[24:40] and so we're definitely gonna
+[24:42] get our Members in the industry
+[24:44] thinking about those those topics
+[24:46] and where we can continue to expand.
+[24:48] But when it comes to implementing
+[24:51] aging management right now we're
+[24:52] focused on in the near term on
+[24:55] publishing this epiri report
+[24:56] with our colleagues there.
+[24:58] And overall,
+[24:58] we think it's most efficient to not
+[25:01] look at individual aging management
+[25:03] programs and submit markups.
+[25:05] Kind of on a regular basis,
+[25:07] so the long term plan is to develop
+[25:10] a more generic technical report
+[25:12] out of NEI that looks at how to.
+[25:15] How to apply this risk informed
+[25:19] framework to to on a regular basis
+[25:21] or on a more generic basis I should
+[25:24] say so that licensees could take this
+[25:26] and look at each of the individual
+[25:28] amps that makes the most sense to
+[25:30] them and they would realize the
+[25:32] most benefit from and and apply
+[25:34] that that framework on a site
+[25:37] specific and amp specific basis.
+[25:39] So we do again applaud the NRC
+[25:42] for its efforts here.
+[25:43] We look forward to talking
+[25:45] more about implementation,
+[25:47] licensing and any other opportunities
+[25:49] to streamline the process.
+[25:51] And so with that I'll just wrap
+[25:53] up and be ready for any questions
+[25:55] at the end of the presentations.
+[26:01] Alright, thank you Brett,
+[26:02] I just want to put out a reminder before
+[26:04] we go to the next speaker that if you do
+[26:07] have questions please go to the the Q&amp;amp;A
+[26:09] tab on the right side of your screen.
+[26:12] We also there's another reminder.
+[26:14] We have two polling questions so
+[26:17] please click on the the polling
+[26:18] tab as well and and please respond
+[26:20] to our questions and we'll.
+[26:21] We'll get to those at the at
+[26:23] the end of the presentations.
+[26:25] So our next presentation is from
+[26:27] Jessica Bach who will present on
+[26:29] the Calic cable pilot example.
+[26:33] Jessica, thank you Brian.
+[26:35] Good morning, my name is Jessica
+[26:37] Bach and I'm the cable engineer at
+[26:39] Callaway Energy Center and today
+[26:40] I'm going to present a high level
+[26:42] overview of Eprize Risk, Insights,
+[26:44] framework and the Callaway Pilot
+[26:47] performed on inaccessible cables.
+[26:49] So hopefully we can get our slides pulled up.
+[26:51] Thank you. Next slide please.
+[26:56] First, I'd like to offer a little background.
+[26:58] This process started with the EPRI
+[27:00] initiative for exploring the possibilities
+[27:02] of risk informing aging management.
+[27:04] Callaway participated in this effort
+[27:06] in a pilot on X IE3 aging management
+[27:09] program for inaccessible non EQ cables
+[27:12] and this amp focuses on the aging of
+[27:15] cables from moisture and particularly this
+[27:17] pilot focused on medium voltage cables.
+[27:20] And this has a possibility of a large
+[27:22] scope of cables which would require
+[27:24] more significant time and resources
+[27:26] to perform all the required testing.
+[27:28] In Callaway's case,
+[27:29] we are evaluating commitments
+[27:30] from Gull Rev 2,
+[27:32] which has a six year test frequency,
+[27:34] but in 2017 every performed an assessment
+[27:37] that showed cable failure rates for
+[27:39] medium voltage cable did not increase
+[27:41] until the interval exceeded 10 years.
+[27:44] So the objective of the pilot was
+[27:46] to perform or provide a solid
+[27:48] technical basis using risk insights
+[27:50] for extending the test frequency
+[27:52] of some low risk cables from a six
+[27:55] year to a 10 year frequency and the
+[27:57] desired outcome of this approach.
+[27:59] Would reduce efforts for cables
+[28:01] with lower likelihood of failure
+[28:03] and limited plant impact while
+[28:05] focusing resources more heavily on
+[28:07] cables with more significant risk.
+[28:09] Next slide,
+[28:09] please.
+[28:13] This slide provides an overall
+[28:15] picture of the framework that
+[28:17] we utilized for risk insights,
+[28:18] which includes likelihood and
+[28:20] consequence aspects of a cable
+[28:22] failure on the likelihood side.
+[28:24] The criteria and scoring was developed
+[28:26] based on cable characteristics impacted
+[28:29] specifically by water related degradation,
+[28:31] and each cable was scored in the
+[28:33] likelihood of failure was established.
+[28:35] And then on the consequence side,
+[28:37] the consequence can be approached
+[28:39] using various existing processes
+[28:41] such as PRA models or 5069,
+[28:43] and each cable is again evaluated and
+[28:46] consequence of failure is established.
+[28:48] Then you take the light,
+[28:49] the likelihood and the consequence outcomes
+[28:51] and integrate them into the risk matrix.
+[28:54] And depending on the position
+[28:55] the cable lands in,
+[28:56] the risk matrix would indicate
+[28:58] whether a cable should remain at
+[29:00] a frequency of six years or less,
+[29:01] or whether there may be justification to
+[29:04] extend the test frequency to 10 years.
+[29:06] Next slide, please.
+[29:11] So the first step in the process was
+[29:13] to develop a likelihood table and
+[29:15] the likelihood aspects were developed
+[29:17] specifically for cable degradation
+[29:19] due to wedding for this app and the
+[29:21] goal was to create a likelihood index
+[29:23] that can work for most plants with
+[29:25] minimal effort and minimal alterations.
+[29:27] The parameters were determined,
+[29:29] scored and weighted based on the
+[29:31] influence to that failure mechanism
+[29:34] and scoring ranges were developed.
+[29:36] Now, when it comes to the consequence
+[29:38] of cable failure,
+[29:38] typically that consequence remains
+[29:40] the same unless there's a significant
+[29:43] design change or evaluation change.
+[29:45] However, likelihood is more of
+[29:48] a living process.
+[29:49] So as more inspections or
+[29:51] testing is performed,
+[29:52] assumptions are verified.
+[29:54] Conditions may change overtime,
+[29:56] or perhaps the cables are placed with a
+[29:58] different type then this would trigger
+[30:00] a verification of the likelihood
+[30:02] scoring to see if the change has shifted.
+[30:04] The overall risk on that final
+[30:07] matrix and based on the structure
+[30:09] of this risk insights framework.
+[30:10] This can be verified quickly and simply
+[30:13] uses the inspection and testing data.
+[30:15] Next slide,
+[30:15] please.
+[30:19] So with that I'm available.
+[30:20] I won't go into too much
+[30:21] detail on this slide,
+[30:22] but it provides information on the
+[30:24] likelihood index that was created.
+[30:26] We evaluated 7 design categories that were
+[30:29] specific to water related degradation.
+[30:32] So we looked at the insulation type,
+[30:34] vulnerability to water,
+[30:36] treeing level of water exposure,
+[30:38] shield type, number of splices,
+[30:41] voltage rating, energization time and
+[30:43] the results of tan Delta testing.
+[30:46] We then determine standard outcomes for
+[30:48] each category and how strongly they
+[30:50] are influenced by that degradation.
+[30:52] Mechanism they were then weighted
+[30:53] and scored from zero to five,
+[30:56] with five being the highest likelihood
+[30:58] and each cable then received a score
+[31:00] for each category and those scores were
+[31:02] added for an overall likelihood score.
+[31:05] Next slide, please.
+[31:10] So I do need to provide a
+[31:12] bit of a disclaimer first,
+[31:13] as mentioned in a previous slide,
+[31:15] the likelihood is more of a living
+[31:17] process and so these results shown in
+[31:20] this presentation and included in the
+[31:22] up every publication were based on
+[31:24] available testing and inspection data
+[31:26] at the time this pilot was performed,
+[31:28] or in some cases,
+[31:30] assumptions of conditions were made.
+[31:31] Since we're still in pre P.
+[31:33] Oh, and so we haven't completed
+[31:34] all activities yet,
+[31:35] and so some of these results are
+[31:38] current status of these cables
+[31:39] may have changed since then.
+[31:41] And additional testing and
+[31:42] inspections have been performed,
+[31:44] but based on the information
+[31:46] we had during the pilot,
+[31:48] each Callaway cable was evaluated and
+[31:50] scored individually for likelihood.
+[31:52] We had a total of 111 individual
+[31:55] medium cables and scope,
+[31:57] so we broke those down into 59
+[32:00] test groups to simplify this
+[32:02] evaluation for this presentation.
+[32:04] We had 43 test groups that showed in
+[32:07] the low likelihood 12 in the medium low,
+[32:11] four in the medium high,
+[32:12] and no cables.
+[32:13] In this case, in the high likelihood.
+[32:16] Now this waiting was actually
+[32:18] expected for Callaway toward that
+[32:20] lower likelihood due to the cable
+[32:22] and insulation types that we
+[32:24] currently have installed at Callaway,
+[32:26] as well as the dewatering systems
+[32:29] installed in many locations so far
+[32:31] and other plans with different
+[32:32] cable types are environments will
+[32:33] likely have different likelihood
+[32:34] results and might be.
+[32:36] Waited a little bit differently
+[32:38] than calloways. Next slide, please.
+[32:44] So the next step in the framework
+[32:46] was to determine the consequence of
+[32:48] failure for each cable consequence.
+[32:49] Evaluations can use existing
+[32:52] plant PRA processes,
+[32:53] so some plants may decide to utilize,
+[32:56] for instance, 5069 data.
+[32:58] But since Callaway does not yet have 5069,
+[33:01] we utilize other existing PRA
+[33:03] models and also enhance those
+[33:06] with qualitative information,
+[33:08] and this successfully demonstrated
+[33:09] that different methods already
+[33:11] available at the plant can be utilized.
+[33:13] So for the other pilots.
+[33:14] With selective leaching they were
+[33:16] able to use the 56 nine data and
+[33:18] for us we were able to use other
+[33:20] PRA models and it showed that this
+[33:22] can be beneficial in both ways.
+[33:25] But the consequences evaluation
+[33:26] was focused on a single failure
+[33:29] of the cable and the loss of all
+[33:31] associated connection equipment.
+[33:33] So this can sometimes include a
+[33:35] multitude of downstream components
+[33:37] depending on the circuit design.
+[33:39] So the equipment of the highest
+[33:41] plant impact in the connected
+[33:43] system was evaluated to ensure the
+[33:46] consequence was not underestimated.
+[33:48] Now what we did not do is evaluate
+[33:50] the potential for additional
+[33:52] damage or multiple failures,
+[33:54] and the reason for this is it can
+[33:56] easily over complicate the process with
+[33:59] potentially UN quantifiable outcomes,
+[34:02] and we felt that this would defeat the
+[34:04] overall purpose of this evaluation.
+[34:05] To simply identify the consequence of
+[34:08] that cable failure. Next slide, please.
+[34:16] For consequence, in the case of Callaway,
+[34:18] we evaluated each cable and we performed an
+[34:20] initial screening to verify the results.
+[34:22] Were you know where we had expected
+[34:25] and for us, we determined the best
+[34:27] fit for high consequence included
+[34:29] components that were PRA risk
+[34:31] significant with raw greater than two.
+[34:33] And then the low consequence included
+[34:35] components that were not PRA,
+[34:37] risk significant or raw less than two.
+[34:40] However, there there were some
+[34:42] cases we had components that
+[34:44] were not PRA risk significant,
+[34:46] but a failure of the cable we felt had
+[34:48] an elevated consequence to the plant.
+[34:51] This could have include, you know,
+[34:53] plant trips or partial trips.
+[34:56] Perhaps a higher significance to the plant
+[34:58] or non safety with impacts to safety systems,
+[35:02] and so for these cases we created a.
+[35:03] Medium consequence category to
+[35:05] evaluate the overall consequence
+[35:07] of these cables for conservatism,
+[35:10] we want to make sure that we had those
+[35:12] elevated for conservatism and so each
+[35:15] cable was evaluated and classified as low,
+[35:17] medium or high consequence.
+[35:19] In this case,
+[35:20] we had 16 fall into the low consequence,
+[35:24] 13 into the medium and 30 in the high,
+[35:27] and in this case the weight toward the high
+[35:30] consequence was more expected for Callaway,
+[35:32] since we had a number of cables,
+[35:34] for instance in scope that
+[35:36] were saved or related.
+[35:37] Next slide,
+[35:38] please.
+[35:43] The next step is to take the
+[35:45] likelihood and consequence
+[35:46] scores and create a risk matrix.
+[35:48] We then created three regions of
+[35:50] proposed actions, so as you can see on
+[35:52] toward the right side of the screen,
+[35:54] the cables have fell into the
+[35:56] higher regions of the risk matrix,
+[35:58] represented the highest risk tables.
+[36:01] So for those we propose,
+[36:02] an action of keeping the cable testing
+[36:04] at a frequency of six years or less,
+[36:06] and what this does is ensure that
+[36:08] the high risk cables are tested
+[36:10] on a more frequent basis.
+[36:12] On the opposite end of the spectrum,
+[36:14] in the lower regions of the matrix,
+[36:16] for cables considered low risk.
+[36:19] We propose that this evaluation could
+[36:22] provide technical justification to consider
+[36:24] extending to a 10 year test frequency.
+[36:27] And then we also created a yellow band
+[36:29] in the middle for an overall medium.
+[36:31] Risk tables where we proposed either keep
+[36:35] the test frequency at six years or less.
+[36:38] Or if you wish to extend
+[36:40] it to a 10 year frequency,
+[36:42] you must have a solid technical
+[36:45] engineering justification.
+[36:47] So overall,
+[36:47] we still wanted to ensure that we focused
+[36:50] on the safety aspects and avoid failures,
+[36:53] and so consequences were built into
+[36:55] this matrix and propositions with
+[36:57] a heavier bias toward the six year
+[36:59] or less frequency to ensure those
+[37:01] cables with a high likelihood or
+[37:03] consequence of failure maintain
+[37:05] more rigorous testing requirements.
+[37:08] Next slide,
+[37:08] please.
+[37:13] So we then plotted each Calloway cable
+[37:15] into the risk matrix based on our
+[37:18] likelihood and consequence of each cable.
+[37:20] And over all of the 59 test groups,
+[37:23] 54 of those fell into either the low risk
+[37:26] or medium risk ranges where we considered
+[37:29] the possibility of technical justification
+[37:31] to extend to a 10 year frequency,
+[37:34] and then there were five test groups
+[37:36] that we suggested should remain at
+[37:38] a frequency of six years or less.
+[37:40] Two of those ended up falling
+[37:42] into the higher risk range.
+[37:44] As you can see there in the orange cells,
+[37:46] and then there were three test
+[37:48] groups that even though they scored
+[37:50] in the medium risk range,
+[37:52] but based on OE and expected
+[37:54] condition of those cables,
+[37:55] we did not feel like there was adequate
+[37:58] engineering justification to extend
+[38:00] those cables to attend frequency unless
+[38:02] they were either repaired or replaced.
+[38:05] And then again,
+[38:06] as we kind of discussed earlier,
+[38:07] as conditions change,
+[38:09] more inspections and testing
+[38:10] are performed overtime.
+[38:12] Some of these cables may increase
+[38:13] or decrease in that likelihood,
+[38:15] and could potentially fall into
+[38:17] a different risk range,
+[38:18] and from there then they would
+[38:19] need to be further evaluated to
+[38:21] make sure we're still applying
+[38:23] the proper risk to each cable.
+[38:24] Next slide,
+[38:25] please.
+[38:30] This slide provides some
+[38:31] insights from the pilot.
+[38:33] The implementation of this framework we feel,
+[38:35] would add flexibility and reduction
+[38:37] of burden for low risk cables
+[38:39] and would also reduce inherent
+[38:41] risk of intrusive maintenance
+[38:42] or maintenance induced failures.
+[38:44] There could be many things that
+[38:46] happen during maintenance.
+[38:47] You could get high resistance connections,
+[38:49] termination damage or or other
+[38:52] potential damages due to simple
+[38:54] maintenance performances.
+[38:56] And we performed a basic cost
+[38:59] evaluation with a range of
+[39:01] approximately 6500 to $17,000 per test,
+[39:04] and this is really based on complexity
+[39:06] of different cable circuits.
+[39:08] So each test of avoided or
+[39:11] eliminated would avoid those costs.
+[39:13] And with the pilot results,
+[39:15] if in an ideal situation if all 54
+[39:18] justified test groups eliminated 2
+[39:20] test occurrences in a 20 year period,
+[39:24] and this is mainly based on Callaway
+[39:26] structures of surveillance frequencies,
+[39:27] so some plants may differ on how
+[39:30] many voided tests they might have,
+[39:32] but we did a calculation and estimate.
+[39:34] This can save about $600,000.
+[39:37] And in addition,
+[39:38] more cost avoidance could occur
+[39:40] if this framework is expanded
+[39:42] to other AMP requirements,
+[39:44] and then again additional cost avoidance
+[39:46] overtime for subsequent license journal.
+[39:49] And so,
+[39:50] based on the solid foundation
+[39:51] of the framework we developed,
+[39:52] we are actually looking into other
+[39:55] potential applications for license
+[39:56] renewals such as low voltage
+[39:58] cable testing or potentially
+[40:00] even inspection requirement.
+[40:01] And even outside of license
+[40:03] renewal on the Callaway side,
+[40:04] I've actually found this beneficial
+[40:06] for the cable management program
+[40:09] for risk evaluations and
+[40:11] evaluating maintenance strategies.
+[40:12] So this framework could provide a
+[40:15] variety of beneficial applications.
+[40:17] Next slide, please.
+[40:22] So those end of my presentation today.
+[40:24] Thank you all very much.
+[40:25] I appreciate this opportunity
+[40:27] to present this framework.
+[40:32] Thank you, that's why I mentioned
+[40:34] early on that we had a couple of
+[40:36] polling questions that we had two.
+[40:38] We were only able to put one up
+[40:40] initially so when we get into the
+[40:43] Q&amp;amp;A session and we talk about
+[40:45] the results from the first pole,
+[40:46] the 2nd hole will then become made available.
+[40:49] We'll probably answer a couple of questions
+[40:51] and come back to the to the public.
+[40:55] Alright, I'll Richards,
+[40:59] who will present on our risk
+[41:01] informal approach for aging
+[41:02] management programs through.
+[41:05] Alright, thank you,
+[41:06] good morning and good afternoon and
+[41:09] good evening to our international friends.
+[41:12] I like to thank you for this
+[41:14] opportunity to present efforts
+[41:15] that were taking at South
+[41:16] Texas project to risk inform
+[41:18] our aging management programs
+[41:20] associated with license renewal.
+[41:21] Don't know if we saved the best for last,
+[41:23] but I'm going to give it my
+[41:25] best shot here next slide.
+[41:28] I'm waiting for my slides.
+[41:37] Well, I go on the I'm so the the next
+[41:40] slide in my presentation is really to
+[41:42] provide a reference to the statements
+[41:44] of consideration for 10 CFR 5069.
+[41:46] We've already discussed those in
+[41:49] previous presentations and I'm.
+[41:52] You know, I'm not gonna read these to you,
+[41:54] but in section 2.4 point 10.8,
+[41:57] the statements of consideration
+[41:58] for 10C per 5069,
+[42:00] it does discuss the applicability to
+[42:03] 10 CFR part 54 for license renewal.
+[42:07] And so I'll do one point.
+[42:08] Just a few items there.
+[42:09] It does state that 10 CFR 54 I
+[42:13] was identified as a candidate
+[42:15] special treatment requirement.
+[42:16] And also the NRC staff suggested
+[42:18] that no changes are necessary
+[42:20] to Park 54 to implement 5060,
+[42:23] not either before renewing a
+[42:25] license or after a license renewal.
+[42:27] The South Texas project,
+[42:29] or as I referred to it as STP?
+[42:31] Is unique with respect to 10 CFR 5069.
+[42:35] We are not a 5069 plant per say.
+[42:38] STP was the proof of concept pilot for risk,
+[42:43] significance categorization,
+[42:44] which led to the NRC granting STP
+[42:47] over 20 years ago and exempts him from
+[42:50] special treatment requirements for
+[42:52] low safety significant components.
+[42:54] STP's pilot effort did lead to the
+[42:57] development of of 10 CFR 5069,
+[42:59] and in fact 5069 is largely based
+[43:02] on the STP exemption.
+[43:04] One item related to terminology
+[43:06] that that you may hear me talk about
+[43:09] the STP component categorization
+[43:11] designations preceded those intensity
+[43:13] of our 5069 for safety related,
+[43:16] which are risk one and risk 3
+[43:18] components and for non safety related
+[43:21] components which are risk two and
+[43:23] risk four for the safety significance STP.
+[43:25] As high,
+[43:26] medium,
+[43:27] low and non risk significant high
+[43:29] and medium for STP would relate
+[43:32] to 5069 safety significant once
+[43:34] again risk one and two and the
+[43:36] low and non risk you'll get.
+[43:37] We relate to the low safety significance
+[43:40] which is risk three and risk 4.
+[43:43] And finally,
+[43:43] on this slide regarding license renewal,
+[43:46] STP has received its renewed
+[43:48] operating license from the NRC,
+[43:50] but we will not enter our period
+[43:52] of extended operation until 2027
+[43:54] for Unit 1 and 2028 for Unit 2,
+[43:57] so STP did verify that our previously
+[44:00] approved exemptions would be valid
+[44:02] for a period of extended operation.
+[44:05] Next slide,
+[44:06] please.
+[44:10] So this slide shows some
+[44:12] keystation considerations at STP.
+[44:14] Risk informing license renewal,
+[44:16] aging management programs or,
+[44:18] as we sometimes call them,
+[44:19] amps at STP will provide
+[44:22] a significant advantage.
+[44:23] STP is comprehensively cataract
+[44:26] categorized over 100 plant systems.
+[44:29] And in doing this we looked at
+[44:31] two types of categorizations.
+[44:32] First, what we call Doug QA,
+[44:35] which stands for graded quality assurance.
+[44:38] This risk consideration comports to
+[44:40] nuclear safety risk RGQ a risk at
+[44:43] STP is based on both qualitative
+[44:46] information and quantitative risk
+[44:49] metrics which are the same qualitative
+[44:52] information and puree importance
+[44:54] measures that are used for 5069.
+[44:56] We do have a second type of categorization.
+[45:00] What we call PGR,
+[45:01] which is plant generation risk
+[45:04] and this is simply the risk
+[45:05] to electrical generation.
+[45:06] And that's not only plant trips
+[45:09] but transients that could cause a
+[45:11] reduction in plant generation output.
+[45:13] So due to our head start on
+[45:16] component categorization,
+[45:17] STP is fully integrated categorization
+[45:20] data into station processes,
+[45:22] including our databases such as
+[45:24] our master equipment database for
+[45:27] STP categorization has been and
+[45:28] will continue to be the backbone
+[45:31] for risk informed operational
+[45:33] effectiveness and efficiency,
+[45:35] including during our period
+[45:37] of extended operation.
+[45:38] Our component risk categorization
+[45:40] does provide a technical basis for
+[45:42] establishing an effective program
+[45:44] scope and treatment of these
+[45:46] components commensurate with their
+[45:47] importance to plant safety and
+[45:49] also on reliable plant operation.
+[45:51] Next slide please.
+[45:57] Continuing with our key
+[45:59] station considerations,
+[46:00] our aging management program
+[46:02] scope still remains the same.
+[46:04] That is, our scope of 41
+[46:07] amps remains unchanged.
+[46:08] However, STP will be applying
+[46:11] alternative treatment for GQ,
+[46:13] a low and non risk management
+[46:15] components which once again
+[46:16] will be risk three and risk 4.
+[46:19] In STP does not anticipate any
+[46:21] deviations for safety related high
+[46:23] and medium risk components or risk
+[46:25] one components unless approved
+[46:26] industry approaches are developed,
+[46:28] including risk informed approaches.
+[46:30] I believe Brett alluded to some
+[46:33] of those in his presentation on
+[46:34] our items that any our working on
+[46:37] now for risk 2 components which is
+[46:38] a non safety related components.
+[46:40] There are higher medium risk STP will
+[46:43] conduct engineering evaluations to
+[46:45] determine if these components would
+[46:47] be in the scope for alternative treatment.
+[46:49] So an example of a risk 2 component at STP
+[46:52] would be an instrument air compressor.
+[46:54] So addressing these risk 2 components,
+[46:57] there is a safety benefit that we
+[46:59] actually gain because by using the
+[47:01] categorization we've identified a
+[47:03] non safety components that are safety
+[47:06] significant and will address those
+[47:08] appropriately commensurate with their risk.
+[47:11] So once again,
+[47:12] due to our categorization experience,
+[47:14] South Texas project can use our
+[47:17] existing processes to alternately
+[47:19] treat many of these components.
+[47:21] This includes our existing
+[47:22] preventive maintenance program,
+[47:24] inspection programs and our
+[47:26] corrective action program.
+[47:27] And each aging management program
+[47:30] or aging management plan will
+[47:32] be evaluated for risk informed
+[47:34] of potential as appropriate.
+[47:36] Alright, next slide please.
+[47:41] I won't go into a lot of detail
+[47:43] on this slide, you know we saw in
+[47:45] Brett Titus is from Nuclear Energy
+[47:47] Institute and his presentation.
+[47:49] He had a very similar slide from
+[47:51] every show on the current license
+[47:53] renewal aging management review.
+[47:55] So what South Texas project did
+[47:57] is we took that same figure and we
+[47:59] added the green boxes on the slide to
+[48:02] show the process steps that we added
+[48:04] for our site specific camper views.
+[48:06] Of note I'll.
+[48:07] I'll add that we added steps for
+[48:09] specifically enhancing safety.
+[48:11] And identifying deficiencies by
+[48:13] identifying the risk significance of
+[48:16] components within the scope of an of an Ant.
+[48:18] Our aging management programs will be
+[48:21] risk informed from beginning to end.
+[48:23] And of course, once again,
+[48:25] if the industry pursues initiatives to
+[48:27] further risk informed components that
+[48:29] do make it through the screening process,
+[48:31] STP may elect to incorporate those
+[48:34] initiatives into our process as well.
+[48:36] Our next slide, please.
+[48:41] So this is my final slide and on
+[48:43] this slide I'd like to discuss some
+[48:45] of the benefits of risk informing
+[48:47] our aging management programs.
+[48:48] Paramount, of course, is on nuclear safety.
+[48:52] STP wants to apply the appropriate
+[48:55] resources to components commensurate
+[48:57] with their nuclear safety significance.
+[48:59] Operationally, this will result in
+[49:01] increased availability of systems,
+[49:03] structures, and components due to
+[49:05] mostly to our reduction in obvious
+[49:07] time during the performance of aging
+[49:10] management program requirements.
+[49:12] This will also provide a personnel
+[49:14] dose benefit which is keeping
+[49:16] with the ALARA concept.
+[49:17] You know, as low as reasonably achievable.
+[49:20] You know also result in burden reduction
+[49:22] by focusing our amp activities on items
+[49:25] that are most important for nuclear safety.
+[49:28] From the standpoint of aging
+[49:30] management program effectiveness,
+[49:32] this effort will result in an increase
+[49:34] in safety effectiveness and focus for
+[49:36] many of our aging management programs.
+[49:39] Although every amp will be evaluated,
+[49:41] the degree to which any specific
+[49:43] Ant will be risk informed will vary.
+[49:46] So I provided on this slide several
+[49:48] examples of ants that STP is
+[49:51] evaluated for cost savings,
+[49:52] and I'll go over some of that.
+[49:54] Some that are included on this
+[49:55] slide in one or two that aren't,
+[49:57] but these are.
+[49:58] These are what I'll call
+[49:59] potential cost savings.
+[50:01] So one the first one we we've
+[50:05] identified potential cost savings of
+[50:07] approximately $2,000,000 for one time.
+[50:10] Inspections of the two hundred 22220
+[50:13] components that we originally scoped.
+[50:15] We would reply and alternative
+[50:17] treatments about half of these
+[50:19] components such that only 104 would
+[50:21] have full treatment and once again,
+[50:23] as Lauren pointed out,
+[50:25] we're not removing components from the scope.
+[50:28] We're simply applying an alternative
+[50:30] treatment based on their categorization,
+[50:32] and we've also identified approximately
+[50:34] about two and a half $1,000,000 savings
+[50:38] for replacement of aluminum bronze
+[50:40] components due to selective leaching's,
+[50:42] and these things are primarily
+[50:44] associated with replacement of.
+[50:45] 6 pumps and several valves.
+[50:49] We've also identified about
+[50:51] $600,000 potential savings for
+[50:54] external surface inspections,
+[50:56] and this is by reducing the number of
+[50:59] inspections and inaccessible areas,
+[51:01] and we can realize some savings
+[51:04] from scaffolding and insulation
+[51:06] removal and final example for tank
+[51:09] inspections for internal surfaces,
+[51:11] we've identified about $500,000 of
+[51:15] potential savings due to reduction in the
+[51:19] number of tanks that we have to look at.
+[51:20] And when we look at them.
+[51:22] And so we've looked at other ants as well,
+[51:25] but we're currently estimating
+[51:27] savings that could be on the order
+[51:30] of up to $10 million throughout
+[51:31] the period of extended operation.
+[51:33] You know,
+[51:33] it says it's savings will get all at once,
+[51:35] but over the period of extended operation.
+[51:38] But you know,
+[51:39] instead of putting the savings
+[51:40] directly into our pocket,
+[51:41] so to speak,
+[51:42] what STP can do is further invest
+[51:45] in the plant to address items that
+[51:48] are that have risk significance.
+[51:51] That's all I have for my prepared
+[51:52] remarks now.
+[51:53] Once again,
+[51:53] I appreciate the opportunity to present
+[51:55] our efforts to risk informed aging
+[51:57] management plans for license renewal.
+[52:09] Now we could look at the poll.
+[52:23] Now for the first polling question,
+[52:25] you get those up. And.
+[52:30] Aye aye.
+[52:34] Lauren, you may have to help me here I I
+[52:36] cannot see the the polling results clearly.
+[52:42] Yes or no to risk informing
+[52:44] license renewal, generally,
+[52:45] yes there are 14% of the respondents
+[52:49] that were not on board with this plan.
+[52:52] Or we could concentrate on the 86% floor.
+[52:57] Alright, so that's the help on
+[52:59] the side here that 80% eighty
+[53:01] 6% of the people have said yes.
+[53:05] To risk informing license renewal.
+[53:09] That's I would think what
+[53:11] we were were expecting.
+[53:14] So also Lauren, I may need your
+[53:16] help with asking the questions.
+[53:18] I'm having some technical
+[53:20] difficulties on my end here.
+[53:22] If you could lead us through
+[53:24] a couple of questions,
+[53:26] but in the meantime Nick if you could
+[53:29] put up the the second polling question,
+[53:32] make that available for folks and we'll
+[53:33] come back to that in a few minutes.
+[53:46] Alright, shall we go ahead with the
+[53:49] first question that we received then?
+[53:51] Yes, OK, this was a question for me.
+[53:55] It said why wouldn't industry just
+[53:57] put off first conforming aging
+[53:59] management until after they had
+[54:01] been granted their renewed license
+[54:02] and then just do it under 5059?
+[54:04] There's much less scrutiny typically
+[54:06] applied to those applications.
+[54:11] This is a path that they could take.
+[54:13] Personally I hope that they wouldn't,
+[54:15] but they could if they if they want to.
+[54:18] However, it comes at some
+[54:20] risk because we don't.
+[54:23] You're still being evaluated under the 5059,
+[54:26] and although those so far may,
+[54:28] their perceptions that they've
+[54:29] had less scrutiny in these cases,
+[54:31] there may be more scrutiny than
+[54:34] normal for 5059 in this in risk,
+[54:37] informing aging management programs
+[54:39] so it would probably be less
+[54:42] regulatory risk for a licensee to
+[54:44] actually come in with it as part of
+[54:48] their license renewal application.
+[54:49] Thank you.
+[54:52] Would anyone else like to comment on that?
+[55:00] Right, I don't see anyone else
+[55:02] jumping in, so let me try.
+[55:10] Oh, I see that our our poll has popped up.
+[55:14] Brian, are you able to go through that
+[55:17] or would you like me to? To look at it.
+[55:24] Yeah, you could take us through,
+[55:26] that'd be great. OK.
+[55:33] For those 86% of you who said yes.
+[55:36] And the 14% who said no we were
+[55:39] asking which areas would be the best
+[55:41] use of resources to risk informed.
+[55:43] And I see that the numbers
+[55:45] are still changing.
+[55:46] The options were used 5069
+[55:49] risk insights for line items.
+[55:51] That one just went up by a point when I
+[55:53] recalled it out, so that's interesting.
+[55:56] The next one is modify scoping and screening,
+[55:59] which would require rulemaking.
+[56:00] There's some interest in that one as well,
+[56:02] but not as much as the other ones.
+[56:05] Three is developed 5059 guidance
+[56:07] to address the implementation
+[56:08] of aging management programs.
+[56:12] But the one that has gotten the most
+[56:15] interest is modify agency guidance
+[56:17] to more explicitly allow risk
+[56:20] information at the licensing phase.
+[56:27] So agency guidance,
+[56:28] it appears that we are the ones
+[56:30] who have worked to do in this area.
+[56:32] Thank you for your input,
+[56:34] but I do want to note that
+[56:36] none of these had a 0,
+[56:37] so there is interest for all of
+[56:40] these different options from at
+[56:42] least some participants today.
+[56:43] Thank you Brian.
+[56:50] Alright, if you could lead us
+[56:51] through the rest of the Q&amp;amp;A session
+[56:53] I've I've totally lost my ability.
+[56:55] Sure, not a problem, sorry.
+[56:58] OK, the next question is for you, Brett.
+[57:02] Is your basic assumption.
+[57:04] That your process will always lead.
+[57:07] To a reduction in licensing burden.
+[57:09] Or is it possible that the process may
+[57:12] also reveal non conservative assumptions
+[57:14] in current aging management programs?
+[57:17] It's a good question, Laura, thank you.
+[57:19] Thank you for the person that asked it.
+[57:21] I think in general people wouldn't be
+[57:23] in investigating areas where they didn't
+[57:26] think that there was some advantage, right?
+[57:28] We wouldn't be spending resources
+[57:30] in in areas where we didn't think
+[57:32] there was at least a possibility
+[57:34] of some sort of reduction,
+[57:35] so I'll start with that as
+[57:36] kind of the basic premise.
+[57:37] But as you heard very well articulated in
+[57:40] Jessica's conversation that sometimes we
+[57:42] get results that we maybe weren't expecting.
+[57:45] Or maybe we get some results that.
+[57:48] End up in the grey space and in
+[57:50] another decision needs to be made.
+[57:52] So I think Jessica mentioned in
+[57:54] particular there were some results
+[57:56] that ended up kind of in that medium
+[57:57] risk category for those particular
+[57:59] cables and the the site made a
+[58:01] conservative decision and said look,
+[58:02] we don't have quite the basis to to alter the
+[58:05] treatment for these particular s s seats,
+[58:08] and so that's always a
+[58:09] possibility when you do more,
+[58:10] you know.
+[58:11] Investigation and licensees have
+[58:13] shown that they continue to make good
+[58:16] decisions when when those come along so.
+[58:18] But I think that answers both
+[58:20] aspects of the question,
+[58:20] but if anyone else from the industry or
+[58:23] or on the other side has some more to add,
+[58:26] feel free.
+[58:33] Just jump right in.
+[58:38] Alright, I'll move on to the next question.
+[58:41] This one, I believe, is best for the NRC,
+[58:43] so I will both ask the
+[58:45] question and answer it myself.
+[58:46] And if anyone else wants to chime in as well,
+[58:48] of course you are welcome.
+[58:51] PRA analysis for 5069 already
+[58:53] includes sensitivity studies that
+[58:56] include increasing failure rates.
+[58:58] Of low ranked components by a factor of
+[59:02] three and then assess against Red Guide.
+[59:05] 1.174 How does the NRC factor this
+[59:08] information in when assessing the
+[59:10] benefit of performing fullscope AMP
+[59:13] inspection or replacement requirements?
+[59:16] Now my for my answer,
+[59:17] that's a level of detail that we
+[59:20] haven't quite wrestled with yet.
+[59:23] We do have risks and risk analysts
+[59:25] on our team to evaluate the approach,
+[59:28] so we'll be taking it on a case
+[59:29] by case basis.
+[59:30] At this point,
+[59:32] would anyone else like to comment?
+[59:38] OK. Lauren, this is Brian. Yes, at least.
+[59:48] And there was a another question
+[59:50] that came in that was PRA related
+[59:53] and I'll I'll read that on now
+[59:55] since we're talking about PRA.
+[59:56] So if you are a is to play
+[59:57] a role in license renewals,
+[59:59] new data will be needed.
+[1:00:01] For instance, increased aging
+[1:00:03] related component failure rates.
+[1:00:05] Do you think there's sufficient
+[1:00:07] data available at this point to
+[1:00:09] support such as applications?
+[1:00:10] I'll, I'll take that one and
+[1:00:12] and others can can weigh in
+[1:00:15] if they if they would like.
+[1:00:17] So another activity that mod.
+[1:00:22] We have 3 branches of materials in here,
+[1:00:24] so we do all that work for for NR
+[1:00:28] and so one of the activities that
+[1:00:30] we're doing is looking at risk
+[1:00:33] informing materials applications.
+[1:00:34] This is a new initiative that we that we're
+[1:00:36] kicking off and we really haven't talked
+[1:00:38] much about it in the public, if at all yet.
+[1:00:41] But so the first step in that is looking
+[1:00:45] at things that we've already been
+[1:00:47] doing with in the review of certain
+[1:00:49] types of applications, like for, UM.
+[1:00:51] Alternative requests relief requests,
+[1:00:54] things, things along those lines,
+[1:00:56] and kind of documenting in one place
+[1:00:59] on the approaches that we've taken.
+[1:01:01] The next step would be putting out a
+[1:01:05] guidance document for for applicants
+[1:01:07] to use for future applications,
+[1:01:10] and that's going to take some time.
+[1:01:12] And it's going to take some
+[1:01:13] work with the the PRA folks,
+[1:01:14] and so we are working with research
+[1:01:18] to to help us in that area.
+[1:01:19] But it's gonna take some time.
+[1:01:23] So so if Brett or Drew or
+[1:01:25] Jessica have anything else,
+[1:01:27] chime in with respect to
+[1:01:29] existing data for PR as you can.
+[1:01:34] Thanks, Brian, I think I'll
+[1:01:35] I'll just say that something I
+[1:01:37] I mentioned in my presentation,
+[1:01:39] but we're largely looking at ways
+[1:01:41] to leverage the risk insights that
+[1:01:43] already exist from other programs and
+[1:01:45] FP 805 risk informed by ESI, 5069, etc.
+[1:01:49] Without necessarily diving in and adding,
+[1:01:52] uh, a bunch to existing Pra's about
+[1:01:55] aging management in particular,
+[1:01:56] and so that that's where we've been
+[1:01:58] focusing our efforts to start with.
+[1:02:00] Of course, you know if there
+[1:02:02] are advancements made in.
+[1:02:03] Risk modeling,
+[1:02:04] and as you guys start to go through your
+[1:02:07] your efforts on that side to implement,
+[1:02:10] you know more materials,
+[1:02:12] information and and aging
+[1:02:13] management into the Pra's.
+[1:02:15] Then of course we'll you know we'll
+[1:02:17] be there to support that as well,
+[1:02:19] but I think our efforts to this
+[1:02:21] point have been focused on what?
+[1:02:23] What can we glean from that
+[1:02:25] information that we already have?
+[1:02:30] Alright, thanks Brett.
+[1:02:34] I'll just add then Brett said it so well.
+[1:02:36] I don't have much to say I was gonna
+[1:02:39] say what he said we have so much data
+[1:02:41] and experience that we still cannot
+[1:02:43] use to to make these decisions and
+[1:02:46] risk inform these programs that are.
+[1:02:49] You know, I think we got a lot to
+[1:02:51] dig through where we would not
+[1:02:54] necessarily have to go add new.
+[1:02:56] New functionality, new options.
+[1:02:57] New analysis to our PRA right now.
+[1:03:00] But certainly something we can
+[1:03:02] look forward to as we get into
+[1:03:03] our period of extended operation.
+[1:03:08] OK, thanks Brett and Andrew.
+[1:03:11] So we'll go to a question for for Jessica.
+[1:03:15] You said you didn't want to
+[1:03:17] over complicate the analysis by
+[1:03:19] considering multiple failures,
+[1:03:21] but it seemed such an evaluation would
+[1:03:23] be needed at this process is used to
+[1:03:26] reduce test frequencies for multiple
+[1:03:28] components and in different systems.
+[1:03:30] Can you comment on that statement?
+[1:03:33] Yeah, absolutely.
+[1:03:34] So as far as different components and
+[1:03:37] different systems, each component.
+[1:03:39] Each cable was evaluated separately
+[1:03:41] and so if you have two components
+[1:03:44] in two different systems,
+[1:03:46] then you would want to evaluate a failure
+[1:03:48] on each one of those cables separately.
+[1:03:51] And as far as that comment that was made.
+[1:03:53] This was referring more to
+[1:03:54] something like collateral damage
+[1:03:56] from a catastrophic failure,
+[1:03:57] like a fire for instance,
+[1:03:59] or multiple faults, same cable line,
+[1:04:02] which in that case is dismissed.
+[1:04:04] Statistically quite rare,
+[1:04:06] and so in a sense,
+[1:04:08] if we were to look at every potential
+[1:04:10] option for collateral damage.
+[1:04:13] In a sense,
+[1:04:14] this will require evaluation of
+[1:04:16] pretty much every foot of cable
+[1:04:18] in the system and determine any
+[1:04:20] potential components that could be
+[1:04:22] included in that collateral damage
+[1:04:24] which is nearly impossible to bound.
+[1:04:26] You know the fire were too
+[1:04:28] spread to multiple locations,
+[1:04:30] or you know the the the
+[1:04:34] possibilities are endless and so.
+[1:04:37] You know,
+[1:04:37] we wanted to determine the consequences
+[1:04:39] of every one of those components,
+[1:04:41] but the bottom line is the most
+[1:04:43] common fault type is a single
+[1:04:45] ground type fault for a cable,
+[1:04:47] which is what we evaluated for loss of
+[1:04:50] that cable while still ensuring the
+[1:04:52] conservatism with evaluation of the
+[1:04:55] highest risk cables and the highest
+[1:04:57] risk components in that system.
+[1:04:59] And so we we,
+[1:05:01] you know we,
+[1:05:02] we didn't want to overcomplicate
+[1:05:03] it by expanding the possibilities
+[1:05:05] to something that we couldn't
+[1:05:07] put a hardbound around.
+[1:05:10] And make the IT was.
+[1:05:12] It was pretty much over complicate
+[1:05:14] the process to the point where
+[1:05:15] you wouldn't be able to have an
+[1:05:17] evaluation that was to the point of
+[1:05:19] what happens when this one cable faults.
+[1:05:22] I hope that kind of helps you know,
+[1:05:24] sum that up a little bit.
+[1:05:28] OK, thank you. Uhm?
+[1:05:35] So there was a question that came in about
+[1:05:38] making the slides available to everyone.
+[1:05:41] Warner let everyone know that the
+[1:05:43] presentations are available on the NRCS Rick.
+[1:05:49] They're also pretty pretty easy to find.
+[1:05:52] Scroll down just a little bit.
+[1:05:53] You'll see it. You'll see some
+[1:05:55] links to the agenda and and for in
+[1:05:57] there will be the presentations.
+[1:06:02] Alright.
+[1:06:06] So a question for Drew.
+[1:06:11] With the use of risk as a means to
+[1:06:13] eliminate aging management for some
+[1:06:15] SSE's results in a run to failure
+[1:06:18] approach for a large number of SSE's
+[1:06:21] whose failure is currently intended
+[1:06:23] to be minimized by the part 54.
+[1:06:28] So I guess the short answer
+[1:06:31] to that question is is no.
+[1:06:33] When we evaluate different maintenance
+[1:06:36] strategies for our components,
+[1:06:38] certainly run to failure could be
+[1:06:40] a maintenance strategy, but no,
+[1:06:42] we would apply our risk insights
+[1:06:45] and our categorization and look
+[1:06:47] at what the particular functions
+[1:06:49] are for the equipment.
+[1:06:51] And you know, in all cases that
+[1:06:53] would not lead to run to failure.
+[1:06:56] I guess that's the simple answer
+[1:06:57] to that question is no.
+[1:07:02] OK, thank you.
+[1:07:10] Alright, so drew I guess another
+[1:07:12] question for you here on slide
+[1:07:15] five with the screening of.
+[1:07:18] NRS SSCS be consistent with the
+[1:07:21] criteria to scope in non safety
+[1:07:24] related that could prevent.
+[1:07:27] Safety function how does
+[1:07:29] identification of NR SSSD?
+[1:07:32] That would remove remove them
+[1:07:35] from agent management review.
+[1:07:36] Consider the potential indirect
+[1:07:38] effects of failure of the NRSC on the
+[1:07:42] safety function as required by 454.
+[1:07:47] So once again, I I'll.
+[1:07:48] I'll start with this short answer to
+[1:07:50] that question and the answer is yes,
+[1:07:52] it would be consistent with
+[1:07:54] the requirements of of 5054.
+[1:07:58] So one way that we look at the indirect
+[1:08:01] effects of failure of any components,
+[1:08:03] as I discussed in my presentation on
+[1:08:06] one of our risk categorization areas
+[1:08:09] we look at is what we call our risk,
+[1:08:11] our greater quality assurance risk,
+[1:08:13] and that's a blended a risk
+[1:08:16] informed evaluation where we now
+[1:08:18] look at the the quantitative.
+[1:08:20] Quantitative results for that we
+[1:08:22] look at the qualitative and it's
+[1:08:23] real similar to what's in 5069.
+[1:08:25] You know,
+[1:08:26] we ask questions about are they described
+[1:08:28] in our emergency operating procedures?
+[1:08:30] Do they contribute to a plant trip?
+[1:08:34] Do they cause the failure of
+[1:08:35] safety related components?
+[1:08:36] So we do ask those questions in
+[1:08:39] our qualitative part and we blend
+[1:08:41] that in with our categorization.
+[1:08:46] So, so the items that would scout.
+[1:08:49] Then you would still apply some.
+[1:08:53] Self controls if you will,
+[1:08:55] on those going forward.
+[1:08:58] Routine general plan maintenance and such.
+[1:09:00] Yes, one of the things I
+[1:09:02] mentioned to in my presentation,
+[1:09:04] you know we've had,
+[1:09:05] we've had 20 years to do categorization
+[1:09:08] and and I talked about how we integrate
+[1:09:10] that in our in our plant databases and
+[1:09:12] in our master equipment database for
+[1:09:14] all the components we've categorized.
+[1:09:17] We have detailed information on
+[1:09:19] what the the functions that we
+[1:09:22] evaluated against for that ranking
+[1:09:24] and what system functions they apply.
+[1:09:27] So anyone in the plant can pull
+[1:09:29] up A tag number in the plant.
+[1:09:31] Look at the component,
+[1:09:32] see how it's ranked for for
+[1:09:34] greater quality assurance,
+[1:09:35] how it's ranked for plant generation risk,
+[1:09:37] and also see the risk functions
+[1:09:39] and all that information together
+[1:09:41] helps us make the right decisions
+[1:09:42] and do the right things.
+[1:09:49] OK, thank you, drew.
+[1:09:52] Looking at the the next questions.
+[1:09:57] For two
+[1:10:03] going to some other different questions
+[1:10:07] for Lauren has the NRC used risk
+[1:10:09] insights in their license renewal
+[1:10:12] reviews at all yet, and if so, how?
+[1:10:16] We haven't used them in a very formal way.
+[1:10:19] We do consider the the relative risk of
+[1:10:23] different systems when we review them,
+[1:10:26] but we don't go below the floor of what's
+[1:10:29] in in our standard review plan to review,
+[1:10:32] so it hasn't been used very extensively
+[1:10:36] and there's definitely more room.
+[1:10:39] For that thank you.
+[1:10:44] OK, all right now a
+[1:10:49] question for Brett. Brother
+[1:10:53] exploded pre report detailing framework
+[1:10:55] and the estimated completion time for
+[1:10:58] the NEI technical report on risk.
+[1:11:00] Insights for aging management.
+[1:11:03] So I I think you broke up just
+[1:11:05] a little bit on that question,
+[1:11:06] but I think the question was
+[1:11:08] about what what time frame are we
+[1:11:10] looking at for that more generic
+[1:11:11] document technical report is that.
+[1:11:13] Is that accurate? OK, yeah.
+[1:11:15] So in the. Yeah then yeah technical.
+[1:11:19] Sure yeah, so thanks for that question Brian.
+[1:11:22] That is something that we're trying
+[1:11:24] to do within this calendar year or
+[1:11:26] within the license renewal Task Force,
+[1:11:27] which is kind of our.
+[1:11:31] Or any I group of experts that we rely on.
+[1:11:35] There is a focus group associated
+[1:11:37] with risk insights and then
+[1:11:38] leveraging those risk insights.
+[1:11:40] So we're drawing from a team of
+[1:11:42] subject matter experts within the
+[1:11:44] license renewal Task Force and
+[1:11:45] working closely with our equity
+[1:11:47] colleagues as well to to generate
+[1:11:49] that particular generic document.
+[1:11:51] And we plan to have it to the NRC
+[1:11:53] before the end of the calendar year.
+[1:11:59] OK, thank you Ray.
+[1:12:03] Oh
+[1:12:12] Brian, we've had some
+[1:12:13] more questions come in.
+[1:12:14] Would you like me to ask one?
+[1:12:17] You know, if you would. OK.
+[1:12:31] Hey, the Commission statement
+[1:12:32] of considerations on part 54,
+[1:12:34] state quote the Commission considers
+[1:12:36] at the present time appropriate
+[1:12:39] aging data and models have not
+[1:12:41] been developed for many SSCS for
+[1:12:43] inclusion in the Pra's End Quote.
+[1:12:45] Are the aging data and models adequate
+[1:12:48] to reasonably use risk information
+[1:12:50] to remove in scope structures,
+[1:12:52] systems and components from
+[1:12:54] aging management review?
+[1:12:56] I'll answer that first in
+[1:12:57] the energy perspective,
+[1:12:58] and then I'd really like to hear
+[1:13:00] from the industry on this one.
+[1:13:02] From my point of view,
+[1:13:03] that's that's an open question.
+[1:13:04] That's something that we need
+[1:13:06] to dig further into,
+[1:13:07] and part of what Brian mentioned
+[1:13:09] earlier with the materials work that
+[1:13:11] we're doing will help inform that.
+[1:13:14] Anyone else?
+[1:13:16] So I'll chime in,
+[1:13:18] at least from what I know.
+[1:13:20] I, I think you've heard from the
+[1:13:22] presentations today all three
+[1:13:24] of the industry ones that we're
+[1:13:26] not really looking right now at
+[1:13:28] necessarily removing in scope.
+[1:13:29] SSCS,
+[1:13:30] I think what you saw was a focus
+[1:13:33] on rightsizing or or making the
+[1:13:35] treatment of those particular SSCS
+[1:13:37] commensurate with the safety significance.
+[1:13:40] As you mentioned,
+[1:13:41] Lauren scoping and screening would
+[1:13:43] probably require rulemaking of some
+[1:13:44] kind that that would be a or an exemption.
+[1:13:47] Perhaps So what?
+[1:13:48] What you've seen us focus our
+[1:13:50] efforts on right now is at
+[1:13:52] the implementation phase,
+[1:13:53] not necessarily removing elements
+[1:13:55] from the amps in their entirety.
+[1:13:57] But are we treating them properly?
+[1:13:59] Are we looking at them with
+[1:14:01] the right frequency,
+[1:14:01] commensurate with their safety significance?
+[1:14:03] So? So that's kind of how I
+[1:14:04] would answer that question.
+[1:14:08] And I guess I'll add a little
+[1:14:09] bit more to what Brett said.
+[1:14:11] I don't know that we necessarily
+[1:14:13] need to add more detail modeling.
+[1:14:16] To account for the failure
+[1:14:18] and unavailability,
+[1:14:19] unavailability components,
+[1:14:20] 'cause if a component is out of service,
+[1:14:23] then it's accounted for in our PRA
+[1:14:25] and our PRA updates and once again
+[1:14:28] we we address those components
+[1:14:30] through our categorization process.
+[1:14:32] That's really all I have to add on that one.
+[1:14:39] Thank you Brian.
+[1:14:42] Dumb.
+[1:14:46] Some. Technical to every once
+[1:14:48] in a while and fully lost.
+[1:14:53] Lost it all again.
+[1:14:54] So if you can help me out, OK?
+[1:15:03] Here's another question, Brian.
+[1:15:05] This is for either you or I,
+[1:15:07] so since I'm asking the question,
+[1:15:09] you can answer the question.
+[1:15:11] Has the pandemic made an impact
+[1:15:13] on current policy and procedure on
+[1:15:15] risk informing risk information
+[1:15:17] provided for license renewal?
+[1:15:21] No, no no. The pandemic has not we.
+[1:15:24] We continued our reviews.
+[1:15:27] Pretty much the same way we
+[1:15:29] would have done them in the past.
+[1:15:31] The only difference is that instead
+[1:15:33] of doing some on site audits of of of
+[1:15:37] licensing information with the licenses
+[1:15:39] are able to provide documents and what
+[1:15:41] they call an electronic reading room.
+[1:15:44] This is the document,
+[1:15:46] not by the US 444 review.
+[1:15:49] All values that made available to us
+[1:15:51] as as if they would have been made
+[1:15:53] available to us in their own site audit,
+[1:15:55] so that's that's really the only difference.
+[1:15:58] OK, thank you.
+[1:15:59] The next question is for Jessica.
+[1:16:02] One of your slides indicated that
+[1:16:05] the emergency diesel generator
+[1:16:06] were in the medium risk category.
+[1:16:08] Can you speak to the basis
+[1:16:10] behind this conclusion?
+[1:16:13] Yeah, that's a great question.
+[1:16:14] So obviously the emergency diesel
+[1:16:16] generator cables are safety related
+[1:16:18] with the raw greater than two,
+[1:16:20] and so they did fall into the
+[1:16:23] high consequence category.
+[1:16:24] However,
+[1:16:24] based on the assumptions
+[1:16:26] made during this pilot,
+[1:16:28] these cables and based on a
+[1:16:31] previous borescope inspection
+[1:16:33] we had done on a spare conduit.
+[1:16:36] Show that these cables we assume
+[1:16:39] were dry so the spare conduit was
+[1:16:41] dry and so the cables were dry.
+[1:16:43] It's also a cable type installed where
+[1:16:45] the risk of water related degradation is low,
+[1:16:48] so the insulation type is a.
+[1:16:53] Is a good insulation for long term
+[1:16:57] reliability under submergence.
+[1:16:58] It also has no splices,
+[1:16:59] so that reduce the likelihood and so
+[1:17:02] overall the likelihood was low and
+[1:17:04] So what it did for us is it put us
+[1:17:06] in a high consequence low likelihood
+[1:17:09] category and from there that's when
+[1:17:11] it fell into the medium group of
+[1:17:13] either leave it at a six year or
+[1:17:16] less frequency or have an adequate
+[1:17:18] justification to extend it to 10 years.
+[1:17:21] And so if the assumptions can be proven.
+[1:17:23] Of the cable is derived,
+[1:17:25] the cable tests good and
+[1:17:27] overall the likelihood is low.
+[1:17:29] Then that would be one of those cables
+[1:17:31] that we might be able to consider
+[1:17:32] extending to a 10 year frequency.
+[1:17:39] OK, thank you.
+[1:17:42] Let's see. Brett, here's a question for you.
+[1:17:47] NRC evaluated every recommended
+[1:17:49] guidelines for Tan Delta cable testing
+[1:17:52] and concluded that adequate cable test
+[1:17:54] data has not been made available from
+[1:17:58] NPS for statistically significant basis
+[1:18:00] for endorsing effort recommendations.
+[1:18:02] Since this would be a component of
+[1:18:05] applying risk information for cable amps,
+[1:18:07] are there plans underway to provide
+[1:18:10] additional actual test results from NPS?
+[1:18:14] So I appreciate the question.
+[1:18:16] I think it might be a little bit
+[1:18:18] inappropriate for me to speak
+[1:18:19] on behalf of every and what what
+[1:18:21] their plans are for the future,
+[1:18:22] but I I can say that we'll,
+[1:18:24] you know we'll definitely
+[1:18:26] keep our operating experience.
+[1:18:28] Lines of communication
+[1:18:29] open as people you know,
+[1:18:31] look at these particular tables and
+[1:18:33] whether or not they do experience
+[1:18:35] failures across the industry.
+[1:18:37] We have really great communication
+[1:18:39] mechanisms for recording these
+[1:18:41] kind of reliability aspects,
+[1:18:42] and I so I I can't speak as to where
+[1:18:44] there's going to be a concerted effort.
+[1:18:46] That focuses exactly on this,
+[1:18:49] but we do have a number of of
+[1:18:51] communication and operating experience
+[1:18:52] channels in place that will will will
+[1:18:55] keep our ear to the rail as it were.
+[1:19:01] OK, thank you.
+[1:19:02] The next question is for you, Jessica.
+[1:19:06] Risk equals likelihood times consequence.
+[1:19:09] Doesn't the definition of risk imply that
+[1:19:11] the risk is associated with the most likely
+[1:19:14] failure mechanisms needs to be considered?
+[1:19:17] But also those scenarios that are less
+[1:19:20] likely but have higher failure consequence.
+[1:19:23] For example, some multiple failure
+[1:19:25] scenarios to ensure that risk
+[1:19:27] is being appropriately managed.
+[1:19:29] Sure, that then that's a great question.
+[1:19:31] So you know, as far as this amp is concerned,
+[1:19:34] and this evaluation is concerned,
+[1:19:36] we were focusing on what is the
+[1:19:39] AMPS purpose and that is to avoid
+[1:19:42] failures for submergence.
+[1:19:44] For the water degradation in water,
+[1:19:47] and so typically with with
+[1:19:49] water related degradation.
+[1:19:50] This is a nonhomogeneous failure mechanism.
+[1:19:53] Typically when you have a water
+[1:19:55] tree it occurs at A at a single
+[1:19:57] high stress point and so.
+[1:19:59] The.
+[1:20:00] The idea of collateral damage
+[1:20:02] or multiple failures is rare,
+[1:20:04] and it's not necessarily justified
+[1:20:06] by OE that's seen in the industry.
+[1:20:08] That particular failure
+[1:20:10] type of collateral damage,
+[1:20:11] or fire from a submergence
+[1:20:14] type failure is very rare,
+[1:20:16] and you know the types of failures that
+[1:20:19] might create that collateral damage are
+[1:20:22] not necessarily evaluated under this amp,
+[1:20:24] and so the focus we wanted to make sure
+[1:20:26] that we focused on was what was the most
+[1:20:29] common failure type for a submergence.
+[1:20:31] The water related type failure and so.
+[1:20:35] Again we did provide many conservatism's
+[1:20:38] in that risk matrix and so even for those
+[1:20:40] that did have the higher consequence,
+[1:20:42] we wanted to make sure that we put
+[1:20:44] the Conservatives in there and either
+[1:20:45] kept them at a six year frequency
+[1:20:47] or less to make sure that we could,
+[1:20:49] you know, test those more often.
+[1:20:50] Make sure they're still going to be alright,
+[1:20:52] or if they are dry if they are in good
+[1:20:55] condition and we can prove that via
+[1:20:57] testing and other inspection methods,
+[1:21:00] then perhaps consider those up too.
+[1:21:02] You attend your frequency with the
+[1:21:04] understanding that if something
+[1:21:05] changes and the overall risk changes,
+[1:21:08] or the likelihood changes,
+[1:21:09] then we go back and re-evaluate that
+[1:21:11] cable of you know what additional
+[1:21:12] actions do we need to do going forward.
+[1:21:18] OK, thank you.
+[1:21:20] The next question is for Brett Titus.
+[1:21:23] On slide five, what is the definition
+[1:21:26] of active components that are not
+[1:21:28] subject to aging management review?
+[1:21:30] Does this include components in
+[1:21:32] standby such as diesel generators?
+[1:21:36] So that's a good question.
+[1:21:37] I think that there's a lot of
+[1:21:39] information in the regulation itself
+[1:21:41] and in the corresponding guidance
+[1:21:42] that lines up with how to scope and
+[1:21:45] and screen in different components.
+[1:21:47] In general, though,
+[1:21:48] passive long lived components are things
+[1:21:51] that don't have active function right?
+[1:21:53] Obviously you kind of.
+[1:21:55] By definition,
+[1:21:56] they don't change states as they
+[1:21:58] perform their their design functions.
+[1:22:00] So something like the diesel generator
+[1:22:02] itself obviously is an active component,
+[1:22:05] even if it's in standby mode most of
+[1:22:07] the time when it performs its design
+[1:22:09] function it it changes states it starts
+[1:22:11] up it it does something physical.
+[1:22:13] A lot of the things that you've heard about
+[1:22:15] today are are things like cables, right?
+[1:22:17] They? They don't change state when they're
+[1:22:19] called upon to do their function.
+[1:22:20] Piping structures and components
+[1:22:22] that those kinds of things so.
+[1:22:25] Without, you know,
+[1:22:26] going to one of the guidance documents
+[1:22:28] and reading the definition out loud,
+[1:22:30] but but that's that's kind of the
+[1:22:32] space that that there's a definition
+[1:22:35] distinction between active components
+[1:22:36] and passive components and and yes,
+[1:22:38] active components screen into a
+[1:22:40] different process, as as you know.
+[1:22:42] I don't know if you wanna add the
+[1:22:44] regulatory perspective on that
+[1:22:45] or the regulatory definition.
+[1:22:47] I'd be happy to hear your perspective,
+[1:22:48] but in in layman's terms,
+[1:22:50] if you will that that's kind
+[1:22:52] of how I think about.
+[1:22:54] We think about it slightly differently
+[1:22:56] and we're looking at the functions.
+[1:22:59] Of the component,
+[1:23:00] not necessarily whether or
+[1:23:01] not there's a change in state,
+[1:23:03] so in some cases we may have a
+[1:23:06] diesel generator, for example,
+[1:23:07] that has a pressure boundary function.
+[1:23:10] Then we would consider the preservation
+[1:23:12] of that pressure boundary function to be
+[1:23:14] something that needs to be considered.
+[1:23:15] So we're not just looking at whether or
+[1:23:17] not the component is active or passive,
+[1:23:19] but we're looking at the functions that
+[1:23:21] we care about for license renewal as well.
+[1:23:26] Would anyone else like to comment on that?
+[1:23:32] OK, let's go ahead to the next question.
+[1:23:36] This is for you Mr.
+[1:23:38] Richards license renewal application
+[1:23:41] would involve aging related issues,
+[1:23:44] in particular with passive components.
+[1:23:46] What are your thoughts on the
+[1:23:48] applicability of use of Red Guide 1.174
+[1:23:51] and read guide 1.177 related criteria?
+[1:23:56] Alright, thank you for that question.
+[1:23:59] What are my thoughts on the
+[1:24:01] applicability of those two ridgwell?
+[1:24:03] Whenever we do anything,
+[1:24:04] risk informed or having to
+[1:24:06] do with the PR information,
+[1:24:07] we always use rig 1174 in the limits within.
+[1:24:12] So I I don't see why we would
+[1:24:14] do anything different or have
+[1:24:16] to take any exception to that.
+[1:24:18] I mean there we've been using
+[1:24:20] those raid guides for over 20
+[1:24:22] years and they've served us well,
+[1:24:24] so I don't see us doing
+[1:24:25] anything different at all.
+[1:24:30] Hey, thank you. We are going to
+[1:24:32] take one more question and then
+[1:24:34] I'll turn it back over to Brian.
+[1:24:41] For the NRC. For Brian,
+[1:24:44] is the NRC prepared to review the
+[1:24:47] future license renewal and subsequent
+[1:24:49] license renewal applications that
+[1:24:51] are expected to be submitted.
+[1:24:55] So so the short answer is yes,
+[1:24:58] and there there's a little bit more to
+[1:25:01] it for for a long answer version of it.
+[1:25:03] So I'll I'll be prepared. So we have to
+[1:25:08] look ahead as we prepare our budgets.
+[1:25:11] We're we're required to prepare our budget.
+[1:25:13] Essentially 2 years in advance and so
+[1:25:16] to ensure that we're prepared, we we.
+[1:25:18] We need information from future applicants
+[1:25:21] and and they do that through various means.
+[1:25:25] Submittals of Letters of intent.
+[1:25:27] We use that to inform our budget.
+[1:25:31] We also occasionally will put
+[1:25:33] in a a planning wage,
+[1:25:34] and we've done that over the last
+[1:25:37] couple of years based on a survey
+[1:25:39] that any I had done on the industry of
+[1:25:41] their plans to submit future license
+[1:25:44] renewal applications and so so we we.
+[1:25:48] We've done that.
+[1:25:50] We're also revising a regulatory
+[1:25:53] issue summary right now.
+[1:25:54] Should be out before too long that asked
+[1:25:58] for notification for future submittals,
+[1:26:01] so I I know that the NEI survey
+[1:26:04] was was done several years ago.
+[1:26:07] Changed and so will all this risk
+[1:26:09] to try and get more information
+[1:26:11] for for our planning purposes.
+[1:26:15] And so it's with this prior notification
+[1:26:18] that there is going to be an increase
+[1:26:19] in the level of work that we would
+[1:26:21] have time to be able to staff up
+[1:26:23] and be ready to do those reviews.
+[1:26:25] So bottom line,
+[1:26:27] yes,
+[1:26:27] we're prepared to do the reviews
+[1:26:29] over the next couple of years.
+[1:26:33] OK, we are almost out of time.
+[1:26:37] I want to thank everyone again
+[1:26:39] for your participation today.
+[1:26:40] It's been it's been a great discussion.
+[1:26:43] As we proceed with our efforts of
+[1:26:45] risk informing license renewal,
+[1:26:47] we will be reaching out through
+[1:26:48] public meetings to gain
+[1:26:49] additional input and feedback.
+[1:26:50] So we we greatly appreciate the feedback.
+[1:26:52] Today, the answering of the whole question.
+[1:26:55] We'll get those final results and
+[1:26:57] will definitely factor that into our
+[1:27:00] planning and we look forward to working
+[1:27:02] further with with any I and and the
+[1:27:04] industry as we develop our plans.
+[1:27:06] So please enjoy the rest of your
+[1:27:09] day and discloses our session.
+[1:27:11] Thank you everyone.

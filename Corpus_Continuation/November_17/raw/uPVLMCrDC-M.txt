@@ -1,0 +1,977 @@
+YouTube transcript
+Video ID: uPVLMCrDC-M
+Language: en
+Captions: auto-generated
+
+[0:01] hello everyone
+[0:03] this is SK metal pleasantly the
+[0:07] president of the Indian nuclear Society
+[0:09] called ins
+[0:11] established in 1998.
+[0:14] I wish to welcome you all
+[0:17] to this ins series lectures
+[0:20] this theory is about 13 lectures is
+[0:24] aimed to acquaint you
+[0:26] with the various aspects of the nuclear
+[0:28] energy
+[0:29] is utilization in various areas
+[0:31] benefiting Humanity
+[0:33] the limitations and the regularity
+[0:36] aspects in safety and protection
+[0:40] one of the main objectives of the ins is
+[0:43] to promote
+[0:44] the advancement of nuclear science and
+[0:47] engineering and technology related to
+[0:51] the atomic nucleus and the Allied
+[0:54] sciences and arts
+[0:56] with this objective ins has been
+[0:59] disseminating
+[1:01] information through journals and books
+[1:04] reports newsletters seminars and
+[1:07] conferences
+[1:08] these have mainly been to keep the ins
+[1:12] members and other scientific communities
+[1:14] and organizations
+[1:16] well informed about the development in
+[1:19] the various areas of Science and
+[1:21] Technology within India and birdover
+[1:25] already relies that there is a need to
+[1:28] keep the various professionals
+[1:30] undergraduate students the general
+[1:33] public knowledgeable in their respective
+[1:36] fields of a nuclear science and
+[1:38] engineering
+[1:41] for the benefit of
+[1:46] the public
+[1:47] some of the important and the common
+[1:49] application of nuclear being for Power
+[1:52] Industrial use medical diagnosis and
+[1:55] treatment
+[1:56] agriculture food preservation and waste
+[1:59] other areas
+[2:01] these lecture series is made in simple
+[2:04] language and illustration which they aim
+[2:07] to inform the general viewer about the
+[2:10] science engineering and Technology
+[2:13] social benefits of the nuclear
+[2:16] application or nuclear career benefits
+[2:19] in nuclear and Regulatory and safety of
+[2:23] the nuclear energy
+[2:27] the presentations are prepared and
+[2:30] narrated by experts on each Topic in a
+[2:34] way that abuse with no background
+[2:36] knowledge about the nuclear science and
+[2:39] engineering can understand
+[2:42] our effort will be to constantly provide
+[2:44] information about newer benefits to the
+[2:47] society
+[2:49] emerging out of the pain taking benefit
+[2:52] research and nuclear science and
+[2:55] engineers
+[2:57] viewers are encouraged to comment
+[3:00] suggest and put forward question to The
+[3:04] Experts
+[3:05] the channel of the constructive
+[3:07] communication will always be open in ins
+[3:12] which is website
+[3:13] ins Dash india.org
+[3:20] welcome all to this wonderful picture
+[3:23] series by Indian nuclear Society there
+[3:26] are 13 lectures on various topics
+[3:28] related to nuclear energy and its
+[3:30] application to societal benefits
+[3:33] all these lectures will cover different
+[3:35] aspects of nuclear energy in seconds
+[3:37] like power medicine Agriculture and
+[3:41] Society
+[3:43] it illustrates in simple way the science
+[3:45] behind nuclear reactors for all of us
+[3:49] Hello friends welcome to the lecture
+[3:52] series by Indian nuclear Society
+[3:54] I am Rishi Kumar Sharma from engineering
+[3:57] directorate of npcil that is nuclear
+[4:00] power Corporation of India limited
+[4:02] Mumbai this lecture is about design
+[4:05] aspects of nuclear power plants with
+[4:08] particular emphasis on Indian precise
+[4:11] heavy water reactors or phwrs
+[4:15] as India's current indigenous nuclear
+[4:18] power program is primarily based on the
+[4:21] precise heavy water creators
+[4:24] design of nuclear power plant is a very
+[4:27] important and it complies with the
+[4:30] current national and international
+[4:32] safety requirements this lecture aims to
+[4:36] provide current
+[4:38] and correct information to viewers and
+[4:41] to the general public about the design
+[4:43] aspects of nuclear power plants
+[4:46] safety is accorded highest priority in
+[4:49] designing and nuclear power plant
+[4:51] safe design of a nuclear power plant is
+[4:55] ensured at all the stages right from
+[4:58] site selection
+[4:59] design construction and operation to
+[5:03] decommissioning and all these aspects
+[5:06] are in accordance with strict quality
+[5:08] and safety standards
+[5:10] the principle of Defense in depth
+[5:14] redundancy and diversity are followed in
+[5:18] the design of all the systems of the
+[5:20] plant
+[5:21] the regulatory framework in the country
+[5:23] is robust very rules for safety standard
+[5:28] monetary
+[5:29] enforcing is well laid out
+[5:33] now I will try to give you a flavor
+[5:36] about design aspects of a nuclear power
+[5:38] plant through this lecture
+[5:42] this lecture provides a few design
+[5:45] aspects of nuclear power plants the
+[5:48] lecture will start with introduction of
+[5:50] power generation from thermal energy to
+[5:54] electrical energy we'll discuss about
+[5:56] current requirements of carbon neutral
+[5:58] energy and how nuclear is helpful to
+[6:01] control emission of the greenhouse gases
+[6:04] then we will be more focus on percentage
+[6:08] of water reactors since at present
+[6:10] Indian nuclear program is primarily
+[6:13] based on the pressurizing water vectors
+[6:17] design aspects manufacturing quality
+[6:20] assurance operation and maintenance
+[6:22] monitoring and control
+[6:25] of in-service degradation of by
+[6:28] in-service inspection and surveillance
+[6:31] regulatory oversight and finally the
+[6:34] performance of
+[6:36] our nuclear power plants
+[6:38] I will end this lecture with a short
+[6:40] summary
+[6:42] now let us see how do we produce
+[6:44] electric power the main aim in electric
+[6:46] power plant except solar cell is to
+[6:49] rotate a turbine
+[6:51] the turbine can be rotated using direct
+[6:54] mechanical energy like Hydro or wind or
+[6:58] turbine can be rotated using thermal
+[7:00] energy
+[7:01] in a thermal power plant heat energy
+[7:03] from burning of fossil fuel
+[7:06] for example coal or gas or any other
+[7:09] means is used to convert water into
+[7:12] steam and that is steam in turn drives
+[7:15] the turbine and generates electricity
+[7:17] nuclear power plant is same as a thermal
+[7:20] power plant in thermal power plant heat
+[7:22] comes from burning of fossil fuels and
+[7:25] in case of nuclear power plant heat
+[7:27] energy comes from fission of fissile
+[7:30] atoms for example uranium
+[7:32] heat energy comes from nuclear fission
+[7:35] is used to convert water into steam and
+[7:38] this in turn drives the turbine and
+[7:41] generates electricity
+[7:45] this is a photograph taken in March 2017
+[7:49] where an iceberg site approximately four
+[7:53] times of Delhi broke away from
+[7:56] Antarctica and the region is global
+[7:59] warming so let me summarize you the term
+[8:02] global warming
+[8:04] greenhouse gases absorb infrared
+[8:07] radiation reflected by Earth's surface
+[8:10] and result in global warming these
+[8:13] greenhouse gases include water vapor
+[8:15] carbon dioxide nitrous oxide some
+[8:18] hydrocarbons Etc
+[8:20] human activity mainly fossil fuel
+[8:23] substantially increases the atmospheric
+[8:25] concentration of these greenhouse gases
+[8:28] and enhancing the greenhouse effect
+[8:31] with results in global warming which in
+[8:34] turn result in many unfavorable changes
+[8:37] in the atmosphere or environment
+[8:41] recently we have Paris agreement to
+[8:45] limit the increase in global average
+[8:47] temperature well below 2 degree
+[8:49] Centigrade by 30 to 35 percent
+[8:53] decreasing emission intensity of these
+[8:56] greenhouse gases in comparison with 2005
+[8:59] and
+[9:01] increase share of non-fossil energy
+[9:03] production to at least 60 percent by
+[9:06] 2030
+[9:09] so we need carbon neutral energy so what
+[9:13] are the ways you can see this beautiful
+[9:17] graph that if we consider full life
+[9:19] cycle from mining to waste management
+[9:21] and then nuclear power is the greenish
+[9:25] power as it shows the minimum greenhouse
+[9:28] gas emission among all the power
+[9:30] production methods even if we include
+[9:33] solar Hydro or wind so you can see here
+[9:37] here is the Hydro and here is the wind
+[9:40] and nuclear greenhouse gas emission is
+[9:43] lower than even hydro and wind
+[9:46] so nuclear energy is a green energy you
+[9:50] can see this photograph
+[9:51] where presently four nuclear power
+[9:54] plants are under operation the Flora and
+[9:57] four are
+[9:58] in adjacent area is very clearly visible
+[10:01] in this Photograph the nuclear power
+[10:04] can give us 24 by 7 base load energy
+[10:08] with high plant capacity Factor this we
+[10:11] will see in this presentation that
+[10:14] nuclear power plants are operating in
+[10:16] India with around 88 capacity Factor
+[10:20] it is safe and high energy density
+[10:23] there is availability of abundant fuel
+[10:26] so nuclear is a large baseboard power
+[10:30] generation solution with almost no
+[10:34] greenhouse gas emissions hence
+[10:37] nuclear power can play a very important
+[10:40] role in India's electricity generation
+[10:43] mix
+[10:45] pressurized heavy water reactors or we
+[10:47] call it phwrs
+[10:50] the nuclear power program in India at
+[10:53] present is mainly based on series of
+[10:55] pressurized heavy water reactors
+[10:58] in pressure is a word reactor instead of
+[11:01] one big vessel phwrs are Channel type
+[11:04] directors having short length fuel
+[11:07] bundles there are multiple such channels
+[11:10] from from a phwr reactor it is a power
+[11:14] reactor with natural uranium at fuel
+[11:17] natural uranium means isotopic presence
+[11:21] of fissile content
+[11:23] as naturally found or there is no
+[11:26] requirement of enrichment of the fissile
+[11:28] content that is if uranium-235
+[11:31] in our case
+[11:34] it carry heavy water as coolant and
+[11:36] monitor
+[11:38] another important feature with this
+[11:40] technology is that it allows on power
+[11:43] refueling no need to shut down the
+[11:45] reactor for refilling on power
+[11:48] bi-directional refilling is being
+[11:50] practiced
+[11:51] in phwrs there are multiple channels of
+[11:56] lower diameter in phwr's carrying the
+[11:59] fuel the channels are subjected to high
+[12:03] pressure as well as high temperature
+[12:05] and these channels are housed in low
+[12:07] pressure and low temperature horizontal
+[12:09] vessel known as calendria see these are
+[12:13] the channels
+[12:15] and this particular vessel is known as
+[12:18] the calendria there are two different
+[12:20] loops so this is the primary Loop and
+[12:23] this is the secondary Loop primary Loop
+[12:26] carries the heat from fuel bundle it
+[12:29] transferred the heat through steam
+[12:30] generator to the secondary Loop
+[12:33] which drives the turbine and there is no
+[12:36] physical mixing of the two fluids so
+[12:38] there is no activity in the fluid which
+[12:41] drives the turbine or condenser which is
+[12:43] cooled by either sea water or cooling
+[12:46] towers there are two containment
+[12:47] surrounding the whole primary system
+[12:49] this is the primary containment and the
+[12:52] secondary containment
+[12:54] the whole primary system and other
+[12:56] active systems are contained by these
+[12:58] two containments negative pressure is
+[13:00] maintained between the two containments
+[13:02] such that if there is any leakage that
+[13:05] would be from outside to inside
+[13:08] the requirements identified to meet the
+[13:10] safety objectives are categorized as
+[13:13] safety functions why this design and
+[13:16] operation principles ensures that there
+[13:18] is least likelihood of malfunctions
+[13:20] leading to unsafe situations
+[13:23] such failures are still postulated and
+[13:25] safety systems are provided to minimize
+[13:28] the impact of these failures
+[13:30] the fundamental safety functions in a
+[13:33] nuclear power plant are control of
+[13:36] fission chain reaction
+[13:37] maintaining cooling of fuel
+[13:40] even after shutdown due to Decay heat
+[13:42] and confinement of radioactivity so
+[13:45] three C's are always insured control
+[13:50] cool and confined for example we have
+[13:53] reactor protection and shutdown system
+[13:55] for Control emergency core cooling
+[13:58] system for cooling during off normal
+[14:00] condition and containment system for
+[14:03] confining the radioactivity if there is
+[14:06] any
+[14:07] let me explain you the term defense in
+[14:10] depth with a simple example see in this
+[14:13] picture this picture is taken from
+[14:14] Internet only so it is about swimming
+[14:17] training by a father to his son so here
+[14:20] he and he is adopting the defense
+[14:23] in-depth approach while training to his
+[14:25] son he keeps holding his son
+[14:28] swimming training in shallow water extra
+[14:30] air tube is also there etc etc in the
+[14:34] similar way defense in-depth approach
+[14:37] has been adopted in the design and
+[14:39] operation of all nuclear power plants in
+[14:41] India
+[14:42] it ensures multiple functional and
+[14:45] Engineering barriers to preclude single
+[14:48] failure and prevent release of
+[14:51] radioactivity for that there are
+[14:53] multiple independent and redundant
+[14:56] layers of protection
+[14:59] the up this approach guides the design
+[15:02] construction inspection operation and
+[15:05] regulation of nuclear facility
+[15:08] it is implemented through robust
+[15:11] physical barriers redundant and diverse
+[15:14] Safety Systems strong physical security
+[15:17] Readiness and preparation for emergency
+[15:20] response
+[15:22] the defensing depth approach has been
+[15:25] implemented in nuclear power plants
+[15:27] through hierarchical deployment of
+[15:29] different levels
+[15:31] equipment and procedures to maintain
+[15:34] effectiveness of physical barriers
+[15:37] level one
+[15:38] is prevention of abnormal operation
+[15:42] and failures it is achieved by
+[15:45] conservative design and by ensuring
+[15:49] high quality in construction and
+[15:51] operation to prevent failures and
+[15:54] division from normal operation
+[15:56] level 2 is control of abnormal operation
+[16:00] and detection of incipient failures if
+[16:03] any to prevent it from escalating to
+[16:06] accidents we have control and Protection
+[16:09] Systems in place as a part of level 2
+[16:12] defense in depth level 3 is control of
+[16:16] accidents within the design basis if any
+[16:18] division exceeds the level 2 for this
+[16:21] engineered safety features are in place
+[16:24] and well-defined accident procedures are
+[16:28] made available to each side
+[16:31] control of Beyond design basis accidents
+[16:33] that is in very rare condition and
+[16:36] arranged their progression is level 4.
+[16:40] here aim is to provide an arrest provide
+[16:44] necessary Arrangement and arrange the
+[16:47] accident progression and mitigation of
+[16:50] the consequences of accidents
+[16:52] complementary measures and accident
+[16:54] management is taken care of in this
+[16:57] level confinement of radioactivity is
+[17:00] the main aim of level 4 defensive depth
+[17:05] level 5 is basically the mitigation in a
+[17:09] very very remote probability if it
+[17:12] exceeds further than level 4 then in
+[17:14] level 5 design and well-defined
+[17:17] Mitigation Of radiological consequences
+[17:20] are made available as a part of on-site
+[17:24] and off-site emergency response such
+[17:27] multiple levels of Defense in depth is
+[17:29] applied to all safety activity it
+[17:33] provides protection against a wide
+[17:35] variety of events resulting from
+[17:37] equipment failure or Human Action
+[17:40] originating internally within the plant
+[17:43] or externally
+[17:45] now if we see in detail the defense in
+[17:48] depth level 1 itself
+[17:51] it is basically to prevent deviation
+[17:53] from normal operation it is implemented
+[17:56] through design by incorporation of
+[17:59] design margins design as per standard
+[18:02] codes and standard practices
+[18:05] high quality material and its
+[18:07] procurement high quality in
+[18:09] manufacturing and construction
+[18:11] testing and inspection to maintain
+[18:14] design margins high quality process for
+[18:17] licensing of a nuclear Facility by
+[18:19] regulators operations as per
+[18:22] well-defined technical specification and
+[18:25] within design limits requirements for
+[18:28] manufacture of nuclear power plant
+[18:30] components are formulated to ensure a
+[18:34] robust defense in depth level 1. there
+[18:37] are series of physical barriers each
+[18:39] backing the others against the release
+[18:41] of radioactivity like Fuel and fuel ship
+[18:46] these are designed to contain the
+[18:48] radioactive material then primary heat
+[18:51] transfer system which contain coolant
+[18:53] used to carry away the Heat and then the
+[18:56] containment which is designed to
+[18:58] mitigate the release of radioactive
+[18:59] material
+[19:01] when above both are compromised and
+[19:03] finally there is Extrusion zone of 1.6
+[19:07] kilometer radii it basically helps in
+[19:11] atmospheric dilution of activity in a
+[19:13] very rare case of accidents so this is
+[19:16] basically 1.6 kilometer radius exclusion
+[19:20] Zone available at each plant site and
+[19:23] this basically facilitates the
+[19:24] atmospheric dilution of activity in a
+[19:26] very rare case of an accident
+[19:29] again let me explain you the principle
+[19:31] of redundancy and diversity with another
+[19:34] familiar example so this is an ATM
+[19:38] automatic killer machine to take out the
+[19:41] money we need multiple systems
+[19:43] with diverse principles
+[19:46] you need
+[19:47] you need your ATM card physically ATM
+[19:50] pin your in your memory
+[19:53] confirmation SMS in your mobile phone
+[19:55] for large transactions etc etc
+[19:58] as I explained in earlier sites
+[20:01] there are three safety functions
+[20:03] shutdown of reactor pulling of ore and
+[20:06] containment of radioactivity each has
+[20:09] very robust design to ensure High
+[20:11] reliability to ensure defense in depth
+[20:14] multiple backup systems are made
+[20:16] available backup systems are designed
+[20:19] based on different physical principles
+[20:21] or mechanism to avoid common cause
+[20:23] failure for example there are
+[20:27] two independent and diverse shutdown
+[20:30] systems in nuclear power plant one is
+[20:32] mechanical shuttle road which is based
+[20:34] on gravity driven falling
+[20:37] and another is liquid pressurized
+[20:40] pumping of poison into the reactor and
+[20:42] so they are diverse in principle diverse
+[20:45] physically diverse systems are available
+[20:48] for all the three defensive depth
+[20:51] systems in case there is
+[20:52] non-availability of primary coolant for
+[20:54] example loss of coolant accident
+[20:57] there is provision of emergency core
+[21:00] cooling system
+[21:01] sufficient inventory of water
+[21:05] is made available
+[21:07] and always with the help of pressurized
+[21:09] nitrogen accumulators
+[21:11] in this the emergency core cooling
+[21:14] system pumps take suction from the
+[21:16] separation pool where the large pool of
+[21:18] water is provided and this water is
+[21:21] cooled by a heat exchanger by active
+[21:23] high pressure processed water and it is
+[21:25] circulated through the port in case
+[21:27] there is drop in pressure of primary
+[21:30] coolant automatically the pulling water
+[21:32] is just through the reactor and pulling
+[21:35] of the fuel is ensured the system is
+[21:37] also backed up by provision of long term
+[21:40] recirculation
+[21:43] foreign
+[21:44] structures systems or components and
+[21:47] supports may be subjected to various
+[21:49] operating and test loading conditions
+[21:51] all these loads and their appropriate
+[21:54] combinations are considered in the
+[21:56] structural design like internal and
+[21:58] external pressure thermal loads dead
+[22:01] weight
+[22:02] live loads wind loads dynamic or
+[22:05] vibration loads for example flow induced
+[22:07] vibrations fluctuating pressure water
+[22:09] hammer piping reactions at support etc
+[22:12] etc in addition to the above earthquake
+[22:15] and soil conditions are also
+[22:17] investigated in detail and appropriate
+[22:19] earthquake loads are considered in the
+[22:22] design based on the frequency of
+[22:24] occurrence load combinations of various
+[22:26] service loads as mentioned in the last
+[22:28] slide are made their combinations are
+[22:31] categorized as per the frequency of
+[22:33] occurrence the first combination is
+[22:36] level a normal operating conditions here
+[22:39] frequency of occurrence of these loads
+[22:41] is up to one means this these loads are
+[22:44] expected in day-to-day life means the
+[22:47] structured systems and components must
+[22:50] withstand these loads without any damage
+[22:52] and no inspection warranted next is
+[22:55] level B or known as offset conditions
+[22:59] here frequency of occurrence of the
+[23:02] loads is from 10 to the power minus 2 to
+[23:04] 1 means they are expected up to Once in
+[23:08] 100 years the structure systems and
+[23:10] components must be sent these loads
+[23:12] without damage requiring repairs next is
+[23:16] Level C for emergency conditions here
+[23:20] frequency of occurrence is from
+[23:22] transistor of minus 4 to transform -2
+[23:24] means these loads are expected from Once
+[23:27] in 10 000 years
+[23:29] to Once in 100 years here
+[23:32] design is such that large deformations
+[23:35] are permitted in area those structural
+[23:37] discontinuity and it may require
+[23:39] inspection followed by repair after
+[23:43] facing these loads and the last level is
+[23:46] Level D or faulted condition here
+[23:48] frequency of occurrence of the loads is
+[23:51] from 24 minus 6 to minus 4 which means
+[23:55] these loads are expected less than
+[23:58] months in 10 000 years so here design
+[24:01] allowed gross deformations and loss of
+[24:04] dimensional stability our structural
+[24:06] Integrity of the system has to be
+[24:09] maintained the structural system and
+[24:10] component maybe out of service for
+[24:14] repair after seeing these loads the
+[24:16] service loads their combinations and
+[24:19] their applicability of various service
+[24:21] levels are identified and are part of
+[24:25] design specification
+[24:27] now let us see some features of
+[24:30] earthquake resistant design
+[24:32] see you can notice the earthquake by
+[24:34] some shaking or ground vibrations and
+[24:38] you may rush to some open places and you
+[24:41] are mostly saved
+[24:43] means earthquake itself doesn't kill the
+[24:47] people but collecting of structures and
+[24:50] systems do means with proper design of
+[24:53] these structure we can avoid the
+[24:55] collapsing of structures nuclear power
+[24:58] plants are systemically qualified
+[25:01] seismic loads or earthquake loads are
+[25:04] considered in the design of ssc's
+[25:06] detailed studies are performed to
+[25:09] finalize the expected systemic loads at
+[25:12] their respective sites these studies are
+[25:15] based on historical ground motion data
+[25:18] and local site conditions means whether
+[25:21] it is soft soil or hard rock site or in
+[25:24] between
+[25:25] based on this data two kinds of
+[25:28] earthquake loads are finalized operating
+[25:31] basis earthquake Obe
+[25:34] and safe shutdown earthquake SSE
+[25:38] operating basis earthquake or Obe is the
+[25:41] vibratory ground motion for those
+[25:43] features of the pop nut which are
+[25:46] necessary for continued operation
+[25:48] without undue risk to the health and
+[25:51] safety of the public
+[25:53] expected frequency of occurrence of
+[25:55] these loads is once in 100 years
+[25:59] save your down earthquake or SSE is the
+[26:03] vibratory ground motion for those
+[26:05] features of the power plant necessary to
+[26:08] shut down the reactor and maintain the
+[26:11] plant in a safe shutdown condition
+[26:14] without undue race to the health and
+[26:17] safety of the public
+[26:19] expected frequency of occurrence of
+[26:21] these loads is once in 10 000 years
+[26:25] in general the maximum vibratory ground
+[26:28] motion of the OB is considered as equal
+[26:33] to at least one half of the SSE
+[26:39] in nuclear power plants detailed seismic
+[26:41] motion studies are performed and seismic
+[26:45] resistant design is finalized based on
+[26:48] detail analysis as you can see in this
+[26:51] figure
+[26:52] where detailed finite element model
+[26:56] of the director building is made and
+[26:59] testing on sheet table structural
+[27:03] loading part is taken care by detailed
+[27:06] analysis and functional part is
+[27:08] confirmed by testing on Shake tables
+[27:12] various shiftable facilities are
+[27:14] available in India and these are being
+[27:17] used for our facilities as you can see
+[27:19] in this Photograph where a 10-ton sheet
+[27:23] table facility at cpri or Central Power
+[27:26] resistance Institute Bangalore is being
+[27:28] used to qualify
+[27:30] 400 volt DC switch gear
+[27:34] structure systems and components are
+[27:37] designed with graded approach based on
+[27:40] their safety significance and
+[27:42] accordingly safety classifications of
+[27:44] these structure systems and components
+[27:46] are defined as per the regulatory
+[27:48] guidelines safety class 1
+[27:51] is the structure systems and component
+[27:54] required to perform the safety functions
+[27:57] necessary to prevent the release of
+[28:00] substantial fraction of coefficient
+[28:02] product inventory to the containment or
+[28:04] environment are classified as safety
+[28:06] class 1 system for example uh primary
+[28:09] heat transfer system
+[28:11] Safety Class 2
+[28:13] the structural systems and components
+[28:15] that perform the safety functions
+[28:18] necessary to mitigate the consequences
+[28:20] of an accident which would otherwise
+[28:23] lead to release of substantial fraction
+[28:25] of the coefficient product inventory or
+[28:28] activation product inventory into the
+[28:30] environment are classified as safety
+[28:32] class 2. for example emergency core
+[28:35] cooling system as we see in the last
+[28:37] slide safety class 3 is basically the
+[28:40] structural systems and component
+[28:41] required to perform a support role to
+[28:44] safety functions in safety classes one
+[28:47] and two are classified as safety class 3
+[28:50] and sscs which incorporate safety
+[28:52] functions that do not fall
+[28:54] within safety class one or two or three
+[28:57] they are basically classifying safety
+[28:59] class 4. as I mentioned during the
+[29:02] safety classification primary pressure
+[29:05] boundary components and critical fuel
+[29:07] handling components are categorized as
+[29:09] class 1
+[29:10] and design and manufacture with
+[29:14] stringent portal requirements these are
+[29:16] designed using detail designed by
+[29:19] analysis approach these are designed for
+[29:22] six set of conditions along with fatigue
+[29:25] evaluation for transient loads as you
+[29:28] can see in this table
+[29:31] various loads and their combinations
+[29:33] each service level has got well-defined
+[29:37] load and their combinations see here is
+[29:40] the operation basis earthquake
+[29:43] and in in level B and is safe shutdown
+[29:47] earthquake in Level D
+[29:50] or faulted condition for OB and SSC load
+[29:55] both inertia as well as seismic anchor
+[29:58] movements are taken care of so this is
+[30:01] this mechanical movement and this is
+[30:04] basically the inertia now let us see
+[30:06] some features about material
+[30:07] requirements if you see a typical stress
+[30:11] strength curve for steel complete
+[30:14] failure is basically here
+[30:16] sufficient factor of safety is
+[30:18] considered for design of components for
+[30:21] normal operating conditions the factor
+[30:23] of safety is three by two on each
+[30:26] strength and 3 on Ultimate sensor
+[30:29] resistance so we design here
+[30:31] with consideration of vector safety this
+[30:34] is how there is inbuilt factor of safety
+[30:37] in the design and we have that much
+[30:40] energy in our pocket for of normal
+[30:42] conditions
+[30:44] in addition to that Cobalt content in
+[30:47] material especially for in our business
+[30:50] of nuclear power plants where Cobalt
+[30:52] content of material may increase induced
+[30:55] activity in view of this radiological
+[30:58] protection is enhanced by choosing
+[31:00] cobalty materials and by providing
+[31:02] adequate shielding thickness and
+[31:04] optimized design and layout of
+[31:06] components and systems another important
+[31:09] feature in design of nuclear pulping is
+[31:13] adoption of leak before break design
+[31:16] philosophy
+[31:17] lbv only before break is basically
+[31:20] demonstrated through detailed fracture
+[31:23] mechanics analysis that there is
+[31:25] negligible chance of catastrophic break
+[31:28] without prior indication of leakage
+[31:31] it is ensured by demonstrating three
+[31:34] levels of safety assessment level 1
+[31:38] inherent in design where material means
+[31:42] stringent requirements of course and
+[31:45] standards in material
+[31:48] design fabrication inspection and
+[31:51] testing this ensures material free from
+[31:55] any impermissible flow detail stress
+[31:58] analysis and codal qualification of the
+[32:00] components and selection of ductile and
+[32:02] tough material so all these parts are
+[32:05] taken care of
+[32:07] as a part of level 1 leak before break
+[32:10] qualification
+[32:12] level 2
+[32:14] in level 2 a flaw is postulated at most
+[32:17] critical location
+[32:19] apart through flow is postulated in most
+[32:21] critical location and using fracture
+[32:24] mechanics Evolution it is demonstrated
+[32:27] that oscillated flow at most critical
+[32:30] location with most exchange and loading
+[32:33] condition will not grow enough to
+[32:36] penetrate the wall for all service
+[32:38] loading condition including fatigue
+[32:40] cycles and Obe and SSE
+[32:44] level three the level 3 leak before
+[32:47] brake design is like a fire alarm
+[32:50] where any small fire is detected and
+[32:56] corrective action is taken similarly as
+[32:59] a part of level 3 sensitive lead
+[33:01] detection system are in place it is
+[33:04] demonstrated that oscillated leakage
+[33:07] size crack is stable at most critical
+[33:10] location
+[33:11] and the leak detection system is
+[33:13] sensitive and capable enough to detect
+[33:16] one tenth of the leak from Timely
+[33:21] if you see from manufacturing point of
+[33:24] view state of the art manufacturing
+[33:26] process and stringent quality control
+[33:29] for material is being practiced
+[33:32] all the class 1 2 and 3 nuclear
+[33:35] components are fabricated inspected and
+[33:38] tested as per applicable standard coder
+[33:41] practices
+[33:43] raw materials are procured to meet the
+[33:46] relevant specifications we have
+[33:48] dedicated npcil team for quality
+[33:51] assurance detailed documentation of
+[33:54] manufacturing is prepared and cap
+[33:56] reserved it comprise of material Source
+[34:00] trash certificates test reports
+[34:03] quality assurance plan are approved
+[34:06] procedures
+[34:07] non-destructive examination reports
+[34:10] dimensional reports they basically or
+[34:13] are captured and they form part of
+[34:15] History docket for any particular
+[34:17] component quality assurance but what
+[34:20] quality is quality means degree to which
+[34:23] the product or service meets the
+[34:25] specification requirements
+[34:27] quality assurance is a way of preventing
+[34:29] mistakes and defects in service and
+[34:32] Manufacturing products quality assurance
+[34:35] program is formulated to provide
+[34:37] Assurance of quality at every major
+[34:40] state in a nuclear power plant right
+[34:42] from design to procurement manufacturing
+[34:44] construction commissioning and operation
+[34:47] you can see in this figure
+[34:50] there is standard guidelines and
+[34:53] standard operating and maintenance
+[34:55] procedure for aircraft operation and
+[34:58] these Sops are well defined to avoid any
+[35:00] error
+[35:02] in a similar fashion standard
+[35:04] maintenance and operation procedure Sops
+[35:07] are implemented to ensure intended
+[35:10] function of each component proper
+[35:13] maintenance and Sops help sales reliable
+[35:17] and economic operation of the plant and
+[35:21] most important normal plant operation is
+[35:23] not permitted and most important normal
+[35:26] plant operation is not permitted unless
+[35:29] sufficient backup to safety related
+[35:31] systems are available see we do
+[35:34] preventive maintenance of our car timely
+[35:37] to avoid any breakdown in similar way we
+[35:40] have well defined and much more strict
+[35:42] preventive maintenance plan in place for
+[35:45] nuclear power plants
+[35:46] and this can be visualized from
+[35:48] statistics that Indian nuclear power
+[35:51] plants have been performing well with
+[35:54] very high availability Factor over the
+[35:56] entire lifetime owing to the
+[35:58] conservative design quality assurance
+[36:00] and good operational practices one such
+[36:03] practice is preventive maintenance and
+[36:06] biannual shutdown of the reactors though
+[36:10] we have online refilling technology in
+[36:12] place however why annual shutdown of the
+[36:15] plant is taken for in-service inspection
+[36:18] containment testing preventive
+[36:20] maintenance Etc it basically minimizes
+[36:23] the unscheduled outages of the plant
+[36:27] on redundant system preventive
+[36:29] maintenance is performed on power with
+[36:32] standard procedure to minimize the
+[36:35] outage timings there is material
+[36:37] degradation during service in nuclear
+[36:40] power plants the same is being monitored
+[36:42] and appropriate provision is made in the
+[36:45] design
+[36:47] corrosion and erosion of components due
+[36:50] to service conditions is identified in
+[36:53] design specification one way to address
+[36:56] this in design is by increasing the
+[36:58] thickness of components based on
+[37:00] material and service condition for
+[37:01] example 10 percent for piping slight
+[37:04] change in composition also improves
+[37:07] erosion of low accelerated corrosion
+[37:09] resistance for example a small
+[37:11] percentage of chromium addition in the
+[37:12] carbon steel
+[37:14] resistance properties
+[37:17] one another
+[37:18] degradation in core components of
+[37:21] especially in nuclear power plant is
+[37:24] change in material properties mainly due
+[37:27] to Neutron irradiation it basically
+[37:30] increases the yield strength and
+[37:32] ultimate tensile strength of the
+[37:35] material but it decreases the fracture
+[37:37] toughness and overall toughness of the
+[37:40] material you can see in this figure that
+[37:43] yield distance of the material after
+[37:45] irrigation increases drastically and the
+[37:48] toughness of the material decreases
+[37:52] after irritation
+[37:55] corrosion erosion flow accelerated
+[37:58] corrosion irritation induced changes
+[38:00] degradations are monitored in nuclear
+[38:03] power plants by period is in service
+[38:05] inspection and well-defined surveillance
+[38:09] program
+[38:10] well-defined periodic incidence
+[38:12] inspection has been
+[38:14] instituted to cover all the critical
+[38:17] items important to safety as per the iea
+[38:20] safety guide
+[38:21] 50s02 inspection areas and degree of
+[38:25] inspection depends on 40 uses Factor
+[38:27] stress intensity ratio
+[38:30] in-service inspection intervals are
+[38:32] chosen in such a way that any
+[38:34] deterioration occurring in systems or
+[38:37] components is detected well before and
+[38:42] any failure takes place for any defect
+[38:45] flaw found during e-service inspection
+[38:47] detailed structural Integrity assessment
+[38:50] is carried out you can see in this table
+[38:53] that for each component there is well
+[38:56] defined in service inspection program as
+[38:58] well as the entity methods for example
+[39:01] visual ultrasonic
+[39:03] etc for vessel
+[39:06] for piping for supports there are
+[39:09] different well-defined examination
+[39:10] methodology visual surface volumetric
+[39:14] and ultrasonic thickness gauging etc etc
+[39:17] for each critical components of the
+[39:20] plant well formulated material service
+[39:23] surveillance program is in place for
+[39:26] each nuclear power plant as these
+[39:28] materials or components explain
+[39:30] experience the aggressive environment of
+[39:33] temperature stress corrosion radiation
+[39:37] uh radiation primarily uh radiation is
+[39:40] due to Neutron flange to ovulate
+[39:43] radiation damage in reactor
+[39:46] structural material service program is
+[39:48] made and adopted for Structural
+[39:51] Materials to monitor the changes in
+[39:53] mechanical and Fracture properties
+[39:55] hydrogen induced degradation change in
+[39:58] microstructure chemical composition of
+[40:00] the material etcetera regulatory
+[40:02] oversight
+[40:04] over and above there is regulatory
+[40:07] oversight for each nuclear power plant
+[40:09] in India regulatory consent is obtained
+[40:12] at each major step during plant
+[40:14] construction and operation right from
+[40:16] citing to decommissioning for citing
+[40:19] regulatory agency evaluates whether the
+[40:21] site is suitable for from environment
+[40:23] and other considerations design as per
+[40:26] the regulatory guidelines in meets the
+[40:28] regulatory requirements detail safety
+[40:31] analysis are carried out it is ensured
+[40:33] that design has appropriate engineering
+[40:36] safety features construction is made
+[40:38] with strict quality control and meeting
+[40:41] the quality requirements commissioning
+[40:43] tests are performed to verify adequacy
+[40:46] of all safety related features as per
+[40:49] the design intent whether operation of
+[40:51] the plant is following technical
+[40:52] specification and are consistent with a
+[40:56] consistent and meeting the intent of
+[40:58] regulatory requirements whether
+[41:00] operation is meeting that those criteria
+[41:02] or not Regulators are ensure whether
+[41:06] emergency preparedness plans exist with
+[41:09] each site or not and decommissioning as
+[41:11] per the regulatory guidelines in
+[41:13] addition to the above through routine
+[41:15] regulatory inspections atomic energy
+[41:18] regulatory board aerb ensures that the
+[41:22] nuclear or irradiation facility is in
+[41:25] compliance with the regulatory
+[41:27] requirements and Licensing conditions
+[41:29] with all of these features as mentioned
+[41:32] in previous slides excellent performance
+[41:34] is presented by Indian nuclear power
+[41:36] plants
+[41:38] capacity Factor has improved
+[41:40] significantly over last decade
+[41:42] indicating consistent performance of
+[41:45] Indian nuclear power plants large
+[41:47] Financial year it was 88 percent which
+[41:50] is competing with all the world
+[41:51] standards 360 times Indian reactors have
+[41:55] been operated continuously for more than
+[41:58] one year and seven times more than 600
+[42:02] days another example of good performance
+[42:06] is made by our kaiga one reactor that
+[42:10] time world record was made by kaida one
+[42:13] side by operating the reactor
+[42:15] continuously for 962 days at present
+[42:19] also the record of second longest
+[42:21] operation of nuclear power plant in the
+[42:24] world exists and it belongs to Tiger
+[42:26] site with this I summarize my
+[42:29] presentation nuclear safety is of
+[42:32] Paramount importance at all the stages
+[42:35] right from design Manufacturing
+[42:38] construction
+[42:39] commissioning and operation of nuclear
+[42:41] power plants defense in depth is the
+[42:44] guiding principle for design and
+[42:47] operation of nuclear power plants
+[42:48] quality at all the stages strengthens
+[42:52] the level 1 defense in depth while
+[42:55] formulating the requirements a graded
+[42:57] approach is used based on the safety
+[43:00] functions with high safety standards
+[43:03] very good and very good performance
+[43:05] nuclear power plants can play a major
+[43:08] role in present energy scenario to give
+[43:11] carbon neutral green power to the
+[43:14] country
+[43:15] so for the green future nuclear is the
+[43:18] large base load Clean Energy Solutions
+[43:21] for generations to come
+[43:24] with this thank you for your interest
+[43:27] and patience hearing of this
+[43:28] presentation
+[43:30] so I hope you all enjoyed this lecture
+[43:36] do not miss other lecture from Indian
+[43:41] nuclear Society if you have any
+[43:44] questions please write to us on this
+[43:49] email ID thank you

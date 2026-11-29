@@ -1,0 +1,631 @@
+YouTube transcript
+Video ID: GXhk3HIFYuc
+Language: en-GB
+Captions: authored or unspecified
+
+[0:00] Are we on the brink of a nuclear revival?
+[0:04] Lately, we've been hearing a lot about this concept
+[0:06] of small modular nuclear reactors.
+[0:09] SMRs are the future of nuclear power generation.
+[0:13] We need all the nuclear power we can
+[0:15] if the world has a hope of getting to net zero by 2050.
+[0:19] It won't be cheaper than the big ones,
+[0:21] and the big ones are already the most expensive electricity
+[0:23] we've ever known.
+[0:24] The demand for cloud storage and AI has gone up enormously.
+[0:29] And that's why these tech companies
+[0:30] are so interested in stable nuclear power.
+[0:33] Environmentalists should acknowledge
+[0:35] that nuclear power is not the devil that they
+[0:38] have held nuclear power to be.
+[0:40] It was going to generate cheap electricity.
+[0:42] That's ultimately the promise.
+[0:44] That has simply not happened.
+[0:46] I think nuclear industry has a bad name because it has wasted
+[0:50] so many taxpayer dollars over time,
+[0:52] and no one has ever apologised for it.
+[0:59] It's sometimes hard to grasp just how
+[1:02] much power is gobbled up constantly by computer servers
+[1:05] like these.
+[1:06] These devices, they look so small,
+[1:08] almost weightless, just a slab of glass.
+[1:10] But everything you do on them, every email you send,
+[1:13] every purchase you make, every movie you
+[1:15] download is handled by vast physical data centres
+[1:19] filled with servers like these.
+[1:21] And the demand for power that's required
+[1:24] could increase significantly as AI takes off.
+[1:28] But where that new electricity is going to come from
+[1:30] is still an open question.
+[1:35] The industry has been talking about a nuclear renaissance
+[1:38] for about 25 years.
+[1:41] Don't believe it.
+[1:42] Since 2000, some 120 reactors or so
+[1:47] have come online in the same period.
+[1:49] That same number of reactors have been shut down permanently.
+[1:54] If you look at the share of electricity
+[1:57] produced in the world, that was around 17
+[2:00] per cent in the mid-1990s.
+[2:03] Today, it's only 9 per cent.
+[2:06] This is not what a nuclear renaissance looks like.
+[2:10] World leaders are promising and making
+[2:12] pledges to triple nuclear capacity.
+[2:15] All this is great, but so far it's just words.
+[2:19] And for a nuclear revival, we will need more than words.
+[2:23] We need to build.
+[2:26] I think we are experiencing one more cycle of talk
+[2:31] about nuclear renaissance.
+[2:32] We've seen this kind of cycle happen before.
+[2:35] For example, in the beginning of the century,
+[2:37] under both Tony Blair government in the UK
+[2:40] and the George Bush administration in the United
+[2:42] States, there was a lot of talk about nuclear renaissance.
+[2:45] There were about 30 reactors ordered by utility companies
+[2:49] around the United States.
+[2:50] In fact, only four of them went into construction.
+[2:54] And of those four, two of them were abandoned after about $9bn
+[2:57] were spent.
+[2:59] The hype never seems to match with the reality.
+[3:03] We will not be able to solve global warming
+[3:05] if we don't increase our use of nuclear power spectacularly.
+[3:11] And this will be hard, given the dominance of fossil fuel
+[3:14] companies and given the popularity of wind and solar.
+[3:19] The average nuclear plant takes about 10 years between the time
+[3:23] you start pouring concrete in the ground
+[3:25] and it starts generating power and supplying it to the grid.
+[3:28] But usually there's another period
+[3:30] of five or 10 years that is required
+[3:32] to get the environmental clearances,
+[3:35] to get the safety permissions, to,
+[3:37] if you are going to a new site, finding a community that
+[3:40] is willing to live near this very risky site,
+[3:43] and last but not least, to raise the tens of billions of dollars
+[3:46] you need, whereas renewables can be built much more quickly.
+[3:49] So when you put money into nuclear power,
+[3:52] you're not only starving renewables.
+[3:54] You're also making it so much later for the emission
+[3:58] reductions to happen.
+[3:59] The nuclear industry has a problem.
+[4:01] Its power plants have a habit of running
+[4:03] over budget and over time.
+[4:06] But now it thinks it can fix this
+[4:08] with so-called small modular reactors.
+[4:11] So my name is Paul Stein, and I founded
+[4:14] a company called Floral Energy Limited,
+[4:17] and I'm the CEO of that business.
+[4:18] I was the chief technology officer of Rolls-Royce,
+[4:21] and I spun out the Rolls-Royce small modular reactor business
+[4:25] and became the chair of that business up
+[4:27] until the end of 2023.
+[4:28] So a small modular reactor is one
+[4:31] that is a shrunken version of a large reactor,
+[4:34] but with some important differences.
+[4:36] And the most important difference
+[4:38] is it's constructed in a modular fashion, which
+[4:41] reduces the capital cost.
+[4:43] So it means all the parts of the reactor
+[4:45] can be built in a factory environment,
+[4:48] can be brought to site, bolted together on site,
+[4:51] and that dramatically reduces the time to getting
+[4:54] power on grid and the capital cost of the equipment.
+[4:57] And roughly how much does a small modular reactor cost?
+[5:03] So roughly in the order for, say, 500 megawatts of energy,
+[5:08] it's around about 2 to 2 and a half billion pounds.
+[5:10] The 'small' in small modular reactors actually is now
+[5:13] misleading.
+[5:14] Originally, the plan was to make quite physically small reactors
+[5:19] that perhaps had less than 100 megawatts of energy.
+[5:22] But when the designs were taken to the next level
+[5:25] of sophistication, it was realised that actually much
+[5:28] larger power classes met the minimum price of electricity.
+[5:32] So most of the practical SMR designs that are available today
+[5:36] are in the 300 to 500 megawatt class.
+[5:39] That's not small.
+[5:40] I mean, that's powering a town the size of Leeds.
+[5:44] And how many of these SMRs are there actually operating
+[5:48] in the world today?
+[5:49] Right now, there are no SMRs operating in the world today.
+[5:53] They're all under development.
+[5:55] But there are still questions about the cost-effectiveness
+[5:58] of small modular reactors.
+[6:00] Nuclear power plants are very expensive machines to build.
+[6:04] The cost of the completed Vogtle Reactor is about $37bn.
+[6:10] Hinkley Point C is even more expensive and counting.
+[6:14] On an absolute scale, a small reactor
+[6:18] should become less expensive compared to this.
+[6:20] Though, because we don't have any real construction experience
+[6:24] in any of the countries where we know the data,
+[6:27] we don't really know how much it is going to cost.
+[6:29] Nevertheless, we have some ideas based on both engineering
+[6:35] knowledge and past experience, and both of them
+[6:38] suggest that, on a per unit of power capacity basis
+[6:43] or per unit of energy, a small reactor will typically be more
+[6:48] expensive than a large reactor.
+[6:51] This is because they lose out on what
+[6:52] are called economies of scale, and so the per-unit cost
+[6:56] actually becomes larger as you go to smaller units.
+[7:02] We really don't know how the economies of scale
+[7:04] will play out with SMRs.
+[7:06] Some companies are building even smaller small modular reactors.
+[7:10] We spoke to one man who's hoping to build a micro modular reactor
+[7:14] on the site of a former coal power station in Wales.
+[7:18] My name is Michael Crabb.
+[7:19] I'm the senior vice-president of the commercial team
+[7:21] here at Last Energy.
+[7:23] Last Energy is a micro nuclear technology developer.
+[7:26] So a micro modular nuclear power plant
+[7:29] is what we describe about our product.
+[7:32] And what Last Energy has done is designed
+[7:34] that power plant and that nuclear island,
+[7:37] which has the nuclear reactor, to be mass manufacturable.
+[7:41] So our product is ultimately a 20MW power plant, versus SMRs,
+[7:46] small modular reactors, tend to be 300MW or so.
+[7:50] And then the traditional nuclear plants are 1,000MW and much,
+[7:55] much larger, both in space and capability.
+[7:58] Each of our units is approximately $100mn.
+[8:01] I think it's about £80mn.
+[8:03] The key advantage, as I described, building smaller.
+[8:06] There are quite a few institutional investors that can
+[8:09] invest in something that's $100mn.
+[8:12] And so that's a key value proposition of our product.
+[8:15] The prototype that we have here in Washington DC
+[8:17] is not a working prototype.
+[8:19] It is a full-scale build-up of the nuclear island.
+[8:23] And so it has the pressure vessel.
+[8:25] It has some of the pipes.
+[8:26] There's no working pumps, but we have placeholders for those.
+[8:29] For us, it was more of making sure
+[8:31] that that execution around fabricating, assembling,
+[8:35] managing subcontractors could be accomplished.
+[8:37] The one I'll show you today is non-operating.
+[8:40] I wish all nuclear start-ups all the best,
+[8:44] but I think we should be realistic here.
+[8:46] We are talking about nuclear power that doesn't exist yet.
+[8:52] It exists in PowerPoint, and in any PowerPoint presentations
+[8:56] these nuclear reactors look wonderful.
+[9:00] They're clean, and they're efficient,
+[9:02] and they're cheap and easy to build.
+[9:04] We haven't seen these reactors in action.
+[9:07] We're being a little bit naive if we believe the industry hype.
+[9:12] If we had to choose, we should build these big, clunky,
+[9:16] old-fashioned nuclear reactors that can power a society,
+[9:19] rather than focus on building these small modular reactors
+[9:23] that could provide electricity for the households
+[9:26] in a small town or maybe one or two data centres.
+[9:29] That choice should be obvious.
+[9:33] But the choice isn't obvious because, historically,
+[9:36] so many nuclear power projects have gone well
+[9:38] over time and over budget.
+[9:41] I think nuclear industry has a bad name because it has wasted
+[9:45] so many taxpayer dollars over time,
+[9:48] and no one has ever apologised for it.
+[9:52] If you go $10bn over budget and 10 years over schedule,
+[9:56] and you do it on the ratepayer or the taxpayer's dime,
+[9:59] you can't turn around and celebrate that like a huge
+[10:01] success.
+[10:02] It's incredibly offensive to people who are working hard
+[10:05] to make ends meet.
+[10:06] So are you basically saying that EDF,
+[10:08] Westinghouse, these companies should actually have apologised?
+[10:14] I don't know if I can take that bait.
+[10:17] What I will say is, I think the nuclear industry needs
+[10:21] to deliver, and it is our responsibility.
+[10:24] We need to stop blaming other people and stop blaming history
+[10:28] and stop blaming all these other things
+[10:31] and really take accountability for delivering.
+[10:35] I think the reason that tech companies are looking
+[10:37] to nuclear power is because they have
+[10:39] very significant electricity needs,
+[10:42] and those needs are increasing as they try and serve
+[10:45] more customers and build these great, big data centres.
+[10:49] And nuclear power provides a stable source
+[10:52] of low-carbon power.
+[10:54] So Microsoft is trying to reopen Three Mile Island.
+[10:57] They've signed a deal with its owner to buy power
+[10:59] from the reactor that closed.
+[11:01] Amazon has agreed to pay about $650mn to put a data centre near
+[11:06] a nuclear site in Pennsylvania.
+[11:08] Google was among the first to step into this world
+[11:11] by making an order for power from small modular reactors
+[11:15] last year.
+[11:15] And Facebook has also made moves into this area,
+[11:18] but its plans came unstuck slightly due
+[11:20] to a host of environmental and regulatory issues,
+[11:22] including presence locally of beehives.
+[11:25] AI is a huge driver of all this.
+[11:27] One AI query consumes 10 times as much energy
+[11:31] as a standard Google search.
+[11:32] The hyperscale data centres can require as much electricity per
+[11:36] year as something like 400,000 electric cars.
+[11:39] But we have recently seen these results published
+[11:42] by DeepSeek, the Chinese company, which
+[11:45] suggests AI could end up being more efficient and less
+[11:48] energy-intensive than some people predict.
+[11:51] So there is a degree of uncertainty
+[11:53] hanging over all this.
+[11:54] There are many people that believe
+[11:55] that we can go right the way through the energy transition
+[11:58] with carbon capture and storage, with wind and solar,
+[12:02] with battery systems, and with other forms of renewable energy.
+[12:05] However, the economics do not dictate that
+[12:08] as a viable pathway or answer.
+[12:11] Energy storage costs are still sky-high at grid scale.
+[12:15] Economically, eventually, nuclear power
+[12:18] will have to be the pathway.
+[12:19] When we get to low-cost nuclear through SMRs and maybe
+[12:22] other technologies, there will be no other viable way
+[12:25] to run an economy.
+[12:26] However, we don't have SMRs today,
+[12:29] so investment in wind, in energy storage, in solar,
+[12:33] and in carbon capture are reasonable today, as long
+[12:36] as we have a transition plan.
+[12:39] But not everyone thinks that nuclear needs to be
+[12:42] part of a green energy future.
+[12:44] Dale Vince is the founder of Ecotricity, a UK power supplier
+[12:48] that generates green energy.
+[12:51] There are so many reasons not to like nuclear power.
+[12:54] In broad terms, it's too slow, and too expensive,
+[12:59] and too dangerous.
+[13:01] It can't help us with our carbon targets.
+[13:03] If you're talking about a big nuclear power station,
+[13:05] 10 years to plan, 10 years to build,
+[13:07] and then another 10 years of operation
+[13:09] to break even on a carbon basis.
+[13:11] It's the most expensive electricity known to mankind.
+[13:15] And the clean-up costs, we're only just guessing at.
+[13:19] It's not uncommon for people to say about me,
+[13:22] oh, but you are a businessman in wind and sun.
+[13:25] Therefore, you're going to be against fossil fuels
+[13:27] or against nuclear power or something like that.
+[13:30] But I am first and foremost an environmentalist,
+[13:32] and I care about what happens in our country.
+[13:35] I want us to be sustainable.
+[13:36] I want us to power ourselves from a power source
+[13:38] that will never run out and not cause pollution
+[13:41] and which we can control the price of so
+[13:43] that we can nail our energy bills to the floor.
+[13:45] I am not interested in business.
+[13:47] I am only in it to change the world.
+[13:50] Take a windmill, for example.
+[13:51] We could build it from scratch.
+[13:52] We could find a piece of land, say,
+[13:54] that's suitable for a windmill, and we could build it
+[13:56] within 12 months.
+[13:57] Six months later it's broke even on a carbon footprint basis.
+[14:00] All of the carbon used in its manufacture, transport,
+[14:03] and installation is wiped out.
+[14:05] That's 30 years with a nuclear power station.
+[14:07] 18 months or 30 years?
+[14:09] We've got an abundance of wind and sun that will never run out,
+[14:12] or there's uranium that we have to buy
+[14:14] from a constrained global market.
+[14:16] Whichever way you look at it, nuclear doesn't make sense.
+[14:19] Economically, environmentally, it just doesn't make sense.
+[14:30] Dunkelflaute.
+[14:31] Dunkelflaute.
+[14:32] Dunkelflaute.
+[14:33] My German is a bit rustier than it should be.
+[14:38] Dunkelflaute is a German word.
+[14:40] They like to chain words together.
+[14:42] And really, it's describing when it's dark,
+[14:45] and when there's low wind.
+[14:47] It's a perfectly bad combination for renewable energy,
+[14:50] for the wind and the sun, and we don't have what we need.
+[14:52] Now, it doesn't actually happen that often.
+[14:55] Solar is more active in the summer than the winter,
+[14:57] and wind is vice versa.
+[14:58] They're very complimentary technologies.
+[15:02] You have to have something available for when
+[15:04] the wind doesn't blow, and the sun doesn't shine.
+[15:07] And on the 22nd of January this year the wind didn't blow,
+[15:09] and the sun didn't shine, so we were dependent for a mixture
+[15:13] of gas at 70 per cent on the grid,
+[15:16] and nuclear is about 15 per cent on the grid,
+[15:18] a bit of biomass and some imports, mainly from France.
+[15:21] That tells you that you need to plan for there not to be
+[15:24] any wind and not to be any sun.
+[15:26] It's very rare for there to be no wind everywhere for very long
+[15:31] at all.
+[15:32] Remember that we're interconnected in Europe
+[15:35] with grid connections from one country to another,
+[15:37] and we regularly ship power to where it's needed from where
+[15:40] we have more than we need.
+[15:43] Wind moves in broad fronts across the continent.
+[15:46] We can see it coming, and it's very rare
+[15:48] for there to be more than a few hours or a day of low wind
+[15:51] somewhere.
+[15:52] But there will always be wind somewhere else.
+[15:54] We're at 50 per cent green on the grid in our country
+[15:57] right now.
+[15:58] There are six countries in the world that are almost at 100
+[16:00] per cent.
+[16:01] This stuff works.
+[16:03] And the smart grid actually is the answer
+[16:05] to the Dunkelflaute question.
+[16:08] There are people that believe you
+[16:09] can carry on building intermittent renewables,
+[16:12] particularly wind.
+[16:13] But we do have to think what happens
+[16:15] when the wind doesn't blow.
+[16:16] And we've had wind outages in the North
+[16:19] Sea of up to two weeks.
+[16:20] Admittedly, those are quite rare,
+[16:22] but wind outages of up to a day are pretty common.
+[16:25] So how do you store all the energy we need for the time
+[16:29] when the wind doesn't blow?
+[16:30] Right now, in the UK, we have just over 30GW hours of storage,
+[16:35] and that roughly means we can power the entire UK for about
+[16:38] one hour on stored energy.
+[16:40] Yes, that will increase over the coming while,
+[16:43] but it's not going to increase by a factor of 10.
+[16:46] The UK is by no means the only country
+[16:49] boosting energy storage as it races
+[16:51] to reshape a power grid built for fossil fuels
+[16:55] so it can use more renewable electricity.
+[16:58] Nuclear power plants have traditionally
+[17:00] been built to run more or less flat out,
+[17:03] rather than continuously ramping up and down to fill
+[17:06] in the gaps left when the wind doesn't blow,
+[17:08] or the sun doesn't shine.
+[17:09] That's why some critics think they won't quite
+[17:12] play the role that the nuclear industry imagines.
+[17:15] This is a challenge, but all electricity grids
+[17:19] have to deal with these kinds of challenges.
+[17:22] All plants are going to be shut down
+[17:24] during some period of the time.
+[17:26] Nothing is completely reliable.
+[17:27] And this is why grids involve diversity
+[17:31] of different kinds of sources.
+[17:32] A nuclear plant, a coal plant, all of them
+[17:34] have to be shut down either for refuelling,
+[17:37] or for maintenance, or because some part breaks down.
+[17:40] And the same thing can happen in the case of renewables, as well.
+[17:43] And so this is why we plan on it by having diversity.
+[17:47] Maybe the real issue here isn't just about cost and construction
+[17:51] time.
+[17:52] It's actually the political acceptability of nuclear power.
+[17:56] And in the minds of some voters, that often
+[17:59] comes down to one thing, perception of risk.
+[18:04] Introducing nuclear power to the world in an atomic bomb
+[18:08] was probably the worst PR stunt ever.
+[18:11] This idea that a nuclear reactor may explode like a bomb
+[18:15] is still around, even though the uranium inside a nuclear reactor
+[18:20] is not nearly as enriched as it is in a bomb.
+[18:24] A bomb is designed so all the energy will explode all at once,
+[18:28] whereas in a nuclear power plant,
+[18:31] the whole idea is that the energy inside the atoms
+[18:34] is released very, very slowly.
+[18:37] If you look at the atomic bomb as an outsized stick
+[18:41] of dynamite, a nuclear power plant
+[18:44] is just a mere stick of incense.
+[18:49] Imagine that you open up a newspaper,
+[18:52] and you read about a discovery, a new energy source,
+[18:57] using very little resources that's abundant and cheap.
+[19:01] If you read that that new energy source produces zero carbon
+[19:05] electricity without air pollution, of course,
+[19:08] everybody will think, wow, this is brilliant.
+[19:11] We need to get going with this energy source.
+[19:13] Well, we have that source.
+[19:15] It's called nuclear power.
+[19:17] When you want to deploy a nuclear reactor,
+[19:19] it doesn't matter whether it's a small one or a larger one.
+[19:22] It still has to go through an extensive licencing process.
+[19:25] And that includes a lot of validation and verification
+[19:28] of the technology to demonstrate that, when
+[19:30] it operates it will be safe.
+[19:32] Most of the waste from the UK's nuclear programme is stored
+[19:36] at Sellafield in Cumbria, some at Dounreay in Scotland,
+[19:41] and there are smaller amounts stored at the reactor sites.
+[19:44] But at the reactor sites, once the fuel is taken out,
+[19:48] and that goes to Sellafield, then the challenges
+[19:51] associated with decommissioning and waste deployment
+[19:55] are much less.
+[19:56] And for, say, 10 reactors to replace the existing fleet,
+[20:01] that would only add around about 10 per cent
+[20:04] to the volume of the waste that the UK
+[20:06] has to deal with from history anyway.
+[20:08] So the amount that you're adding is quite small in relation
+[20:11] to the overall amount.
+[20:13] And the overall amount isn't that big anyway.
+[20:15] But when you talk about high-level waste,
+[20:17] this is the incredibly long-lasting radioactive
+[20:21] material.
+[20:22] It's the spent fuel that comes out of the reactor
+[20:24] and is then subsequently processed
+[20:27] in order to extract the more radioactive elements, which
+[20:31] are then contained in glass inside steel containers.
+[20:35] Just in terms of the toxicity of the material,
+[20:37] is it right that if you just had a gramme
+[20:40] of the most toxic nuclear waste, that could kill you?
+[20:47] It wouldn't necessarily, no.
+[20:49] It would depend on whether you breathed it,
+[20:53] whether you ingested it, and whether you were unlucky
+[20:56] enough for a cancer to be caused as a result of having done that.
+[21:01] So not necessarily is the answer to that.
+[21:10] We cannot rule out the possibility of an accident.
+[21:13] One day there will be one, and we better be prepared.
+[21:17] I think it's instructive to look at what
+[21:20] happened in Fukushima in 2011.
+[21:22] There were three meltdowns.
+[21:24] And we know from two reports produced by the United Nations
+[21:27] Scientific Committee on the effects of atomic radiation
+[21:31] that there was no increase in cancer,
+[21:34] there was no increase in heart disease,
+[21:36] or there was no increase in birth defects,
+[21:39] nor do the experts expect such an increase.
+[21:43] A team of experts from several universities
+[21:46] concluded that this massive evacuation was a mistake.
+[21:50] And I hope when a next nuclear accident
+[21:53] occurs that the response of the government
+[21:55] will not be the same as the response
+[21:58] from the Japanese government.
+[22:00] Chernobyl was a very, very different accident
+[22:03] from a typical meltdown.
+[22:05] Chernobyl wasn't even a meltdown.
+[22:06] It was a blow up, if you will.
+[22:08] A reactor exploded.
+[22:10] People went to hospital with radiation burns.
+[22:13] This has not happened in Fukushima, for instance.
+[22:16] We know that in Chernobyl the current death toll
+[22:19] stands at a couple dozen people who were hospitalised soon
+[22:23] after the events and whose treatment for acute radiation
+[22:27] sickness failed.
+[22:28] Other people have died because of the explosion which happened
+[22:31] at the reactor in Chernobyl.
+[22:35] Authorities have concluded that around 30 people
+[22:38] died as a result of the explosion itself.
+[22:41] But the number affected by the fallout remains contested.
+[22:45] Three Mile Island cannot be called a nuclear disaster.
+[22:49] It was an accident.
+[22:50] There was a partial meltdown.
+[22:52] The radiation released at Three Mile Island
+[22:55] was equivalent to the radiation you
+[22:58] would be exposed to if you go to the dentist
+[23:01] and have a photo taken of your teeth.
+[23:03] It looks like we've made nuclear power such a spectre for so long
+[23:08] that we kind of assume that any accident happening
+[23:12] at a nuclear power plant must be of apocalyptic proportions.
+[23:16] So in the case of Chernobyl, yes, there
+[23:19] were only about 31 people who died immediately after.
+[23:22] But because the primary impact we
+[23:26] are concerned about is radioactive materials being
+[23:29] spread and then causing radiation doses to people, which
+[23:33] then takes many, many years before it manifests
+[23:37] in the form of, let's say, cancer, or cardiac diseases,
+[23:41] or other health impacts that have been widely studied
+[23:45] by epidemiologists.
+[23:46] And there are very clear correlations.
+[23:49] The impact of radiation is not deterministic,
+[23:53] but what we call stochastic.
+[23:54] In other words, if there are a hundred people who
+[23:56] are exposed to the same dose, it's
+[23:58] not like everybody is going to have the same impact.
+[24:01] Some people will develop cancers.
+[24:03] Others will not develop cancers.
+[24:05] And so it's very hard to prove something.
+[24:07] Things like cancer can develop due to other reasons.
+[24:10] And so it's not possible to unambiguously show
+[24:14] that a particular person's cancer is only
+[24:18] because of their exposure to radiation,
+[24:20] or it's not because they have smoked,
+[24:22] or they've eaten something else.
+[24:23] It's not just the number of deaths
+[24:25] that we should be worried about.
+[24:26] For those people who are living near Chernobyl, for example,
+[24:30] many of them live with the daily fear
+[24:33] that they are going to be diagnosed
+[24:35] with cancer at some point.
+[24:37] And there's a lot of stress.
+[24:39] There's a lot of uncertainty.
+[24:40] There's a lot of people who have survived
+[24:42] these cancers but at tremendous personal cost.
+[24:45] So, for example, many of the people
+[24:47] who have developed thyroid cancer
+[24:49] - and there were thousands of people
+[24:51] who developed those thyroid cancers
+[24:52] - they have to take drugs.
+[24:54] They have to remove their thyroid.
+[24:55] It's not a nice life.
+[24:57] So you cannot just measure based on numbers of deaths.
+[25:01] The number of accidents is small, in part
+[25:06] because the number of reactors are small.
+[25:08] If we had built 10 times as many reactors,
+[25:11] we probably would have had that many more accidents.
+[25:15] The UK and the US have got extremely
+[25:18] strict regulatory regimes.
+[25:20] We have independent regulators, and very strong controls
+[25:25] are put in place to keep those regulators
+[25:27] distant from the manufacturers and even parts of government
+[25:30] that might have a vested interest.
+[25:31] And for that reason, the western world
+[25:33] has kept nuclear power safe.
+[25:35] SMRs have to undergo the same safety
+[25:38] tests as the big reactors.
+[25:39] And nuclear is quite proud of its safety record in the west.
+[25:44] What is the promise of nuclear power?
+[25:48] Nuclear energy was one of the most precious sources of energy
+[25:53] ever gifted to humankind because it is very energy-dense.
+[25:58] It's low-carbon in a world where that is really important.
+[26:02] And it can be made cost-effective.
+[26:04] Do you think that promise is going to be achieved?
+[26:07] Yes, I do.
+[26:08] I think that promise will be achieved,
+[26:11] and it will certainly be achieved
+[26:12] in my lifetime and probably the viewer's lifetime.
+[26:16] Throughout human history, we have always
+[26:19] lived with energy scarcity.
+[26:22] We used to burn trees, and we used to dig for coal,
+[26:26] and then suddenly came along nuclear power.
+[26:29] This has huge potential.
+[26:31] It was the first time that a clean, abundant energy
+[26:35] source entered the field.
+[26:37] It looks like we haven't gotten used to the idea
+[26:40] that we finally found this abundant energy source.
+[26:45] Energy is the basis of a modern society,
+[26:50] and we will need lots, and lots, and lots more energy
+[26:53] to spread global prosperity around the world.
+[26:58] What is the promise of nuclear power?
+[27:04] I love that.
+[27:05] So the promise of nuclear power has always been, from day one,
+[27:09] power so cheap that we won't even metre it.
+[27:12] I would say all of the promises of nuclear power have
+[27:14] been broken, smashed to pieces.
+[27:16] They're lying on the floor.
+[27:17] I don't understand how it has any credibility at all,
+[27:20] the nuclear industry.
+[27:22] Yeah, it's interesting to notice the emotions
+[27:25] that nuclear power sparks.
+[27:28] And it's not just anxiety or anger, even,
+[27:31] when you raise the topic of nuclear power.
+[27:34] It's also the enthusiasm you get on the other side,
+[27:37] where people would cheer if you start
+[27:39] talking about nuclear power.
+[27:42] Nuclear power may be so divisive because it
+[27:46] has such a huge potential.
+[27:49] I sometimes even think that the people who oppose nuclear power
+[27:53] understand that potential better than the people who are
+[27:57] in favour of nuclear power.
+[27:59] Even a great advocate of nuclear won't say
+[28:01] it can power the world by 2030.
+[28:04] We've got a long journey to build up the supply chains.
+[28:07] This is a major reindustrialisation, not just of
+[28:10] the UK, but of the world, to get behind these still fairly
+[28:15] complex systems called SMRs and make them
+[28:18] in the quantity necessary to decarbonise.
+[28:20] But we've got to do it.
+[28:22] If my views on nuclear power have changed at all
+[28:25] in the last couple of decades, I would
+[28:26] say it's probably to become more pragmatic, and rather than want
+[28:30] us to close down what we have, it
+[28:32] would be to see them see out their lifespan.
+[28:35] Let them make a contribution, so by 2030, we still
+[28:39] have nuclear on the system.
+[28:40] It can play a role in the transition.
+[28:42] But I believe we should not be building new nuclear power
+[28:45] stations because they make no economic, or environmental,
+[28:47] or health and safety sense.
+[28:50] We have nuclear power.
+[28:51] It's playing an important role on the grid.
+[28:53] It can continue to do that as we drive
+[28:55] the grid to 100 per cent green.
+[28:56] And we can allow nuclear to drop off
+[28:58] the system over the next 10, 15 years.
+[29:03] I've been covering clean energy for well over a decade
+[29:07] at the Financial Times.
+[29:08] And in that time I can't remember another moment
+[29:12] when pressure to build more nuclear power
+[29:15] has been as high as it is now.
+[29:16] That's partly because we've failed
+[29:19] to contain carbon emissions and also because of an expectation
+[29:23] that tech companies, the rise of AI
+[29:25] means that there's going to be much greater demand
+[29:28] for electricity overall.
+[29:29] But nuclear remains an incredibly contentious source
+[29:33] of electricity.
+[29:34] Some countries, including my own, Australia,
+[29:36] currently make it illegal to build a nuclear power plant.
+[29:40] That may change.
+[29:42] It's unclear.
+[29:43] But one thing is for sure.
+[29:45] The pressure to build more nuclear power
+[29:48] is now higher than it's been for many, many years.

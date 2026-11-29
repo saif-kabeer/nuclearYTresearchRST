@@ -1,0 +1,7937 @@
+{
+  "video_id": "XsVgbIa3IYk",
+  "shortlist_no": "10",
+  "source_url": "https://www.youtube.com/watch?v=XsVgbIa3IYk",
+  "attempted_at": "2026-11-09T04:22:02.321384+00:00",
+  "language": "English (auto-generated)",
+  "language_code": "en",
+  "is_generated": true,
+  "segments": [
+    {
+      "text": "Professor Los, thank you very much. Just",
+      "start": 0.0,
+      "duration": 4.799
+    },
+    {
+      "text": "to set the record straight, I have not",
+      "start": 3.04,
+      "duration": 4.239
+    },
+    {
+      "text": "written 700.",
+      "start": 4.799,
+      "duration": 6.001
+    },
+    {
+      "text": "I found 700 on Google Scholar.",
+      "start": 7.279,
+      "duration": 6.721
+    },
+    {
+      "text": "That must have been chat GPT.",
+      "start": 10.8,
+      "duration": 4.719
+    },
+    {
+      "text": "Anyway, it's great to be here. I haven't",
+      "start": 14.0,
+      "duration": 4.88
+    },
+    {
+      "text": "been back to UDub in uh quite a long",
+      "start": 15.519,
+      "duration": 6.241
+    },
+    {
+      "text": "time. Professor Lo indicated that I've",
+      "start": 18.88,
+      "duration": 6.319
+    },
+    {
+      "text": "known her and Professor Burn in a long",
+      "start": 21.76,
+      "duration": 8.16
+    },
+    {
+      "text": "time. and uh that's the case 25 plus",
+      "start": 25.199,
+      "duration": 7.281
+    },
+    {
+      "text": "years in both cases. So I'm grateful for",
+      "start": 29.92,
+      "duration": 5.04
+    },
+    {
+      "text": "the invitation and look forward to",
+      "start": 32.48,
+      "duration": 6.079
+    },
+    {
+      "text": "talking with you today about uh an a",
+      "start": 34.96,
+      "duration": 7.119
+    },
+    {
+      "text": "rapidly emerging uh topic as we look to",
+      "start": 38.559,
+      "duration": 6.081
+    },
+    {
+      "text": "deploy advanced nuclear reactors in the",
+      "start": 42.079,
+      "duration": 3.841
+    },
+    {
+      "text": "United States and that's what we're",
+      "start": 44.64,
+      "duration": 4.079
+    },
+    {
+      "text": "calling riskinformed performance-based",
+      "start": 45.92,
+      "duration": 5.52
+    },
+    {
+      "text": "seismic design. No doubt you will have",
+      "start": 48.719,
+      "duration": 5.84
+    },
+    {
+      "text": "had aspects or seen aspects of",
+      "start": 51.44,
+      "duration": 5.68
+    },
+    {
+      "text": "performance-based design in the",
+      "start": 54.559,
+      "duration": 4.401
+    },
+    {
+      "text": "earthquake engineering class that I",
+      "start": 57.12,
+      "duration": 4.88
+    },
+    {
+      "text": "believe professor Burman teaches. Uh so",
+      "start": 58.96,
+      "duration": 6.559
+    },
+    {
+      "text": "we'll aim to build on that.",
+      "start": 62.0,
+      "duration": 5.68
+    },
+    {
+      "text": "So",
+      "start": 65.519,
+      "duration": 5.521
+    },
+    {
+      "text": "it permitting let me move on and talk a",
+      "start": 67.68,
+      "duration": 6.0
+    },
+    {
+      "text": "little about um what I'm going to talk",
+      "start": 71.04,
+      "duration": 5.759
+    },
+    {
+      "text": "about for the next hour. If uh if I'm",
+      "start": 73.68,
+      "duration": 4.64
+    },
+    {
+      "text": "allowed to talk for three hours, I'll",
+      "start": 76.799,
+      "duration": 4.64
+    },
+    {
+      "text": "get through the material uh in the",
+      "start": 78.32,
+      "duration": 6.56
+    },
+    {
+      "text": "outline from in in the dark color all",
+      "start": 81.439,
+      "duration": 6.081
+    },
+    {
+      "text": "the way through to the gray. But uh",
+      "start": 84.88,
+      "duration": 4.32
+    },
+    {
+      "text": "we'll talk about next generation nuclear",
+      "start": 87.52,
+      "duration": 3.919
+    },
+    {
+      "text": "energy because I think it will impact",
+      "start": 89.2,
+      "duration": 4.8
+    },
+    {
+      "text": "you and your professional practices.",
+      "start": 91.439,
+      "duration": 4.161
+    },
+    {
+      "text": "Talk a little about risk informed",
+      "start": 94.0,
+      "duration": 3.84
+    },
+    {
+      "text": "performance-based seismic design in",
+      "start": 95.6,
+      "duration": 5.44
+    },
+    {
+      "text": "non-uclear space and then pivot to",
+      "start": 97.84,
+      "duration": 4.88
+    },
+    {
+      "text": "nuclear space. And I'm going to focus",
+      "start": 101.04,
+      "duration": 5.68
+    },
+    {
+      "text": "today on applications to conventional or",
+      "start": 102.72,
+      "duration": 6.96
+    },
+    {
+      "text": "non- seismically isolated con uh",
+      "start": 106.72,
+      "duration": 5.679
+    },
+    {
+      "text": "construction. Time permitting uh I have",
+      "start": 109.68,
+      "duration": 4.799
+    },
+    {
+      "text": "some slides that talk a little to the",
+      "start": 112.399,
+      "duration": 4.881
+    },
+    {
+      "text": "breadth of the work of my PhD students",
+      "start": 114.479,
+      "duration": 6.64
+    },
+    {
+      "text": "and of them I am proud of the lot. They",
+      "start": 117.28,
+      "duration": 6.4
+    },
+    {
+      "text": "work in different topics or on different",
+      "start": 121.119,
+      "duration": 5.36
+    },
+    {
+      "text": "topics. A lot of it related to nuclear",
+      "start": 123.68,
+      "duration": 5.76
+    },
+    {
+      "text": "energy. a lot of it interdisciplinary",
+      "start": 126.479,
+      "duration": 6.001
+    },
+    {
+      "text": "engaging directly with nuclear engineers",
+      "start": 129.44,
+      "duration": 6.08
+    },
+    {
+      "text": "at MIT mechanical engineers and similar",
+      "start": 132.48,
+      "duration": 6.0
+    },
+    {
+      "text": "but uh we'll focus on the first four",
+      "start": 135.52,
+      "duration": 6.079
+    },
+    {
+      "text": "items here at least in the next 45",
+      "start": 138.48,
+      "duration": 7.36
+    },
+    {
+      "text": "minutes so as we talk about what is next",
+      "start": 141.599,
+      "duration": 6.881
+    },
+    {
+      "text": "for nuclear energy in the United States",
+      "start": 145.84,
+      "duration": 5.6
+    },
+    {
+      "text": "perhaps I'll pause here and ask the",
+      "start": 148.48,
+      "duration": 4.88
+    },
+    {
+      "text": "students in the audience are there any",
+      "start": 151.44,
+      "duration": 3.6
+    },
+    {
+      "text": "nuclear facilities in the state of",
+      "start": 153.36,
+      "duration": 3.519
+    },
+    {
+      "text": "Washington",
+      "start": 155.04,
+      "duration": 3.68
+    },
+    {
+      "text": "Whereabouts?",
+      "start": 156.879,
+      "duration": 4.481
+    },
+    {
+      "text": "Pardon? Hanford. Yeah, the Hanford site",
+      "start": 158.72,
+      "duration": 4.48
+    },
+    {
+      "text": "or just on the other side of the river,",
+      "start": 161.36,
+      "duration": 4.879
+    },
+    {
+      "text": "the Columbia River generating station.",
+      "start": 163.2,
+      "duration": 5.44
+    },
+    {
+      "text": "That actually is the planned location",
+      "start": 166.239,
+      "duration": 5.921
+    },
+    {
+      "text": "for a large build of uh high temperature",
+      "start": 168.64,
+      "duration": 7.44
+    },
+    {
+      "text": "gas reactors produced by X Energy for",
+      "start": 172.16,
+      "duration": 7.76
+    },
+    {
+      "text": "AWS and Energy Northwest. So nuclear",
+      "start": 176.08,
+      "duration": 6.239
+    },
+    {
+      "text": "energy is returning to the state of",
+      "start": 179.92,
+      "duration": 5.28
+    },
+    {
+      "text": "Washington uh in the form of high",
+      "start": 182.319,
+      "duration": 5.441
+    },
+    {
+      "text": "temperature gas reactors probably",
+      "start": 185.2,
+      "duration": 6.64
+    },
+    {
+      "text": "beginning in the late 2020s into the uh",
+      "start": 187.76,
+      "duration": 6.64
+    },
+    {
+      "text": "2030s. But I think the point to this",
+      "start": 191.84,
+      "duration": 5.2
+    },
+    {
+      "text": "slide is that traditionally we thought",
+      "start": 194.4,
+      "duration": 5.36
+    },
+    {
+      "text": "about nuclear reactors in the form of",
+      "start": 197.04,
+      "duration": 5.919
+    },
+    {
+      "text": "large lightwater reactors. So the image",
+      "start": 199.76,
+      "duration": 6.64
+    },
+    {
+      "text": "uh top right uh from Georgia Power is of",
+      "start": 202.959,
+      "duration": 5.441
+    },
+    {
+      "text": "two AP1000",
+      "start": 206.4,
+      "duration": 5.44
+    },
+    {
+      "text": "or two gawatt scale pressurized water",
+      "start": 208.4,
+      "duration": 6.88
+    },
+    {
+      "text": "reactors. And most uh in the public",
+      "start": 211.84,
+      "duration": 4.88
+    },
+    {
+      "text": "would look at this image and say well",
+      "start": 215.28,
+      "duration": 4.56
+    },
+    {
+      "text": "gee whiz those two very large structures",
+      "start": 216.72,
+      "duration": 5.76
+    },
+    {
+      "text": "are the nuclear reactors and that's",
+      "start": 219.84,
+      "duration": 4.88
+    },
+    {
+      "text": "radioactive material coming out of the",
+      "start": 222.48,
+      "duration": 4.16
+    },
+    {
+      "text": "top of the reactor. Well, that's your",
+      "start": 224.72,
+      "duration": 5.28
+    },
+    {
+      "text": "cooling tower or the cooling towers. And",
+      "start": 226.64,
+      "duration": 4.959
+    },
+    {
+      "text": "uh what's coming out of the top of the",
+      "start": 230.0,
+      "duration": 4.0
+    },
+    {
+      "text": "cooling towers is mist, water vapor,",
+      "start": 231.599,
+      "duration": 5.121
+    },
+    {
+      "text": "nothing more. And the reactors are the",
+      "start": 234.0,
+      "duration": 4.72
+    },
+    {
+      "text": "two white structures, cylindrical",
+      "start": 236.72,
+      "duration": 4.48
+    },
+    {
+      "text": "structures uh in about the middle of the",
+      "start": 238.72,
+      "duration": 4.56
+    },
+    {
+      "text": "slide. So they're relatively small. They",
+      "start": 241.2,
+      "duration": 5.28
+    },
+    {
+      "text": "are compact uh civil engineering",
+      "start": 243.28,
+      "duration": 5.039
+    },
+    {
+      "text": "structures. Relatively small civil",
+      "start": 246.48,
+      "duration": 4.399
+    },
+    {
+      "text": "engineering structures. As we move from",
+      "start": 248.319,
+      "duration": 5.84
+    },
+    {
+      "text": "top right to top left, we have the uh",
+      "start": 250.879,
+      "duration": 6.161
+    },
+    {
+      "text": "the Natrium build. This is a Bill Gates",
+      "start": 254.159,
+      "duration": 6.161
+    },
+    {
+      "text": "funded startup. Uh he is looking to uh",
+      "start": 257.04,
+      "duration": 6.159
+    },
+    {
+      "text": "or the company he founded Terrap Power",
+      "start": 260.32,
+      "duration": 5.599
+    },
+    {
+      "text": "is is looking to build reactors in",
+      "start": 263.199,
+      "duration": 5.761
+    },
+    {
+      "text": "Wyoming and with other potential builds",
+      "start": 265.919,
+      "duration": 6.081
+    },
+    {
+      "text": "here in the state of Washington. Uh the",
+      "start": 268.96,
+      "duration": 5.679
+    },
+    {
+      "text": "power output of the Natrium reactor is",
+      "start": 272.0,
+      "duration": 5.68
+    },
+    {
+      "text": "about onethird that of one of the uh",
+      "start": 274.639,
+      "duration": 5.761
+    },
+    {
+      "text": "gigawatt scale reactors namely 300",
+      "start": 277.68,
+      "duration": 6.16
+    },
+    {
+      "text": "megaww electric. as we think about",
+      "start": 280.4,
+      "duration": 5.92
+    },
+    {
+      "text": "nuclear energy and I move to the image",
+      "start": 283.84,
+      "duration": 6.32
+    },
+    {
+      "text": "bottom left. Uh this is marine nuclear.",
+      "start": 286.32,
+      "duration": 7.84
+    },
+    {
+      "text": "So the application of nuclear energy to",
+      "start": 290.16,
+      "duration": 7.039
+    },
+    {
+      "text": "power vessels not a first uh in the",
+      "start": 294.16,
+      "duration": 5.2
+    },
+    {
+      "text": "United States we have nuclearpowered",
+      "start": 297.199,
+      "duration": 4.321
+    },
+    {
+      "text": "aircraft carriers at this point in time",
+      "start": 299.36,
+      "duration": 5.68
+    },
+    {
+      "text": "but parking these vessels offshore and",
+      "start": 301.52,
+      "duration": 6.88
+    },
+    {
+      "text": "using the energy generated by the",
+      "start": 305.04,
+      "duration": 7.12
+    },
+    {
+      "text": "reactor to prepare uh synthetic fuels.",
+      "start": 308.4,
+      "duration": 6.16
+    },
+    {
+      "text": "So looking to produce hydrogen and",
+      "start": 312.16,
+      "duration": 6.8
+    },
+    {
+      "text": "ammonia at scale but doing it offshore.",
+      "start": 314.56,
+      "duration": 7.84
+    },
+    {
+      "text": "The image in the middle at the bottom is",
+      "start": 318.96,
+      "duration": 5.44
+    },
+    {
+      "text": "a micro reactor. So this fits on the",
+      "start": 322.4,
+      "duration": 4.4
+    },
+    {
+      "text": "back of a truck. It generates somewhere",
+      "start": 324.4,
+      "duration": 5.76
+    },
+    {
+      "text": "between 1 and 10 10 megawatt electric",
+      "start": 326.8,
+      "duration": 5.92
+    },
+    {
+      "text": "power designed for remote applications,",
+      "start": 330.16,
+      "duration": 5.52
+    },
+    {
+      "text": "mining sites and similar. So this is a",
+      "start": 332.72,
+      "duration": 5.199
+    },
+    {
+      "text": "fundamentally different scale from what",
+      "start": 335.68,
+      "duration": 4.4
+    },
+    {
+      "text": "we have been used to in the United",
+      "start": 337.919,
+      "duration": 4.641
+    },
+    {
+      "text": "States over the last 50 years. And the",
+      "start": 340.08,
+      "duration": 4.88
+    },
+    {
+      "text": "image bottom right is of what we're",
+      "start": 342.56,
+      "duration": 5.199
+    },
+    {
+      "text": "calling a hydrogen gigafactory. So there",
+      "start": 344.96,
+      "duration": 6.64
+    },
+    {
+      "text": "is a farm of nuclear reactors uh shown",
+      "start": 347.759,
+      "duration": 7.361
+    },
+    {
+      "text": "uh in blue uh accompanied by heat",
+      "start": 351.6,
+      "duration": 6.08
+    },
+    {
+      "text": "exchanges shown in green and this is a",
+      "start": 355.12,
+      "duration": 5.6
+    },
+    {
+      "text": "highly scalable enterprise uh",
+      "start": 357.68,
+      "duration": 5.68
+    },
+    {
+      "text": "established here to produce synthetic",
+      "start": 360.72,
+      "duration": 5.36
+    },
+    {
+      "text": "fuels again such as hydrogen. So next",
+      "start": 363.36,
+      "duration": 4.88
+    },
+    {
+      "text": "generation nuclear looks very very",
+      "start": 366.08,
+      "duration": 4.88
+    },
+    {
+      "text": "different from uh my father's nuclear",
+      "start": 368.24,
+      "duration": 5.04
+    },
+    {
+      "text": "reactors.",
+      "start": 370.96,
+      "duration": 4.16
+    },
+    {
+      "text": "So moving on to riskinformed",
+      "start": 373.28,
+      "duration": 3.68
+    },
+    {
+      "text": "performance-based seismic design",
+      "start": 375.12,
+      "duration": 3.84
+    },
+    {
+      "text": "non-nuclear. Again you may have seen",
+      "start": 376.96,
+      "duration": 4.32
+    },
+    {
+      "text": "some of this material in professor",
+      "start": 378.96,
+      "duration": 4.72
+    },
+    {
+      "text": "Burman's class on earthquake",
+      "start": 381.28,
+      "duration": 5.28
+    },
+    {
+      "text": "engineering. Before I jump into some uh",
+      "start": 383.68,
+      "duration": 5.76
+    },
+    {
+      "text": "details on performance-based earthquake",
+      "start": 386.56,
+      "duration": 4.8
+    },
+    {
+      "text": "engineering, there are some necessary",
+      "start": 389.44,
+      "duration": 4.08
+    },
+    {
+      "text": "ingredients that you should have an",
+      "start": 391.36,
+      "duration": 4.72
+    },
+    {
+      "text": "appreciation for as we talk about risk",
+      "start": 393.52,
+      "duration": 4.799
+    },
+    {
+      "text": "informed performance-based seismic",
+      "start": 396.08,
+      "duration": 4.8
+    },
+    {
+      "text": "design. So by show of hands, how many in",
+      "start": 398.319,
+      "duration": 4.481
+    },
+    {
+      "text": "the audience are familiar with seismic",
+      "start": 400.88,
+      "duration": 4.159
+    },
+    {
+      "text": "hazard curves?",
+      "start": 402.8,
+      "duration": 5.2
+    },
+    {
+      "text": "All right, cool. Excellent. So you will",
+      "start": 405.039,
+      "duration": 5.041
+    },
+    {
+      "text": "know clearly they've been paying",
+      "start": 408.0,
+      "duration": 5.6
+    },
+    {
+      "text": "attention in class, Professor Burman.",
+      "start": 410.08,
+      "duration": 7.04
+    },
+    {
+      "text": "But the construction of a uniform hazard",
+      "start": 413.6,
+      "duration": 5.84
+    },
+    {
+      "text": "response spectrum is a relatively",
+      "start": 417.12,
+      "duration": 4.16
+    },
+    {
+      "text": "straightforward exercise once you have",
+      "start": 419.44,
+      "duration": 4.72
+    },
+    {
+      "text": "established seismic hazard curves which",
+      "start": 421.28,
+      "duration": 6.8
+    },
+    {
+      "text": "are specific to a site and specified",
+      "start": 424.16,
+      "duration": 6.72
+    },
+    {
+      "text": "soil conditions. So in the image top",
+      "start": 428.08,
+      "duration": 5.119
+    },
+    {
+      "text": "left we have a family of seismic hazard",
+      "start": 430.88,
+      "duration": 5.12
+    },
+    {
+      "text": "curves ranging of for periods ranging",
+      "start": 433.199,
+      "duration": 5.761
+    },
+    {
+      "text": "from 0 seconds all the way through to 3",
+      "start": 436.0,
+      "duration": 7.28
+    },
+    {
+      "text": "seconds. And as I cut across the uh the",
+      "start": 438.96,
+      "duration": 7.359
+    },
+    {
+      "text": "u the figure top left with horizontal",
+      "start": 443.28,
+      "duration": 5.759
+    },
+    {
+      "text": "lines, I have cut at annual frequencies",
+      "start": 446.319,
+      "duration": 7.121
+    },
+    {
+      "text": "of exceedence of 10,000 years, 25,000",
+      "start": 449.039,
+      "duration": 7.44
+    },
+    {
+      "text": "years or 100,000 years or perhaps more",
+      "start": 453.44,
+      "duration": 8.479
+    },
+    {
+      "text": "correctly 1 eus 4, 4 e -5 and 1 eus 5.",
+      "start": 456.479,
+      "duration": 7.041
+    },
+    {
+      "text": "So when we talk about design of",
+      "start": 461.919,
+      "duration": 3.361
+    },
+    {
+      "text": "buildings in the United States, we focus",
+      "start": 463.52,
+      "duration": 4.079
+    },
+    {
+      "text": "on ground mulion that has a return",
+      "start": 465.28,
+      "duration": 7.44
+    },
+    {
+      "text": "period of about 2,500 years. Uh when we",
+      "start": 467.599,
+      "duration": 6.561
+    },
+    {
+      "text": "pivot in the nuclear space, we're",
+      "start": 472.72,
+      "duration": 3.44
+    },
+    {
+      "text": "looking at ground mulion with return",
+      "start": 474.16,
+      "duration": 5.599
+    },
+    {
+      "text": "periods of 10,000 years, 25,000 years,",
+      "start": 476.16,
+      "duration": 7.28
+    },
+    {
+      "text": "and out to 100,000 years. So earthquake",
+      "start": 479.759,
+      "duration": 6.401
+    },
+    {
+      "text": "shaking is characterized the same way.",
+      "start": 483.44,
+      "duration": 4.64
+    },
+    {
+      "text": "We just use quite different return",
+      "start": 486.16,
+      "duration": 4.719
+    },
+    {
+      "text": "periods. But once we've established a",
+      "start": 488.08,
+      "duration": 4.959
+    },
+    {
+      "text": "family of seismic hazard curves, we can",
+      "start": 490.879,
+      "duration": 4.481
+    },
+    {
+      "text": "generate the corresponding uniform",
+      "start": 493.039,
+      "duration": 4.801
+    },
+    {
+      "text": "hazard response spectra known by the",
+      "start": 495.36,
+      "duration": 6.64
+    },
+    {
+      "text": "acronym UHRS for the return period of",
+      "start": 497.84,
+      "duration": 6.96
+    },
+    {
+      "text": "the user's choice. So that's ingredient",
+      "start": 502.0,
+      "duration": 6.08
+    },
+    {
+      "text": "number one. Ingredient number two uh are",
+      "start": 504.8,
+      "duration": 5.839
+    },
+    {
+      "text": "system level fragility functions and",
+      "start": 508.08,
+      "duration": 4.879
+    },
+    {
+      "text": "fragility functions plot uh on the",
+      "start": 510.639,
+      "duration": 5.84
+    },
+    {
+      "text": "vertical axis the probability of damage",
+      "start": 512.959,
+      "duration": 5.44
+    },
+    {
+      "text": "less than or equal to a certain damage",
+      "start": 516.479,
+      "duration": 4.0
+    },
+    {
+      "text": "state as a function of an engineering",
+      "start": 518.399,
+      "duration": 4.08
+    },
+    {
+      "text": "demand parameter and that engineering",
+      "start": 520.479,
+      "duration": 4.881
+    },
+    {
+      "text": "demand parameter could be story drift it",
+      "start": 522.479,
+      "duration": 4.721
+    },
+    {
+      "text": "could be roof drift could be spectral",
+      "start": 525.36,
+      "duration": 5.039
+    },
+    {
+      "text": "acceleration it is a user specified",
+      "start": 527.2,
+      "duration": 6.639
+    },
+    {
+      "text": "quantity and when we calculate risk we",
+      "start": 530.399,
+      "duration": 5.761
+    },
+    {
+      "text": "by and large integrate a fragility",
+      "start": 533.839,
+      "duration": 5.841
+    },
+    {
+      "text": "function over a seismic hazard curve and",
+      "start": 536.16,
+      "duration": 6.0
+    },
+    {
+      "text": "that's the traditional risk integral but",
+      "start": 539.68,
+      "duration": 4.96
+    },
+    {
+      "text": "the two key inputs are seismic hazard",
+      "start": 542.16,
+      "duration": 5.92
+    },
+    {
+      "text": "curves and fragility functions and when",
+      "start": 544.64,
+      "duration": 5.52
+    },
+    {
+      "text": "we look at the fragility functions top",
+      "start": 548.08,
+      "duration": 5.6
+    },
+    {
+      "text": "right shown here for three damage states",
+      "start": 550.16,
+      "duration": 6.96
+    },
+    {
+      "text": "these are user selected and I'll talk a",
+      "start": 553.68,
+      "duration": 6.24
+    },
+    {
+      "text": "little more about um fragility functions",
+      "start": 557.12,
+      "duration": 5.839
+    },
+    {
+      "text": "in the next few slides but a fragility",
+      "start": 559.92,
+      "duration": 6.16
+    },
+    {
+      "text": "function is typically defined by a",
+      "start": 562.959,
+      "duration": 7.041
+    },
+    {
+      "text": "median capacity, a C50 and a logarithmic",
+      "start": 566.08,
+      "duration": 6.24
+    },
+    {
+      "text": "standard deviation if we're looking at",
+      "start": 570.0,
+      "duration": 4.08
+    },
+    {
+      "text": "fragility functions for building",
+      "start": 572.32,
+      "duration": 5.199
+    },
+    {
+      "text": "components. So there's a C50 and the log",
+      "start": 574.08,
+      "duration": 6.4
+    },
+    {
+      "text": "standard deviation is typically denoted",
+      "start": 577.519,
+      "duration": 6.32
+    },
+    {
+      "text": "beta and the effect of the log standard",
+      "start": 580.48,
+      "duration": 6.24
+    },
+    {
+      "text": "deviation or dispersion can be seen in",
+      "start": 583.839,
+      "duration": 5.841
+    },
+    {
+      "text": "the the figures bottom right where we",
+      "start": 586.72,
+      "duration": 6.48
+    },
+    {
+      "text": "plot for say uh LS-B that's limit state",
+      "start": 589.68,
+      "duration": 6.64
+    },
+    {
+      "text": "B uh fragility functions for beta",
+      "start": 593.2,
+      "duration": 8.0
+    },
+    {
+      "text": "ranging from 3 shown in blue through 6",
+      "start": 596.32,
+      "duration": 8.0
+    },
+    {
+      "text": "shown in purple. So these are the two",
+      "start": 601.2,
+      "duration": 7.84
+    },
+    {
+      "text": "ingredients for calculating risk.",
+      "start": 604.32,
+      "duration": 6.72
+    },
+    {
+      "text": "So risk informed performance-based",
+      "start": 609.04,
+      "duration": 4.88
+    },
+    {
+      "text": "seismic design predates everyone in this",
+      "start": 611.04,
+      "duration": 6.96
+    },
+    {
+      "text": "room I think except me and we began work",
+      "start": 613.92,
+      "duration": 6.8
+    },
+    {
+      "text": "on performance-based seismic design in",
+      "start": 618.0,
+      "duration": 5.68
+    },
+    {
+      "text": "the aftermath of the 1989 LMA Prieta",
+      "start": 620.72,
+      "duration": 6.0
+    },
+    {
+      "text": "earthquake in Northern California. The",
+      "start": 623.68,
+      "duration": 6.8
+    },
+    {
+      "text": "government was looking at having to",
+      "start": 626.72,
+      "duration": 6.08
+    },
+    {
+      "text": "rehabilitate",
+      "start": 630.48,
+      "duration": 4.16
+    },
+    {
+      "text": "thousands of buildings in the San",
+      "start": 632.8,
+      "duration": 4.24
+    },
+    {
+      "text": "Francisco Bay area and there was no",
+      "start": 634.64,
+      "duration": 6.4
+    },
+    {
+      "text": "simple mechanism for them to do that. So",
+      "start": 637.04,
+      "duration": 6.16
+    },
+    {
+      "text": "buildings were required to either",
+      "start": 641.04,
+      "duration": 5.52
+    },
+    {
+      "text": "conform with a code of practice or they",
+      "start": 643.2,
+      "duration": 5.6
+    },
+    {
+      "text": "didn't conform with the code of practice",
+      "start": 646.56,
+      "duration": 4.88
+    },
+    {
+      "text": "but modern standards could not be",
+      "start": 648.8,
+      "duration": 5.2
+    },
+    {
+      "text": "applied to archaic buildings.",
+      "start": 651.44,
+      "duration": 4.56
+    },
+    {
+      "text": "Importantly, there were no tools in",
+      "start": 654.0,
+      "duration": 5.2
+    },
+    {
+      "text": "place to enable an engineer to make",
+      "start": 656.0,
+      "duration": 6.16
+    },
+    {
+      "text": "decisions about the the integrity or",
+      "start": 659.2,
+      "duration": 5.92
+    },
+    {
+      "text": "fitness for purpose of a building. So",
+      "start": 662.16,
+      "duration": 4.64
+    },
+    {
+      "text": "that led to the Federal Emergency",
+      "start": 665.12,
+      "duration": 4.399
+    },
+    {
+      "text": "Management Agency funding a project that",
+      "start": 666.8,
+      "duration": 4.88
+    },
+    {
+      "text": "became known as ATC33",
+      "start": 669.519,
+      "duration": 4.801
+    },
+    {
+      "text": "in 1992.",
+      "start": 671.68,
+      "duration": 4.399
+    },
+    {
+      "text": "And over the course of the next five",
+      "start": 674.32,
+      "duration": 4.56
+    },
+    {
+      "text": "years, we developed first generation",
+      "start": 676.079,
+      "duration": 5.44
+    },
+    {
+      "text": "tools for performance-based earthquake",
+      "start": 678.88,
+      "duration": 4.32
+    },
+    {
+      "text": "engineering.",
+      "start": 681.519,
+      "duration": 4.481
+    },
+    {
+      "text": "And that resulted in two documents, FEMA",
+      "start": 683.2,
+      "duration": 7.52
+    },
+    {
+      "text": "273 and FEMA 274 that you can download",
+      "start": 686.0,
+      "duration": 6.959
+    },
+    {
+      "text": "from the FEMA website if that's still",
+      "start": 690.72,
+      "duration": 4.16
+    },
+    {
+      "text": "active.",
+      "start": 692.959,
+      "duration": 5.041
+    },
+    {
+      "text": "Those two documents",
+      "start": 694.88,
+      "duration": 6.32
+    },
+    {
+      "text": "3 years later were merged into what",
+      "start": 698.0,
+      "duration": 5.92
+    },
+    {
+      "text": "became known as FEMA 356. This was a",
+      "start": 701.2,
+      "duration": 5.84
+    },
+    {
+      "text": "pre-standard for the seismic",
+      "start": 703.92,
+      "duration": 5.68
+    },
+    {
+      "text": "rehabilitation of buildings. Now, it's",
+      "start": 707.04,
+      "duration": 4.0
+    },
+    {
+      "text": "important to note here that when we",
+      "start": 709.6,
+      "duration": 4.0
+    },
+    {
+      "text": "wrote these first generation tools, we",
+      "start": 711.04,
+      "duration": 4.799
+    },
+    {
+      "text": "look backwards 50 years. We said if",
+      "start": 713.6,
+      "duration": 5.359
+    },
+    {
+      "text": "we're obliged to assess a building that",
+      "start": 715.839,
+      "duration": 5.041
+    },
+    {
+      "text": "say built in the 1920s with",
+      "start": 718.959,
+      "duration": 4.721
+    },
+    {
+      "text": "non-conforming seismic details, be they",
+      "start": 720.88,
+      "duration": 6.48
+    },
+    {
+      "text": "steel or uh reinforced concrete. We",
+      "start": 723.68,
+      "duration": 5.92
+    },
+    {
+      "text": "needed to be able to assess the",
+      "start": 727.36,
+      "duration": 4.96
+    },
+    {
+      "text": "performance of such a building to a",
+      "start": 729.6,
+      "duration": 4.72
+    },
+    {
+      "text": "certain level of earthquake shaking user",
+      "start": 732.32,
+      "duration": 5.12
+    },
+    {
+      "text": "specified. We also needed to be able to",
+      "start": 734.32,
+      "duration": 5.519
+    },
+    {
+      "text": "assess the seismic performance of a",
+      "start": 737.44,
+      "duration": 4.16
+    },
+    {
+      "text": "building design in accordance with a",
+      "start": 739.839,
+      "duration": 4.641
+    },
+    {
+      "text": "modern or current standard. So we talk",
+      "start": 741.6,
+      "duration": 4.88
+    },
+    {
+      "text": "here about the seismic rehabilitation of",
+      "start": 744.48,
+      "duration": 4.0
+    },
+    {
+      "text": "buildings. We're looking at buildings",
+      "start": 746.48,
+      "duration": 5.52
+    },
+    {
+      "text": "spanning back to the early 1900s all the",
+      "start": 748.48,
+      "duration": 6.96
+    },
+    {
+      "text": "way through to the modern era. So the",
+      "start": 752.0,
+      "duration": 5.519
+    },
+    {
+      "text": "title was a little bit misleading but",
+      "start": 755.44,
+      "duration": 4.8
+    },
+    {
+      "text": "given that the money had been uh",
+      "start": 757.519,
+      "duration": 4.721
+    },
+    {
+      "text": "appropriated on the basis of",
+      "start": 760.24,
+      "duration": 3.52
+    },
+    {
+      "text": "rehabilitating",
+      "start": 762.24,
+      "duration": 4.64
+    },
+    {
+      "text": "uh existing uh construction we use the",
+      "start": 763.76,
+      "duration": 6.48
+    },
+    {
+      "text": "words seismic rehabilitation.",
+      "start": 766.88,
+      "duration": 7.84
+    },
+    {
+      "text": "Anyway, the FEMA 356 pre-standard became",
+      "start": 770.24,
+      "duration": 6.399
+    },
+    {
+      "text": "uh ASC41",
+      "start": 774.72,
+      "duration": 6.0
+    },
+    {
+      "text": "in 2006 and it's been reissued on a",
+      "start": 776.639,
+      "duration": 6.401
+    },
+    {
+      "text": "number of occasions since the most",
+      "start": 780.72,
+      "duration": 6.16
+    },
+    {
+      "text": "recent version being published in 2023.",
+      "start": 783.04,
+      "duration": 5.44
+    },
+    {
+      "text": "So, there's a rich history for",
+      "start": 786.88,
+      "duration": 4.56
+    },
+    {
+      "text": "performance-based seismic design in the",
+      "start": 788.48,
+      "duration": 4.96
+    },
+    {
+      "text": "United States for non-nuclear",
+      "start": 791.44,
+      "duration": 3.44
+    },
+    {
+      "text": "structures.",
+      "start": 793.44,
+      "duration": 4.72
+    },
+    {
+      "text": "The figure bottom left, if you can see",
+      "start": 794.88,
+      "duration": 6.32
+    },
+    {
+      "text": "it, uh it's Joe's Bar and Grill. This is",
+      "start": 798.16,
+      "duration": 5.919
+    },
+    {
+      "text": "a famous establishment uh in the San",
+      "start": 801.2,
+      "duration": 6.639
+    },
+    {
+      "text": "Francisco Bay area. And we used this",
+      "start": 804.079,
+      "duration": 6.801
+    },
+    {
+      "text": "image to cartoon",
+      "start": 807.839,
+      "duration": 7.041
+    },
+    {
+      "text": "uh different performance levels in codes",
+      "start": 810.88,
+      "duration": 7.68
+    },
+    {
+      "text": "and standards prior to the early 1990s.",
+      "start": 814.88,
+      "duration": 6.72
+    },
+    {
+      "text": "We talked as code writers about",
+      "start": 818.56,
+      "duration": 5.6
+    },
+    {
+      "text": "something called life safety.",
+      "start": 821.6,
+      "duration": 4.0
+    },
+    {
+      "text": "and it meant different things to the",
+      "start": 824.16,
+      "duration": 4.64
+    },
+    {
+      "text": "computer. So in terms of engineering",
+      "start": 825.6,
+      "duration": 5.2
+    },
+    {
+      "text": "assessment, life safety is great, but it",
+      "start": 828.8,
+      "duration": 3.599
+    },
+    {
+      "text": "didn't mean that. I think people",
+      "start": 830.8,
+      "duration": 4.479
+    },
+    {
+      "text": "understood what collapse was collapses",
+      "start": 832.399,
+      "duration": 6.24
+    },
+    {
+      "text": "collapse life safety. It depends on the",
+      "start": 835.279,
+      "duration": 4.881
+    },
+    {
+      "text": "occupancy.",
+      "start": 838.639,
+      "duration": 3.681
+    },
+    {
+      "text": "If you're in a building of 5,000 people",
+      "start": 840.16,
+      "duration": 4.799
+    },
+    {
+      "text": "and the earth earth shakes and five",
+      "start": 842.32,
+      "duration": 5.44
+    },
+    {
+      "text": "people die, is that significant loss of",
+      "start": 844.959,
+      "duration": 6.721
+    },
+    {
+      "text": "life? Five out of 5,000, you say no. If",
+      "start": 847.76,
+      "duration": 5.759
+    },
+    {
+      "text": "you happen to be one of the five, you'd",
+      "start": 851.68,
+      "duration": 5.92
+    },
+    {
+      "text": "say they probably Yes. And there in lay",
+      "start": 853.519,
+      "duration": 6.56
+    },
+    {
+      "text": "some of the challenges we faced with",
+      "start": 857.6,
+      "duration": 5.76
+    },
+    {
+      "text": "traditional codebased approaches, but we",
+      "start": 860.079,
+      "duration": 6.241
+    },
+    {
+      "text": "focused on life safety through to really",
+      "start": 863.36,
+      "duration": 5.919
+    },
+    {
+      "text": "the early to mid 1990s.",
+      "start": 866.32,
+      "duration": 5.36
+    },
+    {
+      "text": "And life safety was damage to the",
+      "start": 869.279,
+      "duration": 4.961
+    },
+    {
+      "text": "building sufficient to perhaps require",
+      "start": 871.68,
+      "duration": 5.599
+    },
+    {
+      "text": "demolition, but the goal was to prevent",
+      "start": 874.24,
+      "duration": 5.039
+    },
+    {
+      "text": "substantial loss of life. And these were",
+      "start": 877.279,
+      "duration": 4.641
+    },
+    {
+      "text": "words used in a document known as the",
+      "start": 879.279,
+      "duration": 4.401
+    },
+    {
+      "text": "blue book published by the structural",
+      "start": 881.92,
+      "duration": 4.24
+    },
+    {
+      "text": "engineers association of California in",
+      "start": 883.68,
+      "duration": 5.68
+    },
+    {
+      "text": "1959. So preventing substantial loss of",
+      "start": 886.16,
+      "duration": 6.56
+    },
+    {
+      "text": "life was the goal of this life safety",
+      "start": 889.36,
+      "duration": 5.76
+    },
+    {
+      "text": "performance level. Collapse prevention.",
+      "start": 892.72,
+      "duration": 4.96
+    },
+    {
+      "text": "We understood what collapse was at least",
+      "start": 895.12,
+      "duration": 5.12
+    },
+    {
+      "text": "we thought we did. Operational where the",
+      "start": 897.68,
+      "duration": 4.8
+    },
+    {
+      "text": "lights stay on. We understood that. And",
+      "start": 900.24,
+      "duration": 4.32
+    },
+    {
+      "text": "then we had something in the middle.",
+      "start": 902.48,
+      "duration": 4.08
+    },
+    {
+      "text": "Immediate occupancy which meant you",
+      "start": 904.56,
+      "duration": 3.839
+    },
+    {
+      "text": "could re-enter the building. you could",
+      "start": 906.56,
+      "duration": 4.639
+    },
+    {
+      "text": "safely stay there. You could shelter in",
+      "start": 908.399,
+      "duration": 4.481
+    },
+    {
+      "text": "place, but the building might have",
+      "start": 911.199,
+      "duration": 3.2
+    },
+    {
+      "text": "suffered some damage. Perhaps the",
+      "start": 912.88,
+      "duration": 4.72
+    },
+    {
+      "text": "utilities weren't functioning. Uh but it",
+      "start": 914.399,
+      "duration": 6.8
+    },
+    {
+      "text": "was a damaged state between operational",
+      "start": 917.6,
+      "duration": 6.88
+    },
+    {
+      "text": "and life safety. Again, first generation",
+      "start": 921.199,
+      "duration": 4.721
+    },
+    {
+      "text": "of tools for performance-based",
+      "start": 924.48,
+      "duration": 4.24
+    },
+    {
+      "text": "earthquake engineering. Then we pivot to",
+      "start": 925.92,
+      "duration": 4.32
+    },
+    {
+      "text": "second generation tools for",
+      "start": 928.72,
+      "duration": 3.76
+    },
+    {
+      "text": "performance-based earthquake engineering",
+      "start": 930.24,
+      "duration": 6.24
+    },
+    {
+      "text": "published as FEMA P-58. In 2012, we",
+      "start": 932.48,
+      "duration": 8.64
+    },
+    {
+      "text": "started work on FEMA P-58 in 2001. It",
+      "start": 936.48,
+      "duration": 6.64
+    },
+    {
+      "text": "took us a decade.",
+      "start": 941.12,
+      "duration": 6.959
+    },
+    {
+      "text": "And this work really uh flowed from our",
+      "start": 943.12,
+      "duration": 7.279
+    },
+    {
+      "text": "work in the '9s on the first generation",
+      "start": 948.079,
+      "duration": 5.361
+    },
+    {
+      "text": "of tools. But when we wrote these tools,",
+      "start": 950.399,
+      "duration": 5.201
+    },
+    {
+      "text": "we knew we were talking with other",
+      "start": 953.44,
+      "duration": 4.24
+    },
+    {
+      "text": "structural engineers.",
+      "start": 955.6,
+      "duration": 4.479
+    },
+    {
+      "text": "So the Zimman in the audience is one of",
+      "start": 957.68,
+      "duration": 4.399
+    },
+    {
+      "text": "our country's best structural engineers",
+      "start": 960.079,
+      "duration": 3.601
+    },
+    {
+      "text": "and I can have a conversation with him",
+      "start": 962.079,
+      "duration": 4.161
+    },
+    {
+      "text": "about plastic heat rotations, story",
+      "start": 963.68,
+      "duration": 5.2
+    },
+    {
+      "text": "drifts, water accelerations and the like",
+      "start": 966.24,
+      "duration": 5.039
+    },
+    {
+      "text": "and that would be a great discussion.",
+      "start": 968.88,
+      "duration": 3.759
+    },
+    {
+      "text": "But if I'm sitting in a room of",
+      "start": 971.279,
+      "duration": 4.961
+    },
+    {
+      "text": "architects and u others, they're not",
+      "start": 972.639,
+      "duration": 4.961
+    },
+    {
+      "text": "going to have a clue what we're talking",
+      "start": 976.24,
+      "duration": 4.32
+    },
+    {
+      "text": "about. So we realized when we wrote FEMA",
+      "start": 977.6,
+      "duration": 6.32
+    },
+    {
+      "text": "273 and 274 that we were speaking the",
+      "start": 980.56,
+      "duration": 6.24
+    },
+    {
+      "text": "language of engineers which is great but",
+      "start": 983.92,
+      "duration": 6.4
+    },
+    {
+      "text": "it's of no use to insurers planners and",
+      "start": 986.8,
+      "duration": 5.36
+    },
+    {
+      "text": "the like who speak a very very different",
+      "start": 990.32,
+      "duration": 6.4
+    },
+    {
+      "text": "language. So in 2001 we started work on",
+      "start": 992.16,
+      "duration": 6.08
+    },
+    {
+      "text": "second generation of tools for",
+      "start": 996.72,
+      "duration": 3.44
+    },
+    {
+      "text": "performance-based earthquake engineering",
+      "start": 998.24,
+      "duration": 6.159
+    },
+    {
+      "text": "and the goal was to start to infuse risk",
+      "start": 1000.16,
+      "duration": 7.2
+    },
+    {
+      "text": "and measures of risk into our",
+      "start": 1004.399,
+      "duration": 4.481
+    },
+    {
+      "text": "calculations.",
+      "start": 1007.36,
+      "duration": 4.8
+    },
+    {
+      "text": "So we moved away from performance levels",
+      "start": 1008.88,
+      "duration": 6.48
+    },
+    {
+      "text": "and we adopted three measures of risk",
+      "start": 1012.16,
+      "duration": 4.96
+    },
+    {
+      "text": "and they were affectionately known as",
+      "start": 1015.36,
+      "duration": 4.64
+    },
+    {
+      "text": "deaths, dollars and downtime. and",
+      "start": 1017.12,
+      "duration": 4.719
+    },
+    {
+      "text": "because they were measures of risk that",
+      "start": 1020.0,
+      "duration": 5.199
+    },
+    {
+      "text": "were used by insurers, um, building",
+      "start": 1021.839,
+      "duration": 6.08
+    },
+    {
+      "text": "owners, regulators and the like. So, we",
+      "start": 1025.199,
+      "duration": 4.161
+    },
+    {
+      "text": "started speaking a very different",
+      "start": 1027.919,
+      "duration": 5.28
+    },
+    {
+      "text": "language. So, the dollars were all about",
+      "start": 1029.36,
+      "duration": 6.0
+    },
+    {
+      "text": "how much is it going to cost to repair",
+      "start": 1033.199,
+      "duration": 4.321
+    },
+    {
+      "text": "my building if it suffers a certain",
+      "start": 1035.36,
+      "duration": 4.479
+    },
+    {
+      "text": "amount of damage?",
+      "start": 1037.52,
+      "duration": 5.039
+    },
+    {
+      "text": "And the downtime question was, how long",
+      "start": 1039.839,
+      "duration": 4.881
+    },
+    {
+      "text": "will I be out of my building if the",
+      "start": 1042.559,
+      "duration": 4.24
+    },
+    {
+      "text": "ground shakes and the building suffers a",
+      "start": 1044.72,
+      "duration": 4.4
+    },
+    {
+      "text": "certain level of damage as a as a",
+      "start": 1046.799,
+      "duration": 4.561
+    },
+    {
+      "text": "result? And the last the deaths, I think",
+      "start": 1049.12,
+      "duration": 5.2
+    },
+    {
+      "text": "that's somewhat self-explanatory,",
+      "start": 1051.36,
+      "duration": 7.52
+    },
+    {
+      "text": "but we added in 2012 the risk component",
+      "start": 1054.32,
+      "duration": 6.479
+    },
+    {
+      "text": "to riskinformed performance-based",
+      "start": 1058.88,
+      "duration": 5.919
+    },
+    {
+      "text": "design. So, we've evolved this over the",
+      "start": 1060.799,
+      "duration": 9.561
+    },
+    {
+      "text": "course of really about 30 years.",
+      "start": 1064.799,
+      "duration": 5.561
+    },
+    {
+      "text": "All right. So, this is a busy slide and",
+      "start": 1071.76,
+      "duration": 3.919
+    },
+    {
+      "text": "I don't want you to try and unpack it",
+      "start": 1074.0,
+      "duration": 5.919
+    },
+    {
+      "text": "all. Uh, but the point here is to make",
+      "start": 1075.679,
+      "duration": 5.921
+    },
+    {
+      "text": "it perhaps clear to all that",
+      "start": 1079.919,
+      "duration": 3.361
+    },
+    {
+      "text": "performance-based design, we like to",
+      "start": 1081.6,
+      "duration": 4.88
+    },
+    {
+      "text": "think that it started in uh non-uclear",
+      "start": 1083.28,
+      "duration": 6.399
+    },
+    {
+      "text": "space. Well, that's not exactly true. Uh",
+      "start": 1086.48,
+      "duration": 6.0
+    },
+    {
+      "text": "work on performance-based design in",
+      "start": 1089.679,
+      "duration": 6.24
+    },
+    {
+      "text": "nuclear space began in the late 1970s",
+      "start": 1092.48,
+      "duration": 6.88
+    },
+    {
+      "text": "and early 1980s with work at the",
+      "start": 1095.919,
+      "duration": 5.921
+    },
+    {
+      "text": "Lawrence Liverour National Lab. Early",
+      "start": 1099.36,
+      "duration": 4.72
+    },
+    {
+      "text": "work on performance-based design. It",
+      "start": 1101.84,
+      "duration": 4.56
+    },
+    {
+      "text": "wasn't called performance-based design,",
+      "start": 1104.08,
+      "duration": 5.52
+    },
+    {
+      "text": "but it has a lot of the ingredients that",
+      "start": 1106.4,
+      "duration": 6.399
+    },
+    {
+      "text": "we use today on in performance-based",
+      "start": 1109.6,
+      "duration": 6.0
+    },
+    {
+      "text": "earthquake engineering. So there's a",
+      "start": 1112.799,
+      "duration": 4.561
+    },
+    {
+      "text": "rich connection between the nuclear",
+      "start": 1115.6,
+      "duration": 4.079
+    },
+    {
+      "text": "industry and the non-uclear industry in",
+      "start": 1117.36,
+      "duration": 5.6
+    },
+    {
+      "text": "performance-based design dating back",
+      "start": 1119.679,
+      "duration": 7.041
+    },
+    {
+      "text": "into the early 1990s.",
+      "start": 1122.96,
+      "duration": 6.24
+    },
+    {
+      "text": "So we have standards the nuclear",
+      "start": 1126.72,
+      "duration": 5.839
+    },
+    {
+      "text": "standard ASC43 that's in the process of",
+      "start": 1129.2,
+      "duration": 7.04
+    },
+    {
+      "text": "being updated. We have and it deals with",
+      "start": 1132.559,
+      "duration": 6.641
+    },
+    {
+      "text": "seismic design criteria for components",
+      "start": 1136.24,
+      "duration": 6.0
+    },
+    {
+      "text": "in nuclear facilities that and we have",
+      "start": 1139.2,
+      "duration": 4.96
+    },
+    {
+      "text": "target performance goals or performance",
+      "start": 1142.24,
+      "duration": 4.72
+    },
+    {
+      "text": "statements in that document not",
+      "start": 1144.16,
+      "duration": 5.519
+    },
+    {
+      "text": "necessarily well characterized. And on",
+      "start": 1146.96,
+      "duration": 4.16
+    },
+    {
+      "text": "the right we have the non-uclear",
+      "start": 1149.679,
+      "duration": 4.0
+    },
+    {
+      "text": "standard uh ASC41",
+      "start": 1151.12,
+      "duration": 6.0
+    },
+    {
+      "text": "and its predecessor documents FEMA 273",
+      "start": 1153.679,
+      "duration": 6.321
+    },
+    {
+      "text": "and FEMA 274 that date back into the",
+      "start": 1157.12,
+      "duration": 6.08
+    },
+    {
+      "text": "last millennium. So the two key",
+      "start": 1160.0,
+      "duration": 5.039
+    },
+    {
+      "text": "takeaways from this slide or perhaps",
+      "start": 1163.2,
+      "duration": 5.359
+    },
+    {
+      "text": "three key takeaways are in the dashed",
+      "start": 1165.039,
+      "duration": 5.52
+    },
+    {
+      "text": "red box top left we have something",
+      "start": 1168.559,
+      "duration": 4.48
+    },
+    {
+      "text": "called a target performance goal where",
+      "start": 1170.559,
+      "duration": 6.081
+    },
+    {
+      "text": "you as an engineer you specify the mean",
+      "start": 1173.039,
+      "duration": 6.88
+    },
+    {
+      "text": "annual frequency of achieving a certain",
+      "start": 1176.64,
+      "duration": 5.2
+    },
+    {
+      "text": "limit state. You pick the target",
+      "start": 1179.919,
+      "duration": 4.081
+    },
+    {
+      "text": "performance goal. You pick the limit",
+      "start": 1181.84,
+      "duration": 5.839
+    },
+    {
+      "text": "state as a frame of reference. Limit",
+      "start": 1184.0,
+      "duration": 7.2
+    },
+    {
+      "text": "states for buildings risk category 2 in",
+      "start": 1187.679,
+      "duration": 5.201
+    },
+    {
+      "text": "ASCE7.",
+      "start": 1191.2,
+      "duration": 4.4
+    },
+    {
+      "text": "The limit state is incipient collapse or",
+      "start": 1192.88,
+      "duration": 4.799
+    },
+    {
+      "text": "collapse prevention and the target",
+      "start": 1195.6,
+      "duration": 5.52
+    },
+    {
+      "text": "performance goal is 2 * 10us 4 or the",
+      "start": 1197.679,
+      "duration": 6.321
+    },
+    {
+      "text": "reciprocal of 5,000. So that's what we",
+      "start": 1201.12,
+      "duration": 6.0
+    },
+    {
+      "text": "have in building space. In nuclear space",
+      "start": 1204.0,
+      "duration": 6.0
+    },
+    {
+      "text": "we have something called seismic design",
+      "start": 1207.12,
+      "duration": 4.4
+    },
+    {
+      "text": "categories which are different from the",
+      "start": 1210.0,
+      "duration": 4.64
+    },
+    {
+      "text": "seismic design categories in ASC7.",
+      "start": 1211.52,
+      "duration": 5.2
+    },
+    {
+      "text": "and principally seismic design",
+      "start": 1214.64,
+      "duration": 5.039
+    },
+    {
+      "text": "categories 3, four and five. These are",
+      "start": 1216.72,
+      "duration": 6.16
+    },
+    {
+      "text": "assigned by uh a standard the American",
+      "start": 1219.679,
+      "duration": 6.161
+    },
+    {
+      "text": "nuclear society standards that invoke",
+      "start": 1222.88,
+      "duration": 5.279
+    },
+    {
+      "text": "seismic probabilistic risk assessment to",
+      "start": 1225.84,
+      "duration": 5.04
+    },
+    {
+      "text": "establish a seismic design category and",
+      "start": 1228.159,
+      "duration": 5.281
+    },
+    {
+      "text": "a target performance goal. So for each",
+      "start": 1230.88,
+      "duration": 5.76
+    },
+    {
+      "text": "seismic design category we have a target",
+      "start": 1233.44,
+      "duration": 4.96
+    },
+    {
+      "text": "performance goal. Those target",
+      "start": 1236.64,
+      "duration": 5.6
+    },
+    {
+      "text": "performance goals range between 1* 10us",
+      "start": 1238.4,
+      "duration": 6.88
+    },
+    {
+      "text": "4 for seismic design category 3 all the",
+      "start": 1242.24,
+      "duration": 6.08
+    },
+    {
+      "text": "way through to 10us 5 or 1 divided by",
+      "start": 1245.28,
+      "duration": 5.92
+    },
+    {
+      "text": "100,000 the seismic design category 5.",
+      "start": 1248.32,
+      "duration": 5.2
+    },
+    {
+      "text": "So target performance goal they're",
+      "start": 1251.2,
+      "duration": 5.52
+    },
+    {
+      "text": "important known by the acronym TPG and",
+      "start": 1253.52,
+      "duration": 5.92
+    },
+    {
+      "text": "the corresponding annual frequency of",
+      "start": 1256.72,
+      "duration": 5.68
+    },
+    {
+      "text": "exceedence. If I move now to the bottom",
+      "start": 1259.44,
+      "duration": 5.119
+    },
+    {
+      "text": "left hand portion of the slide, this is",
+      "start": 1262.4,
+      "duration": 6.88
+    },
+    {
+      "text": "a table taken from ASCE 4319 and it",
+      "start": 1264.559,
+      "duration": 8.0
+    },
+    {
+      "text": "talks about defamation and damage as",
+      "start": 1269.28,
+      "duration": 6.879
+    },
+    {
+      "text": "described by limit state.",
+      "start": 1272.559,
+      "duration": 6.561
+    },
+    {
+      "text": "And so we have limit states A through D.",
+      "start": 1276.159,
+      "duration": 6.321
+    },
+    {
+      "text": "Limit state A is large permanent",
+      "start": 1279.12,
+      "duration": 6.32
+    },
+    {
+      "text": "distortion short of collapse. What short",
+      "start": 1282.48,
+      "duration": 4.88
+    },
+    {
+      "text": "of collapse is is not abundantly clear",
+      "start": 1285.44,
+      "duration": 3.2
+    },
+    {
+      "text": "to me, but we'll just call this",
+      "start": 1287.36,
+      "duration": 4.24
+    },
+    {
+      "text": "incipient collapse. This is our",
+      "start": 1288.64,
+      "duration": 6.24
+    },
+    {
+      "text": "performance marker that we have in ASC7",
+      "start": 1291.6,
+      "duration": 5.199
+    },
+    {
+      "text": "all the way through to essentially",
+      "start": 1294.88,
+      "duration": 4.32
+    },
+    {
+      "text": "elastic behavior which I think is",
+      "start": 1296.799,
+      "duration": 4.24
+    },
+    {
+      "text": "self-explanatory.",
+      "start": 1299.2,
+      "duration": 5.04
+    },
+    {
+      "text": "The blue and green arrows here are",
+      "start": 1301.039,
+      "duration": 6.721
+    },
+    {
+      "text": "mappings to ASCE7. So limit state A",
+      "start": 1304.24,
+      "duration": 8.4
+    },
+    {
+      "text": "would map to collapse prevention in ASC7",
+      "start": 1307.76,
+      "duration": 7.76
+    },
+    {
+      "text": "and the green arrow maps which is limit",
+      "start": 1312.64,
+      "duration": 6.48
+    },
+    {
+      "text": "state B moderate permanent distortion",
+      "start": 1315.52,
+      "duration": 6.48
+    },
+    {
+      "text": "again fluffy words that probably would",
+      "start": 1319.12,
+      "duration": 5.52
+    },
+    {
+      "text": "not stand up in a court of law. Uh that",
+      "start": 1322.0,
+      "duration": 5.76
+    },
+    {
+      "text": "indirectly maps to life safety. So we",
+      "start": 1324.64,
+      "duration": 5.519
+    },
+    {
+      "text": "have two of the performance levels",
+      "start": 1327.76,
+      "duration": 6.0
+    },
+    {
+      "text": "measured at the U at the building level",
+      "start": 1330.159,
+      "duration": 10.441
+    },
+    {
+      "text": "uh in uh from ASC7 in ASC 43.",
+      "start": 1333.76,
+      "duration": 6.84
+    },
+    {
+      "text": "So with that background information let",
+      "start": 1341.12,
+      "duration": 4.16
+    },
+    {
+      "text": "me move on and talk a little about risk",
+      "start": 1343.44,
+      "duration": 4.56
+    },
+    {
+      "text": "informed performance-based design in",
+      "start": 1345.28,
+      "duration": 6.24
+    },
+    {
+      "text": "nuclear space. Again building on",
+      "start": 1348.0,
+      "duration": 6.159
+    },
+    {
+      "text": "work that was done uh a long time ago",
+      "start": 1351.52,
+      "duration": 6.96
+    },
+    {
+      "text": "now. So 6 months ago as we started a",
+      "start": 1354.159,
+      "duration": 6.241
+    },
+    {
+      "text": "discussion with the American Nuclear",
+      "start": 1358.48,
+      "duration": 4.319
+    },
+    {
+      "text": "Society and the American Society for",
+      "start": 1360.4,
+      "duration": 4.32
+    },
+    {
+      "text": "Mechanical Engineers on risk informed",
+      "start": 1362.799,
+      "duration": 4.721
+    },
+    {
+      "text": "performance-based seismic design uh we",
+      "start": 1364.72,
+      "duration": 4.959
+    },
+    {
+      "text": "said well where are we what can we do",
+      "start": 1367.52,
+      "duration": 3.76
+    },
+    {
+      "text": "now",
+      "start": 1369.679,
+      "duration": 4.641
+    },
+    {
+      "text": "we looked at the performance statements",
+      "start": 1371.28,
+      "duration": 6.879
+    },
+    {
+      "text": "that we have in ASC 435",
+      "start": 1374.32,
+      "duration": 7.2
+    },
+    {
+      "text": "and ASC 4319 these are documents that",
+      "start": 1378.159,
+      "duration": 5.841
+    },
+    {
+      "text": "are referenced by the US Nuclear",
+      "start": 1381.52,
+      "duration": 3.84
+    },
+    {
+      "text": "Regulatory Commission.",
+      "start": 1384.0,
+      "duration": 4.32
+    },
+    {
+      "text": "and the code of federal regulations.",
+      "start": 1385.36,
+      "duration": 6.72
+    },
+    {
+      "text": "But there's an expectation that",
+      "start": 1388.32,
+      "duration": 7.28
+    },
+    {
+      "text": "um for uh to meet the goals the risk",
+      "start": 1392.08,
+      "duration": 6.079
+    },
+    {
+      "text": "goals of ASCE43",
+      "start": 1395.6,
+      "duration": 4.4
+    },
+    {
+      "text": "uh we have a 1% probability of",
+      "start": 1398.159,
+      "duration": 5.121
+    },
+    {
+      "text": "exceedence of a limit state at design",
+      "start": 1400.0,
+      "duration": 6.64
+    },
+    {
+      "text": "basis shaking also known as a",
+      "start": 1403.28,
+      "duration": 5.279
+    },
+    {
+      "text": "characterized by a design response",
+      "start": 1406.64,
+      "duration": 4.399
+    },
+    {
+      "text": "spectrum and a 10% probability of",
+      "start": 1408.559,
+      "duration": 6.24
+    },
+    {
+      "text": "exceeding that limit state for a 150%",
+      "start": 1411.039,
+      "duration": 7.041
+    },
+    {
+      "text": "design basis shaking. There's a history",
+      "start": 1414.799,
+      "duration": 5.841
+    },
+    {
+      "text": "to this that would take about half an",
+      "start": 1418.08,
+      "duration": 4.719
+    },
+    {
+      "text": "hour to explain. So just take my word",
+      "start": 1420.64,
+      "duration": 5.919
+    },
+    {
+      "text": "for it. But we said 6 months ago, what",
+      "start": 1422.799,
+      "duration": 8.401
+    },
+    {
+      "text": "process could we deploy to enable uh an",
+      "start": 1426.559,
+      "duration": 7.12
+    },
+    {
+      "text": "engineer to achieve a target performance",
+      "start": 1431.2,
+      "duration": 4.0
+    },
+    {
+      "text": "goal? One of those seismic design",
+      "start": 1433.679,
+      "duration": 4.801
+    },
+    {
+      "text": "categories uh with high reliability. So",
+      "start": 1435.2,
+      "duration": 5.92
+    },
+    {
+      "text": "you pick the limit state, you pick the",
+      "start": 1438.48,
+      "duration": 5.04
+    },
+    {
+      "text": "target performance goal. What process do",
+      "start": 1441.12,
+      "duration": 6.16
+    },
+    {
+      "text": "we invoke to get there? Well, the",
+      "start": 1443.52,
+      "duration": 7.6
+    },
+    {
+      "text": "process as we uh we thought uh thought",
+      "start": 1447.28,
+      "duration": 5.759
+    },
+    {
+      "text": "it through six months ago really",
+      "start": 1451.12,
+      "duration": 4.08
+    },
+    {
+      "text": "involved the steps that are shown here",
+      "start": 1453.039,
+      "duration": 4.24
+    },
+    {
+      "text": "or identified in the bullets. Namely,",
+      "start": 1455.2,
+      "duration": 4.479
+    },
+    {
+      "text": "use seismic hazard curves for the site",
+      "start": 1457.279,
+      "duration": 5.52
+    },
+    {
+      "text": "and soil type. Generate a uniform hazard",
+      "start": 1459.679,
+      "duration": 5.441
+    },
+    {
+      "text": "response spectrum at the target",
+      "start": 1462.799,
+      "duration": 4.721
+    },
+    {
+      "text": "performance goal. So again, your target",
+      "start": 1465.12,
+      "duration": 5.679
+    },
+    {
+      "text": "performance goal is 4* 10us 5 seismic",
+      "start": 1467.52,
+      "duration": 6.399
+    },
+    {
+      "text": "design category 4. Then you generate a",
+      "start": 1470.799,
+      "duration": 5.521
+    },
+    {
+      "text": "uniform hazard response spectrum for",
+      "start": 1473.919,
+      "duration": 4.64
+    },
+    {
+      "text": "that annual frequency of exceedence or",
+      "start": 1476.32,
+      "duration": 5.12
+    },
+    {
+      "text": "25,000 years. In this particular",
+      "start": 1478.559,
+      "duration": 5.681
+    },
+    {
+      "text": "example, you then select a limit state",
+      "start": 1481.44,
+      "duration": 4.8
+    },
+    {
+      "text": "of response. So if your nuclear",
+      "start": 1484.24,
+      "duration": 3.76
+    },
+    {
+      "text": "structure, you want it essentially",
+      "start": 1486.24,
+      "duration": 4.4
+    },
+    {
+      "text": "elastic. Are you prepared to accept",
+      "start": 1488.0,
+      "duration": 5.6
+    },
+    {
+      "text": "significant damage? Traditional nuclear",
+      "start": 1490.64,
+      "duration": 4.96
+    },
+    {
+      "text": "practice, large lightwater reactors,",
+      "start": 1493.6,
+      "duration": 5.28
+    },
+    {
+      "text": "says no damage is acceptable in part",
+      "start": 1495.6,
+      "duration": 6.0
+    },
+    {
+      "text": "because the structure was by and large",
+      "start": 1498.88,
+      "duration": 5.36
+    },
+    {
+      "text": "intended to provide some level of",
+      "start": 1501.6,
+      "duration": 5.199
+    },
+    {
+      "text": "containment of radionuclides.",
+      "start": 1504.24,
+      "duration": 4.799
+    },
+    {
+      "text": "No longer the case with next generation",
+      "start": 1506.799,
+      "duration": 4.401
+    },
+    {
+      "text": "reactors that use different types of",
+      "start": 1509.039,
+      "duration": 4.64
+    },
+    {
+      "text": "fuels, many of which operate at near",
+      "start": 1511.2,
+      "duration": 5.44
+    },
+    {
+      "text": "atmospheric pressure. So you pick the",
+      "start": 1513.679,
+      "duration": 5.201
+    },
+    {
+      "text": "limit state of response, you pick the",
+      "start": 1516.64,
+      "duration": 4.32
+    },
+    {
+      "text": "target performance goal. Then the",
+      "start": 1518.88,
+      "duration": 4.72
+    },
+    {
+      "text": "question is I have my seismic hazard",
+      "start": 1520.96,
+      "duration": 4.88
+    },
+    {
+      "text": "curves. How do I generate a building",
+      "start": 1523.6,
+      "duration": 4.959
+    },
+    {
+      "text": "level fragility function and I need the",
+      "start": 1525.84,
+      "duration": 4.319
+    },
+    {
+      "text": "fragility function and the seismic",
+      "start": 1528.559,
+      "duration": 4.801
+    },
+    {
+      "text": "hazard curves to calculate the risk? So",
+      "start": 1530.159,
+      "duration": 5.201
+    },
+    {
+      "text": "we made an executive decision to",
+      "start": 1533.36,
+      "duration": 4.559
+    },
+    {
+      "text": "continue using logn normal distributions",
+      "start": 1535.36,
+      "duration": 5.76
+    },
+    {
+      "text": "for fragility functions. Again defined",
+      "start": 1537.919,
+      "duration": 7.601
+    },
+    {
+      "text": "by a median capacity and a log standard",
+      "start": 1541.12,
+      "duration": 6.72
+    },
+    {
+      "text": "deviation or a dispersion. We knew the",
+      "start": 1545.52,
+      "duration": 4.159
+    },
+    {
+      "text": "value was going to land somewhere",
+      "start": 1547.84,
+      "duration": 5.76
+    },
+    {
+      "text": "between 3 and 6 based on work done",
+      "start": 1549.679,
+      "duration": 6.961
+    },
+    {
+      "text": "previously. So the proposal we offered",
+      "start": 1553.6,
+      "duration": 6.079
+    },
+    {
+      "text": "up was to generate a design response",
+      "start": 1556.64,
+      "duration": 5.2
+    },
+    {
+      "text": "spectrum at what we described as the 1",
+      "start": 1559.679,
+      "duration": 4.961
+    },
+    {
+      "text": "percentile and that's the 1% probability",
+      "start": 1561.84,
+      "duration": 6.0
+    },
+    {
+      "text": "of exceedence at design shaking.",
+      "start": 1564.64,
+      "duration": 5.44
+    },
+    {
+      "text": "And the inputs to the calculation of",
+      "start": 1567.84,
+      "duration": 5.04
+    },
+    {
+      "text": "that DRS as you'll see in a minute is",
+      "start": 1570.08,
+      "duration": 5.28
+    },
+    {
+      "text": "the seismic uh a uniform hazard uh",
+      "start": 1572.88,
+      "duration": 5.36
+    },
+    {
+      "text": "spectrum at the target performance goal",
+      "start": 1575.36,
+      "duration": 6.64
+    },
+    {
+      "text": "a dispersion for your uh uh fragility",
+      "start": 1578.24,
+      "duration": 7.039
+    },
+    {
+      "text": "function and as we'll see in a minute a",
+      "start": 1582.0,
+      "duration": 6.48
+    },
+    {
+      "text": "slope on a seismic hazard curve. So we",
+      "start": 1585.279,
+      "duration": 5.441
+    },
+    {
+      "text": "develop a design based on the 1",
+      "start": 1588.48,
+      "duration": 5.199
+    },
+    {
+      "text": "percentile at design basis shaking and",
+      "start": 1590.72,
+      "duration": 6.4
+    },
+    {
+      "text": "then we amp uh amplify or scale the",
+      "start": 1593.679,
+      "duration": 8.081
+    },
+    {
+      "text": "ground motions uh by a factor of 1.5",
+      "start": 1597.12,
+      "duration": 7.12
+    },
+    {
+      "text": "execute nonlinear dynamic analysis and",
+      "start": 1601.76,
+      "duration": 4.96
+    },
+    {
+      "text": "demonstrate that for 10 out of the 11",
+      "start": 1604.24,
+      "duration": 4.559
+    },
+    {
+      "text": "simulations that you achieve the",
+      "start": 1606.72,
+      "duration": 4.319
+    },
+    {
+      "text": "specified level of performance and",
+      "start": 1608.799,
+      "duration": 4.721
+    },
+    {
+      "text": "that's a practice that is embodied or",
+      "start": 1611.039,
+      "duration": 5.921
+    },
+    {
+      "text": "included now in ASCE7. So we're looking",
+      "start": 1613.52,
+      "duration": 5.6
+    },
+    {
+      "text": "to use the body of knowledge developed",
+      "start": 1616.96,
+      "duration": 5.04
+    },
+    {
+      "text": "in non- nuclear space to enable",
+      "start": 1619.12,
+      "duration": 4.4
+    },
+    {
+      "text": "performance a high confidence",
+      "start": 1622.0,
+      "duration": 5.88
+    },
+    {
+      "text": "performance-based seismic design.",
+      "start": 1623.52,
+      "duration": 4.36
+    },
+    {
+      "text": "So there's one chap that deserves",
+      "start": 1628.08,
+      "duration": 4.64
+    },
+    {
+      "text": "special mention and I'm a Berkeley",
+      "start": 1631.039,
+      "duration": 4.481
+    },
+    {
+      "text": "graduate so it pains me to give a lot of",
+      "start": 1632.72,
+      "duration": 4.88
+    },
+    {
+      "text": "credit to Stanford but uh we'll give",
+      "start": 1635.52,
+      "duration": 4.96
+    },
+    {
+      "text": "credit where credit is due. Bob Kennedy",
+      "start": 1637.6,
+      "duration": 6.959
+    },
+    {
+      "text": "uh did fundamental work in risk space",
+      "start": 1640.48,
+      "duration": 6.799
+    },
+    {
+      "text": "dating back to the uh really the late",
+      "start": 1644.559,
+      "duration": 5.281
+    },
+    {
+      "text": "1970s. He worked with Professor Benjamin",
+      "start": 1647.279,
+      "duration": 5.76
+    },
+    {
+      "text": "at Stanford and Professor Benjamin uh",
+      "start": 1649.84,
+      "duration": 5.04
+    },
+    {
+      "text": "was one of the early leaders in",
+      "start": 1653.039,
+      "duration": 5.361
+    },
+    {
+      "text": "probabilistic seismic design. But this",
+      "start": 1654.88,
+      "duration": 5.12
+    },
+    {
+      "text": "is a really busy slide. Again, I don't",
+      "start": 1658.4,
+      "duration": 3.92
+    },
+    {
+      "text": "want you to unpack it. But the point",
+      "start": 1660.0,
+      "duration": 4.32
+    },
+    {
+      "text": "here is that there's a body of",
+      "start": 1662.32,
+      "duration": 4.88
+    },
+    {
+      "text": "information that we're using as we look",
+      "start": 1664.32,
+      "duration": 5.92
+    },
+    {
+      "text": "to carry uh performance-based seismic",
+      "start": 1667.2,
+      "duration": 7.44
+    },
+    {
+      "text": "design into uh risk space. Let me say",
+      "start": 1670.24,
+      "duration": 7.28
+    },
+    {
+      "text": "there are a number of key observations",
+      "start": 1674.64,
+      "duration": 5.36
+    },
+    {
+      "text": "that we're going to take advantage of",
+      "start": 1677.52,
+      "duration": 5.44
+    },
+    {
+      "text": "today. One was made by professor Alan",
+      "start": 1680.0,
+      "duration": 5.279
+    },
+    {
+      "text": "Cornell in looking at seismic hazard",
+      "start": 1682.96,
+      "duration": 5.28
+    },
+    {
+      "text": "curves in a log log space. Uh he",
+      "start": 1685.279,
+      "duration": 5.28
+    },
+    {
+      "text": "observed that you could linearize the",
+      "start": 1688.24,
+      "duration": 5.28
+    },
+    {
+      "text": "seismic hazard curves over a decade of",
+      "start": 1690.559,
+      "duration": 5.921
+    },
+    {
+      "text": "mean annual frequency of exceedence",
+      "start": 1693.52,
+      "duration": 6.399
+    },
+    {
+      "text": "and you could move then from a seismic",
+      "start": 1696.48,
+      "duration": 7.84
+    },
+    {
+      "text": "risk uh equation which required uh",
+      "start": 1699.919,
+      "duration": 8.081
+    },
+    {
+      "text": "integration to a more straightforward",
+      "start": 1704.32,
+      "duration": 6.079
+    },
+    {
+      "text": "um simplified or closed form risk",
+      "start": 1708.0,
+      "duration": 4.399
+    },
+    {
+      "text": "equation that took advantage of the fact",
+      "start": 1710.399,
+      "duration": 3.601
+    },
+    {
+      "text": "that you could linearize the hazard",
+      "start": 1712.399,
+      "duration": 4.721
+    },
+    {
+      "text": "curve over one decade of annual",
+      "start": 1714.0,
+      "duration": 5.6
+    },
+    {
+      "text": "frequency of exceedence. So what I'm",
+      "start": 1717.12,
+      "duration": 5.279
+    },
+    {
+      "text": "going to present to you uh next is",
+      "start": 1719.6,
+      "duration": 5.84
+    },
+    {
+      "text": "really I'm standing on the shoulders of",
+      "start": 1722.399,
+      "duration": 6.4
+    },
+    {
+      "text": "uh prof of Dr. Kennedy but if you have",
+      "start": 1725.44,
+      "duration": 5.359
+    },
+    {
+      "text": "knowledge of the fragility function the",
+      "start": 1728.799,
+      "duration": 4.24
+    },
+    {
+      "text": "the dispersion and if you understand the",
+      "start": 1730.799,
+      "duration": 4.401
+    },
+    {
+      "text": "slope on the hazard curve you can make",
+      "start": 1733.039,
+      "duration": 3.921
+    },
+    {
+      "text": "the risk calculation in a very",
+      "start": 1735.2,
+      "duration": 5.88
+    },
+    {
+      "text": "straightforward manner.",
+      "start": 1736.96,
+      "duration": 4.12
+    },
+    {
+      "text": "So what was our simple pathway to",
+      "start": 1741.2,
+      "duration": 6.64
+    },
+    {
+      "text": "deployment? I can establish the",
+      "start": 1745.279,
+      "duration": 5.12
+    },
+    {
+      "text": "ordinance of a design response spectrum,",
+      "start": 1747.84,
+      "duration": 5.12
+    },
+    {
+      "text": "the DRS, with that horrible looking",
+      "start": 1750.399,
+      "duration": 5.601
+    },
+    {
+      "text": "equation top left of the slide. So, I",
+      "start": 1752.96,
+      "duration": 6.64
+    },
+    {
+      "text": "can establish a DRS. Uh, again, I'm",
+      "start": 1756.0,
+      "duration": 6.399
+    },
+    {
+      "text": "looking to ensure that the exceedence",
+      "start": 1759.6,
+      "duration": 4.319
+    },
+    {
+      "text": "probability",
+      "start": 1762.399,
+      "duration": 4.321
+    },
+    {
+      "text": "um for the chosen limit state at the DRS",
+      "start": 1763.919,
+      "duration": 5.921
+    },
+    {
+      "text": "is 1% or less. And I can do this by",
+      "start": 1766.72,
+      "duration": 5.28
+    },
+    {
+      "text": "establishing a uniform hazard response",
+      "start": 1769.84,
+      "duration": 4.8
+    },
+    {
+      "text": "spectrum at my target performance goal.",
+      "start": 1772.0,
+      "duration": 6.08
+    },
+    {
+      "text": "And then there's a term uh um the",
+      "start": 1774.64,
+      "duration": 5.68
+    },
+    {
+      "text": "exponential of the term in parentheses.",
+      "start": 1778.08,
+      "duration": 4.079
+    },
+    {
+      "text": "There are two terms here or two",
+      "start": 1780.32,
+      "duration": 4.719
+    },
+    {
+      "text": "variables. One is beta that is the log",
+      "start": 1782.159,
+      "duration": 5.041
+    },
+    {
+      "text": "standard deviation on the fragility",
+      "start": 1785.039,
+      "duration": 4.561
+    },
+    {
+      "text": "function and a subar is the slope on a",
+      "start": 1787.2,
+      "duration": 6.4
+    },
+    {
+      "text": "hazard curve. And my goal here is at the",
+      "start": 1789.6,
+      "duration": 6.0
+    },
+    {
+      "text": "end of this presentation to make a case",
+      "start": 1793.6,
+      "duration": 5.36
+    },
+    {
+      "text": "that I can replace that term in the red",
+      "start": 1795.6,
+      "duration": 6.24
+    },
+    {
+      "text": "dashed box with a scale factor just to",
+      "start": 1798.96,
+      "duration": 6.719
+    },
+    {
+      "text": "to avoid an engineer having to calculate",
+      "start": 1801.84,
+      "duration": 6.24
+    },
+    {
+      "text": "his or her own dispersions for their",
+      "start": 1805.679,
+      "duration": 5.281
+    },
+    {
+      "text": "framing system of choice and to have to",
+      "start": 1808.08,
+      "duration": 4.479
+    },
+    {
+      "text": "pay a lot of attention to slope on",
+      "start": 1810.96,
+      "duration": 4.24
+    },
+    {
+      "text": "hazard curves. And you can judge later",
+      "start": 1812.559,
+      "duration": 5.36
+    },
+    {
+      "text": "whether or not we've made the case. So",
+      "start": 1815.2,
+      "duration": 5.04
+    },
+    {
+      "text": "we have the design response spectrum",
+      "start": 1817.919,
+      "duration": 4.081
+    },
+    {
+      "text": "which is used as the basis for the",
+      "start": 1820.24,
+      "duration": 4.0
+    },
+    {
+      "text": "seismic design and then we have an",
+      "start": 1822.0,
+      "duration": 5.039
+    },
+    {
+      "text": "assessment response spectrum in which we",
+      "start": 1824.24,
+      "duration": 5.28
+    },
+    {
+      "text": "generate ground motions consistent with",
+      "start": 1827.039,
+      "duration": 4.961
+    },
+    {
+      "text": "that assessment level response spectrum",
+      "start": 1829.52,
+      "duration": 4.639
+    },
+    {
+      "text": "perform nonlinear dynamic analysis of",
+      "start": 1832.0,
+      "duration": 4.88
+    },
+    {
+      "text": "the structure and demonstrate that we're",
+      "start": 1834.159,
+      "duration": 5.921
+    },
+    {
+      "text": "achieving the desired performance. So",
+      "start": 1836.88,
+      "duration": 6.72
+    },
+    {
+      "text": "again the goal here is can we establish",
+      "start": 1840.08,
+      "duration": 6.16
+    },
+    {
+      "text": "a scale factor on the uniform hazard",
+      "start": 1843.6,
+      "duration": 4.4
+    },
+    {
+      "text": "response spectrum at the target",
+      "start": 1846.24,
+      "duration": 4.0
+    },
+    {
+      "text": "performance goal in lie of having to",
+      "start": 1848.0,
+      "duration": 4.159
+    },
+    {
+      "text": "make the calculations shown in that red",
+      "start": 1850.24,
+      "duration": 4.96
+    },
+    {
+      "text": "dashed box upper right and that's what",
+      "start": 1852.159,
+      "duration": 5.681
+    },
+    {
+      "text": "we'll talk about next.",
+      "start": 1855.2,
+      "duration": 5.599
+    },
+    {
+      "text": "So as I look to characterize beta I need",
+      "start": 1857.84,
+      "duration": 7.76
+    },
+    {
+      "text": "to understand the dispersion in response",
+      "start": 1860.799,
+      "duration": 6.961
+    },
+    {
+      "text": "from",
+      "start": 1865.6,
+      "duration": 5.6
+    },
+    {
+      "text": "variable inputs let me say so again I'm",
+      "start": 1867.76,
+      "duration": 6.32
+    },
+    {
+      "text": "going to unpack this into limit state D",
+      "start": 1871.2,
+      "duration": 5.68
+    },
+    {
+      "text": "which is elastic response and limit",
+      "start": 1874.08,
+      "duration": 5.199
+    },
+    {
+      "text": "states A B and C which deal with",
+      "start": 1876.88,
+      "duration": 5.84
+    },
+    {
+      "text": "inelastic action and we looked at two",
+      "start": 1879.279,
+      "duration": 5.361
+    },
+    {
+      "text": "strategies for characterizing the",
+      "start": 1882.72,
+      "duration": 5.28
+    },
+    {
+      "text": "dispersions in response for limit state",
+      "start": 1884.64,
+      "duration": 7.519
+    },
+    {
+      "text": "D elastic response. We focused on shear",
+      "start": 1888.0,
+      "duration": 6.48
+    },
+    {
+      "text": "at the base of these reinforced concrete",
+      "start": 1892.159,
+      "duration": 4.961
+    },
+    {
+      "text": "nuclear structures. That was our marker",
+      "start": 1894.48,
+      "duration": 7.039
+    },
+    {
+      "text": "for design and for inelastic response we",
+      "start": 1897.12,
+      "duration": 6.559
+    },
+    {
+      "text": "focused on defamation",
+      "start": 1901.519,
+      "duration": 4.721
+    },
+    {
+      "text": "uh essentially global defamation in the",
+      "start": 1903.679,
+      "duration": 5.041
+    },
+    {
+      "text": "nuclear structure and we looked at two",
+      "start": 1906.24,
+      "duration": 3.919
+    },
+    {
+      "text": "different approaches. One is a very",
+      "start": 1908.72,
+      "duration": 4.319
+    },
+    {
+      "text": "traditional uh approach in nuclear",
+      "start": 1910.159,
+      "duration": 5.281
+    },
+    {
+      "text": "engineering and it's what they call",
+      "start": 1913.039,
+      "duration": 5.36
+    },
+    {
+      "text": "decompositionbased sensitivity analysis.",
+      "start": 1915.44,
+      "duration": 5.599
+    },
+    {
+      "text": "Separation of variables uh is another",
+      "start": 1918.399,
+      "duration": 5.041
+    },
+    {
+      "text": "description used where you try and",
+      "start": 1921.039,
+      "duration": 6.801
+    },
+    {
+      "text": "unpack the variability in say the drift",
+      "start": 1923.44,
+      "duration": 7.04
+    },
+    {
+      "text": "response or the base sheer response as a",
+      "start": 1927.84,
+      "duration": 6.0
+    },
+    {
+      "text": "function of the time series that you use",
+      "start": 1930.48,
+      "duration": 6.319
+    },
+    {
+      "text": "as the seismic inputs. the horizontal",
+      "start": 1933.84,
+      "duration": 5.52
+    },
+    {
+      "text": "directionality or what we just call max",
+      "start": 1936.799,
+      "duration": 4.72
+    },
+    {
+      "text": "min scaling, the effects of damping and",
+      "start": 1939.36,
+      "duration": 5.039
+    },
+    {
+      "text": "a range of damping. Looking at the",
+      "start": 1941.519,
+      "duration": 5.04
+    },
+    {
+      "text": "effects of structural frequency",
+      "start": 1944.399,
+      "duration": 5.841
+    },
+    {
+      "text": "recognizing that when we determine or we",
+      "start": 1946.559,
+      "duration": 5.681
+    },
+    {
+      "text": "model say a reinforced concrete shear",
+      "start": 1950.24,
+      "duration": 4.96
+    },
+    {
+      "text": "wall, we make some decisions about how",
+      "start": 1952.24,
+      "duration": 5.76
+    },
+    {
+      "text": "stiff is it. Well, the stiffness could",
+      "start": 1955.2,
+      "duration": 6.0
+    },
+    {
+      "text": "vary easily by a factor of three. So",
+      "start": 1958.0,
+      "duration": 5.519
+    },
+    {
+      "text": "somehow we have to include that",
+      "start": 1961.2,
+      "duration": 5.28
+    },
+    {
+      "text": "dispersion in our computation of the",
+      "start": 1963.519,
+      "duration": 5.52
+    },
+    {
+      "text": "dispersion in structural demand. And",
+      "start": 1966.48,
+      "duration": 4.16
+    },
+    {
+      "text": "then last but not least, we have",
+      "start": 1969.039,
+      "duration": 3.76
+    },
+    {
+      "text": "something that's described as model",
+      "start": 1970.64,
+      "duration": 4.56
+    },
+    {
+      "text": "fidelity. A better word could have been",
+      "start": 1972.799,
+      "duration": 5.76
+    },
+    {
+      "text": "chosen. Uh but this is really um a",
+      "start": 1975.2,
+      "duration": 5.68
+    },
+    {
+      "text": "measure of how good do you think your",
+      "start": 1978.559,
+      "duration": 6.321
+    },
+    {
+      "text": "engineering models are. So the first",
+      "start": 1980.88,
+      "duration": 7.36
+    },
+    {
+      "text": "four of the variables here we",
+      "start": 1984.88,
+      "duration": 6.32
+    },
+    {
+      "text": "characterized explicitly. The fifth was",
+      "start": 1988.24,
+      "duration": 6.08
+    },
+    {
+      "text": "engineering judgment. So that was appro",
+      "start": 1991.2,
+      "duration": 5.199
+    },
+    {
+      "text": "approach number one. Approach number",
+      "start": 1994.32,
+      "duration": 4.64
+    },
+    {
+      "text": "two, the more rigorous approach was a",
+      "start": 1996.399,
+      "duration": 6.0
+    },
+    {
+      "text": "Monte Carlo based sensitivity analysis",
+      "start": 1998.96,
+      "duration": 7.68
+    },
+    {
+      "text": "and we randomly sample all of the inputs",
+      "start": 2002.399,
+      "duration": 7.201
+    },
+    {
+      "text": "uh simultaneously and run lots of",
+      "start": 2006.64,
+      "duration": 4.72
+    },
+    {
+      "text": "simulations, tens of thousands of",
+      "start": 2009.6,
+      "duration": 5.6
+    },
+    {
+      "text": "simulations to establish dispersions. So",
+      "start": 2011.36,
+      "duration": 5.76
+    },
+    {
+      "text": "I'm going to present today just the",
+      "start": 2015.2,
+      "duration": 4.0
+    },
+    {
+      "text": "Monte Carlo based calculations and a",
+      "start": 2017.12,
+      "duration": 4.88
+    },
+    {
+      "text": "very small subset of them. So that was",
+      "start": 2019.2,
+      "duration": 5.12
+    },
+    {
+      "text": "elastic response and we did something",
+      "start": 2022.0,
+      "duration": 5.12
+    },
+    {
+      "text": "similar for limit states A, B and C for",
+      "start": 2024.32,
+      "duration": 5.76
+    },
+    {
+      "text": "inelastic response except now we had",
+      "start": 2027.12,
+      "duration": 5.76
+    },
+    {
+      "text": "more variables to work with. We also",
+      "start": 2030.08,
+      "duration": 5.599
+    },
+    {
+      "text": "recognize that the variables of say",
+      "start": 2032.88,
+      "duration": 6.96
+    },
+    {
+      "text": "damping and stiffness and uh posty yield",
+      "start": 2035.679,
+      "duration": 7.041
+    },
+    {
+      "text": "uh harden or hardening stiffness they",
+      "start": 2039.84,
+      "duration": 5.04
+    },
+    {
+      "text": "aren't depend they're not independent",
+      "start": 2042.72,
+      "duration": 4.799
+    },
+    {
+      "text": "they are dependent. So in this case the",
+      "start": 2044.88,
+      "duration": 4.239
+    },
+    {
+      "text": "Monte Carlo based approach was",
+      "start": 2047.519,
+      "duration": 4.241
+    },
+    {
+      "text": "considered rigorous and we ran the",
+      "start": 2049.119,
+      "duration": 4.161
+    },
+    {
+      "text": "decompositionbased",
+      "start": 2051.76,
+      "duration": 4.96
+    },
+    {
+      "text": "sensitivity analysis just to check uh",
+      "start": 2053.28,
+      "duration": 5.52
+    },
+    {
+      "text": "that our numbers were in the appropriate",
+      "start": 2056.72,
+      "duration": 5.08
+    },
+    {
+      "text": "ballpark.",
+      "start": 2058.8,
+      "duration": 3.0
+    },
+    {
+      "text": "So to establish the dispersions in",
+      "start": 2062.72,
+      "duration": 8.32
+    },
+    {
+      "text": "response, we looked at three archotype",
+      "start": 2066.159,
+      "duration": 7.68
+    },
+    {
+      "text": "reactor buildings. The one top left is a",
+      "start": 2071.04,
+      "duration": 5.359
+    },
+    {
+      "text": "high temperature gas reactor similar to",
+      "start": 2073.839,
+      "duration": 5.441
+    },
+    {
+      "text": "what might be built at Energy Northwest.",
+      "start": 2076.399,
+      "duration": 4.881
+    },
+    {
+      "text": "The one bottom left is a horizontally",
+      "start": 2079.28,
+      "duration": 5.2
+    },
+    {
+      "text": "configured uh gas reactor. Uh basic",
+      "start": 2081.28,
+      "duration": 6.319
+    },
+    {
+      "text": "design comes out of MIT. and the other",
+      "start": 2084.48,
+      "duration": 6.56
+    },
+    {
+      "text": "is a molten chloride fast reactor. This",
+      "start": 2087.599,
+      "duration": 5.361
+    },
+    {
+      "text": "is being developed by terror power, the",
+      "start": 2091.04,
+      "duration": 4.559
+    },
+    {
+      "text": "Bill Gates funded startup. So, three",
+      "start": 2092.96,
+      "duration": 4.72
+    },
+    {
+      "text": "fundamentally different buildings. You",
+      "start": 2095.599,
+      "duration": 3.681
+    },
+    {
+      "text": "might say, well, they're all similar and",
+      "start": 2097.68,
+      "duration": 4.8
+    },
+    {
+      "text": "they have uh perimeter shear walls, but",
+      "start": 2099.28,
+      "duration": 6.48
+    },
+    {
+      "text": "nuclear structures are designed for um",
+      "start": 2102.48,
+      "duration": 5.52
+    },
+    {
+      "text": "windborne missiles such as those",
+      "start": 2105.76,
+      "duration": 5.2
+    },
+    {
+      "text": "launched by tornadoes and hurricanes. So",
+      "start": 2108.0,
+      "duration": 6.56
+    },
+    {
+      "text": "by and large you will place a reinforced",
+      "start": 2110.96,
+      "duration": 5.52
+    },
+    {
+      "text": "concrete wall around the perimeter of",
+      "start": 2114.56,
+      "duration": 4.559
+    },
+    {
+      "text": "every nuclear structure. So we worked",
+      "start": 2116.48,
+      "duration": 5.28
+    },
+    {
+      "text": "with nuclear structures for our",
+      "start": 2119.119,
+      "duration": 5.201
+    },
+    {
+      "text": "archetype buildings. We then looked at",
+      "start": 2121.76,
+      "duration": 7.28
+    },
+    {
+      "text": "four sites of these three buildings and",
+      "start": 2124.32,
+      "duration": 7.759
+    },
+    {
+      "text": "we looked at sites in the west and the",
+      "start": 2129.04,
+      "duration": 5.039
+    },
+    {
+      "text": "east. We looked at in the west the",
+      "start": 2132.079,
+      "duration": 4.721
+    },
+    {
+      "text": "Diablo Canyon nuclear generating station",
+      "start": 2134.079,
+      "duration": 5.76
+    },
+    {
+      "text": "in Southern California. We looked at the",
+      "start": 2136.8,
+      "duration": 6.319
+    },
+    {
+      "text": "uh Idaho National Lab um obviously up in",
+      "start": 2139.839,
+      "duration": 5.441
+    },
+    {
+      "text": "the state of Idaho, the Los Alamos",
+      "start": 2143.119,
+      "duration": 4.561
+    },
+    {
+      "text": "National Lab, which is home to a number",
+      "start": 2145.28,
+      "duration": 5.36
+    },
+    {
+      "text": "of nuclear facilities, and the East",
+      "start": 2147.68,
+      "duration": 6.56
+    },
+    {
+      "text": "Tennessee Technology Park ETP, where",
+      "start": 2150.64,
+      "duration": 7.12
+    },
+    {
+      "text": "Chyros Power is building their molten",
+      "start": 2154.24,
+      "duration": 6.48
+    },
+    {
+      "text": "fluoride reactor at this point in time.",
+      "start": 2157.76,
+      "duration": 5.28
+    },
+    {
+      "text": "So, a range of sites, a range of",
+      "start": 2160.72,
+      "duration": 4.32
+    },
+    {
+      "text": "spectral shapes. We wanted to make sure",
+      "start": 2163.04,
+      "duration": 4.079
+    },
+    {
+      "text": "that our results were not biased one way",
+      "start": 2165.04,
+      "duration": 5.12
+    },
+    {
+      "text": "or the other uh in terms of dispersions",
+      "start": 2167.119,
+      "duration": 7.441
+    },
+    {
+      "text": "by a choice of um spectral shape. So",
+      "start": 2170.16,
+      "duration": 7.12
+    },
+    {
+      "text": "through the Monte Carlo simulations,",
+      "start": 2174.56,
+      "duration": 6.0
+    },
+    {
+      "text": "we looked first at limit state D. And",
+      "start": 2177.28,
+      "duration": 4.799
+    },
+    {
+      "text": "there's a lot of information here.",
+      "start": 2180.56,
+      "duration": 3.84
+    },
+    {
+      "text": "Again, don't try and unpack it, but we",
+      "start": 2182.079,
+      "duration": 4.0
+    },
+    {
+      "text": "looked at distributions of the input",
+      "start": 2184.4,
+      "duration": 4.16
+    },
+    {
+      "text": "variables that I described previously.",
+      "start": 2186.079,
+      "duration": 4.241
+    },
+    {
+      "text": "And then we looked at the distribution",
+      "start": 2188.56,
+      "duration": 4.4
+    },
+    {
+      "text": "of structural response variables. Shown",
+      "start": 2190.32,
+      "duration": 6.08
+    },
+    {
+      "text": "here are results for base shear. We have",
+      "start": 2192.96,
+      "duration": 5.28
+    },
+    {
+      "text": "results for roof accelerations, roof",
+      "start": 2196.4,
+      "duration": 3.92
+    },
+    {
+      "text": "drift and the like. They are by and",
+      "start": 2198.24,
+      "duration": 4.48
+    },
+    {
+      "text": "large consistent with what we see in the",
+      "start": 2200.32,
+      "duration": 4.799
+    },
+    {
+      "text": "in the way of dispersions for base",
+      "start": 2202.72,
+      "duration": 5.119
+    },
+    {
+      "text": "shear. But for the Monte Carlo based",
+      "start": 2205.119,
+      "duration": 5.281
+    },
+    {
+      "text": "dispersions uh for this particular",
+      "start": 2207.839,
+      "duration": 4.24
+    },
+    {
+      "text": "example, the high temperature gas",
+      "start": 2210.4,
+      "duration": 3.92
+    },
+    {
+      "text": "reactor building at the site in East",
+      "start": 2212.079,
+      "duration": 6.481
+    },
+    {
+      "text": "Tennessee limit D. we compute a beta or",
+      "start": 2214.32,
+      "duration": 8.4
+    },
+    {
+      "text": "a dispersion of 0.24 and then to that",
+      "start": 2218.56,
+      "duration": 8.88
+    },
+    {
+      "text": "0.24 24 we add a factor for a dispersion",
+      "start": 2222.72,
+      "duration": 7.84
+    },
+    {
+      "text": "for what we call model fidelity and then",
+      "start": 2227.44,
+      "duration": 5.919
+    },
+    {
+      "text": "the final term here the beta subc that",
+      "start": 2230.56,
+      "duration": 6.08
+    },
+    {
+      "text": "is a capacity characterization. So when",
+      "start": 2233.359,
+      "duration": 5.041
+    },
+    {
+      "text": "we establish capacity of say a",
+      "start": 2236.64,
+      "duration": 3.68
+    },
+    {
+      "text": "reinforced concrete shear wall we have a",
+      "start": 2238.4,
+      "duration": 4.0
+    },
+    {
+      "text": "codebased equation to do that. Is that",
+      "start": 2240.32,
+      "duration": 5.36
+    },
+    {
+      "text": "equation right? No. Is it approximately",
+      "start": 2242.4,
+      "duration": 6.08
+    },
+    {
+      "text": "correct? Yes. Uh but there's a",
+      "start": 2245.68,
+      "duration": 5.2
+    },
+    {
+      "text": "dispersion in capacity. So here the beta",
+      "start": 2248.48,
+      "duration": 4.72
+    },
+    {
+      "text": "subc is the dispersion attached to",
+      "start": 2250.88,
+      "duration": 5.199
+    },
+    {
+      "text": "capacity. So uh we follow a traditional",
+      "start": 2253.2,
+      "duration": 5.04
+    },
+    {
+      "text": "approach and we take the square root sum",
+      "start": 2256.079,
+      "duration": 4.881
+    },
+    {
+      "text": "of the squares of the dispersions and we",
+      "start": 2258.24,
+      "duration": 5.04
+    },
+    {
+      "text": "compute a log standard deviation for",
+      "start": 2260.96,
+      "duration": 5.92
+    },
+    {
+      "text": "limit state d of about.3. So we then",
+      "start": 2263.28,
+      "duration": 7.12
+    },
+    {
+      "text": "went through this exercise for uh all",
+      "start": 2266.88,
+      "duration": 7.84
+    },
+    {
+      "text": "three archotype buildings all four sites",
+      "start": 2270.4,
+      "duration": 6.959
+    },
+    {
+      "text": "and you see here the results in green",
+      "start": 2274.72,
+      "duration": 6.96
+    },
+    {
+      "text": "they are remarkably close to.3 all sites",
+      "start": 2277.359,
+      "duration": 6.801
+    },
+    {
+      "text": "all buildings",
+      "start": 2281.68,
+      "duration": 4.64
+    },
+    {
+      "text": "and so we felt with fairly high",
+      "start": 2284.16,
+      "duration": 4.72
+    },
+    {
+      "text": "confidence that we could assign a beta",
+      "start": 2286.32,
+      "duration": 7.36
+    },
+    {
+      "text": "of.3 to limit state d elastic response",
+      "start": 2288.88,
+      "duration": 7.84
+    },
+    {
+      "text": "and then we went through many other",
+      "start": 2293.68,
+      "duration": 5.12
+    },
+    {
+      "text": "simulations. Again, just some are shown",
+      "start": 2296.72,
+      "duration": 5.04
+    },
+    {
+      "text": "here. Moving on to limit state A, which",
+      "start": 2298.8,
+      "duration": 7.12
+    },
+    {
+      "text": "is large story drifts. And again, using",
+      "start": 2301.76,
+      "duration": 7.04
+    },
+    {
+      "text": "Monte Carlo simulations, we built for",
+      "start": 2305.92,
+      "duration": 6.56
+    },
+    {
+      "text": "the simulations shown here 300 backbone",
+      "start": 2308.8,
+      "duration": 5.52
+    },
+    {
+      "text": "curves for the reinforced concrete shear",
+      "start": 2312.48,
+      "duration": 5.2
+    },
+    {
+      "text": "walls. All attached to dispersions in",
+      "start": 2314.32,
+      "duration": 6.48
+    },
+    {
+      "text": "initial stiffness, posterial stiffness,",
+      "start": 2317.68,
+      "duration": 6.56
+    },
+    {
+      "text": "and final strength. And that's cartooned",
+      "start": 2320.8,
+      "duration": 7.36
+    },
+    {
+      "text": "by the image bottom left. So we went",
+      "start": 2324.24,
+      "duration": 6.0
+    },
+    {
+      "text": "through these Monte Carlo simulations",
+      "start": 2328.16,
+      "duration": 4.48
+    },
+    {
+      "text": "for the different buildings at the",
+      "start": 2330.24,
+      "duration": 4.72
+    },
+    {
+      "text": "different sites for limit states A, B,",
+      "start": 2332.64,
+      "duration": 6.56
+    },
+    {
+      "text": "and C. And we focused here on",
+      "start": 2334.96,
+      "duration": 6.0
+    },
+    {
+      "text": "essentially drift response that being",
+      "start": 2339.2,
+      "duration": 4.159
+    },
+    {
+      "text": "the best measure of damage we felt for",
+      "start": 2340.96,
+      "duration": 5.04
+    },
+    {
+      "text": "the reinforced concrete shear walls and",
+      "start": 2343.359,
+      "duration": 4.321
+    },
+    {
+      "text": "followed the same process that I",
+      "start": 2346.0,
+      "duration": 4.16
+    },
+    {
+      "text": "described just a few moments ago. And we",
+      "start": 2347.68,
+      "duration": 6.32
+    },
+    {
+      "text": "landed at a beta of about 0.5 for limit",
+      "start": 2350.16,
+      "duration": 7.12
+    },
+    {
+      "text": "state A. So this is large defamations",
+      "start": 2354.0,
+      "duration": 6.56
+    },
+    {
+      "text": "limit state A beta of.5",
+      "start": 2357.28,
+      "duration": 6.4
+    },
+    {
+      "text": "smaller defamations elastic response",
+      "start": 2360.56,
+      "duration": 6.0
+    },
+    {
+      "text": "limit state D.3",
+      "start": 2363.68,
+      "duration": 5.52
+    },
+    {
+      "text": "and we ran some sample calculations in",
+      "start": 2366.56,
+      "duration": 5.44
+    },
+    {
+      "text": "the middle for uh limit states B and C",
+      "start": 2369.2,
+      "duration": 6.72
+    },
+    {
+      "text": "and they landed between the.3 and the.5.",
+      "start": 2372.0,
+      "duration": 6.079
+    },
+    {
+      "text": "So now we felt we had a reasonable",
+      "start": 2375.92,
+      "duration": 4.88
+    },
+    {
+      "text": "handle on the range of dispersions for",
+      "start": 2378.079,
+      "duration": 4.721
+    },
+    {
+      "text": "the four limit states. So that's",
+      "start": 2380.8,
+      "duration": 3.76
+    },
+    {
+      "text": "ingredient number one to our risk",
+      "start": 2382.8,
+      "duration": 3.279
+    },
+    {
+      "text": "calculation.",
+      "start": 2384.56,
+      "duration": 4.559
+    },
+    {
+      "text": "Ingredient number two was slopes on",
+      "start": 2386.079,
+      "duration": 5.201
+    },
+    {
+      "text": "hazard curves.",
+      "start": 2389.119,
+      "duration": 5.841
+    },
+    {
+      "text": "So we looked at 24 sites of nuclear",
+      "start": 2391.28,
+      "duration": 6.88
+    },
+    {
+      "text": "facilities across the United States. We",
+      "start": 2394.96,
+      "duration": 5.44
+    },
+    {
+      "text": "didn't discriminate west versus east. We",
+      "start": 2398.16,
+      "duration": 4.56
+    },
+    {
+      "text": "have 12 of each. although most of the",
+      "start": 2400.4,
+      "duration": 4.56
+    },
+    {
+      "text": "nuclear facilities in the United States",
+      "start": 2402.72,
+      "duration": 4.56
+    },
+    {
+      "text": "at this point in time are in the eastern",
+      "start": 2404.96,
+      "duration": 4.0
+    },
+    {
+      "text": "US.",
+      "start": 2407.28,
+      "duration": 4.48
+    },
+    {
+      "text": "And so we looked at characterizing",
+      "start": 2408.96,
+      "duration": 6.639
+    },
+    {
+      "text": "slopes on hazard curves.",
+      "start": 2411.76,
+      "duration": 6.24
+    },
+    {
+      "text": "And this is a really busy figure. So",
+      "start": 2415.599,
+      "duration": 4.401
+    },
+    {
+      "text": "again, don't try and unpack it. What's",
+      "start": 2418.0,
+      "duration": 5.52
+    },
+    {
+      "text": "shown here is 1,584",
+      "start": 2420.0,
+      "duration": 7.28
+    },
+    {
+      "text": "calculations of a subar spanning three",
+      "start": 2423.52,
+      "duration": 6.8
+    },
+    {
+      "text": "seismic design categories and two soil",
+      "start": 2427.28,
+      "duration": 7.52
+    },
+    {
+      "text": "types and 24 sites. So",
+      "start": 2430.32,
+      "duration": 7.519
+    },
+    {
+      "text": "the point to note here is we wanted to",
+      "start": 2434.8,
+      "duration": 5.84
+    },
+    {
+      "text": "get a handle on the range and the range",
+      "start": 2437.839,
+      "duration": 4.881
+    },
+    {
+      "text": "is typically between about two and a",
+      "start": 2440.64,
+      "duration": 5.36
+    },
+    {
+      "text": "half and four. Some of the extreme cases",
+      "start": 2442.72,
+      "duration": 5.68
+    },
+    {
+      "text": "for sites of very low seismic hazard,",
+      "start": 2446.0,
+      "duration": 4.8
+    },
+    {
+      "text": "you can get up to a a slope ratio of",
+      "start": 2448.4,
+      "duration": 4.24
+    },
+    {
+      "text": "about six,",
+      "start": 2450.8,
+      "duration": 4.799
+    },
+    {
+      "text": "but the seismic hazard is low. So, we",
+      "start": 2452.64,
+      "duration": 5.04
+    },
+    {
+      "text": "needed to unpack all of this in order to",
+      "start": 2455.599,
+      "duration": 5.921
+    },
+    {
+      "text": "come up with a design recommendation.",
+      "start": 2457.68,
+      "duration": 5.6
+    },
+    {
+      "text": "But long story short, we have a lot of",
+      "start": 2461.52,
+      "duration": 4.319
+    },
+    {
+      "text": "data, more data than I think anyone else",
+      "start": 2463.28,
+      "duration": 5.36
+    },
+    {
+      "text": "has collected to date. So, we had a",
+      "start": 2465.839,
+      "duration": 4.801
+    },
+    {
+      "text": "handle on the range of beta. we have a",
+      "start": 2468.64,
+      "duration": 4.88
+    },
+    {
+      "text": "handle on the range of the uh slope on",
+      "start": 2470.64,
+      "duration": 5.439
+    },
+    {
+      "text": "the hazard curve.",
+      "start": 2473.52,
+      "duration": 5.559
+    },
+    {
+      "text": "So",
+      "start": 2476.079,
+      "duration": 3.0
+    },
+    {
+      "text": "getting to the end point, we said, is",
+      "start": 2479.76,
+      "duration": 8.0
+    },
+    {
+      "text": "there a simple way to establish a design",
+      "start": 2483.92,
+      "duration": 7.28
+    },
+    {
+      "text": "basis spectrum? Is there a simple way to",
+      "start": 2487.76,
+      "duration": 6.319
+    },
+    {
+      "text": "establish an assessment level spectrum?",
+      "start": 2491.2,
+      "duration": 5.2
+    },
+    {
+      "text": "Again, the design based spectrum is used",
+      "start": 2494.079,
+      "duration": 5.121
+    },
+    {
+      "text": "for that design. You have to demonstrate",
+      "start": 2496.4,
+      "duration": 5.84
+    },
+    {
+      "text": "that your design uh achieves the",
+      "start": 2499.2,
+      "duration": 4.96
+    },
+    {
+      "text": "appropriate limit state. If it's elastic",
+      "start": 2502.24,
+      "duration": 4.56
+    },
+    {
+      "text": "response, that's straightforward. If it",
+      "start": 2504.16,
+      "duration": 5.52
+    },
+    {
+      "text": "is inelastic response, then perhaps you",
+      "start": 2506.8,
+      "duration": 4.96
+    },
+    {
+      "text": "use ASC41",
+      "start": 2509.68,
+      "duration": 4.96
+    },
+    {
+      "text": "and the M factors that are in that",
+      "start": 2511.76,
+      "duration": 6.319
+    },
+    {
+      "text": "document to develop a design. Once you",
+      "start": 2514.64,
+      "duration": 5.76
+    },
+    {
+      "text": "have a design based on design basis",
+      "start": 2518.079,
+      "duration": 6.321
+    },
+    {
+      "text": "shaking, you then assess that design for",
+      "start": 2520.4,
+      "duration": 6.24
+    },
+    {
+      "text": "uh shaking consistent with a spectrum",
+      "start": 2524.4,
+      "duration": 5.199
+    },
+    {
+      "text": "with ordinance that are 150% of the",
+      "start": 2526.64,
+      "duration": 5.84
+    },
+    {
+      "text": "design basis spectrum.",
+      "start": 2529.599,
+      "duration": 5.361
+    },
+    {
+      "text": "So I'll let you try and unpack all of",
+      "start": 2532.48,
+      "duration": 4.56
+    },
+    {
+      "text": "this data. There are lots of data points",
+      "start": 2534.96,
+      "duration": 6.08
+    },
+    {
+      "text": "here. uh the images on in the top row,",
+      "start": 2537.04,
+      "duration": 6.559
+    },
+    {
+      "text": "design scale factors and assessment",
+      "start": 2541.04,
+      "duration": 4.64
+    },
+    {
+      "text": "scale factors",
+      "start": 2543.599,
+      "duration": 4.401
+    },
+    {
+      "text": "for the western United States, the 12",
+      "start": 2545.68,
+      "duration": 6.32
+    },
+    {
+      "text": "sites. And so we have in each of these",
+      "start": 2548.0,
+      "duration": 6.48
+    },
+    {
+      "text": "figures about 4,000 data points for 12",
+      "start": 2552.0,
+      "duration": 5.28
+    },
+    {
+      "text": "sites, two soil types, three seismic",
+      "start": 2554.48,
+      "duration": 5.52
+    },
+    {
+      "text": "design categories, 11 periods, and five",
+      "start": 2557.28,
+      "duration": 5.72
+    },
+    {
+      "text": "dispersions.",
+      "start": 2560.0,
+      "duration": 3.0
+    },
+    {
+      "text": "and and in the bottom uh two images we",
+      "start": 2563.52,
+      "duration": 5.36
+    },
+    {
+      "text": "have information for the central and",
+      "start": 2567.2,
+      "duration": 5.44
+    },
+    {
+      "text": "eastern United States. The takeaway here",
+      "start": 2568.88,
+      "duration": 6.8
+    },
+    {
+      "text": "is that if you choose a scale factor of",
+      "start": 2572.64,
+      "duration": 5.439
+    },
+    {
+      "text": "about 0.55",
+      "start": 2575.68,
+      "duration": 6.0
+    },
+    {
+      "text": "for the design scale factor you'll see",
+      "start": 2578.079,
+      "duration": 6.641
+    },
+    {
+      "text": "that that encompasses most sites in the",
+      "start": 2581.68,
+      "duration": 5.919
+    },
+    {
+      "text": "United States. Importantly the range on",
+      "start": 2584.72,
+      "duration": 5.119
+    },
+    {
+      "text": "that scale factor I look at plus and",
+      "start": 2587.599,
+      "duration": 6.561
+    },
+    {
+      "text": "minus one sigma the minus one sigma the",
+      "start": 2589.839,
+      "duration": 7.76
+    },
+    {
+      "text": "scale factor is 044 the plus one sigma",
+      "start": 2594.16,
+      "duration": 5.439
+    },
+    {
+      "text": "is 0.55",
+      "start": 2597.599,
+      "duration": 4.561
+    },
+    {
+      "text": "and that's in the western United States",
+      "start": 2599.599,
+      "duration": 4.801
+    },
+    {
+      "text": "when I move to the eastern United States",
+      "start": 2602.16,
+      "duration": 4.4
+    },
+    {
+      "text": "the range is42",
+      "start": 2604.4,
+      "duration": 5.12
+    },
+    {
+      "text": "uh to 0.52",
+      "start": 2606.56,
+      "duration": 4.72
+    },
+    {
+      "text": "when I get to the assessment scale",
+      "start": 2609.52,
+      "duration": 4.48
+    },
+    {
+      "text": "factor again I've got a range of about",
+      "start": 2611.28,
+      "duration": 6.64
+    },
+    {
+      "text": "71 to 08 in the western United States,",
+      "start": 2614.0,
+      "duration": 8.48
+    },
+    {
+      "text": "68 to 75 in the eastern United States.",
+      "start": 2617.92,
+      "duration": 6.56
+    },
+    {
+      "text": "For for those of you that work in ground",
+      "start": 2622.48,
+      "duration": 5.76
+    },
+    {
+      "text": "motion, and I know Professor Burman has,",
+      "start": 2624.48,
+      "duration": 7.2
+    },
+    {
+      "text": "Professor Lowe's has, there the ground",
+      "start": 2628.24,
+      "duration": 5.52
+    },
+    {
+      "text": "motion changes about every 3 years",
+      "start": 2631.68,
+      "duration": 5.2
+    },
+    {
+      "text": "consistent with USGS funding and it",
+      "start": 2633.76,
+      "duration": 6.079
+    },
+    {
+      "text": "bounces around plus - 10, 15% every",
+      "start": 2636.88,
+      "duration": 4.88
+    },
+    {
+      "text": "assessment.",
+      "start": 2639.839,
+      "duration": 4.24
+    },
+    {
+      "text": "It just is what it is and it's been that",
+      "start": 2641.76,
+      "duration": 5.2
+    },
+    {
+      "text": "way since I was your age, which is a",
+      "start": 2644.079,
+      "duration": 6.0
+    },
+    {
+      "text": "long time ago. But the point here is we",
+      "start": 2646.96,
+      "duration": 5.84
+    },
+    {
+      "text": "can try and fine-tune a calculation",
+      "start": 2650.079,
+      "duration": 6.401
+    },
+    {
+      "text": "process or we can recognize that there's",
+      "start": 2652.8,
+      "duration": 6.88
+    },
+    {
+      "text": "uncertainty in the computations and make",
+      "start": 2656.48,
+      "duration": 5.76
+    },
+    {
+      "text": "some engineering judgments. So on the",
+      "start": 2659.68,
+      "duration": 6.0
+    },
+    {
+      "text": "basis of all of this information, we are",
+      "start": 2662.24,
+      "duration": 5.44
+    },
+    {
+      "text": "landing",
+      "start": 2665.68,
+      "duration": 4.48
+    },
+    {
+      "text": "as follows.",
+      "start": 2667.68,
+      "duration": 6.48
+    },
+    {
+      "text": "So we believe we can replace",
+      "start": 2670.16,
+      "duration": 6.4
+    },
+    {
+      "text": "much of the calculation process that we",
+      "start": 2674.16,
+      "duration": 5.84
+    },
+    {
+      "text": "planned six months ago",
+      "start": 2676.56,
+      "duration": 6.08
+    },
+    {
+      "text": "where one would have been obliged to",
+      "start": 2680.0,
+      "duration": 4.16
+    },
+    {
+      "text": "establish",
+      "start": 2682.64,
+      "duration": 4.959
+    },
+    {
+      "text": "dispersions which would have required a",
+      "start": 2684.16,
+      "duration": 6.72
+    },
+    {
+      "text": "knowledgeable engineer to spend probably",
+      "start": 2687.599,
+      "duration": 6.641
+    },
+    {
+      "text": "a couple of months taking an archotype",
+      "start": 2690.88,
+      "duration": 5.439
+    },
+    {
+      "text": "building looking at different sites",
+      "start": 2694.24,
+      "duration": 5.599
+    },
+    {
+      "text": "establishing dispersions in a response.",
+      "start": 2696.319,
+      "duration": 7.681
+    },
+    {
+      "text": "We think we're bracketed.3 to.5.",
+      "start": 2699.839,
+      "duration": 5.441
+    },
+    {
+      "text": "And then you need to work with the",
+      "start": 2704.0,
+      "duration": 3.119
+    },
+    {
+      "text": "geotechnical engineer to figure out what",
+      "start": 2705.28,
+      "duration": 3.76
+    },
+    {
+      "text": "the slopes on the hazard curves are and",
+      "start": 2707.119,
+      "duration": 4.081
+    },
+    {
+      "text": "where you'd like to place this",
+      "start": 2709.04,
+      "duration": 4.72
+    },
+    {
+      "text": "particular structure and which hazard",
+      "start": 2711.2,
+      "duration": 5.28
+    },
+    {
+      "text": "curve do you use. Is it attached to five",
+      "start": 2713.76,
+      "duration": 4.8
+    },
+    {
+      "text": "hertz, three hertz? You don't know the",
+      "start": 2716.48,
+      "duration": 6.08
+    },
+    {
+      "text": "period of your structure that well.",
+      "start": 2718.56,
+      "duration": 7.279
+    },
+    {
+      "text": "What we showed was that over a pretty",
+      "start": 2722.56,
+      "duration": 5.68
+    },
+    {
+      "text": "tight range",
+      "start": 2725.839,
+      "duration": 6.401
+    },
+    {
+      "text": "um of scale factor we embraced a beta",
+      "start": 2728.24,
+      "duration": 7.04
+    },
+    {
+      "text": "of.3 to a beta of.5 and slopes on the",
+      "start": 2732.24,
+      "duration": 6.4
+    },
+    {
+      "text": "hazard curve from about 2 to six.",
+      "start": 2735.28,
+      "duration": 5.039
+    },
+    {
+      "text": "So long story short didn't really",
+      "start": 2738.64,
+      "duration": 4.88
+    },
+    {
+      "text": "matter. So what we are going to propose",
+      "start": 2740.319,
+      "duration": 6.321
+    },
+    {
+      "text": "is that uh one generate a design",
+      "start": 2743.52,
+      "duration": 5.839
+    },
+    {
+      "text": "response spectrum using a scale factor",
+      "start": 2746.64,
+      "duration": 5.28
+    },
+    {
+      "text": "not of 0.5 as the text indicates but",
+      "start": 2749.359,
+      "duration": 5.521
+    },
+    {
+      "text": "rather 0.55. So you generate a uniform",
+      "start": 2751.92,
+      "duration": 5.36
+    },
+    {
+      "text": "hazard response spectrum at your target",
+      "start": 2754.88,
+      "duration": 5.04
+    },
+    {
+      "text": "performance goal and you multiply the",
+      "start": 2757.28,
+      "duration": 5.52
+    },
+    {
+      "text": "ordinance by 0.55 to establish a design",
+      "start": 2759.92,
+      "duration": 5.439
+    },
+    {
+      "text": "basis spectrum. To generate the",
+      "start": 2762.8,
+      "duration": 4.799
+    },
+    {
+      "text": "assessment response spectrum, you take",
+      "start": 2765.359,
+      "duration": 4.161
+    },
+    {
+      "text": "the design response spectrum and you",
+      "start": 2767.599,
+      "duration": 4.24
+    },
+    {
+      "text": "scale the values up by factor of one and",
+      "start": 2769.52,
+      "duration": 5.2
+    },
+    {
+      "text": "a half and you then execute your",
+      "start": 2771.839,
+      "duration": 6.48
+    },
+    {
+      "text": "assessment using that so derived uh",
+      "start": 2774.72,
+      "duration": 6.8
+    },
+    {
+      "text": "assessment response spectrum. So the",
+      "start": 2778.319,
+      "duration": 5.04
+    },
+    {
+      "text": "purpose here was to try and simplify a",
+      "start": 2781.52,
+      "duration": 5.2
+    },
+    {
+      "text": "process to the degree possible. We think",
+      "start": 2783.359,
+      "duration": 5.681
+    },
+    {
+      "text": "we've done it. But this will enable",
+      "start": 2786.72,
+      "duration": 5.28
+    },
+    {
+      "text": "riskinformed performance-based seismic",
+      "start": 2789.04,
+      "duration": 5.44
+    },
+    {
+      "text": "design of nuclear facilities which will",
+      "start": 2792.0,
+      "duration": 6.319
+    },
+    {
+      "text": "be a first on the planet and uh I'm",
+      "start": 2794.48,
+      "duration": 7.2
+    },
+    {
+      "text": "really happy that ASCE is the first of",
+      "start": 2798.319,
+      "duration": 5.28
+    },
+    {
+      "text": "the standards uh development",
+      "start": 2801.68,
+      "duration": 4.159
+    },
+    {
+      "text": "organizations to actually get this done.",
+      "start": 2803.599,
+      "duration": 4.72
+    },
+    {
+      "text": "So I think we have a good handle on how",
+      "start": 2805.839,
+      "duration": 4.641
+    },
+    {
+      "text": "to execute riskinformed",
+      "start": 2808.319,
+      "duration": 4.641
+    },
+    {
+      "text": "performance-based seismic design. We",
+      "start": 2810.48,
+      "duration": 5.76
+    },
+    {
+      "text": "stand here on the shoulders of work of",
+      "start": 2812.96,
+      "duration": 5.68
+    },
+    {
+      "text": "folks like Alan Cornell and Bob Kennedy",
+      "start": 2816.24,
+      "duration": 5.599
+    },
+    {
+      "text": "and their work in the 1970s and 1980s.",
+      "start": 2818.64,
+      "duration": 6.32
+    },
+    {
+      "text": "We take full advantage of the work done",
+      "start": 2821.839,
+      "duration": 6.401
+    },
+    {
+      "text": "in the early '90s on FEMA 273 and FEMA",
+      "start": 2824.96,
+      "duration": 6.879
+    },
+    {
+      "text": "274 and more recent work done to advance",
+      "start": 2828.24,
+      "duration": 8.8
+    },
+    {
+      "text": "those PBD procedures uh in ASC41. So for",
+      "start": 2831.839,
+      "duration": 6.961
+    },
+    {
+      "text": "those of you that take a class in",
+      "start": 2837.04,
+      "duration": 4.079
+    },
+    {
+      "text": "earthquake engineering and have the",
+      "start": 2838.8,
+      "duration": 5.84
+    },
+    {
+      "text": "opportunity to take a look at ASC 41,",
+      "start": 2841.119,
+      "duration": 6.161
+    },
+    {
+      "text": "it's certainly become more complicated",
+      "start": 2844.64,
+      "duration": 4.719
+    },
+    {
+      "text": "with the passing of the years. I'm not",
+      "start": 2847.28,
+      "duration": 3.92
+    },
+    {
+      "text": "sure that makes it any better or any",
+      "start": 2849.359,
+      "duration": 5.681
+    },
+    {
+      "text": "worse, but there is a well-defined",
+      "start": 2851.2,
+      "duration": 8.08
+    },
+    {
+      "text": "process to characterize the performance",
+      "start": 2855.04,
+      "duration": 6.0
+    },
+    {
+      "text": "of a building. And at the end of the",
+      "start": 2859.28,
+      "duration": 3.839
+    },
+    {
+      "text": "day, a reinforced concrete nuclear",
+      "start": 2861.04,
+      "duration": 4.16
+    },
+    {
+      "text": "structure such as those three that I",
+      "start": 2863.119,
+      "duration": 4.0
+    },
+    {
+      "text": "showed you a little earlier, they're",
+      "start": 2865.2,
+      "duration": 4.0
+    },
+    {
+      "text": "just buildings. Nothing more, nothing",
+      "start": 2867.119,
+      "duration": 4.401
+    },
+    {
+      "text": "less.",
+      "start": 2869.2,
+      "duration": 7.919
+    },
+    {
+      "text": "So with that, um, the chapter did 95%",
+      "start": 2871.52,
+      "duration": 8.48
+    },
+    {
+      "text": "of the analysis work I presented today",
+      "start": 2877.119,
+      "duration": 5.361
+    },
+    {
+      "text": "in just a couple of months. Uh, Sherath",
+      "start": 2880.0,
+      "duration": 5.52
+    },
+    {
+      "text": "Pari, he's a research assistant",
+      "start": 2882.48,
+      "duration": 6.08
+    },
+    {
+      "text": "professor at UB. a colleague Brian",
+      "start": 2885.52,
+      "duration": 5.36
+    },
+    {
+      "text": "McDonald at Exponent in Southern",
+      "start": 2888.56,
+      "duration": 4.96
+    },
+    {
+      "text": "California. Three other PhD students",
+      "start": 2890.88,
+      "duration": 5.6
+    },
+    {
+      "text": "Faizan Mia, Kavia Lal and Ching Ching",
+      "start": 2893.52,
+      "duration": 7.28
+    },
+    {
+      "text": "Yo, colleagues at Southern Company. Um,",
+      "start": 2896.48,
+      "duration": 7.599
+    },
+    {
+      "text": "SGH uh I think some in the audience will",
+      "start": 2900.8,
+      "duration": 6.799
+    },
+    {
+      "text": "know uh Ron Hamburger, Fred Grant,",
+      "start": 2904.079,
+      "duration": 6.24
+    },
+    {
+      "text": "Muhammad Tat, and Ben Cosb. They have",
+      "start": 2907.599,
+      "duration": 5.201
+    },
+    {
+      "text": "been key players in performance-based",
+      "start": 2910.319,
+      "duration": 4.081
+    },
+    {
+      "text": "design of nuclear structures for a",
+      "start": 2912.8,
+      "duration": 3.84
+    },
+    {
+      "text": "couple of decades. and my colleague Jack",
+      "start": 2914.4,
+      "duration": 5.76
+    },
+    {
+      "text": "Mey at UC Berkeley and my past uh",
+      "start": 2916.64,
+      "duration": 5.76
+    },
+    {
+      "text": "friends and colleagues Alan Cornell and",
+      "start": 2920.16,
+      "duration": 4.64
+    },
+    {
+      "text": "Bob Kennedy. So, thank you. I don't",
+      "start": 2922.4,
+      "duration": 5.679
+    },
+    {
+      "text": "think I went over Professor Los and I'd",
+      "start": 2924.8,
+      "duration": 7.24
+    },
+    {
+      "text": "be happy to take some questions.",
+      "start": 2928.079,
+      "duration": 3.961
+    },
+    {
+      "text": "Please. First of all, thanks for the",
+      "start": 2943.44,
+      "duration": 4.879
+    },
+    {
+      "text": "talk. You're welcome. Second, I have a",
+      "start": 2945.839,
+      "duration": 4.24
+    },
+    {
+      "text": "question which the answer is probably",
+      "start": 2948.319,
+      "duration": 3.76
+    },
+    {
+      "text": "going to be due to all those beta",
+      "start": 2950.079,
+      "duration": 6.161
+    },
+    {
+      "text": "factors, but I was wondering in AS7,",
+      "start": 2952.079,
+      "duration": 5.841
+    },
+    {
+      "text": "especially if you do equivalent lateral",
+      "start": 2956.24,
+      "duration": 4.24
+    },
+    {
+      "text": "forces, you have those R factors change",
+      "start": 2957.92,
+      "duration": 5.04
+    },
+    {
+      "text": "based on what your structural system is.",
+      "start": 2960.48,
+      "duration": 4.639
+    },
+    {
+      "text": "I was wondering is there anything",
+      "start": 2962.96,
+      "duration": 4.72
+    },
+    {
+      "text": "specific in there to account for like if",
+      "start": 2965.119,
+      "duration": 4.24
+    },
+    {
+      "text": "you're going with like what whatever",
+      "start": 2967.68,
+      "duration": 5.2
+    },
+    {
+      "text": "your medicine system is, right? uh in",
+      "start": 2969.359,
+      "duration": 6.48
+    },
+    {
+      "text": "the same way or is it just very specific",
+      "start": 2972.88,
+      "duration": 5.679
+    },
+    {
+      "text": "from sight to sight? So for nuclear",
+      "start": 2975.839,
+      "duration": 5.361
+    },
+    {
+      "text": "structures, you're guaranteed to be",
+      "start": 2978.559,
+      "duration": 6.161
+    },
+    {
+      "text": "working with sheer walls in part because",
+      "start": 2981.2,
+      "duration": 5.359
+    },
+    {
+      "text": "you have a perimeter or you have a",
+      "start": 2984.72,
+      "duration": 4.8
+    },
+    {
+      "text": "building envelope that's going to be 300",
+      "start": 2986.559,
+      "duration": 5.361
+    },
+    {
+      "text": "mm of reinforced concrete, not for",
+      "start": 2989.52,
+      "duration": 5.92
+    },
+    {
+      "text": "reasons of resisting seismic forces,",
+      "start": 2991.92,
+      "duration": 5.919
+    },
+    {
+      "text": "just to deal with windboard missiles and",
+      "start": 2995.44,
+      "duration": 5.28
+    },
+    {
+      "text": "the like. So that's kind of a given. So",
+      "start": 2997.839,
+      "duration": 5.76
+    },
+    {
+      "text": "we're able to shape the analysis work",
+      "start": 3000.72,
+      "duration": 5.119
+    },
+    {
+      "text": "that I've presented today around",
+      "start": 3003.599,
+      "duration": 5.441
+    },
+    {
+      "text": "reinforced concrete shield walls. So if",
+      "start": 3005.839,
+      "duration": 4.801
+    },
+    {
+      "text": "you were to come up with a design that",
+      "start": 3009.04,
+      "duration": 4.319
+    },
+    {
+      "text": "somehow did not require attention being",
+      "start": 3010.64,
+      "duration": 5.679
+    },
+    {
+      "text": "paid to windboard missiles, then perhaps",
+      "start": 3013.359,
+      "duration": 6.48
+    },
+    {
+      "text": "you pivot to concrete moment frames or",
+      "start": 3016.319,
+      "duration": 6.881
+    },
+    {
+      "text": "pre-cast concrete elements. But so R",
+      "start": 3019.839,
+      "duration": 6.961
+    },
+    {
+      "text": "factors as you point out there's the you",
+      "start": 3023.2,
+      "duration": 4.879
+    },
+    {
+      "text": "if you go back and look at the history",
+      "start": 3026.8,
+      "duration": 4.319
+    },
+    {
+      "text": "of R factors and there's a report ATC19",
+      "start": 3028.079,
+      "duration": 5.841
+    },
+    {
+      "text": "that traces the history started out with",
+      "start": 3031.119,
+      "duration": 5.361
+    },
+    {
+      "text": "four seismic framing systems in the SEO",
+      "start": 3033.92,
+      "duration": 5.199
+    },
+    {
+      "text": "blue book in 1958 and I think there are",
+      "start": 3036.48,
+      "duration": 5.52
+    },
+    {
+      "text": "about 150 framing systems nowadays so",
+      "start": 3039.119,
+      "duration": 7.521
+    },
+    {
+      "text": "they've grown exponentially but um",
+      "start": 3042.0,
+      "duration": 8.319
+    },
+    {
+      "text": "the RF factors are system level uh",
+      "start": 3046.64,
+      "duration": 8.08
+    },
+    {
+      "text": "modifiers the seismic forces um",
+      "start": 3050.319,
+      "duration": 6.401
+    },
+    {
+      "text": "tangentially related to what we've done",
+      "start": 3054.72,
+      "duration": 4.08
+    },
+    {
+      "text": "here.",
+      "start": 3056.72,
+      "duration": 4.96
+    },
+    {
+      "text": "You're welcome.",
+      "start": 3058.8,
+      "duration": 4.64
+    },
+    {
+      "text": "Please. Uh so the assumption that",
+      "start": 3061.68,
+      "duration": 4.72
+    },
+    {
+      "text": "they're concrete structures I guess",
+      "start": 3063.44,
+      "duration": 5.28
+    },
+    {
+      "text": "comes with a certain level of scale of",
+      "start": 3066.4,
+      "duration": 5.439
+    },
+    {
+      "text": "the nuclear production. We talked about",
+      "start": 3068.72,
+      "duration": 5.44
+    },
+    {
+      "text": "megawatt systems up to gigawatt system.",
+      "start": 3071.839,
+      "duration": 5.121
+    },
+    {
+      "text": "So with you know the truck size nuclear",
+      "start": 3074.16,
+      "duration": 6.48
+    },
+    {
+      "text": "production those aren't necessarily um",
+      "start": 3076.96,
+      "duration": 5.599
+    },
+    {
+      "text": "require a building dedicated to just",
+      "start": 3080.64,
+      "duration": 3.6
+    },
+    {
+      "text": "their function they could be a larger",
+      "start": 3082.559,
+      "duration": 3.28
+    },
+    {
+      "text": "building that just happens to have a",
+      "start": 3084.24,
+      "duration": 6.24
+    },
+    {
+      "text": "nuclear producer in them or is that not",
+      "start": 3085.839,
+      "duration": 7.121
+    },
+    {
+      "text": "common enough? The it depends on the",
+      "start": 3090.48,
+      "duration": 6.16
+    },
+    {
+      "text": "micro reactor. So good question. Um",
+      "start": 3092.96,
+      "duration": 6.72
+    },
+    {
+      "text": "these reactors will have to be shielded.",
+      "start": 3096.64,
+      "duration": 5.04
+    },
+    {
+      "text": "The cheapest shielding is going to be",
+      "start": 3099.68,
+      "duration": 5.76
+    },
+    {
+      "text": "reinforced concrete. Um and so again",
+      "start": 3101.68,
+      "duration": 6.72
+    },
+    {
+      "text": "you're dealing with a stiff framing",
+      "start": 3105.44,
+      "duration": 4.8
+    },
+    {
+      "text": "system.",
+      "start": 3108.4,
+      "duration": 3.52
+    },
+    {
+      "text": "So",
+      "start": 3110.24,
+      "duration": 3.68
+    },
+    {
+      "text": "unless you seismically isolate and",
+      "start": 3111.92,
+      "duration": 5.04
+    },
+    {
+      "text": "that's another talk alto together um",
+      "start": 3113.92,
+      "duration": 4.48
+    },
+    {
+      "text": "you're dealing with stiff framing",
+      "start": 3116.96,
+      "duration": 4.32
+    },
+    {
+      "text": "system. So it's my opinion that the",
+      "start": 3118.4,
+      "duration": 4.8
+    },
+    {
+      "text": "dispersions that we calculated for limit",
+      "start": 3121.28,
+      "duration": 4.799
+    },
+    {
+      "text": "state D and limit state A whether you're",
+      "start": 3123.2,
+      "duration": 6.96
+    },
+    {
+      "text": "using uh steel shear walls as a uh a",
+      "start": 3126.079,
+      "duration": 5.841
+    },
+    {
+      "text": "framing system reinforced concrete shear",
+      "start": 3130.16,
+      "duration": 4.399
+    },
+    {
+      "text": "walls pre-cast elements it'll be stiff",
+      "start": 3131.92,
+      "duration": 5.28
+    },
+    {
+      "text": "and uh so the calculations would still",
+      "start": 3134.559,
+      "duration": 5.8
+    },
+    {
+      "text": "be appropriate",
+      "start": 3137.2,
+      "duration": 3.159
+    },
+    {
+      "text": "but again the material at risk in a",
+      "start": 3141.359,
+      "duration": 6.321
+    },
+    {
+      "text": "micro reactor is uh as in term measured",
+      "start": 3143.76,
+      "duration": 6.24
+    },
+    {
+      "text": "in terms of radio possible radionuclide",
+      "start": 3147.68,
+      "duration": 5.12
+    },
+    {
+      "text": "release is small by comparison with a",
+      "start": 3150.0,
+      "duration": 5.68
+    },
+    {
+      "text": "gigawatt scale reactor. Both are both",
+      "start": 3152.8,
+      "duration": 4.799
+    },
+    {
+      "text": "are much smaller than you might imagine,",
+      "start": 3155.68,
+      "duration": 4.0
+    },
+    {
+      "text": "but the micro is obviously a lot smaller",
+      "start": 3157.599,
+      "duration": 6.201
+    },
+    {
+      "text": "than the gigawatt scale reactors",
+      "start": 3159.68,
+      "duration": 4.12
+    },
+    {
+      "text": "please.",
+      "start": 3166.88,
+      "duration": 3.0
+    },
+    {
+      "text": "So your presentation I have a perception",
+      "start": 3172.64,
+      "duration": 4.56
+    },
+    {
+      "text": "that",
+      "start": 3175.119,
+      "duration": 3.121
+    },
+    {
+      "text": "predominant",
+      "start": 3177.2,
+      "duration": 3.919
+    },
+    {
+      "text": "to be lasting and exciting events where",
+      "start": 3178.24,
+      "duration": 4.96
+    },
+    {
+      "text": "you talk about that's not the case",
+      "start": 3181.119,
+      "duration": 6.081
+    },
+    {
+      "text": "currently now. So I'm curious",
+      "start": 3183.2,
+      "duration": 5.52
+    },
+    {
+      "text": "for",
+      "start": 3187.2,
+      "duration": 3.52
+    },
+    {
+      "text": "I'm curious what determines the level of",
+      "start": 3188.72,
+      "duration": 4.72
+    },
+    {
+      "text": "tax you expect in facilities",
+      "start": 3190.72,
+      "duration": 6.0
+    },
+    {
+      "text": "specifically thinking about",
+      "start": 3193.44,
+      "duration": 6.28
+    },
+    {
+      "text": "that",
+      "start": 3196.72,
+      "duration": 3.0
+    },
+    {
+      "text": "when you think about protection like hey",
+      "start": 3200.48,
+      "duration": 6.16
+    },
+    {
+      "text": "you have one facility that's like",
+      "start": 3202.8,
+      "duration": 8.4
+    },
+    {
+      "text": "I that is designed to say",
+      "start": 3206.64,
+      "duration": 9.04
+    },
+    {
+      "text": "could that potentially cause damage to",
+      "start": 3211.2,
+      "duration": 6.56
+    },
+    {
+      "text": "facilities and how does that affect how",
+      "start": 3215.68,
+      "duration": 5.24
+    },
+    {
+      "text": "you design?",
+      "start": 3217.76,
+      "duration": 3.16
+    },
+    {
+      "text": "So there are lots of threads to this to",
+      "start": 3223.68,
+      "duration": 4.399
+    },
+    {
+      "text": "unpack. So",
+      "start": 3225.76,
+      "duration": 5.599
+    },
+    {
+      "text": "when you develop a design um for a",
+      "start": 3228.079,
+      "duration": 6.321
+    },
+    {
+      "text": "nuclear facility uh you typically",
+      "start": 3231.359,
+      "duration": 5.041
+    },
+    {
+      "text": "execute what we call a seismic",
+      "start": 3234.4,
+      "duration": 4.719
+    },
+    {
+      "text": "probabilistic risk assessment which",
+      "start": 3236.4,
+      "duration": 5.12
+    },
+    {
+      "text": "obliges you to think through event",
+      "start": 3239.119,
+      "duration": 5.44
+    },
+    {
+      "text": "sequences that would lead to release of",
+      "start": 3241.52,
+      "duration": 5.36
+    },
+    {
+      "text": "radionuclides.",
+      "start": 3244.559,
+      "duration": 4.56
+    },
+    {
+      "text": "Um, if I'm dealing with something like",
+      "start": 3246.88,
+      "duration": 5.92
+    },
+    {
+      "text": "the Chyros power molten fluoride high",
+      "start": 3249.119,
+      "duration": 7.041
+    },
+    {
+      "text": "temperature reactor, the the essentially",
+      "start": 3252.8,
+      "duration": 9.759
+    },
+    {
+      "text": "the coolant is it's a salt and fluoride",
+      "start": 3256.16,
+      "duration": 9.6
+    },
+    {
+      "text": "uh and the reactor operates at low",
+      "start": 3262.559,
+      "duration": 5.441
+    },
+    {
+      "text": "pressure.",
+      "start": 3265.76,
+      "duration": 5.92
+    },
+    {
+      "text": "So if the building structure is say the",
+      "start": 3268.0,
+      "duration": 6.88
+    },
+    {
+      "text": "building envelope is damaged",
+      "start": 3271.68,
+      "duration": 5.679
+    },
+    {
+      "text": "is that going to affect the the release",
+      "start": 3274.88,
+      "duration": 5.04
+    },
+    {
+      "text": "of radionuclides which is at the end of",
+      "start": 3277.359,
+      "duration": 5.121
+    },
+    {
+      "text": "the day the measure of success. The",
+      "start": 3279.92,
+      "duration": 4.56
+    },
+    {
+      "text": "answer is no.",
+      "start": 3282.48,
+      "duration": 2.96
+    },
+    {
+      "text": "If you're dealing with a high",
+      "start": 3284.48,
+      "duration": 3.28
+    },
+    {
+      "text": "temperature gas reactor, the answer",
+      "start": 3285.44,
+      "duration": 5.36
+    },
+    {
+      "text": "might be a little different, but it's",
+      "start": 3287.76,
+      "duration": 5.44
+    },
+    {
+      "text": "you use a risk assessment where you",
+      "start": 3290.8,
+      "duration": 4.48
+    },
+    {
+      "text": "include all of the mechanical systems,",
+      "start": 3293.2,
+      "duration": 3.6
+    },
+    {
+      "text": "all of the nuclear systems, and the",
+      "start": 3295.28,
+      "duration": 3.279
+    },
+    {
+      "text": "structural systems to make",
+      "start": 3296.8,
+      "duration": 4.48
+    },
+    {
+      "text": "determinations about what level of",
+      "start": 3298.559,
+      "duration": 5.52
+    },
+    {
+      "text": "performance do I want",
+      "start": 3301.28,
+      "duration": 5.839
+    },
+    {
+      "text": "for what say return period.",
+      "start": 3304.079,
+      "duration": 5.28
+    },
+    {
+      "text": "So again, you're not necessarily",
+      "start": 3307.119,
+      "duration": 4.641
+    },
+    {
+      "text": "assigning the same target performance",
+      "start": 3309.359,
+      "duration": 5.521
+    },
+    {
+      "text": "goal or annual frequency of exceedence",
+      "start": 3311.76,
+      "duration": 5.2
+    },
+    {
+      "text": "to the structure",
+      "start": 3314.88,
+      "duration": 5.6
+    },
+    {
+      "text": "and the say the reactor vessel. You",
+      "start": 3316.96,
+      "duration": 6.399
+    },
+    {
+      "text": "might choose uh 1 divided by 10,000 for",
+      "start": 3320.48,
+      "duration": 6.56
+    },
+    {
+      "text": "the reactor vessel, but you're keen on",
+      "start": 3323.359,
+      "duration": 6.72
+    },
+    {
+      "text": "uh your structure remaining by and large",
+      "start": 3327.04,
+      "duration": 6.0
+    },
+    {
+      "text": "intact or lightly damaged. So you might",
+      "start": 3330.079,
+      "duration": 4.24
+    },
+    {
+      "text": "then say, I'm going to choose limit",
+      "start": 3333.04,
+      "duration": 5.519
+    },
+    {
+      "text": "state C at 25,000 years, but that comes",
+      "start": 3334.319,
+      "duration": 6.481
+    },
+    {
+      "text": "out of a seismic risk assessment. So",
+      "start": 3338.559,
+      "duration": 4.0
+    },
+    {
+      "text": "this is all thought through fairly",
+      "start": 3340.8,
+      "duration": 4.319
+    },
+    {
+      "text": "carefully.",
+      "start": 3342.559,
+      "duration": 5.601
+    },
+    {
+      "text": "You're welcome. But I think the takeaway",
+      "start": 3345.119,
+      "duration": 5.921
+    },
+    {
+      "text": "here is the thinking that we've had for",
+      "start": 3348.16,
+      "duration": 7.36
+    },
+    {
+      "text": "60 years about nuclear reactors.",
+      "start": 3351.04,
+      "duration": 6.16
+    },
+    {
+      "text": "We're going to have to set that aside.",
+      "start": 3355.52,
+      "duration": 3.599
+    },
+    {
+      "text": "There are lessons to be learned, don't",
+      "start": 3357.2,
+      "duration": 4.48
+    },
+    {
+      "text": "get me wrong, but there's a pretty",
+      "start": 3359.119,
+      "duration": 4.881
+    },
+    {
+      "text": "significant pivot needed to embrace",
+      "start": 3361.68,
+      "duration": 4.72
+    },
+    {
+      "text": "these new technologies. And the nice",
+      "start": 3364.0,
+      "duration": 5.119
+    },
+    {
+      "text": "thing is that in non-uclear space, we've",
+      "start": 3366.4,
+      "duration": 5.04
+    },
+    {
+      "text": "done a lot of that work. And the bit",
+      "start": 3369.119,
+      "duration": 3.761
+    },
+    {
+      "text": "that I talked about today, the",
+      "start": 3371.44,
+      "duration": 3.679
+    },
+    {
+      "text": "integration of the fragility function",
+      "start": 3372.88,
+      "duration": 4.32
+    },
+    {
+      "text": "over a hazard curve, that's been around",
+      "start": 3375.119,
+      "duration": 3.841
+    },
+    {
+      "text": "a long time, just hasn't been applied to",
+      "start": 3377.2,
+      "duration": 4.76
+    },
+    {
+      "text": "nuclear.",
+      "start": 3378.96,
+      "duration": 3.0
+    },
+    {
+      "text": "All right.",
+      "start": 3385.52,
+      "duration": 5.2
+    },
+    {
+      "text": "Have you will you has there been any",
+      "start": 3387.28,
+      "duration": 8.0
+    },
+    {
+      "text": "thought given to applying this approach",
+      "start": 3390.72,
+      "duration": 7.2
+    },
+    {
+      "text": "to existing facilities that have been",
+      "start": 3395.28,
+      "duration": 5.36
+    },
+    {
+      "text": "designed and comparing the demands that",
+      "start": 3397.92,
+      "duration": 4.56
+    },
+    {
+      "text": "are coming out of this to the demands",
+      "start": 3400.64,
+      "duration": 4.24
+    },
+    {
+      "text": "that were used originally in terms of",
+      "start": 3402.48,
+      "duration": 4.879
+    },
+    {
+      "text": "designing them?",
+      "start": 3404.88,
+      "duration": 5.199
+    },
+    {
+      "text": "I'm just kind of answer yes. After the",
+      "start": 3407.359,
+      "duration": 6.48
+    },
+    {
+      "text": "Fukushima accident in Japan, the NRC",
+      "start": 3410.079,
+      "duration": 7.121
+    },
+    {
+      "text": "required the operators of nuclear plants",
+      "start": 3413.839,
+      "duration": 6.561
+    },
+    {
+      "text": "to go back and do a deep dive and run",
+      "start": 3417.2,
+      "duration": 5.2
+    },
+    {
+      "text": "some risk calculations. So try and",
+      "start": 3420.4,
+      "duration": 5.199
+    },
+    {
+      "text": "figure out where on earth did you land.",
+      "start": 3422.4,
+      "duration": 5.199
+    },
+    {
+      "text": "The seismic hazard at all of those sites",
+      "start": 3425.599,
+      "duration": 5.841
+    },
+    {
+      "text": "is higher now, substantially higher now",
+      "start": 3427.599,
+      "duration": 5.681
+    },
+    {
+      "text": "than it was when those plants were",
+      "start": 3431.44,
+      "duration": 3.84
+    },
+    {
+      "text": "designed, some of them in the 1970s and",
+      "start": 3433.28,
+      "duration": 5.519
+    },
+    {
+      "text": "1980s. Uh so there has been a recent",
+      "start": 3435.28,
+      "duration": 6.88
+    },
+    {
+      "text": "assessment of all of those facilities",
+      "start": 3438.799,
+      "duration": 6.241
+    },
+    {
+      "text": "and as plants come up to be rellicensed",
+      "start": 3442.16,
+      "duration": 5.199
+    },
+    {
+      "text": "60 years and 80 years all of that",
+      "start": 3445.04,
+      "duration": 3.84
+    },
+    {
+      "text": "information a modern seismic",
+      "start": 3447.359,
+      "duration": 3.601
+    },
+    {
+      "text": "probabilistic risk assessment with a",
+      "start": 3448.88,
+      "duration": 3.76
+    },
+    {
+      "text": "modern characterization of seismic",
+      "start": 3450.96,
+      "duration": 4.32
+    },
+    {
+      "text": "hazard is part of that license",
+      "start": 3452.64,
+      "duration": 5.28
+    },
+    {
+      "text": "application. So it's a pretty rigorous",
+      "start": 3455.28,
+      "duration": 4.319
+    },
+    {
+      "text": "process and all of those were designed",
+      "start": 3457.92,
+      "duration": 4.72
+    },
+    {
+      "text": "to remain elastic. So the last thing",
+      "start": 3459.599,
+      "duration": 6.48
+    },
+    {
+      "text": "that will be damaged in an earthquake",
+      "start": 3462.64,
+      "duration": 7.479
+    },
+    {
+      "text": "will be those nuclear plants.",
+      "start": 3466.079,
+      "duration": 4.04
+    },
+    {
+      "text": "Yes, this might be a far off question,",
+      "start": 3470.96,
+      "duration": 5.119
+    },
+    {
+      "text": "but given the developments of nuclear",
+      "start": 3473.92,
+      "duration": 5.439
+    },
+    {
+      "text": "fusion like probably going to be a thing",
+      "start": 3476.079,
+      "duration": 5.601
+    },
+    {
+      "text": "between 10 to century from now, do you",
+      "start": 3479.359,
+      "duration": 4.96
+    },
+    {
+      "text": "think any",
+      "start": 3481.68,
+      "duration": 5.119
+    },
+    {
+      "text": "building those in the far fusion",
+      "start": 3484.319,
+      "duration": 4.961
+    },
+    {
+      "text": "reactors? Yes. So there's been some",
+      "start": 3486.799,
+      "duration": 4.881
+    },
+    {
+      "text": "discussion with say Commonwealth Fusion",
+      "start": 3489.28,
+      "duration": 5.92
+    },
+    {
+      "text": "in Boston and the like about how do you",
+      "start": 3491.68,
+      "duration": 5.6
+    },
+    {
+      "text": "take technologies developed in fusion",
+      "start": 3495.2,
+      "duration": 4.72
+    },
+    {
+      "text": "space and apply them to fusion space.",
+      "start": 3497.28,
+      "duration": 5.279
+    },
+    {
+      "text": "Your timeline of 100 years you might be",
+      "start": 3499.92,
+      "duration": 5.12
+    },
+    {
+      "text": "close but guess what it won't be my",
+      "start": 3502.559,
+      "duration": 5.481
+    },
+    {
+      "text": "problem.",
+      "start": 3505.04,
+      "duration": 3.0
+    },
+    {
+      "text": "Yeah, look, fusion is being advanced to",
+      "start": 3509.119,
+      "duration": 5.041
+    },
+    {
+      "text": "be sure, but they are a long way from",
+      "start": 3511.92,
+      "duration": 5.28
+    },
+    {
+      "text": "commercial fusion. And I it's really",
+      "start": 3514.16,
+      "duration": 5.679
+    },
+    {
+      "text": "important to invest in that space. It",
+      "start": 3517.2,
+      "duration": 5.76
+    },
+    {
+      "text": "will pay off. It just may not pay off",
+      "start": 3519.839,
+      "duration": 5.201
+    },
+    {
+      "text": "anytime soon. And that's not a reason",
+      "start": 3522.96,
+      "duration": 4.159
+    },
+    {
+      "text": "not to invest in it. There's some good",
+      "start": 3525.04,
+      "duration": 3.44
+    },
+    {
+      "text": "there's some excellent science being",
+      "start": 3527.119,
+      "duration": 5.761
+    },
+    {
+      "text": "done and some good engineering.",
+      "start": 3528.48,
+      "duration": 6.319
+    },
+    {
+      "text": "Please do these practices been applied",
+      "start": 3532.88,
+      "duration": 3.6
+    },
+    {
+      "text": "on the international stage specifically",
+      "start": 3534.799,
+      "duration": 4.161
+    },
+    {
+      "text": "looking at the UK and Poland with their",
+      "start": 3536.48,
+      "duration": 4.079
+    },
+    {
+      "text": "new reactors coming online in the near",
+      "start": 3538.96,
+      "duration": 4.159
+    },
+    {
+      "text": "future.",
+      "start": 3540.559,
+      "duration": 4.56
+    },
+    {
+      "text": "These have not been applied. No, these",
+      "start": 3543.119,
+      "duration": 4.96
+    },
+    {
+      "text": "are by and large hot off the press. Um",
+      "start": 3545.119,
+      "duration": 6.081
+    },
+    {
+      "text": "so the NRC saw this for the first time",
+      "start": 3548.079,
+      "duration": 6.161
+    },
+    {
+      "text": "late last year. So it has to go through",
+      "start": 3551.2,
+      "duration": 4.639
+    },
+    {
+      "text": "a process. We're going to hopefully",
+      "start": 3554.24,
+      "duration": 4.96
+    },
+    {
+      "text": "include this in uh the merged standard",
+      "start": 3555.839,
+      "duration": 7.201
+    },
+    {
+      "text": "of four and 43. and uh then it'll be",
+      "start": 3559.2,
+      "duration": 6.159
+    },
+    {
+      "text": "passed to the NRC",
+      "start": 3563.04,
+      "duration": 3.84
+    },
+    {
+      "text": "uh because at the end of the day they'll",
+      "start": 3565.359,
+      "duration": 4.881
+    },
+    {
+      "text": "have to embrace the process but we hope",
+      "start": 3566.88,
+      "duration": 6.32
+    },
+    {
+      "text": "to give them a cradle to grave approach",
+      "start": 3570.24,
+      "duration": 5.599
+    },
+    {
+      "text": "to say this is how you do it.",
+      "start": 3573.2,
+      "duration": 5.119
+    },
+    {
+      "text": "So we give them basically something",
+      "start": 3575.839,
+      "duration": 6.0
+    },
+    {
+      "text": "simple to accept but the technical basis",
+      "start": 3578.319,
+      "duration": 6.0
+    },
+    {
+      "text": "which is more exhaustive than what",
+      "start": 3581.839,
+      "duration": 4.801
+    },
+    {
+      "text": "you've seen uh I think will provide them",
+      "start": 3584.319,
+      "duration": 4.8
+    },
+    {
+      "text": "with the confidence",
+      "start": 3586.64,
+      "duration": 5.76
+    },
+    {
+      "text": "uh that they need. Now we have proposed",
+      "start": 3589.119,
+      "duration": 7.761
+    },
+    {
+      "text": "two scale factors 0.55 and 1.5 * 0.55",
+      "start": 3592.4,
+      "duration": 7.28
+    },
+    {
+      "text": "they're biased a little high and if you",
+      "start": 3596.88,
+      "duration": 4.32
+    },
+    {
+      "text": "really wanted to sharpen your pencil on",
+      "start": 3599.68,
+      "duration": 3.76
+    },
+    {
+      "text": "a given site and you wanted to do a lot",
+      "start": 3601.2,
+      "duration": 4.48
+    },
+    {
+      "text": "of nonlinear dynamic analysis to",
+      "start": 3603.44,
+      "duration": 4.8
+    },
+    {
+      "text": "establish your own dispersions we say",
+      "start": 3605.68,
+      "duration": 5.76
+    },
+    {
+      "text": "knock yourself out. But if you think",
+      "start": 3608.24,
+      "duration": 5.359
+    },
+    {
+      "text": "that changing the seismic hazard by 10%",
+      "start": 3611.44,
+      "duration": 3.76
+    },
+    {
+      "text": "is going to fundamentally change the",
+      "start": 3613.599,
+      "duration": 4.0
+    },
+    {
+      "text": "design of your structure you're just",
+      "start": 3615.2,
+      "duration": 4.399
+    },
+    {
+      "text": "plain kidding yourself. it's not going",
+      "start": 3617.599,
+      "duration": 3.921
+    },
+    {
+      "text": "to make a hill of beans difference. And",
+      "start": 3619.599,
+      "duration": 4.96
+    },
+    {
+      "text": "so we want a simple pathway to the",
+      "start": 3621.52,
+      "duration": 5.76
+    },
+    {
+      "text": "finish line. Importantly, if I look to",
+      "start": 3624.559,
+      "duration": 4.881
+    },
+    {
+      "text": "build these plants",
+      "start": 3627.28,
+      "duration": 5.519
+    },
+    {
+      "text": "at different sites,",
+      "start": 3629.44,
+      "duration": 5.919
+    },
+    {
+      "text": "I can choose an enveloping design",
+      "start": 3632.799,
+      "duration": 5.841
+    },
+    {
+      "text": "response spectrum. I can then have an",
+      "start": 3635.359,
+      "duration": 5.521
+    },
+    {
+      "text": "assessment level spectrum. It could be",
+      "start": 3638.64,
+      "duration": 3.439
+    },
+    {
+      "text": "somewhat they could be somewhat",
+      "start": 3640.88,
+      "duration": 3.679
+    },
+    {
+      "text": "broadbanded. So you could use this",
+      "start": 3642.079,
+      "duration": 7.201
+    },
+    {
+      "text": "approach to develop designs that could",
+      "start": 3644.559,
+      "duration": 6.961
+    },
+    {
+      "text": "be deployed at different sites across",
+      "start": 3649.28,
+      "duration": 4.16
+    },
+    {
+      "text": "the country without fundamental",
+      "start": 3651.52,
+      "duration": 4.319
+    },
+    {
+      "text": "knowledge on the beta or the slope on",
+      "start": 3653.44,
+      "duration": 4.639
+    },
+    {
+      "text": "the hazard curve",
+      "start": 3655.839,
+      "duration": 4.561
+    },
+    {
+      "text": "which I think there are great advantages",
+      "start": 3658.079,
+      "duration": 5.361
+    },
+    {
+      "text": "because as you move from a rock site to",
+      "start": 3660.4,
+      "duration": 6.64
+    },
+    {
+      "text": "a soil site colllocated let's say the",
+      "start": 3663.44,
+      "duration": 5.2
+    },
+    {
+      "text": "slopes on the hazard curves will be",
+      "start": 3667.04,
+      "duration": 4.16
+    },
+    {
+      "text": "different but this way this gives you a",
+      "start": 3668.64,
+      "duration": 4.56
+    },
+    {
+      "text": "pathway to use the same design at both",
+      "start": 3671.2,
+      "duration": 6.84
+    },
+    {
+      "text": "sides which is advantageous.",
+      "start": 3673.2,
+      "duration": 4.84
+    },
+    {
+      "text": "So in terms of the the the new reactor",
+      "start": 3682.079,
+      "duration": 4.161
+    },
+    {
+      "text": "designs, do you have a sense for what",
+      "start": 3684.559,
+      "duration": 3.76
+    },
+    {
+      "text": "the design life for those structures",
+      "start": 3686.24,
+      "duration": 5.4
+    },
+    {
+      "text": "might be?",
+      "start": 3688.319,
+      "duration": 3.321
+    },
+    {
+      "text": "Yes.",
+      "start": 3692.319,
+      "duration": 4.961
+    },
+    {
+      "text": "So",
+      "start": 3694.799,
+      "duration": 6.641
+    },
+    {
+      "text": "30 years and more",
+      "start": 3697.28,
+      "duration": 7.2
+    },
+    {
+      "text": "that said so we have reactors in the",
+      "start": 3701.44,
+      "duration": 5.76
+    },
+    {
+      "text": "operating fleet design many designed and",
+      "start": 3704.48,
+      "duration": 6.16
+    },
+    {
+      "text": "built in the 70s 80s",
+      "start": 3707.2,
+      "duration": 6.96
+    },
+    {
+      "text": "and there's a laser focus on keeping",
+      "start": 3710.64,
+      "duration": 6.4
+    },
+    {
+      "text": "those running.",
+      "start": 3714.16,
+      "duration": 6.72
+    },
+    {
+      "text": "My opinion is that if I have to rely on",
+      "start": 3717.04,
+      "duration": 6.0
+    },
+    {
+      "text": "80 years of continuous operation to get",
+      "start": 3720.88,
+      "duration": 4.959
+    },
+    {
+      "text": "a good return on my investment,",
+      "start": 3723.04,
+      "duration": 7.44
+    },
+    {
+      "text": "then um I'm designing the wrong product.",
+      "start": 3725.839,
+      "duration": 8.321
+    },
+    {
+      "text": "So the reactor developers have got a",
+      "start": 3730.48,
+      "duration": 6.72
+    },
+    {
+      "text": "focus on a shorter",
+      "start": 3734.16,
+      "duration": 6.0
+    },
+    {
+      "text": "period of time recognizing that if they",
+      "start": 3737.2,
+      "duration": 4.879
+    },
+    {
+      "text": "get to 30 years and they don't need to",
+      "start": 3740.16,
+      "duration": 4.72
+    },
+    {
+      "text": "replace parts and the like, they can",
+      "start": 3742.079,
+      "duration": 5.04
+    },
+    {
+      "text": "keep on going. So I think people are",
+      "start": 3744.88,
+      "duration": 4.56
+    },
+    {
+      "text": "looking to get a return on investment in",
+      "start": 3747.119,
+      "duration": 5.521
+    },
+    {
+      "text": "a much shorter period of time than has",
+      "start": 3749.44,
+      "duration": 7.48
+    },
+    {
+      "text": "been the traditional focus.",
+      "start": 3752.64,
+      "duration": 4.28
+    },
+    {
+      "text": "With the micros it's a matter of fuel",
+      "start": 3757.04,
+      "duration": 6.079
+    },
+    {
+      "text": "them, install them,",
+      "start": 3760.0,
+      "duration": 5.68
+    },
+    {
+      "text": "and 3 years later when you've consumed",
+      "start": 3763.119,
+      "duration": 4.561
+    },
+    {
+      "text": "the fuel, you put the thing back on a",
+      "start": 3765.68,
+      "duration": 4.72
+    },
+    {
+      "text": "truck and you send it back to the fac to",
+      "start": 3767.68,
+      "duration": 5.2
+    },
+    {
+      "text": "the factory and have it refueled and you",
+      "start": 3770.4,
+      "duration": 4.64
+    },
+    {
+      "text": "replace it with another one. So it's",
+      "start": 3772.88,
+      "duration": 5.52
+    },
+    {
+      "text": "it's like turning projects into what I",
+      "start": 3775.04,
+      "duration": 5.84
+    },
+    {
+      "text": "call products. So a slide that talks",
+      "start": 3778.4,
+      "duration": 5.36
+    },
+    {
+      "text": "about projects versus products. Nuclear",
+      "start": 3780.88,
+      "duration": 4.32
+    },
+    {
+      "text": "reactors just need to be a product like",
+      "start": 3783.76,
+      "duration": 3.52
+    },
+    {
+      "text": "a cell phone. That's where we need to",
+      "start": 3785.2,
+      "duration": 4.399
+    },
+    {
+      "text": "get the technology for it to be broadly",
+      "start": 3787.28,
+      "duration": 5.279
+    },
+    {
+      "text": "deployed. In the last administration,",
+      "start": 3789.599,
+      "duration": 6.161
+    },
+    {
+      "text": "energy secretary groundholm said we want",
+      "start": 3792.559,
+      "duration": 8.081
+    },
+    {
+      "text": "to triple US nuclear capacity by 2050.",
+      "start": 3795.76,
+      "duration": 7.92
+    },
+    {
+      "text": "and that's building 200 large light",
+      "start": 3800.64,
+      "duration": 4.88
+    },
+    {
+      "text": "water reactors",
+      "start": 3803.68,
+      "duration": 5.04
+    },
+    {
+      "text": "and we've built two in 30 years and she",
+      "start": 3805.52,
+      "duration": 6.48
+    },
+    {
+      "text": "said go build another",
+      "start": 3808.72,
+      "duration": 6.24
+    },
+    {
+      "text": "198 in the next 20. So we're going to",
+      "start": 3812.0,
+      "duration": 4.559
+    },
+    {
+      "text": "have to change the way we build these",
+      "start": 3814.96,
+      "duration": 3.76
+    },
+    {
+      "text": "facilities if we are to achieve that",
+      "start": 3816.559,
+      "duration": 6.8
+    },
+    {
+      "text": "goal. So again products not projects.",
+      "start": 3818.72,
+      "duration": 7.68
+    },
+    {
+      "text": "So following up on that,",
+      "start": 3823.359,
+      "duration": 5.76
+    },
+    {
+      "text": "a lot of that is due to the fact that",
+      "start": 3826.4,
+      "duration": 6.48
+    },
+    {
+      "text": "licensing a facility at a particular",
+      "start": 3829.119,
+      "duration": 6.96
+    },
+    {
+      "text": "location is tremendously",
+      "start": 3832.88,
+      "duration": 6.959
+    },
+    {
+      "text": "long effort.",
+      "start": 3836.079,
+      "duration": 7.601
+    },
+    {
+      "text": "um how you know how do you relate what",
+      "start": 3839.839,
+      "duration": 4.96
+    },
+    {
+      "text": "you're doing and what you're talking",
+      "start": 3843.68,
+      "duration": 3.919
+    },
+    {
+      "text": "about and what those goals are to public",
+      "start": 3844.799,
+      "duration": 6.081
+    },
+    {
+      "text": "opinion with respect to nuclear",
+      "start": 3847.599,
+      "duration": 8.641
+    },
+    {
+      "text": "facilities and the desire to have uh I",
+      "start": 3850.88,
+      "duration": 7.199
+    },
+    {
+      "text": "don't know nuclear energy but not",
+      "start": 3856.24,
+      "duration": 4.48
+    },
+    {
+      "text": "actually have it in your neighborhood.",
+      "start": 3858.079,
+      "duration": 6.0
+    },
+    {
+      "text": "You mean not in my backyard? Yes.",
+      "start": 3860.72,
+      "duration": 6.399
+    },
+    {
+      "text": "So um I'll write you the check later for",
+      "start": 3864.079,
+      "duration": 5.52
+    },
+    {
+      "text": "the question. Thank you.",
+      "start": 3867.119,
+      "duration": 4.801
+    },
+    {
+      "text": "So, uh, a drum I've been pounding for a",
+      "start": 3869.599,
+      "duration": 4.081
+    },
+    {
+      "text": "long time is we ought to be deploying",
+      "start": 3871.92,
+      "duration": 4.159
+    },
+    {
+      "text": "seismic isolation",
+      "start": 3873.68,
+      "duration": 5.119
+    },
+    {
+      "text": "with as a pathway to standardization.",
+      "start": 3876.079,
+      "duration": 5.841
+    },
+    {
+      "text": "And again, goes back to projects, not",
+      "start": 3878.799,
+      "duration": 6.0
+    },
+    {
+      "text": "products, not uh projects. But to think",
+      "start": 3881.92,
+      "duration": 4.48
+    },
+    {
+      "text": "about the whole process a little",
+      "start": 3884.799,
+      "duration": 4.481
+    },
+    {
+      "text": "differently. Uh for those of you that",
+      "start": 3886.4,
+      "duration": 5.6
+    },
+    {
+      "text": "have exposure to seismic isolation,",
+      "start": 3889.28,
+      "duration": 5.2
+    },
+    {
+      "text": "again the technology seeks to reduce",
+      "start": 3892.0,
+      "duration": 4.88
+    },
+    {
+      "text": "demands on structures, systems and",
+      "start": 3894.48,
+      "duration": 4.559
+    },
+    {
+      "text": "components and can do so very",
+      "start": 3896.88,
+      "duration": 5.76
+    },
+    {
+      "text": "effectively. On building type framing,",
+      "start": 3899.039,
+      "duration": 6.08
+    },
+    {
+      "text": "you can reduce demands by about a factor",
+      "start": 3902.64,
+      "duration": 5.52
+    },
+    {
+      "text": "of three to five. On equipment, it can",
+      "start": 3905.119,
+      "duration": 5.761
+    },
+    {
+      "text": "be five to 20. It's a stunning",
+      "start": 3908.16,
+      "duration": 4.879
+    },
+    {
+      "text": "difference depending upon how you choose",
+      "start": 3910.88,
+      "duration": 6.719
+    },
+    {
+      "text": "the isolation system. So the plan was I",
+      "start": 3913.039,
+      "duration": 7.361
+    },
+    {
+      "text": "develop a design space for a certain",
+      "start": 3917.599,
+      "duration": 5.44
+    },
+    {
+      "text": "type of reactor. I have a family of",
+      "start": 3920.4,
+      "duration": 4.48
+    },
+    {
+      "text": "isolation systems that are already",
+      "start": 3923.039,
+      "duration": 5.28
+    },
+    {
+      "text": "pre-licicensed by the USNRC and I pick",
+      "start": 3924.88,
+      "duration": 5.679
+    },
+    {
+      "text": "one of each based on where I want to be",
+      "start": 3928.319,
+      "duration": 5.04
+    },
+    {
+      "text": "in the United States. High confidence.",
+      "start": 3930.559,
+      "duration": 6.0
+    },
+    {
+      "text": "It is a product that is pre-licicensed",
+      "start": 3933.359,
+      "duration": 7.44
+    },
+    {
+      "text": "just like a cell phone. I think",
+      "start": 3936.559,
+      "duration": 6.48
+    },
+    {
+      "text": "getting to the uh public acceptability",
+      "start": 3940.799,
+      "duration": 7.441
+    },
+    {
+      "text": "of nuclear, if you interview folks that",
+      "start": 3943.039,
+      "duration": 7.921
+    },
+    {
+      "text": "uh live in close proximity to a nuclear",
+      "start": 3948.24,
+      "duration": 5.68
+    },
+    {
+      "text": "plant, they by and large embrace it.",
+      "start": 3950.96,
+      "duration": 6.879
+    },
+    {
+      "text": "Why? Because the plant brings in money.",
+      "start": 3953.92,
+      "duration": 6.56
+    },
+    {
+      "text": "provides tax base,",
+      "start": 3957.839,
+      "duration": 4.881
+    },
+    {
+      "text": "supports industry,",
+      "start": 3960.48,
+      "duration": 5.28
+    },
+    {
+      "text": "and in terms of release of radio of",
+      "start": 3962.72,
+      "duration": 5.68
+    },
+    {
+      "text": "radioactive material, it's 10 times",
+      "start": 3965.76,
+      "duration": 4.559
+    },
+    {
+      "text": "better than a coal plant in terms of",
+      "start": 3968.4,
+      "duration": 7.12
+    },
+    {
+      "text": "radioactive material. So there's no no",
+      "start": 3970.319,
+      "duration": 7.201
+    },
+    {
+      "text": "real risk. Now, someone's going to say,",
+      "start": 3975.52,
+      "duration": 5.039
+    },
+    {
+      "text": "well, how about Fukushima?",
+      "start": 3977.52,
+      "duration": 6.4
+    },
+    {
+      "text": "Well, Fukushima was a technology",
+      "start": 3980.559,
+      "duration": 5.601
+    },
+    {
+      "text": "designed in the 1960s.",
+      "start": 3983.92,
+      "duration": 3.84
+    },
+    {
+      "text": "Those",
+      "start": 3986.16,
+      "duration": 3.84
+    },
+    {
+      "text": "boiling water reactors in the United",
+      "start": 3987.76,
+      "duration": 4.88
+    },
+    {
+      "text": "States of an identical design, they were",
+      "start": 3990.0,
+      "duration": 6.0
+    },
+    {
+      "text": "retrofitted in the late 1970s at the",
+      "start": 3992.64,
+      "duration": 7.199
+    },
+    {
+      "text": "requirement of the USNRC to vent uh",
+      "start": 3996.0,
+      "duration": 6.24
+    },
+    {
+      "text": "hydrogen to the atmosphere, not into",
+      "start": 3999.839,
+      "duration": 4.881
+    },
+    {
+      "text": "secondary containment. If those reactors",
+      "start": 4002.24,
+      "duration": 5.52
+    },
+    {
+      "text": "had been retrofitted per US practice in",
+      "start": 4004.72,
+      "duration": 6.079
+    },
+    {
+      "text": "the late 1970s, there would have been no",
+      "start": 4007.76,
+      "duration": 4.559
+    },
+    {
+      "text": "damage.",
+      "start": 4010.799,
+      "duration": 3.52
+    },
+    {
+      "text": "Just is what it is. they didn't pay",
+      "start": 4012.319,
+      "duration": 4.48
+    },
+    {
+      "text": "attention to what was already good",
+      "start": 4014.319,
+      "duration": 5.76
+    },
+    {
+      "text": "practice in the US. So, and it's also a",
+      "start": 4016.799,
+      "duration": 6.721
+    },
+    {
+      "text": "technology that is 60 years old. You",
+      "start": 4020.079,
+      "duration": 6.321
+    },
+    {
+      "text": "know, technology evolves. So, I think",
+      "start": 4023.52,
+      "duration": 4.72
+    },
+    {
+      "text": "the public perception of nuclear is",
+      "start": 4026.4,
+      "duration": 3.52
+    },
+    {
+      "text": "changing",
+      "start": 4028.24,
+      "duration": 4.799
+    },
+    {
+      "text": "and um I think it will continue to",
+      "start": 4029.92,
+      "duration": 6.639
+    },
+    {
+      "text": "change. The job we have I have is to",
+      "start": 4033.039,
+      "duration": 6.0
+    },
+    {
+      "text": "make it commercially viable.",
+      "start": 4036.559,
+      "duration": 4.8
+    },
+    {
+      "text": "So, it has to it will function it will",
+      "start": 4039.039,
+      "duration": 5.28
+    },
+    {
+      "text": "function well. uh it just has to be",
+      "start": 4041.359,
+      "duration": 7.041
+    },
+    {
+      "text": "cheaper than it has been. And the way to",
+      "start": 4044.319,
+      "duration": 6.641
+    },
+    {
+      "text": "make it cheaper is to remove most of the",
+      "start": 4048.4,
+      "duration": 4.719
+    },
+    {
+      "text": "engineering. So if I'm building a",
+      "start": 4050.96,
+      "duration": 4.8
+    },
+    {
+      "text": "nuclear facility, it might take me 12 or",
+      "start": 4053.119,
+      "duration": 6.0
+    },
+    {
+      "text": "13 years. I spend five or six years on",
+      "start": 4055.76,
+      "duration": 5.52
+    },
+    {
+      "text": "what we call feed studies, engineering",
+      "start": 4059.119,
+      "duration": 4.561
+    },
+    {
+      "text": "studies up front. And then we get to a",
+      "start": 4061.28,
+      "duration": 5.839
+    },
+    {
+      "text": "point where a u an investor might say,",
+      "start": 4063.68,
+      "duration": 5.2
+    },
+    {
+      "text": "\"Yes, I'm going to go ahead. No, I'm",
+      "start": 4067.119,
+      "duration": 4.161
+    },
+    {
+      "text": "not.\" We want to take those five years",
+      "start": 4068.88,
+      "duration": 5.199
+    },
+    {
+      "text": "and chisel it down to 5 weeks. Interest",
+      "start": 4071.28,
+      "duration": 5.279
+    },
+    {
+      "text": "rates would plummet from 13 14% for a",
+      "start": 4074.079,
+      "duration": 4.72
+    },
+    {
+      "text": "nuclear project back down to what you",
+      "start": 4076.559,
+      "duration": 5.52
+    },
+    {
+      "text": "pay for a commercial project.",
+      "start": 4078.799,
+      "duration": 5.52
+    },
+    {
+      "text": "So commercial viability, it's all about",
+      "start": 4082.079,
+      "duration": 4.561
+    },
+    {
+      "text": "the dollars at the end of the day. It's",
+      "start": 4084.319,
+      "duration": 6.561
+    },
+    {
+      "text": "all about the dollars. Please. So follow",
+      "start": 4086.64,
+      "duration": 7.919
+    },
+    {
+      "text": "up on that. Would there be a preferred",
+      "start": 4090.88,
+      "duration": 6.08
+    },
+    {
+      "text": "project delivery type when it comes to",
+      "start": 4094.559,
+      "duration": 6.64
+    },
+    {
+      "text": "construing of these technical",
+      "start": 4096.96,
+      "duration": 4.239
+    },
+    {
+      "text": "are you talking public the different",
+      "start": 4104.159,
+      "duration": 7.08
+    },
+    {
+      "text": "delivery mechanisms? Yeah.",
+      "start": 4107.04,
+      "duration": 4.199
+    },
+    {
+      "text": "Mr. Zimmerman's probably the better",
+      "start": 4118.799,
+      "duration": 4.081
+    },
+    {
+      "text": "person to answer this question. I I",
+      "start": 4120.48,
+      "duration": 4.56
+    },
+    {
+      "text": "think it depends on the size of reactor,",
+      "start": 4122.88,
+      "duration": 5.52
+    },
+    {
+      "text": "who's funding it. Uh my personal opinion",
+      "start": 4125.04,
+      "duration": 6.56
+    },
+    {
+      "text": "is I would love to have heavy civil",
+      "start": 4128.4,
+      "duration": 4.879
+    },
+    {
+      "text": "contractors,",
+      "start": 4131.6,
+      "duration": 4.559
+    },
+    {
+      "text": "let's pick on Keywit for example, build",
+      "start": 4133.279,
+      "duration": 4.4
+    },
+    {
+      "text": "one of these nuclear structures. Why?",
+      "start": 4136.159,
+      "duration": 3.361
+    },
+    {
+      "text": "It's a reinforced concrete box and they",
+      "start": 4137.679,
+      "duration": 3.761
+    },
+    {
+      "text": "or do that very very well. There's",
+      "start": 4139.52,
+      "duration": 3.92
+    },
+    {
+      "text": "nothing fancy.",
+      "start": 4141.44,
+      "duration": 3.759
+    },
+    {
+      "text": "The ch the challenge that the industry",
+      "start": 4143.44,
+      "duration": 4.399
+    },
+    {
+      "text": "has faced is that they build very few of",
+      "start": 4145.199,
+      "duration": 5.841
+    },
+    {
+      "text": "them. So there's little expertise.",
+      "start": 4147.839,
+      "duration": 4.801
+    },
+    {
+      "text": "There's no reason for some of these",
+      "start": 4151.04,
+      "duration": 4.4
+    },
+    {
+      "text": "contractors to be modern.",
+      "start": 4152.64,
+      "duration": 4.719
+    },
+    {
+      "text": "And if you're not modern in non- nuclear",
+      "start": 4155.44,
+      "duration": 3.44
+    },
+    {
+      "text": "space, you're probably out of business",
+      "start": 4157.359,
+      "duration": 5.681
+    },
+    {
+      "text": "quick smart. So you have to innovate. Um",
+      "start": 4158.88,
+      "duration": 7.52
+    },
+    {
+      "text": "the best delivery model um would I think",
+      "start": 4163.04,
+      "duration": 7.52
+    },
+    {
+      "text": "depend upon who's supplying the reactor.",
+      "start": 4166.4,
+      "duration": 8.879
+    },
+    {
+      "text": "So, uh, in the Emirates, um, a South",
+      "start": 4170.56,
+      "duration": 7.52
+    },
+    {
+      "text": "Korean company called KCO",
+      "start": 4175.279,
+      "duration": 7.281
+    },
+    {
+      "text": "built four, 1400 megawatt reactors over",
+      "start": 4178.08,
+      "duration": 8.079
+    },
+    {
+      "text": "the course of 14 years. They built the",
+      "start": 4182.56,
+      "duration": 5.599
+    },
+    {
+      "text": "first reactor. Then they moved the",
+      "start": 4186.159,
+      "duration": 4.16
+    },
+    {
+      "text": "construction workforce from reactor one",
+      "start": 4188.159,
+      "duration": 4.881
+    },
+    {
+      "text": "to reactor 2, reactor 2 to reactor 3.",
+      "start": 4190.319,
+      "duration": 5.761
+    },
+    {
+      "text": "price went down and and quality which",
+      "start": 4193.04,
+      "duration": 5.6
+    },
+    {
+      "text": "was already high went up and these",
+      "start": 4196.08,
+      "duration": 5.52
+    },
+    {
+      "text": "projects were brought uh online under",
+      "start": 4198.64,
+      "duration": 6.72
+    },
+    {
+      "text": "budget uh in less time than they thought",
+      "start": 4201.6,
+      "duration": 5.44
+    },
+    {
+      "text": "possible.",
+      "start": 4205.36,
+      "duration": 6.96
+    },
+    {
+      "text": "So but again micro reactor versus a um",
+      "start": 4207.04,
+      "duration": 7.679
+    },
+    {
+      "text": "large light water reactor probably two",
+      "start": 4212.32,
+      "duration": 7.0
+    },
+    {
+      "text": "quite del different delivery mechanisms.",
+      "start": 4214.719,
+      "duration": 4.601
+    },
+    {
+      "text": "Yeah. about reparated structures. How",
+      "start": 4221.28,
+      "duration": 5.04
+    },
+    {
+      "text": "much of it for the facilities? How much",
+      "start": 4224.239,
+      "duration": 3.761
+    },
+    {
+      "text": "of it is structural and how much of it",
+      "start": 4226.32,
+      "duration": 5.879
+    },
+    {
+      "text": "is like the technology?",
+      "start": 4228.0,
+      "duration": 4.199
+    },
+    {
+      "text": "So at plan Fogle",
+      "start": 4232.239,
+      "duration": 6.081
+    },
+    {
+      "text": "uh the cost of the civil structures",
+      "start": 4235.76,
+      "duration": 4.32
+    },
+    {
+      "text": "represented",
+      "start": 4238.32,
+      "duration": 6.879
+    },
+    {
+      "text": "about 55 to 58% of the total. So I spent",
+      "start": 4240.08,
+      "duration": 9.76
+    },
+    {
+      "text": "$33 billion on two reactors.",
+      "start": 4245.199,
+      "duration": 6.96
+    },
+    {
+      "text": "All of the construction delays were",
+      "start": 4249.84,
+      "duration": 4.399
+    },
+    {
+      "text": "related to civil structures. Shame on",
+      "start": 4252.159,
+      "duration": 6.08
+    },
+    {
+      "text": "us. And half of the cost was financing.",
+      "start": 4254.239,
+      "duration": 5.521
+    },
+    {
+      "text": "Why? Interest rates were high. It took",
+      "start": 4258.239,
+      "duration": 4.881
+    },
+    {
+      "text": "way too long. Um, so we need to get the",
+      "start": 4259.76,
+      "duration": 7.28
+    },
+    {
+      "text": "the 55% back down to about 15%. That's",
+      "start": 4263.12,
+      "duration": 6.16
+    },
+    {
+      "text": "where we need to be and I think we can",
+      "start": 4267.04,
+      "duration": 6.8
+    },
+    {
+      "text": "do it. Standardization is key. Again, if",
+      "start": 4269.28,
+      "duration": 7.12
+    },
+    {
+      "text": "we're going to build 200 reactors, and I",
+      "start": 4273.84,
+      "duration": 4.319
+    },
+    {
+      "text": "don't think we're going to build 200",
+      "start": 4276.4,
+      "duration": 4.88
+    },
+    {
+      "text": "large light water reactors in 20 years,",
+      "start": 4278.159,
+      "duration": 5.681
+    },
+    {
+      "text": "uh we can't give 200 different designs",
+      "start": 4281.28,
+      "duration": 5.36
+    },
+    {
+      "text": "to the NRC and expect them to look at",
+      "start": 4283.84,
+      "duration": 4.399
+    },
+    {
+      "text": "each one of them carefully and license",
+      "start": 4286.64,
+      "duration": 3.599
+    },
+    {
+      "text": "200 different reactors. That won't",
+      "start": 4288.239,
+      "duration": 4.721
+    },
+    {
+      "text": "happen. So, we got to change the way we",
+      "start": 4290.239,
+      "duration": 6.48
+    },
+    {
+      "text": "deliver this product. and u but to drive",
+      "start": 4292.96,
+      "duration": 5.52
+    },
+    {
+      "text": "the cost of the civil structures back",
+      "start": 4296.719,
+      "duration": 4.801
+    },
+    {
+      "text": "down to where it more normally is now I",
+      "start": 4298.48,
+      "duration": 7.44
+    },
+    {
+      "text": "think probably 10 to 20% of the total",
+      "start": 4301.52,
+      "duration": 6.96
+    },
+    {
+      "text": "asset for a non-uclear building is civil",
+      "start": 4305.92,
+      "duration": 5.68
+    },
+    {
+      "text": "structures and perhaps read that in the",
+      "start": 4308.48,
+      "duration": 6.12
+    },
+    {
+      "text": "ballpark",
+      "start": 4311.6,
+      "duration": 3.0
+    },
+    {
+      "text": "please",
+      "start": 4316.96,
+      "duration": 6.96
+    },
+    {
+      "text": "speaking of wondering a lot of these",
+      "start": 4319.28,
+      "duration": 8.0
+    },
+    {
+      "text": "actual part of the earthquake. Um",
+      "start": 4323.92,
+      "duration": 5.84
+    },
+    {
+      "text": "are there any like is is like are there",
+      "start": 4327.28,
+      "duration": 3.919
+    },
+    {
+      "text": "any standards that kind of covers what",
+      "start": 4329.76,
+      "duration": 6.439
+    },
+    {
+      "text": "might happen after like stuff?",
+      "start": 4331.199,
+      "duration": 5.0
+    },
+    {
+      "text": "Oh, so certainly after Fukushima",
+      "start": 4337.28,
+      "duration": 6.879
+    },
+    {
+      "text": "uh there was a lay of focus of tsunami",
+      "start": 4340.64,
+      "duration": 7.2
+    },
+    {
+      "text": "the effects of tsunamis and flooding",
+      "start": 4344.159,
+      "duration": 6.321
+    },
+    {
+      "text": "on nuclear structures. Now what was",
+      "start": 4347.84,
+      "duration": 4.319
+    },
+    {
+      "text": "really quite interesting uh if there's",
+      "start": 4350.48,
+      "duration": 2.88
+    },
+    {
+      "text": "anything interesting that about",
+      "start": 4352.159,
+      "duration": 5.761
+    },
+    {
+      "text": "Fukushima Bichi was that um",
+      "start": 4353.36,
+      "duration": 6.799
+    },
+    {
+      "text": "back when that plant was designed the",
+      "start": 4357.92,
+      "duration": 4.64
+    },
+    {
+      "text": "plant was originally going to be cited",
+      "start": 4360.159,
+      "duration": 5.121
+    },
+    {
+      "text": "on a very large thick soil deposit on",
+      "start": 4362.56,
+      "duration": 4.88
+    },
+    {
+      "text": "the coast or near the coast and there",
+      "start": 4365.28,
+      "duration": 4.16
+    },
+    {
+      "text": "was a decision made not to do the SSI",
+      "start": 4367.44,
+      "duration": 6.16
+    },
+    {
+      "text": "analysis and excavate down to rock.",
+      "start": 4369.44,
+      "duration": 7.44
+    },
+    {
+      "text": "So they they did the large excavation",
+      "start": 4373.6,
+      "duration": 5.44
+    },
+    {
+      "text": "and put it right down near sea level. if",
+      "start": 4376.88,
+      "duration": 4.799
+    },
+    {
+      "text": "they left it perched at the original",
+      "start": 4379.04,
+      "duration": 6.48
+    },
+    {
+      "text": "location, no tsunami related damage. But",
+      "start": 4381.679,
+      "duration": 7.681
+    },
+    {
+      "text": "there has there was a focus uh for about",
+      "start": 4385.52,
+      "duration": 9.36
+    },
+    {
+      "text": "3 years by the USNRC on plants and",
+      "start": 4389.36,
+      "duration": 7.6
+    },
+    {
+      "text": "broadly flooding.",
+      "start": 4394.88,
+      "duration": 6.4
+    },
+    {
+      "text": "So, so what what do you do if",
+      "start": 4396.96,
+      "duration": 6.48
+    },
+    {
+      "text": "but again a Fukushima dichi they put the",
+      "start": 4401.28,
+      "duration": 4.48
+    },
+    {
+      "text": "the the power supply the diesel",
+      "start": 4403.44,
+      "duration": 4.16
+    },
+    {
+      "text": "generators",
+      "start": 4405.76,
+      "duration": 4.24
+    },
+    {
+      "text": "on pads between the reactor vessel and",
+      "start": 4407.6,
+      "duration": 4.32
+    },
+    {
+      "text": "the water",
+      "start": 4410.0,
+      "duration": 3.84
+    },
+    {
+      "text": "in retrospect that was not a smart",
+      "start": 4411.92,
+      "duration": 4.56
+    },
+    {
+      "text": "decision. If they put them up the hill",
+      "start": 4413.84,
+      "duration": 4.8
+    },
+    {
+      "text": "behind the reactor vessel or the",
+      "start": 4416.48,
+      "duration": 5.28
+    },
+    {
+      "text": "reactors they would have had power and",
+      "start": 4418.64,
+      "duration": 4.4
+    },
+    {
+      "text": "we wouldn't have had the accident that",
+      "start": 4421.76,
+      "duration": 3.68
+    },
+    {
+      "text": "we did.",
+      "start": 4423.04,
+      "duration": 2.4
+    },
+    {
+      "text": "Lessons learned.",
+      "start": 4425.76,
+      "duration": 3.479
+    },
+    {
+      "text": "I think we will say",
+      "start": 4431.52,
+      "duration": 5.88
+    },
+    {
+      "text": "very very",
+      "start": 4434.0,
+      "duration": 3.4
+    },
+    {
+      "text": "um and thank you all for participating",
+      "start": 4446.08,
+      "duration": 7.36
+    },
+    {
+      "text": "and uh Professor Whitaker might",
+      "start": 4450.159,
+      "duration": 4.801
+    },
+    {
+      "text": "entertain a few more questions if",
+      "start": 4453.44,
+      "duration": 4.56
+    },
+    {
+      "text": "somebody has a question and wants",
+      "start": 4454.96,
+      "duration": 3.04
+    }
+  ],
+  "audio_verified": false
+}

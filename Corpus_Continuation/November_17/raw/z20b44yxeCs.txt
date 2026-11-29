@@ -1,0 +1,1182 @@
+YouTube transcript
+Video ID: z20b44yxeCs
+Language: en
+Captions: auto-generated
+
+[0:00] of community of practice
+[0:03] webinars the risk informed
+[0:06] performance-based principles and policy
+[0:09] committee RP
+[0:11] 3C of which I was the past chair of ANS
+[0:16] has been putting on these events for the
+[0:19] past 3 years presentations and
+[0:22] recordings of the events are available
+[0:25] to the public at the ANS
+[0:27] website under the tab rp3 DC there are
+[0:31] now over 40 such recordings available
+[0:35] the purpose of these webinars is to
+[0:37] offer practitioners of Concepts and
+[0:40] methods related to risk informed and
+[0:44] performance-based
+[0:45] approaches ripb we call it a chance to
+[0:49] share their knowledge and
+[0:52] experience I would expect that such
+[0:54] practices are used to implement nuclear
+[0:58] technology and evaluate its
+[1:01] safety the purpose of RP 3C is to help
+[1:05] modernize ANS
+[1:08] standards the nuclear energy Innovation
+[1:11] and modernization act Nema of
+[1:15] 2019 associated modernization with
+[1:19] application of ripb
+[1:22] approaches Congress reiterated and
+[1:26] reinforced the idea of using ripb
+[1:30] to achieve effective regulation and
+[1:33] oversight of nuclear
+[1:35] technology in
+[1:37] 2024 also with the accelerating
+[1:42] deployment of versatile Advanced nuclear
+[1:46] for clean energy Advance
+[1:49] act there is growing realization within
+[1:53] the nuclear community that conventional
+[1:56] prescriptive and deterministic
+[1:58] approaches are not going to supp for
+[2:00] increasing use of nuclear technology to
+[2:04] play its rightful role for the benefit
+[2:06] of
+[2:07] society socializing alternative
+[2:11] approaches could drive changes in
+[2:13] industry and Regulatory
+[2:16] practices ANS offers the cop files on
+[2:20] its website to serve as a knowledge
+[2:24] repository of the experience from a wide
+[2:27] range of practitioners in the field we
+[2:30] hope that more people will use this
+[2:32] knowledge base to speed up needed
+[2:34] changes in the state-ofthe-art as well
+[2:37] as the state of practice these events
+[2:40] are generally held on the last Friday of
+[2:43] a month today we will hear from John
+[2:47] faer of the nuclear energy Institute I'm
+[2:51] particularly happy to welcome John to
+[2:55] this uh uh uh for this presentation uh
+[3:00] because uh the nuclear energy Institute
+[3:03] Nei As We Know It uh has been absent
+[3:07] from uh our uh you know
+[3:11] um the all the webinars that we have so
+[3:15] far so this is the first
+[3:17] Nei uh presentation and so John i' uh I
+[3:22] welcome you and please introduce
+[3:24] yourself and perhaps introduce others to
+[3:28] uh uh the Nei and uh you know what else
+[3:32] you whatever else you want to say thank
+[3:34] you all right thank you pad uh just a
+[3:39] quick logistical thing um before we get
+[3:41] into it uh this is a presentation that I
+[3:45] am hoping uh gets engagement right I'm
+[3:49] here to talk about uh risk informed and
+[3:52] performance-based codes and standards
+[3:54] because there are a lot of Standards out
+[3:57] there and a lot of them could benefit
+[4:01] from using uh risk informed and
+[4:03] performance-based Concepts and I want to
+[4:06] get the message out on how to do that
+[4:09] who's here to help so please please send
+[4:12] your questions in the chat I'll be
+[4:15] stopping throughout the presentation to
+[4:17] try and answer them um and I yeah
+[4:20] looking forward to both learning from
+[4:22] yall and hopefully sharing my
+[4:24] perspectives on these important issues
+[4:27] so who am I uh John chm I'm a senior
+[4:31] project manager at Nei in the new
+[4:34] nuclear division
+[4:37] um my responsibilities really are uh
+[4:42] well part 53 licensing modernization
+[4:45] project uh Advanced reactor PR and I
+[4:49] focus on regulatory issues so uh trying
+[4:53] to get regulatory guidance approved by
+[4:56] the regulator trying to help our members
+[4:59] and particularly the first movers who
+[5:02] are kind of Paving the way for some of
+[5:05] these risk-informed and
+[5:06] performance-based
+[5:08] approaches um prior to uh joining Nei
+[5:12] was with X energy for two years uh I
+[5:15] started out as a licensing lead for p
+[5:18] and then moved into a manager position
+[5:21] where I was responsible for developing
+[5:23] our preliminary safety analysis report
+[5:27] um my background is in trouble ballistic
+[5:30] risk assessment I was with Jensen Hughes
+[5:33] for a bit over 10 years uh again doing
+[5:37] risk informed applications I was on the
+[5:40] 5069 integrated decisionmaking panel uh
+[5:44] maintenance rule expert panel um helped
+[5:48] pilot uh surveillance frequency control
+[5:51] program risk and form completion times
+[5:54] um so so my background is very heavily
+[5:58] on the risk informed side side of things
+[6:00] and I'm I am still getting up to speed
+[6:02] on performance-based uh do appreciate
+[6:06] this community of practice in particular
+[6:09] for the wealth of information that's
+[6:10] here and really being ahead of the game
+[6:13] when it comes to uh risk inform
+[6:16] performance-based
+[6:18] practices
+[6:22] um yeah
+[6:35] John I think you accidentally got on
+[6:39] mute ah that must have been what I
+[6:42] clicked when I tried to progress the
+[6:44] slides thank you
+[6:46] Pat um so the topics for today's meeting
+[6:50] I want to discuss uh some of the
+[6:54] licensing modernization project and
+[6:56] Technology inclusive content of
+[6:58] application terminology and how it
+[7:01] compares to some of the traditional uh
+[7:04] terminology that most operating plants
+[7:07] are used to and comfortable with um then
+[7:11] I want to go through and talk about some
+[7:14] examples of where that's causing issues
+[7:16] in the code right there are some words
+[7:19] that have meant the same thing for the
+[7:21] entire operating Fleet for decades now
+[7:24] those words mean slightly different
+[7:25] things and codes need to be able to
+[7:28] adapt
+[7:30] um and I do want to thank iple e and
+[7:33] Sherry Paul um they let me sit in on a
+[7:37] working group for i e 497 they gave me
+[7:41] permission to talk about it in this
+[7:43] meeting um but I think it's a really
+[7:46] good example of how
+[7:48] it's it's not that difficult actually to
+[7:51] update some of these codes to allow for
+[7:54] greater flexibility to allow for some of
+[7:57] these risk and form performance based
+[8:00] approaches to work with the code that is
+[8:03] a big Focus for me especially in the
+[8:05] near term right the ter power
+[8:08] construction permit application is in X
+[8:11] energy is going in soon right there's
+[8:13] all of these Innovative Technologies
+[8:15] that need to be approved by the
+[8:18] regulator soon and to me at least I
+[8:22] think the uh path forward in the near
+[8:25] term is going to be taking the codes and
+[8:28] standards that we know the regulator is
+[8:30] comfortable with and adjusting them
+[8:32] allowing for the flexibility that the
+[8:34] NRC has already approved in some
+[8:37] regulatory documents and just
+[8:40] translating that over to all these codes
+[8:43] where certain members of the NRC staff
+[8:45] have expectations of this is how you do
+[8:48] it this is the way it's always been done
+[8:51] well if you give them a little bit of
+[8:53] comfort with yes we're still using the
+[8:55] code but we're interpreting in light of
+[8:58] this guidance and we have this
+[9:00] flexibility that you've already approved
+[9:02] that's that's really where a lot of my
+[9:05] focus is for the next couple years and
+[9:07] I'm well I'm hoping to build a team of
+[9:10] like-minded uh individuals to help push
+[9:13] that process through as many codes as
+[9:16] possible and as many NRC approvals as
+[9:19] possible in the coming
+[9:22] years uh I do want to very quickly go
+[9:26] over terminology um I will a licensing
+[9:30] modernization project I'm referring to
+[9:33] uh Nei 1804 which is endorsed in rayu
+[9:36] 1.2
+[9:37] 33 um technology
+[9:40] inclusive uh content of application is
+[9:43] how you build a safety analysis report
+[9:46] for those who are following
+[9:47] LMP uh Advanced reactor content of
+[9:51] application project is the NRC um I
+[9:55] guess partner to TCAP uh where the NRC
+[9:59] provides additional guidance Beyond
+[10:01] what's in TCAP for what they see as a
+[10:03] complete application for those following
+[10:06] LMP um some more terminology I'll use
+[10:10] throughout the presentation in LMP there
+[10:14] is safety related uh n srst which is
+[10:18] non-safety related with special
+[10:21] treatment think similar too important to
+[10:25] safety
+[10:26] but with a clearer box around it better
+[10:30] defined and then NST which is no special
+[10:33] treatment things that should be outside
+[10:35] the purview of the
+[10:37] regulator um I also talk about 5069
+[10:41] which has risk 1 2 3 and four
+[10:48] uh one
+[10:51] well yeah I'm not going to go too to in
+[10:54] detail on either of those I'm hoping
+[10:56] folks are aware but I'll be pulling out
+[10:58] con STS for both of them that are really
+[11:01] important and have a lot of overlap with
+[11:03] some of the codes and standards that
+[11:04] we'll be talking
+[11:09] about all right so the first one and it
+[11:12] is a big one the definition of safety
+[11:16] related if you are following LMP is
+[11:19] different safety related is something
+[11:22] that is defined in the regulation itself
+[11:25] 10 CFR 50.2 to find safety related
+[11:29] structure system and components meaning
+[11:33] uh those that assure the Integrity of
+[11:35] the reactor coolant pressure boundary
+[11:37] the capability to shut down the reactor
+[11:39] and maintain it in a safe shutdown
+[11:41] condition and the capability to prevent
+[11:44] or mitigate the consequences of
+[11:47] accidents which could result in a
+[11:49] potential offsite exposure comparable to
+[11:52] the applicable guidelines set forth in
+[11:54] other parts of the
+[11:56] code um those who are following m
+[12:00] p I'm not going to go through the
+[12:03] criteria exactly or how you determine
+[12:06] what components are there but with the
+[12:10] definition in LMP for safety related you
+[12:13] can justify a primary coolant boundary
+[12:16] that is not safety
+[12:18] related that causes an issue for a lot
+[12:21] of the codes um causes an issue for
+[12:24] section
+[12:25] three uh in theory
+[12:29] it can justify having a Section 8 um
+[12:34] primary coolant
+[12:37] Loop the NRC certain members of the
+[12:41] staff are not comfortable with that idea
+[12:44] but it is something that the NRC at
+[12:46] least in theory has signed off on in
+[12:50] ride 1.
+[12:52] 233 um similarly the reactor building
+[12:56] itself traditionally the building where
+[12:59] the reactor is is a containment
+[13:01] structure there is a ski and there is a
+[13:05] safety evaluation on Trio fuel that
+[13:08] talks about functional containment
+[13:11] so codes and standards that make an
+[13:14] assumption about the building holding
+[13:18] the reactor being the a safety related
+[13:21] radio nuide retention
+[13:24] structure those assumptions are wrong so
+[13:28] for some of the these designs some of
+[13:31] the parts of those codes are not
+[13:34] appropriate um these are kind of
+[13:38] revolutionary uh I've been in quite a
+[13:41] few conversations with folks much more
+[13:44] knowledgeable than me about containment
+[13:48] building codes and um treasure boundary
+[13:51] codes as me section three
+[13:55] and it is going to be a difficult
+[13:58] discussion with the regulator but it's a
+[14:00] very important one if we want to see the
+[14:02] sort of cost benefits that a lot of us
+[14:05] are hoping to see
+[14:07] so this is the first big concept that I
+[14:10] wanted to get across and I did want to
+[14:12] stop here to see if there are questions
+[14:13] I see seven in the
+[14:17] chat uh most of the ones in the chat so
+[14:19] far have just been uh logistical
+[14:22] John all right
+[14:27] then the next big one um licensing basis
+[14:32] events uh there's been a standard set
+[14:36] that lightw reactors have assumed for
+[14:40] quite some time if you follow the
+[14:43] guidance in LMP the definitions of
+[14:46] anticipated operational occurrences
+[14:49] design basis events Beyond design basis
+[14:52] events and the design basis accidents
+[14:56] all
+[14:58] change the changes aren't
+[15:00] revolutionary um a lot of the same
+[15:03] events will still end up in the same
+[15:05] categories but it's a more systematic
+[15:08] process to develop the events and for
+[15:10] some technologies it's really important
+[15:14] right
+[15:15] like Locas might not be the type of
+[15:19] accident you're concerned about for a
+[15:21] high temperature gas reactor you could
+[15:24] lose all of your helium and those and
+[15:26] your reactor is going to be just fine um
+[15:30] kind of a crazy concept for folks who
+[15:33] are used to water on the core is the
+[15:36] most important thing and if you lose it
+[15:39] it's a disaster right lose all your
+[15:42] primary system coolant in an
+[15:46] htgr yeah that sucks it's going to be an
+[15:49] expensive thing to deal with to get back
+[15:53] operational but you're not putting this
+[15:56] health and safety of the public in
+[15:58] danger
+[15:59] um so what does this process mean right
+[16:04] some of the accidents that the
+[16:06] traditional lws have to analyze to the
+[16:10] large
+[16:11] Locas well you can justify with the
+[16:14] technically adequate PR why that is not
+[16:17] a design basis
+[16:19] accident um but at the same time maybe
+[16:22] they're other types of accidents that
+[16:24] you wouldn't have had to analyze that do
+[16:28] creep into your design basis um
+[16:34] accidents this is another item that a
+[16:38] number of codes and standards out there
+[16:41] use these terms and they use them in the
+[16:44] way that the NRC has always used them
+[16:46] based on the
+[16:48] SRP the terms are different and that has
+[16:52] implications for the code
+[16:59] one more uh just highlevel concept to
+[17:02] get across before I start diving into
+[17:05] specific items and examples um safety
+[17:09] function is used in a lot of codes and
+[17:14] traditionally speaking is related to the
+[17:17] safety related function of components
+[17:20] now some codes do treat safety function
+[17:23] slightly differently um and in 1804
+[17:28] are some new terms introduced
+[17:30] particularly P safety function right P
+[17:35] safety function is a reactor design
+[17:39] specific function modeled in the pr to
+[17:42] prevent her mitigative release of
+[17:44] radioactive material that can cover
+[17:47] things that are safety related but it
+[17:49] also covers things that are non-safety
+[17:52] related with special treatment or
+[17:54] completely non-safety related no special
+[17:57] treatment um if you were
+[18:01] to use the P safety function definition
+[18:06] and uh apply that treatment to certain
+[18:11] codes that use safety function you're
+[18:13] going to drastically overdesign your
+[18:16] plan
+[18:18] um so this is one that I think in most
+[18:22] cases can be addressed fairly simply uh
+[18:26] clarifying that safety function and
+[18:29] the context of a specific code is
+[18:31] limited to this specific thing usually
+[18:35] just safety related functions but it's
+[18:37] something that you definitely need to be
+[18:39] careful of and make sure
+[18:42] that the terminology you're using works
+[18:45] for all the applicants that might be
+[18:46] using your
+[18:50] code and then the other uh item LMP is
+[18:55] not the only Riskin methodology out
+[18:58] there right
+[18:59] 5069 is another one that we have a
+[19:02] little bit more runtime with some of the
+[19:05] codes and standards have made
+[19:07] significant progress addressing 5069
+[19:11] but we need to think
+[19:15] broadly especially in codes and
+[19:18] standards that we want to have available
+[19:21] to a wide variety of applicants to the
+[19:25] best of our ability we should be having
+[19:28] codes and standards whose language will
+[19:31] facilitate LMP will facilitate
+[19:35] 5069
+[19:37] um one of the things that I learned a
+[19:39] lot about working with i e uh iaea and
+[19:45] ie standards um International standards
+[19:50] out there have slightly different
+[19:54] terminology but you can come up with
+[19:57] language there is enough shared across
+[20:01] the different regulatory bodies that in
+[20:03] most most but not all cases you can come
+[20:07] up with terms that work for everybody or
+[20:11] at least have notes in there that
+[20:12] provide clarification that for this
+[20:15] standard this means this
+[20:18] thing and for applicants following this
+[20:21] approach here's how you
+[20:24] translate that application specific
+[20:26] terminology into the terminology of the
+[20:29] code and I'll get into some examples of
+[20:31] that later but um a lot of these items
+[20:35] that I have up on the screen kind of
+[20:37] have direct implication for a number of
+[20:40] codes uh
+[20:42] 5049 appendix be some of those things
+[20:46] are pretty foundational for certain
+[20:49] systems um and if you go from a place
+[20:53] where those are requirements regardless
+[20:56] um for everything in those system comes
+[20:59] to hey maybe not you need to be able to
+[21:02] account for that in the codes codes have
+[21:05] a lot of prescriptive language in there
+[21:08] and a lot of the Riskin
+[21:11] performance-based approaches are pushing
+[21:14] back on that hard and there's difference
+[21:17] of opinion on how to handle that right
+[21:20] you could in
+[21:21] Theory come up with just risk and form
+[21:24] Performance Based codes or you can work
+[21:27] the flexibility of risk and form
+[21:29] performance-based thinking into the
+[21:31] existing codes and I'm sure it's going
+[21:34] to be a mix of both at the end but in
+[21:36] the near term I'm I'm really focused on
+[21:40] the risk and performance-based thinking
+[21:43] into our existing codes because I see
+[21:46] that as the quickest success
+[21:49] path um one other foundational thing
+[21:54] that was a big win for those who
+[21:56] developed LMP single failure Criterion
+[22:00] uh hugely important for i e
+[22:04] standards is well I want to read the
+[22:07] language exactly for that one the staff
+[22:09] finds that the Nei 1804 methodology
+[22:13] including assessments of event sequences
+[22:15] and defense and depth obviates the need
+[22:18] for the use of single failure Criterion
+[22:21] as it is applied to the deterministic
+[22:23] evaluations of AOS and dbas for lwrs
+[22:28] uh for i e 497 that's a big deal for i e
+[22:33] 603 it's an even bigger deal um and I
+[22:38] think there's broader implications
+[22:40] across a great number of codes that
+[22:43] single failure Criterion one of the kind
+[22:46] of central aspects of design for a lot
+[22:48] of systems is no longer a hard
+[22:51] requirement for users of
+[22:56] LMP see two more comments are they
+[22:59] logistical or
+[23:01] questions I think we're going to hold it
+[23:03] to the last Slide John all
+[23:08] right okay so examples uh talked a lot
+[23:12] of high level so far I do want to give
+[23:16] specific things ask me section three
+[23:18] division five as we were doing our
+[23:21] stress analysis at X energy there was
+[23:25] some
+[23:26] interpretation issues around
+[23:29] well we have our lbs based on LMP the
+[23:33] code has these definitions that dbes and
+[23:37] dbas they don't quite match up do we
+[23:40] have to consider our full set of
+[23:43] BBS
+[23:45] um given the importance of stress
+[23:48] analysis and Licensing basis
+[23:52] uh I very much hope that X energy and
+[23:56] Terra power and everyone else using ask
+[23:59] me section 3 division 5 are interpreting
+[24:02] that in exactly the same way um I
+[24:06] honestly don't know the answer to
+[24:08] that I think that's a great example
+[24:11] where the code can add some clarity
+[24:15] on what do these terms mean with
+[24:19] different uh licensing basis structures
+[24:23] cuz we as an industry will get in
+[24:25] trouble if the stress analysis carried
+[24:28] out under the same code is carried out
+[24:31] with different assumptions for different
+[24:33] vendors um talked about the single
+[24:36] failure Criterion i e 603 and i e 497
+[24:42] have significant writeups about how
+[24:45] single failure Criterion needs to be
+[24:47] applied um I
+[24:50] was surprised in a good way about how
+[24:55] little language needed to change to
+[24:58] flexibility for that at least in i e
+[25:02] 497 um but it is something that we need
+[25:07] to make
+[25:09] sure well we won the battle in rayad 1.2
+[25:12] 33 we can't lose it in a bunch of
+[25:15] different codes if that to right now the
+[25:20] NRC endorsed uh ways of handling those
+[25:23] codes requires single failure
+[25:27] Criterion um
+[25:28] [Music]
+[25:30] um and then I think that is a general
+[25:33] concept
+[25:35] like to use the codes and have them be
+[25:38] useful uh prescriptive is kind of what
+[25:43] has been endorsed for decades
+[25:46] um as me and
+[25:48] qa1 uh has a lot of prescriptive
+[25:51] requirements in it but I think this is
+[25:54] another very good example of how easy it
+[25:59] can be to work in that
+[26:02] flexibility they put in a subpart 31.2
+[26:05] or
+[26:06] -25 um that in just a couple Pages
+[26:11] tackles all right here are the
+[26:14] requirements where you gain flexibility
+[26:17] using these risk informed and
+[26:18] performance-based
+[26:20] approaches here are the specific
+[26:22] requirements that can be relaxed here is
+[26:24] where you can go to commercial practices
+[26:29] um
+[26:31] it it doesn't have to be that hard
+[26:35] particularly because risk informed and
+[26:38] performance-based at least in the uh
+[26:41] guidance documents that the NRC has
+[26:43] endorsed kind of relies on integrated
+[26:46] decision making processes and panels
+[26:49] right it is experts getting down in a
+[26:53] getting together in a room discussing
+[26:56] the issues discussing the risk and S
+[26:59] sites discussing discussing the
+[27:01] performance requirements and what is
+[27:04] needed to meet those performance
+[27:06] requirements and then applying the
+[27:11] uh traditional special treatments the
+[27:14] traditional um requirements in a graded
+[27:18] and selected approach so maybe for some
+[27:22] systems or some designs it does make
+[27:25] sense to uh do analysis in line with
+[27:28] single failure Criterion maybe it does
+[27:31] make sense in some cases to do the
+[27:34] equipment qualification as it's always
+[27:36] been done but maybe for some designs
+[27:41] where the importance of a system during
+[27:44] a
+[27:46] uh a certain event is less important
+[27:49] maybe you don't need to do the full EQ
+[27:52] um or maybe the single failure Criterion
+[27:56] is not necessary given
+[27:58] the significant defense in depth the
+[28:01] significant redundancy in your system
+[28:04] the design
+[28:07] um which was done in a way to address
+[28:10] the potential for common cause failure
+[28:15] right those old guidance and those old
+[28:19] ways of thinking are still
+[28:22] valid but with risken uh information you
+[28:27] can kind of of weigh it and pick and
+[28:29] choose and have a process for how you do
+[28:32] that have a way to monitor it it have a
+[28:35] way to check and then the codes and
+[28:38] standards become more of a menu
+[28:41] which some codes and standards folks uh
+[28:45] do not like it when I suggest that but
+[28:48] that that really is kind of the case
+[28:52] um but that is going to be something
+[28:56] that is a struggle with a regulator
+[28:58] something that as a community we have to
+[29:00] work through and align
+[29:03] on um and then this bullet I do want to
+[29:10] highlight so far some of the first
+[29:13] movers with these programs are are
+[29:16] making good progress they're winning
+[29:18] specific fights with the regulator
+[29:21] they're getting things that benefit them
+[29:24] and allow for flexibility but it's a bit
+[29:27] all of over the map right applicants to
+[29:30] date have kind of been on their own and
+[29:32] they're choosing different battles to
+[29:35] fight the more we can work with the
+[29:39] uh standard development organizations
+[29:42] the more we can align on a common
+[29:44] approach I think the better it will be
+[29:46] for all of us to get things accepted by
+[29:50] the regulator in a consistent Manner and
+[29:52] not have to fight the same fights with
+[29:55] every applicant that's going through
+[29:58] um I also do want to highlight that some
+[30:02] codes and standards put risk informed
+[30:05] and performance-based up front uh
+[30:07] section 11 division two for reliability
+[30:10] Integrity management um p is a heavy
+[30:15] Focus you can get uh a lot of your
+[30:20] desired performance out of
+[30:22] monitoring right the traditional uh
+[30:25] free- service inspection and service
+[30:27] inspection the surveillance frequencies
+[30:30] right if you can make your case that you
+[30:33] hit your reliability targets with
+[30:36] monitoring and mostly monitoring you can
+[30:40] have a lot more flexibility on things
+[30:43] that traditionally drive cost Drive
+[30:48] uh plants going down for maintenance
+[30:52] right if you can assure the reliability
+[30:55] through monitoring and more
+[30:56] performance-based
+[30:58] uh
+[30:59] perspectives that that's a huge benefit
+[31:02] and we've already got those approaches
+[31:04] endorsed in Ray God
+[31:07] 1.246 similarly ANS
+[31:10] 2.26 um thanks prad for pointing this
+[31:13] out one of the oldest uh risk informed
+[31:16] performance-based standards been around
+[31:18] for about 20 years and then ASC
+[31:22] 4319 um currently not yet endorsed but
+[31:27] uh there's a predecisional draft guide
+[31:30] um 1410 out there for that one right
+[31:34] really is taken on some of these issues
+[31:36] headon ASC 43 is for safety related
+[31:41] structures
+[31:43] um I personally don't think it goes
+[31:47] quite as far as it could uh particularly
+[31:51] with um how the predecisional draft
+[31:55] guide is written but we're moving in the
+[31:58] right direction
+[31:59] of the buildings aren't containment
+[32:02] anymore for some of these designs
+[32:04] they're they're structures that are
+[32:07] important but um they are not performing
+[32:11] the same function that they have been
+[32:13] traditionally known to perform so there
+[32:16] are good standards out there to look at
+[32:18] and see uh how this can be
+[32:23] done all right so the one that is
+[32:28] not I do want to be very clear this is a
+[32:31] draft uh i e 497 at this point um the
+[32:37] current schedule is to get this out in
+[32:40] 2026 but the changes in the draft that
+[32:43] the working group has right now I think
+[32:47] adequately address um the flexibility
+[32:51] provided to this system uh to this code
+[32:55] for those who follow LMP or those who
+[32:58] follow 5069 or those who follow an IA
+[33:02] approach um for those who are unaware i
+[33:06] e 497 is accident monitoring systems
+[33:10] traditionally safety related systems
+[33:13] things that are powered by class 20
+[33:15] power um things that for advanced
+[33:18] reactors could be n srst or even
+[33:22] NST and things that for those Advanced
+[33:25] reactors should not carry the cost that
+[33:28] the code would currently drive them to
+[33:30] have um so how do we make a code like
+[33:34] this risk informed and performance-based
+[33:38] well uh part of this was actually taken
+[33:42] care of before I got involved with the
+[33:44] working group um internationally design
+[33:48] extension conditions or
+[33:50] decs uh similar to what our bbbs in our
+[33:55] approach or in the LMP approach for um
+[33:59] Beyond design basis
+[34:01] accidents uh for traditional um light
+[34:04] water reactors excuse
+[34:11] me they had already done some work to
+[34:14] tweak the
+[34:15] definitions uh around safety system
+[34:19] around safety
+[34:21] function um to allow for that
+[34:25] flexibility and then this really was the
+[34:29] big one in terms of cost uh type B and
+[34:33] type c variables pretty much safety
+[34:36] related special treatments in the code
+[34:40] and they were defined in the currently
+[34:42] endorsed version of i e
+[34:45] 497 based on the traditional safety
+[34:48] related definition right so if you were
+[34:52] to follow i e 497 as currently endorsed
+[34:56] your primary re cool and pressure
+[34:58] boundary is safety related the equipment
+[35:02] monitoring it needs to meet the type B
+[35:05] requirements Class M Power uh lots of
+[35:10] cost lots of burden on the applicant
+[35:14] well we were able to get language in
+[35:16] there to clarify that type B variables
+[35:20] are those um that are monitoring these
+[35:23] safety related functions and leave it up
+[35:26] to the app to Define what that is right
+[35:30] so it's not uh reactor cool and pressure
+[35:33] boundary Integrity it is up to the
+[35:36] applicant to Define and that that's a
+[35:39] fairly straightforward change um it we
+[35:44] actually did still keep the uh four
+[35:48] traditional lightw reactors here's are
+[35:51] what these functions are so didn't lose
+[35:54] Clarity for those reactor types but it
+[35:57] allowed the flexibility for other
+[35:58] reactor types similarly type c variables
+[36:02] were those defined as monitoring Vision
+[36:05] product barriers with specific things
+[36:09] prescriptively called out fuel cladding
+[36:11] reactor coolant pressure boundary
+[36:13] containment pressure boundary uh we were
+[36:17] able to get language in there to say
+[36:20] safety related Vision product barriers
+[36:23] which for some applicants will be just
+[36:25] the fuel
+[36:27] uh some it might be the fuel and the uh
+[36:32] reactor coolant boundary but not the
+[36:35] building that it's in some it'll still
+[36:38] be all three but that flexibility is
+[36:40] really important so that you don't have
+[36:43] very very expensive systems monitoring
+[36:46] things that for your design are not
+[36:51] important and then section six is the
+[36:53] one that going in I was very worried
+[36:56] about right cuz it had a whole lot of
+[36:59] prescriptive requirements about
+[37:01] diversity redundancy single failure
+[37:04] Criterion and we were able to get what I
+[37:08] believe is a pretty elegant solution so
+[37:13] um facilities adopting a risk informed
+[37:16] program for equipment categorization and
+[37:18] treatment in accordance with regulatory
+[37:21] approval shall implement this standard
+[37:24] in conjunction with risk informed method
+[37:27] methods such as that defined in i e uh
+[37:32] 1819 so if you're following
+[37:35] 5069 you use the standard
+[37:38] 1819 to risk inform your application of
+[37:44] i497 you have your flexibility there um
+[37:47] but if you have other risk informed
+[37:49] methods which could be LMP could be iea
+[37:53] approaches could be anything that you
+[37:56] get through with the regulator
+[37:58] you get to pick and choose the parts of
+[38:00] that section that make sense for your
+[38:03] design um pretty simple change to the
+[38:07] code itself with really far-reaching
+[38:10] implications for the cost and complexity
+[38:14] of your
+[38:20] design
+[38:22] so hopefully that gives a good idea of
+[38:26] what I am hoping
+[38:28] the industry is able to achieve in a
+[38:31] honestly very near term time frame um
+[38:35] there are a lot of codes and standards
+[38:37] out there that have assumptions that
+[38:42] have worked for decades
+[38:45] that do not necessarily apply for
+[38:49] advanced reactors non-l lightwater
+[38:51] reactors small modular reactors and
+[38:54] micro
+[38:55] reactors um
+[38:57] key things to look for to see if your
+[39:00] codes could improve for more
+[39:03] risk-informed and performance-based
+[39:05] language do you have the traditional
+[39:07] definition of safety related do you rely
+[39:10] on the traditional definitions of
+[39:12] Licensing basis events or design basis
+[39:16] events
+[39:18] um are you thinking about 5069 or LMP or
+[39:23] I you're writing your
+[39:26] code um
+[39:29] as you think about that right there's a
+[39:33] lot of people that can help there are
+[39:35] examples out there with the i e 497
+[39:39] draft asme section 11 Division 2s
+[39:44] 2.26
+[39:47] um and there's a lot of groups the next
+[39:50] slide gets into that that want to be
+[39:53] involved and want to help make these
+[39:55] code changes for the benefit of the
+[39:56] industry
+[39:58] but it's really important that we figure
+[40:01] this out and we get it right soon
+[40:05] um the first movers are going through
+[40:09] their regulatory reviews right now and
+[40:12] one of my biggest fears is LMP in theory
+[40:17] allows a ton of flexibility in getting
+[40:20] your licensing basis right sized up
+[40:23] front but if we don't fight and win the
+[40:27] battles on the specifics in the near
+[40:29] term it's going to be very very easy to
+[40:33] get locked into the same sort of
+[40:34] prescriptive requirements that the
+[40:37] existing fleet has to deal with and that
+[40:40] overly burden the lcy
+[40:44] without accounting for the safety of
+[40:46] these
+[40:48] plans so John if you before you roll
+[40:52] over to this slide uh Norbert in the
+[40:56] chat uh has put a I I'll read the quote
+[41:00] that you put Norbert and then if you
+[41:01] want to add any more context here uh
+[41:03] feel free to chime in the quote here
+[41:06] from the SFP code officials guide to
+[41:09] performance-based design reviews says uh
+[41:12] the review of Performance Based designs
+[41:14] typically requires greater knowledge and
+[41:16] time than the review of prescriptive
+[41:18] designs uh and the questions in the chat
+[41:21] or why do you think this is and and do
+[41:23] you think this will happen in the
+[41:24] nuclear industry
+[41:30] very simply it's easy to follow rule
+[41:34] it's harder to think about which rules
+[41:36] make sense to
+[41:37] follow
+[41:39] um it's easy to apply the single failure
+[41:43] Criterion across the board then figure
+[41:46] out how reliable is the system and did I
+[41:50] really figure out how to avoid the
+[41:53] potential for common cause failure um
+[41:57] Chris I see your hand
+[42:04] up oh well first did I answer the
+[42:08] question uh I I guess there's a another
+[42:13] questioner with the hand up uh do you
+[42:15] want to First address the questions that
+[42:18] have been in the chat and then go to the
+[42:21] questions that uh have come up after
+[42:27] sure so Brandon or um whoever asked the
+[42:32] first
+[42:33] question did my response to that makes
+[42:36] sense on why reviewing risk informed and
+[42:39] performance-based can be
+[42:44] harder yes in effect you answered the
+[42:46] question but one concern often expressed
+[42:49] by industry is um the efficiency and
+[42:53] effectiveness of regulatory reviews and
+[42:56] so if you you go to a performance-based
+[42:59] process and reviews are getting harder
+[43:02] and longer it may not look like you're
+[43:05] improving efficiency and Effectiveness
+[43:07] and that was the primary concern and so
+[43:09] there's a people often sometimes Say
+[43:12] it'll be quicker and easier um but
+[43:15] that's not necessarily the
+[43:18] case yep
+[43:20] I I agree there are some conceptual
+[43:25] things though that I hope we can can
+[43:27] work through and across the board if you
+[43:32] meet a criteria you should not have to
+[43:36] consider a long list of requirements
+[43:38] that you traditionally had to consider
+[43:41] right like I think that's a lot of the
+[43:44] hope of the Performance Based side of
+[43:47] things if you provide a very good
+[43:52] technical basis for why uh you are going
+[43:57] to have the performance you need and I I
+[44:01] P guy by most of my career I I like to
+[44:06] lean on to data um if you have the data
+[44:10] that shows that your system works
+[44:14] like yeah the analysis requirements the
+[44:17] detail
+[44:19] like data alone should be enough um well
+[44:24] of kind you don't have first of kind
+[44:27] designs you don't have data and and the
+[44:29] problem is the prescriptive requirements
+[44:31] are meant to achieve some goal and um if
+[44:35] you're going to say we achieved the goal
+[44:37] you have to explain how you're going to
+[44:39] achieve the goal and explain why you
+[44:40] believe the how works and so it you get
+[44:44] into an analysis of how why the how is
+[44:49] adequate and then you review that you do
+[44:53] did what you said you would do so
+[44:54] there's actually more steps involved yes
+[44:56] I see see there can be benefits but but
+[44:59] it's you're not necessarily out of the
+[45:00] woods but I shouldn't hug the meeting so
+[45:02] I'm I'll stop there yeah I agree with
+[45:05] you I think the hope is the regulator
+[45:08] focuses on the important things and
+[45:11] doesn't waste a lot of time arguing
+[45:13] about the things that aren't important
+[45:16] but I do understand that is that is me
+[45:19] being an
+[45:20] optimist Brandon do you have the next
+[45:23] question yeah I want to make sure that
+[45:25] we do get to Ronnie and Franklin's from
+[45:28] the chat but uh Chris if you wanted to
+[45:30] go ahead and it's it's related to this
+[45:32] slide then um go ahead and and ask you
+[45:35] your question and then we'll we'll roll
+[45:37] on and finish up and and then get to the
+[45:39] the other
+[45:46] hands here is still on
+[45:50] mute yeah sorry I forgot I was muted by
+[45:53] the moderator um so it kind of goes into
+[45:56] that topic area of what we just
+[45:58] discussed risk and SW Performance Based
+[46:00] some of these multiple degrees of
+[46:02] freedom and opportunities be able to
+[46:04] wiggle room and get us to a point where
+[46:07] we get enough leash to get ourselves in
+[46:08] trouble from a you know your high level
+[46:10] perspective John as you've been talking
+[46:12] through this with folks and engaging
+[46:14] with different you know developers are
+[46:17] you seeing that there's enough direction
+[46:19] to make to making the right decisions in
+[46:22] this ripv realm or are you seeing people
+[46:24] with a little more confusion or
+[46:27] um maybe trying to make too many choices
+[46:30] to be you know pointed towards the
+[46:32] direction we need to be going and did
+[46:34] that make question makes sense to
+[46:37] you yeah I have
+[46:41] seen I have seen a mix there are system
+[46:45] Engineers that have worked in the
+[46:47] industry for a long time and have
+[46:49] defaulted to what they know the
+[46:52] regulator will
+[46:54] accept in a way that causes cost
+[46:58] problems down the road um since right
+[47:02] now a lot of these things are being done
+[47:04] by the Benders I have seen commitments
+[47:07] for operation
+[47:09] that as someone who came from the
+[47:11] operating Fleet I would not be happy
+[47:14] about um with that said I have also seen
+[47:19] that mature incredibly in the past year
+[47:23] or two the amount of additional input
+[47:26] from from utilities the amount of input
+[47:30] from epcs the amount that more people
+[47:34] are joining this conversation has been
+[47:37] making these conversations go better and
+[47:40] I think we're getting closer to the
+[47:43] right balance but
+[47:46] um yeah I think there's a lot of work to
+[47:50] do okay appreciate the input and from my
+[47:53] sense on on every side of the court I do
+[47:56] see something similar what you're saying
+[47:57] initially there was a lot of opportunity
+[47:59] to go astray and now we're seeing a
+[48:01] little more focused Direction on making
+[48:03] some good decisions moving forward so
+[48:05] thank
+[48:06] you Brandon there was one more in the
+[48:08] chat yeah we got a few more so if you
+[48:11] just want to get uh go ahead and do your
+[48:13] last slide um then Ronnie will uh Ronnie
+[48:17] will go ahead and and follow that up and
+[48:21] the last one honestly wasn't uh this one
+[48:25] I'm leaving mostly to make people aware
+[48:28] of all the folks trying to work on this
+[48:31] and trying to help so the um standards
+[48:35] development
+[48:37] organizations um most of them if not all
+[48:40] of them uh are working together through
+[48:43] an advanced reactor codes and standards
+[48:45] joh if you're sharing a slide we can't
+[48:47] see it
+[48:50] oh I can see it John it it moved forward
+[48:53] appropriately I'm not sure if others are
+[48:55] having issues I
+[48:57] see
+[48:59] it okay sorry to whoever is having that
+[49:02] issue
+[49:04] 11 yep 11 so on so yeah the advanced
+[49:08] reactor codes and standards
+[49:10] collaborative Nei ep3 a lot of the
+[49:13] standard development organizations and
+[49:16] uh International bodies they're all
+[49:19] working together on this problem we're
+[49:22] having our next Workshop uh September
+[49:24] 10th at the nuclear energy assembly
+[49:27] up in Philadelphia hope to see folks
+[49:29] there I'll be there as well um at NE uh
+[49:34] Mark Victor Tom boso Alan Campbell and
+[49:36] myself are leading efforts and we are
+[49:39] happy to support anybody um Chris wax uh
+[49:42] who spoke up earlier at epy and there's
+[49:45] a huge list there as well um our working
+[49:49] these from 's point of view uh The Joint
+[49:53] Committee on nuclear risk management has
+[49:56] a sub committee on risk applications
+[49:58] they are happy to help out any sdo who
+[50:01] wants to risk inform and performance
+[50:03] base their standard and then of course a
+[50:06] ands rp3 C right like I'm here because
+[50:10] this this wonderful organization exists
+[50:13] and has been pushing these efforts for
+[50:15] years really leading the charge the NRC
+[50:18] is also thinking about this in a more
+[50:21] proactive manner than I have seen ever
+[50:25] um and they're ards forum is happening
+[50:28] September 25th but the thing that I have
+[50:31] realized is the real work gets done in
+[50:34] all of the working groups and all the
+[50:35] standard committees and I have tried to
+[50:39] fit in on the ones I've identified as
+[50:42] the most important but this has to be a
+[50:45] whole industry effort so please if your
+[50:48] working group or standard committee or
+[50:51] group that you're involved with that
+[50:53] works on standards is not yet involved
+[50:55] and engaged with risk informed
+[50:57] Performance Based please reach out to
+[51:00] some of the folks on this slide get
+[51:02] involved and get that sort of thinking
+[51:03] into your
+[51:05] code all right more questions we got we
+[51:09] got more questions than time left so uh
+[51:11] we'll go until the time's out uh Ronnie
+[51:14] you want to go ahead and make your
+[51:15] comment that you put in the
+[51:18] chat sure but Brandon if I may I'd like
+[51:22] to make a couple of observations based
+[51:25] on some of the Q a that we've we've had
+[51:28] thus far um Norbert asked why would it
+[51:32] take longer to use a performance-based
+[51:35] approach to uh design and I think at
+[51:39] least from my perspective there's a
+[51:41] difference between a performance-based
+[51:43] approach to design and a risk informed
+[51:46] and performance-based approach to design
+[51:49] review or
+[51:51] regulation and John you kind of pointed
+[51:54] out if the NRC focuses on those things
+[51:56] most important to
+[51:58] safety then the scope of the review
+[52:01] would be a little different and you know
+[52:04] hopefully ideally a lot smaller than
+[52:08] what a performance-based approach to
+[52:10] design would
+[52:12] be and the reason that performance-based
+[52:15] may take longer even in a design review
+[52:18] by the
+[52:19] NRC than a prescriptive approach is
+[52:22] because the staff reviewer would be
+[52:25] relying on on her or his own engineering
+[52:30] judgment rather than just going through
+[52:32] and checking a box and a prescriptive
+[52:35] kind of uh checklist format that's been
+[52:38] applied for many many years for decades
+[52:42] and so for first of aind designs it
+[52:45] could take more time to come to that
+[52:48] engineering judgment conclusion or or
+[52:51] decision but for inth of aind
+[52:54] designs I would not expect it to take
+[52:57] nearly as long in fact I would see time
+[53:00] efficiencies growing exponentially over
+[53:05] uh the the the number of reviews of of
+[53:09] nth of a-kind
+[53:11] designs um so with that said I I just in
+[53:16] the chat commented on the organizational
+[53:19] challenge that the NRC I I am pretty
+[53:24] confident is is wrestling with
+[53:28] internally it's it's been a a couple of
+[53:32] decades since the commission issued
+[53:35] direction to risk inform the regulatory
+[53:40] programs
+[53:41] rules uh guidance and make them
+[53:44] Performance
+[53:46] Based um and unfortunately that didn't
+[53:50] really happen beyond the reactor
+[53:51] oversight
+[53:53] process the maintenance rule I I think
+[53:55] is a is an example beyond the Roop but
+[53:59] it's one of the very few that has really
+[54:02] applied performance-based Concepts and
+[54:05] so what could have been happening slowly
+[54:08] over a period of 25 years is now
+[54:10] compressed with Nema and the advance act
+[54:13] into a very short time frame that that
+[54:17] organizational culture adjustment has to
+[54:20] take place and it's my my view that the
+[54:24] NRC could probably use
+[54:27] assistance um in in making the
+[54:29] adjustment some collaborative workshops
+[54:32] I know strong leadership in uh one White
+[54:35] Flint North is going to be very helpful
+[54:39] but workshops have had limited success
+[54:43] in recent years because there's not the
+[54:46] kind of given given take exchange that
+[54:50] I've seen you know 15 20 years ago but I
+[54:54] I think a more collaborative approach to
+[54:57] these Concepts in a workshop format
+[55:02] would be very helpful to just kind of
+[55:04] help the NRC kind of ease into different
+[55:06] ways of thinking about things and and
+[55:09] with that I'll say thank you for letting
+[55:11] me uh respond to the Q&A a little bit
+[55:15] and discuss my my observation in the
+[55:17] chat
+[55:22] Brandon John I you know I don't know if
+[55:26] Ronnie had a specific question but you
+[55:29] know you're welcome to respond as you
+[55:33] want I'll quickly say I do agree that
+[55:37] some of the leadership changes within
+[55:39] the NRC are great reasons for optimism
+[55:43] and I agree that getting examples in
+[55:49] front of the NRC and as much of the NRC
+[55:52] staff as we can in the near term is
+[55:54] going to be really important for our
+[55:56] success there are folks within NRC who
+[56:00] understand and believe in this and there
+[56:03] are folks who are much much more
+[56:05] comfortable with prescription um and the
+[56:09] more we get the prescriptive folks
+[56:12] comfortable with risk informed and
+[56:13] Performance Based the better off we'll
+[56:16] be then Franklin I think here's what's
+[56:19] next yeah yeah Franklin uh says does the
+[56:22] i e 497 update address risk inform ing
+[56:26] separation of class one circuits related
+[56:29] to post accident monitoring there are
+[56:31] some tricky requirements for circuit
+[56:32] spacing in I that cause construction
+[56:35] problems at Vogal 3 and four and there
+[56:37] are also some general obsolescence
+[56:39] problems with i e 384 protection against
+[56:43] hazards like
+[56:44] fire yeah so I I put the language in
+[56:49] here because it is exactly what is in
+[56:53] the draft update to the code um
+[56:58] this is at the front of the section that
+[57:01] has the discussion of separation and the
+[57:05] consideration of Separation needs to go
+[57:09] hand inand with your uh Riskin
+[57:13] performance-based approach um if those
+[57:17] prescriptive
+[57:18] separation items make sense for you
+[57:22] great if you have a technical
+[57:24] justification and formed by your risk
+[57:27] inform performance-based approach for
+[57:30] why the performance will be where you
+[57:31] need it to be without those specific
+[57:34] separation requirements that you write
+[57:37] down that technical justification and
+[57:39] you're in line with the code and you're
+[57:41] in line with your licensing
+[57:43] basis does that answer the
+[57:48] question yeah I think so uh I think
+[57:52] there's a lot of work to do in some of
+[57:54] these it e standards that
+[57:57] this is probably just the tip of the
+[58:00] iceberg that's the point of my whole
+[58:05] presentation yep yeah thanks for doing
+[58:11] this one last plug here and then pad
+[58:15] I'll turn it back over to you uh Ral had
+[58:18] uh mentioned the uh plant system design
+[58:20] standard that asme is developing uh
+[58:24] providing requirements and guidance for
+[58:25] improvement ments to the design process
+[58:27] that are performance-based and risk
+[58:29] informed um I believe Ralph's done a a
+[58:32] prior one of these sessions and i'
+[58:34] probably do for him to come back so uh
+[58:37] everyone can stay tuned for uh getting
+[58:39] an update on how that's going but uh
+[58:41] with that I think that is uh all of the
+[58:45] questions and comments that we'll have
+[58:47] time for
+[58:48] today yeah and and John uh we do try to
+[58:53] uh keep uh the uh community of practice
+[58:57] sessions to our time uh allotted and you
+[59:02] know I want to thank you for this
+[59:04] presentation and the very active uh
+[59:07] discussion it has
+[59:09] engendered and uh you know I I would say
+[59:13] please don't be a stranger to the
+[59:16] community of practice you know if there
+[59:19] are other topics that you would like to
+[59:22] uh bring up and uh you know present on
+[59:25] let's do that but uh since we have
+[59:28] already gone past the hour I'll turn it
+[59:31] back to Pat Uh uh you know and I I think
+[59:35] we can conclude this uh uh community of
+[59:39] practice session Pat yeah um just want
+[59:42] to say thank you to John obviously for
+[59:44] presenting and everyone else and uh
+[59:47] great participation great discussion and
+[59:50] uh again just thank you and you all have
+[59:52] a great uh long weekend uh to enjoy the
+[59:54] holiday I will go ahead and close out
+[59:56] this community of practice thank you
+[1:00:00] thank

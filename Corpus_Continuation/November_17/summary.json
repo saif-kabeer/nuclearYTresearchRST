@@ -1,0 +1,13 @@
+{
+  "states": {
+    "Previously imported": 122,
+    "Held caption track": 5,
+    "Unresolved export": 15,
+    "New English caption track": 158
+  },
+  "english_caption_words": 788932,
+  "new_assignments": 28,
+  "contextual_passages": 23,
+  "contextual_videos": 7,
+  "contextual_rows": 52
+}

@@ -1,0 +1,298 @@
+YouTube transcript
+Video ID: 5EsBiC9HjyQ
+Language: en-GB
+Captions: authored or unspecified
+
+[0:00] There are a lot of bad arguments against nuclear power. For example, that it’d just be too
+[0:06] simple a solution to climate change, we need to make the transition difficult and painful. That’s
+[0:11] not a good argument because it’s not actually that simple to prevent further global warming,
+[0:16] even with nuclear power. But there are two good arguments against nuclear power:
+[0:22] it’s too expensive, and the power plants take too long to build. But are they true? And if so,
+[0:29] why is it that nuclear power is so slow and so costly? That’s what we’ll talk about today.
+[0:39] This video comes with a quiz that lets you check how much you remember.
+[0:43] Before we talk about cost and speed, let’s quickly go through other common arguments
+[0:48] against nuclear power, just so you know why I don’t think they’re good arguments.
+[0:54] The most common argument against nuclear is that nuclear waste is such a big problem. But in truth,
+[1:01] there is very little nuclear waste. Because nuclear power has such a high energy density,
+[1:07] you need little fuel to create energy with it, and consequently there’s little
+[1:12] waste. Most of the waste is only mildly radioactive and that what’s left can be
+[1:17] recycled or buried. I collected the numbers about nuclear waste in a previous episode.
+[1:23] American commercial reactors have only generated about 90 thousand metric tons of spent fuel since
+[1:30] the 1950s. That could be fitted on a single football field at a depth of less than 10
+[1:37] yards. Doing this’d have the added benefit of mutating football players to grow more legs,
+[1:43] which’d make the sport considerably more interesting but I digress.
+[1:48] I get often asked “Yes but would you want to live next to a nuclear waste deposit?”
+[1:53] to which the honest answer is it wouldn’t bother me at all.
+[1:56] Another bad argument is accidents. Yes, there have been two major nuclear accidents,
+[2:02] but if you look at the numbers of fatalities and further detrimental health effects,
+[2:06] they’re nowhere near as high as the number of people who have died in plane crashes, and are
+[2:11] basically nothing compared to the fatalities we can expect from climate change, which might
+[2:16] well be hundreds of millions of people. Again, I collected the numbers in a previous episode.
+[2:23] Clearly you don’t want accidents, and not just because they kinda make bad publicity.
+[2:29] But nothing comes without risks, and the risk of further increasing carbon dioxide levels is much
+[2:36] higher than that of nuclear accidents. There is no way a nuclear power plant can go so terribly
+[2:42] wrong that an accident would kill more people than letting carbon dioxide levels increase.
+[2:48] Another bad argument is: I can’t see it, but it can kill me, we can’t allow that. Well,
+[2:55] you know what, you can’t see most pollution in the air, water,
+[2:59] or soil so why aren’t you running around screaming all day that civilization must
+[3:04] be discontinued immediately. Seems like somewhat of an overreaction?
+[3:10] yeah, the good thing about radioactive pollution is that in contrast to most other
+[3:15] types of pollution, it’s easy to measure. Worried about radioactive pollution? Go
+[3:21] and buy a Geiger counter. Want to know how many microplastics you’re breathing, or what’s with
+[3:27] those forever chemicals in your tap water? Well, good luck finding someone to analyse your samples.
+[3:34] This is not a complete list of bad arguments, I’m sure you have come across some more. But
+[3:40] the accusation that nuclear power plants take a long time to build and are just
+[3:45] too expensive to make commercial sense are good arguments, so let’s look at those two.
+[3:51] We’ll start with the long construction time. I’ll be talking about the time
+[3:55] from the beginning of the construction to the end,
+[3:58] not including the planning stage. For a typical fossil fuel plant, it takes
+[4:04] something between 3 and 4 years. If it’s a small gas plant, they can do it in about 2 years.
+[4:10] But how long does it take for a nuclear power plant? Well according to this guy who recently
+[4:17] left a comment on my facebook page, it takes tens of years and then it’ll be ten times
+[4:23] as expensive. Well maybe, just maybe, you shouldn’t trust random guys on facebook.
+[4:29] To be fair, he’s a bit on the extreme end. The numbers that I have seen being thrown around on
+[4:34] social media is that it takes a decade to build a nuclear power plant. A typical example is this
+[4:40] article by Naomi Oreskes in Scientific American from last year. It’s titled “New Nuclear Power
+[4:47] Plants Are Unlikely to Stop the Climate Crisis”. In this article, she claims that “Globally, the
+[4:53] average construction time is about 10 years” and “Some notorious examples have taken much longer”.
+[4:59] Ok, let’s look at the source that she provides for this. It’s conference proceedings from 2011,
+[5:05] with two authors. The paper says: “The average construction time of
+[5:11] nuclear power plants between 1976 and 2009 was ninety-two months or 7 point 7 years with a
+[5:19] maximum of 10 years between 1996 and 2000.” Ah right. She picked the average from those
+[5:26] four years where the construction time was particularly long for whatever reasons,
+[5:31] and then decided to not tell you about the past 20 years. Where it’s been lower.
+[5:36] Ok, so you get anti-nuclear activists claiming it takes 10 years to build a nuclear power plant, but
+[5:43] how long does it really take? Before we can talk about this, I need to remind you of a subtlety
+[5:49] of statistics. That’s the difference between the mean and the median of a distribution.
+[5:56] The mean of the distribution is the same as the average. You get it by summing up
+[6:01] the values of data points and then dividing by their number. The *median is the point in
+[6:08] the distribution that separates the lower 50 percent from the higher 50 percent.
+[6:13] Now if you have a symmetric distribution, like this standard normal distribution,
+[6:19] then the mean and median are identical. However, if you have a distribution that’s skewed to one
+[6:25] side, then the mean value will move towards the longer tail. It’s not that one of those
+[6:31] statistical measures is right and the other wrong, they just tell you different things.
+[6:37] As you see from this illustration, if you have a skewed distribution, the mean will give you a
+[6:42] misleading impression of what’s typical because it pays more attention to the non-typical tail.
+[6:49] Confusing the two happens all the time. For example, if you were recently somewhat
+[6:54] surprised to read that the “standard American household is now a millionaire” and wondered why
+[7:00] none of your friends are millionaires, that was referring to the *mean household net worth. But
+[7:07] in the United States the mean net worth isn’t very representative of a typical household,
+[7:13] because you have a very heavily weighted tail of a few super-rich people. The
+[7:19] *median American household net worth gives you a better impression. It’s something like
+[7:25] 190 thousand dollars. . So that’s why your friends aren’t all millionaires, it's not the tap water.
+[7:31] Now remember that Oreskes wrote something about “notorious examples” where it took a
+[7:36] very long time to build a power plant. Same problem as with the billionaires’ net worth.
+[7:43] The most notorious example of a nuclear power plant that took a long time to build
+[7:48] is the second unit of the Watt bar station in the United States. It took a whopping 43
+[7:55] years from the start of construction to the beginning of commercial operations. Though
+[8:00] the construction was paused in between for 22 years, so this number is itself misleading.
+[8:06] That was a lot of warnings of how to interpret the data, now let’s see how they look. These figures
+[8:13] were made by Hannah Ritchie who does amazing work for our world in data. As you can see,
+[8:19] the average – that’s the mean value – of the construction times has somewhat gone up and
+[8:24] down over the decades, but in the past 30 years or so, it’s been between 6 and 7 years. This is
+[8:31] kinda compatible with the numbers from the proceedings article which Naomi misquoted.
+[8:37] This was the mean value, and as you expect, the median is lower than that. You can see this here.
+[8:45] This figure shows the percentage of reactors that were finished within a certain time.
+[8:50] You can see that it has this very long tail. The mean is 7 point 5, the median 6 point 3.
+[8:57] That’s the *global average, but there are big differences between countries. In Japan,
+[9:03] the median time was merely 52 months, that’s about 4 and a half years, so actually not that
+[9:10] different from fossil fuel plants. Japan also holds the record for the fastest-built nuclear
+[9:16] power plant in the past decades. It took 39 months, so a little more than 3 years.
+[9:22] In the United States, the median is 91 months, that’s about 7 and a half years. But in the 1950s,
+[9:29] the Americans built nuclear power plants much faster, in one case in just 21 months.
+[9:35] To summarize this part: It’s true that it takes longer to build a nuclear power
+[9:40] plant than to build a fossil fuel plant, and renewable energy power plants can be built even
+[9:46] faster. But the difference isn’t as big as some environmentalists claim. It doesn’t take decades;
+[9:53] it rarely takes even one full decade. Typically it takes something like 6-7 years. The Japanese
+[10:00] have done it routinely within 5 years. Contrary to rumours, the Japanese are also still using
+[10:06] nuclear power and are even planning to build several new nuclear power plants.
+[10:11] If all this talk about the world’s ecological problems makes you itch to do something,
+[10:17] then stick around until the end of the video, because I want to tell you about
+[10:21] the great work they’re doing at Planet Wild. Let’s then talk about costs. The cost for
+[10:27] building a new nuclear power plant is typically 5-10 billion US dollars. On the one hand,
+[10:33] that seems like a lot of money. On the other hand, it’s still less than Elon
+[10:38] Musk paid for twitter. Without context it’s hard to tell if that’s much or not.
+[10:45] So here’s the context. First, it really makes no sense to talk about the total costs of a
+[10:49] power plant, because some of them are larger and some smaller. It’s like talking about
+[10:54] the cost of wine without saying whether it’s the price for a glass or a barrel.
+[11:00] Therefore, when it comes to power plants, one usually either talks about the cost per energy
+[11:05] capacity, or the cost per power that the plant eventually delivers. The units are
+[11:11] then either dollars per Watthours or dollars per Watt. If you’re a particle physicist then
+[11:18] maybe you’d prefer something like Swiss Francs per Teraelectronvolt Fermi over c, but let’s
+[11:23] not go there. It’s complicated enough already because, let me guess, you’ve forgotten what
+[11:28] the difference is between energy and power. That’s totally okay. If I wouldn’t have to talk about it
+[11:34] on YouTube, I’d probably also have forgotten. The difference between a unit of energy like
+[11:40] Watthours and a unit of power like Watts is that the energy tells you the total you get,
+[11:47] whereas the power tells you what you get per time. Suppose you pour your wine out of a
+[11:53] bottle. Then the content of the bottle is kind of like the energy capacity of the power plant,
+[11:59] whereas the amount of wine that you pour per second is kind of like the power.
+[12:05] This means if you want to know the cost normalized by the size of the power plant,
+[12:10] you’ll look at something like the cost per bottle of wine, so for the plant that’s the
+[12:15] cost per energy capacity. To get this number you want to average over the entire lifetime
+[12:21] of the plant and take into account the entire costs, both for construction and operation. The
+[12:27] result is known as the levelized cost of energy, or levelized cost of electricity.
+[12:33] Okay, now that we know what we’re talking about let’s look at the numbers. The levelized cost
+[12:38] of energy for nuclear power has been going up in the past decades. It’s not controversial,
+[12:44] pretty much all sources agree on this. These are unsubsidised costs. Nuclear power is now
+[12:50] three times as expensive as solar and more than twice as expensive as gas.
+[12:56] So we see that, yes, nuclear power is more expensive than other sources of energy,
+[13:01] but it’s not hugely more expensive. It’s not a factor 100, it’s not even a factor 10,
+[13:07] it’s a factor 2 to 3. As a theoretical physicist I’d say that’s of order one, so basically the
+[13:13] same really. You probably shouldn’t leave your asset management to a theoretical physicist.
+[13:18] Okay, so nuclear power is expensive, but what makes it expensive? The biggest contributor
+[13:24] to the cost is the construction, whereas the operating costs are quite moderate. To get a
+[13:30] sense of the construction cost, it makes sense to first leave aside the cost that accumulates
+[13:36] from interest rates during the construction – we’ll come back to this later. For now,
+[13:41] we’ll pretend that the plant is built overnight. It’s called the “overnight construction cost”.
+[13:48] A look at this overnight construction cost reveals the problem. It’s been going up for
+[13:53] decades and it’s been the same in almost all countries. This figure shows the overnight
+[13:59] construction cost for nuclear power plants as a function of the total installed capacity,
+[14:05] globally. So from left to right you have more nuclear power plants on the planet.
+[14:11] You see that all those curves have a V-shape. They go down,
+[14:16] then they start going up. It’s the same in all countries, though in the United States the rapid
+[14:21] increase in cost is particularly pronounced. Only exception is South Korea, and since no
+[14:27] one knows how that could possibly be, experts have doubted that the numbers are correct.
+[14:33] This turnaround happened somewhere between 32 and 64 Gigawatt. We can see from this figure
+[14:41] that this was some time in the 1960s, so presumably the hippies are to blame.
+[14:47] More seriously, let’s not lump this all together because while the curves look similar in shape,
+[14:53] the total costs still have large differences between countries.
+[14:54] A 2018 report by researchers from MIT found that in East Asia, the construction cost
+[15:03] for a nuclear power plant was about three to 4 thousand US dollars per kilowatt,
+[15:08] while in Europe and Northern America, the cost was almost twice as high with 8,000 USD per kilowatt.
+[15:16] Now remember that the difference between the cost of nuclear and fossil fuel plants was something
+[15:21] like a factor 2 to 3, and you’ll see why nuclear makes sense in some places and less in others.
+[15:29] Ok, we’re getting closer, but just why is it
+[15:32] so expensive to build nuclear power plants in some places of the world?
+[15:37] In a 2020 paper, a team of American researchers say the issue is that in Europe and North America,
+[15:43] labour productivity has generally decreased greatly, not just for nuclear power plants.
+[15:50] They say that in recently built plants labour productivity has been up to 13 times lower than
+[15:57] in the 1950s. On-site productivity has sharply declined and this, they say, is the major
+[16:03] reason that the costs for constructing the whole thing have more than doubled from 1976 to 2017.
+[16:11] Alright, but that doesn’t explain why nuclear power plants are so
+[16:14] particularly expensive. What are those guys doing? Are they watching too much
+[16:18] YouTube? Binge drinking? Is it the hippies after all?
+[16:22] Well, no, it’s because of an ever-increasing number of regulations and safety requirements
+[16:28] for building nuclear power plants. Those have not only greatly increased the amount of paperwork
+[16:35] and the time to fill in this paperwork, but they also necessitate testing and retesting
+[16:41] parts of the equipment which takes time and that looks like productivity is declining.
+[16:47] The impact of these regulations is quite astonishing. A 2017 paper estimated that
+[16:53] extra quality requirements for nuclear power plants,
+[16:56] which they call a “nuclear premium,” make up 23 percent of the cost of concrete, and
+[17:02] 41 percent of the cost of steel, which together are the main building parts of the power plant.
+[17:09] Over time, the problem with labour productivity has only become worse.
+[17:13] Because the more regulations there are, and the fewer nuclear plants
+[17:17] are being built, and the more difficult it becomes to find skilled workers. This
+[17:23] makes it more expensive to build them, and so fewer are being built, etc etc.
+[17:29] And here’s the kicker. The issue with the regulations becomes considerably worse if
+[17:35] you take into account that in reality power plants are not built overnight.
+[17:41] You see, most people don’t have 10 billion dollars lying around and can
+[17:45] just build a nuclear power plant like that. They have to take on a loan. And on the loan,
+[17:52] there’s an interest. And the longer they need to build the power plant,
+[17:56] the longer it’ll take until they can start paying back the loan.
+[18:00] Of course it’s generally expensive to build a power plant, no matter what type, but the longer
+[18:06] it takes to start operations, the higher the additional cost from the interest rate. That is,
+[18:12] a big part of the reason why nuclear power is so expensive in the North-Western part
+[18:18] of the world is that it takes so long to build. A 2004 study commissioned by the US Department of
+[18:25] Energy found that the interest payments during construction can be as much as 30 percent of
+[18:32] the total capital cost, and it can get close to 40 percent if the plant takes 7 years to build.
+[18:39] That’s right, 40 percent of the cost is interest on the loan! And that was in 2004.
+[18:45] And then there’s the insurance costs. You see, while nuclear accidents have had a
+[18:51] low number of fatalities, the total damages have been enormous because the contamination
+[18:57] can spread so far. Decontaminating all this area, to the extent that it’s possible at all,
+[19:03] is extremely expensive. And that makes insurances very uncomfortable.
+[19:08] According to the US Nuclear Regulatory Commission, owners of nuclear power plants
+[19:13] pay an annual premium of 450 million dollars in private insurance for offsite liability coverage
+[19:17] for each reactor site, plus another 131 million per reactor as a second-tier self-insurance.
+[19:19] And here I was thinking my car insurance is expensive.
+[19:23] However, if you crunch the numbers, this insurance doesn’t have much of an impact
+[19:28] on the cost of nuclear energy. According to a review from 2013 it adds roughly 10
+[19:34] cent to 3 Euro per MegaWatthour which is in the range of 1 percent tops.
+[19:40] So the bottom-line is this: Nuclear power plants are expensive mainly because they take a long time
+[19:47] to build, and they take a long time to build because of all kinds of extra regulations. In
+[19:54] Europe and North America, the construction is extra slow because labour productivity is low,
+[20:00] and the problem is exacerbated by lack of experience and bad management.
+[20:05] Now fulfilling regulations for nuclear power plants is about the absolutely last thing you
+[20:11] want to rush, so it might seem like those costs are pretty much inevitable. But remember that
+[20:17] the Japanese manage to do it. This shows that it is totally possible to speed up
+[20:23] the checking and testing and proceedings of the paperwork, if there’s a will to do it.
+[20:29] Ah, yes, you might say, but look what happened in Fukushima. That’s
+[20:33] what happens if you build too fast like those Japanese have done. Well actually
+[20:38] I’d say what Fukushima has shown is how remarkably safe nuclear power plants are.
+[20:44] Remember that the Fukushima accident happened in the aftermath of an earthquake of magnitude 9.
+[20:51] That’s pretty much as strong as earthquakes get. The earthquake caused a tsunami. The
+[20:57] Tsunami knocked out the cooling system of three of the six reactors at the Fukushima site. What
+[21:04] happened then is that the zirconium cladding of the fuel rods began to react with the water that
+[21:10] it’s contained in. This releases hydrogen gas which creates a highly explosive mixture with
+[21:16] air. The explosions you see in the footage of the Fukushima accident are hydrogen gas explosions.
+[21:23] Thousands of people died directly from the tsunami. The accident at
+[21:28] the nuclear power plant killed one person at location. A few others,
+[21:33] mostly elderly and ill, died later during the evacuation.
+[21:38] And the Fukushima reactors were built in the 1970s. Such an accident couldn’t
+[21:43] happen with newer designs which have passive cooling features. Passive cooling means that,
+[21:49] in the event of a loss of power, the default is that the fuel rods will be cooled. For example,
+[21:55] in molten salt reactors the fuel is in liquid form. If the temperature in the system raises
+[22:00] beyond a safe level, there’s a plug at the bottom of the reactor container that melts,
+[22:06] and the fluid drains into a container to cool. This release happens without human intervention.
+[22:12] Basically the lesson from Fukushima is that when push came to shove and
+[22:17] the thing that everyone was afraid of could happen actually did happen,
+[22:21] very little happened. In my mind Fukushima is a good argument for nuclear power.
+[22:28] The bottom-line is this: Yes, nuclear power plants are expensive,
+[22:31] and they take longer to build than other power plants. This is mainly because we don’t want
+[22:37] to compromise on safety. But if there was a political will, it would be totally possible
+[22:43] to speed up the process because evidence shows that other countries can do it.
+[22:48] None of what I said today is new to people in the industry. The solution that they’ve
+[22:53] come up with are the small modular reactors I have talked about previously. The idea with
+[22:58] those is that rather than building big power plants one a piece and having to go through
+[23:05] the entire approval process from scratch each time, you build smaller reactors at a central
+[23:11] factory and ship them to the places you need them. Then you combine as many as you want.
+[23:17] This makes no sense if you think of it from the viewpoint of compactness,
+[23:21] and with that material efficiency because stacking several of them together will
+[23:26] require more material in total, which also means more radioactive waste. However,
+[23:32] it makes total sense if you take into account that the main issue with today’s
+[23:38] power plants is the long construction time which itself comes from regulation issues.
+[23:44] Small modular reactors are not presently being produced in large numbers but some
+[23:49] trial projects exist. Some of those have run into problems because they turned out to be
+[23:55] more expensive than expected, so, well. I guess we’ll see how that works out.
+[24:01] Those were a lot of numbers, so in case you got lost along the way, let me just tell you
+[24:06] what I think I learned from all this. In the 1950s everyone thought nuclear power was great
+[24:12] and it made commercial sense. Come the 1960s and they realized we need extra safety regulations.
+[24:19] Come the 1970s and with the cold war in full swing, nuclear power becomes heavily subsidized
+[24:25] as means of energy independence. With that, the world falls apart in two camps. In the West they
+[24:31] begin relying on subsidies, in the East they make construction faster and more efficient.
+[24:37] Then happens three mile island and Chernobyl and subsidies falter. The great transition to nuclear
+[24:43] power is cancelled and instead fossil fuels go back on the agenda. Now the nuclear industry
+[24:48] in the west gets hit by the consequences disproportionately because of the negative
+[24:53] feedbacks that I talked about. Construction is slow and that makes it more expensive,
+[24:58] which means they build less which means they have fewer experience
+[25:02] which makes it slower which makes it even more expensive and so on.
+[25:07] Take that with a few grains of salt, that’s just my interpretation of the numbers. What’s
+[25:12] clear though is that there isn’t one particular reason, it’s rather a combination of factors
+[25:18] that feed into each other. It’s also clear though that it’s possible to build nuclear
+[25:23] power plants faster and at lower cost than is presently the case in the western world.
+[25:28] In summary, it is true that nuclear power plants are more expensive and take longer
+[25:34] to build than any other type of power plants. But the difference is not a factor of ten,
+[25:39] it’s more like a factor two to three in terms of costs, and a factor 2 in terms of time.
+[25:46] These factors, however, depend strongly on the country. In the North-Western parts of the world,
+[25:52] the major issue with nuclear power is the difficulties imposed by safety requirements.
+[25:58] It would be possible to alleviate this issue if political will would exist,
+[26:03] and small modular reactors can also help to address the issue.
+[26:07] Facts and numbers are all well and fine, but in the end what matters is the walk, not the
+[26:12] talk. So let me tell you about my friends at Planet Wild, who are all about walking the walk.
+[26:19] Planet Wild is a community-based environmental protection organization. They’re funding the
+[26:24] restoration of ecosystems to preserve our nature and wildlife. I've been part of
+[26:29] their community since earlier this year, and I have been really impressed by their work.
+[26:34] They carry out a new rewilding mission every month, and they document what they do with video
+[26:40] reports that you can find right here on YouTube. This way you can not only see for yourself how
+[26:47] their projects are making a difference, you also get some amazing nature footage to see!
+[26:52] For example in a recent mission, they repopulated a forest in Germany
+[26:56] with lynx, that’s those beautiful wild cats which you see here. It’s such a lovely hands-on
+[27:06] approach and it really makes a difference. All of this is made possible by a community
+[27:11] that funds these projects, a community of nature enthusiasts like you and I. What I find so great
+[27:18] about Planet Wild is that they don't leave me wondering where my money goes. As a supporter,
+[27:24] I get to see the impact with my own eyes, both here on YouTube and the Planet Wild app.
+[27:30] I support Planet Wild because I can see it has a direct impact on preserving nature and
+[27:35] protecting our ecosystems. If you want to join a growing community that makes a real difference,
+[27:42] go check out Planet Wild and consider becoming a supporter. I’ll cover the first month of your
+[27:52] subscription if you’re among the first 200 people signing up with the code:
+[27:56] SABINE. Or, if you want to get to know them better first,
+[28:00] check out their latest mission video here . Thanks for watching, see you next week.

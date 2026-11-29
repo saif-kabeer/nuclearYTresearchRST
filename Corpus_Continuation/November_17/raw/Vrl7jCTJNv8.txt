@@ -1,0 +1,1540 @@
+YouTube transcript
+Video ID: Vrl7jCTJNv8
+Language: en
+Captions: authored or unspecified
+
+[0:00] [SQUEAKING]
+[0:02] [RUSTLING]
+[0:04] [CLICKING]
+[0:12] PROFESSOR: So we looked at the history of nuclear technology
+[0:17] and we learned that it was not optimally selected.
+[0:22] It's an artifact of the Cold War that we got where we are.
+[0:28] We looked at climate change as a motivation for nuclear.
+[0:33] And I made this sweeping statement
+[0:35] that without climate change, it probably
+[0:37] isn't a motivation for nuclear, just because of the prices.
+[0:41] But we found that we can't really quantify the damages
+[0:44] from climate change very well.
+[0:46] And so we devised this approach, which
+[0:48] is to say we're going to look at cost plus externalities,
+[0:51] and then have this free parameter
+[0:53] for the social cost of carbon, which we can't define even
+[0:57] roughly, because of the phenomenology associated
+[1:00] with feedbacks and the way the uncertainties spread out.
+[1:03] And we show that after 125 years,
+[1:05] scientists have not been able to constrain that number any better
+[1:09] over the past century.
+[1:12] And indeed, it is itself a time-dependent function
+[1:16] that changes as the climate state changes.
+[1:18] So we don't know what it should be,
+[1:22] but we know that the optimal level isn't 0,
+[1:25] because there at some point the marginal cost of abating CO2
+[1:29] is going to exceed the marginal benefit from that abatement.
+[1:32] And so there is some level of non-zero CO2,
+[1:35] which is optimal in the system.
+[1:37] But this is just like a heuristic
+[1:38] that we keep in our head, when we think about looking
+[1:41] at different things.
+[1:42] We'll use this rough model with the Fried parameter,
+[1:45] the social cost of carbon as a free parameter,
+[1:47] just to study the phenomenology of the system.
+[1:50] We can't possibly get an exact answer,
+[1:52] but we can look at what happens if this SCC is low,
+[1:55] the SCC is high.
+[1:57] How high does it have to be?
+[1:58] How much carbon abatement does a certain SCC drive?
+[2:02] And what technology makes it supported
+[2:04] under a variety of assumptions?
+[2:06] And then you can decide for yourself, what you believe.
+[2:08] As far as SCC that gives you the technology output that you want,
+[2:12] which is what everyone basically does.
+[2:15] But we will try to ground it in thoughtful assessments that
+[2:20] have been done by other entities at some point.
+[2:23] OK.
+[2:25] So to do this computation, we need
+[2:28] to be able to compute the first of these terms, which
+[2:31] is the cost of energy.
+[2:33] And I want to walk you through how
+[2:36] to do that in perhaps a little bit more
+[2:38] detail than you've experienced before.
+[2:40] And to do that, the first thing we need to do
+[2:43] is to review the time value of money.
+[2:46] Now this is the effects of interest rates and so on.
+[2:49] And you all have seen this back in elementary school.
+[2:52] And you all know that an interest rate causes the balance
+[2:55] to go up.
+[2:56] And you may even remember all the equations,
+[2:58] except do you really know what an interest rate,
+[3:01] where it comes from and what does it mean?
+[3:03] So I want to try to communicate some philosophical points so
+[3:08] that you can have these in your head,
+[3:09] so that you can use these numbers
+[3:12] in a better-informed way, because it turns out
+[3:14] that these numbers, because they appear in the exponent,
+[3:19] have an enormous effect on the outcome.
+[3:21] And so you can just select the number
+[3:23] that gives you the answer you want,
+[3:25] which is what everyone does.
+[3:26] And that's bad practice.
+[3:29] And if you had a better sense of where these things come from,
+[3:32] you might do better at this.
+[3:35] So let's just talk about this.
+[3:38] Why does the value of money change
+[3:41] and why does it matter for nuclear?
+[3:43] Well, when you're building projects, they take many years.
+[3:47] And so you have to worry about things like inflation.
+[3:50] You also have to pay for it somehow.
+[3:53] So you usually borrow money and there's a finance charge,
+[3:56] and that goes up as the time goes up.
+[3:59] You have to pay interest on that.
+[4:00] And another thing that we deal with in building power plants
+[4:04] is that we spend lots of money on lots of things
+[4:07] over lots of different times.
+[4:08] And at the end of the day, we have
+[4:09] to have one number, which tells us what it cost.
+[4:12] And so we have to find some way of aggregating
+[4:15] all of these different streams that happen at different times
+[4:17] into a lump sum at a certain time.
+[4:20] And so you probably in your head can
+[4:24] imagine how you would do this, but we'll just
+[4:26] walk through it real fast.
+[4:28] So the first of those was inflation.
+[4:32] So why is the value of money change?
+[4:35] So it turns out, and I'm not exaggerating here,
+[4:39] there's something like 15 different reasons
+[4:43] inflation happens.
+[4:44] But the basic top ones are shown here.
+[4:50] So the first thing is money production.
+[4:52] And if you don't know how money is made,
+[4:56] I really suggest you go on YouTube
+[4:58] and find a video about how money is made,
+[5:00] because it's a little weird.
+[5:06] I mean, we could get into it.
+[5:08] Basically, it's a process of banks making loans.
+[5:10] They create money out of thin air in that process.
+[5:13] So go find some video on this, if you're not
+[5:16] familiar with the generation of money.
+[5:17] I'm not talking about currency.
+[5:19] I'm not talking about the US mint printing cash.
+[5:24] That's on the balance book.
+[5:25] There is so many dollars in circulation in the economy,
+[5:28] and it is synthesized by private banks when you take a loan.
+[5:34] It's a really interesting phenomenon.
+[5:36] So what happens is, through the process
+[5:39] of synthesizing this money via loans,
+[5:41] we generate this numerical representation
+[5:45] of value in the system.
+[5:48] And then there's the real amount of value
+[5:50] in the system, which is your labor, and creativity,
+[5:53] and your hard work.
+[5:54] That's actually generating real economic value.
+[5:57] And if these things get out of sync,
+[6:00] then the value per unit dollar either goes up or down.
+[6:04] And so that is inflation and deflation.
+[6:07] And through monetary policy, we try to keep it the case
+[6:12] that inflation always happens.
+[6:15] So that the value of the dollar is always
+[6:18] going down very slightly.
+[6:20] This is to say the amount of money being generated
+[6:29] is slightly exceeding the real economic productivity.
+[6:33] So that the value per-unit dollar is slowly going down.
+[6:37] And someone could probably quickly tell me
+[6:38] why that is important.
+[6:42] AUDIENCE: Well, it means you're better off spending money now
+[6:45] because it's worth more.
+[6:46] PROFESSOR: Yep, and if you don't have that interest,
+[6:49] you don't have that motivation--
+[6:51] AUDIENCE: You can just hoard it and not spend it.
+[6:53] PROFESSOR: You can hoard it, and then the economy shuts down.
+[6:55] So this is all about keeping the economy ticking along.
+[6:58] So we have to have this inflationary process.
+[7:01] So that's one phenomenon.
+[7:04] The second phenomenon that we have
+[7:07] is that there's some opportunity costs.
+[7:11] Right?
+[7:11] So I could do various things with my money.
+[7:14] And if I decide to lend it to you to build your new tokamak
+[7:21] startup, I can't do other things with that.
+[7:26] And so I demand some payment for giving you my freedom in a way.
+[7:36] So that is the opportunity cost.
+[7:38] And another parameter that I didn't put here,
+[7:42] but there's also a risk factor associated
+[7:45] with that, which is to say that if your tokamak startup doesn't
+[7:49] work, I might not get my money back.
+[7:52] And so I have to also have some kind of probabilistic
+[7:56] and expectation value, some extra factor that
+[7:59] says, in expectation I will get all my money back,
+[8:04] plus the opportunity charge that I'm taking in.
+[8:06] AUDIENCE: It's a really dumb question,
+[8:07] but you're mentioning banks, but banks really shy away
+[8:11] from funding these kind of facilities
+[8:13] because the risk is very high.
+[8:14] So what happens if I'm a normal investor, and normally
+[8:18] VC because then I'm not really lending money,
+[8:21] I'm just investing and many times I'm just getting equity.
+[8:24] PROFESSOR: Yeah but you are lending it in the sense
+[8:27] you're getting equity as an instrument
+[8:28] that you can then sell, you hope, and get your money back.
+[8:32] If you just had equity in perpetuity,
+[8:34] that would not be interesting.
+[8:36] Yeah.
+[8:37] [INTERPOSING VOICES]
+[8:38] AUDIENCE: I don't really see the connection
+[8:40] with the bank in the sense like you have Commonwealth Fusion
+[8:43] Systems, you don't have any banks in their capital.
+[8:46] PROFESSOR: That's fine.
+[8:47] But anyone lending money to anyone through any instrument
+[8:50] is basically applying the same rule
+[8:53] that if I'm going to invest as a VC in your company,
+[8:57] I have to consider all the other things I
+[8:59] could do with the money, other investments I could make.
+[9:01] AUDIENCE: Opportunity cost.
+[9:02] PROFESSOR: Opportunity cost plus the risk associated
+[9:04] with this particular venture.
+[9:05] AUDIENCE: OK.
+[9:06] PROFESSOR: Right, yeah, so it's all the same kind of phenomenon.
+[9:11] Yeah.
+[9:14] All right.
+[9:14] And then the third effect is just the pure preference
+[9:17] for early consumption.
+[9:19] This is a psychological property of humans,
+[9:24] which is to say that if I offer you $1 today or $1 tomorrow,
+[9:31] most people will prefer to have the dollar today because who
+[9:36] knows what will happen tomorrow.
+[9:40] So it turns out that this effect, there's
+[9:44] a few assumptions that are baked into this.
+[9:46] One assumption is called free storage,
+[9:48] which is to say that if I offer you a case of soda,
+[9:55] you might not take it because it's not free for you to store.
+[9:58] You have to carry this case of soda out of here,
+[10:00] put it somewhere until you're done with classes for the day.
+[10:02] OK, so we ignore that we have the assumption of free storage.
+[10:05] You can just magically take it, like in video game,
+[10:08] you can take an endless number of things you
+[10:10] find on these dead characters.
+[10:13] And the other phenomenon associated with this
+[10:18] is it turns out this is a time-dependent preference.
+[10:22] So economic psychology studies find
+[10:27] that people have a reasonable, measurable preference
+[10:30] for early consumption when they're talking
+[10:32] about today versus tomorrow.
+[10:34] But when they're talking about 2028 versus 2030,
+[10:37] they're like, that number somehow goes down very rapidly.
+[10:42] And so this actually matters.
+[10:45] We'll talk about this in a moment.
+[10:47] That matters with respect to climate change issues.
+[10:50] So I promised earlier I would talk
+[10:53] about the Ramsey rate, which is the social discounting factor.
+[10:58] So we're taking a little diversion now away
+[11:00] from traditional finance, going back to climate change.
+[11:03] And in climate change, we also discount future damages.
+[11:08] When we generate an estimate of the social cost of carbon,
+[11:12] we say, well, if that damage happens 100 years in the future,
+[11:17] it's not the same as if that damage happens right now,
+[11:21] and all kinds of reasons why.
+[11:24] And so the Ramsey social discount rate
+[11:27] is a way to try to approximate what the discounting factor is.
+[11:33] And so it has these three terms.
+[11:36] One is the one I just mentioned, the pure preference
+[11:38] for early consumption.
+[11:40] And a lot of people argue that this number
+[11:42] should be approximately zero.
+[11:45] And they argue that because they're saying that, look,
+[11:50] all future generations should matter as much as our generation
+[11:54] and we shouldn't be greedy.
+[11:57] So we'll set this number to zero.
+[12:01] Perhaps the better explanation for why
+[12:04] this should be close to zero is simply
+[12:06] that in psychological studies, when
+[12:10] you're looking at long time horizons,
+[12:12] this number is approximately zero.
+[12:16] So this is small, what rho is, it's small.
+[12:23] The second parameter is a two-part parameter.
+[12:26] It's eta times the growth rate.
+[12:28] Eta is a unitless parameter, which
+[12:31] is the elasticity of marginal utility with consumption.
+[12:35] What does that mean?
+[12:37] It means this is a measure of the percent
+[12:39] change in the usefulness of, let's say, $1
+[12:44] or a usefulness of what they're actually saying
+[12:46] is a usefulness of unit of consumption--
+[12:50] burning some coal or natural gas to make some energy--
+[12:55] as the amount you consume goes up,
+[12:56] percent change of usefulness as a function of the percent
+[12:59] change in the amount that you use up.
+[13:04] So a 1% increase in consumption leads
+[13:07] to an eta change in utility.
+[13:12] That's the idea.
+[13:14] So logically, eta will be negative
+[13:20] and it will have the effect of that essentially
+[13:25] as your consumption goes up, the utility of that consumption
+[13:32] goes down.
+[13:33] To put it in another terms, we've
+[13:35] all become more Elon Musk like, so the value of an extra dollar
+[13:39] means less and less and less to us as we become wealthier.
+[13:43] However, just in terms of science,
+[13:46] interest rates are very loosey goosey on signs.
+[13:49] You just have to think about it.
+[13:51] So generally, this is written as positive.
+[13:53] This is positive.
+[13:54] And this is technically negative.
+[13:56] But then the way they define eta is they put an extra negative
+[13:58] in there to make this positive.
+[14:00] So it all adds up.
+[14:01] So you just have to think about each term in an interest rate
+[14:06] and think, OK, should this be positive or negative,
+[14:09] and figure out what's going on.
+[14:12] And then g, because g is typically defined as positive,
+[14:16] is the growth rate in per-capita consumption.
+[14:19] So this is just how much we are getting richer over time.
+[14:22] AUDIENCE: If there is a preference
+[14:24] for early consumption, wouldn't money
+[14:26] be worth more now than later when right now I
+[14:29] want to consume.
+[14:30] And so I have a higher demand for whatever I have.
+[14:33] So shouldn't rho be something that's somewhat negative?
+[14:37] PROFESSOR: No, because the equation would
+[14:41] be that the value at some time t is equal to the initial value
+[14:50] times--
+[14:51] so well, it depends on whether you write a minus
+[14:53] sign right here, but rho t.
+[14:58] Yeah, so it would be negative, it should be negative.
+[15:03] But normally you put a minus sign, then it's positive.
+[15:06] So it's the same thing.
+[15:07] You just have to watch your sign.
+[15:08] AUDIENCE: But it should fall over time?
+[15:10] PROFESSOR: Yeah.
+[15:10] AUDIENCE: The value.
+[15:11] PROFESSOR: Yeah.
+[15:12] You just think about it and make sure
+[15:13] that all your signs are right.
+[15:15] Because there's poor convention in how
+[15:19] these things are written out.
+[15:22] OK.
+[15:24] Yeah.
+[15:24] I guess if you call it discounting,
+[15:26] then you put the minus sign in that equation,
+[15:28] and then all these terms are positive.
+[15:30] That's typically the way it works out.
+[15:34] OK.
+[15:35] So g is the growth rate.
+[15:38] And it's basically a statement of the consumption path
+[15:44] that you forecast for society.
+[15:48] And so it gets multiplied by eta to change consumption
+[15:52] into units of utility.
+[15:53] That's the purpose of having eta times g.
+[15:57] The difficulty, there's some difficulty
+[16:00] in selecting g though.
+[16:02] So if you assume g is greater than zero,
+[16:04] you're assuming that people are getting
+[16:05] richer, which is generally, the assumption of economists.
+[16:10] And if g is less than 0, then people
+[16:14] are getting poorer in real terms.
+[16:17] One of the problems, yeah?
+[16:18] AUDIENCE: When we're talking about people
+[16:20] getting richer and people getting poorer,
+[16:22] is that for the dollar amount or for some equivalent goods
+[16:25] amount?
+[16:26] PROFESSOR: We'll say it's in purchasing power parity.
+[16:29] AUDIENCE: OK.
+[16:29] PROFESSOR: So it's dollars that are inflation-adjusted.
+[16:36] So one of the problems with trying to pick g
+[16:40] is that you have growing inequity in the system.
+[16:46] So here is a plot of two terms.
+[16:49] This blue line is the real, meaning inflation-adjusted, real
+[16:56] median, median meaning we've chosen
+[16:59] a measure of central tendency that ignores outliers.
+[17:05] Real median household income in the United States,
+[17:10] OK, it is going up.
+[17:12] But there have been some periods of stagnation.
+[17:16] The dashed green line is the essentially average income
+[17:24] per household.
+[17:24] It's GDP divided by households.
+[17:28] And you can see that that goes up much more steadily.
+[17:31] So what describes this divergence between the median
+[17:34] and the means in this?
+[17:37] It is increasing wealth inequality
+[17:39] in the United States, which is to say
+[17:41] that most of the gains, which are being represented here
+[17:45] in the green line are actually going to the very wealthy.
+[17:49] So as a result, how do we set g?
+[17:53] Do we choose g to be a low number because we
+[17:55] want the median measure of people's well-being,
+[17:58] or do we take the average, and so on?
+[18:00] So there's some challenge in setting g.
+[18:04] And there are various ways people have attempted to come up
+[18:08] with an adjusted value of g.
+[18:11] There's something called the Atkinson parameter.
+[18:18] I don't exactly remember the name
+[18:20] of the thing, which is a way of measuring wealth inequality
+[18:24] and trying to come up with a fair g
+[18:26] to put in your social discounting factor.
+[18:30] Incidentally, if you're wondering, the color coding, red
+[18:34] is when we have a Republican administration in the United
+[18:37] States, and blue is when we have a Democratic administration
+[18:40] in the United States.
+[18:41] Whether there's actually a correlation
+[18:42] between these apparent divergences
+[18:46] between administration, there's not really statistical power
+[18:49] here, let's say.
+[18:51] It could be these darker bars are also recessions.
+[18:56] Another way to look at it is these divergences
+[18:59] tend to appear right before the recessions hit.
+[19:05] This is macroeconomics.
+[19:07] We can worry about this later.
+[19:09] So real economists tend to put some numbers up
+[19:15] around 1% for rho, 2 for eta, and 2
+[19:21] for g, which is a little ambitious because if you go back
+[19:27] to this plot, this is 1.5% growth rate
+[19:35] and this is 0.75% growth rate.
+[19:39] So putting 2 for g strikes me as little ambitious.
+[19:45] And putting 1% for rho also strikes me as ambitious.
+[19:52] So when I do this, personally, I think this number
+[19:55] should be small, close to 0.
+[19:57] But the general recommendation of the field
+[20:00] is something around 5%.
+[20:03] That's generally what people do, 2 times 2 plus 1.
+[20:08] Yeah?
+[20:09] AUDIENCE: That's 5% annual, correct?
+[20:11] PROFESSOR: 5% annual.
+[20:12] Yeah.
+[20:13] That's right.
+[20:14] It's a force of interest.
+[20:16] We'll talk about that in a moment.
+[20:22] And diversion on climate change and social discounting, so let's
+[20:25] go back to finance.
+[20:28] All right, so I just want to make sure people have-- you'll
+[20:31] run across these terms-- nominal dollars, current dollars,
+[20:34] actual dollars, real dollars, constant dollars,
+[20:36] year so-and-so dollars.
+[20:39] I'll put these slides on the website so you can look at them.
+[20:42] You should just know what these are.
+[20:45] Nominal dollars means that the currency
+[20:47] has the value in the year that the money was spent.
+[20:51] And so when you look in a report,
+[20:53] and they said we spent $2 billion on this nuclear plant,
+[21:00] that's probably going to be in nominal dollars
+[21:04] for the year of the report, unless they particularly say
+[21:07] it's in year 2023 or something.
+[21:12] Real dollars are inflation-adjusted dollars.
+[21:15] They also call this constant dollars.
+[21:17] So all the plots I'm going to show you
+[21:19] in this class, almost all the plots will be constant dollars.
+[21:24] Everything is inflation-adjusted.
+[21:25] So they you can compare dollar at one year
+[21:28] to a dollar at another year, and it's a meaningful comparison.
+[21:30] So how do you do this inflation ingesting?
+[21:37] It's actually not exactly--
+[21:40] OK.
+[21:40] One more set of terminology.
+[21:42] So we have the nominal interest rate and the real rate
+[21:46] for interest rates on loans.
+[21:51] When you go to a bank and you get a loan,
+[21:55] the entire loan is written in nominal terms.
+[21:58] They ignore the effect of inflation.
+[22:02] They write you a contract that says
+[22:06] we're going to charge you a certain interest rate,
+[22:08] and you're going to pay us back with dollars in the future.
+[22:14] And they don't say, but you have to increase the dollars
+[22:16] that you pay us back, because the value of the dollar
+[22:21] might go down.
+[22:22] They say you borrow this much money, you pay the interest
+[22:25] and on that end, you pay those back.
+[22:28] And what they do is they suck up the damages from the Inflation
+[22:33] that they would bear into the interest rate.
+[22:36] So they roll it in.
+[22:37] So the interest rate will always be the inflation rate plus,
+[22:42] or should always be the inflation
+[22:43] rate plus some opportunity cost and risk-adjusted rate
+[22:47] on top of that.
+[22:49] And that's where the interest rates come from.
+[22:51] However, sometimes when you're working in real dollars,
+[22:55] where everything is inflation-adjusted,
+[22:57] it's useful to write interest rates in the real rate, which
+[23:03] is you take the nominal rate and you just subtract out
+[23:05] the inflation rate.
+[23:07] So we'll do that, I think, a little bit later in this class.
+[23:10] And so this reflects only the opportunity cost and risk
+[23:13] of loans, the real rate.
+[23:14] So make sure you get those right.
+[23:16] Yep?
+[23:17] AUDIENCE: Why is the inflation rate in absolute value terms?
+[23:21] And we haven't had this for a long time.
+[23:23] But if you presume it's the early 1930s or something when we
+[23:27] have a negative inflation rate, wouldn't that be better
+[23:32] for banks essentially, in that they're taking in more?
+[23:37] I don't get why that's still--
+[23:40] PROFESSOR: So if they wrote a contract and then
+[23:43] we had, so that's called deflation.
+[23:48] If they wrote a contract alone, and then there
+[23:51] was some deflation, yeah, they would benefit from that.
+[23:54] AUDIENCE: Yeah.
+[23:55] PROFESSOR: But on the whole, everything
+[23:57] is a market, including capital markets.
+[24:00] So let's say we were really in a period
+[24:02] of sustained low-grade deflation.
+[24:06] That would also get factored in to the lending rate.
+[24:10] Because if your loans were more expensive than his loans, then
+[24:14] people wouldn't take your loans.
+[24:16] So that effect is always going to wash out in the end.
+[24:23] Yeah.
+[24:25] It just gets rolled into the number at some point.
+[24:28] But there's no good or bad.
+[24:31] So how do we do this historically?
+[24:37] This is important because you might,
+[24:40] we will look at this class, we will
+[24:41] look at historical nuclear reactor projects.
+[24:45] And we will try to understand what they cost.
+[24:50] And we'll need to adjust the time basis of the money.
+[24:53] So how do we do that?
+[24:54] So if you're looking backwards, we use these indices-- producer
+[24:58] price index, consumer price index,
+[24:59] and something called the GDP inflator.
+[25:02] And so let me just explain what these are very briefly.
+[25:06] CPI is what is normally reported in the news.
+[25:09] This is a basket of goods, of everyday goods
+[25:12] that typical consumers purchase.
+[25:14] It's milk and eggs, and housing, and gasoline for your car,
+[25:17] and things like this.
+[25:19] And this is an attempt to measure how much inflation
+[25:23] is going on, because inflation is not like something we
+[25:27] can directly measure.
+[25:29] It's this diffuse effect on all these prices.
+[25:32] So we have this basket of goods to try
+[25:34] to figure out what the inflation is for you as a person.
+[25:37] But it turns out that is not the inflation for someone
+[25:40] who's building a power plant.
+[25:42] Because they don't care about the price of eggs.
+[25:44] They care about the price of concrete.
+[25:47] And other market forces are shaping the price of concrete.
+[25:52] So there's actually different inflation levels
+[25:55] for each activity.
+[25:57] And so the producer price index is an attempt
+[26:00] to measure the inflation to make goods, if you will.
+[26:05] It's the cost of labor, and machinery, and basic inputs,
+[26:08] steel, things like that.
+[26:09] It's another basket of goods.
+[26:12] And, in fact, there's tables of producer price
+[26:16] indices for all kinds of specific economic activities.
+[26:20] And you can go look them up.
+[26:21] Unfortunately, there is no index for building power plants,
+[26:25] not one that is maintained by the Bureau of Labor statistics
+[26:29] or anything for our benefit.
+[26:33] Sometimes you don't have a good index,
+[26:38] either because none of these really fit,
+[26:41] which is actually really the case for nuclear.
+[26:43] Or you're working in another country.
+[26:46] And when you're doing that, they may not
+[26:49] have statistical agencies that track
+[26:51] all of these index baskets.
+[26:54] So one thing you can use is called the GDP inflator.
+[26:58] It's slightly different than GDP index,
+[27:00] is just to say what is the growth rate of GDP
+[27:03] index to some year.
+[27:05] So they set a certain year to 100.
+[27:06] And so don't get confused with the GDP index.
+[27:09] But the GDP inflator is a measure
+[27:13] of the growth rate of the GDP as a way
+[27:18] to try to understand what's going on with inflation.
+[27:24] So the basic lesson is if you're going backwards looking in time,
+[27:27] you have real data.
+[27:27] You can use real data to do your guesses.
+[27:29] If you're going forward in time, you
+[27:31] don't have real data, because you're dealing with the future.
+[27:34] So just you just forecast it using some historically average
+[27:37] number.
+[27:38] So generally, we say about 2% to 3% per year
+[27:41] under ideal conditions.
+[27:42] But it's actually a little bit higher now.
+[27:44] And it's been higher for a while.
+[27:46] And especially for producer stuff.
+[27:50] Cost of steel, cost of concrete has really
+[27:53] been going up in recent years, cost of wood especially.
+[28:00] So you look around and come up with a number
+[28:03] and you just forecast.
+[28:08] All right.
+[28:09] What about the interest rate on the loan?
+[28:12] Well you could look up historical capital bond return
+[28:16] rates and things like that to try
+[28:18] to measure the capital markets.
+[28:20] Generally, if you don't know the quick back-of-the-envelope
+[28:25] calculation is you take the 30-year Treasury bond rate,
+[28:28] which is the so-called risk-free rate.
+[28:30] This is the rate at which essentially it's not--
+[28:35] the 30-year is not exactly the same.
+[28:36] But it's basically the rate at which
+[28:38] banks borrow money from the federal government,
+[28:41] and then add 5% risk factor.
+[28:45] So this is kind of a quick back of the envelope.
+[28:47] Historically, people called it about 10%.
+[28:51] In this class, I'm going to argue that finance has actually
+[28:55] gotten such that we can do it for about 8% right now.
+[28:59] Typically, over the past 20 years,
+[29:03] average cost of money to a utility company is about 7.7%.
+[29:08] But money's gotten a little bit more expensive.
+[29:10] Borrowing money has gotten a little bit more expensive.
+[29:13] So let's say 8% right now.
+[29:22] Bottom line, you don't need to--
+[29:23] I'll put these again on the slide.
+[29:26] It's a little bit tricky sometimes
+[29:27] if you're combining rates and combining periodic rates,
+[29:30] you can't just add them.
+[29:31] So as things are compounded, let's say monthly,
+[29:35] we can't just add them together.
+[29:36] You have to use this equation.
+[29:37] If you're using a force of interest
+[29:39] or just continuous compounding, you can just add them together.
+[29:42] So just you may not remember this.
+[29:48] OK.
+[29:51] All right.
+[29:51] So I already talked about loans.
+[29:54] I mentioned that they are in nominal dollars,
+[29:57] that the inflation rate is baked in.
+[30:01] And just don't forget to watch your signs,
+[30:03] to make sure that everything is going in the right direction.
+[30:06] So earlier, we had a question about deflation.
+[30:09] And I just want to address that a little bit more.
+[30:13] So here is the United States' inflation rate going back--
+[30:18] I don't know.
+[30:18] This is 1950.
+[30:19] So this is probably 1930, is probably
+[30:24] the Great Depression, huge inflation then deflation.
+[30:29] We've had periods where 15%, 20% inflation.
+[30:33] That means the next year your money is worth 15% or 20% less
+[30:38] than it is today, a really bad situation.
+[30:41] And we've gotten better at doing economic policy
+[30:45] or monetary policy in this country
+[30:48] and gotten ourselves to basically this period
+[30:50] of stability where it was in this 2% to 5% region here.
+[30:56] We saw a lot of inflation right after COVID.
+[30:58] And we're trying to bring that back down.
+[31:00] Hopefully, we can do that.
+[31:03] But just to give you a sense of the situation in the US,
+[31:07] here's the situation in Iran.
+[31:11] Look at these numbers.
+[31:12] The low is 4.9.
+[31:16] It goes all the way up to 49%, highly variable
+[31:20] even in recent years.
+[31:23] What's going on here?
+[31:28] Part of it is they're not as good at monetary policy.
+[31:34] But a lot of this stuff is driven
+[31:35] by over-dependence on oil prices as a source
+[31:40] of income for the country.
+[31:41] So there's big shifts in the availability of money,
+[31:45] as well as things like sanctions,
+[31:47] and other kinds of economic pressures
+[31:49] that limit the ability of Iran to engage in trade.
+[31:53] And so they have these wild swings.
+[31:56] So here's the problem.
+[31:58] You want to build a nuclear power plant in Iran,
+[32:01] and you're going to borrow $1 billion.
+[32:05] And then like the next year, that money
+[32:07] is worth basically half of what it was.
+[32:11] What are you going to go?
+[32:13] What is the loan going to look like?
+[32:14] What's the interest rate on that loan going to be?
+[32:16] Is it going to be 45%?
+[32:19] You can't possibly pay back a 45% loan, right?
+[32:23] So how do they get around this?
+[32:28] One of the things they do is for major civil projects,
+[32:32] they try to have these countries who
+[32:35] have unstable economies try to basically trade in dollars.
+[32:39] They try to buy power plants in dollars as much as possible.
+[32:44] It's the case that not everything can be done that way,
+[32:46] because ultimately there are local workers,
+[32:49] and local concrete companies, and so on that have to operate.
+[32:53] So there is some exposure.
+[32:54] But to the greatest extent possible, what they try to do
+[32:59] is they try to stabilize pricing by taking loans in dollars,
+[33:02] paying them back in dollars, buying things
+[33:04] from other countries in dollars.
+[33:06] And this is why the dollar is the universal currency,
+[33:09] and this is why people worry about things
+[33:12] that would destabilize the dollar, like having way too
+[33:16] much debt that we can no longer service and make
+[33:22] our payments on, which would cause us to default
+[33:24] on US Treasury bonds, which would then
+[33:27] cause the trustworthiness of the dollar to go down.
+[33:31] So this is just giving you a picture,
+[33:33] a global macroeconomic picture, about why stable currencies are
+[33:37] important and also important to getting
+[33:39] things done, like building nuclear power plants.
+[33:44] OK, so this is high school or elementary school.
+[33:51] You all remember that equation for calculating
+[33:54] the effect of compounded interest, where
+[33:58] n is the number of periods and the interest rate
+[34:01] is specified as per period.
+[34:04] And then we learned about continuous compounding.
+[34:08] And if you can't remember this just, remember "Pert."
+[34:13] principal times approximate rate.
+[34:15] Technically, it's the integral of the rate over time
+[34:17] and you integrate over it.
+[34:19] But if we're doing forecasting it will be just a fixed rate.
+[34:23] And this has a special term.
+[34:25] This r is distinct from this R. This is the interest rate.
+[34:29] This is the so-called force of interest,
+[34:33] though everyone just calls it the interest rate.
+[34:36] So that's the [INAUDIBLE].
+[34:44] So again, I'll put these up on the slide.
+[34:47] This is just to remind you that when
+[34:48] you're doing some calculations, you
+[34:52] have to be sometimes a little careful on how you find
+[34:55] equivalent rates.
+[34:56] So if someone gives you a loan, let's say,
+[35:00] certain amount compounded monthly,
+[35:02] and you want to know the effective annual rate,
+[35:04] you have to solve the equation.
+[35:07] You say, OK, it's a 5% monthly rate
+[35:09] of 12 months is equal to what rate for one
+[35:12] year, and solve this equation to get the answer.
+[35:15] You can't just divide numbers.
+[35:22] That vibrating screen drives me nuts.
+[35:26] All right.
+[35:26] I think that's good enough.
+[35:30] OK, so the other thing we have to do,
+[35:33] so that is just a rapid reminder about the interest rates
+[35:36] and where they come from and what
+[35:38] is really going on behind them.
+[35:40] The other thing that we're going to need
+[35:41] to have at the tip of our fingers
+[35:43] are solutions to these infinite series.
+[35:46] So how can I do this?
+[35:52] I didn't bring a laser.
+[35:54] The top line is for a single period
+[35:59] to convert from a future value to a current value,
+[36:03] or vice versa.
+[36:05] But then sometimes we'll have these situations
+[36:08] where we'll have a lot of payments being made,
+[36:10] and we want to know what the value is at the end.
+[36:13] Or we spend a certain amount of money,
+[36:17] and then we need to know how much money we
+[36:19] have to get back on a certain periodic basis
+[36:23] to pay off that loan.
+[36:25] And so there's a continuous compounding equation.
+[36:28] And there's a periodic compounding equation
+[36:31] for all of these things.
+[36:32] And then there's some fancy ones here.
+[36:36] These come in useful, surprisingly,
+[36:40] if you work on predicting the value.
+[36:43] If you're doing any kind of calculation
+[36:45] about the value of some kind of power plant or so on,
+[36:48] you'll probably wind up wanting to have
+[36:50] these equations somewhere.
+[36:51] So just stash these away in your files in case you need them.
+[36:56] We'll use them a little bit later today.
+[36:59] OK.
+[37:03] So any questions on interest rates?
+[37:08] Blah, blah, blah, all that early stuff?
+[37:10] OK, good.
+[37:11] So now, we want to calculate using this quick review.
+[37:17] We want to calculate the cost of electricity
+[37:21] from different kinds of power plants, nuclear plants
+[37:24] and non-nuclear plants, to see how they stack up.
+[37:28] And it turns out that it can be surprisingly
+[37:31] difficult to get this number right,
+[37:34] especially if you are forecasting.
+[37:38] It's easy to get it right if you're
+[37:40] looking at historical data, well, kind of easy
+[37:44] to get it right.
+[37:45] But if you're looking forward, it's easy to make mistakes.
+[37:51] So let me just show you this plot.
+[37:56] This is from the Nuclear Energy Institute.
+[37:59] Who can tell me who NEI is?
+[38:05] OK?
+[38:06] AUDIENCE: Pro-nuclear, quasi like [INAUDIBLE] group,
+[38:08] in parallel of Greenpeace, that's like super pro nuclear.
+[38:12] PROFESSOR: Yeah, they're an industry advocacy.
+[38:14] They're a nonprofit industry advocacy that goes to Congress
+[38:17] and says please make bills that are favorable towards nuclear.
+[38:21] Every industry has such a lobbying organization.
+[38:25] So when you see data from NEI, you immediately go,
+[38:28] OK, this is the lobbying, pro-nuclear lobbying.
+[38:31] So we have a grain of salt. And here
+[38:36] they have the US electricity production cost,
+[38:39] and they have oil and gas, and they have coal here in yellow.
+[38:45] And then they have nuclear here in red.
+[38:47] And it's the cheapest form of electricity.
+[38:52] Is this plot correct?
+[38:57] Yeah?
+[38:58] AUDIENCE: It's measuring production cost.
+[39:00] PROFESSOR: Ah, what is the production cost?
+[39:03] AUDIENCE: So in the case of coal,
+[39:04] gas, no, gas and oil, it's the fuel that's used.
+[39:09] PROFESSOR: Yeah.
+[39:09] AUDIENCE: And the fuel, the price can be volatile.
+[39:12] PROFESSOR: Well yeah, and that's especially
+[39:13] why the gas price goes up and down a lot.
+[39:15] Yeah.
+[39:16] Yeah.
+[39:17] So this is the marginal cost of making
+[39:19] the next unit of electricity and ignores all the cost
+[39:22] of building the power plant.
+[39:24] That's what this is.
+[39:25] And so there are many, many things that you have to pay for.
+[39:32] And the fuel is only one of them.
+[39:34] And they have these different categories,
+[39:37] which I will mention [INAUDIBLE]-- capital,
+[39:40] a variable O&M, fixed O&M, and so on.
+[39:44] So all of these things in principle have to be rolled in.
+[39:48] But basically what we do is for the purposes of modeling,
+[39:53] we can take all of these and we can lump them up
+[39:55] into a few categories depending on how they behave.
+[39:59] And so here's our lumped model.
+[40:03] We have capital cost, fixed O&M, and variable.
+[40:08] Usually these are specified per unit
+[40:11] of energy-generating capacity.
+[40:15] So a kilowatt of capacity, whether or not you
+[40:18] actually generate a kilowatt of electricity or not,
+[40:21] you're buying capacity.
+[40:23] And then this is also fixed O&M, is what is fixed O&M?
+[40:27] This is paying your employees to come to work,
+[40:32] paying health-care costs.
+[40:34] These are ongoing costs involved with running
+[40:36] the plant that you can't just not pay, insurance for example.
+[40:42] And this will typically also be priced per kilowatt of capacity.
+[40:49] And then we have variable costs, which
+[40:52] are per-unit energy produced.
+[40:55] So this would be per kilowatt, per kilowatt, per kilowatt hour.
+[41:02] And typically these are fuel cost and some maintenance costs.
+[41:08] Some maintenance costs go here.
+[41:10] Some maintenance costs go here.
+[41:12] And the key thing is that they give us
+[41:16] this line equation, the total cost of producing
+[41:20] q units of electricity is the variable times the amount
+[41:23] of electricity we make, plus these fixed costs--
+[41:26] capital, fixed capital charge, and fixed O&M costs.
+[41:32] And so what we have is actually a family
+[41:35] of lines for all the technologies.
+[41:38] And we will draw that family of lines
+[41:40] and explore how they interact maybe by the end of class
+[41:45] today, maybe next class.
+[41:48] But the first thing we need to do
+[41:51] is get this number right, the capital cost.
+[41:55] All right, so let's do this.
+[41:59] Let's see.
+[42:00] All right.
+[42:01] So you want to find some data--
+[42:03] OK.
+[42:04] We'll do the calculation in a moment.
+[42:06] But mostly you want to look up these data.
+[42:10] So where do you look it up?
+[42:14] So in the United States, the best place to look up this data
+[42:18] is the Energy Information Administration.
+[42:21] EIA is a statistical agency.
+[42:26] We have a lot of statistical agencies like the Census,
+[42:29] and the Bureau of Labor Statistics, and so on.
+[42:32] So they employ hundreds of statisticians.
+[42:34] About 300 people work at EIA, although Doge laid off about 100
+[42:38] of them.
+[42:40] And their job is to figure out the true cost of building power
+[42:46] plants in the United States.
+[42:47] And in fact, they are authorized under law,
+[42:51] under the Federal Energy Administration act of 1974,
+[42:56] to send surveys to utilities, and those utility companies
+[43:01] are required under law to complete these surveys, called
+[43:05] form 860 and form 903, reporting on how much money they spend
+[43:10] on maintaining their power plants
+[43:12] and building new power plants.
+[43:14] And then the EIA also looks at other sources of information,
+[43:17] like annual reports of different utility companies.
+[43:22] And it aggregates all this data to get
+[43:24] you good statistics on actually what's going on,
+[43:28] and use that to make policy.
+[43:30] And so EIA is phenomenal.
+[43:35] It really is the best source of data.
+[43:39] Generally, there are a couple of other sources that you can use.
+[43:42] Lazard is a private company that has
+[43:44] made a business of trying to generate these statistics.
+[43:48] And then if you're working in other countries,
+[43:50] there may be other government accounting and audit offices.
+[43:53] For example, in France, it's the Court of [NON-ENGLISH].
+[44:02] I don't actually know what it stands for.
+[44:05] Does anyone know?
+[44:06] There's basically a court.
+[44:09] AUDIENCE: It's a court of auditors.
+[44:11] PROFESSOR: Maybe it's the court of auditor.
+[44:12] I thought it was CRMTES.
+[44:14] Yes, but there's a court that basically
+[44:16] issues these statements and they have a very unusual methodology.
+[44:20] So if you use their data, you have
+[44:22] to understand their methodology.
+[44:24] There are others, like India has public auditing
+[44:28] offices that publishes stuff online for power plants
+[44:31] and so on.
+[44:32] So those are useful.
+[44:32] And then if you can't use those, you
+[44:35] can look at annual reports and utility reports, SEC filings,
+[44:38] to try to approximate things.
+[44:40] So if you're working on setting uranium enrichment,
+[44:44] EIA does not collect data on the cost of building enrichment
+[44:47] plants.
+[44:48] And so you have to back it out from corporate financial reports
+[44:52] and things like that.
+[44:54] So let me just show you what EIA actually publishes.
+[44:58] I don't know if you can read this.
+[45:00] I hope you can.
+[45:02] Yes?
+[45:02] OK.
+[45:03] So let's just quickly walk through it.
+[45:09] This is just saying, they're assuming that this technology
+[45:12] will be built on a certain year, that is to say,
+[45:16] because the cost changes slowly over time, reduce
+[45:18] their index of when this thing is actually getting built.
+[45:22] This is the size, obviously the cost is dependent on the size.
+[45:27] If I build a tiny little power plant that
+[45:29] makes 1 kilowatt, 1 kilowatt of electricity,
+[45:34] like my little backup generator, it's
+[45:37] going to have different capital dynamics
+[45:39] than if I build one that produces a megawatt, right?
+[45:42] So you have a reference size.
+[45:44] Is that pretty typical though?
+[45:46] And for the most part, these things are set.
+[45:50] This is the sweet spot where the vendors have figured out
+[45:53] this is where the economics works out well.
+[45:56] So these are generally you don't generally
+[45:58] have to worry about these too much,
+[46:00] but you might have to a little bit.
+[46:02] So for example here in nuclear they're saying 2,000 megawatts.
+[46:06] So they're assuming you're building two full-size 1
+[46:09] gigawatt plants together.
+[46:11] That's what that means.
+[46:14] If you're building just one, the price is not the same.
+[46:17] But typically, almost every one in the world
+[46:19] now builds two at a time.
+[46:22] Small modular reactor is another place
+[46:24] where you're going to see some dependence on the number.
+[46:27] They're assuming a 600-megawatt small modular reactor
+[46:30] installation, which is usually a whole bunch of smaller modules,
+[46:34] like maybe 12 modules to get you up to 600 megawatts.
+[46:38] Then they have the lead time, how long it takes to build.
+[46:45] These data are also collected by the EIA, and for the most part,
+[46:51] they're correct.
+[46:52] But we'll talk about where they might not
+[46:54] be correct in a moment.
+[46:55] Then they have the baseline capital cost,
+[46:59] and this is new this year, the technological optimism factor,
+[47:04] and then the total overnight cost.
+[47:06] So what is going on with this thing here?
+[47:09] So basically, they're saying where we have good data,
+[47:12] we don't need to have any kind of forecast error.
+[47:15] Because we've built lots and lots and lots of natural gas
+[47:18] plants.
+[47:19] And we know exactly what they put, what they will cost.
+[47:22] And so when we look at our data, we know what they cost.
+[47:24] And so the technological optimism factor
+[47:27] for these combined cycles, which are all natural gas
+[47:30] is 1, except if it has carbon capture and storage, because we
+[47:35] don't build a lot of those.
+[47:37] And so there's a little 2% increase
+[47:41] because we really don't know what the cost is
+[47:44] for carbon capture and storage.
+[47:47] Offshore wind is another technology we haven't really
+[47:49] built. And so they've assigned it a 25% cost optimism
+[47:55] factor, and so on and so forth.
+[47:59] So where that has a unit of 1, you
+[48:01] can basically say these numbers are statistically guaranteed.
+[48:05] Yeah?
+[48:06] AUDIENCE: So like this for offshore wind,
+[48:08] they're expecting costs could be 25% higher or what is that?
+[48:13] PROFESSOR: Yeah, so what they're saying
+[48:14] is like the wind people are estimating this,
+[48:18] and they're saying, well, we think they're low,
+[48:21] and we're going to just arbitrarily plus it up by 25%.
+[48:25] That's what they're doing.
+[48:27] Yeah.
+[48:28] AUDIENCE: One more.
+[48:28] PROFESSOR: Yep?
+[48:30] AUDIENCE: So for the base overnight cost,
+[48:32] footnote E says it includes project contingency costs.
+[48:36] What are those?
+[48:39] PROFESSOR: We're going to build this power plant in six years.
+[48:44] And then they're like, oh, but then
+[48:47] it turns out that our environmental impact
+[48:50] statement didn't get approved.
+[48:52] And now there's a delay.
+[48:53] And so they try to take the average contingency into account
+[48:58] based on historical projects.
+[49:01] Yep?
+[49:02] AUDIENCE: So are all the numbers on the table accounting
+[49:04] for that technological optimism factor already,
+[49:07] or is it for that [INAUDIBLE]?
+[49:09] PROFESSOR: So the one that says total overnight is accounting
+[49:14] for the technological optimism.
+[49:16] They don't have any discussion about whether the lead time
+[49:20] should also be modified for technological optimism.
+[49:23] They just give us this lead time.
+[49:25] This is a brand new number.
+[49:26] And I think they've only applied it to this column
+[49:28] as far as I can tell.
+[49:31] Unfortunately, they used to put out
+[49:34] a lot of description about how these things are generated.
+[49:41] But under the new administration and since they've
+[49:45] lost about a third of their employees, stuff is happening
+[49:49] and reports are not being issued,
+[49:50] and things are very information poor all of a sudden.
+[49:54] So it's hard to figure out exactly what is going on
+[49:56] with this.
+[49:59] AUDIENCE: Not to express strong skepticism, but aren't
+[50:04] these numbers very arbitrary?
+[50:06] I mean, especially for nuclear, most projects significantly
+[50:10] underestimate both the overnight cost and the lead time.
+[50:14] PROFESSOR: Yeah, so for the rest of the class
+[50:17] we'll be about talking about that.
+[50:19] For non-nuclear, non-nuclear, non-CCS, not offshore wind,
+[50:24] these numbers are really good.
+[50:27] These numbers are totally solid.
+[50:29] But anywhere where the technological optimism factor
+[50:32] is not unity, there's fudge.
+[50:37] And we'll look at how big that is.
+[50:41] AUDIENCE: What actually is the overnight cost?
+[50:44] PROFESSOR: Oh, thank you.
+[50:46] The overnight cost is the cost of building
+[50:51] the hardware, the power plant, ignoring all the finance
+[50:57] charges associated with borrowing the money.
+[51:01] So where it gets its name is to say
+[51:06] that we're going to build this power plant overnight.
+[51:10] And so the interest payment will be almost 0
+[51:12] because we can pay the bank back the next day.
+[51:15] That's what the overnight cost is.
+[51:17] So it's a way of measuring the cost
+[51:20] of the technology, independent of the finance environment.
+[51:25] Because interest rates go up, interest rates
+[51:27] go down, blah, blah, blah, blah, blah.
+[51:29] If we track the true cost, then these numbers
+[51:32] would not be predictable.
+[51:33] So we take all that out and we just
+[51:35] look at basically the cost of building this stuff.
+[51:39] All right?
+[51:42] And then they also published the variable O&M,
+[51:46] which is essentially fuel cost and variable maintenance cost,
+[51:50] and the fixed O&M which is paying for your employee,
+[51:52] paying your insurance.
+[51:54] And then they produced this number
+[51:55] called the heat rate, which is in BTUs per kilowatt hour, units
+[52:00] of energy per unit of energy.
+[52:02] Basically, this is just a measure of efficiency.
+[52:05] But this is useful if you want to figure out
+[52:08] the amount of carbon coming out of something.
+[52:11] So you want to know the carbon intensity?
+[52:13] You look up how much carbon is emitted per BTU of the fuel.
+[52:18] And this number tells you how to convert that BTU into kilowatts.
+[52:23] So it allows you to calculate the carbon
+[52:25] intensity of the power plant.
+[52:28] We're not going to use that right away.
+[52:31] All right, I think I have little bars to highlight those things.
+[52:35] But oh, my gosh.
+[52:38] We don't need to do that.
+[52:40] OK, so what is the overnight cost of nuclear?
+[52:46] That's what we really care.
+[52:47] Light water reactor, they say 7,000.
+[52:49] They say with this little risk factor, they say 7,777.
+[52:54] And why is this not 1?
+[52:56] Because we haven't built a lot of nuclear plants
+[52:58] in the United States.
+[52:59] In the last 40 years, we've had one new
+[53:01] build project with two reactors in the last about 45 years.
+[53:07] We've completed a third reactor.
+[53:09] That third reactor was actually started in the '70s, and took 45
+[53:14] years to complete.
+[53:15] So putting the capital cost of that reactor in there
+[53:18] is just not a good idea.
+[53:19] Yeah?
+[53:20] AUDIENCE: Is there any data for Naval nuclear reactors?
+[53:22] Because we've been building those a lot more consistently.
+[53:24] PROFESSOR: That would be wonderful
+[53:25] if there were real data for that.
+[53:27] If anyone is a Naval ROTC person and can find that--
+[53:30] yeah?
+[53:31] AUDIENCE: Some data by the Congressional.
+[53:33] AUDIENCE: Yeah, there is some from the admiralty about it.
+[53:36] PROFESSOR: Yeah?
+[53:37] AUDIENCE: And the Congressional--
+[53:38] AUDIENCE: $1 billion for reactor development cost, $1 billion
+[53:40] for the shipyard, and then they have some estimates.
+[53:45] At some point, the Navy was apparently looking at,
+[53:47] are we going to make our new ships nuclear or not.
+[53:50] They did some very high level.
+[53:52] So there is some data on it from Congress,
+[53:55] but obviously, not too much.
+[53:57] PROFESSOR: Is there any time series data?
+[53:59] AUDIENCE: I don't think it has time series.
+[54:01] I can try to pull it up.
+[54:02] It's pretty old.
+[54:03] I think it's from 2011.
+[54:05] PROFESSOR: Yeah.
+[54:05] The only time series data, so this
+[54:08] is of interest for learning, which we'll
+[54:12] have a separate class about.
+[54:14] Learning is how do we bring this number down.
+[54:18] And the Naval reactors is a place
+[54:22] where we build the same reactor design over and over and over.
+[54:25] And we might see some learning.
+[54:28] And so I'm very interested in time series associated
+[54:31] with this.
+[54:31] There is one Russian/Soviet number
+[54:37] on time series for Naval reactors.
+[54:41] And it's just this guy who publishes with no data.
+[54:44] He just asserts that the cost reduction rate was 5%.
+[54:50] And very traditional, if you go back and read
+[54:53] like Soviet era scientific publications.
+[54:57] They don't put that data in there.
+[54:58] It's all based on the reputation of the scientists that
+[55:01] has put his name on the paper.
+[55:02] And then you just take it as faith.
+[55:05] So there's one data for time series and data
+[55:09] point for Russian data.
+[55:10] But I would love to see some data for the US reactors,
+[55:14] if we could get it.
+[55:15] So that would be super cool.
+[55:17] OK, so let's just look at the range of estimates
+[55:22] that we see for this number from nuclear.
+[55:25] All right.
+[55:26] So this is overnight costs.
+[55:28] Everything is in real 2023 dollars per kilowatt.
+[55:34] So everything is normalized normalize to the reactor size.
+[55:39] And this is the range of estimates.
+[55:44] All right.
+[55:46] That's a lot of range.
+[55:47] That's a factor of 11 between the top and the bottom.
+[55:51] And just to make matters worse the top estimate
+[55:56] and the bottom estimate are for the same reactor.
+[56:02] In fact, all of these are estimates
+[56:05] except for this one, which is actually
+[56:07] the true cost of building Vogtle in the United States.
+[56:12] And so there's a few trends that we can observe here.
+[56:16] The first is that the companies selling the reactors--
+[56:20] Westinghouse, Oklo, TerraPower, they always
+[56:25] have the lowest estimates.
+[56:27] Surprise, surprise.
+[56:29] They need to sell this thing.
+[56:31] They don't have to do the architectural engineering.
+[56:33] That's done destined by an independent firm.
+[56:35] They just design the reactor.
+[56:37] Someone else figures out how to build it,
+[56:39] and they come up with this number,
+[56:41] and it's pulled out of thin air.
+[56:43] It's not surprising that it's totally low.
+[56:46] Then you have these academics, mostly MIT,
+[56:50] publishing these reports, estimating what?
+[56:53] And so there, the academics are optimists.
+[56:56] They're like, we like nuclear.
+[56:58] We think that there are ways to bring down the cost.
+[57:01] And so they publish these numbers, which historically,
+[57:05] my department, our department started at $2,000 in 2002.
+[57:09] That 3570 in 2023 dollars.
+[57:12] We no longer are that optimistic.
+[57:14] We're slowly becoming more pessimistic,
+[57:17] but we're still more optimistic than the government.
+[57:20] And then the government, they hire now,
+[57:24] they hired this independent contractor
+[57:25] called Sargent & Lundy to do the cost estimation for them.
+[57:29] It wasn't always the case.
+[57:31] Sargent & Lundy has published these numbers.
+[57:33] Now does Sargent & Lundy know what they're talking about.
+[57:36] Yeah, they do, because they are one
+[57:39] of the biggest architectural engineering firms
+[57:41] in the United States.
+[57:42] What do they do?
+[57:43] You want to build a power plant?
+[57:44] You go to the Westinghouse, you go to General Electric,
+[57:47] you buy their technology.
+[57:49] Sargent & Lundy figures out where
+[57:52] the pipes go, how to pour the concrete,
+[57:54] how this plugs into the grid.
+[57:57] They build the plant.
+[57:58] They are the people who actually do
+[58:00] what's called architectural engineering.
+[58:01] So they really have some good basis,
+[58:05] but they also sell architectural engineering services.
+[58:10] So they are slightly conflicted in trying
+[58:14] to come up with solid numbers.
+[58:16] They want these numbers to be low,
+[58:17] otherwise no one's going to buy their business.
+[58:21] And that's Vogtle, what it actually
+[58:23] cost to build the plant.
+[58:24] Yeah?
+[58:25] AUDIENCE: So one question on the overnight cost as the metric.
+[58:32] Once constructed, the reactor will
+[58:35] generate relatively cheap energy for a long period of time.
+[58:37] So is there a different metric we can look at?
+[58:40] PROFESSOR: Absolutely.
+[58:41] We're going to walk systematically through all
+[58:43] of these things and get there.
+[58:46] Yeah, this is not the measure of affordability.
+[58:48] Let me just underscore this.
+[58:50] This is not the measure of affordability
+[58:52] of a nuclear plant, though it is a strongly important factor.
+[58:55] But this is not the final measurement.
+[58:57] Yeah?
+[58:57] AUDIENCE: For all of the AP1000 calculations, as it were,
+[59:02] how many of them are for long term,
+[59:08] this is the 30th AP1000 we've built.
+[59:12] Because obviously the Westinghouse is that's n-th
+[59:14] of a kind.
+[59:15] But are the Sargent Lundy ones for n-th of a kind, as well?
+[59:20] Because we would expect the first two
+[59:23] as developmental units.
+[59:24] And with Westinghouse's mismanagement
+[59:27] over the AP1000 project, it's obviously going to be higher.
+[59:31] But now that the technology is figured out,
+[59:33] do we expect that to go down significantly or--
+[59:36] PROFESSOR: Yeah, so I think most of these
+[59:37] are n-th of the kind predictions.
+[59:39] AUDIENCE: OK.
+[59:40] PROFESSOR: Does it say?
+[59:41] Yeah, most of these are n-th of a kind predictions.
+[59:46] Whether Vogtle is first of a kind or n-th of a kind,
+[59:49] most people would say it's first of a kind
+[59:51] because it's the first two built in the United States.
+[59:53] But it's not the first two built.
+[59:55] AUDIENCE: There were two in China?
+[59:56] PROFESSOR: There were some.
+[59:58] There were--
+[59:59] AUDIENCE: I know there were two built in China.
+[1:00:01] PROFESSOR: There are two built in China.
+[1:00:03] Yeah.
+[1:00:05] So it depends on how you look at this number.
+[1:00:10] One of the issues is that every time
+[1:00:14] you look at these actual numbers ex-post
+[1:00:19] is all these some explanations for why this number is so big.
+[1:00:25] And then it's up to you to believe
+[1:00:27] whether that was a one-off or whether that's actually
+[1:00:34] what it costs to build.
+[1:00:37] So this is where we are.
+[1:00:40] Yep?
+[1:00:41] AUDIENCE: So this is a Westinghouse prediction
+[1:00:42] for building any [INAUDIBLE]?
+[1:00:44] Is there any availability to find Westinghouse's evaluation
+[1:00:47] for building in other countries like South Korea?
+[1:00:51] PROFESSOR: I don't think I've seen that.
+[1:00:53] No.
+[1:00:53] AUDIENCE: OK.
+[1:00:54] I mean, I imagine, I just can't imagine
+[1:00:57] they would estimate it even being
+[1:00:58] even lower for those countries.
+[1:01:01] PROFESSOR: Yeah, I mean, this Westinghouse number
+[1:01:03] goes back to 2002.
+[1:01:08] It was early on.
+[1:01:10] They probably thought the US was a principal market.
+[1:01:13] And it's also the case that the AP1000 built in China
+[1:01:17] has fewer safety features than the AP1000 built in the United
+[1:01:20] States.
+[1:01:21] China was like, we're not going to pay for that.
+[1:01:23] And so they made the containment thinner,
+[1:01:26] uses less concrete, various things.
+[1:01:29] Also, the design slightly changed between there and here
+[1:01:32] because of 9/11.
+[1:01:34] So they made the containment in the US plant thicker,
+[1:01:37] so you could fly an airplane into it
+[1:01:39] and it wouldn't have a puncture.
+[1:01:42] Whereas in the original design, the containment
+[1:01:45] had slightly less concrete.
+[1:01:46] But that does not explain a factor of n and deviation.
+[1:01:51] So any other?
+[1:01:54] Yeah?
+[1:01:55] Yeah.
+[1:01:56] AUDIENCE: So I'm wondering how are they
+[1:01:58] making these predictions, especially
+[1:01:59] for n-th of a kind, when historically we don't actually
+[1:02:02] know if positive learning is something that properly happens
+[1:02:06] for nuclear?
+[1:02:06] Like we haven't really seen that be a thing yet.
+[1:02:09] So are these assuming positive learning?
+[1:02:12] PROFESSOR: They often assume a little bit of positive learning.
+[1:02:15] Yes.
+[1:02:17] And sometimes you can get first-of-a-kind numbers out
+[1:02:20] of these guys.
+[1:02:25] I don't know what went into that Westinghouse
+[1:02:27] where I have to go look it up.
+[1:02:30] But usually like learning rates are assumed to be 5% maybe 10%.
+[1:02:34] So they would say a full-out number of 1,760 maybe it'd be
+[1:02:39] 2,000.
+[1:02:41] Yeah, that would be their number.
+[1:02:44] AUDIENCE: Why have MIT's estimates become
+[1:02:46] more pessimistic over time?
+[1:02:48] PROFESSOR: Because the first ones were really
+[1:02:50] just based on nothing.
+[1:02:54] Yeah, so the first report was basically a propaganda report.
+[1:03:00] And the second report, which was an attempt
+[1:03:02] to genuinely understand why nuclear was so expensive,
+[1:03:07] did identify a number of things that were changing.
+[1:03:10] In particular, they looked at the productivity of labor,
+[1:03:17] and they concluded that it had been going down over time.
+[1:03:20] They concluded that actually, cost of steel, cost of concrete
+[1:03:23] is going up.
+[1:03:24] So there are real reasons to understand
+[1:03:27] that the original predictions made by Westinghouse
+[1:03:29] and others were probably not correct.
+[1:03:32] But they still picked reasonably optimistic numbers.
+[1:03:37] And what they did for their median number
+[1:03:41] was to actually not devise it themselves.
+[1:03:45] But they used NREL, National Renewable Energy Laboratory,
+[1:03:50] which devised a number.
+[1:03:53] And then I forget.
+[1:03:54] I looked this up.
+[1:03:55] At one point, I think NREL got the number from a conversation
+[1:03:59] with Westinghouse.
+[1:04:02] It turns out that this number, this number changes every year.
+[1:04:09] But when I first started teaching this class,
+[1:04:13] I really wanted to know where it came from.
+[1:04:15] And this was before Sargent & Lundy did these tables for them.
+[1:04:19] So I called the EIA office and I finally
+[1:04:23] got in touch with the person responsible for the nuclear cost
+[1:04:25] estimation.
+[1:04:26] And I said, where do you get your number?
+[1:04:29] She's like, oh, I call Westinghouse every year
+[1:04:31] and add 10%.
+[1:04:36] There you go.
+[1:04:40] So let us now look at how to calculate.
+[1:04:47] Let's see, nope, wrong one.
+[1:04:53] Let us look a little bit at what goes into the calculation
+[1:04:56] of the capital charge.
+[1:04:57] So what we've looked at is the overnight cost, which
+[1:05:00] is not the capital charge.
+[1:05:02] The overnight cost assumes that you're going
+[1:05:04] to build the plant overnight.
+[1:05:07] You never build a plant overnight,
+[1:05:09] so you have some interest to pay on it.
+[1:05:12] So let's just look at that really fast.
+[1:05:19] So typically when you build a plant,
+[1:05:28] you're going to have some expenditure.
+[1:05:34] It's typically going to be very small in the beginning
+[1:05:36] because you're doing some studies.
+[1:05:38] You're going to have some geotech
+[1:05:39] engineer come out, drill holes.
+[1:05:42] You're going to dig a big pit in the ground.
+[1:05:45] And so your costs are low.
+[1:05:50] And then you're going to ramp up.
+[1:05:52] You're going to start doing all kinds of construction.
+[1:05:54] And then you're going to ramp down.
+[1:05:56] And there's going to be some total construction time.
+[1:05:58] We're call that big T. There are people
+[1:06:01] who have tried to study the shape of this
+[1:06:03] and fit functions based on historical cost data.
+[1:06:06] And often what they fit is some combination
+[1:06:09] of cosines and hyperbolic cosine.
+[1:06:11] But basically it's a slightly flattened cosine shape
+[1:06:16] or roughly a parabola shape.
+[1:06:19] And it turns out, it doesn't really matter.
+[1:06:22] You just need some kind of convex down shape.
+[1:06:26] And so I like to basically say that the intensity of spending
+[1:06:31] is basically some general quadratic, like that.
+[1:06:40] That will be some general quadratic
+[1:06:42] that describes a parabola.
+[1:06:43] And then we have three boundary conditions
+[1:06:46] that the intensity at time 0 is 0.
+[1:06:50] The intensity at time big T is 0, the two roots,
+[1:06:56] and then this area under the curve,
+[1:07:00] the integral of the intensity--
+[1:07:05] sorry, I'm being sloppy--
+[1:07:07] from 0 to big T should be the overnight cost.
+[1:07:11] Right?
+[1:07:14] Our three boundary conditions allows
+[1:07:16] us to solve for these three parameters,
+[1:07:19] and we can determine the shape of this curve.
+[1:07:22] And I will leave that as a problem for the reader,
+[1:07:26] instead of wasting six minutes doing algebra for you.
+[1:07:32] And if you do that, you're going to get this nice result, which
+[1:07:43] is the intensity of time t is 6 times the overnight cost divided
+[1:07:52] by big T cubed times t times big T minus t.
+[1:08:01] That turns out to be the equation for a parabola that
+[1:08:06] fits this shape.
+[1:08:09] So what is this thing doing?
+[1:08:11] This is predicting this shape.
+[1:08:16] And we have now to worry about interest.
+[1:08:19] So we have some little amount of spending
+[1:08:23] that occurs at some time, p star.
+[1:08:29] And we need to consider inflation
+[1:08:31] and we need to consider interest.
+[1:08:34] So how much spending do we do there?
+[1:08:39] It's I of t dt.
+[1:08:42] How expensive is that?
+[1:08:44] Well, we started here when we were doing our calculation.
+[1:08:48] But now this happens in the future.
+[1:08:51] So there's going to be some inflation that's
+[1:08:53] driving the price of the goods and services
+[1:08:55] up that we're trying to buy.
+[1:08:57] So we take I of t dt times the inflation rate
+[1:09:03] times the amount of time that has elapsed.
+[1:09:06] And that is how much we have to spend.
+[1:09:09] But then to buy it, we have to take a loan from the bank
+[1:09:16] because they're not making any money,
+[1:09:18] or borrow money through bond market
+[1:09:21] or through some kind of mechanism of financing this.
+[1:09:25] And we're going to have to pay interest
+[1:09:27] on that loan for this period until we
+[1:09:30] can begin making electricity.
+[1:09:32] And this is big T minus t.
+[1:09:35] So we have another here, which is I call it
+[1:09:40] w which is w for the weighted average cost of capital.
+[1:09:45] And it's like, OK, some interest rate for bonds, some interest
+[1:09:50] rate for equity, some interest rate for all
+[1:09:52] the different mechanisms which I finance this plant
+[1:09:56] weighted over the fraction of each mechanism,
+[1:09:59] it gives you w times big T minus t.
+[1:10:05] So that's our essentially cost in real dollars
+[1:10:14] by the time we get to the end of the construction project
+[1:10:18] for building that single unit.
+[1:10:21] And then we're just going to integrate that from 0 to t.
+[1:10:25] So we have 6 times the overnight cost over T
+[1:10:31] cubed times t times big T minus t times
+[1:10:38] e to rt e to the w T minus t.
+[1:10:45] All right.
+[1:10:46] And that is equal to what is called our investment cost.
+[1:10:51] This is how much we've got to--
+[1:10:55] totally, this is the amount of the loan
+[1:10:57] by the time we get to the end of the construction period
+[1:11:00] that we have to pay off after we build the plant.
+[1:11:06] So why am I like walking you through this?
+[1:11:10] Because I want to show you how important
+[1:11:14] it is not to have delays during your construction.
+[1:11:18] Before I move on to that, does anyone
+[1:11:20] want to ask about anything here?
+[1:11:24] Yes?
+[1:11:25] AUDIENCE: You said I was intensity.
+[1:11:27] Can you explained what intensity is?
+[1:11:29] PROFESSOR: Yeah, it's the rate of spending.
+[1:11:31] So it's the dollars per unit time as a function of time
+[1:11:36] along your trajectory.
+[1:11:38] Yep.
+[1:11:40] Yeah?
+[1:11:41] AUDIENCE: So it's the second exponential
+[1:11:42] with the w, so essentially your interest payments.
+[1:11:47] Is the assumption, now that you pay back your loans by the end
+[1:11:50] of construction, wouldn't you take out, I don't know, 20-,
+[1:11:53] 30-year loans anyways.
+[1:11:54] PROFESSOR: We'll get to that in a moment.
+[1:11:55] That's the amount that will be, if you could pay it
+[1:11:59] back the moment you operate, that would be the balance,
+[1:12:03] the balance due.
+[1:12:04] Now you're going to actually pay it back
+[1:12:09] over a longer period of time.
+[1:12:11] But this is the balance due, if you will, on the day you
+[1:12:14] begin operating.
+[1:12:15] It is called the rate-based cost.
+[1:12:18] It's the cost at which you would set your price of electricity.
+[1:12:25] It's the cost that you would use to determine
+[1:12:28] the price of electricity, that we could pay off the plant
+[1:12:31] by the end of its lifetime.
+[1:12:37] Any other questions?
+[1:12:40] OK.
+[1:12:42] So there's the same equation.
+[1:12:46] I don't think I need the board anymore,
+[1:12:47] so let me put this down.
+[1:12:49] AUDIENCE: Sorry.
+[1:12:50] I do have one question.
+[1:12:51] PROFESSOR: Yep?
+[1:12:52] AUDIENCE: How do we know that construction costs or intensity
+[1:12:55] costs will peak somewhere in the middle of the construction?
+[1:12:58] How do we know that?
+[1:12:59] PROFESSOR: Just historical experience, yeah,
+[1:13:01] so it typically looks like that.
+[1:13:05] Yeah, so if you have actual data for how much was spent,
+[1:13:11] and you're doing a retrospective on a plant,
+[1:13:13] then you would actually just generate a big spreadsheet
+[1:13:17] and say, in this period, we spent this.
+[1:13:18] And you would do it period by period,
+[1:13:20] and it'd be whatever shape it is.
+[1:13:22] But we're trying to forecast for different technologies.
+[1:13:26] And generally, it has this shape and it
+[1:13:29] doesn't matter all that much if the shape is exactly
+[1:13:33] a parabola or part of a sine wave or something else.
+[1:13:38] Yep?
+[1:13:39] AUDIENCE: So with the e to the wt, is that just assuming we're
+[1:13:41] taking out loans as we go continually?
+[1:13:44] PROFESSOR: Yeah.
+[1:13:45] And really it does work that way.
+[1:13:47] You have bond offerings and you maybe
+[1:13:49] do an offering every year or so.
+[1:13:51] You don't want to borrow all the money upfront and pay it anyway.
+[1:13:54] That would be stupid.
+[1:13:56] And even if you did borrow the money upfront, what
+[1:13:59] you would probably do is then invest it and get interest rate
+[1:14:02] returns.
+[1:14:02] So it's basically a wash.
+[1:14:05] AUDIENCE: Yeah.
+[1:14:06] PROFESSOR: Yep?
+[1:14:07] AUDIENCE: How might this change if you're an SMR company in more
+[1:14:10] recent years and you're more funded by VCs rather than loans,
+[1:14:13] like a lot of your frac?
+[1:14:14] PROFESSOR: It's the same.
+[1:14:15] That was the same question earlier.
+[1:14:16] Basically, yeah, so there's something
+[1:14:19] called the debt-to-equity ratio.
+[1:14:21] And so a lot of that will be equity-based financing.
+[1:14:25] But the idea is that they are taking ownership shares,
+[1:14:30] and they expect that there will be some return
+[1:14:35] profit from the company, which you will then
+[1:14:38] have to give them because they own part of the company.
+[1:14:42] So it's all the same mechanism at the end of the day.
+[1:14:46] What's changing is really the legal structure
+[1:14:48] of how you get paid.
+[1:14:50] But fundamentally, there's still some return
+[1:14:54] that is being promised.
+[1:14:56] Yeah.
+[1:15:00] Anyone?
+[1:15:02] OK.
+[1:15:05] All right, so what you see here is that the time,
+[1:15:20] I've basically solved this equation.
+[1:15:23] And I didn't put the solved equation up there.
+[1:15:26] Do I have it somewhere?
+[1:15:29] Well, if you do the integral, you
+[1:15:32] can basically get an expression for IC times
+[1:15:36] a constant, assuming some values for rw,
+[1:15:41] times ON, the overnight cost.
+[1:15:43] Does that make sense?
+[1:15:45] So the investment cost is some multiplier
+[1:15:47] times the overnight cost.
+[1:15:48] And I just want to show you what happens as the construction
+[1:15:52] time goes up.
+[1:15:52] Interest rates are fixed, cost of money is fixed.
+[1:15:56] But as the construction time goes up here's
+[1:15:59] what happens to your investment cost.
+[1:16:01] It starts out, it's at 1.1, 1.2, 1.3 and then 2, and 3 times more
+[1:16:07] than your investment costs.
+[1:16:09] So if you have big delays, this is a problem.
+[1:16:13] So the EIA was saying six years to build the nuclear plant.
+[1:16:21] And it would only cost 40% more than the overnight costs.
+[1:16:25] But in fact, Vogtle took 14 years.
+[1:16:28] And so it's 2.3 times.
+[1:16:32] Flamanville and Olkiluoto cost one was 17 and 1/2,
+[1:16:35] the other was 18.
+[1:16:37] So they cost about 18-- and they cost about 3 times
+[1:16:41] the overnight cost.
+[1:16:42] So building your plant fast is really important.
+[1:16:47] And this is why people love the idea of factory fabrication.
+[1:16:52] And so now we've motivated this idea, stick
+[1:16:56] building nuclear plants, if it's a very slow
+[1:16:58] and drawn out process, it's going to be very expensive.
+[1:17:01] If we can get away from that, you
+[1:17:02] can do factory fabrication, that's much better.
+[1:17:06] Let's see.
+[1:17:07] Where are we?
+[1:17:12] We have just a couple minutes.
+[1:17:16] Let me leave it here and just say that I've
+[1:17:21] done the math for you.
+[1:17:23] Assuming that this number is correct for the construction
+[1:17:28] time, and now you can see what the investment cost would
+[1:17:32] be for different technologies.
+[1:17:35] And you can see some trends starting to emerge.
+[1:17:38] You can see that solar thermal is not very interesting.
+[1:17:44] We don't see a lot of solar thermal plants being built.
+[1:17:47] You see that nuclear is still expensive,
+[1:17:52] bit remember, this is only the capital charge.
+[1:17:55] We have not done the full cost yet
+[1:17:56] because we haven't done fixed O&M. We haven't done variable.
+[1:17:59] And some of these might have components
+[1:18:01] particularly significant.
+[1:18:03] What else is interesting here?
+[1:18:07] Carving a hole is actually fairly expensive,
+[1:18:11] which is why you don't see a lot of coal plants being
+[1:18:13] built in the US.
+[1:18:14] Fuel cells are super expensive.
+[1:18:17] So you can see there is a reason why solar with tracking or solar
+[1:18:24] with tracking and batteries is being built so crazily.
+[1:18:32] It's just a lot cheaper to build.
+[1:18:34] This is a Vogtle here at the bottom,
+[1:18:36] in case you want the actual number for Vogtle.
+[1:18:40] All right.
+[1:18:41] So when we come back, we will do the rest of these
+[1:18:47] and figure out the true cost.

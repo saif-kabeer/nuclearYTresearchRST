@@ -1,0 +1,1597 @@
+YouTube transcript
+Video ID: iFCeoZ68MbY
+Language: en
+Captions: auto-generated
+
+[0:00] First, thank you uh for coming and uh
+[0:03] welcome. Uh so today we're going to be
+[0:05] talking about uh atomic risk.
+[0:07] Uh
+[0:08] and what happens to nuclear facilities
+[0:10] when they are engaged or around an armed
+[0:13] conflict and the uh relevant law uh that
+[0:16] pertains there.
+[0:18] Uh so a few uh
+[0:20] housekeeping things to start. Uh please
+[0:23] feel free to use the chat. We've had a
+[0:24] little bit of activity there already and
+[0:25] we also have a Q&A feature that you can
+[0:27] submit questions.
+[0:30] Uh so please feel free to use that. We
+[0:32] are
+[0:33] joined by two wonderful uh speakers,
+[0:37] Roberta Brown and Professor Tom
+[0:39] Danenbaugh. You'll hear a little bit
+[0:41] more about uh who they are and what they
+[0:43] will be talking about later.
+[0:50] So the reason that we've decided to host
+[0:52] this event is there's been a lot of
+[0:53] discussion around the Zaporizhzhia
+[0:55] nuclear power plant. And so there is
+[0:58] uh a few things to note here. Uh uh
+[1:02] uh we understand that it's a very
+[1:04] uh hot topic right now and as part of
+[1:07] the American Red Cross, we have a
+[1:08] fundamental uh principle of neutrality
+[1:10] that um
+[1:11] guides
+[1:13] our view and with that we will
+[1:16] uh be referencing this power plant and
+[1:18] we'll be discussing some of the uh
+[1:21] technical implications. However, most of
+[1:23] our analysis will be generalized and
+[1:25] will pertain to just nuclear power
+[1:27] plants
+[1:29] uh in general. However, this is a an
+[1:32] important topic uh that's going on in
+[1:34] the world right now, so we will give
+[1:36] some brief uh notes on what's going on
+[1:39] and
+[1:41] uh
+[1:42] the importance therein.
+[1:44] Uh so here is a map of Ukraine and its
+[1:46] relation to its neighbors.
+[1:49] Uh this is helpful for
+[1:51] uh potential uh radiation leakage and
+[1:56] where it could spread and potential for
+[1:58] uh
+[1:59] geopolitical issues from that. Um but
+[2:01] that'll be discussed a little bit later.
+[2:04] So, the plant itself was constructed
+[2:07] between 1984 and 1995. Uh for reference,
+[2:11] Chernobyl happened in 1986, but as
+[2:12] Roberta will mention a little later,
+[2:14] they're two very different plants that
+[2:15] should not be considered in the same
+[2:17] way.
+[2:18] Um it is the largest nuclear power plant
+[2:20] in Europe and one of the top 10
+[2:22] worldwide. It has six reactors.
+[2:25] Um and uh following the Russia-Ukraine
+[2:28] conflicts, it has been occupied since
+[2:31] March 4th. This raises several issues of
+[2:33] staffing
+[2:35] uh and other
+[2:37] uh important issues that need to be
+[2:40] determined in with regards to artillery
+[2:42] strikes,
+[2:44] um which both sides accuse the other of,
+[2:46] and
+[2:47] and a few other important things.
+[2:51] This is an overview where you can see
+[2:53] the six reactors um
+[2:55] and its uh
+[2:57] location within Ukraine can be seen in
+[3:00] this photo. Uh so it's just on the edge
+[3:02] of the current occupied territory.
+[3:05] Uh
+[3:06] but it is under Russian occupation.
+[3:10] So, without further ado, it's my
+[3:12] pleasure to introduce Roberta Brown.
+[3:14] She is an engineer that retired from a
+[3:16] long career in the electric utility
+[3:18] industry. She began her American Red
+[3:21] Cross volunteer service on the board of
+[3:24] the Delaware chapter, and currently an
+[3:25] IHL instructor, as well as the volunteer
+[3:27] partner for the IHL team, the vice
+[3:29] president, Service to the Armed Forces
+[3:32] and International Services US Program,
+[3:34] and the SAF director of the Central
+[3:35] Atlantic Division.
+[3:37] Roberta?
+[3:39] Thank you, Hannah. I appreciate it. As
+[3:41] Hannah noted, we're all paying a lot of
+[3:43] attention to the current armed conflict
+[3:45] in Ukraine, and it's brought uh
+[3:48] dead this daily headlines about the
+[3:50] Zaporizhzhia nuclear power complex. So,
+[3:54] today uh they've asked me to give you a
+[3:56] little bit of background on the
+[3:58] fundamentals of nuclear power plants and
+[4:00] nuclear power plant safety.
+[4:03] You should know that right from the
+[4:04] beginning the nuclear industry has
+[4:05] always had a defense-in-
+[4:08] defense-in-depth safety philosophy that
+[4:11] guides the design, construction,
+[4:13] inspection, operation, and regulation of
+[4:16] all nuclear facilities to protect the
+[4:19] health and safety of the public and the
+[4:21] plant workers.
+[4:23] The intent is to prevent at all times
+[4:26] the release of ionizing radiation or
+[4:28] particulate radioactive material from
+[4:31] the plant.
+[4:32] Now, you may have seen that the
+[4:33] International Atomic Energy Agency or
+[4:36] IAEA
+[4:38] has established seven fundamental
+[4:41] pillars for ensuring nuclear safety and
+[4:43] security.
+[4:45] They've said that the physical integrity
+[4:47] of the facility, the reactors, the fuel
+[4:49] pools, radioactive waste stores
+[4:52] must be maintained at all times.
+[4:54] All of the safety and security systems
+[4:57] must be fully functional at all times.
+[5:00] The operating staff has to be able to
+[5:02] make
+[5:03] their safety and security duties um
+[5:06] fulfilled fully and have the capacity to
+[5:09] make decisions free of undue pressure.
+[5:12] There has to be secure off-site power
+[5:15] supply from the grid for the nuclear
+[5:16] sites and I'll talk about that in a
+[5:18] little more detail later.
+[5:21] Excuse me.
+[5:23] And there have to be uninterrupted
+[5:25] logistical supply chains and
+[5:27] transportation to and from the sites.
+[5:30] There has to be
+[5:31] effective on-site and off-site radiation
+[5:34] monitoring, emergency preparedness and
+[5:37] response measures.
+[5:39] And there have to be reliable
+[5:40] communications with regulators.
+[5:43] Excuse me. So, let's examine the most
+[5:46] common type of nuclear power plants
+[5:48] including Zaporizhzhia to see how a
+[5:50] plant works and why these seven
+[5:52] attributes are important.
+[5:55] Hunters put up a slide an animated slide
+[5:58] that you can see a schematic of how a
+[6:00] nuclear plant of this type works.
+[6:02] Today most of the world's electricity
+[6:04] comes from the use of steam to drive the
+[6:07] turning of a turbine which is attached
+[6:09] to a generator which creates
+[6:11] electricity.
+[6:12] This energy then goes out on high
+[6:14] voltage transmission system to be
+[6:16] ultimately distributed to homes and
+[6:18] businesses.
+[6:19] Now in most of the plants around the
+[6:21] world to create the steam, a closed
+[6:23] system of very pure water is heated to
+[6:26] high temperatures and in most cases it's
+[6:28] from the combustion of a continuous
+[6:31] stream of fossil fuels in a boiler.
+[6:33] In contrast, nuclear power plants
+[6:37] instead of having a continuous stream of
+[6:39] fuel, only need to be refueled every
+[6:43] one to two years of operation.
+[6:46] The most common type of nuclear power
+[6:48] plants is known as a pressurized water
+[6:50] reactor or PWR.
+[6:52] And in them, the nuclear reaction is in
+[6:56] a reactor vessel used to change the
+[6:58] water into steam by way of a specialized
+[7:01] heat exchanger known as a
+[7:03] steam generator.
+[7:04] Now, the huge reactor steam vessel, the
+[7:07] steam generator and all the piping and
+[7:09] pumps containing the radioactive water
+[7:12] are contained in a massive dome
+[7:14] structure called the containment
+[7:15] building.
+[7:16] If you look on the slide, you'll see
+[7:18] that the steam generator is the large
+[7:21] cylinder
+[7:22] on the right hand side of the reactor
+[7:24] containment building.
+[7:26] The water in that reactor vessel called
+[7:28] the primary system and it's shown there
+[7:31] in yellow, orange and red on the slide
+[7:33] is kept under very high pressure to keep
+[7:36] it from boiling and it doesn't come in
+[7:38] direct contact with the water in the
+[7:40] steam generator.
+[7:42] Now, the walls of that containment
+[7:44] building are made of steel-reinforced
+[7:47] concrete up to about 5 ft thick.
+[7:51] The non-radioactive water from the steam
+[7:53] generator, referred to as a secondary
+[7:55] system and shown on the slide in blue,
+[7:57] is also a closed loop.
+[8:00] This water is allowed to boil to create
+[8:02] steam, which goes to the turbine to to
+[8:05] create
+[8:06] or generate electricity.
+[8:08] Now, power plants also have an
+[8:10] additional very large heat exchanger
+[8:13] called a condenser, which uses a third
+[8:16] entirely separate cooling system with
+[8:18] outside water. And it's shown there in
+[8:20] the darker blue on the on the far side
+[8:22] of the screen.
+[8:23] And it increases the efficiency of the
+[8:25] turbine generator.
+[8:27] Each of those three water systems are
+[8:29] totally separate.
+[8:32] Now, earlier I mentioned that a nuclear
+[8:34] power plant undergoes a planned shutdown
+[8:36] every 1 to 2 years of operation to
+[8:39] remove or replace a portion of the
+[8:42] nuclear fuel.
+[8:44] The used, or we call it spent, fuel is
+[8:47] still radioactive, but it has a much
+[8:49] lower level of radioactivity.
+[8:51] It's kind of like taking the coals out
+[8:53] of a a fireplace, you know, when you're
+[8:55] done.
+[8:56] It's placed in large water-filled pools
+[8:59] for several more years to
+[9:01] permitting additional time and reduce
+[9:04] radioactivity. And it's then stored in
+[9:07] special dry aired casks on the plant
+[9:10] site in most plants right now.
+[9:12] Now, let's turn back to those seven
+[9:14] fundamental principles of nuclear safety
+[9:16] that we talked about earlier.
+[9:18] Many requirements, like those concerning
+[9:21] industrial security,
+[9:23] adequately trained staff, or spare parts
+[9:26] are intuitive,
+[9:27] not unlike any facility.
+[9:30] But there are other requirements that
+[9:31] are a lot more focused on protective
+[9:33] measures specific to a nuclear plant.
+[9:37] Now, to reduce exposure from any
+[9:39] radioactive source, there are three
+[9:40] primary methods to reduce that level
+[9:42] exposure.
+[9:44] Distance, shielding, and time.
+[9:47] Now, I think you know that nuclear power
+[9:49] plants are almost always located far
+[9:52] away from major population centers,
+[9:55] and they're surrounded by a large,
+[9:57] controlled, fenced, geographic security
+[10:01] buffer
+[10:02] with limited access, high security.
+[10:04] And together,
+[10:06] those provide the distance to assure
+[10:08] that what goes on inside the containment
+[10:10] building
+[10:12] is away from the public.
+[10:14] I've already mentioned one other very
+[10:16] important feature of design and
+[10:17] construction, the reinforced concrete
+[10:20] walls of the containment building.
+[10:22] One additional advantage of this design
+[10:24] is that the most highly radioactive
+[10:27] materials are located within that
+[10:29] thick-walled containment building.
+[10:31] Those thick walls both shield the
+[10:34] outside world from materials inside the
+[10:37] building, but they also are designed to
+[10:39] protect the reactor and associated
+[10:41] equipment inside the building from
+[10:43] damage outside. And in my personal
+[10:45] experience, even back in the 1970s,
+[10:49] containment building design was planned
+[10:52] to withstand the direct impact of an
+[10:54] airplane, so they were already thinking
+[10:56] about that type of thing back 50 years
+[10:58] ago.
+[10:59] Now, the third factor is time.
+[11:02] Other ways of ensuring safety are to
+[11:03] have redundant safety systems and to
+[11:06] operate under strict rules that require
+[11:08] the units to shut down under unusual or
+[11:11] abnormal events.
+[11:12] Now, even when a unit is shut down
+[11:14] though, as long as there's fuel in the
+[11:16] reactor vessel, a small level of nuclear
+[11:19] reaction continues to make some heat,
+[11:21] decay heat, it's called.
+[11:23] Instruments must continue to monitor
+[11:26] essential systems, and pumps have to run
+[11:30] to continue to provide reactive cooling
+[11:33] through the primary cooling systems at
+[11:34] all times. Without this cooling,
+[11:37] temperatures could rise and in the worst
+[11:39] case,
+[11:41] you wouldn't have sufficient reactor
+[11:43] cooling water and you could have the
+[11:44] nuclear fuel uncovered, which would
+[11:46] ultimately melt. You've heard the words
+[11:48] meltdown before, I'm sure.
+[11:51] So, this essential electric service to
+[11:53] keep the pumps running is normally
+[11:56] provided by other units of the same site
+[11:59] or via electric transmission lines, the
+[12:02] ones we showed before bringing in
+[12:03] electric power from other locations in
+[12:05] the electric grid.
+[12:07] In addition, in the event of a loss of
+[12:09] offsite power, the regulations require
+[12:12] that there be emergency diesel
+[12:14] generators and the fuel to run them at
+[12:17] the plant site.
+[12:18] Now, let's look at that last pillar that
+[12:21] we talked about, the requirement for
+[12:23] effective on and offsite radiation
+[12:25] monitoring and emergency preparedness
+[12:27] and response measures.
+[12:29] I've already mentioned that the design
+[12:30] features of distance and shielding, like
+[12:33] provided by the containment building,
+[12:35] are two of the primary measures to
+[12:36] protect the public.
+[12:38] The plant operator, though, must also
+[12:41] take and report on regular samples of
+[12:44] air, water, and biological materials in
+[12:47] the local environment to show that there
+[12:49] hasn't been any radiation leakage. In
+[12:52] addition, working with regulators and
+[12:54] local officials,
+[12:55] emergency procedures and systems are
+[12:58] created
+[12:59] and tested with regular emergency drills
+[13:02] in the event of a major emergency, local
+[13:06] emergency officials may request people
+[13:08] to stay indoors, providing more time.
+[13:13] Emergency supplies may include potassium
+[13:16] iodide tablets, you've probably heard
+[13:18] about, which can be used to block the
+[13:20] uptake of any radioactive iodine, which
+[13:23] is a common radionuclide resulting from
+[13:25] the melting of the aluminum fuel. It
+[13:27] does that to look to prevent injury to
+[13:31] the thyroid gland, particularly of
+[13:33] children,
+[13:34] um who are the most vulnerable. Well,
+[13:36] before we move on, specifically because
+[13:38] of recent events concerning
+[13:39] Zaporizhzhia, I'd like to go back to
+[13:42] that issue on the loss of offsite power.
+[13:44] Quoting the IAEA report, "The situation
+[13:48] in Ukraine is unprecedented. It is the
+[13:51] first time a military conflict has
+[13:53] occurred amid the facilities of a large,
+[13:56] established nuclear power program."
+[13:59] Now, we know from the IAEA report and
+[14:02] publicly available media that there are
+[14:05] the six nuclear units at Zaporizhzhia,
+[14:07] which we saw on the slide that Hunter
+[14:09] had up earlier, and one nearby fossil
+[14:11] fuel plant. The IAEA has confirmed that
+[14:15] all six units were brought to cold
+[14:17] shutdown mode in August, meaning the
+[14:19] plant has not been generating
+[14:21] electricity, and the nuclear reactor in
+[14:23] each reactor has been largely stopped
+[14:26] for now over 2 months.
+[14:28] There are multiple electric transmission
+[14:31] lines providing offsite power to the
+[14:33] plant, but there have been repeated
+[14:35] interruptions during military activity.
+[14:38] We also know that there are emergency
+[14:40] diesel generators at the site with at
+[14:42] least 10 days of fuel.
+[14:44] Personally, I suspect, but was unable to
+[14:47] verify, that there may be capability to
+[14:50] provide electricity from the nearby
+[14:52] fossil-fired unit.
+[14:54] Um and there's been a lot of time since
+[14:56] August for significant cooling of the
+[14:59] reactor primary coolant and to provide
+[15:01] additional electric service by other
+[15:03] means. So, with the present military
+[15:06] activity and access to information, it's
+[15:09] simply not possible to know a lot more
+[15:12] unless and until the IAEA continues its
+[15:15] inspection and reporting.
+[15:17] Well, with that background on how a
+[15:21] nuclear power plant like Zaporizhzhia
+[15:23] works.
+[15:24] And I've Now that I've established a few
+[15:26] fundamentals, I'd like to turn the
+[15:28] presentation over to Tom to talk about
+[15:30] the relevant law.
+[15:32] Thank you, Hunter.
+[15:37] Hello. Uh thank you, Roberta, for that
+[15:39] great uh technical introduction.
+[15:42] Uh so, I'm now going to introduce
+[15:45] uh Tom Dannenbaum, who
+[15:47] uh is an associate professor of
+[15:49] international law at The Fletcher School
+[15:51] of Law and Diplomacy at Tufts
+[15:53] University.
+[15:55] There he teaches and writes on various
+[15:57] issues in international law, including
+[16:00] uh the law of armed conflicts and
+[16:02] international criminal law.
+[16:04] Tom.
+[16:06] Thanks very much. Um and thanks,
+[16:08] Roberta, for that really uh interesting
+[16:11] and informative presentation on how
+[16:13] these systems work.
+[16:15] It's a pleasure to be with you today. I
+[16:16] have enormous respect for the work the
+[16:18] Red Cross is doing, although I should
+[16:20] clarify that I'm not affiliated with the
+[16:21] organization in any way.
+[16:23] So, what I'm going to do is speak to
+[16:25] three different aspects of international
+[16:27] humanitarian law as it pertains to
+[16:29] nuclear power plants in context of armed
+[16:31] conflict and belligerent occupation.
+[16:34] First, I'll talk about the issue of
+[16:36] attacks. Attacks on the nuclear power
+[16:39] plant or attacks that might affect the
+[16:42] nuclear power plant in one way or
+[16:44] another.
+[16:45] Second, I'll turn to discussing issues
+[16:48] relating to the militarization of
+[16:50] nuclear power plants and the vicinity
+[16:53] around nuclear power plants. And third,
+[16:55] I'll turn to specific issues related to
+[16:58] the obligations of occupying powers in
+[17:02] context of belligerent occupation
+[17:04] regarding nuclear power plants in those
+[17:06] occupied territories. Each of these
+[17:09] issues
+[17:10] appears to be, based on the information
+[17:12] that we have, implicated in the
+[17:14] situation at the Zaporizhzhia power
+[17:16] plant.
+[17:17] So, the first issue is attacks. And in
+[17:19] order to understand the ways in which
+[17:22] international humanitarian law protects
+[17:24] nuclear power plants and the particular
+[17:26] rules around them, it's worth thinking
+[17:28] first about the general rules relating
+[17:31] to attacks so we can understand what's
+[17:33] distinctive about these particular
+[17:35] protections. So, some of this will
+[17:37] probably be familiar to most of you, but
+[17:39] I'll move through it pretty quickly.
+[17:41] When we're looking at attacks under
+[17:43] international humanitarian law in
+[17:45] general, we look across multiple
+[17:48] different rules that apply cumulatively.
+[17:50] So, the first is the rule of
+[17:51] distinction, that it's prohibited to
+[17:53] attack civilians unless they're directly
+[17:56] participating hostilities or civilian
+[17:58] objects or combatants who have been
+[18:00] rendered order combat. The important
+[18:02] category for us there is civilian
+[18:05] objects. I'll come back to that in a
+[18:07] moment. That's then layered on by
+[18:09] several other rules. First, the
+[18:11] prohibition on indiscriminate attacks.
+[18:14] So, it's not just enough not to target
+[18:16] civilians or civilian objects.
+[18:18] One also has to specifically and
+[18:20] discreetly target specific military
+[18:23] objectives. In other words, one can't
+[18:25] treat an area in which there are
+[18:26] multiple military objectives as a target
+[18:29] if there are also civilians and civilian
+[18:31] objects in that area, even if it's the
+[18:33] military objectives within that area
+[18:35] that are the ultimate goal of the
+[18:36] operation.
+[18:38] Third, even once one has discharged
+[18:41] one's obligations under the rules of
+[18:42] distinction and the prohibition on
+[18:44] indiscriminate attacks,
+[18:46] the belligerent party has to engage in
+[18:48] precautions. And those are both
+[18:51] all feasible precautions to minimize
+[18:53] civilian loss,
+[18:55] in other words, civilian injury,
+[18:56] civilian death, and damage to civilian
+[18:57] objects, and to verify the status of the
+[19:00] targets to ensure that they are in fact
+[19:03] lawful targets. And that's layered on by
+[19:06] the principle of doubt that provides
+[19:09] that when there's doubt as to an
+[19:10] object's status or a person's status,
+[19:13] that object or person should be presumed
+[19:15] civilian and therefore not understood to
+[19:17] be a target. And finally, even when all
+[19:20] of those rules are complied with, the
+[19:22] attack still cannot go ahead if the
+[19:25] civilian loss anticipated from that
+[19:27] attack would be excessive in relation to
+[19:29] the concrete and direct military
+[19:30] advantage anticipated.
+[19:33] It's important to understand that these
+[19:34] rules operate cumulatively, but they
+[19:36] also perform separate roles within the
+[19:40] regulation of targeting. And it's
+[19:42] important in part because
+[19:44] the area in which the rules are
+[19:46] different for nuclear power plants
+[19:48] really relates to distinction. So, when
+[19:51] we're thinking about the rule of
+[19:51] distinction and objects, civilian
+[19:54] objects are all objects that are not
+[19:55] military objectives. And military
+[19:57] objectives, that category is defined
+[19:59] broadly in Article 52 of Additional
+[20:01] Protocol 1, which is applicable in the
+[20:03] current conflict because both Ukraine
+[20:05] and Russia are party to that treaty.
+[20:08] Under Article 52 of Additional Protocol
+[20:10] 1, any object that by its nature,
+[20:13] purpose, location, or use makes an
+[20:15] effective contribution to military
+[20:17] action such as its destruction, capture,
+[20:19] or neutralization would return a
+[20:21] definite military advantage
+[20:23] counts as a military objective. And
+[20:26] that's true even if it performs
+[20:28] significant civilian functions. In fact,
+[20:31] it can be predominantly used for
+[20:32] civilian purposes, but if it is also
+[20:35] used for military purposes, then it
+[20:37] counts as a military objective. It's not
+[20:39] a civilian object, and therefore on the
+[20:41] distinction component of targeting, it
+[20:44] would pass that test, and the protection
+[20:47] of the civilian interest associated with
+[20:49] that object would instead arise through
+[20:51] the precautionary obligation to minimize
+[20:53] civilian loss and through the
+[20:55] proportionality requirement not to
+[20:56] engage in attack if the civilian loss
+[20:58] would be excessive in relation to the
+[20:59] military advantage anticipated.
+[21:02] Ordinarily, power plants very often
+[21:06] can
+[21:08] be these kinds of dual-use objects that
+[21:10] therefore constitute military objectives
+[21:13] because they supply power to both
+[21:15] military and civilian functions. And
+[21:18] then the protection for the civilian
+[21:19] population arises through
+[21:20] proportionality and precautions, but not
+[21:23] through distinction. The plant itself
+[21:25] would be a legitimate target. But for
+[21:27] nuclear power plants, there are a couple
+[21:29] of different rules that elevate the
+[21:31] protection and change the rules relating
+[21:34] to distinction. So preclude the attack
+[21:37] as a matter of whether it's a legitimate
+[21:38] target before we get to questions
+[21:41] relating to the military advantage that
+[21:43] might be anticipated from targeting that
+[21:45] object. And those two rules are rules
+[21:49] around dangerous forces, objects,
+[21:51] installations containing dangerous
+[21:52] forces, of which nuclear power plants
+[21:55] are one kind, and secondly rules
+[21:58] protecting the natural environment. So
+[22:00] on the rules relating to dangerous
+[22:02] forces, these are codified in Article 56
+[22:04] of Additional Protocol 1. And here the
+[22:06] key point is that the rule of
+[22:09] distinction shifts. What constitutes a
+[22:11] prohibited target, at least
+[22:13] presumptively, is a broader category of
+[22:16] prohibition than applies to what
+[22:18] constitutes a prohibited target outside
+[22:21] of this special category.
+[22:23] Specifically, if an attack on a nuclear
+[22:26] power plant or a military objective in
+[22:28] its vicinity, that's going to be
+[22:30] important, I'll come back to that in a
+[22:31] moment, but an attack on a plant or a
+[22:34] military objective in its vicinity
+[22:36] risks releasing dangerous forces, most
+[22:40] obviously through radioactive leak that
+[22:42] would cause severe losses among the
+[22:44] civilian population, then the attack is
+[22:47] presumptively prohibited regardless of
+[22:49] the military advantage that might
+[22:51] redound from that attack. The specific
+[22:53] language is if it may cause the release
+[22:56] of those forces. So there's a couple of
+[22:58] important features here. First, that
+[23:00] reference to may cause the release of
+[23:02] the forces suggests that even when
+[23:04] there's a relatively small risk, where
+[23:07] there is a meaningful risk of that
+[23:09] release, then the operation would be
+[23:11] prohibited. It's not necessary for it to
+[23:13] be more likely than not that that will
+[23:15] be the outcome of the attack, as long as
+[23:18] there's a significant risk that
+[23:19] dangerous forces, radioactive material
+[23:22] will be released with a consequence of
+[23:24] severe losses for the civilian
+[23:25] population, then the attack would be
+[23:27] presumptively prohibited.
+[23:29] Second point on this first presumptive
+[23:31] prohibition.
+[23:33] Military objectives in the vicinity are
+[23:35] also protected.
+[23:37] And again with
+[23:39] with them, there's a there's an
+[23:40] exception for both those and the power
+[23:42] plant, but at this presumptive level,
+[23:44] they're protected from attack because
+[23:46] the attack on those objects could cause
+[23:49] the release of these dangerous forces,
+[23:51] could cause a radioactive leak with
+[23:54] severe consequences for the civilian
+[23:56] population.
+[23:58] Couple of key issues there. One is what
+[24:01] exactly constitutes in the vicinity of
+[24:04] the plant. So, many commentators focus
+[24:06] on the immediate or direct vicinity of
+[24:08] the plant. When we're thinking in
+[24:10] particular about power lines that are
+[24:12] bringing outside power to facilitate the
+[24:14] cooling that Roberta mentioned,
+[24:17] those could be attacked at some remove
+[24:19] from the plant and still have a
+[24:20] significant effect on this potential
+[24:23] danger. So, one question is how to
+[24:26] understand that, and the law's not
+[24:27] particularly clear on this. I think a
+[24:29] purposive reading of the law would say,
+[24:31] well, if the attack on those lines risks
+[24:35] the release of the dangerous forces
+[24:36] within the power plant, then at that
+[24:39] point, that would qualify as a military
+[24:41] objective in the vicinity, within the
+[24:43] vicinity being understood purposively to
+[24:45] really be about what kinds of military
+[24:47] objectives would cause risk to this
+[24:50] particular nuclear power plant. But even
+[24:52] if one didn't accept that reading, even
+[24:54] if that were not the reading that
+[24:55] ultimately proved to prevail.
+[24:59] An attack on those lines with a view to
+[25:02] undermining the cooling system in the
+[25:05] nuclear power plant would itself simply
+[25:07] be a form of attack on the power plant.
+[25:09] So, even if the kinetic action occurred
+[25:11] on power lines that were not immediately
+[25:13] in the vicinity of the plant, if the
+[25:15] consequence was this impact on the plant
+[25:18] and if that was the purpose of the
+[25:19] operation, that would clearly be an
+[25:21] attack on the plant itself,
+[25:23] notwithstanding the fact that the
+[25:24] mechanism of the attack is is through
+[25:27] the power lines.
+[25:29] So, these kinds of effects, when they
+[25:32] are risked, cause this presumptive
+[25:34] protection. There is though one
+[25:36] exception to that presumptive protection
+[25:38] and this applies both to the protection
+[25:39] of the plant itself and to military
+[25:41] objectives in its vicinity such as power
+[25:43] lines that might facilitate the cooling
+[25:46] system, power lines bringing outside
+[25:48] power to facilitate that cooling.
+[25:50] And that's if the military objective in
+[25:53] question provides significant
+[25:56] uh
+[25:57] regular
+[25:58] and
+[26:00] uh significant, regular, and let me just
+[26:03] find my notes one second.
+[26:11] and direct contributions to military
+[26:14] action. So, you need this combination of
+[26:16] significant cuz significance,
+[26:18] regularity, and directness in the
+[26:20] contribution to military action of this
+[26:23] particular object. It's actually very
+[26:26] hard to meet that threshold because it
+[26:29] would not be satisfied by the power
+[26:30] plant providing sporadic or occasional
+[26:32] power to military operations and because
+[26:35] it needs to be direct, it wouldn't even
+[26:36] be sufficient to show that the power
+[26:38] plant provides power to the general grid
+[26:40] from which the military draws, which
+[26:42] might be sufficient for other kinds of
+[26:43] power plants, but nuclear power plants
+[26:45] you need to search show a much tighter
+[26:47] relationship between the function of the
+[26:49] plant and its contribution to military
+[26:51] action so as to establish that it would
+[26:53] fall into this category of
+[26:56] becoming a target notwithstanding the
+[26:58] fact of its heightened protection.
+[27:00] Even in that context, there would still
+[27:02] be the precautionary and proportionality
+[27:04] obligations attaching to the party that
+[27:06] might engage in an attack on that kind
+[27:08] of
+[27:09] plant or a military objective in the
+[27:11] vicinity of the plant.
+[27:13] And on top of those specific rules
+[27:15] around nuclear power plants, there are
+[27:16] also some rules around damage to the
+[27:18] natural environment. These are codified
+[27:20] in Article 35 and Article 55 of
+[27:23] Additional Protocol 1. And specifically,
+[27:26] if an attack would cause widespread,
+[27:29] long-term, and severe damage to the
+[27:31] natural environment in a way that
+[27:32] imperils
+[27:34] the health or survival of the
+[27:35] population,
+[27:36] that would be prohibited regardless of
+[27:39] military advantage. So again, this
+[27:41] occurs at the level of distinction. If
+[27:43] an attack would
+[27:44] cause, may be expected to cause, that
+[27:47] kind of outcome, widespread, long-term,
+[27:48] and severe damage to the natural
+[27:50] environment, then that attack would
+[27:52] simply be prohibited as a matter of
+[27:54] distinction under Articles 35 and 55 of
+[27:57] Additional Protocol 1. And it's very
+[27:59] likely that any significant radioactive
+[28:01] leak, given the impact on the ecosystem,
+[28:03] the impact on human life, and its
+[28:05] transgenerational effects, would meet
+[28:08] that high threshold. So it is a high
+[28:10] threshold, but once it's satisfied, an
+[28:12] attack can't go ahead again regardless
+[28:15] of military advantage.
+[28:17] So these are two of the key rules that
+[28:19] supplement the ordinary rules regarding
+[28:21] attacks that elevate the protection for
+[28:24] nuclear power plants and military
+[28:25] objectives in their vicinity.
+[28:29] Let me turn now to the question of
+[28:31] militarization. We've obviously heard
+[28:33] multiple reports of the way that Russia
+[28:35] has used the power plant since it's
+[28:38] taken control of the power plant in
+[28:40] March of this year, and what rules apply
+[28:43] to that use.
+[28:45] Well, there are rules of passive
+[28:46] precautions. These are codified in
+[28:48] Article 58 of Additional Protocol 1,
+[28:50] rules around the use of human shields,
+[28:52] codified in Article 51, paragraph 7 of
+[28:55] Additional Protocol 1, and indeed in
+[28:57] Article 8(2)(b)(xxiii) of the ICC
+[29:00] Statute as a war crime, and the ICC has
+[29:02] jurisdiction in this particular context
+[29:04] because Ukraine granted it jurisdiction
+[29:07] through its Article 12(3) declaration in
+[29:09] 2015.
+[29:12] The prohibition on human shields, and
+[29:13] then finally the question of
+[29:14] demilitarized zones. So, when thinking
+[29:16] about passive precautions, the
+[29:19] obligation here is is conditioned by
+[29:21] feasibility. Parties to the conflict
+[29:24] have an obligation to to the maximum
+[29:26] extent feasible take necessary measures
+[29:29] to protect the civilian population from
+[29:31] the effects of military operations,
+[29:33] including the effects of military
+[29:35] operations by the adversary. And that
+[29:37] includes to the extent feasible
+[29:39] separating them from military
+[29:40] objectives, and not locating military
+[29:42] objectives
+[29:44] in the vicinity of densely populated
+[29:46] areas, but also not locating military
+[29:49] objectives in the vicinity of nuclear
+[29:52] power plants, and that's specified in
+[29:53] Article 56, paragraph 5 of Additional
+[29:56] Protocol 1.
+[29:57] These though are rules of feasibility.
+[30:00] It's about due diligence, and to So, to
+[30:02] establish a violation of these rules,
+[30:04] you have to show what the party to the
+[30:07] conflict could have done alternative to
+[30:09] what it did do, and show that it was
+[30:12] feasible to take that alternative route.
+[30:15] And that means showing that it wouldn't
+[30:17] have compromised its military operations
+[30:19] to undertake that different approach.
+[30:22] And that's a hard uh
+[30:25] level to establish.
+[30:27] However, when the party to the conflict
+[30:29] is deliberately using civilians or
+[30:32] civilian population to shield its
+[30:35] military operations or objectives by
+[30:38] collocating them, by using their
+[30:39] presence or location to deter attacks by
+[30:43] the adversary and in an effort to render
+[30:46] their military objectives or military
+[30:48] operations immune from an attack by the
+[30:50] adversary, then it's a bright line.
+[30:53] That line is the human shields line.
+[30:55] It's not a feasibility test where it's
+[30:57] where civilians are being purposely used
+[30:59] to shield military operations. That's a
+[31:01] clear violation and indeed, as I
+[31:04] mentioned, can qualify as a war crime.
+[31:07] And I think it's quite straightforward
+[31:10] to show that the use of a nuclear power
+[31:12] plant to shield operations or to shield
+[31:15] military objectives in that way would
+[31:17] qualify for this threshold because the
+[31:20] way in which that shielding deters
+[31:22] attack is because of the implications
+[31:24] for the civilian population of an attack
+[31:26] on military objectives in those kinds of
+[31:29] conditions.
+[31:30] Now, one of the ways in which many have
+[31:32] responded to the militarization of the
+[31:35] Zaporizhzhia power plant, the reported
+[31:38] uh militarization of the plant, is to
+[31:41] argue for a demilitarized zone.
+[31:44] So, the first question is is there an
+[31:45] international legal obligation to
+[31:48] provide for such a demilitarized zone?
+[31:49] And secondly, what follows from creating
+[31:52] such a demilitarized zone if one is
+[31:54] indeed created?
+[31:57] On the first point, it's difficult to
+[31:58] argue that there's a specific obligation
+[32:00] to create a demilitarized zone. There is
+[32:02] the general passive precautions
+[32:04] obligation, as I mentioned, to take the
+[32:06] maximum to to
+[32:08] engage in them to the maximum extent
+[32:10] feasible and necessary measures to
+[32:11] protect the civilian population. And one
+[32:14] way of doing that could be create to
+[32:15] create a demilitarized zone, but there
+[32:17] are also other ways to do it. So, it's
+[32:19] difficult to argue that there's a
+[32:20] specific obligation to create such a
+[32:22] zone.
+[32:23] Additional Protocol 1 also urges parties
+[32:25] to engage in such agreements around
+[32:27] nuclear power plants, particularly in
+[32:29] Article 56, paragraph 6, but that's a
+[32:31] hortatory
+[32:33] uh indication. It's not a specific
+[32:35] obligation.
+[32:37] So, it's not clear that there's a
+[32:38] specific obligation to engage in this
+[32:40] kind of protection, although if one
+[32:42] didn't provide for a demilitarized zone,
+[32:44] the question would be what alternative
+[32:46] measures are being taken to ensure the
+[32:47] protection of the civilian population.
+[32:50] If the parties do agree on a
+[32:51] demilitarized zone, and it has to be by
+[32:54] the mutual agreement of the two parties
+[32:56] to the conflict, so in this context,
+[32:57] Ukraine and Russia,
+[32:59] then what would follow from that would
+[33:00] be first of all that there would have to
+[33:02] be an evacuation of troops and military
+[33:04] equipment from the zone.
+[33:06] There could then also be a monitoring
+[33:09] mechanism set up.
+[33:11] And the key upshot of engaging in this
+[33:14] would be twofold. First, the zone could
+[33:16] be expanded beyond simply the
+[33:19] Zaporizhzhia plant itself, or any
+[33:21] nuclear power plant that is at stake in
+[33:24] a in a demilitarized zone. And so, it
+[33:26] could be extended to include the
+[33:28] protection of other objects that are
+[33:30] essential to the functioning of the
+[33:31] plant, such as power lines bringing
+[33:33] external power to facilitate cooling.
+[33:37] Second, an attack on a demilitarized
+[33:39] zone would itself qualify as a war
+[33:41] crime, and the threshold for
+[33:43] establishing that would be more
+[33:44] straightforward than the threshold for
+[33:46] establishing that an attack on a nuclear
+[33:49] power plant were a war crime in the
+[33:50] absence of a demilitarized zone. So,
+[33:52] those would be two reasons why there
+[33:54] might be some benefits to establishing a
+[33:56] demilitarized zone, in addition to
+[33:58] ideally the fact that the parties would
+[34:00] actually remove military equipment,
+[34:02] troops, and there would be more
+[34:03] monitoring of the situation at the
+[34:05] plant.
+[34:07] The final thing that I want to touch on
+[34:08] is the question of belligerent
+[34:10] occupation.
+[34:11] Belligerent occupation applies whenever
+[34:14] one
+[34:15] state controls the territory of another
+[34:17] state without the latter's consent in a
+[34:20] way that displaces the latter's
+[34:22] authority or capacity to exercise its
+[34:25] authority over that territory. It's very
+[34:27] clear that we have several areas of
+[34:29] belligerent occupation in the current
+[34:30] conflict where Russia is the occupying
+[34:32] power of regions within Ukraine and
+[34:36] among those regions is a region within
+[34:38] which the Zaporizhzhia power plant is
+[34:41] located. So, Russia is the occupying
+[34:43] power in that context. The fact that
+[34:45] it's declared annexation of these
+[34:47] territories is legally irrelevant. It
+[34:49] doesn't have legal effect and it has no
+[34:52] effect on the application of
+[34:53] international humanitarian law or the
+[34:55] protections under international
+[34:56] humanitarian law. That's specified in
+[34:58] article 47 of Geneva Convention
+[35:01] 4. So, Russia is the occupying power in
+[35:05] these contexts.
+[35:06] Why does that matter? Well, it matters
+[35:08] for a couple of reasons. One of them is
+[35:10] related to its positive obligations with
+[35:13] respect to safety and health in those
+[35:15] zones.
+[35:16] And the second is related to the
+[35:18] question of labor at the plant.
+[35:21] So, we think about its positive
+[35:23] obligations. Occupying powers have
+[35:25] elevated positive obligations to take
+[35:28] action to ensure the safety and health
+[35:31] of the population under the occupation.
+[35:33] So, particularly in article 56 of Geneva
+[35:35] Convention 4, there's an obligation to
+[35:38] the fullest extent of the means
+[35:39] available to the occupying power ensure
+[35:41] public health. And article 43 of The
+[35:45] Hague Regulations of 1907, there's an
+[35:47] obligation to ensure public order and
+[35:50] safety and that's been understood to
+[35:52] include ensuring human rights, which
+[35:55] would include the right to a healthy
+[35:56] environment, would include various human
+[35:58] rights that are implicated by possible
+[36:01] risks at a nuclear power plant and is
+[36:03] also understood to include preventing
+[36:06] transboundary harm. So, an occupying
+[36:08] power would have obligations to take
+[36:10] affirmative steps to ensure the security
+[36:13] of a facility like this so as to protect
+[36:16] against risks to the civilian
+[36:18] population.
+[36:20] Secondly, with respect to labor, there
+[36:22] are narrow contexts in which an
+[36:24] occupying power can require the labor of
+[36:27] certain persons in the occupied
+[36:29] territory and two of those contexts are
+[36:32] in order to protect public health and in
+[36:35] order to ensure the running of public
+[36:38] utilities. And so there is a basis, and
+[36:40] this is under Article 51 of Geneva
+[36:42] Convention four, there is a basis for
+[36:46] Russia
+[36:47] requiring the work of professionals at
+[36:50] the Zaporizhzhia plant.
+[36:52] However, that's limited in several
+[36:54] respects.
+[36:56] First, it has to be compliant with the
+[36:57] labor law in place at the time.
+[36:59] Secondly, there have to be fair wages,
+[37:02] and third, it has to be only requiring
+[37:04] of those workers what is proportionate
+[37:07] to their capabilities. So it can't be
+[37:09] overworking them in order to ensure the
+[37:12] security of the plant.
+[37:15] And additionally, if any of the
+[37:17] treatment of those workers, and there
+[37:18] have been allegations to this effect, if
+[37:20] any of the treatment of those workers
+[37:22] rises to the level of inflicting great
+[37:24] suffering, mental or physical, cruel and
+[37:26] inhuman, degrading treatment, torture,
+[37:29] and unlawful confinement or the use of
+[37:30] hostages, any of those would qualify as
+[37:33] war crimes under Article 8(2)(a) of the
+[37:35] ICC Statute and under Article 147 of the
+[37:38] Geneva of the fourth Geneva Convention.
+[37:40] And so those kinds of mistreatment would
+[37:42] be straightforward war crimes, and the
+[37:44] fact that there's this authority to
+[37:46] engage in required labor would not
+[37:48] override those prohibitions. So I've
+[37:52] touched on issues relating to attack,
+[37:54] issues relating to militarization, and
+[37:57] issues relating to belligerent
+[37:58] occupation. As you can see, some of the
+[38:00] IHL rules, some of the general rules,
+[38:02] have specific implications in the
+[38:04] context of nuclear power plants in armed
+[38:05] conflict and belligerent occupation, and
+[38:07] then there are also some specific rules
+[38:09] that are really tailored particularly to
+[38:11] nuclear power plants that elevate some
+[38:14] of the protections and therefore provide
+[38:17] a stronger legal threshold around what
+[38:20] would be lawful and unlawful in terms of
+[38:23] attacks and militarization. So, I'll
+[38:25] stop there.
+[38:32] Thank you so much, Tom. That was really
+[38:35] wonderful and great to see some of the
+[38:37] the legal framework there.
+[38:39] Uh so, we do have some questions uh for
+[38:41] for both of
+[38:44] our panelists. And also, if you have yet
+[38:46] to ask a question, please feel free to
+[38:47] do so.
+[38:49] Um
+[38:50] and I will
+[38:53] make sure that all of our panelists are
+[38:55] spotlighted so they can speak when uh
+[38:59] they would like. All right.
+[39:01] First uh for Roberta, we have a couple
+[39:03] questions
+[39:04] on uh staffing.
+[39:07] So, we've seen news stories about
+[39:10] stresses on the plant staff in Ukraine
+[39:12] and how important
+[39:14] So, so how important are a facility's
+[39:16] staff to its operation? Are these people
+[39:18] easily easily replaceable? What are some
+[39:20] of the inherent risks there?
+[39:23] Well, let's start out with a little bit
+[39:24] of history on this.
+[39:26] We know that when these plants were
+[39:29] built, they were actually designed,
+[39:32] constructed, and operated
+[39:35] by Russia.
+[39:36] Russian designs,
+[39:38] Russian construction, Russian people
+[39:41] originally operating them. In fact, I
+[39:43] would imagine that most of the people
+[39:46] operating them today were once Russian
+[39:48] citizens. Now,
+[39:49] Ukrainian citizens.
+[39:51] So, the question is,
+[39:54] could those people be replaced
+[39:57] immediately by other people who are
+[40:00] currently operating other Russian plants
+[40:03] similar to this, or by those who maybe
+[40:05] were retired and came back?
+[40:08] And the answer is, like most things, it
+[40:11] depends.
+[40:13] Um and I guess the analogy I would give
+[40:16] is I drive a Volkswagen Golf. Volkswagen
+[40:19] Golfs have been around for lots and lots
+[40:21] of years.
+[40:22] And if I were to jump in a brand new
+[40:26] Golf
+[40:27] or to go drive an old one, I'm probably
+[40:29] going to kind of know where everything
+[40:31] is cuz I know how to drive and I've
+[40:33] driving for a lot of years.
+[40:36] But I might not know under stress that
+[40:39] on this particular one that you have to
+[40:42] turn a
+[40:43] a stock a stock on the right rather than
+[40:45] one on the left.
+[40:47] Or even I had the case this week of
+[40:49] having to reset the tire pressure and
+[40:51] boy did I have to go back to the manual
+[40:53] to look cuz I haven't done that for over
+[40:54] a year.
+[40:56] So,
+[40:57] can they operate basically? I think
+[41:01] probably yes.
+[41:03] But under stress, people are less likely
+[41:06] to make instantaneous decisions when
+[41:09] something go wrong goes wrong.
+[41:11] Um
+[41:13] so I go back to my answer is it depends.
+[41:16] It would be better without it. It would
+[41:18] be better with experienced people. I
+[41:20] know in the United States it takes over
+[41:22] a year
+[41:23] to train someone. They also undergo
+[41:25] significant psychological testing to see
+[41:28] how they would respond.
+[41:30] But not knowing the specific um
+[41:34] technical and other requirements for
+[41:36] licensure in the Soviet Union and in
+[41:39] Ukraine,
+[41:41] I can't answer directly. So,
+[41:44] hopefully the answer is yes.
+[41:47] Wonderful. And uh
+[41:50] also with regards to staffing, do
+[41:52] nuclear facility personnel receive
+[41:54] training uh for dangerous situations
+[41:56] such as attacks on the facility or other
+[41:59] And well, again, I know in the United
+[42:02] States that they do. Not only do they
+[42:04] train, train, train, they drill, drill,
+[42:07] drill.
+[42:08] And they work on them. Uh I was once on
+[42:13] as an advisor to the governor of
+[42:14] Delaware on an adjacent nuclear plant,
+[42:18] and every year we had a drill, and I can
+[42:20] guarantee you that when something
+[42:22] happened, we were going to have to
+[42:23] evacuate
+[42:25] put
+[42:26] all of grazing animals on feed because
+[42:28] if you didn't have a drill and didn't
+[42:30] drill doing all those things, weren't
+[42:32] really being tested. So, I know that's
+[42:34] the case in the United States. I would
+[42:37] assume that some, if not all of those
+[42:39] things, are true in nuclear plants
+[42:41] around the world.
+[42:45] And before we have some quick questions
+[42:47] for Tom as well, you mentioned something
+[42:49] there that caught my ear about
+[42:52] the the feed for animals. Can you can
+[42:54] you talk a little bit about why that's
+[42:56] something that is important, especially
+[42:57] given that a place like Zaporizhzhia is
+[42:59] in a major agricultural area in Ukraine?
+[43:03] Well, yes, we talked about time,
+[43:04] distance, and shielding as ways to
+[43:06] reduce
+[43:07] the spread of radioactive materials. But
+[43:10] if you have a loss of coolant accident
+[43:12] and a core meltdown, not only do you
+[43:15] have radiation coming out in the
+[43:17] atmosphere, you have particulate
+[43:19] iodine 131
+[43:21] has a half-life of about eight days. And
+[43:24] while we're going to protect the
+[43:25] children
+[43:27] by giving potassium iodide tablets and
+[43:30] telling people to stay inside,
+[43:33] you also probably have cows out grazing
+[43:36] grazing, and they cows or goats or other
+[43:39] animals that are concentrators of
+[43:41] radioactive material. So, one of the
+[43:44] requirements that you would have to make
+[43:46] sure that that milk didn't then contain
+[43:49] radioactive iodine
+[43:51] or higher levels that were acceptable,
+[43:54] you'd make sure that you brought your
+[43:55] cows inside and gave them stored feed
+[43:57] for a week or two. That would be part of
+[44:00] the requirements from the local
+[44:02] emergency management people. I know
+[44:04] that's kind of a trivial thing, but an
+[44:07] interesting tidbit about impact on the
+[44:10] local environment in the short-term
+[44:12] after a loss of coolant accident.
+[44:17] Wonderful. I mean, you always think
+[44:18] about the effects on people and
+[44:20] and it's important to remember that
+[44:23] effects of that kind can also have a a
+[44:24] major impact on the local population. Uh
+[44:27] so now we're going to shift But
+[44:28] ultimately to people, too, Hunter,
+[44:30] because the people
+[44:32] particularly children.
+[44:33] Yep.
+[44:35] Uh so now we're going to shift to a
+[44:36] couple questions for
+[44:38] for Tom.
+[44:39] Uh so
+[44:43] it seems that these nuclear facilities
+[44:46] are are
+[44:48] of immense protection in the
+[44:50] international realm.
+[44:51] Uh so is there a particular reason that
+[44:53] the the plant in Ukraine is not
+[44:55] currently demilitarized or have some
+[44:59] legal designation from the international
+[45:01] community? Is Is it a very stringent
+[45:03] process or
+[45:05] Yeah, so for demilitarized zones under
+[45:08] international humanitarian law, you need
+[45:10] a mutual agreement between the two
+[45:11] parties to the conflict. So the only way
+[45:13] that you can get a demilitarized zone as
+[45:16] it's understood in additional protocol
+[45:19] one is if both parties to the conflict
+[45:21] agree, and Russia has been clear that
+[45:23] it's not going to agree. The other
+[45:25] scenario where you could have a
+[45:26] demilitarized zone that would be imposed
+[45:29] from outside would be most obviously
+[45:32] through the United Nations Security
+[45:33] Council, but of course Russia has a veto
+[45:35] there. And so it's actually not that
+[45:37] straightforward legally speaking to
+[45:40] declare a demilitarized zone in this
+[45:42] kind of context. In theory, a third
+[45:44] state could come in and try and
+[45:45] intervene and create one by force, but
+[45:48] it wouldn't have the legal authority to
+[45:50] do that, and that would of course
+[45:51] escalate the situation quite
+[45:52] significantly. So the reason that we
+[45:54] don't have demilitarization at this
+[45:56] moment is because there hasn't been
+[45:57] agreement among the parties. And so
+[45:59] until where is agreement, there's not
+[46:01] going to be a demilitarized zone around
+[46:03] the plant. Um and of course some of the
+[46:08] allegations with respect to Russian
+[46:10] action in that space already would
+[46:12] appear to violate Article 56 and its
+[46:15] specifically its obligations under
+[46:16] Article 56 paragraph 5 not to engage in
+[46:19] that militarization and potentially, as
+[46:21] I mentioned, also violates obligation
+[46:23] not to engage in human shielding. But
+[46:26] the reports that we've had across the
+[46:28] conflict shows significant um apparent
+[46:31] violations of international humanitarian
+[46:33] law broadly. So,
+[46:35] you know, the law can only work where
+[46:38] there's some normative internalization
+[46:40] by the parties and where that's not the
+[46:42] case, then enforcement retrospectively
+[46:45] is the most likely way in which it's
+[46:47] going to have an effect, but in the
+[46:49] short term it's difficult to to bring
+[46:51] that effect to bear.
+[46:53] Um is that Does that answer your
+[46:55] question on that one?
+[46:57] Yes. Uh seems to.
+[47:00] Um
+[47:01] So, there's a there's a question here on
+[47:03] sort of
+[47:05] uh environmental impact on neighboring
+[47:07] countries, um sort of what I hinted at
+[47:09] earlier.
+[47:10] Um and I I I know you've written a bit
+[47:13] on on the uh
+[47:15] the use of force uh
+[47:17] and I was wondering if you could
+[47:19] uh talk about if there was a potential
+[47:23] meltdown of sorts that had uh negative
+[47:25] effects on a neighboring country,
+[47:27] what implications that would have in
+[47:29] terms of legally on the use of force or
+[47:33] and and potential application of IHL
+[47:35] later. Well, so on the application of
+[47:38] IHL, the fact that the impact might
+[47:41] arise, maybe even predominantly in a
+[47:44] certain situation,
+[47:46] for civilian populations outside of the
+[47:49] territory of those engaged in the
+[47:51] conflict, that's not likely to be the
+[47:52] case in the Zaporizhzhia example, but in
+[47:54] a context where there were that
+[47:56] transboundary harm and where civilians
+[47:58] outside of the parties to the conflict
+[48:00] were those bearing the primary
+[48:02] consequences of that that harm. It's
+[48:04] pretty clear under additional protocol
+[48:06] one that that wouldn't change the legal
+[48:09] calculation with respect to whether that
+[48:11] civilian harm would count in
+[48:15] prohibiting the act and indeed with
+[48:17] respect to any remedies that would arise
+[48:19] under that act. Those civilians would
+[48:21] still be protected under IHL
+[48:23] notwithstanding the fact that they're
+[48:25] civilians within a neutral state.
+[48:28] Um with respect to some other
+[48:30] implications, as I mentioned for the
+[48:32] belligerent occupier, the occupying
+[48:34] power in a belligerent occupation, there
+[48:36] is an obligation to undertake uh due
+[48:39] diligence to ensure that there's not
+[48:42] transboundary harm. And that would
+[48:44] therefore, when failed, when the reason
+[48:47] for that transboundary harm was because
+[48:50] of a failure to engage in protective
+[48:52] measures with due diligence, that would
+[48:55] entail a violation
+[48:57] by that occupying power against the
+[49:00] state that's harmed by that
+[49:01] transboundary harm and even against the
+[49:04] occupied state in that context. And so
+[49:07] there would be a separate violation, the
+[49:09] violation of transboundary harm. The
+[49:11] third potential implication would be
+[49:13] that under certain circumstances, that
+[49:16] transboundary harm could in theory rise
+[49:18] to level of an armed attack that would
+[49:20] grant the other state defensive rights
+[49:23] against the state that caused that
+[49:25] transboundary harm.
+[49:27] There we'd start to look more into
+[49:29] questions of purpose and intent. And in
+[49:32] the current context, there's anyway not
+[49:34] that much of a need for defensive
+[49:36] authorization because where there's
+[49:38] already an aggression,
+[49:40] other states under the law governing the
+[49:42] use of force, the jus ad bellum, have a
+[49:44] right to come to the defense of the
+[49:47] state that is on the receiving end of
+[49:49] that aggression. And so the fact that a
+[49:51] transboundary harm may then occur in the
+[49:53] course of that aggression would not
+[49:55] itself be necessary to establish the
+[49:57] right to act defensively against the
+[49:59] aggressor. If the transboundary harm
+[50:01] came from a state that's not the
+[50:04] aggressor, or if we're in a context
+[50:05] where there's no clear aggressor in the
+[50:07] conflict, then the transboundary harm
+[50:09] itself could in theory rise to the level
+[50:11] of an armed attack that would generate a
+[50:12] right of self-defense, but a lot would
+[50:14] depend on how the transboundary harm
+[50:17] arose and what the purpose was, what the
+[50:20] uh knowledge was with respect to the
+[50:22] activities that caused that
+[50:24] transboundary harm.
+[50:25] But, in terms of the impact on
+[50:27] civilians, that would be covered under
+[50:28] IHL. The fact that it's across a border
+[50:31] wouldn't change that.
+[50:33] Thank you. And and real quick, you keep
+[50:35] mentioning enforcement and violations,
+[50:38] and I'm I'm asking this question
+[50:39] hypothetically generally, are there is
+[50:42] there any mechanism to allow that to be
+[50:44] a preventative, or is it only something
+[50:46] that can take place after damage has
+[50:49] been in in for implicated?
+[50:53] Well, I mean, part of the reason for
+[50:55] having those rules and then attaching
+[50:57] potential criminal liability to them is
+[50:59] deterrence, and that deterrence can
+[51:03] happen in real time. So, a number of
+[51:05] individuals who've been captured in this
+[51:07] conflict have already been tried for uh
+[51:09] thousands of crimes that are currently
+[51:11] being investigated, and so there is a
+[51:13] real prospect for some individuals, most
+[51:15] likely not those at the very top of the
+[51:17] command chain, but there is a a a not
+[51:20] unrealistic likelihood for those further
+[51:22] down the command chain that they could
+[51:23] face criminal liability down the line.
+[51:25] So, that deterrent possibility could
+[51:28] play a role, but of course, when we're
+[51:30] thinking about deterrence, it's about
+[51:31] the stakes on both sides of a particular
+[51:33] calculation, and maybe the stakes of
+[51:35] refusing to participate in a particular
+[51:37] operation that would be unlawful maybe
+[51:40] weightier in that moment than the more
+[51:42] remote stakes of facing punishment down
+[51:44] the line. Um other than that, there
+[51:48] there isn't a specific enforcement
+[51:50] mechanism that would kick in in advance.
+[51:53] The There are additional enforcement
+[51:55] mechanisms that could kick in
+[51:57] retrospectively,
+[51:59] sanctions that are already being used
+[52:01] quite heavily in this particular
+[52:02] context, potentially reparations down
+[52:04] the line, but that would depend a lot on
+[52:06] how the end of the conflict were
+[52:08] determined. Um, but
+[52:11] you know, the law in this context
+[52:13] operates most effectively where there's
+[52:15] normative internalization by the parties
+[52:17] to the conflict. And one of the notable
+[52:19] things in this particular conflict is
+[52:21] that certainly uh the Ukrainian side has
+[52:24] really been seeking to mobilize
+[52:26] international law in international fora
+[52:28] to generate international support to to
+[52:32] bolster any waning support, to ensure
+[52:35] that sanctions are continued, to ensure
+[52:37] continued military support, and so on.
+[52:39] And so, it's invoking international law
+[52:41] to try and support it in its war effort.
+[52:43] That's not really a direct way in which
+[52:45] the law is being enforced, but it is a
+[52:47] way in which the law is informing
+[52:48] behavior that then informs how the
+[52:50] conflict trajectory plays out. And so,
+[52:53] one has to be realistic about the limits
+[52:55] of law, but one also has to recognize
+[52:57] there are multiple different ways that
+[52:58] it can play a role in shaping the
+[53:00] discourse, in shaping the politics, in
+[53:02] addition to playing a role in the
+[53:04] courtroom down the line.
+[53:07] All right. So, we have a few more
+[53:08] minutes for questions, so I'm going to
+[53:10] switch back to Roberta quickly.
+[53:12] Um, so regarding major nuclear disaster,
+[53:17] what sort of spread or range could you
+[53:20] expect if a nuclear disaster occurred?
+[53:23] You already talked about how it's it's
+[53:24] unlikely, and and there there's a lot of
+[53:27] security is in place, but with the with
+[53:30] the major installation like that at
+[53:32] Zaporizhzhia, what is what is the kind
+[53:33] of fallout you can expect?
+[53:36] Well, the again, the answer is of course
+[53:39] it depends. And believe it or not, one
+[53:41] of the things that's really important is
+[53:43] the weather.
+[53:44] Um depending on
+[53:47] the how hard the wind is blowing, if
+[53:50] it's a calm day,
+[53:51] the result the
+[53:54] anything that is released from the area
+[53:56] will be in the near right close to it.
+[53:59] If you've got a strong wind, it's going
+[54:01] to be dispersed much more widely. But
+[54:04] much more widely still has limits, too.
+[54:07] I saw that one of the questions um in
+[54:10] the chat was it asking about if there
+[54:12] were any in-person drills on the
+[54:14] calendar.
+[54:15] And
+[54:17] yes, if you're in the United States, the
+[54:19] answer is yes. And if you live near a
+[54:21] nuclear power plant, talk to your local
+[54:22] or state emergency management agency and
+[54:24] they'll tell you when they're drilled.
+[54:26] Because we have a requirement to have
+[54:29] notification sirens and they test them.
+[54:32] And they usually tell the public in
+[54:34] plenty of advance warning what when
+[54:37] they're going to be tested. So that
+[54:40] people know and don't think there is an
+[54:42] actual alarm. You know, it's kind of
+[54:43] like things you hear on the radio about
+[54:46] emergency alert system. Their exclusion
+[54:49] zone in most cases, um you'll have a
+[54:52] 1-mi, 5-mi, 10-mi area. In some cases,
+[54:55] even for very rare things, a 50-mi
+[54:57] radius of the plant. But I can look back
+[55:00] at specific
+[55:03] areas for the worst things that have
+[55:05] occurred. And other than Chernobyl, you
+[55:07] really haven't seen any significant
+[55:09] spread of radioactive material outside
+[55:13] the very close about that close to the
+[55:15] plant plant boundary.
+[55:19] Thank you, Roberta. And we'll have time
+[55:21] for one more question for Tom.
+[55:23] Still has has this situation highlighted
+[55:26] any shortcomings or gaps in IHL? And if
+[55:30] so, could you address any of those?
+[55:32] Well, I mean the the most obvious
+[55:34] shortcoming of IHL is the difficulty of
+[55:37] enforcement. that it really does depend
+[55:39] in the first instance on internalization
+[55:41] within the military, internalization
+[55:44] within various institutions within the
+[55:46] state of understanding these rules as
+[55:49] rules that are worthy of compliance
+[55:53] because of their normative force and
+[55:54] that normative force being accepted. And
+[55:57] so where that's not the case, then the
+[55:59] rules will be violated and it's only
+[56:02] through the relatively blunt tool of
+[56:04] prosecutions or the even blunter tool of
+[56:07] economic sanctions that there's going to
+[56:09] be significant enforcement against that
+[56:11] violation.
+[56:13] But I do want to emphasize that
+[56:14] notwithstanding the degree to which this
+[56:17] really does seem like a difficult
+[56:19] compliance situation,
+[56:21] there are elements that are already
+[56:23] taking place. So we do have thousands of
+[56:26] crimes being investigated across
+[56:28] multiple jurisdictions, more
+[56:30] trans-jurisdictional cooperation than
+[56:31] has ever taken place. There have already
+[56:33] been multiple convictions in Ukrainian
+[56:35] courts, mostly of lower-level Russian
+[56:38] troops, but there are also prospects of
+[56:42] convictions higher up and it really
+[56:43] depends on the trajectory of the
+[56:45] conflict, it depends on political
+[56:46] trajectories within the states in
+[56:49] question, what kinds of things are
+[56:50] likely to happen down the line. But
+[56:52] these crimes don't have any statute of
+[56:53] limitations, it can sometimes take a
+[56:55] significant period of time before
+[56:57] individuals are brought to justice, but
+[57:00] those laws are out there and the
+[57:03] institutions
+[57:04] before which they can be brought to bear
+[57:07] on the individuals who have engaged in
+[57:09] violations are in existence. And so the
+[57:12] systems are there, it's a politically
+[57:15] extremely difficult thing to enforce
+[57:17] them, particularly when the players in
+[57:20] question are as powerful as they are in
+[57:22] this particular context.
+[57:24] But it's important to neither have an
+[57:26] unrealistic expectation of what the law
+[57:29] can do nor to become so cynical as to
+[57:31] say, well, it's completely pointless
+[57:33] because it's difficult. Of course, it's
+[57:35] difficult, but as I mentioned earlier,
+[57:37] the law is playing a very significant
+[57:39] role in this conflict with respect to
+[57:41] the way that Ukraine is framing its
+[57:43] activities and its engagement with the
+[57:45] conflict, and that itself is notable in
+[57:47] terms of how it's shaping behavior in
+[57:49] that context. And of course, there are
+[57:52] challenges uh more broadly, but I
+[57:54] wouldn't want to leave you as with the
+[57:56] sense that therefore
+[57:58] we should throw the whole thing out.
+[58:01] It's perfect. It's a law It's a legal
+[58:03] regime that governs armed conflict,
+[58:05] which is itself at the very limits of
+[58:07] where law can be effective. But, it can
+[58:10] have an impact, and we've seen an
+[58:12] agreement around
+[58:14] uh grain. Can we get an agreement around
+[58:16] demilitarizing the Zaporizhzhia plant?
+[58:19] Of course, that depends on politics.
+[58:20] There are various factors that would go
+[58:22] into that, but it's not impossible.
+[58:27] All right. Thank you so much.
+[58:29] Uh
+[58:30] we are going to be wrapping up here, uh
+[58:32] but please uh thank you for coming.
+[58:34] Thank our panelists for coming.
+[58:36] Uh we have a couple upcoming events uh
+[58:38] that we hope you can join us at. Um so,
+[58:40] on October 31st,
+[58:42] uh at noon Eastern, there will be a
+[58:44] Stranger Things and IHL pop culture
+[58:46] event. These are always super fun, and
+[58:48] we always get really into them. Uh so,
+[58:50] please consider joining us for that. Uh
+[58:52] later that week, we have a prosecution
+[58:55] and detention by non-state armed groups
+[58:57] event uh with some wonderful, wonderful
+[59:00] uh panelists as well. Uh so, please uh
+[59:02] think about coming out for that.
+[59:05] And lastly, if you have any other
+[59:06] questions, any comments, uh any
+[59:09] suggestions, please feel free to use
+[59:12] that email uh on the screen uh and
+[59:15] follow up with uh follow up with us
+[59:17] then. Uh otherwise, have a great day,
+[59:19] and uh uh
+[59:22] Uh thanks for joining us. Bye, all.
+[59:33] Mhm.

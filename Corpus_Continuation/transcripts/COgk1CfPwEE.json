@@ -1,0 +1,7037 @@
+{
+  "video_id": "COgk1CfPwEE",
+  "shortlist_no": "58",
+  "source_url": "https://www.youtube.com/watch?v=COgk1CfPwEE",
+  "attempted_at": "2026-11-09T04:23:50.448038+00:00",
+  "language": "English (auto-generated)",
+  "language_code": "en",
+  "is_generated": true,
+  "segments": [
+    {
+      "text": "foreign",
+      "start": 0.84,
+      "duration": 5.459
+    },
+    {
+      "text": "[Music]",
+      "start": 2.68,
+      "duration": 3.619
+    },
+    {
+      "text": "my name is Olga and I would like to",
+      "start": 15.96,
+      "duration": 4.44
+    },
+    {
+      "text": "welcome you all",
+      "start": 18.42,
+      "duration": 4.68
+    },
+    {
+      "text": "um to this webinar organized on behalf",
+      "start": 20.4,
+      "duration": 5.16
+    },
+    {
+      "text": "of Irish environmental and Waste",
+      "start": 23.1,
+      "duration": 5.4
+    },
+    {
+      "text": "Management Group and another Society of",
+      "start": 25.56,
+      "duration": 4.92
+    },
+    {
+      "text": "chemistry process chemistry and",
+      "start": 28.5,
+      "duration": 3.359
+    },
+    {
+      "text": "Technology Group",
+      "start": 30.48,
+      "duration": 3.66
+    },
+    {
+      "text": "the topic of today's webinar is the",
+      "start": 31.859,
+      "duration": 5.54
+    },
+    {
+      "text": "challenges of nuclear based in the UK",
+      "start": 34.14,
+      "duration": 6.72
+    },
+    {
+      "text": "and it will be presented by Dr Carl",
+      "start": 37.399,
+      "duration": 7.18
+    },
+    {
+      "text": "Steele Carl has a PHD in chemistry from",
+      "start": 40.86,
+      "duration": 6.18
+    },
+    {
+      "text": "Newcastle University and more than 23",
+      "start": 44.579,
+      "duration": 5.46
+    },
+    {
+      "text": "years of work experience and British",
+      "start": 47.04,
+      "duration": 6.539
+    },
+    {
+      "text": "nuclear fuels now known as seller field",
+      "start": 50.039,
+      "duration": 7.68
+    },
+    {
+      "text": "in 2019 Carl joined Orana to lead UK",
+      "start": 53.579,
+      "duration": 6.841
+    },
+    {
+      "text": "waste consultancy team and most recently",
+      "start": 57.719,
+      "duration": 5.281
+    },
+    {
+      "text": "moved to Adkins limited for a new",
+      "start": 60.42,
+      "duration": 4.08
+    },
+    {
+      "text": "rollers by in-based management",
+      "start": 63.0,
+      "duration": 3.18
+    },
+    {
+      "text": "consultancy",
+      "start": 64.5,
+      "duration": 5.82
+    },
+    {
+      "text": "Carl also chartered chemist and he is a",
+      "start": 66.18,
+      "duration": 6.84
+    },
+    {
+      "text": "fellow of Royal Society of chemistry and",
+      "start": 70.32,
+      "duration": 5.1
+    },
+    {
+      "text": "today he will be sharing his knowledge",
+      "start": 73.02,
+      "duration": 4.2
+    },
+    {
+      "text": "with zyosh community",
+      "start": 75.42,
+      "duration": 4.32
+    },
+    {
+      "text": "this is the first webinar on this topic",
+      "start": 77.22,
+      "duration": 5.64
+    },
+    {
+      "text": "organized by our group and in the end",
+      "start": 79.74,
+      "duration": 5.64
+    },
+    {
+      "text": "you will be able to vote to complete the",
+      "start": 82.86,
+      "duration": 6.24
+    },
+    {
+      "text": "survey to vote for the next topic on",
+      "start": 85.38,
+      "duration": 5.0
+    },
+    {
+      "text": "this series",
+      "start": 89.1,
+      "duration": 4.14
+    },
+    {
+      "text": "please do put your questions in the chat",
+      "start": 90.38,
+      "duration": 5.8
+    },
+    {
+      "text": "and we will be able to answer them in",
+      "start": 93.24,
+      "duration": 5.28
+    },
+    {
+      "text": "the end of our session",
+      "start": 96.18,
+      "duration": 6.56
+    },
+    {
+      "text": "Carl please join us",
+      "start": 98.52,
+      "duration": 4.22
+    },
+    {
+      "text": "hello Carl",
+      "start": 103.799,
+      "duration": 3.96
+    },
+    {
+      "text": "could you please share your screen with",
+      "start": 105.479,
+      "duration": 5.0
+    },
+    {
+      "text": "the presentation",
+      "start": 107.759,
+      "duration": 2.72
+    },
+    {
+      "text": "brilliant so uh thank you for giving the",
+      "start": 119.659,
+      "duration": 5.861
+    },
+    {
+      "text": "opportunity today to talk um a bit about",
+      "start": 123.119,
+      "duration": 7.14
+    },
+    {
+      "text": "the uh nuclear waste so I'm here also on",
+      "start": 125.52,
+      "duration": 7.5
+    },
+    {
+      "text": "behalf of the Royal Society chemistry",
+      "start": 130.259,
+      "duration": 5.941
+    },
+    {
+      "text": "and special interest group the process",
+      "start": 133.02,
+      "duration": 6.12
+    },
+    {
+      "text": "chemistry and Technology Group and I've",
+      "start": 136.2,
+      "duration": 4.38
+    },
+    {
+      "text": "worked in the nuclear waste management",
+      "start": 139.14,
+      "duration": 5.52
+    },
+    {
+      "text": "for over 26 years previously worked at",
+      "start": 140.58,
+      "duration": 6.06
+    },
+    {
+      "text": "sellerfield in West Cumbria which is a",
+      "start": 144.66,
+      "duration": 4.74
+    },
+    {
+      "text": "nuclear licensed site uh working in both",
+      "start": 146.64,
+      "duration": 4.98
+    },
+    {
+      "text": "them locks and reprocessing I've used",
+      "start": 149.4,
+      "duration": 4.86
+    },
+    {
+      "text": "nuclear Fuel and also uh waste",
+      "start": 151.62,
+      "duration": 4.44
+    },
+    {
+      "text": "specification to treat highly",
+      "start": 154.26,
+      "duration": 3.839
+    },
+    {
+      "text": "radioactive Wist using vitrification",
+      "start": 156.06,
+      "duration": 4.319
+    },
+    {
+      "text": "treatment to convert waste into a safe",
+      "start": 158.099,
+      "duration": 4.441
+    },
+    {
+      "text": "and passive form for long-term storage",
+      "start": 160.379,
+      "duration": 4.681
+    },
+    {
+      "text": "pending geological disposal",
+      "start": 162.54,
+      "duration": 4.14
+    },
+    {
+      "text": "um currently working in nuclear waste",
+      "start": 165.06,
+      "duration": 3.98
+    },
+    {
+      "text": "management consultancy and with Atkins",
+      "start": 166.68,
+      "duration": 4.559
+    },
+    {
+      "text": "working with a range of different",
+      "start": 169.04,
+      "duration": 4.059
+    },
+    {
+      "text": "clients covering the whole nuclear fuel",
+      "start": 171.239,
+      "duration": 5.761
+    },
+    {
+      "text": "cycle including nubule new build Fusion",
+      "start": 173.099,
+      "duration": 6.601
+    },
+    {
+      "text": "waste handling waste disposal and",
+      "start": 177.0,
+      "duration": 4.379
+    },
+    {
+      "text": "enabling the decommission of existing",
+      "start": 179.7,
+      "duration": 5.6
+    },
+    {
+      "text": "nuclear facilities across the UK",
+      "start": 181.379,
+      "duration": 3.921
+    },
+    {
+      "text": "so",
+      "start": 186.06,
+      "duration": 2.88
+    },
+    {
+      "text": "here are the land outcomes in the",
+      "start": 187.08,
+      "duration": 2.879
+    },
+    {
+      "text": "presentation",
+      "start": 188.94,
+      "duration": 3.36
+    },
+    {
+      "text": "so the purpose of this presentation is",
+      "start": 189.959,
+      "duration": 4.261
+    },
+    {
+      "text": "to share knowledge in nuclear waste in",
+      "start": 192.3,
+      "duration": 3.18
+    },
+    {
+      "text": "the UK",
+      "start": 194.22,
+      "duration": 3.239
+    },
+    {
+      "text": "um what key principles are used in the",
+      "start": 195.48,
+      "duration": 4.38
+    },
+    {
+      "text": "management of nuclear waste uh talk a",
+      "start": 197.459,
+      "duration": 4.2
+    },
+    {
+      "text": "bit about the composition of radioactive",
+      "start": 199.86,
+      "duration": 6.12
+    },
+    {
+      "text": "waste uh this variety and this presents",
+      "start": 201.659,
+      "duration": 6.66
+    },
+    {
+      "text": "a number of different challenges",
+      "start": 205.98,
+      "duration": 5.1
+    },
+    {
+      "text": "and I'll also cover some aspects of how",
+      "start": 208.319,
+      "duration": 4.621
+    },
+    {
+      "text": "radioactive waste is safely treated and",
+      "start": 211.08,
+      "duration": 3.96
+    },
+    {
+      "text": "dispersed of and you'll also learn a",
+      "start": 212.94,
+      "duration": 3.84
+    },
+    {
+      "text": "little bit about the types of disposal",
+      "start": 215.04,
+      "duration": 3.6
+    },
+    {
+      "text": "routes for nuclear waste which contain",
+      "start": 216.78,
+      "duration": 3.72
+    },
+    {
+      "text": "different compositions really new clouds",
+      "start": 218.64,
+      "duration": 5.459
+    },
+    {
+      "text": "and I've got a short video from the",
+      "start": 220.5,
+      "duration": 5.459
+    },
+    {
+      "text": "international atomic energy Authority",
+      "start": 224.099,
+      "duration": 3.841
+    },
+    {
+      "text": "just to show you to give an introduction",
+      "start": 225.959,
+      "duration": 5.901
+    },
+    {
+      "text": "to radioactive waste",
+      "start": 227.94,
+      "duration": 3.92
+    },
+    {
+      "text": "waste is an unavoidable consequence of",
+      "start": 235.08,
+      "duration": 4.2
+    },
+    {
+      "text": "everyday life",
+      "start": 237.959,
+      "duration": 4.441
+    },
+    {
+      "text": "in terms of volume radioactive waste is",
+      "start": 239.28,
+      "duration": 6.06
+    },
+    {
+      "text": "a very small portion of all waste it's",
+      "start": 242.4,
+      "duration": 4.8
+    },
+    {
+      "text": "the byproduct of millions of medical",
+      "start": 245.34,
+      "duration": 4.619
+    },
+    {
+      "text": "procedures each year industrial and",
+      "start": 247.2,
+      "duration": 4.679
+    },
+    {
+      "text": "agricultural applications that use",
+      "start": 249.959,
+      "duration": 4.801
+    },
+    {
+      "text": "radiation and nuclear reactors that",
+      "start": 251.879,
+      "duration": 5.221
+    },
+    {
+      "text": "generate around 10 percent of global",
+      "start": 254.76,
+      "duration": 5.28
+    },
+    {
+      "text": "electricity radioactive waste requires",
+      "start": 257.1,
+      "duration": 5.58
+    },
+    {
+      "text": "careful management to protect people and",
+      "start": 260.04,
+      "duration": 5.4
+    },
+    {
+      "text": "the environment from radiation now and",
+      "start": 262.68,
+      "duration": 5.76
+    },
+    {
+      "text": "in the future radioactive waste is first",
+      "start": 265.44,
+      "duration": 5.039
+    },
+    {
+      "text": "characterized to determine its physical",
+      "start": 268.44,
+      "duration": 4.56
+    },
+    {
+      "text": "and chemical properties as well as its",
+      "start": 270.479,
+      "duration": 5.401
+    },
+    {
+      "text": "radioactivity it's then processed which",
+      "start": 273.0,
+      "duration": 5.82
+    },
+    {
+      "text": "may include sorting decontamination and",
+      "start": 275.88,
+      "duration": 5.58
+    },
+    {
+      "text": "steps to reduce volume the waste is",
+      "start": 278.82,
+      "duration": 4.8
+    },
+    {
+      "text": "classified based on its long-term",
+      "start": 281.46,
+      "duration": 4.739
+    },
+    {
+      "text": "management objectives and put into a",
+      "start": 283.62,
+      "duration": 5.1
+    },
+    {
+      "text": "safe condition for interim storage and",
+      "start": 286.199,
+      "duration": 6.181
+    },
+    {
+      "text": "ultimately disposal very low level waste",
+      "start": 288.72,
+      "duration": 6.06
+    },
+    {
+      "text": "and low level waste contain small",
+      "start": 292.38,
+      "duration": 5.52
+    },
+    {
+      "text": "amounts of radioactive substances it",
+      "start": 294.78,
+      "duration": 5.46
+    },
+    {
+      "text": "includes waste generated by Industries",
+      "start": 297.9,
+      "duration": 4.98
+    },
+    {
+      "text": "and hospitals or items such as clothes",
+      "start": 300.24,
+      "duration": 5.82
+    },
+    {
+      "text": "used in nuclear facilities this waste",
+      "start": 302.88,
+      "duration": 5.58
+    },
+    {
+      "text": "requires minimal isolation and is",
+      "start": 306.06,
+      "duration": 4.74
+    },
+    {
+      "text": "suitable for disposal in near surface",
+      "start": 308.46,
+      "duration": 4.16
+    },
+    {
+      "text": "facilities",
+      "start": 310.8,
+      "duration": 4.2
+    },
+    {
+      "text": "intermediate level waste is more",
+      "start": 312.62,
+      "duration": 4.84
+    },
+    {
+      "text": "radioactive and typically comprises",
+      "start": 315.0,
+      "duration": 4.86
+    },
+    {
+      "text": "materials from decommissioned reactors",
+      "start": 317.46,
+      "duration": 5.459
+    },
+    {
+      "text": "and Research Laboratories",
+      "start": 319.86,
+      "duration": 5.279
+    },
+    {
+      "text": "it requires more containment and",
+      "start": 322.919,
+      "duration": 4.021
+    },
+    {
+      "text": "isolation",
+      "start": 325.139,
+      "duration": 3.9
+    },
+    {
+      "text": "high level waste presents the greatest",
+      "start": 326.94,
+      "duration": 5.28
+    },
+    {
+      "text": "hazard it accounts for a minute portion",
+      "start": 329.039,
+      "duration": 5.761
+    },
+    {
+      "text": "of the total volume of all radioactive",
+      "start": 332.22,
+      "duration": 5.4
+    },
+    {
+      "text": "waste and includes waste from nuclear",
+      "start": 334.8,
+      "duration": 4.14
+    },
+    {
+      "text": "power plants",
+      "start": 337.62,
+      "duration": 3.419
+    },
+    {
+      "text": "high level waste requires greater",
+      "start": 338.94,
+      "duration": 4.68
+    },
+    {
+      "text": "containment and its disposal is planned",
+      "start": 341.039,
+      "duration": 5.281
+    },
+    {
+      "text": "in engineered facilities several hundred",
+      "start": 343.62,
+      "duration": 4.56
+    },
+    {
+      "text": "meters Underground",
+      "start": 346.32,
+      "duration": 4.68
+    },
+    {
+      "text": "in the meantime it is safely stored in",
+      "start": 348.18,
+      "duration": 5.64
+    },
+    {
+      "text": "purpose-built facilities the iaea",
+      "start": 351.0,
+      "duration": 5.16
+    },
+    {
+      "text": "provides support to countries in the",
+      "start": 353.82,
+      "duration": 6.86
+    },
+    {
+      "text": "safe management of all radioactive waste",
+      "start": 356.16,
+      "duration": 4.52
+    },
+    {
+      "text": "sup",
+      "start": 361.259,
+      "duration": 2.481
+    },
+    {
+      "text": "his summary of The Care specs that we",
+      "start": 364.8,
+      "duration": 4.8
+    },
+    {
+      "text": "covered in the webinar today I've also",
+      "start": 367.32,
+      "duration": 4.379
+    },
+    {
+      "text": "included a slide at the end of this",
+      "start": 369.6,
+      "duration": 4.62
+    },
+    {
+      "text": "presentation for future suggested topics",
+      "start": 371.699,
+      "duration": 4.021
+    },
+    {
+      "text": "as well which may be of interest to",
+      "start": 374.22,
+      "duration": 5.22
+    },
+    {
+      "text": "participants and so we refer to nuclear",
+      "start": 375.72,
+      "duration": 6.3
+    },
+    {
+      "text": "waste as radioactive waste because of",
+      "start": 379.44,
+      "duration": 4.379
+    },
+    {
+      "text": "its radioactive nature and its",
+      "start": 382.02,
+      "duration": 4.08
+    },
+    {
+      "text": "composition of radioactive materials",
+      "start": 383.819,
+      "duration": 4.32
+    },
+    {
+      "text": "I'll cover the categories and",
+      "start": 386.1,
+      "duration": 4.439
+    },
+    {
+      "text": "classifications of radioactive waste and",
+      "start": 388.139,
+      "duration": 5.161
+    },
+    {
+      "text": "its management and controls and there",
+      "start": 390.539,
+      "duration": 4.141
+    },
+    {
+      "text": "are also a number of different treatment",
+      "start": 393.3,
+      "duration": 3.3
+    },
+    {
+      "text": "Technologies as well and methods for",
+      "start": 394.68,
+      "duration": 5.22
+    },
+    {
+      "text": "treatment to safely dispose of waste and",
+      "start": 396.6,
+      "duration": 5.099
+    },
+    {
+      "text": "and then I'll cover some of the",
+      "start": 399.9,
+      "duration": 3.239
+    },
+    {
+      "text": "different disposal options for",
+      "start": 401.699,
+      "duration": 3.601
+    },
+    {
+      "text": "radioactive waste and the the future",
+      "start": 403.139,
+      "duration": 4.761
+    },
+    {
+      "text": "challenges",
+      "start": 405.3,
+      "duration": 2.6
+    },
+    {
+      "text": "so",
+      "start": 409.74,
+      "duration": 4.079
+    },
+    {
+      "text": "basically a brief history of nuclear",
+      "start": 411.0,
+      "duration": 4.44
+    },
+    {
+      "text": "West in the UK",
+      "start": 413.819,
+      "duration": 5.1
+    },
+    {
+      "text": "so the United Kingdom is a pioneer of",
+      "start": 415.44,
+      "duration": 5.46
+    },
+    {
+      "text": "nuclear technologies which have been a",
+      "start": 418.919,
+      "duration": 4.261
+    },
+    {
+      "text": "part of our daily lives for more than 60",
+      "start": 420.9,
+      "duration": 4.919
+    },
+    {
+      "text": "years now nuclear power has delivered",
+      "start": 423.18,
+      "duration": 5.519
+    },
+    {
+      "text": "great benefits it has supported National",
+      "start": 425.819,
+      "duration": 5.521
+    },
+    {
+      "text": "Defense generated electricity for more",
+      "start": 428.699,
+      "duration": 5.94
+    },
+    {
+      "text": "than 60 years and our country remains a",
+      "start": 431.34,
+      "duration": 5.82
+    },
+    {
+      "text": "world leading nuclear Enterprise",
+      "start": 434.639,
+      "duration": 4.62
+    },
+    {
+      "text": "nuclear waste has arisen from the",
+      "start": 437.16,
+      "duration": 4.319
+    },
+    {
+      "text": "production of nuclear fuel to be",
+      "start": 439.259,
+      "duration": 4.5
+    },
+    {
+      "text": "reprocessed to produce fissile material",
+      "start": 441.479,
+      "duration": 4.801
+    },
+    {
+      "text": "for nuclear weapons followed by the",
+      "start": 443.759,
+      "duration": 4.021
+    },
+    {
+      "text": "development of the Civil nuclear power",
+      "start": 446.28,
+      "duration": 4.259
+    },
+    {
+      "text": "reactors to provide energy and also",
+      "start": 447.78,
+      "duration": 4.919
+    },
+    {
+      "text": "radionuclides for medicine",
+      "start": 450.539,
+      "duration": 4.44
+    },
+    {
+      "text": "the UK is now faced with the challenges",
+      "start": 452.699,
+      "duration": 4.261
+    },
+    {
+      "text": "of cleaning up the legacy of its early",
+      "start": 454.979,
+      "duration": 4.321
+    },
+    {
+      "text": "nuclear operations so this is a",
+      "start": 456.96,
+      "duration": 4.019
+    },
+    {
+      "text": "large-scale program currently being",
+      "start": 459.3,
+      "duration": 3.06
+    },
+    {
+      "text": "undertaken by the nuclear",
+      "start": 460.979,
+      "duration": 3.481
+    },
+    {
+      "text": "decommissioning Authority as part of the",
+      "start": 462.36,
+      "duration": 3.6
+    },
+    {
+      "text": "UK government",
+      "start": 464.46,
+      "duration": 3.959
+    },
+    {
+      "text": "the UK government policy is to have a",
+      "start": 465.96,
+      "duration": 4.98
+    },
+    {
+      "text": "wide mix of energy supplies so we can",
+      "start": 468.419,
+      "duration": 3.9
+    },
+    {
+      "text": "use nuclear alongside other energy",
+      "start": 470.94,
+      "duration": 4.319
+    },
+    {
+      "text": "sources such as gas and solar today",
+      "start": 472.319,
+      "duration": 4.981
+    },
+    {
+      "text": "nuclear energy generates around about a",
+      "start": 475.259,
+      "duration": 4.38
+    },
+    {
+      "text": "fifth of the country's electricity and",
+      "start": 477.3,
+      "duration": 4.08
+    },
+    {
+      "text": "there's plans to replace the existing",
+      "start": 479.639,
+      "duration": 4.68
+    },
+    {
+      "text": "nuclear Fleet so with new builds such as",
+      "start": 481.38,
+      "duration": 5.52
+    },
+    {
+      "text": "hinky Point C and size well C currently",
+      "start": 484.319,
+      "duration": 5.1
+    },
+    {
+      "text": "in design and construction there's also",
+      "start": 486.9,
+      "duration": 4.38
+    },
+    {
+      "text": "an international consensus that",
+      "start": 489.419,
+      "duration": 4.381
+    },
+    {
+      "text": "geological disposal is the safest and",
+      "start": 491.28,
+      "duration": 4.8
+    },
+    {
+      "text": "most secure way to in which to manage",
+      "start": 493.8,
+      "duration": 4.56
+    },
+    {
+      "text": "higher active waste for for the long",
+      "start": 496.08,
+      "duration": 4.619
+    },
+    {
+      "text": "term and the geological disposal",
+      "start": 498.36,
+      "duration": 4.019
+    },
+    {
+      "text": "facility will ensure that the",
+      "start": 500.699,
+      "duration": 3.661
+    },
+    {
+      "text": "responsibility of continually protecting",
+      "start": 502.379,
+      "duration": 4.081
+    },
+    {
+      "text": "this waste is not passed on to Future",
+      "start": 504.36,
+      "duration": 4.58
+    },
+    {
+      "text": "Generations",
+      "start": 506.46,
+      "duration": 2.48
+    },
+    {
+      "text": "so when are these nuclear facilities in",
+      "start": 509.759,
+      "duration": 4.64
+    },
+    {
+      "text": "the UK",
+      "start": 513.0,
+      "duration": 3.899
+    },
+    {
+      "text": "the radioactive waste resulting from",
+      "start": 514.399,
+      "duration": 4.481
+    },
+    {
+      "text": "power generation medicine defense and",
+      "start": 516.899,
+      "duration": 3.961
+    },
+    {
+      "text": "other Industries needs to be managed",
+      "start": 518.88,
+      "duration": 4.92
+    },
+    {
+      "text": "carefully so there are many licensed",
+      "start": 520.86,
+      "duration": 5.46
+    },
+    {
+      "text": "nuclear sites across the UK",
+      "start": 523.8,
+      "duration": 5.659
+    },
+    {
+      "text": "the atomic energy Authority",
+      "start": 526.32,
+      "duration": 7.68
+    },
+    {
+      "text": "was established by uh operated by the UK",
+      "start": 529.459,
+      "duration": 8.44
+    },
+    {
+      "text": "government from 1946 until the 1990s at",
+      "start": 534.0,
+      "duration": 6.06
+    },
+    {
+      "text": "Harwell in Oxfordshire",
+      "start": 537.899,
+      "duration": 4.56
+    },
+    {
+      "text": "uh it was the host to provide the",
+      "start": 540.06,
+      "duration": 4.14
+    },
+    {
+      "text": "underlying science and technology behind",
+      "start": 542.459,
+      "duration": 4.44
+    },
+    {
+      "text": "the design and build of Britain's uh",
+      "start": 544.2,
+      "duration": 4.92
+    },
+    {
+      "text": "nuclear actors and Technology to obtain",
+      "start": 546.899,
+      "duration": 4.56
+    },
+    {
+      "text": "fissile material as well for the UK",
+      "start": 549.12,
+      "duration": 4.44
+    },
+    {
+      "text": "nuclear defense program",
+      "start": 551.459,
+      "duration": 4.741
+    },
+    {
+      "text": "the UK's first full-scale nuclear actor",
+      "start": 553.56,
+      "duration": 5.94
+    },
+    {
+      "text": "was the wind scale Pile sellerfield in",
+      "start": 556.2,
+      "duration": 4.8
+    },
+    {
+      "text": "West Cumbria",
+      "start": 559.5,
+      "duration": 3.779
+    },
+    {
+      "text": "um which was designed in the 1940s and",
+      "start": 561.0,
+      "duration": 4.74
+    },
+    {
+      "text": "operated until the windscale fire in",
+      "start": 563.279,
+      "duration": 6.781
+    },
+    {
+      "text": "1957 in Scotland at Dune rare and the",
+      "start": 565.74,
+      "duration": 7.98
+    },
+    {
+      "text": "northernmost part the UK government used",
+      "start": 570.06,
+      "duration": 6.54
+    },
+    {
+      "text": "a site to research and develop the fast",
+      "start": 573.72,
+      "duration": 7.38
+    },
+    {
+      "text": "reactor program in the 1950s and",
+      "start": 576.6,
+      "duration": 8.1
+    },
+    {
+      "text": "there's also at Doom rare a Vulcan Naval",
+      "start": 581.1,
+      "duration": 5.88
+    },
+    {
+      "text": "reactor test establishment which is a",
+      "start": 584.7,
+      "duration": 4.8
+    },
+    {
+      "text": "military submarine testing facility",
+      "start": 586.98,
+      "duration": 7.38
+    },
+    {
+      "text": "and uh 10 sites across the UK where the",
+      "start": 589.5,
+      "duration": 7.5
+    },
+    {
+      "text": "magnox reactors have been built and",
+      "start": 594.36,
+      "duration": 5.28
+    },
+    {
+      "text": "operated called the hall in Cumbria was",
+      "start": 597.0,
+      "duration": 4.5
+    },
+    {
+      "text": "the first commercial nuclear power plant",
+      "start": 599.64,
+      "duration": 6.74
+    },
+    {
+      "text": "and this operated from 1956 until 2003",
+      "start": 601.5,
+      "duration": 9.6
+    },
+    {
+      "text": "the advanced gas cooled reactors as agrs",
+      "start": 606.38,
+      "duration": 8.32
+    },
+    {
+      "text": "started construction at Hartley pool uh",
+      "start": 611.1,
+      "duration": 7.02
+    },
+    {
+      "text": "in since operated since 1968",
+      "start": 614.7,
+      "duration": 6.12
+    },
+    {
+      "text": "um from uh",
+      "start": 618.12,
+      "duration": 5.88
+    },
+    {
+      "text": "um 1983 to produce",
+      "start": 620.82,
+      "duration": 5.1
+    },
+    {
+      "text": "um nuclear power so these These are",
+      "start": 624.0,
+      "duration": 4.5
+    },
+    {
+      "text": "still operating today we have four sites",
+      "start": 625.92,
+      "duration": 5.099
+    },
+    {
+      "text": "of uh agras in the UK which will",
+      "start": 628.5,
+      "duration": 5.64
+    },
+    {
+      "text": "continue to operate until 2026 to be",
+      "start": 631.019,
+      "duration": 6.44
+    },
+    {
+      "text": "retired from service by 2028 and",
+      "start": 634.14,
+      "duration": 6.9
+    },
+    {
+      "text": "Springfield's in Lancashire is a nuclear",
+      "start": 637.459,
+      "duration": 6.101
+    },
+    {
+      "text": "fuel production installation it's all",
+      "start": 641.04,
+      "duration": 4.68
+    },
+    {
+      "text": "Wick and it's been manufacturing nuclear",
+      "start": 643.56,
+      "duration": 6.42
+    },
+    {
+      "text": "fuel since the mid-1940s and in Plymouth",
+      "start": 645.72,
+      "duration": 6.9
+    },
+    {
+      "text": "so Plymouth stock as devonport was",
+      "start": 649.98,
+      "duration": 5.7
+    },
+    {
+      "text": "originally called it began around 1700",
+      "start": 652.62,
+      "duration": 6.12
+    },
+    {
+      "text": "it covers four miles of water from to",
+      "start": 655.68,
+      "duration": 5.82
+    },
+    {
+      "text": "maintain the wrong Navy Fleet and also",
+      "start": 658.74,
+      "duration": 4.62
+    },
+    {
+      "text": "provides services installation",
+      "start": 661.5,
+      "duration": 4.5
+    },
+    {
+      "text": "maintenance and testing the UK nuclear",
+      "start": 663.36,
+      "duration": 4.5
+    },
+    {
+      "text": "Fleet submarines are currently",
+      "start": 666.0,
+      "duration": 4.62
+    },
+    {
+      "text": "maintained there and it also stores the",
+      "start": 667.86,
+      "duration": 5.039
+    },
+    {
+      "text": "retired nuclear submarines pending the",
+      "start": 670.62,
+      "duration": 4.38
+    },
+    {
+      "text": "fuel in disposal",
+      "start": 672.899,
+      "duration": 5.161
+    },
+    {
+      "text": "at silverfield in West Cumbria is a",
+      "start": 675.0,
+      "duration": 5.7
+    },
+    {
+      "text": "large multi-function nucleosite close to",
+      "start": 678.06,
+      "duration": 4.86
+    },
+    {
+      "text": "C scale on the coast of Cumbria",
+      "start": 680.7,
+      "duration": 5.879
+    },
+    {
+      "text": "currently its primary activities uh uh",
+      "start": 682.92,
+      "duration": 6.84
+    },
+    {
+      "text": "nuclear waste processing and storage and",
+      "start": 686.579,
+      "duration": 5.161
+    },
+    {
+      "text": "nuclear decommissioning and this is",
+      "start": 689.76,
+      "duration": 6.18
+    },
+    {
+      "text": "operated since the 1940s uh at column in",
+      "start": 691.74,
+      "duration": 6.48
+    },
+    {
+      "text": "Oxfordshire the column Science Park is",
+      "start": 695.94,
+      "duration": 4.26
+    },
+    {
+      "text": "the host to the column Center for Fusion",
+      "start": 698.22,
+      "duration": 4.32
+    },
+    {
+      "text": "Energy and this is the site of the joint",
+      "start": 700.2,
+      "duration": 5.819
+    },
+    {
+      "text": "European tourists and mega and fear uh",
+      "start": 702.54,
+      "duration": 7.44
+    },
+    {
+      "text": "spherical Taco map the existing waste",
+      "start": 706.019,
+      "duration": 6.841
+    },
+    {
+      "text": "um is currently stored above ground at",
+      "start": 709.98,
+      "duration": 5.88
+    },
+    {
+      "text": "more than 30 sites across the UK these",
+      "start": 712.86,
+      "duration": 4.68
+    },
+    {
+      "text": "surface Stars can be set for many",
+      "start": 715.86,
+      "duration": 3.719
+    },
+    {
+      "text": "decades but require continuous",
+      "start": 717.54,
+      "duration": 4.02
+    },
+    {
+      "text": "protection to keep them secure and in",
+      "start": 719.579,
+      "duration": 4.081
+    },
+    {
+      "text": "good condition as the West remains",
+      "start": 721.56,
+      "duration": 4.2
+    },
+    {
+      "text": "radioactive for hundreds of thousands of",
+      "start": 723.66,
+      "duration": 4.28
+    },
+    {
+      "text": "years",
+      "start": 725.76,
+      "duration": 2.18
+    },
+    {
+      "text": "so",
+      "start": 729.18,
+      "duration": 4.56
+    },
+    {
+      "text": "where does nucleus come from so",
+      "start": 731.279,
+      "duration": 3.661
+    },
+    {
+      "text": "obviously there's a variety of different",
+      "start": 733.74,
+      "duration": 3.56
+    },
+    {
+      "text": "sources so besides nuclear power",
+      "start": 734.94,
+      "duration": 5.88
+    },
+    {
+      "text": "radioactive waste comes from Medical in",
+      "start": 737.3,
+      "duration": 5.2
+    },
+    {
+      "text": "particular radioactive materials which",
+      "start": 740.82,
+      "duration": 3.66
+    },
+    {
+      "text": "are used to sterilize equipment and help",
+      "start": 742.5,
+      "duration": 4.019
+    },
+    {
+      "text": "to diagnose and treat medical illnesses",
+      "start": 744.48,
+      "duration": 5.64
+    },
+    {
+      "text": "from industry such as example of gamma",
+      "start": 746.519,
+      "duration": 5.341
+    },
+    {
+      "text": "rays used to test the quality of Wells",
+      "start": 750.12,
+      "duration": 3.719
+    },
+    {
+      "text": "or thicknesses of product such as",
+      "start": 751.86,
+      "duration": 3.36
+    },
+    {
+      "text": "payback",
+      "start": 753.839,
+      "duration": 4.021
+    },
+    {
+      "text": "in defense this includes operations of",
+      "start": 755.22,
+      "duration": 5.16
+    },
+    {
+      "text": "active nuclear power submarines and the",
+      "start": 757.86,
+      "duration": 4.039
+    },
+    {
+      "text": "decommissioning the retired submarines",
+      "start": 760.38,
+      "duration": 4.5
+    },
+    {
+      "text": "and also in research and development as",
+      "start": 761.899,
+      "duration": 5.62
+    },
+    {
+      "text": "well from nuclear fusion technology to",
+      "start": 764.88,
+      "duration": 4.56
+    },
+    {
+      "text": "developing new radiotherapy treatments",
+      "start": 767.519,
+      "duration": 4.021
+    },
+    {
+      "text": "as well to testing novel solid materials",
+      "start": 769.44,
+      "duration": 4.92
+    },
+    {
+      "text": "uh for encapsulating liquid radioactive",
+      "start": 771.54,
+      "duration": 5.299
+    },
+    {
+      "text": "waste",
+      "start": 774.36,
+      "duration": 2.479
+    },
+    {
+      "text": "so how is the radioactive West managed",
+      "start": 778.079,
+      "duration": 5.88
+    },
+    {
+      "text": "in the UK so this is an overview of the",
+      "start": 781.26,
+      "duration": 5.34
+    },
+    {
+      "text": "UK legislation so the the fundament",
+      "start": 783.959,
+      "duration": 5.641
+    },
+    {
+      "text": "fundamental aim of the UK policy and",
+      "start": 786.6,
+      "duration": 5.64
+    },
+    {
+      "text": "Regulatory framework is that radioactive",
+      "start": 789.6,
+      "duration": 4.44
+    },
+    {
+      "text": "waste is managed in a way that protects",
+      "start": 792.24,
+      "duration": 3.659
+    },
+    {
+      "text": "the public the wet force and the",
+      "start": 794.04,
+      "duration": 3.84
+    },
+    {
+      "text": "environment and safeguards the interest",
+      "start": 795.899,
+      "duration": 4.56
+    },
+    {
+      "text": "of existing and future generations and",
+      "start": 797.88,
+      "duration": 4.5
+    },
+    {
+      "text": "The Wider community in a manner that",
+      "start": 800.459,
+      "duration": 4.32
+    },
+    {
+      "text": "commands both public confidence and",
+      "start": 802.38,
+      "duration": 4.5
+    },
+    {
+      "text": "ticks due account of the costs",
+      "start": 804.779,
+      "duration": 4.62
+    },
+    {
+      "text": "the international atomic energy author",
+      "start": 806.88,
+      "duration": 5.94
+    },
+    {
+      "text": "agency and international Commission on",
+      "start": 809.399,
+      "duration": 5.461
+    },
+    {
+      "text": "radiological protection and not",
+      "start": 812.82,
+      "duration": 4.28
+    },
+    {
+      "text": "regulatory bodies but they are",
+      "start": 814.86,
+      "duration": 5.039
+    },
+    {
+      "text": "acknowledged experts in the field to",
+      "start": 817.1,
+      "duration": 5.02
+    },
+    {
+      "text": "inform uh government policy and",
+      "start": 819.899,
+      "duration": 3.421
+    },
+    {
+      "text": "regulation",
+      "start": 822.12,
+      "duration": 4.26
+    },
+    {
+      "text": "the international organizations provide",
+      "start": 823.32,
+      "duration": 6.24
+    },
+    {
+      "text": "guidance and recommendations uh that get",
+      "start": 826.38,
+      "duration": 6.6
+    },
+    {
+      "text": "transplanted then into National Law",
+      "start": 829.56,
+      "duration": 5.519
+    },
+    {
+      "text": "the laws and regulations of these are",
+      "start": 832.98,
+      "duration": 4.32
+    },
+    {
+      "text": "controlled through the UK government and",
+      "start": 835.079,
+      "duration": 4.621
+    },
+    {
+      "text": "other countries choose to Define their",
+      "start": 837.3,
+      "duration": 5.46
+    },
+    {
+      "text": "waste differently and the laws and",
+      "start": 839.7,
+      "duration": 5.879
+    },
+    {
+      "text": "regulations typically provide licensing",
+      "start": 842.76,
+      "duration": 4.759
+    },
+    {
+      "text": "of various aspects of nuclear activities",
+      "start": 845.579,
+      "duration": 5.461
+    },
+    {
+      "text": "the government oversight and setting",
+      "start": 847.519,
+      "duration": 5.201
+    },
+    {
+      "text": "standards both Technical and",
+      "start": 851.04,
+      "duration": 4.02
+    },
+    {
+      "text": "environmental and protection of human",
+      "start": 852.72,
+      "duration": 4.799
+    },
+    {
+      "text": "health from radiological and other",
+      "start": 855.06,
+      "duration": 5.399
+    },
+    {
+      "text": "hazards in the UK the nuclear industry",
+      "start": 857.519,
+      "duration": 5.701
+    },
+    {
+      "text": "combat complies with the ionizing",
+      "start": 860.459,
+      "duration": 5.341
+    },
+    {
+      "text": "radiation regulations the nuclear",
+      "start": 863.22,
+      "duration": 4.859
+    },
+    {
+      "text": "installations Act and the environmental",
+      "start": 865.8,
+      "duration": 4.26
+    },
+    {
+      "text": "permitting regulations",
+      "start": 868.079,
+      "duration": 5.461
+    },
+    {
+      "text": "so this diagram doesn't include",
+      "start": 870.06,
+      "duration": 4.68
+    },
+    {
+      "text": "um some of the details about the",
+      "start": 873.54,
+      "duration": 3.0
+    },
+    {
+      "text": "Scottish and Northern Irish devolved",
+      "start": 874.74,
+      "duration": 3.719
+    },
+    {
+      "text": "legislation",
+      "start": 876.54,
+      "duration": 3.979
+    },
+    {
+      "text": "um",
+      "start": 878.459,
+      "duration": 2.06
+    },
+    {
+      "text": "so in terms of",
+      "start": 881.519,
+      "duration": 4.981
+    },
+    {
+      "text": "what is classified as radioactive waste",
+      "start": 883.92,
+      "duration": 5.34
+    },
+    {
+      "text": "so the definition of redactive waste is",
+      "start": 886.5,
+      "duration": 5.88
+    },
+    {
+      "text": "provided here in the slide and there's a",
+      "start": 889.26,
+      "duration": 5.28
+    },
+    {
+      "text": "minimum level of radioactivity which",
+      "start": 892.38,
+      "duration": 3.66
+    },
+    {
+      "text": "defines whether a material is then",
+      "start": 894.54,
+      "duration": 4.979
+    },
+    {
+      "text": "classified as a radioactive waste this",
+      "start": 896.04,
+      "duration": 5.4
+    },
+    {
+      "text": "is known as the clearest clearance level",
+      "start": 899.519,
+      "duration": 4.44
+    },
+    {
+      "text": "and covers all of the different types of",
+      "start": 901.44,
+      "duration": 5.48
+    },
+    {
+      "text": "radioactive emissions",
+      "start": 903.959,
+      "duration": 2.961
+    },
+    {
+      "text": "so how is reductive waste categorized so",
+      "start": 908.279,
+      "duration": 5.641
+    },
+    {
+      "text": "the different categories of redactive",
+      "start": 912.3,
+      "duration": 3.899
+    },
+    {
+      "text": "waste these range from very low level",
+      "start": 913.92,
+      "duration": 4.919
+    },
+    {
+      "text": "lower level intermediate level and high",
+      "start": 916.199,
+      "duration": 3.481
+    },
+    {
+      "text": "level",
+      "start": 918.839,
+      "duration": 3.481
+    },
+    {
+      "text": "uh these cat these are categorized based",
+      "start": 919.68,
+      "duration": 5.94
+    },
+    {
+      "text": "upon the radioactivity measured in units",
+      "start": 922.32,
+      "duration": 5.759
+    },
+    {
+      "text": "of beckerels per unit Mass",
+      "start": 925.62,
+      "duration": 6.6
+    },
+    {
+      "text": "so for very low level waste this is uh",
+      "start": 928.079,
+      "duration": 6.06
+    },
+    {
+      "text": "for beckerels per gram",
+      "start": 932.22,
+      "duration": 4.919
+    },
+    {
+      "text": "so for low active low level waste this",
+      "start": 934.139,
+      "duration": 4.861
+    },
+    {
+      "text": "can range from greater than four",
+      "start": 937.139,
+      "duration": 5.121
+    },
+    {
+      "text": "backgrounds per gram to less than 200",
+      "start": 939.0,
+      "duration": 6.0
+    },
+    {
+      "text": "per gram as aggregate or a thousand",
+      "start": 942.26,
+      "duration": 4.72
+    },
+    {
+      "text": "becquerels per gram for a single object",
+      "start": 945.0,
+      "duration": 4.38
+    },
+    {
+      "text": "which is suitable for disposal and",
+      "start": 946.98,
+      "duration": 5.28
+    },
+    {
+      "text": "Westies can be disposed of uh at",
+      "start": 949.38,
+      "duration": 4.8
+    },
+    {
+      "text": "sellerfield at the calderland fill",
+      "start": 952.26,
+      "duration": 4.62
+    },
+    {
+      "text": "extension segregated area uh Clifton",
+      "start": 954.18,
+      "duration": 3.899
+    },
+    {
+      "text": "Marsh",
+      "start": 956.88,
+      "duration": 2.899
+    },
+    {
+      "text": "um clings",
+      "start": 958.079,
+      "duration": 4.2
+    },
+    {
+      "text": "kingscliff and doom rare also have",
+      "start": 959.779,
+      "duration": 4.36
+    },
+    {
+      "text": "approved sites for lower level waste",
+      "start": 962.279,
+      "duration": 3.3
+    },
+    {
+      "text": "disposal",
+      "start": 964.139,
+      "duration": 4.801
+    },
+    {
+      "text": "um low level waste needs to be uh if",
+      "start": 965.579,
+      "duration": 4.861
+    },
+    {
+      "text": "it's greater than",
+      "start": 968.94,
+      "duration": 4.259
+    },
+    {
+      "text": "these limits but less than four gigabits",
+      "start": 970.44,
+      "duration": 6.66
+    },
+    {
+      "text": "per tonne of alpha emissions or less",
+      "start": 973.199,
+      "duration": 6.961
+    },
+    {
+      "text": "than 12 gigabits per ton as beta gamma",
+      "start": 977.1,
+      "duration": 5.82
+    },
+    {
+      "text": "and that's suitable for disposal at the",
+      "start": 980.16,
+      "duration": 4.739
+    },
+    {
+      "text": "lower level waste repository near drigg",
+      "start": 982.92,
+      "duration": 4.74
+    },
+    {
+      "text": "and if the West is has a higher activity",
+      "start": 984.899,
+      "duration": 4.141
+    },
+    {
+      "text": "than this",
+      "start": 987.66,
+      "duration": 5.34
+    },
+    {
+      "text": "um so uh that West is currently being",
+      "start": 989.04,
+      "duration": 6.419
+    },
+    {
+      "text": "stored and this waste will be disposed",
+      "start": 993.0,
+      "duration": 4.62
+    },
+    {
+      "text": "of in the future uh in some form of",
+      "start": 995.459,
+      "duration": 5.24
+    },
+    {
+      "text": "geological disposal",
+      "start": 997.62,
+      "duration": 3.079
+    },
+    {
+      "text": "so",
+      "start": 1001.519,
+      "duration": 3.421
+    },
+    {
+      "text": "short-lived and long-lived radioactive",
+      "start": 1002.839,
+      "duration": 4.44
+    },
+    {
+      "text": "waste so we have a distinction between",
+      "start": 1004.94,
+      "duration": 5.22
+    },
+    {
+      "text": "what we Define a shot lived a long-lived",
+      "start": 1007.279,
+      "duration": 5.161
+    },
+    {
+      "text": "waste which is relevant for disposal",
+      "start": 1010.16,
+      "duration": 4.56
+    },
+    {
+      "text": "considerations since short-lived",
+      "start": 1012.44,
+      "duration": 4.62
+    },
+    {
+      "text": "Isotopes may be suitable for interim",
+      "start": 1014.72,
+      "duration": 4.5
+    },
+    {
+      "text": "storage to allow for the radioactivity",
+      "start": 1017.06,
+      "duration": 4.68
+    },
+    {
+      "text": "to reduce the lower levels and to be",
+      "start": 1019.22,
+      "duration": 5.64
+    },
+    {
+      "text": "managed more easily and we've chosen the",
+      "start": 1021.74,
+      "duration": 5.599
+    },
+    {
+      "text": "limit of of 30 years to classify between",
+      "start": 1024.86,
+      "duration": 4.8
+    },
+    {
+      "text": "short-lived and long-lived and this",
+      "start": 1027.339,
+      "duration": 5.08
+    },
+    {
+      "text": "represents the half-life of cesium-137",
+      "start": 1029.66,
+      "duration": 6.659
+    },
+    {
+      "text": "which has a half-life of 30.17 years",
+      "start": 1032.419,
+      "duration": 6.481
+    },
+    {
+      "text": "long-lived ready nuclides such as things",
+      "start": 1036.319,
+      "duration": 6.721
+    },
+    {
+      "text": "like iodine 129 or carbon 14 have really",
+      "start": 1038.9,
+      "duration": 7.439
+    },
+    {
+      "text": "high Half-Life so 15.7 million years for",
+      "start": 1043.04,
+      "duration": 5.96
+    },
+    {
+      "text": "iodine and five thousand seven",
+      "start": 1046.339,
+      "duration": 5.521
+    },
+    {
+      "text": "hundred and thirty years for carbon 14.",
+      "start": 1049.0,
+      "duration": 5.74
+    },
+    {
+      "text": "and adding one two nine as well as one",
+      "start": 1051.86,
+      "duration": 4.74
+    },
+    {
+      "text": "of seven of the long-lived fission",
+      "start": 1054.74,
+      "duration": 2.88
+    },
+    {
+      "text": "products that are produced in",
+      "start": 1056.6,
+      "duration": 3.9
+    },
+    {
+      "text": "significant amounts and and it generates",
+      "start": 1057.62,
+      "duration": 6.66
+    },
+    {
+      "text": "yields of about 0.7 percent division of",
+      "start": 1060.5,
+      "duration": 6.679
+    },
+    {
+      "text": "u235",
+      "start": 1064.28,
+      "duration": 2.899
+    },
+    {
+      "text": "so",
+      "start": 1071.0,
+      "duration": 2.94
+    },
+    {
+      "text": "um what does",
+      "start": 1072.62,
+      "duration": 4.2
+    },
+    {
+      "text": "it look like so",
+      "start": 1073.94,
+      "duration": 5.64
+    },
+    {
+      "text": "um this takes many forms depend upon the",
+      "start": 1076.82,
+      "duration": 5.88
+    },
+    {
+      "text": "physical and chemical characteristics so",
+      "start": 1079.58,
+      "duration": 6.36
+    },
+    {
+      "text": "packaging as well and which is also",
+      "start": 1082.7,
+      "duration": 6.599
+    },
+    {
+      "text": "dependent on red logical characteristics",
+      "start": 1085.94,
+      "duration": 5.16
+    },
+    {
+      "text": "um greatly alter the appearance and",
+      "start": 1089.299,
+      "duration": 3.961
+    },
+    {
+      "text": "handling properties so the girl is",
+      "start": 1091.1,
+      "duration": 4.56
+    },
+    {
+      "text": "basically to move from a dispersed",
+      "start": 1093.26,
+      "duration": 5.46
+    },
+    {
+      "text": "uncontrolled unpredictable material to a",
+      "start": 1095.66,
+      "duration": 5.639
+    },
+    {
+      "text": "secure Clean safe waste package with",
+      "start": 1098.72,
+      "duration": 5.459
+    },
+    {
+      "text": "predictable performance in a disposable",
+      "start": 1101.299,
+      "duration": 6.061
+    },
+    {
+      "text": "environment so nuclear waste which is",
+      "start": 1104.179,
+      "duration": 5.101
+    },
+    {
+      "text": "not undergone conditioning or treatment",
+      "start": 1107.36,
+      "duration": 4.439
+    },
+    {
+      "text": "is known as raw waste",
+      "start": 1109.28,
+      "duration": 4.019
+    },
+    {
+      "text": "and",
+      "start": 1111.799,
+      "duration": 3.541
+    },
+    {
+      "text": "so what it should like when it's been",
+      "start": 1113.299,
+      "duration": 4.141
+    },
+    {
+      "text": "properly disposed of is that it goes",
+      "start": 1115.34,
+      "duration": 3.98
+    },
+    {
+      "text": "into well packaged clean and safe",
+      "start": 1117.44,
+      "duration": 6.44
+    },
+    {
+      "text": "packages so you can see here uh the",
+      "start": 1119.32,
+      "duration": 7.42
+    },
+    {
+      "text": "photographs on the slide so the top left",
+      "start": 1123.88,
+      "duration": 6.58
+    },
+    {
+      "text": "is the the Barclay volts the bottom left",
+      "start": 1126.74,
+      "duration": 6.6
+    },
+    {
+      "text": "is a sellerfield fuel pond",
+      "start": 1130.46,
+      "duration": 6.3
+    },
+    {
+      "text": "the top right is another Barclay volt um",
+      "start": 1133.34,
+      "duration": 6.9
+    },
+    {
+      "text": "West processed into 500 liter stainless",
+      "start": 1136.76,
+      "duration": 5.52
+    },
+    {
+      "text": "steel drums containing intermediate",
+      "start": 1140.24,
+      "duration": 3.72
+    },
+    {
+      "text": "level waste",
+      "start": 1142.28,
+      "duration": 5.22
+    },
+    {
+      "text": "um and then we've also got a um another",
+      "start": 1143.96,
+      "duration": 4.62
+    },
+    {
+      "text": "one",
+      "start": 1147.5,
+      "duration": 2.76
+    },
+    {
+      "text": "um on the",
+      "start": 1148.58,
+      "duration": 5.099
+    },
+    {
+      "text": "sad entry a diagram cut through we can't",
+      "start": 1150.26,
+      "duration": 5.4
+    },
+    {
+      "text": "see that one a bottom right is the 500",
+      "start": 1153.679,
+      "duration": 5.221
+    },
+    {
+      "text": "liter drum and with the uh showing that",
+      "start": 1155.66,
+      "duration": 5.58
+    },
+    {
+      "text": "what a package looks like",
+      "start": 1158.9,
+      "duration": 5.22
+    },
+    {
+      "text": "um containing ilw",
+      "start": 1161.24,
+      "duration": 5.88
+    },
+    {
+      "text": "so",
+      "start": 1164.12,
+      "duration": 3.0
+    },
+    {
+      "text": "as well there's some more pictures here",
+      "start": 1167.36,
+      "duration": 5.4
+    },
+    {
+      "text": "so West is not often neatly and clearly",
+      "start": 1169.1,
+      "duration": 6.0
+    },
+    {
+      "text": "labeled so we have Drums of what we call",
+      "start": 1172.76,
+      "duration": 4.5
+    },
+    {
+      "text": "stuff and which is miscellaneous",
+      "start": 1175.1,
+      "duration": 5.819
+    },
+    {
+      "text": "radioactive waste so used reactor fuel",
+      "start": 1177.26,
+      "duration": 6.36
+    },
+    {
+      "text": "is stored in fuel storage ponds and",
+      "start": 1180.919,
+      "duration": 4.62
+    },
+    {
+      "text": "which are large lagoons and the water",
+      "start": 1183.62,
+      "duration": 4.62
+    },
+    {
+      "text": "provides reduction Shield infant Neutron",
+      "start": 1185.539,
+      "duration": 5.161
+    },
+    {
+      "text": "emission these ponds are Decades of",
+      "start": 1188.24,
+      "duration": 5.1
+    },
+    {
+      "text": "history and Records May either be",
+      "start": 1190.7,
+      "duration": 4.44
+    },
+    {
+      "text": "missing or we have missing information",
+      "start": 1193.34,
+      "duration": 4.26
+    },
+    {
+      "text": "or it may be difficult to validate the",
+      "start": 1195.14,
+      "duration": 5.34
+    },
+    {
+      "text": "information unknown material as well may",
+      "start": 1197.6,
+      "duration": 6.18
+    },
+    {
+      "text": "be stored on nucleosites so you can see",
+      "start": 1200.48,
+      "duration": 6.18
+    },
+    {
+      "text": "on the top left is a shaft at the dunray",
+      "start": 1203.78,
+      "duration": 5.88
+    },
+    {
+      "text": "site",
+      "start": 1206.66,
+      "duration": 3.0
+    },
+    {
+      "text": "um the bottom left is a bunker five at",
+      "start": 1209.72,
+      "duration": 7.079
+    },
+    {
+      "text": "hunterson air of old radioactive",
+      "start": 1213.98,
+      "duration": 4.559
+    },
+    {
+      "text": "graphite and metallic wish retrieved",
+      "start": 1216.799,
+      "duration": 3.661
+    },
+    {
+      "text": "from a solid active waste bunker",
+      "start": 1218.539,
+      "duration": 5.101
+    },
+    {
+      "text": "retrieval project the top right shows a",
+      "start": 1220.46,
+      "duration": 5.4
+    },
+    {
+      "text": "solar field curling Pond all in spent",
+      "start": 1223.64,
+      "duration": 5.94
+    },
+    {
+      "text": "nuclear fuels in stillages and and the",
+      "start": 1225.86,
+      "duration": 6.0
+    },
+    {
+      "text": "bottom right is a Bradwell",
+      "start": 1229.58,
+      "duration": 5.88
+    },
+    {
+      "text": "decommissioning waste which is swath",
+      "start": 1231.86,
+      "duration": 7.16
+    },
+    {
+      "text": "from a reactor fuel",
+      "start": 1235.46,
+      "duration": 3.56
+    },
+    {
+      "text": "so nuclear waste inventory",
+      "start": 1240.5,
+      "duration": 7.26
+    },
+    {
+      "text": "so just to say that",
+      "start": 1244.64,
+      "duration": 5.76
+    },
+    {
+      "text": "the total volume of radioactive waste",
+      "start": 1247.76,
+      "duration": 5.22
+    },
+    {
+      "text": "that exists today or is forecast to be",
+      "start": 1250.4,
+      "duration": 4.58
+    },
+    {
+      "text": "produced is somewhere in the region of",
+      "start": 1252.98,
+      "duration": 4.92
+    },
+    {
+      "text": "4.56 million cubic meters",
+      "start": 1254.98,
+      "duration": 5.559
+    },
+    {
+      "text": "and this is equivalent to about 4.9",
+      "start": 1257.9,
+      "duration": 6.659
+    },
+    {
+      "text": "million tons around uh 4.3 million cubic",
+      "start": 1260.539,
+      "duration": 6.061
+    },
+    {
+      "text": "meters have already been produced which",
+      "start": 1264.559,
+      "duration": 5.221
+    },
+    {
+      "text": "equates to the uh 96 of West have been",
+      "start": 1266.6,
+      "duration": 5.22
+    },
+    {
+      "text": "generated there is a fair the four",
+      "start": 1269.78,
+      "duration": 4.259
+    },
+    {
+      "text": "percent to be produced based on the",
+      "start": 1271.82,
+      "duration": 5.04
+    },
+    {
+      "text": "current nuclear facilities so this",
+      "start": 1274.039,
+      "duration": 5.701
+    },
+    {
+      "text": "doesn't include future ones the largest",
+      "start": 1276.86,
+      "duration": 4.5
+    },
+    {
+      "text": "production of nuclear waste has come",
+      "start": 1279.74,
+      "duration": 4.08
+    },
+    {
+      "text": "from the operations at seller field and",
+      "start": 1281.36,
+      "duration": 4.38
+    },
+    {
+      "text": "the magnox nuclear Fleet as well has",
+      "start": 1283.82,
+      "duration": 3.239
+    },
+    {
+      "text": "generated a significant amount of",
+      "start": 1285.74,
+      "duration": 4.62
+    },
+    {
+      "text": "nuclear waste included from uh Advanced",
+      "start": 1287.059,
+      "duration": 5.1
+    },
+    {
+      "text": "classical reactors and pressurized water",
+      "start": 1290.36,
+      "duration": 4.699
+    },
+    {
+      "text": "reactor operations",
+      "start": 1292.159,
+      "duration": 2.9
+    },
+    {
+      "text": "so high level waste is generated from",
+      "start": 1297.559,
+      "duration": 5.041
+    },
+    {
+      "text": "the reprocessing of spent nuclear fuel",
+      "start": 1300.919,
+      "duration": 4.5
+    },
+    {
+      "text": "at seller field and it is initially",
+      "start": 1302.6,
+      "duration": 5.16
+    },
+    {
+      "text": "produced as a concentrated nitric acid",
+      "start": 1305.419,
+      "duration": 4.921
+    },
+    {
+      "text": "solution containing waste fission",
+      "start": 1307.76,
+      "duration": 3.899
+    },
+    {
+      "text": "products",
+      "start": 1310.34,
+      "duration": 5.76
+    },
+    {
+      "text": "the 2019 inventory of the of this waste",
+      "start": 1311.659,
+      "duration": 7.741
+    },
+    {
+      "text": "includes the nitric acid Solutions uh",
+      "start": 1316.1,
+      "duration": 5.04
+    },
+    {
+      "text": "awaiting conditioning in the west",
+      "start": 1319.4,
+      "duration": 4.86
+    },
+    {
+      "text": "vitrification plants some soluble uh",
+      "start": 1321.14,
+      "duration": 4.86
+    },
+    {
+      "text": "some insoluble fission products that",
+      "start": 1324.26,
+      "duration": 3.96
+    },
+    {
+      "text": "settle in storage tanks tank liquor eels",
+      "start": 1326.0,
+      "duration": 4.799
+    },
+    {
+      "text": "and also the the glass product of",
+      "start": 1328.22,
+      "duration": 4.62
+    },
+    {
+      "text": "conditioning and small quantities of",
+      "start": 1330.799,
+      "duration": 4.561
+    },
+    {
+      "text": "contaminated plant items as well so",
+      "start": 1332.84,
+      "duration": 5.48
+    },
+    {
+      "text": "mostly metallic and ceramic in material",
+      "start": 1335.36,
+      "duration": 6.66
+    },
+    {
+      "text": "so intermediate level waste",
+      "start": 1338.32,
+      "duration": 7.239
+    },
+    {
+      "text": "so the magic components are steel",
+      "start": 1342.02,
+      "duration": 6.659
+    },
+    {
+      "text": "graphite concrete cement sand sludge",
+      "start": 1345.559,
+      "duration": 5.821
+    },
+    {
+      "text": "iron exchange resin and flocculent",
+      "start": 1348.679,
+      "duration": 4.801
+    },
+    {
+      "text": "there is a wide range of Steel items",
+      "start": 1351.38,
+      "duration": 4.14
+    },
+    {
+      "text": "including plant anti items and Equipment",
+      "start": 1353.48,
+      "duration": 5.1
+    },
+    {
+      "text": "fuel cladding and wrecked components as",
+      "start": 1355.52,
+      "duration": 5.22
+    },
+    {
+      "text": "well most graphite is in the form of",
+      "start": 1358.58,
+      "duration": 5.64
+    },
+    {
+      "text": "moderator blocks from the first stage of",
+      "start": 1360.74,
+      "duration": 6.299
+    },
+    {
+      "text": "react to these monthly at magnox and AGR",
+      "start": 1364.22,
+      "duration": 6.02
+    },
+    {
+      "text": "power stations the majority of West",
+      "start": 1367.039,
+      "duration": 6.361
+    },
+    {
+      "text": "reported as cementation material is",
+      "start": 1370.24,
+      "duration": 5.08
+    },
+    {
+      "text": "cement associated with conditioning of",
+      "start": 1373.4,
+      "duration": 4.62
+    },
+    {
+      "text": "waste the remain debt is mostly higher",
+      "start": 1375.32,
+      "duration": 4.8
+    },
+    {
+      "text": "active concrete from decommissioning of",
+      "start": 1378.02,
+      "duration": 3.12
+    },
+    {
+      "text": "buildings",
+      "start": 1380.12,
+      "duration": 3.419
+    },
+    {
+      "text": "and this is obviously defined with a",
+      "start": 1381.14,
+      "duration": 6.0
+    },
+    {
+      "text": "specific activity above 12 gigabytes per",
+      "start": 1383.539,
+      "duration": 6.481
+    },
+    {
+      "text": "ton measured in beta gamma radioactivity",
+      "start": 1387.14,
+      "duration": 7.62
+    },
+    {
+      "text": "emissions or four gigabytes per ton of",
+      "start": 1390.02,
+      "duration": 8.58
+    },
+    {
+      "text": "alpha emissions and it generally has a",
+      "start": 1394.76,
+      "duration": 6.6
+    },
+    {
+      "text": "dose rate of greater than two millisieve",
+      "start": 1398.6,
+      "duration": 4.74
+    },
+    {
+      "text": "bets an hour and requires some formal",
+      "start": 1401.36,
+      "duration": 4.199
+    },
+    {
+      "text": "shielding but there's no requirement for",
+      "start": 1403.34,
+      "duration": 5.06
+    },
+    {
+      "text": "heat dissipation",
+      "start": 1405.559,
+      "duration": 2.841
+    },
+    {
+      "text": "so in terms of low level West the major",
+      "start": 1409.52,
+      "duration": 6.0
+    },
+    {
+      "text": "components of lower level West are",
+      "start": 1413.78,
+      "duration": 3.899
+    },
+    {
+      "text": "generally building Rubble soil and steel",
+      "start": 1415.52,
+      "duration": 6.0
+    },
+    {
+      "text": "items such as framework uh pipe work and",
+      "start": 1417.679,
+      "duration": 5.581
+    },
+    {
+      "text": "reinforcements from the dismantling and",
+      "start": 1421.52,
+      "duration": 3.96
+    },
+    {
+      "text": "demolition of nuclear reactors and other",
+      "start": 1423.26,
+      "duration": 4.14
+    },
+    {
+      "text": "nuclear facilities as well and the",
+      "start": 1425.48,
+      "duration": 5.04
+    },
+    {
+      "text": "cleanup of nucleosides low level waste",
+      "start": 1427.4,
+      "duration": 5.34
+    },
+    {
+      "text": "comprises of miscellaneous contaminated",
+      "start": 1430.52,
+      "duration": 4.44
+    },
+    {
+      "text": "waste from operations of nuclear",
+      "start": 1432.74,
+      "duration": 4.38
+    },
+    {
+      "text": "facilities which is mainly scrap metal",
+      "start": 1434.96,
+      "duration": 4.56
+    },
+    {
+      "text": "plastic and paper",
+      "start": 1437.12,
+      "duration": 4.919
+    },
+    {
+      "text": "um and Lola West contains enough",
+      "start": 1439.52,
+      "duration": 4.5
+    },
+    {
+      "text": "radioactive material to require action",
+      "start": 1442.039,
+      "duration": 4.321
+    },
+    {
+      "text": "for protection of people but not so much",
+      "start": 1444.02,
+      "duration": 4.92
+    },
+    {
+      "text": "that it requires shielding and handling",
+      "start": 1446.36,
+      "duration": 5.179
+    },
+    {
+      "text": "off storage",
+      "start": 1448.94,
+      "duration": 2.599
+    },
+    {
+      "text": "so very low of a waste so the major",
+      "start": 1451.82,
+      "duration": 4.8
+    },
+    {
+      "text": "components of very low level waste are",
+      "start": 1454.64,
+      "duration": 3.899
+    },
+    {
+      "text": "building Structural Materials so",
+      "start": 1456.62,
+      "duration": 4.559
+    },
+    {
+      "text": "principally concrete brick metal and",
+      "start": 1458.539,
+      "duration": 4.741
+    },
+    {
+      "text": "other materials from dismantling and",
+      "start": 1461.179,
+      "duration": 4.561
+    },
+    {
+      "text": "demolitional nuclear facilities there",
+      "start": 1463.28,
+      "duration": 4.62
+    },
+    {
+      "text": "are also small quantities of excavated",
+      "start": 1465.74,
+      "duration": 4.38
+    },
+    {
+      "text": "soil from construction and demolition",
+      "start": 1467.9,
+      "duration": 4.759
+    },
+    {
+      "text": "activities",
+      "start": 1470.12,
+      "duration": 2.539
+    },
+    {
+      "text": "so some of the key radio new clouds",
+      "start": 1473.6,
+      "duration": 3.12
+    },
+    {
+      "text": "which are quite challenging for",
+      "start": 1475.34,
+      "duration": 4.8
+    },
+    {
+      "text": "treatment and immobilization and there",
+      "start": 1476.72,
+      "duration": 6.66
+    },
+    {
+      "text": "there's a a range of radio nuclides",
+      "start": 1480.14,
+      "duration": 4.74
+    },
+    {
+      "text": "which are either easy to measure",
+      "start": 1483.38,
+      "duration": 4.02
+    },
+    {
+      "text": "difficult to measure or impossible to",
+      "start": 1484.88,
+      "duration": 5.46
+    },
+    {
+      "text": "measure spent nuclear fuel contains",
+      "start": 1487.4,
+      "duration": 5.399
+    },
+    {
+      "text": "volatile radionuclides as well highly",
+      "start": 1490.34,
+      "duration": 4.62
+    },
+    {
+      "text": "active gamma and neutron emitters and",
+      "start": 1492.799,
+      "duration": 3.661
+    },
+    {
+      "text": "other radioactive materials that",
+      "start": 1494.96,
+      "duration": 3.68
+    },
+    {
+      "text": "currently have no plan future use",
+      "start": 1496.46,
+      "duration": 4.98
+    },
+    {
+      "text": "volatile and Long live radio Clydes are",
+      "start": 1498.64,
+      "duration": 4.36
+    },
+    {
+      "text": "very very challenging to treat and",
+      "start": 1501.44,
+      "duration": 5.16
+    },
+    {
+      "text": "prevent further future release so uh",
+      "start": 1503.0,
+      "duration": 6.6
+    },
+    {
+      "text": "Radioactive nuclides such as adding 129",
+      "start": 1506.6,
+      "duration": 4.68
+    },
+    {
+      "text": "and adding 131",
+      "start": 1509.6,
+      "duration": 4.26
+    },
+    {
+      "text": "adding 129 is a Long Live red new Cloud",
+      "start": 1511.28,
+      "duration": 5.46
+    },
+    {
+      "text": "whereas adding 131 as a half-life of",
+      "start": 1513.86,
+      "duration": 5.1
+    },
+    {
+      "text": "about eight hours so we'll Decay very",
+      "start": 1516.74,
+      "duration": 4.62
+    },
+    {
+      "text": "quickly so this allows for spent feel to",
+      "start": 1518.96,
+      "duration": 4.56
+    },
+    {
+      "text": "be stored in storage ponds for a minimum",
+      "start": 1521.36,
+      "duration": 4.02
+    },
+    {
+      "text": "of six months before requiring",
+      "start": 1523.52,
+      "duration": 3.96
+    },
+    {
+      "text": "reprocessing to allow",
+      "start": 1525.38,
+      "duration": 3.6
+    },
+    {
+      "text": "um you know volatile radian and clients",
+      "start": 1527.48,
+      "duration": 3.14
+    },
+    {
+      "text": "such as",
+      "start": 1528.98,
+      "duration": 4.199
+    },
+    {
+      "text": "rd1312 decay way",
+      "start": 1530.62,
+      "duration": 4.659
+    },
+    {
+      "text": "tritium as well",
+      "start": 1533.179,
+      "duration": 5.041
+    },
+    {
+      "text": "um is a beta emitter so it's used in",
+      "start": 1535.279,
+      "duration": 4.5
+    },
+    {
+      "text": "significant abundances such as things",
+      "start": 1538.22,
+      "duration": 4.02
+    },
+    {
+      "text": "like can do nuclear actors and fusion",
+      "start": 1539.779,
+      "duration": 4.741
+    },
+    {
+      "text": "reactors and but it's generally a low",
+      "start": 1542.24,
+      "duration": 4.26
+    },
+    {
+      "text": "abundance byproduct in normal operations",
+      "start": 1544.52,
+      "duration": 4.68
+    },
+    {
+      "text": "of nuclear reactors however it is highly",
+      "start": 1546.5,
+      "duration": 5.22
+    },
+    {
+      "text": "mobile where it is found and it's",
+      "start": 1549.2,
+      "duration": 4.14
+    },
+    {
+      "text": "classified as a short-lived ready Cloud",
+      "start": 1551.72,
+      "duration": 3.54
+    },
+    {
+      "text": "because it has a half-life for 12.3",
+      "start": 1553.34,
+      "duration": 5.459
+    },
+    {
+      "text": "years at Carbon 14 as well is also a",
+      "start": 1555.26,
+      "duration": 6.6
+    },
+    {
+      "text": "beta emitter This is highly mobile and",
+      "start": 1558.799,
+      "duration": 5.041
+    },
+    {
+      "text": "it's generated in graphite moderator",
+      "start": 1561.86,
+      "duration": 4.799
+    },
+    {
+      "text": "reactors such as agrs gamma emitters",
+      "start": 1563.84,
+      "duration": 7.199
+    },
+    {
+      "text": "such as Cobalt 60 amerism241 and cc137",
+      "start": 1566.659,
+      "duration": 6.541
+    },
+    {
+      "text": "are generated in significant quantities",
+      "start": 1571.039,
+      "duration": 4.26
+    },
+    {
+      "text": "during thermal fission in nuclear power",
+      "start": 1573.2,
+      "duration": 3.3
+    },
+    {
+      "text": "generation",
+      "start": 1575.299,
+      "duration": 4.081
+    },
+    {
+      "text": "and you may not be aware and but it is",
+      "start": 1576.5,
+      "duration": 4.74
+    },
+    {
+      "text": "recommended that everyone has at least",
+      "start": 1579.38,
+      "duration": 4.62
+    },
+    {
+      "text": "one source of amerism241 in their home",
+      "start": 1581.24,
+      "duration": 5.7
+    },
+    {
+      "text": "in the form of a smoke detector so a",
+      "start": 1584.0,
+      "duration": 5.22
+    },
+    {
+      "text": "smoke detector typically contains five",
+      "start": 1586.94,
+      "duration": 5.339
+    },
+    {
+      "text": "milligrams of amritium 241 which is",
+      "start": 1589.22,
+      "duration": 5.699
+    },
+    {
+      "text": "essential for Alpha emission to prevent",
+      "start": 1592.279,
+      "duration": 5.101
+    },
+    {
+      "text": "the smoke detector alarm sounding so",
+      "start": 1594.919,
+      "duration": 5.821
+    },
+    {
+      "text": "obviously uh when you do have a fire the",
+      "start": 1597.38,
+      "duration": 5.34
+    },
+    {
+      "text": "dust particles enter the smoke detector",
+      "start": 1600.74,
+      "duration": 3.96
+    },
+    {
+      "text": "the alpha emission is interrupted and",
+      "start": 1602.72,
+      "duration": 4.14
+    },
+    {
+      "text": "the sector then goes into alarm",
+      "start": 1604.7,
+      "duration": 5.7
+    },
+    {
+      "text": "a high activity such as",
+      "start": 1606.86,
+      "duration": 5.819
+    },
+    {
+      "text": "um radio nuclear such as strontium 90",
+      "start": 1610.4,
+      "duration": 4.68
+    },
+    {
+      "text": "which is a beta emitter and produced",
+      "start": 1612.679,
+      "duration": 4.261
+    },
+    {
+      "text": "during nuclear fission in significant",
+      "start": 1615.08,
+      "duration": 5.04
+    },
+    {
+      "text": "quantities and it's Radioactive",
+      "start": 1616.94,
+      "duration": 5.76
+    },
+    {
+      "text": "activity can be masks where where",
+      "start": 1620.12,
+      "duration": 3.96
+    },
+    {
+      "text": "there's in the presence of other gamma",
+      "start": 1622.7,
+      "duration": 2.64
+    },
+    {
+      "text": "emitters",
+      "start": 1624.08,
+      "duration": 4.199
+    },
+    {
+      "text": "um and I'm also going to be uh talking a",
+      "start": 1625.34,
+      "duration": 4.86
+    },
+    {
+      "text": "bit more about uranium and plutonium",
+      "start": 1628.279,
+      "duration": 3.121
+    },
+    {
+      "text": "they'll be covered later in this",
+      "start": 1630.2,
+      "duration": 3.62
+    },
+    {
+      "text": "presentation",
+      "start": 1631.4,
+      "duration": 2.42
+    },
+    {
+      "text": "so in terms of the the West hierarchy",
+      "start": 1637.039,
+      "duration": 7.441
+    },
+    {
+      "text": "so the adoption of the waste hierarchy",
+      "start": 1641.6,
+      "duration": 7.14
+    },
+    {
+      "text": "uh was embedded in West in uh England",
+      "start": 1644.48,
+      "duration": 8.16
+    },
+    {
+      "text": "and Wales from regulation in 2011 and",
+      "start": 1648.74,
+      "duration": 5.819
+    },
+    {
+      "text": "the UK policy for the management of",
+      "start": 1652.64,
+      "duration": 3.72
+    },
+    {
+      "text": "solid liquid and gaseous radioactive",
+      "start": 1654.559,
+      "duration": 5.1
+    },
+    {
+      "text": "waste so this is a simple hierarchy to",
+      "start": 1656.36,
+      "duration": 5.76
+    },
+    {
+      "text": "prevent the generation of waste minimize",
+      "start": 1659.659,
+      "duration": 6.0
+    },
+    {
+      "text": "waste generation either reuse or recycle",
+      "start": 1662.12,
+      "duration": 5.1
+    },
+    {
+      "text": "radioactive materials where this is",
+      "start": 1665.659,
+      "duration": 3.481
+    },
+    {
+      "text": "possible and only disperse of",
+      "start": 1667.22,
+      "duration": 6.079
+    },
+    {
+      "text": "radioactive wastes as the last resort",
+      "start": 1669.14,
+      "duration": 4.159
+    },
+    {
+      "text": "so",
+      "start": 1674.12,
+      "duration": 3.84
+    },
+    {
+      "text": "the benefits of applying the waste",
+      "start": 1675.679,
+      "duration": 5.401
+    },
+    {
+      "text": "hierarchy so there are several benefits",
+      "start": 1677.96,
+      "duration": 5.459
+    },
+    {
+      "text": "highlighted in the slide to apply in the",
+      "start": 1681.08,
+      "duration": 4.32
+    },
+    {
+      "text": "west hierarchy which includes both",
+      "start": 1683.419,
+      "duration": 5.101
+    },
+    {
+      "text": "hazardous and radioactive waste so other",
+      "start": 1685.4,
+      "duration": 5.519
+    },
+    {
+      "text": "key factors as well which are applied to",
+      "start": 1688.52,
+      "duration": 5.279
+    },
+    {
+      "text": "nuclear waste management the term as low",
+      "start": 1690.919,
+      "duration": 6.781
+    },
+    {
+      "text": "as reasonably practicable so a lap a",
+      "start": 1693.799,
+      "duration": 5.521
+    },
+    {
+      "text": "garden states that the requirement for",
+      "start": 1697.7,
+      "duration": 4.14
+    },
+    {
+      "text": "risks to build a lap is fundamental and",
+      "start": 1699.32,
+      "duration": 4.14
+    },
+    {
+      "text": "applies to all activities within the",
+      "start": 1701.84,
+      "duration": 3.98
+    },
+    {
+      "text": "scope of health and safety at work act",
+      "start": 1703.46,
+      "duration": 5.04
+    },
+    {
+      "text": "1974. this is important as there's a",
+      "start": 1705.82,
+      "duration": 4.599
+    },
+    {
+      "text": "need to ensure that licensees meet the",
+      "start": 1708.5,
+      "duration": 4.679
+    },
+    {
+      "text": "requirements where this is applied",
+      "start": 1710.419,
+      "duration": 4.62
+    },
+    {
+      "text": "um in simple terms it's requirement to",
+      "start": 1713.179,
+      "duration": 3.961
+    },
+    {
+      "text": "take all measures to reduce risk where",
+      "start": 1715.039,
+      "duration": 4.861
+    },
+    {
+      "text": "doing so is reasonable in most cases",
+      "start": 1717.14,
+      "duration": 4.44
+    },
+    {
+      "text": "this is not done through an explicit",
+      "start": 1719.9,
+      "duration": 5.82
+    },
+    {
+      "text": "comparison of costs uh and benefit but",
+      "start": 1721.58,
+      "duration": 6.0
+    },
+    {
+      "text": "rather by applying establish relevant",
+      "start": 1725.72,
+      "duration": 4.14
+    },
+    {
+      "text": "good practices and standards the",
+      "start": 1727.58,
+      "duration": 4.14
+    },
+    {
+      "text": "development of relevant good practices",
+      "start": 1729.86,
+      "duration": 4.22
+    },
+    {
+      "text": "and standards including a lot of con",
+      "start": 1731.72,
+      "duration": 5.22
+    },
+    {
+      "text": "considerations in so many cases meeting",
+      "start": 1734.08,
+      "duration": 4.3
+    },
+    {
+      "text": "them with sufficient",
+      "start": 1736.94,
+      "duration": 3.839
+    },
+    {
+      "text": "in other cases either where standards",
+      "start": 1738.38,
+      "duration": 5.22
+    },
+    {
+      "text": "are relevant uh good practice uh less",
+      "start": 1740.779,
+      "duration": 5.221
+    },
+    {
+      "text": "evident or not fully applicable the onus",
+      "start": 1743.6,
+      "duration": 4.86
+    },
+    {
+      "text": "is on the licensee to implement measures",
+      "start": 1746.0,
+      "duration": 4.919
+    },
+    {
+      "text": "to the point where the costs of any",
+      "start": 1748.46,
+      "duration": 4.199
+    },
+    {
+      "text": "additional measures",
+      "start": 1750.919,
+      "duration": 4.801
+    },
+    {
+      "text": "um in terms of you know uh money or the",
+      "start": 1752.659,
+      "duration": 5.701
+    },
+    {
+      "text": "time control to all of the effort would",
+      "start": 1755.72,
+      "duration": 5.339
+    },
+    {
+      "text": "be grossly disproportionate to the fair",
+      "start": 1758.36,
+      "duration": 4.08
+    },
+    {
+      "text": "the risk reduction that would be",
+      "start": 1761.059,
+      "duration": 2.701
+    },
+    {
+      "text": "achieved",
+      "start": 1762.44,
+      "duration": 3.839
+    },
+    {
+      "text": "there's another term so best available",
+      "start": 1763.76,
+      "duration": 6.24
+    },
+    {
+      "text": "uh technique so bats this means the",
+      "start": 1766.279,
+      "duration": 5.581
+    },
+    {
+      "text": "latest stage of the development of",
+      "start": 1770.0,
+      "duration": 4.2
+    },
+    {
+      "text": "processes facilities or methods of",
+      "start": 1771.86,
+      "duration": 4.98
+    },
+    {
+      "text": "operation which is practicable suitable",
+      "start": 1774.2,
+      "duration": 4.32
+    },
+    {
+      "text": "and appropriate to limit the waste",
+      "start": 1776.84,
+      "duration": 4.68
+    },
+    {
+      "text": "Horizons and disposals so back guidance",
+      "start": 1778.52,
+      "duration": 4.8
+    },
+    {
+      "text": "states that before granting off",
+      "start": 1781.52,
+      "duration": 3.899
+    },
+    {
+      "text": "signifying any variation and",
+      "start": 1783.32,
+      "duration": 4.92
+    },
+    {
+      "text": "authorization uh the appropriate",
+      "start": 1785.419,
+      "duration": 5.101
+    },
+    {
+      "text": "environment agency will wish to ensure",
+      "start": 1788.24,
+      "duration": 4.08
+    },
+    {
+      "text": "that a systematic and proportional",
+      "start": 1790.52,
+      "duration": 4.5
+    },
+    {
+      "text": "examination has been made of the options",
+      "start": 1792.32,
+      "duration": 5.339
+    },
+    {
+      "text": "for Waste Management have in regards to",
+      "start": 1795.02,
+      "duration": 4.8
+    },
+    {
+      "text": "the West hierarchy and that the waste",
+      "start": 1797.659,
+      "duration": 4.441
+    },
+    {
+      "text": "management strategy chosen represents",
+      "start": 1799.82,
+      "duration": 5.219
+    },
+    {
+      "text": "the Optimum to provide a proper",
+      "start": 1802.1,
+      "duration": 4.079
+    },
+    {
+      "text": "protection for people and the",
+      "start": 1805.039,
+      "duration": 3.301
+    },
+    {
+      "text": "environment Waste Management strategies",
+      "start": 1806.179,
+      "duration": 3.961
+    },
+    {
+      "text": "should be determined by the application",
+      "start": 1808.34,
+      "duration": 4.559
+    },
+    {
+      "text": "of bat or best practical means as",
+      "start": 1810.14,
+      "duration": 6.68
+    },
+    {
+      "text": "appropriate to the legislative regime",
+      "start": 1812.899,
+      "duration": 6.9
+    },
+    {
+      "text": "so in terms of the waste management life",
+      "start": 1816.82,
+      "duration": 4.0
+    },
+    {
+      "text": "cycle",
+      "start": 1819.799,
+      "duration": 3.421
+    },
+    {
+      "text": "where nuclear waste is generated this",
+      "start": 1820.82,
+      "duration": 4.14
+    },
+    {
+      "text": "will dictate its radioactive composition",
+      "start": 1823.22,
+      "duration": 4.079
+    },
+    {
+      "text": "known as the radioactive Western",
+      "start": 1824.96,
+      "duration": 5.099
+    },
+    {
+      "text": "fingerprint pre-treatment of nuclear",
+      "start": 1827.299,
+      "duration": 4.561
+    },
+    {
+      "text": "waste by the means of sorting",
+      "start": 1830.059,
+      "duration": 4.86
+    },
+    {
+      "text": "segregation conditioning and containing",
+      "start": 1831.86,
+      "duration": 5.76
+    },
+    {
+      "text": "waste generally nuclear waste may be",
+      "start": 1834.919,
+      "duration": 4.441
+    },
+    {
+      "text": "categorized by the predominant",
+      "start": 1837.62,
+      "duration": 3.84
+    },
+    {
+      "text": "short-lived and long-lived radio Clydes",
+      "start": 1839.36,
+      "duration": 4.5
+    },
+    {
+      "text": "for West containing shortly for red new",
+      "start": 1841.46,
+      "duration": 3.9
+    },
+    {
+      "text": "clouds it's possible to allow for",
+      "start": 1843.86,
+      "duration": 4.199
+    },
+    {
+      "text": "short-term Decay during storage",
+      "start": 1845.36,
+      "duration": 4.799
+    },
+    {
+      "text": "for example as mentioned use",
+      "start": 1848.059,
+      "duration": 4.141
+    },
+    {
+      "text": "nucleophiles stored over six months plan",
+      "start": 1850.159,
+      "duration": 3.961
+    },
+    {
+      "text": "to be reprocessed to allow for the care",
+      "start": 1852.2,
+      "duration": 3.78
+    },
+    {
+      "text": "of item 131",
+      "start": 1854.12,
+      "duration": 3.96
+    },
+    {
+      "text": "West containing long they've read the",
+      "start": 1855.98,
+      "duration": 4.5
+    },
+    {
+      "text": "new Clydes will require treatment and",
+      "start": 1858.08,
+      "duration": 5.16
+    },
+    {
+      "text": "conditioning to minimize the waste at",
+      "start": 1860.48,
+      "duration": 4.86
+    },
+    {
+      "text": "volume of waste generated and to prevent",
+      "start": 1863.24,
+      "duration": 4.62
+    },
+    {
+      "text": "ready nuclears from being ingested and",
+      "start": 1865.34,
+      "duration": 4.439
+    },
+    {
+      "text": "healed absorbed to cause harm to people",
+      "start": 1867.86,
+      "duration": 4.699
+    },
+    {
+      "text": "in the environment",
+      "start": 1869.779,
+      "duration": 2.78
+    },
+    {
+      "text": "and the main West Horizons so the major",
+      "start": 1874.039,
+      "duration": 5.52
+    },
+    {
+      "text": "categories of liquid and solid wastes",
+      "start": 1877.22,
+      "duration": 4.559
+    },
+    {
+      "text": "arising from nickel industry",
+      "start": 1879.559,
+      "duration": 4.681
+    },
+    {
+      "text": "um at the shop listed them in this slide",
+      "start": 1881.779,
+      "duration": 5.78
+    },
+    {
+      "text": "so we have aqueous liquids organic",
+      "start": 1884.24,
+      "duration": 6.179
+    },
+    {
+      "text": "liquids solids which are categorized as",
+      "start": 1887.559,
+      "duration": 5.141
+    },
+    {
+      "text": "either compactable or non-compactable",
+      "start": 1890.419,
+      "duration": 4.441
+    },
+    {
+      "text": "and these arise in different processes",
+      "start": 1892.7,
+      "duration": 4.62
+    },
+    {
+      "text": "and quantities and require a dedicated",
+      "start": 1894.86,
+      "duration": 4.319
+    },
+    {
+      "text": "means of handling processing and",
+      "start": 1897.32,
+      "duration": 4.459
+    },
+    {
+      "text": "Disposal",
+      "start": 1899.179,
+      "duration": 2.6
+    },
+    {
+      "text": "so nuclear waste pre-disposal so the",
+      "start": 1905.539,
+      "duration": 6.721
+    },
+    {
+      "text": "predisposal of West covers a number of",
+      "start": 1910.34,
+      "duration": 5.52
+    },
+    {
+      "text": "activities so such as treatment so means",
+      "start": 1912.26,
+      "duration": 5.82
+    },
+    {
+      "text": "by decontamination size reduction",
+      "start": 1915.86,
+      "duration": 4.74
+    },
+    {
+      "text": "cutting and compaction conditioning",
+      "start": 1918.08,
+      "duration": 4.38
+    },
+    {
+      "text": "which includes conversion of liquid",
+      "start": 1920.6,
+      "duration": 3.72
+    },
+    {
+      "text": "waste or solid waste into a form",
+      "start": 1922.46,
+      "duration": 4.52
+    },
+    {
+      "text": "suitable for packaging and dispersal or",
+      "start": 1924.32,
+      "duration": 5.099
+    },
+    {
+      "text": "immobilization which is a means to",
+      "start": 1926.98,
+      "duration": 4.6
+    },
+    {
+      "text": "convert liquid and solid waste into a",
+      "start": 1929.419,
+      "duration": 4.38
+    },
+    {
+      "text": "passive form uh using things like",
+      "start": 1931.58,
+      "duration": 5.16
+    },
+    {
+      "text": "cementation and vitrification processes",
+      "start": 1933.799,
+      "duration": 5.721
+    },
+    {
+      "text": "storage is required in dedicated storage",
+      "start": 1936.74,
+      "duration": 4.98
+    },
+    {
+      "text": "facilities suitable for the type of",
+      "start": 1939.52,
+      "duration": 5.86
+    },
+    {
+      "text": "nuclear materials and transportation as",
+      "start": 1941.72,
+      "duration": 6.42
+    },
+    {
+      "text": "well so either transporting waste across",
+      "start": 1945.38,
+      "duration": 6.24
+    },
+    {
+      "text": "a nuclear site or for treatment and and",
+      "start": 1948.14,
+      "duration": 6.899
+    },
+    {
+      "text": "storage or transportation of uh material",
+      "start": 1951.62,
+      "duration": 6.059
+    },
+    {
+      "text": "off-site to other nuclear facilities and",
+      "start": 1955.039,
+      "duration": 4.801
+    },
+    {
+      "text": "decommissioning is also part of the",
+      "start": 1957.679,
+      "duration": 5.12
+    },
+    {
+      "text": "predisposal management",
+      "start": 1959.84,
+      "duration": 2.959
+    },
+    {
+      "text": "so nuclear waste pre-treatment stages so",
+      "start": 1972.62,
+      "duration": 5.64
+    },
+    {
+      "text": "this is the initial step in nuclear",
+      "start": 1976.22,
+      "duration": 3.179
+    },
+    {
+      "text": "waste management",
+      "start": 1978.26,
+      "duration": 3.659
+    },
+    {
+      "text": "it may cover a range of activities in",
+      "start": 1979.399,
+      "duration": 3.841
+    },
+    {
+      "text": "the management of nuclear waste and",
+      "start": 1981.919,
+      "duration": 3.421
+    },
+    {
+      "text": "require a period of storage before waste",
+      "start": 1983.24,
+      "duration": 5.539
+    },
+    {
+      "text": "is suitable for disposal",
+      "start": 1985.34,
+      "duration": 3.439
+    },
+    {
+      "text": "so the considerations on on selection of",
+      "start": 1991.22,
+      "duration": 5.339
+    },
+    {
+      "text": "pre-treatment methods so some",
+      "start": 1994.46,
+      "duration": 4.02
+    },
+    {
+      "text": "consideration for selection of",
+      "start": 1996.559,
+      "duration": 4.321
+    },
+    {
+      "text": "pre-treatments uh due to the type of",
+      "start": 1998.48,
+      "duration": 5.699
+    },
+    {
+      "text": "radioactive waste and also what red",
+      "start": 2000.88,
+      "duration": 6.179
+    },
+    {
+      "text": "protection measures uh may be needed to",
+      "start": 2004.179,
+      "duration": 5.1
+    },
+    {
+      "text": "be put in place to keep operators of",
+      "start": 2007.059,
+      "duration": 3.96
+    },
+    {
+      "text": "public and environment safe",
+      "start": 2009.279,
+      "duration": 4.201
+    },
+    {
+      "text": "what risk minimization activities are",
+      "start": 2011.019,
+      "duration": 4.441
+    },
+    {
+      "text": "required such as size reduction to",
+      "start": 2013.48,
+      "duration": 4.26
+    },
+    {
+      "text": "remove what we call hot spots of",
+      "start": 2015.46,
+      "duration": 5.28
+    },
+    {
+      "text": "activity for the segregation of remote",
+      "start": 2017.74,
+      "duration": 4.919
+    },
+    {
+      "text": "handleable and contact handleable waste",
+      "start": 2020.74,
+      "duration": 3.9
+    },
+    {
+      "text": "there are also limitations on what",
+      "start": 2022.659,
+      "duration": 3.781
+    },
+    {
+      "text": "pre-treatment technologies are available",
+      "start": 2024.64,
+      "duration": 5.039
+    },
+    {
+      "text": "on each of the nuclear license sites and",
+      "start": 2026.44,
+      "duration": 5.28
+    },
+    {
+      "text": "the economics as I mentioned before are",
+      "start": 2029.679,
+      "duration": 3.36
+    },
+    {
+      "text": "based upon",
+      "start": 2031.72,
+      "duration": 3.42
+    },
+    {
+      "text": "um as low as reasonable practical a lot",
+      "start": 2033.039,
+      "duration": 4.38
+    },
+    {
+      "text": "on a risk-based approach",
+      "start": 2035.14,
+      "duration": 5.34
+    },
+    {
+      "text": "and there may also be requirements uh",
+      "start": 2037.419,
+      "duration": 4.26
+    },
+    {
+      "text": "further requirements for treatment",
+      "start": 2040.48,
+      "duration": 3.96
+    },
+    {
+      "text": "storage transportation and pending",
+      "start": 2041.679,
+      "duration": 5.36
+    },
+    {
+      "text": "disposals",
+      "start": 2044.44,
+      "duration": 2.599
+    },
+    {
+      "text": "so",
+      "start": 2048.159,
+      "duration": 4.26
+    },
+    {
+      "text": "nucleos treatment stages so the basic",
+      "start": 2049.48,
+      "duration": 4.139
+    },
+    {
+      "text": "objective for the treatment of",
+      "start": 2052.419,
+      "duration": 3.121
+    },
+    {
+      "text": "radioactive waste is to minimize the",
+      "start": 2053.619,
+      "duration": 4.201
+    },
+    {
+      "text": "volume reduce the volume of nuclear",
+      "start": 2055.54,
+      "duration": 4.74
+    },
+    {
+      "text": "waste remove radio nucleons from West",
+      "start": 2057.82,
+      "duration": 4.559
+    },
+    {
+      "text": "which we may be harmful put to the to",
+      "start": 2060.28,
+      "duration": 4.379
+    },
+    {
+      "text": "the environment or to change its",
+      "start": 2062.379,
+      "duration": 4.921
+    },
+    {
+      "text": "physical or chemical composition by",
+      "start": 2064.659,
+      "duration": 5.161
+    },
+    {
+      "text": "encapsulation of waste into a passive",
+      "start": 2067.3,
+      "duration": 5.579
+    },
+    {
+      "text": "and form safe for interim storage and",
+      "start": 2069.82,
+      "duration": 5.539
+    },
+    {
+      "text": "Disposal",
+      "start": 2072.879,
+      "duration": 2.48
+    },
+    {
+      "text": "so here we have some examples as well in",
+      "start": 2075.82,
+      "duration": 6.48
+    },
+    {
+      "text": "terms of mechanical treatment of waste",
+      "start": 2079.24,
+      "duration": 7.8
+    },
+    {
+      "text": "so compaction is using different types",
+      "start": 2082.3,
+      "duration": 6.24
+    },
+    {
+      "text": "and designs of relatively simple",
+      "start": 2087.04,
+      "duration": 4.319
+    },
+    {
+      "text": "compactors with a compressive Force",
+      "start": 2088.54,
+      "duration": 5.28
+    },
+    {
+      "text": "somewhere in the region of 10 to 50 tons",
+      "start": 2091.359,
+      "duration": 5.76
+    },
+    {
+      "text": "and to offer available uh variant volume",
+      "start": 2093.82,
+      "duration": 5.72
+    },
+    {
+      "text": "reduction",
+      "start": 2097.119,
+      "duration": 2.421
+    },
+    {
+      "text": "um so a drum is then compacted into a",
+      "start": 2100.06,
+      "duration": 7.26
+    },
+    {
+      "text": "puck and a number of pucks are then able",
+      "start": 2104.74,
+      "duration": 5.7
+    },
+    {
+      "text": "to be put into a another drum and then",
+      "start": 2107.32,
+      "duration": 6.0
+    },
+    {
+      "text": "grouted to immobilize this West Farm to",
+      "start": 2110.44,
+      "duration": 4.44
+    },
+    {
+      "text": "make it suitable for long-term storage",
+      "start": 2113.32,
+      "duration": 4.7
+    },
+    {
+      "text": "pending disposal",
+      "start": 2114.88,
+      "duration": 3.14
+    },
+    {
+      "text": "so",
+      "start": 2120.339,
+      "duration": 5.061
+    },
+    {
+      "text": "thermal treatment methods so looking at",
+      "start": 2122.04,
+      "duration": 6.34
+    },
+    {
+      "text": "incineration is normally achieves the",
+      "start": 2125.4,
+      "duration": 4.9
+    },
+    {
+      "text": "highest volume reduction and converts",
+      "start": 2128.38,
+      "duration": 3.479
+    },
+    {
+      "text": "the waste into a form which is suitable",
+      "start": 2130.3,
+      "duration": 4.86
+    },
+    {
+      "text": "for immobilization disposal and",
+      "start": 2131.859,
+      "duration": 6.121
+    },
+    {
+      "text": "typically the volume reduction factors",
+      "start": 2135.16,
+      "duration": 6.56
+    },
+    {
+      "text": "for incineration range from 50 to 100",
+      "start": 2137.98,
+      "duration": 7.32
+    },
+    {
+      "text": "times for solid radioactive waste and",
+      "start": 2141.72,
+      "duration": 6.7
+    },
+    {
+      "text": "whereas if it's liquid waste these are",
+      "start": 2145.3,
+      "duration": 5.34
+    },
+    {
+      "text": "much higher somewhere between 500 to",
+      "start": 2148.42,
+      "duration": 4.699
+    },
+    {
+      "text": "1000",
+      "start": 2150.64,
+      "duration": 2.479
+    },
+    {
+      "text": "so other treatment methods as well may",
+      "start": 2157.119,
+      "duration": 5.701
+    },
+    {
+      "text": "involve melting or chemical",
+      "start": 2159.76,
+      "duration": 6.839
+    },
+    {
+      "text": "um reaction so and also biochemical and",
+      "start": 2162.82,
+      "duration": 7.34
+    },
+    {
+      "text": "photo oxidation decomposition",
+      "start": 2166.599,
+      "duration": 3.561
+    },
+    {
+      "text": "so two examples of commissioning are",
+      "start": 2171.88,
+      "duration": 6.12
+    },
+    {
+      "text": "provided here so either direct",
+      "start": 2175.24,
+      "duration": 5.7
+    },
+    {
+      "text": "cementation where a cement is added to a",
+      "start": 2178.0,
+      "duration": 5.64
+    },
+    {
+      "text": "waste in a drum and a sacrificial paddle",
+      "start": 2180.94,
+      "duration": 4.919
+    },
+    {
+      "text": "is used to mix the waste and the cement",
+      "start": 2183.64,
+      "duration": 4.5
+    },
+    {
+      "text": "inside a steel drum",
+      "start": 2185.859,
+      "duration": 5.101
+    },
+    {
+      "text": "or a thermal treatment method the",
+      "start": 2188.14,
+      "duration": 5.88
+    },
+    {
+      "text": "vitrication process so this one is a",
+      "start": 2190.96,
+      "duration": 5.1
+    },
+    {
+      "text": "two-stage thermal treatment process",
+      "start": 2194.02,
+      "duration": 5.579
+    },
+    {
+      "text": "where High highly active liquor waste is",
+      "start": 2196.06,
+      "duration": 6.18
+    },
+    {
+      "text": "converted to a powder a form in a",
+      "start": 2199.599,
+      "duration": 5.221
+    },
+    {
+      "text": "kalsana and they're mixed with molten",
+      "start": 2202.24,
+      "duration": 5.4
+    },
+    {
+      "text": "glass to produce a vitrified waste which",
+      "start": 2204.82,
+      "duration": 5.16
+    },
+    {
+      "text": "is then poured into steel containers and",
+      "start": 2207.64,
+      "duration": 4.08
+    },
+    {
+      "text": "which are then subsequently processed",
+      "start": 2209.98,
+      "duration": 5.48
+    },
+    {
+      "text": "and stored pending disposal",
+      "start": 2211.72,
+      "duration": 3.74
+    },
+    {
+      "text": "so packaging of waste so this is a",
+      "start": 2217.599,
+      "duration": 5.581
+    },
+    {
+      "text": "fundamental process in the management of",
+      "start": 2221.5,
+      "duration": 4.14
+    },
+    {
+      "text": "nuclear waste nuclear waste must conform",
+      "start": 2223.18,
+      "duration": 5.46
+    },
+    {
+      "text": "with a packaging specification to be",
+      "start": 2225.64,
+      "duration": 5.88
+    },
+    {
+      "text": "approved of for disposal low level and",
+      "start": 2228.64,
+      "duration": 4.92
+    },
+    {
+      "text": "higher level radioactive waste must be",
+      "start": 2231.52,
+      "duration": 4.02
+    },
+    {
+      "text": "packaged in the form which is suitable",
+      "start": 2233.56,
+      "duration": 4.62
+    },
+    {
+      "text": "for disposal typically Drums of",
+      "start": 2235.54,
+      "duration": 5.28
+    },
+    {
+      "text": "encapsulated waste to puts inside large",
+      "start": 2238.18,
+      "duration": 5.1
+    },
+    {
+      "text": "steel boxes and then the boxes then",
+      "start": 2240.82,
+      "duration": 3.9
+    },
+    {
+      "text": "flood grouted",
+      "start": 2243.28,
+      "duration": 3.6
+    },
+    {
+      "text": "this mix the waste package suitable then",
+      "start": 2244.72,
+      "duration": 6.379
+    },
+    {
+      "text": "for interim storage pending disposal",
+      "start": 2246.88,
+      "duration": 4.219
+    },
+    {
+      "text": "transportation",
+      "start": 2251.619,
+      "duration": 3.841
+    },
+    {
+      "text": "so",
+      "start": 2254.14,
+      "duration": 3.42
+    },
+    {
+      "text": "there are dedicated means for the",
+      "start": 2255.46,
+      "duration": 3.899
+    },
+    {
+      "text": "transportation of redacted material",
+      "start": 2257.56,
+      "duration": 4.019
+    },
+    {
+      "text": "which includes nuclear waste",
+      "start": 2259.359,
+      "duration": 4.801
+    },
+    {
+      "text": "radioactive materials are transported in",
+      "start": 2261.579,
+      "duration": 5.28
+    },
+    {
+      "text": "dedicated containers and flasks and on",
+      "start": 2264.16,
+      "duration": 4.199
+    },
+    {
+      "text": "vehicles which have been designed or",
+      "start": 2266.859,
+      "duration": 3.48
+    },
+    {
+      "text": "adapted to allow for the carriage of",
+      "start": 2268.359,
+      "duration": 4.381
+    },
+    {
+      "text": "these containers and flasks radioactive",
+      "start": 2270.339,
+      "duration": 4.621
+    },
+    {
+      "text": "material are permitted to be transported",
+      "start": 2272.74,
+      "duration": 6.72
+    },
+    {
+      "text": "by land sea and air so in the UK the",
+      "start": 2274.96,
+      "duration": 6.6
+    },
+    {
+      "text": "direct rail Services delivers real",
+      "start": 2279.46,
+      "duration": 4.32
+    },
+    {
+      "text": "transport of redact materials which",
+      "start": 2281.56,
+      "duration": 4.62
+    },
+    {
+      "text": "covers the length and breadth of Britain",
+      "start": 2283.78,
+      "duration": 5.88
+    },
+    {
+      "text": "the Pacific nuclear transport limited",
+      "start": 2286.18,
+      "duration": 6.179
+    },
+    {
+      "text": "and as the purpose as purpose-built",
+      "start": 2289.66,
+      "duration": 5.4
+    },
+    {
+      "text": "ships which allow for the transportation",
+      "start": 2292.359,
+      "duration": 6.801
+    },
+    {
+      "text": "of radioactive material by sea",
+      "start": 2295.06,
+      "duration": 4.1
+    },
+    {
+      "text": "and just to say as well the",
+      "start": 2303.94,
+      "duration": 6.179
+    },
+    {
+      "text": "international atomic energy Authority",
+      "start": 2306.28,
+      "duration": 6.299
+    },
+    {
+      "text": "um has written uh",
+      "start": 2310.119,
+      "duration": 6.0
+    },
+    {
+      "text": "the specific safety requirements for the",
+      "start": 2312.579,
+      "duration": 5.401
+    },
+    {
+      "text": "regulation concerning the Safe",
+      "start": 2316.119,
+      "duration": 4.801
+    },
+    {
+      "text": "Transportation of redacted materials and",
+      "start": 2317.98,
+      "duration": 4.379
+    },
+    {
+      "text": "the definition and classification of",
+      "start": 2320.92,
+      "duration": 3.0
+    },
+    {
+      "text": "packages for nuclear waste",
+      "start": 2322.359,
+      "duration": 3.421
+    },
+    {
+      "text": "Transportation are provided in these",
+      "start": 2323.92,
+      "duration": 4.14
+    },
+    {
+      "text": "International regulations",
+      "start": 2325.78,
+      "duration": 4.74
+    },
+    {
+      "text": "and it's a legal requirement to use",
+      "start": 2328.06,
+      "duration": 4.44
+    },
+    {
+      "text": "these safety standards which have been",
+      "start": 2330.52,
+      "duration": 3.839
+    },
+    {
+      "text": "adopted into UK law through UK",
+      "start": 2332.5,
+      "duration": 4.46
+    },
+    {
+      "text": "legislation",
+      "start": 2334.359,
+      "duration": 2.601
+    },
+    {
+      "text": "so the different types of transport",
+      "start": 2337.359,
+      "duration": 6.181
+    },
+    {
+      "text": "containers so we have from low Integrity",
+      "start": 2339.52,
+      "duration": 7.14
+    },
+    {
+      "text": "less hazard through to high integrity uh",
+      "start": 2343.54,
+      "duration": 4.319
+    },
+    {
+      "text": "dealing with much more hazardous",
+      "start": 2346.66,
+      "duration": 2.58
+    },
+    {
+      "text": "materials",
+      "start": 2347.859,
+      "duration": 2.701
+    },
+    {
+      "text": "so",
+      "start": 2349.24,
+      "duration": 5.52
+    },
+    {
+      "text": "um ip1 and ip2 containers uh carry uh",
+      "start": 2350.56,
+      "duration": 6.18
+    },
+    {
+      "text": "large quantities of low specific",
+      "start": 2354.76,
+      "duration": 3.48
+    },
+    {
+      "text": "activity",
+      "start": 2356.74,
+      "duration": 5.879
+    },
+    {
+      "text": "um objects type a designated to carry",
+      "start": 2358.24,
+      "duration": 6.0
+    },
+    {
+      "text": "smallish quantities of the least",
+      "start": 2362.619,
+      "duration": 4.881
+    },
+    {
+      "text": "hazardous materials type B",
+      "start": 2364.24,
+      "duration": 5.82
+    },
+    {
+      "text": "being able to carry large quantities of",
+      "start": 2367.5,
+      "duration": 5.68
+    },
+    {
+      "text": "the most hazardous materials and type c",
+      "start": 2370.06,
+      "duration": 5.58
+    },
+    {
+      "text": "are the packages that we would call uh",
+      "start": 2373.18,
+      "duration": 3.899
+    },
+    {
+      "text": "sort of superheroes of the packaging",
+      "start": 2375.64,
+      "duration": 4.32
+    },
+    {
+      "text": "world so these are designed to withstand",
+      "start": 2377.079,
+      "duration": 6.241
+    },
+    {
+      "text": "uh uh you know um Falls or aircraft",
+      "start": 2379.96,
+      "duration": 5.84
+    },
+    {
+      "text": "crashes",
+      "start": 2383.32,
+      "duration": 2.48
+    },
+    {
+      "text": "and then",
+      "start": 2387.52,
+      "duration": 4.02
+    },
+    {
+      "text": "in terms of so the radioactive waste",
+      "start": 2388.96,
+      "duration": 4.74
+    },
+    {
+      "text": "management limited which is now nuclear",
+      "start": 2391.54,
+      "duration": 5.46
+    },
+    {
+      "text": "waste Services has uh defined standard",
+      "start": 2393.7,
+      "duration": 6.24
+    },
+    {
+      "text": "waste packages so unshielded waste",
+      "start": 2397.0,
+      "duration": 4.38
+    },
+    {
+      "text": "packages do not carry their own shield",
+      "start": 2399.94,
+      "duration": 2.7
+    },
+    {
+      "text": "in",
+      "start": 2401.38,
+      "duration": 4.08
+    },
+    {
+      "text": "um there are a number of waste packages",
+      "start": 2402.64,
+      "duration": 5.28
+    },
+    {
+      "text": "which are unshielded ranging from 500",
+      "start": 2405.46,
+      "duration": 4.8
+    },
+    {
+      "text": "liters stainless steel drums uh three",
+      "start": 2407.92,
+      "duration": 6.84
+    },
+    {
+      "text": "meter cube boxes and drums and um also",
+      "start": 2410.26,
+      "duration": 6.359
+    },
+    {
+      "text": "what we call the miscellaneous speed",
+      "start": 2414.76,
+      "duration": 4.92
+    },
+    {
+      "text": "camera waste box MBG WS which is a",
+      "start": 2416.619,
+      "duration": 4.801
+    },
+    {
+      "text": "variant from seller field to store",
+      "start": 2419.68,
+      "duration": 4.2
+    },
+    {
+      "text": "miscellaneous beta gamma waste",
+      "start": 2421.42,
+      "duration": 5.34
+    },
+    {
+      "text": "ilw dose rates as well also require",
+      "start": 2423.88,
+      "duration": 5.34
+    },
+    {
+      "text": "additional shielding so which is carried",
+      "start": 2426.76,
+      "duration": 4.68
+    },
+    {
+      "text": "in a transport container",
+      "start": 2429.22,
+      "duration": 5.18
+    },
+    {
+      "text": "um and waste packages removed",
+      "start": 2431.44,
+      "duration": 6.24
+    },
+    {
+      "text": "removed from the transport containers at",
+      "start": 2434.4,
+      "duration": 6.52
+    },
+    {
+      "text": "the geological disposal facility and",
+      "start": 2437.68,
+      "duration": 5.34
+    },
+    {
+      "text": "which come allows them to be reused",
+      "start": 2440.92,
+      "duration": 3.48
+    },
+    {
+      "text": "reused",
+      "start": 2443.02,
+      "duration": 2.64
+    },
+    {
+      "text": "um because",
+      "start": 2444.4,
+      "duration": 2.939
+    },
+    {
+      "text": "um they are significantly expensive you",
+      "start": 2445.66,
+      "duration": 2.82
+    },
+    {
+      "text": "can look at",
+      "start": 2447.339,
+      "duration": 3.24
+    },
+    {
+      "text": "um a transport container costing",
+      "start": 2448.48,
+      "duration": 3.9
+    },
+    {
+      "text": "somewhere in the region of 1.5 million",
+      "start": 2450.579,
+      "duration": 3.301
+    },
+    {
+      "text": "pounds each",
+      "start": 2452.38,
+      "duration": 4.14
+    },
+    {
+      "text": "some West do not require additional",
+      "start": 2453.88,
+      "duration": 5.1
+    },
+    {
+      "text": "shielding and can be transported in",
+      "start": 2456.52,
+      "duration": 4.68
+    },
+    {
+      "text": "self-shielded intermediate level waste",
+      "start": 2458.98,
+      "duration": 4.139
+    },
+    {
+      "text": "containers",
+      "start": 2461.2,
+      "duration": 6.12
+    },
+    {
+      "text": "so there's some better examples here",
+      "start": 2463.119,
+      "duration": 6.72
+    },
+    {
+      "text": "um of a shielded ilw West containing",
+      "start": 2467.32,
+      "duration": 5.22
+    },
+    {
+      "text": "transports as type ip2 transport",
+      "start": 2469.839,
+      "duration": 5.941
+    },
+    {
+      "text": "packages so these are shielded packages",
+      "start": 2472.54,
+      "duration": 5.819
+    },
+    {
+      "text": "lower dose waste can carry their own",
+      "start": 2475.78,
+      "duration": 5.04
+    },
+    {
+      "text": "shield in so things like",
+      "start": 2478.359,
+      "duration": 4.74
+    },
+    {
+      "text": "um depleted natural low enriched uranium",
+      "start": 2480.82,
+      "duration": 5.1
+    },
+    {
+      "text": "there's many thousands of packages where",
+      "start": 2483.099,
+      "duration": 4.381
+    },
+    {
+      "text": "there's no significant dose or fertility",
+      "start": 2485.92,
+      "duration": 4.62
+    },
+    {
+      "text": "risk and things like waste encapsulated",
+      "start": 2487.48,
+      "duration": 6.359
+    },
+    {
+      "text": "into concrete directly into container",
+      "start": 2490.54,
+      "duration": 4.98
+    },
+    {
+      "text": "um and there's a number of different",
+      "start": 2493.839,
+      "duration": 3.901
+    },
+    {
+      "text": "types so looking at sort of four meter",
+      "start": 2495.52,
+      "duration": 5.76
+    },
+    {
+      "text": "box which is a standard um ISO so",
+      "start": 2497.74,
+      "duration": 5.82
+    },
+    {
+      "text": "International standard organization uh",
+      "start": 2501.28,
+      "duration": 5.1
+    },
+    {
+      "text": "categorization of a container",
+      "start": 2503.56,
+      "duration": 6.299
+    },
+    {
+      "text": "two meter cube box and six meter cubed",
+      "start": 2506.38,
+      "duration": 5.64
+    },
+    {
+      "text": "boxes as well and which may be",
+      "start": 2509.859,
+      "duration": 5.041
+    },
+    {
+      "text": "manufactured from concrete and so for",
+      "start": 2512.02,
+      "duration": 6.059
+    },
+    {
+      "text": "all intermediate level waste the um",
+      "start": 2514.9,
+      "duration": 5.34
+    },
+    {
+      "text": "there's also some higher active waste as",
+      "start": 2518.079,
+      "duration": 4.801
+    },
+    {
+      "text": "well and that requires",
+      "start": 2520.24,
+      "duration": 6.3
+    },
+    {
+      "text": "um packaging and so these may be best on",
+      "start": 2522.88,
+      "duration": 5.94
+    },
+    {
+      "text": "a welded copper cylinders which aren't",
+      "start": 2526.54,
+      "duration": 4.62
+    },
+    {
+      "text": "shown on this picture",
+      "start": 2528.82,
+      "duration": 6.18
+    },
+    {
+      "text": "so and then we've got a another rwm",
+      "start": 2531.16,
+      "duration": 6.3
+    },
+    {
+      "text": "standard package here this is called a",
+      "start": 2535.0,
+      "duration": 5.28
+    },
+    {
+      "text": "robust chili container it's described as",
+      "start": 2537.46,
+      "duration": 6.48
+    },
+    {
+      "text": "robust and because the nuclear waste is",
+      "start": 2540.28,
+      "duration": 6.36
+    },
+    {
+      "text": "um inside the the actual container it's",
+      "start": 2543.94,
+      "duration": 5.94
+    },
+    {
+      "text": "allowed to be packaged loose and all of",
+      "start": 2546.64,
+      "duration": 4.92
+    },
+    {
+      "text": "the strength is provided by the",
+      "start": 2549.88,
+      "duration": 3.66
+    },
+    {
+      "text": "container and so it assumes no",
+      "start": 2551.56,
+      "duration": 3.6
+    },
+    {
+      "text": "contribution from the actual waste form",
+      "start": 2553.54,
+      "duration": 3.18
+    },
+    {
+      "text": "itself",
+      "start": 2555.16,
+      "duration": 3.6
+    },
+    {
+      "text": "so usually there's a balance between two",
+      "start": 2556.72,
+      "duration": 4.98
+    },
+    {
+      "text": "and with both contributing to providing",
+      "start": 2558.76,
+      "duration": 6.3
+    },
+    {
+      "text": "a protective effect",
+      "start": 2561.7,
+      "duration": 6.6
+    },
+    {
+      "text": "this uh robust chili container is also",
+      "start": 2565.06,
+      "duration": 6.48
+    },
+    {
+      "text": "called a ductile cast iron container a",
+      "start": 2568.3,
+      "duration": 5.72
+    },
+    {
+      "text": "dcic",
+      "start": 2571.54,
+      "duration": 2.48
+    },
+    {
+      "text": "um and",
+      "start": 2574.18,
+      "duration": 4.02
+    },
+    {
+      "text": "the mainly The Shield is",
+      "start": 2575.56,
+      "duration": 5.64
+    },
+    {
+      "text": "um controlled by weights so low pay work",
+      "start": 2578.2,
+      "duration": 4.26
+    },
+    {
+      "text": "payloads",
+      "start": 2581.2,
+      "duration": 2.399
+    },
+    {
+      "text": "not",
+      "start": 2582.46,
+      "duration": 4.139
+    },
+    {
+      "text": "um especially efficient from a gdf point",
+      "start": 2583.599,
+      "duration": 4.641
+    },
+    {
+      "text": "of view",
+      "start": 2586.599,
+      "duration": 4.861
+    },
+    {
+      "text": "and obviously cheaper stores require uh",
+      "start": 2588.24,
+      "duration": 4.78
+    },
+    {
+      "text": "less shielding",
+      "start": 2591.46,
+      "duration": 5.06
+    },
+    {
+      "text": "um is required Within These stores",
+      "start": 2593.02,
+      "duration": 3.5
+    },
+    {
+      "text": "and then the last one so the type C",
+      "start": 2597.579,
+      "duration": 4.381
+    },
+    {
+      "text": "container",
+      "start": 2600.339,
+      "duration": 3.841
+    },
+    {
+      "text": "this is not a standard",
+      "start": 2601.96,
+      "duration": 4.619
+    },
+    {
+      "text": "um adum package it's just to illustrate",
+      "start": 2604.18,
+      "duration": 5.399
+    },
+    {
+      "text": "that lots of different packaging types",
+      "start": 2606.579,
+      "duration": 5.28
+    },
+    {
+      "text": "this is the most robust",
+      "start": 2609.579,
+      "duration": 4.921
+    },
+    {
+      "text": "type of container and it's required to",
+      "start": 2611.859,
+      "duration": 7.801
+    },
+    {
+      "text": "withstand a 90 millisecond impact so uh",
+      "start": 2614.5,
+      "duration": 8.099
+    },
+    {
+      "text": "this one is mounted on a rocket sled and",
+      "start": 2619.66,
+      "duration": 6.72
+    },
+    {
+      "text": "then a hard impacted over 130 meters per",
+      "start": 2622.599,
+      "duration": 5.941
+    },
+    {
+      "text": "second so this is equivalent to a speed",
+      "start": 2626.38,
+      "duration": 4.5
+    },
+    {
+      "text": "of about 290 miles per hour",
+      "start": 2628.54,
+      "duration": 5.34
+    },
+    {
+      "text": "with no loss or dispersal of radioactive",
+      "start": 2630.88,
+      "duration": 5.64
+    },
+    {
+      "text": "materials so the concept of a type c",
+      "start": 2633.88,
+      "duration": 3.78
+    },
+    {
+      "text": "container",
+      "start": 2636.52,
+      "duration": 4.14
+    },
+    {
+      "text": "is to enable Airborne transportation of",
+      "start": 2637.66,
+      "duration": 6.32
+    },
+    {
+      "text": "the most hazardous materials",
+      "start": 2640.66,
+      "duration": 3.32
+    },
+    {
+      "text": "and then storage and disposable so the",
+      "start": 2648.7,
+      "duration": 5.7
+    },
+    {
+      "text": "storage of nuclear waste involves mainly",
+      "start": 2651.579,
+      "duration": 5.461
+    },
+    {
+      "text": "the radioactive waste such as waste",
+      "start": 2654.4,
+      "duration": 4.98
+    },
+    {
+      "text": "which is isolated protected",
+      "start": 2657.04,
+      "duration": 3.84
+    },
+    {
+      "text": "from the risk of discharge the",
+      "start": 2659.38,
+      "duration": 3.9
+    },
+    {
+      "text": "environment and monitored as well to",
+      "start": 2660.88,
+      "duration": 4.439
+    },
+    {
+      "text": "ensure that the packaging maintains its",
+      "start": 2663.28,
+      "duration": 3.42
+    },
+    {
+      "text": "integrity",
+      "start": 2665.319,
+      "duration": 3.78
+    },
+    {
+      "text": "the storage may allow for radioactive",
+      "start": 2666.7,
+      "duration": 4.98
+    },
+    {
+      "text": "decay of nuclear waste to reduce its",
+      "start": 2669.099,
+      "duration": 5.101
+    },
+    {
+      "text": "radioactivity prior to disposal or to",
+      "start": 2671.68,
+      "duration": 4.74
+    },
+    {
+      "text": "allow for radioactive heat generated",
+      "start": 2674.2,
+      "duration": 5.76
+    },
+    {
+      "text": "from irradiation to reduce over time",
+      "start": 2676.42,
+      "duration": 5.58
+    },
+    {
+      "text": "the cooling of radioactive waste is an",
+      "start": 2679.96,
+      "duration": 4.44
+    },
+    {
+      "text": "important consideration which which may",
+      "start": 2682.0,
+      "duration": 4.859
+    },
+    {
+      "text": "require active cooling or storage",
+      "start": 2684.4,
+      "duration": 5.76
+    },
+    {
+      "text": "facilities maybe uh required to provide",
+      "start": 2686.859,
+      "duration": 6.561
+    },
+    {
+      "text": "a means of passive Cooling",
+      "start": 2690.16,
+      "duration": 3.26
+    },
+    {
+      "text": "so a nuclear waste disposal",
+      "start": 2697.78,
+      "duration": 6.539
+    },
+    {
+      "text": "so as we call a repository so this is",
+      "start": 2700.72,
+      "duration": 5.7
+    },
+    {
+      "text": "defined as an excavated underground",
+      "start": 2704.319,
+      "duration": 4.321
+    },
+    {
+      "text": "facility that is designed constructed",
+      "start": 2706.42,
+      "duration": 3.96
+    },
+    {
+      "text": "and operated for the safe and secure",
+      "start": 2708.64,
+      "duration": 5.16
+    },
+    {
+      "text": "permanent disposal of high level waste",
+      "start": 2710.38,
+      "duration": 6.3
+    },
+    {
+      "text": "a geological repository uses an",
+      "start": 2713.8,
+      "duration": 5.46
+    },
+    {
+      "text": "engineered barrier system and a portion",
+      "start": 2716.68,
+      "duration": 5.159
+    },
+    {
+      "text": "of the site's natural geology hydrology",
+      "start": 2719.26,
+      "duration": 5.4
+    },
+    {
+      "text": "and geochemical systems to isolate the",
+      "start": 2721.839,
+      "duration": 4.801
+    },
+    {
+      "text": "radioactivity of the waste",
+      "start": 2724.66,
+      "duration": 5.159
+    },
+    {
+      "text": "the disposal of effluent is permitted by",
+      "start": 2726.64,
+      "duration": 5.76
+    },
+    {
+      "text": "approval of the authorization for",
+      "start": 2729.819,
+      "duration": 4.681
+    },
+    {
+      "text": "discharge to the environment so both",
+      "start": 2732.4,
+      "duration": 4.56
+    },
+    {
+      "text": "liquid and aerial effluent by the",
+      "start": 2734.5,
+      "duration": 4.56
+    },
+    {
+      "text": "environment agency in England and Wales",
+      "start": 2736.96,
+      "duration": 4.08
+    },
+    {
+      "text": "and the Scottish environment Protection",
+      "start": 2739.06,
+      "duration": 5.46
+    },
+    {
+      "text": "Agency in Scotland through the issue of",
+      "start": 2741.04,
+      "duration": 5.64
+    },
+    {
+      "text": "an environmental permit in compliance",
+      "start": 2744.52,
+      "duration": 4.26
+    },
+    {
+      "text": "with the environmental permitting",
+      "start": 2746.68,
+      "duration": 3.899
+    },
+    {
+      "text": "regulations",
+      "start": 2748.78,
+      "duration": 6.48
+    },
+    {
+      "text": "so from a gdf uh geological disposal",
+      "start": 2750.579,
+      "duration": 7.5
+    },
+    {
+      "text": "facility the nuclear West may or may not",
+      "start": 2755.26,
+      "duration": 5.579
+    },
+    {
+      "text": "be retrievable in the future",
+      "start": 2758.079,
+      "duration": 5.581
+    },
+    {
+      "text": "um and the the barriers that are used",
+      "start": 2760.839,
+      "duration": 5.341
+    },
+    {
+      "text": "can either be natural or engineered and",
+      "start": 2763.66,
+      "duration": 6.6
+    },
+    {
+      "text": "a Content system can contain one or more",
+      "start": 2766.18,
+      "duration": 6.84
+    },
+    {
+      "text": "of these barriers",
+      "start": 2770.26,
+      "duration": 6.24
+    },
+    {
+      "text": "so the disposal routes so depending upon",
+      "start": 2773.02,
+      "duration": 5.579
+    },
+    {
+      "text": "the radioactivity different disposal",
+      "start": 2776.5,
+      "duration": 4.74
+    },
+    {
+      "text": "facilities heat each having varying",
+      "start": 2778.599,
+      "duration": 5.341
+    },
+    {
+      "text": "degrees of expense and complexity uh",
+      "start": 2781.24,
+      "duration": 4.44
+    },
+    {
+      "text": "suited for the disposal of different",
+      "start": 2783.94,
+      "duration": 4.5
+    },
+    {
+      "text": "nuclear waste materials so spent fuel",
+      "start": 2785.68,
+      "duration": 5.939
+    },
+    {
+      "text": "plutonium and uranium are not currently",
+      "start": 2788.44,
+      "duration": 5.7
+    },
+    {
+      "text": "categorized of waste but maybe classed",
+      "start": 2791.619,
+      "duration": 4.921
+    },
+    {
+      "text": "as waste in the future for the UK",
+      "start": 2794.14,
+      "duration": 4.92
+    },
+    {
+      "text": "repository Design This is also included",
+      "start": 2796.54,
+      "duration": 4.86
+    },
+    {
+      "text": "the requirements for disposal of spent",
+      "start": 2799.06,
+      "duration": 5.36
+    },
+    {
+      "text": "use reactor fuel",
+      "start": 2801.4,
+      "duration": 3.02
+    },
+    {
+      "text": "so",
+      "start": 2804.88,
+      "duration": 4.26
+    },
+    {
+      "text": "mentioned before a geological disposal",
+      "start": 2806.2,
+      "duration": 5.34
+    },
+    {
+      "text": "facility so for the UK government",
+      "start": 2809.14,
+      "duration": 3.9
+    },
+    {
+      "text": "strategy",
+      "start": 2811.54,
+      "duration": 2.16
+    },
+    {
+      "text": "um",
+      "start": 2813.04,
+      "duration": 2.579
+    },
+    {
+      "text": "that for",
+      "start": 2813.7,
+      "duration": 5.46
+    },
+    {
+      "text": "um uh permitting one geological disposal",
+      "start": 2815.619,
+      "duration": 7.441
+    },
+    {
+      "text": "facility uh for the UK which excludes",
+      "start": 2819.16,
+      "duration": 5.159
+    },
+    {
+      "text": "Scotland",
+      "start": 2823.06,
+      "duration": 3.36
+    },
+    {
+      "text": "which will be somewhere in the region of",
+      "start": 2824.319,
+      "duration": 4.681
+    },
+    {
+      "text": "a thousand meters below ground and",
+      "start": 2826.42,
+      "duration": 5.34
+    },
+    {
+      "text": "covert one square kilometer on the",
+      "start": 2829.0,
+      "duration": 5.52
+    },
+    {
+      "text": "surface a gdf will be a significant",
+      "start": 2831.76,
+      "duration": 5.22
+    },
+    {
+      "text": "piece of UK infrastructure but the",
+      "start": 2834.52,
+      "duration": 4.02
+    },
+    {
+      "text": "majority of the facility will be up to a",
+      "start": 2836.98,
+      "duration": 3.66
+    },
+    {
+      "text": "thousand meters Underground on the",
+      "start": 2838.54,
+      "duration": 4.14
+    },
+    {
+      "text": "surface a gdf will take up the area of",
+      "start": 2840.64,
+      "duration": 4.5
+    },
+    {
+      "text": "about one square kilometer",
+      "start": 2842.68,
+      "duration": 4.919
+    },
+    {
+      "text": "the geological disposal is",
+      "start": 2845.14,
+      "duration": 4.62
+    },
+    {
+      "text": "internationally recognized as a",
+      "start": 2847.599,
+      "duration": 4.921
+    },
+    {
+      "text": "responsible for solution for dispersal",
+      "start": 2849.76,
+      "duration": 4.859
+    },
+    {
+      "text": "of nuclear waste for Generations long",
+      "start": 2852.52,
+      "duration": 4.26
+    },
+    {
+      "text": "into the future there are three",
+      "start": 2854.619,
+      "duration": 5.761
+    },
+    {
+      "text": "illustrative designs for a gdf based",
+      "start": 2856.78,
+      "duration": 6.78
+    },
+    {
+      "text": "upon three geologies so either Hard Rock",
+      "start": 2860.38,
+      "duration": 5.459
+    },
+    {
+      "text": "typically Granite",
+      "start": 2863.56,
+      "duration": 5.7
+    },
+    {
+      "text": "um evaporate which is a salt or a",
+      "start": 2865.839,
+      "duration": 5.821
+    },
+    {
+      "text": "sedimentary such as clay host",
+      "start": 2869.26,
+      "duration": 4.079
+    },
+    {
+      "text": "environment",
+      "start": 2871.66,
+      "duration": 3.6
+    },
+    {
+      "text": "the most challenging design for packages",
+      "start": 2873.339,
+      "duration": 4.861
+    },
+    {
+      "text": "is that the Hard Rock design so",
+      "start": 2875.26,
+      "duration": 4.98
+    },
+    {
+      "text": "obviously requiring bigger Caverns",
+      "start": 2878.2,
+      "duration": 7.02
+    },
+    {
+      "text": "bigger stacks and and bigger drops the",
+      "start": 2880.24,
+      "duration": 7.14
+    },
+    {
+      "text": "uh lines in the diagram represent the",
+      "start": 2885.22,
+      "duration": 5.52
+    },
+    {
+      "text": "tunnels and shafts and bolts and there",
+      "start": 2887.38,
+      "duration": 5.58
+    },
+    {
+      "text": "are three distinct parts required for",
+      "start": 2890.74,
+      "duration": 6.3
+    },
+    {
+      "text": "the gdf so between shielded unshielded",
+      "start": 2892.96,
+      "duration": 6.48
+    },
+    {
+      "text": "and high heat generating waste this is",
+      "start": 2897.04,
+      "duration": 4.38
+    },
+    {
+      "text": "in line with government policy for",
+      "start": 2899.44,
+      "duration": 4.86
+    },
+    {
+      "text": "citing a gdf requires both a willing",
+      "start": 2901.42,
+      "duration": 7.74
+    },
+    {
+      "text": "community and a suitable site to host it",
+      "start": 2904.3,
+      "duration": 8.279
+    },
+    {
+      "text": "so near surface disposal",
+      "start": 2909.16,
+      "duration": 6.78
+    },
+    {
+      "text": "so the NDA believes that there is a",
+      "start": 2912.579,
+      "duration": 5.52
+    },
+    {
+      "text": "proportion of intermediate level waste",
+      "start": 2915.94,
+      "duration": 4.26
+    },
+    {
+      "text": "that could be more appropriately managed",
+      "start": 2918.099,
+      "duration": 6.24
+    },
+    {
+      "text": "in near surface disposal instead of gdf",
+      "start": 2920.2,
+      "duration": 6.06
+    },
+    {
+      "text": "this has been developed following",
+      "start": 2924.339,
+      "duration": 4.02
+    },
+    {
+      "text": "recommendations by the committee on",
+      "start": 2926.26,
+      "duration": 4.64
+    },
+    {
+      "text": "radioactive waste management or Quorum",
+      "start": 2928.359,
+      "duration": 5.821
+    },
+    {
+      "text": "and so what does near surface actually",
+      "start": 2930.9,
+      "duration": 5.98
+    },
+    {
+      "text": "mean basically this is an underground",
+      "start": 2934.18,
+      "duration": 5.1
+    },
+    {
+      "text": "disposal Which is less than 500 meters",
+      "start": 2936.88,
+      "duration": 4.8
+    },
+    {
+      "text": "deep so two main options are being",
+      "start": 2939.28,
+      "duration": 5.1
+    },
+    {
+      "text": "considered so at surface",
+      "start": 2941.68,
+      "duration": 5.52
+    },
+    {
+      "text": "um and tens of meters deep so in the",
+      "start": 2944.38,
+      "duration": 4.939
+    },
+    {
+      "text": "region about 80 meters",
+      "start": 2947.2,
+      "duration": 5.82
+    },
+    {
+      "text": "uh false silos are all considered at",
+      "start": 2949.319,
+      "duration": 6.04
+    },
+    {
+      "text": "sort of tens of meters deep and early",
+      "start": 2953.02,
+      "duration": 4.799
+    },
+    {
+      "text": "volts at the surface similar to design",
+      "start": 2955.359,
+      "duration": 4.621
+    },
+    {
+      "text": "for lower level waste",
+      "start": 2957.819,
+      "duration": 6.3
+    },
+    {
+      "text": "uh cabins seem to be unlikely uh and",
+      "start": 2959.98,
+      "duration": 5.82
+    },
+    {
+      "text": "bolts and silos are basically the same",
+      "start": 2964.119,
+      "duration": 4.381
+    },
+    {
+      "text": "concept just with more or less uh",
+      "start": 2965.8,
+      "duration": 4.86
+    },
+    {
+      "text": "vertical depth",
+      "start": 2968.5,
+      "duration": 5.04
+    },
+    {
+      "text": "the depth of facility is considered best",
+      "start": 2970.66,
+      "duration": 5.22
+    },
+    {
+      "text": "upon the Decay time versus the erosion",
+      "start": 2973.54,
+      "duration": 5.22
+    },
+    {
+      "text": "weight rates due to you know the risk of",
+      "start": 2975.88,
+      "duration": 6.06
+    },
+    {
+      "text": "future glaciation so",
+      "start": 2978.76,
+      "duration": 6.12
+    },
+    {
+      "text": "um this uh concept is is uh favored",
+      "start": 2981.94,
+      "duration": 5.159
+    },
+    {
+      "text": "because it could save millions of pounds",
+      "start": 2984.88,
+      "duration": 4.56
+    },
+    {
+      "text": "uh compared with deep geological",
+      "start": 2987.099,
+      "duration": 4.74
+    },
+    {
+      "text": "disposal to build smaller and less",
+      "start": 2989.44,
+      "duration": 4.919
+    },
+    {
+      "text": "costly facilities and to take some of",
+      "start": 2991.839,
+      "duration": 5.401
+    },
+    {
+      "text": "the pressure off the gdf in terms of the",
+      "start": 2994.359,
+      "duration": 5.041
+    },
+    {
+      "text": "availability of volume",
+      "start": 2997.24,
+      "duration": 3.48
+    },
+    {
+      "text": "um for it",
+      "start": 2999.4,
+      "duration": 3.78
+    },
+    {
+      "text": "the estimated cost of service facilities",
+      "start": 3000.72,
+      "duration": 4.139
+    },
+    {
+      "text": "with volts",
+      "start": 3003.18,
+      "duration": 4.139
+    },
+    {
+      "text": "um somewhere in the region of 45 million",
+      "start": 3004.859,
+      "duration": 5.521
+    },
+    {
+      "text": "pounds and for deep volts this could go",
+      "start": 3007.319,
+      "duration": 5.401
+    },
+    {
+      "text": "up to some main region of 325 million",
+      "start": 3010.38,
+      "duration": 3.959
+    },
+    {
+      "text": "pounds for a facility",
+      "start": 3012.72,
+      "duration": 4.379
+    },
+    {
+      "text": "and and then currently",
+      "start": 3014.339,
+      "duration": 4.381
+    },
+    {
+      "text": "these costs may be considered to be",
+      "start": 3017.099,
+      "duration": 3.961
+    },
+    {
+      "text": "optimistic and are likely to rise in the",
+      "start": 3018.72,
+      "duration": 6.0
+    },
+    {
+      "text": "future and so obviously this would also",
+      "start": 3021.06,
+      "duration": 6.059
+    },
+    {
+      "text": "take pressure off nuclear waste stored",
+      "start": 3024.72,
+      "duration": 5.099
+    },
+    {
+      "text": "at nuclear license sites to allow for",
+      "start": 3027.119,
+      "duration": 4.98
+    },
+    {
+      "text": "intermediate level waste to be removed",
+      "start": 3029.819,
+      "duration": 4.5
+    },
+    {
+      "text": "from Stars faster and this would then",
+      "start": 3032.099,
+      "duration": 3.421
+    },
+    {
+      "text": "free up",
+      "start": 3034.319,
+      "duration": 3.841
+    },
+    {
+      "text": "um capacity for other intermediate level",
+      "start": 3035.52,
+      "duration": 4.68
+    },
+    {
+      "text": "waste which will be generated",
+      "start": 3038.16,
+      "duration": 4.679
+    },
+    {
+      "text": "and possibly save the need to build more",
+      "start": 3040.2,
+      "duration": 5.52
+    },
+    {
+      "text": "stores on existing nuclear sites the",
+      "start": 3042.839,
+      "duration": 5.461
+    },
+    {
+      "text": "near surface store will require a few",
+      "start": 3045.72,
+      "duration": 4.98
+    },
+    {
+      "text": "Decades of operational life and I",
+      "start": 3048.3,
+      "duration": 4.86
+    },
+    {
+      "text": "imagine a management phase",
+      "start": 3050.7,
+      "duration": 4.919
+    },
+    {
+      "text": "um in the hundreds of years and there",
+      "start": 3053.16,
+      "duration": 4.86
+    },
+    {
+      "text": "have been no proposed sites as yet",
+      "start": 3055.619,
+      "duration": 4.321
+    },
+    {
+      "text": "um and there are also other concepts for",
+      "start": 3058.02,
+      "duration": 3.96
+    },
+    {
+      "text": "near surface repositories such as",
+      "start": 3059.94,
+      "duration": 4.32
+    },
+    {
+      "text": "backfilling facilities with soil and",
+      "start": 3061.98,
+      "duration": 4.32
+    },
+    {
+      "text": "concrete as well as building air cap",
+      "start": 3064.26,
+      "duration": 3.96
+    },
+    {
+      "text": "structures over the top",
+      "start": 3066.3,
+      "duration": 3.48
+    },
+    {
+      "text": "so but this would hinder the",
+      "start": 3068.22,
+      "duration": 5.18
+    },
+    {
+      "text": "retrievability of the waste",
+      "start": 3069.78,
+      "duration": 3.62
+    },
+    {
+      "text": "so the low level waste Repository",
+      "start": 3073.98,
+      "duration": 4.92
+    },
+    {
+      "text": "and we have a national low-level waste",
+      "start": 3076.319,
+      "duration": 4.561
+    },
+    {
+      "text": "repository located uh south of",
+      "start": 3078.9,
+      "duration": 4.5
+    },
+    {
+      "text": "Southfield in Cumbria this is especially",
+      "start": 3080.88,
+      "duration": 4.8
+    },
+    {
+      "text": "engineered facility with concrete land",
+      "start": 3083.4,
+      "duration": 4.38
+    },
+    {
+      "text": "vaults for the disposal of lower level",
+      "start": 3085.68,
+      "duration": 4.74
+    },
+    {
+      "text": "waste for near surface disposal",
+      "start": 3087.78,
+      "duration": 4.44
+    },
+    {
+      "text": "West is flood grouted with cement",
+      "start": 3090.42,
+      "duration": 4.74
+    },
+    {
+      "text": "instead inside steel containers",
+      "start": 3092.22,
+      "duration": 5.04
+    },
+    {
+      "text": "and they still containers are generally",
+      "start": 3095.16,
+      "duration": 5.04
+    },
+    {
+      "text": "half ISO threat containers which contain",
+      "start": 3097.26,
+      "duration": 5.4
+    },
+    {
+      "text": "lower level nuclear waste and these are",
+      "start": 3100.2,
+      "duration": 4.8
+    },
+    {
+      "text": "stacked until the repository can be",
+      "start": 3102.66,
+      "duration": 4.62
+    },
+    {
+      "text": "covered with an engineered cap and close",
+      "start": 3105.0,
+      "duration": 4.68
+    },
+    {
+      "text": "to prevent rainwater entering and",
+      "start": 3107.28,
+      "duration": 4.74
+    },
+    {
+      "text": "inadvertent intrusion",
+      "start": 3109.68,
+      "duration": 4.679
+    },
+    {
+      "text": "in the north of Scotland the Doom race",
+      "start": 3112.02,
+      "duration": 4.02
+    },
+    {
+      "text": "site has its own low level waste",
+      "start": 3114.359,
+      "duration": 4.021
+    },
+    {
+      "text": "repository for waste from the site and",
+      "start": 3116.04,
+      "duration": 5.64
+    },
+    {
+      "text": "the the nearby Ministries defense Vulcan",
+      "start": 3118.38,
+      "duration": 6.239
+    },
+    {
+      "text": "Naval reactor testing establishment the",
+      "start": 3121.68,
+      "duration": 4.74
+    },
+    {
+      "text": "current strategy is to divert as much",
+      "start": 3124.619,
+      "duration": 3.661
+    },
+    {
+      "text": "nuclear waste away from the lower level",
+      "start": 3126.42,
+      "duration": 4.56
+    },
+    {
+      "text": "waste repository so to use as little of",
+      "start": 3128.28,
+      "duration": 5.22
+    },
+    {
+      "text": "it as possible favoring Recycling and",
+      "start": 3130.98,
+      "duration": 5.099
+    },
+    {
+      "text": "landfill the low level waste repository",
+      "start": 3133.5,
+      "duration": 4.98
+    },
+    {
+      "text": "has a limited capacity for nuclear waste",
+      "start": 3136.079,
+      "duration": 3.361
+    },
+    {
+      "text": "disposal",
+      "start": 3138.48,
+      "duration": 3.66
+    },
+    {
+      "text": "and it needs to be able to accept waste",
+      "start": 3139.44,
+      "duration": 4.98
+    },
+    {
+      "text": "to support future decommissioning of the",
+      "start": 3142.14,
+      "duration": 4.439
+    },
+    {
+      "text": "retired nuclear power stations and",
+      "start": 3144.42,
+      "duration": 3.84
+    },
+    {
+      "text": "existing nuclear facilities across the",
+      "start": 3146.579,
+      "duration": 4.04
+    },
+    {
+      "text": "UK",
+      "start": 3148.26,
+      "duration": 2.359
+    },
+    {
+      "text": "so",
+      "start": 3152.4,
+      "duration": 3.659
+    },
+    {
+      "text": "some of the future challenges of nuclear",
+      "start": 3153.72,
+      "duration": 6.359
+    },
+    {
+      "text": "waste and hazardous materials so those",
+      "start": 3156.059,
+      "duration": 7.141
+    },
+    {
+      "text": "containing uh contaminated lead or",
+      "start": 3160.079,
+      "duration": 5.101
+    },
+    {
+      "text": "Mercury will require some form of",
+      "start": 3163.2,
+      "duration": 3.419
+    },
+    {
+      "text": "pre-treatment before there can be",
+      "start": 3165.18,
+      "duration": 3.6
+    },
+    {
+      "text": "recycled or dispersed",
+      "start": 3166.619,
+      "duration": 5.281
+    },
+    {
+      "text": "ladies present and as a material to",
+      "start": 3168.78,
+      "duration": 5.64
+    },
+    {
+      "text": "provide a red lotal shielding uh",
+      "start": 3171.9,
+      "duration": 3.959
+    },
+    {
+      "text": "generally in the form of bricks or",
+      "start": 3174.42,
+      "duration": 4.199
+    },
+    {
+      "text": "sheets and lead paint was also used as",
+      "start": 3175.859,
+      "duration": 3.72
+    },
+    {
+      "text": "well",
+      "start": 3178.619,
+      "duration": 3.061
+    },
+    {
+      "text": "um until the 1970s in some nuclear",
+      "start": 3179.579,
+      "duration": 3.601
+    },
+    {
+      "text": "facilities",
+      "start": 3181.68,
+      "duration": 4.439
+    },
+    {
+      "text": "there's also a significant quantity of",
+      "start": 3183.18,
+      "duration": 4.86
+    },
+    {
+      "text": "radiologically contaminated asbestos",
+      "start": 3186.119,
+      "duration": 4.74
+    },
+    {
+      "text": "materials and as asbestos was used",
+      "start": 3188.04,
+      "duration": 5.279
+    },
+    {
+      "text": "extensively in construction materials to",
+      "start": 3190.859,
+      "duration": 4.5
+    },
+    {
+      "text": "build nuclear facilities and up until",
+      "start": 3193.319,
+      "duration": 4.141
+    },
+    {
+      "text": "the late 1970s",
+      "start": 3195.359,
+      "duration": 4.5
+    },
+    {
+      "text": "so I'm going to talk a bit more about",
+      "start": 3197.46,
+      "duration": 4.08
+    },
+    {
+      "text": "graphite",
+      "start": 3199.859,
+      "duration": 4.381
+    },
+    {
+      "text": "um in a further Slide the volume and",
+      "start": 3201.54,
+      "duration": 4.799
+    },
+    {
+      "text": "quantity of intermediate level waste is",
+      "start": 3204.24,
+      "duration": 4.02
+    },
+    {
+      "text": "very challenging especially for the",
+      "start": 3206.339,
+      "duration": 3.72
+    },
+    {
+      "text": "future plans to decommission all of the",
+      "start": 3208.26,
+      "duration": 3.72
+    },
+    {
+      "text": "existing nuclear facilities in the UK",
+      "start": 3210.059,
+      "duration": 4.26
+    },
+    {
+      "text": "and also the capability to handle both",
+      "start": 3211.98,
+      "duration": 5.339
+    },
+    {
+      "text": "remotely and contact handleable nuclear",
+      "start": 3214.319,
+      "duration": 5.28
+    },
+    {
+      "text": "waste and the capacity to store any of",
+      "start": 3217.319,
+      "duration": 4.081
+    },
+    {
+      "text": "these waste produced throughout the",
+      "start": 3219.599,
+      "duration": 4.26
+    },
+    {
+      "text": "decommissioning process",
+      "start": 3221.4,
+      "duration": 5.52
+    },
+    {
+      "text": "and I've also included plutonium and",
+      "start": 3223.859,
+      "duration": 5.281
+    },
+    {
+      "text": "uranium so although not categorized",
+      "start": 3226.92,
+      "duration": 3.96
+    },
+    {
+      "text": "nuclear waste these are considered to be",
+      "start": 3229.14,
+      "duration": 4.14
+    },
+    {
+      "text": "assets for future reuse to be able to",
+      "start": 3230.88,
+      "duration": 5.52
+    },
+    {
+      "text": "make new nuclear fuel",
+      "start": 3233.28,
+      "duration": 5.94
+    },
+    {
+      "text": "so just a bit more on",
+      "start": 3236.4,
+      "duration": 6.86
+    },
+    {
+      "text": "um uh graphite",
+      "start": 3239.22,
+      "duration": 4.04
+    },
+    {
+      "text": "so the advanced classical reactors so",
+      "start": 3243.54,
+      "duration": 4.98
+    },
+    {
+      "text": "this was a type of nuclear Rector",
+      "start": 3247.14,
+      "duration": 2.82
+    },
+    {
+      "text": "designed and operated in the United",
+      "start": 3248.52,
+      "duration": 4.38
+    },
+    {
+      "text": "Kingdom there are these are a second",
+      "start": 3249.96,
+      "duration": 5.159
+    },
+    {
+      "text": "generation of the British gas cool",
+      "start": 3252.9,
+      "duration": 4.439
+    },
+    {
+      "text": "reactors using graphite as a neutron",
+      "start": 3255.119,
+      "duration": 4.381
+    },
+    {
+      "text": "moderator and carbon dioxide as a",
+      "start": 3257.339,
+      "duration": 4.02
+    },
+    {
+      "text": "coolant these were have been the",
+      "start": 3259.5,
+      "duration": 4.2
+    },
+    {
+      "text": "background backbone of the UK's nuclear",
+      "start": 3261.359,
+      "duration": 5.46
+    },
+    {
+      "text": "power generation since the 1980s the um",
+      "start": 3263.7,
+      "duration": 6.3
+    },
+    {
+      "text": "AGR was developed from the design of a",
+      "start": 3266.819,
+      "duration": 6.78
+    },
+    {
+      "text": "magnox reactor which was the first uh",
+      "start": 3270.0,
+      "duration": 6.54
+    },
+    {
+      "text": "generation reactor design since the",
+      "start": 3273.599,
+      "duration": 4.921
+    },
+    {
+      "text": "irradiated graphite has resulted in the",
+      "start": 3276.54,
+      "duration": 4.68
+    },
+    {
+      "text": "production of carbon 14 radionuclides",
+      "start": 3278.52,
+      "duration": 5.64
+    },
+    {
+      "text": "this means that it's a radioactive waste",
+      "start": 3281.22,
+      "duration": 5.16
+    },
+    {
+      "text": "and may be considered uh to be",
+      "start": 3284.16,
+      "duration": 5.22
+    },
+    {
+      "text": "unsuitable for dispersal due to the",
+      "start": 3286.38,
+      "duration": 5.52
+    },
+    {
+      "text": "presence of Cam 14 which is highly",
+      "start": 3289.38,
+      "duration": 4.739
+    },
+    {
+      "text": "mobile and Radioactive in nature",
+      "start": 3291.9,
+      "duration": 4.02
+    },
+    {
+      "text": "as a result of the nuclear Legacy",
+      "start": 3294.119,
+      "duration": 3.901
+    },
+    {
+      "text": "there's a significant quantities of",
+      "start": 3295.92,
+      "duration": 4.62
+    },
+    {
+      "text": "irradiated graphite which now require a",
+      "start": 3298.02,
+      "duration": 4.74
+    },
+    {
+      "text": "suitable disposal option",
+      "start": 3300.54,
+      "duration": 3.96
+    },
+    {
+      "text": "a number of high-level strategic options",
+      "start": 3302.76,
+      "duration": 4.079
+    },
+    {
+      "text": "for the management of graphite have been",
+      "start": 3304.5,
+      "duration": 6.72
+    },
+    {
+      "text": "laid out by the NDA in 2011 and the the",
+      "start": 3306.839,
+      "duration": 6.601
+    },
+    {
+      "text": "viability of these options where to",
+      "start": 3311.22,
+      "duration": 4.08
+    },
+    {
+      "text": "either manage a radiated graphite as",
+      "start": 3313.44,
+      "duration": 4.919
+    },
+    {
+      "text": "intermediate level waste and use the gdf",
+      "start": 3315.3,
+      "duration": 4.86
+    },
+    {
+      "text": "for future disposal",
+      "start": 3318.359,
+      "duration": 4.621
+    },
+    {
+      "text": "or else to condition the graphite to",
+      "start": 3320.16,
+      "duration": 5.399
+    },
+    {
+      "text": "allow dispersal in either the lower",
+      "start": 3322.98,
+      "duration": 5.16
+    },
+    {
+      "text": "waste repository or to remove the bulk",
+      "start": 3325.559,
+      "duration": 5.881
+    },
+    {
+      "text": "contaminants to all for some of the",
+      "start": 3328.14,
+      "duration": 6.3
+    },
+    {
+      "text": "graphite to allow it to disperse",
+      "start": 3331.44,
+      "duration": 5.159
+    },
+    {
+      "text": "um as either exempt or free release for",
+      "start": 3334.44,
+      "duration": 5.879
+    },
+    {
+      "text": "landfill or to send the graphite to a",
+      "start": 3336.599,
+      "duration": 6.121
+    },
+    {
+      "text": "separate disposal facility including",
+      "start": 3340.319,
+      "duration": 5.401
+    },
+    {
+      "text": "near surface disposal",
+      "start": 3342.72,
+      "duration": 5.46
+    },
+    {
+      "text": "Carl we have just two minutes left",
+      "start": 3345.72,
+      "duration": 4.26
+    },
+    {
+      "text": "you've got two minutes left right so",
+      "start": 3348.18,
+      "duration": 4.98
+    },
+    {
+      "text": "I'll quickly run through then apologies",
+      "start": 3349.98,
+      "duration": 6.66
+    },
+    {
+      "text": "um so the spread nuclear fuel so the UK",
+      "start": 3353.16,
+      "duration": 5.04
+    },
+    {
+      "text": "has not reprocessed all of the spent",
+      "start": 3356.64,
+      "duration": 4.38
+    },
+    {
+      "text": "nuclear field is generated",
+      "start": 3358.2,
+      "duration": 5.1
+    },
+    {
+      "text": "since there's no longer a closed loop uh",
+      "start": 3361.02,
+      "duration": 4.38
+    },
+    {
+      "text": "cycle to be able to reprocess the",
+      "start": 3363.3,
+      "duration": 3.9
+    },
+    {
+      "text": "remaining spent nuclear Fuel and the",
+      "start": 3365.4,
+      "duration": 3.36
+    },
+    {
+      "text": "nuclear fuel that will be used in the",
+      "start": 3367.2,
+      "duration": 4.32
+    },
+    {
+      "text": "future a long-term solution for its safe",
+      "start": 3368.76,
+      "duration": 4.62
+    },
+    {
+      "text": "disposal is required",
+      "start": 3371.52,
+      "duration": 4.86
+    },
+    {
+      "text": "and",
+      "start": 3373.38,
+      "duration": 3.0
+    },
+    {
+      "text": "and",
+      "start": 3377.819,
+      "duration": 4.621
+    },
+    {
+      "text": "we go into the next one and then last",
+      "start": 3379.68,
+      "duration": 4.98
+    },
+    {
+      "text": "two slides so",
+      "start": 3382.44,
+      "duration": 5.7
+    },
+    {
+      "text": "um plutonium the um inventory",
+      "start": 3384.66,
+      "duration": 5.88
+    },
+    {
+      "text": "um also includes some form of plutonium",
+      "start": 3388.14,
+      "duration": 4.74
+    },
+    {
+      "text": "such as experimental MOX pellets and",
+      "start": 3390.54,
+      "duration": 5.16
+    },
+    {
+      "text": "fuel assemblies from previous tests",
+      "start": 3392.88,
+      "duration": 5.34
+    },
+    {
+      "text": "um this has been a extracting plutonium",
+      "start": 3395.7,
+      "duration": 4.2
+    },
+    {
+      "text": "by reprocessing that magnificent thought",
+      "start": 3398.22,
+      "duration": 3.42
+    },
+    {
+      "text": "reprocessing plants",
+      "start": 3399.9,
+      "duration": 4.32
+    },
+    {
+      "text": "and the plutonium stored in small cans",
+      "start": 3401.64,
+      "duration": 5.04
+    },
+    {
+      "text": "due to the risk of criticality",
+      "start": 3404.22,
+      "duration": 5.22
+    },
+    {
+      "text": "and it's not easy to combine uranium",
+      "start": 3406.68,
+      "duration": 5.04
+    },
+    {
+      "text": "plutonium into MOX fuel",
+      "start": 3409.44,
+      "duration": 4.679
+    },
+    {
+      "text": "um and all of the the stars of pu will",
+      "start": 3411.72,
+      "duration": 5.82
+    },
+    {
+      "text": "now need reworking uh to produce",
+      "start": 3414.119,
+      "duration": 6.541
+    },
+    {
+      "text": "reusable MOX fuel due to ingrowth of",
+      "start": 3417.54,
+      "duration": 5.819
+    },
+    {
+      "text": "neutron poison radionuclides",
+      "start": 3420.66,
+      "duration": 5.22
+    },
+    {
+      "text": "so it could be used to produce mix oxide",
+      "start": 3423.359,
+      "duration": 5.581
+    },
+    {
+      "text": "fuel to be bent in nuclear reactors or",
+      "start": 3425.88,
+      "duration": 4.86
+    },
+    {
+      "text": "could be encapsulated into a waste for",
+      "start": 3428.94,
+      "duration": 5.46
+    },
+    {
+      "text": "disposal for a future gdf so we don't",
+      "start": 3430.74,
+      "duration": 5.099
+    },
+    {
+      "text": "currently have the capability to treat",
+      "start": 3434.4,
+      "duration": 3.24
+    },
+    {
+      "text": "this plutonium so it would require",
+      "start": 3435.839,
+      "duration": 4.441
+    },
+    {
+      "text": "significant investment which can run",
+      "start": 3437.64,
+      "duration": 4.86
+    },
+    {
+      "text": "into uh hundreds of millions and",
+      "start": 3440.28,
+      "duration": 4.079
+    },
+    {
+      "text": "billions of pounds due to the need of",
+      "start": 3442.5,
+      "duration": 4.68
+    },
+    {
+      "text": "security of special material and to",
+      "start": 3444.359,
+      "duration": 5.161
+    },
+    {
+      "text": "comply with UK regulation",
+      "start": 3447.18,
+      "duration": 5.939
+    },
+    {
+      "text": "so uh uranium so which has been",
+      "start": 3449.52,
+      "duration": 5.4
+    },
+    {
+      "text": "collected as waste material as well from",
+      "start": 3453.119,
+      "duration": 3.96
+    },
+    {
+      "text": "Tales of uranium mining enrichment of",
+      "start": 3454.92,
+      "duration": 4.98
+    },
+    {
+      "text": "nuclear Fuel and so this is present as",
+      "start": 3457.079,
+      "duration": 5.581
+    },
+    {
+      "text": "well uh in high enriched uranium from",
+      "start": 3459.9,
+      "duration": 4.5
+    },
+    {
+      "text": "nuclear submarines and is currently",
+      "start": 3462.66,
+      "duration": 3.72
+    },
+    {
+      "text": "stored in 200 liter drums and we have",
+      "start": 3464.4,
+      "duration": 3.9
+    },
+    {
+      "text": "tens of thousands of tons of uranium",
+      "start": 3466.38,
+      "duration": 5.04
+    },
+    {
+      "text": "held in storage in the UK and no",
+      "start": 3468.3,
+      "duration": 5.039
+    },
+    {
+      "text": "decision has been made by the UK",
+      "start": 3471.42,
+      "duration": 3.12
+    },
+    {
+      "text": "government as to the future of this",
+      "start": 3473.339,
+      "duration": 2.821
+    },
+    {
+      "text": "material",
+      "start": 3474.54,
+      "duration": 4.319
+    },
+    {
+      "text": "and I would just like to finish off by",
+      "start": 3476.16,
+      "duration": 4.5
+    },
+    {
+      "text": "saying thank you for for your attention",
+      "start": 3478.859,
+      "duration": 4.561
+    },
+    {
+      "text": "and um I've put forward a few",
+      "start": 3480.66,
+      "duration": 6.06
+    },
+    {
+      "text": "suggestions for future topics so if",
+      "start": 3483.42,
+      "duration": 5.159
+    },
+    {
+      "text": "people are interested then let me know",
+      "start": 3486.72,
+      "duration": 3.42
+    },
+    {
+      "text": "and we could maybe organize something",
+      "start": 3488.579,
+      "duration": 2.401
+    },
+    {
+      "text": "else",
+      "start": 3490.14,
+      "duration": 2.939
+    },
+    {
+      "text": "thank you very much Carl it was",
+      "start": 3490.98,
+      "duration": 5.82
+    },
+    {
+      "text": "amazingly interesting talk uh I think",
+      "start": 3493.079,
+      "duration": 6.841
+    },
+    {
+      "text": "everyone agrees with me uh I also will",
+      "start": 3496.8,
+      "duration": 5.759
+    },
+    {
+      "text": "be launching a survey in a minute and",
+      "start": 3499.92,
+      "duration": 4.98
+    },
+    {
+      "text": "could you please make a choice for the",
+      "start": 3502.559,
+      "duration": 6.661
+    },
+    {
+      "text": "future suggestions and help us to choose",
+      "start": 3504.9,
+      "duration": 7.02
+    },
+    {
+      "text": "which direction to take it from here I",
+      "start": 3509.22,
+      "duration": 4.56
+    },
+    {
+      "text": "I'm afraid we don't have time for",
+      "start": 3511.92,
+      "duration": 3.72
+    },
+    {
+      "text": "answering all of your questions however",
+      "start": 3513.78,
+      "duration": 5.4
+    },
+    {
+      "text": "the recording and slides and",
+      "start": 3515.64,
+      "duration": 5.939
+    },
+    {
+      "text": "um Excel spreadsheet with current days",
+      "start": 3519.18,
+      "duration": 5.76
+    },
+    {
+      "text": "will be available later on on the iOS",
+      "start": 3521.579,
+      "duration": 6.601
+    },
+    {
+      "text": "web pages and attend this will receive a",
+      "start": 3524.94,
+      "duration": 4.98
+    },
+    {
+      "text": "notification of it",
+      "start": 3528.18,
+      "duration": 4.56
+    },
+    {
+      "text": "meanwhile while people answering survey",
+      "start": 3529.92,
+      "duration": 4.8
+    },
+    {
+      "text": "I think that we have a time for one",
+      "start": 3532.74,
+      "duration": 4.98
+    },
+    {
+      "text": "question and Carl the question that",
+      "start": 3534.72,
+      "duration": 5.339
+    },
+    {
+      "text": "interested me too if a low level",
+      "start": 3537.72,
+      "duration": 5.399
+    },
+    {
+      "text": "containment was bombed what would be the",
+      "start": 3540.059,
+      "duration": 6.3
+    },
+    {
+      "text": "implications asked by Jeff Smith",
+      "start": 3543.119,
+      "duration": 6.361
+    },
+    {
+      "text": "so what if someone actually targeted a a",
+      "start": 3546.359,
+      "duration": 6.24
+    },
+    {
+      "text": "a an accident and accidentally if it got",
+      "start": 3549.48,
+      "duration": 5.46
+    },
+    {
+      "text": "what exploded oh you know if it's born",
+      "start": 3552.599,
+      "duration": 4.801
+    },
+    {
+      "text": "but we are in such a certain Wall Street",
+      "start": 3554.94,
+      "duration": 5.159
+    },
+    {
+      "text": "sedation anything can happen so what",
+      "start": 3557.4,
+      "duration": 5.459
+    },
+    {
+      "text": "would be the implication if a bomb um",
+      "start": 3560.099,
+      "duration": 6.541
+    },
+    {
+      "text": "was aimed at the side of the uh low",
+      "start": 3562.859,
+      "duration": 5.821
+    },
+    {
+      "text": "level containment so you would get",
+      "start": 3566.64,
+      "duration": 4.14
+    },
+    {
+      "text": "obviously you would get some uh",
+      "start": 3568.68,
+      "duration": 4.5
+    },
+    {
+      "text": "contamination spread from the you know",
+      "start": 3570.78,
+      "duration": 4.68
+    },
+    {
+      "text": "from the explosion itself",
+      "start": 3573.18,
+      "duration": 5.46
+    },
+    {
+      "text": "um but generally for a little of a waste",
+      "start": 3575.46,
+      "duration": 5.82
+    },
+    {
+      "text": "it represents quite a low level of risk",
+      "start": 3578.64,
+      "duration": 6.06
+    },
+    {
+      "text": "and harm to the public and the dispersal",
+      "start": 3581.28,
+      "duration": 5.519
+    },
+    {
+      "text": "of that material as well that",
+      "start": 3584.7,
+      "duration": 4.5
+    },
+    {
+      "text": "concentration would actually decrease so",
+      "start": 3586.799,
+      "duration": 4.8
+    },
+    {
+      "text": "it's probably not significant in terms",
+      "start": 3589.2,
+      "duration": 3.659
+    },
+    {
+      "text": "of Hazard",
+      "start": 3591.599,
+      "duration": 2.941
+    },
+    {
+      "text": "um if we more well worried if you're",
+      "start": 3592.859,
+      "duration": 3.541
+    },
+    {
+      "text": "standing next to it when it exploded to",
+      "start": 3594.54,
+      "duration": 4.74
+    },
+    {
+      "text": "be honest okay so it will depend on the",
+      "start": 3596.4,
+      "duration": 4.5
+    },
+    {
+      "text": "extent of the damage yeah yeah yeah",
+      "start": 3599.28,
+      "duration": 4.319
+    },
+    {
+      "text": "absolutely yeah we do have a number of",
+      "start": 3600.9,
+      "duration": 5.04
+    },
+    {
+      "text": "very interesting questions so thank you",
+      "start": 3603.599,
+      "duration": 4.74
+    },
+    {
+      "text": "very much for for presenting I will",
+      "start": 3605.94,
+      "duration": 4.2
+    },
+    {
+      "text": "forward you the question so you have an",
+      "start": 3608.339,
+      "duration": 4.141
+    },
+    {
+      "text": "opportunity to address them and people",
+      "start": 3610.14,
+      "duration": 4.62
+    },
+    {
+      "text": "who ask the questions will be able to",
+      "start": 3612.48,
+      "duration": 4.98
+    },
+    {
+      "text": "see the answers at a later date",
+      "start": 3614.76,
+      "duration": 5.28
+    },
+    {
+      "text": "thank you very much Carl thank you very",
+      "start": 3617.46,
+      "duration": 3.3
+    },
+    {
+      "text": "much",
+      "start": 3620.04,
+      "duration": 3.6
+    },
+    {
+      "text": "ayush members and our guests and that's",
+      "start": 3620.76,
+      "duration": 5.52
+    },
+    {
+      "text": "all for today see you next time",
+      "start": 3623.64,
+      "duration": 4.48
+    },
+    {
+      "text": "foreign",
+      "start": 3626.28,
+      "duration": 5.459
+    },
+    {
+      "text": "[Music]",
+      "start": 3628.12,
+      "duration": 3.619
+    }
+  ],
+  "audio_verified": false
+}

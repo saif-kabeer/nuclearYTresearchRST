@@ -1,0 +1,1643 @@
+YouTube transcript
+Video ID: SWB01A9sY0Y
+Language: en-US
+Captions: authored or unspecified
+
+[0:00] >> Allen: Thanks everyone for joining us this morning
+[0:02] on our conversation about Nuclear Innovation,
+[0:05] Decarbonization and Economic Justice.
+[0:08] I'm really pleased you can join us,
+[0:10] I'm really happy to be able to host today's speakers.
+[0:14] We've got four speakers today,
+[0:15] I'll give you a little bit of their history and setup,
+[0:17] but glad to welcome Denia Djokic.
+[0:21] from the University of Michigan,
+[0:23] Suzy Baker, who's the Executive Director
+[0:27] of the Good Energy Collective,
+[0:29] and of course, very strong historical ties
+[0:31] to the University of Michigan,
+[0:32] and we will forever think of her as one of us.
+[0:36] Basak Sarac-Lesavre from the University of Manchester
+[0:40] and then Aditi Verma, who is at the University of Michigan,
+[0:43] but on loan to Harvard.
+[0:45] So that's kinda like Premier League soccer
+[0:47] for Europeans, right?
+[0:48] She's on loan building up her capabilities
+[0:50] till we bring her back to the main team,
+[0:53] starting in the fall of 2022.
+[0:55] Okay, the history behind this,
+[0:59] hopefully you've seen that the journal issues
+[1:03] in Science and Technology this past spring,
+[1:06] put out three separate papers simultaneously
+[1:11] around the issues that we're gonna talk about this morning,
+[1:15] is really at the intersection
+[1:16] of looking at historically some of the things
+[1:19] that the nuclear energy community has done,
+[1:23] practices that we've sort of made common
+[1:27] that may actually be limiting our ability
+[1:29] to deploy the technology, right?
+[1:31] And they're really things
+[1:32] at the intersection of social science and technology.
+[1:34] And so I'm really pleased
+[1:36] to have these four young scholars here today,
+[1:39] because if you've read their pieces, they're great,
+[1:41] and I think they're very timely
+[1:43] and open up important conversation.
+[1:45] So what I'd like to do to get things started
+[1:49] is I'll ask each...
+[1:50] Oh, I should say, for the the audience,
+[1:53] we've got 90 minutes set aside,
+[1:55] and we're gonna try to make this very conversational
+[1:57] and encourage the four to as quickly as they can,
+[2:02] start ignoring the moderator
+[2:04] and having an interesting conversation about their work.
+[2:12] Yeah, Matt Wall's asking, can we put a link
+[2:14] to the pieces in the chat box?
+[2:15] And we're going to do that as part of the conversation,
+[2:18] so thanks Matt.
+[2:20] So I'm gonna ask each of the panelists
+[2:22] just to give a brief introduction
+[2:24] and then we're gonna try and make this very conversational,
+[2:26] try to set aside roughly 20 minutes-ish at the end
+[2:31] to look at some of the questions you may have,
+[2:32] so feel free to put them in the chat,
+[2:34] I will keep trying to keep track of those
+[2:36] and get to as many of the interesting ones as we can.
+[2:39] So we'll start with a little quick introduction
+[2:41] and I'll just ask each of the panelists
+[2:43] to briefly introduce yourself
+[2:45] and the motivation for releasing the piece that you did.
+[2:49] And when we're done with that, I'll explain to you
+[2:51] how these all came together as one thing,
+[2:53] which is kind of an interesting history
+[2:55] and maybe timely important.
+[2:56] So I will randomly do this
+[2:59] in reverse alphabetical order of the last name.
+[3:05] So Aditi please introduce yourself
+[3:07] and what was your motivation for writing the piece you did?
+[3:10] >> Verma: Sure, thank you, Todd so much
+[3:12] for having us here with you today.
+[3:15] I'm so glad we're all together on the same screen,
+[3:19] even if not all in person.
+[3:22] So I'm Aditi Verma, I'm a research scientist at the moment
+[3:26] in the Department of Nuclear Engineering
+[3:28] and Radiological Sciences and a visiting scholar at Harvard
+[3:32] at the Belfer Center for Science and International Affairs.
+[3:35] And next fall, I will be an assistant professor
+[3:37] in the department, so I'm very, very excited to get started,
+[3:42] or I guess I've already started.
+[3:44] So that's my introduction.
+[3:45] I guess I should say I am a nuclear engineer by training,
+[3:49] my degrees are in nuclear engineering,
+[3:51] but I'm a bit of an unusual nuclear engineer
+[3:55] in that at least for my doctoral work,
+[3:57] I had a committee that was the committee
+[4:01] that advised my research was made up in equal parts
+[4:03] of both engineers and social scientists.
+[4:07] And that was important to me
+[4:09] because in my work I study design,
+[4:13] I study how reactor designers, nuclear reactor designers,
+[4:18] make decisions in the very, very early stages of design
+[4:23] and how the decisions that they make about risk,
+[4:26] about safety, about cost,
+[4:28] or even how they think about how to frame
+[4:30] the design problems that they should be working on,
+[4:32] how that ultimately shapes the system that is designed.
+[4:36] And that sort of leads me to why I felt this piece
+[4:40] was so important to write.
+[4:43] I think my intellectual trajectory
+[4:46] through nuclear engineering as a discipline
+[4:49] has sort of always been an unusual one
+[4:51] in that I've always been drawn
+[4:52] to the humanities and the social sciences.
+[4:55] And I felt that those disciplines
+[4:58] gave me ways of thinking about nuclear engineering
+[5:02] and about the things that I was learning
+[5:04] and doing and thinking about,
+[5:06] that nuclear engineering itself was not providing me
+[5:11] as part of my training and education at MIT.
+[5:15] And so then when I met Denia, which was two years ago now,
+[5:19] we sort of had this epiphanies/very interesting realization
+[5:23] that in many ways we shared sort of the same perceptions
+[5:30] of our critiques of the field.
+[5:32] We felt that there had been something missing
+[5:35] in our education and training
+[5:37] within the nuclear engineering departments.
+[5:39] And so we wrote this piece as a call to action to our field,
+[5:46] to sort of hopefully get nuclear engineers,
+[5:49] to think about what is perhaps missing from the field
+[5:56] and what could be added to it.
+[5:58] And I hope that this piece we've written
+[6:01] in which we write about the ways
+[6:04] in which nuclear engineering
+[6:05] can become a more epistemically expansive discipline,
+[6:10] that brings in ways of thinking and knowing
+[6:13] from the humanities and the social sciences
+[6:16] to train nuclear engineers to better engage and grapple
+[6:21] with the ethical models, social dilemmas
+[6:24] that are created by the development
+[6:27] and use of nuclear technologies.
+[6:28] We hope that the call to action in our piece
+[6:31] is perceived as a constructive one,
+[6:34] because that is really what it is.
+[6:35] Nuclear engineering is still a relatively young discipline,
+[6:39] it's evolved over the last five or six decades
+[6:43] by sort of bringing in ways of knowing from other science
+[6:47] in engineering disciplines and in a sense,
+[6:50] nuclear engineering continues to evolve.
+[6:52] And so I think what we see our pieces doing,
+[6:56] is sort of maybe pushing the intellectual bounds
+[6:59] of nuclear engineering a bit more
+[7:01] and inviting nuclear engineers to continue to build
+[7:04] and develop the field by continuing to bring in
+[7:08] these ways of thinking and knowing
+[7:10] that have been missing from our discipline,
+[7:13] but which we can now add to enrich our ways of thinking
+[7:17] and enrich our practice.
+[7:19] So I'll stop rambling there.
+[7:22] >> Allen: All right, no, great, that is a very nice introduction.
+[7:25] Okay, so to continue reverse alphabetical order
+[7:28] by last name, Basak.
+[7:31] >> Saraç-Lesavre: Thank you very much for having me here,
+[7:33] it's a great pleasure.
+[7:34] I'm a science and technology studies scholar
+[7:38] at University of Manchester
+[7:39] in the Department of Social Anthropology and also a member
+[7:42] of the Beam nuclear and social science network,
+[7:45] it is part of the Dalton Nuclear Institute.
+[7:48] And I'm a political scientist by training
+[7:52] and not a nuclear engineer, (laughs).
+[7:55] And my research is traced into interface social science
+[7:59] and technology studies, human geography,
+[8:01] nuclear anthropology and economics sociology.
+[8:05] And what I am passionate about
+[8:06] is the ways in which contemporary societies define
+[8:10] their roles and responsibilities
+[8:11] towards the present and future generations.
+[8:15] Translation of those interpolitical and moral arrangements
+[8:18] and controversies such arrangements generate
+[8:20] and tests they undergo over time.
+[8:23] So with this idea,
+[8:24] I have studied historically ethnographically,
+[8:27] the U.S. nuclear waste policy and nuclear waste program,
+[8:32] and I think that it is important at this stage in time
+[8:38] while we are discussing the potential contribution
+[8:40] of nuclear energy to climate change mitigation
+[8:44] and all these things that we also throw attention
+[8:47] to the potential socioeconomic political
+[8:51] and environmental injustices,
+[8:52] that the use of technology has generated
+[8:56] or is likely to generate.
+[8:58] So it was also important for me to draw attention
+[9:02] to some of the new facilities that are being sited
+[9:05] and how they could be sited better
+[9:08] so that we have more morally and politically
+[9:12] desirable nuclear waste future and your future.
+[9:15] So I think, yeah, that's the most important,
+[9:18] I think point I would like to make here.
+[9:21] >> Allen: All right, great, thanks, thanks, appreciate it.
+[9:23] Next up, Denia.
+[9:28] >> Djokić: Thanks Todd, hi everyone,
+[9:30] thank you also for having me here today.
+[9:33] Aditi thank you for silver plastering our piece
+[9:37] in such an eloquent way and Basak to answer Todd's question,
+[9:42] I'll just say to Basak,
+[9:43] I wish I had known you during graduate school
+[9:49] and it'll make sense why I say that in a minute.
+[9:52] So I like Aditi, I have a PhD in nuclear engineering,
+[9:58] I started my PhD, this is important to mention,
+[10:02] I started my PhD in 2005, which was sort of the heyday
+[10:06] of the nuclear renaissance,
+[10:08] the Ginna Program had just been announced that year.
+[10:14] A couple years later, I became an Office of Civilian
+[10:16] Radioactive Waste Management fellow
+[10:18] because I had originally become
+[10:20] or joined the graduate program
+[10:22] at UC Berkeley nuclear engineering
+[10:25] to specifically study radioactive waste management.
+[10:28] As based on what Basak was just saying,
+[10:33] as the nuclear renaissance was gaining momentum
+[10:36] and there was a lot of narratives and yeah,
+[10:42] just a lot of conversation around nuclear energy
+[10:46] being one of the key components in climate change,
+[10:51] the fight against climate change.
+[10:53] So I joined thinking, okay, well, we have to figure out
+[10:57] this radioactive waste management piece because clearly,
+[11:01] this has not been solved yet.
+[11:02] So that was student graduate school version of me,
+[11:08] and then over the years,
+[11:10] I sort of developed an understanding,
+[11:13] but only really an intuitive understanding
+[11:15] and I didn't really have the vocabulary
+[11:18] or the intellectual tools to describe what I was witnessing,
+[11:24] which was especially working under the auspices of Ochram,
+[11:31] which was in charge
+[11:32] of the Yucca Mountain Project in the U.S.,
+[11:36] keep in mind, this is, if anybody in the audience
+[11:39] knows the nuclear waste management history,
+[11:41] and if they've read Basak's piece,
+[11:43] they'll know that we were supposed to in the U.S.,
+[11:47] ship all commercial, and some military spent nuclear fuel
+[11:52] to Yucca Mountain at the end of the '90s,
+[11:55] but this was already mid 2000s, it hasn't happened,
+[12:00] thank you Basak, so there was clearly something off.
+[12:06] And so I started going down the trail
+[12:08] of like what's going on?
+[12:12] And so I started learning
+[12:13] about the sociopolitical dimensions,
+[12:16] not just the technical dimensions
+[12:17] of radioactive waste management,
+[12:18] I started with modeling of radio or nuclear transplant,
+[12:23] actually, no, my colleagues were doing that,
+[12:24] I was doing more waste canister loading modeling at the time
+[12:28] and taking all these classes where we would basically
+[12:33] solve a whole bunch of diffusion equations
+[12:35] to try and understand geologic transport of radionuclides
+[12:42] as they were released in these models of waste canisters
+[12:45] inside the mountain, et cetera, et cetera,
+[12:48] but of course it was clear
+[12:50] that this was not the whole story.
+[12:54] So fast forward to 2009, and I say that
+[12:57] because it was before 2011, so before Fukushima,
+[13:01] there was a really pivotal summer
+[13:07] in my tenure as a graduate student
+[13:08] where I joined a summer school,
+[13:11] that was meant with the objective of teaching
+[13:15] social scientific literacy to nuclear engineers.
+[13:18] And that was really one of the first inklings
+[13:21] I've had of, we nuclear engineers are missing something,
+[13:25] we're missing something in our pedagogies,
+[13:27] in our curriculum.
+[13:31] And it was a really enlightening summer school,
+[13:33] I won't go into that, but I'm happy to talk about it,
+[13:36] two years later, we had one on Fukushima for obvious reasons
+[13:40] because it was a few months after the earthquake Tsunami
+[13:44] and triple reactor meltdown.
+[13:47] And so all that is to illustrate the personal path
+[13:55] that I took to write this piece,
+[13:59] if you wanna frame it that way started over a decade ago,
+[14:02] and it was even pre-Fukushima that where I, from the inside
+[14:08] realized just how many complex components
+[14:10] we nuclear engineers did not understand
+[14:13] and really needed to understand.
+[14:17] So for me personally,
+[14:19] this piece was sort of a reparative project
+[14:22] like what do I wish I had known then,
+[14:26] or I had access to then
+[14:27] that I would love the nuclear engineers of today
+[14:31] and tomorrow to also have the right to know,
+[14:40] and to learn, I guess I could put it that way.
+[14:44] And I should say, it's not just nuclear engineers,
+[14:47] I mean, it's everyone in sort of the nuclear spaces,
+[14:52] but as Aditi and I came from that curriculum,
+[14:55] we wrote it through that lens.
+[15:00] >> Allen: Okay, awesome, thanks.
+[15:01] And one more intro and that's Suzy.
+[15:04] >> Baker: Thanks Todd, gosh, I'm so happy to be here
+[15:07] with this group of amazing women,
+[15:09] thank you for convening us.
+[15:12] So I had sort of like the opposite experience,
+[15:15] like we've got a bunch of engineers who came
+[15:17] to sort of the social sciences and I actually started off
+[15:24] in the art world.
+[15:25] So I studied sculpture and public art,
+[15:29] and early in my career worked for an artist
+[15:33] who's renowned for his place-based public art.
+[15:37] That's really at the nexus
+[15:38] of sort of public health and policy.
+[15:42] And so I had access to this really cool, dynamic,
+[15:48] emergent tool belt, and decided to bring that tool belt
+[15:54] to the issue of climate change.
+[15:57] And so I was in my early 20s when I kind of figured out
+[16:02] that I wanted to work on nuclear and climate change
+[16:06] and spent a bunch of years working in community
+[16:10] with host communities.
+[16:12] So ranging from mining and milling to energy facilities,
+[16:16] national labs, folks who are doing work on legacy weapons,
+[16:21] contemporary weapons, waste management,
+[16:24] the whole gamut of folks who host and benefit from
+[16:29] and are also sometimes negatively impacted
+[16:32] by nuclear technologies.
+[16:35] And in that time I observed a lot of variation
+[16:41] and the ways in which these facilities
+[16:44] either did or did not have positive relationships
+[16:46] with their community and or had outside opposition,
+[16:50] there are just a lot of different dynamics at play.
+[16:53] And I just started to wonder, why do we see this variation,
+[16:59] like how did we get such dramatically different outcomes
+[17:02] where you will have an energy facility that is beloved
+[17:06] and hosting community events
+[17:07] and has all these high paying jobs.
+[17:09] And then you might have a lab facility
+[17:11] where you've got folks up in arms and protesting
+[17:15] and trying to shutdown transport
+[17:17] for different R & D projects.
+[17:18] And so that was sort of the beginning of my path
+[17:24] to realizing that a lot of the answers
+[17:30] to those questions really lie in federal policy.
+[17:34] And so I slowly sort of, I'm not an academic by training,
+[17:39] I'm definitely a practitioner and experiential learner.
+[17:42] And so I sort of been able to gain access
+[17:44] to a bunch of different sort of parts of the sector
+[17:48] and to work and learn through working
+[17:51] and chipping away at different problems
+[17:54] and have come to recently about a year ago,
+[17:58] found a NGO called Good Energy Collective
+[18:01] with Dr. Jessica Lovering, who couldn't be here with us
+[18:05] because she's on maternity leave, yay, healthy baby.
+[18:10] And so she and I decided we wanted to carve out a space
+[18:16] to really think about federal policy
+[18:19] at the Nexus of Environmental Justice
+[18:21] and how that plays into the sort of broader conversation
+[18:25] about nuclear and climate change.
+[18:27] And to think about sort of the subject of the article
+[18:31] at hand for this panel which is sort of the case
+[18:33] for local control over not just facility siting,
+[18:37] but perhaps even the facilities themselves
+[18:40] and especially with energy facilities.
+[18:42] And so that piece was sort of the start
+[18:45] of a whole bunch of policy work that's still underway
+[18:48] and trying to work out how can we sort of engineer
+[18:52] better outcomes for communities
+[18:54] and better outcomes for the technology
+[18:56] and better outcomes for the climate.
+[18:58] Can we sort of create that win-win scenario for folks
+[19:02] where we're doing this in a way
+[19:05] that's aligned with our values
+[19:07] and aligned with community needs?
+[19:10] So that is my story, and I'll throw it back to Todd
+[19:14] to ask us some more questions.
+[19:16] >> Allen: All right, thanks and thanks Suzy for noting
+[19:18] that Jessica was the fifth author
+[19:21] that was associated with these pieces,
+[19:24] And it just shows the (indistinct),
+[19:27] take five people randomly, one of them
+[19:30] is doing important things
+[19:30] and the others are sitting around chatting about stuff,
+[19:33] so there you go.
+[19:35] So what's interesting about this conversation,
+[19:38] I think is that there's so many, such a pathway
+[19:43] of personal growth in it.
+[19:45] And I just like to point out for those of you
+[19:47] that don't know what that path to zero is,
+[19:49] and when I came to the University of Michigan,
+[19:51] Suzy and I got together and started this.
+[19:54] And honestly, for me, it was this realization
+[19:57] that all I ever see from my community is technology studies,
+[20:01] and there's probably more to that
+[20:02] without necessarily understanding what that was.
+[20:05] And now two years later, I'm like really fortunate
+[20:08] to host really cool discussions
+[20:10] with smart people that are bringing clarity
+[20:12] to what that means, so it's awesome.
+[20:15] All right, I thought what was interesting
+[20:18] about the three pieces being released in issues
+[20:23] at the same time, which I actually didn't understand
+[20:25] till this morning, I always thought it was okay,
+[20:28] there was this coordinated effort,
+[20:30] all these scholars knew each other
+[20:32] and they said, let's write these together.
+[20:33] And it turns out they were separately,
+[20:36] writing three separate pieces,
+[20:38] and the editor of the issues said, this is important,
+[20:43] let me figure out how to gather these together
+[20:45] and make it seem more collective,
+[20:49] and I think that's pretty good editorial from issues,
+[20:55] but I'm just curious, and you can answer
+[20:57] in sort of whatever order,
+[21:01] I mean, this editor right, sort of said,
+[21:03] this seems to be an issue of its time, all right?
+[21:06] And I'm just wondering what you think about that.
+[21:08] I mean, is it, at the start of a new look
+[21:12] at how we do nuclear energy design deployment operations,
+[21:19] are we at a sort of an interesting point in time?
+[21:22] Yeah, just curious your opinions on that.
+[21:26] Yeah, Suzy, we'll go in reverse alphabetic order.
+[21:28] >> Baker: Oh good, I'll just keep talking.
+[21:30] I mean, I think, yes, just from my perch in D.C.,
+[21:33] we're entering a completely high stakes
+[21:38] new and hopefully positive sort of political paradigm
+[21:43] where we're taking climate change seriously, finally,
+[21:45] and if we can get this reconciliation through,
+[21:47] there's gonna be a ton of money to tackle it.
+[21:50] And so with that also come new frameworks
+[21:55] and paradigms for thinking about communities,
+[21:57] thinking about environmental justice,
+[21:58] thinking about the epistemologies
+[22:00] that are gonna be needed to actually problem solve this.
+[22:05] And it does demand of not just the nuclear sector,
+[22:07] but of everyone to like all hands on deck,
+[22:11] we need to get this right,
+[22:12] this is potentially really transformative,
+[22:14] this is gonna be our infrastructure
+[22:16] with the next 50 to a hundred years
+[22:18] that we're about to put in place in the next 20 years.
+[22:21] And so, yeah, I think this is like the moment for everyone
+[22:26] to really show up and do their very best work.
+[22:32] >> Allen: Yeah, yeah, thanks, well, I'll get back to that,
+[22:34] I've got another question that I think plays off that later.
+[22:37] So maybe Denia, your comments on, are we at a point in time?
+[22:48] >> Djokić: I wasn't ready to answer this question (laughs).
+[22:51] I think, I guess I would say
+[22:57] that from a social consciousness perspective,
+[23:05] we're at a really auspicious moment
+[23:08] to really radically rethink,
+[23:14] not just how we go forward with nuclear energy,
+[23:19] but as Suzy said, how we take climate change seriously
+[23:23] and how we really do it, right?
+[23:27] And that includes energy technologies,
+[23:32] but it doesn't only include energy technologies,
+[23:34] and this is Suzy's wheelhouse in D.C.,
+[23:36] like how is the D.C. ecosystem,
+[23:38] thinking about all the things, all the pieces, jobs,
+[23:44] not just like where do we deploy what,
+[23:46] but how do we change policies, practices,
+[23:51] and systems to really get to the root
+[23:57] of the drivers of climate change.
+[23:59] And I promise I'm not gonna go on an anticapitalist rant,
+[24:04] but that's also, that's a big piece of it.
+[24:07] But as for nuclear energy specifically,
+[24:11] I think that I'm very heartened by how our sector,
+[24:17] as also instantiated by Todd and Suzy
+[24:22] bringing me on to fastest path,
+[24:24] I was doing kind of STSC work at the Belfer Center
+[24:30] where Aditi is now and at the Kennedy School,
+[24:34] more broadly at the STS program there.
+[24:38] And they sort of found me and they were like, wait a second,
+[24:43] come to fastest path and help us think about this.
+[24:46] And yeah, thank you Aditi for that.
+[24:52] And I illustrate that moment of them finding me
+[24:57] as sort of a very, very tiny instance or example
+[25:04] of the nuclear sector as a whole,
+[25:06] like really wanting to get the equity
+[25:09] and justice piece writ large.
+[25:12] I'm kind of waving my hands as I say this
+[25:13] because we have yet to define what that means
+[25:17] for the nuclear sector.
+[25:20] But I think that I get the heartening impression
+[25:23] that everyone is willing
+[25:25] and in the spirit of all hands on deck
+[25:27] in the nuclear sector, everyone's just like trying
+[25:30] to understand and map out the problem,
+[25:32] trying to understand historical legacies
+[25:35] and injustices that have been committed
+[25:40] by the nuclear field writ large over the last 70 years,
+[25:44] things that we don't have anything personally to do with
+[25:47] necessarily, but we really trying to face it
+[25:49] and have a reckoning with it,
+[25:50] trying to understand how past processes
+[25:54] in a nuclear facility siting have gone wrong,
+[25:57] whose voices have been heard, whose voices haven't,
+[26:00] how are risks and benefits?
+[26:02] How have they been distributed historically?
+[26:07] And since we're at this crossroads,
+[26:10] or I would call it a crossroads,
+[26:12] both in terms of taking climate change seriously,
+[26:15] as Suzy said, but also in terms of we've just gone through
+[26:19] a really, really tough and intense year and a half.
+[26:27] And I think we've, as a society, just kind of grappled
+[26:31] with a lot of multi-century injustices
+[26:37] that we haven't necessarily until now really, really faced.
+[26:46] I mean, I say that knowing that there have
+[26:49] actually been moments in history and in modern history
+[26:52] and 20th century history
+[26:55] that have sort of come really close,
+[26:58] but I think in general, this is unprecedented
+[27:02] on a global scale.
+[27:03] And what that means for the nuclear field
+[27:11] is just a lot of hope that we could get it right,
+[27:16] both past present and future this time around.
+[27:24] >> Baker: Oh, sorry, can I respond really quickly?
+[27:26] I dropped in the chat and then I was like,
+[27:28] that's not that helpful that at minimum,
+[27:30] we at least now have a mandate
+[27:32] to unpack the EGA implications, the work isn't done.
+[27:36] And so I wanna apologize if I implied
+[27:38] that like the mandate itself was enough to move forward,
+[27:42] there's a lot in between, a lot of work in between
+[27:45] that's yet to be done.
+[27:47] >> Djokić: Yeah, and I think that's important to point out,
+[27:49] I think the fact that we haven't had a mandate yet,
+[27:52] like there have been, and thank you, this plays into me,
+[27:55] my sort of recognition of there have been justice movements,
+[27:58] there is a lot of work that has been done for so long
+[28:03] and it just hasn't had the mandate, as Suzy says,
+[28:08] to trickle up to the highest levels of government.
+[28:14] And when I say tough year and a half,
+[28:16] I really mean to backtrack some five and a half years,
+[28:20] let's say, or I mean, wherever you wanna draw the boundaries
+[28:26] is up to you.
+[28:27] But I think that the Biden administration,
+[28:32] there's a lot of whiplash from the Trump years
+[28:36] where I think the mandate
+[28:38] has really finally strongly been delivered.
+[28:45] Yeah, not to hop on your point, Suzy,
+[28:46] I think I just wanted to reunderline
+[28:49] what you were underlining
+[28:51] and now the work can finally begin,
+[28:52] and all these people that have been doing this work
+[28:54] for decades and writing about it and being on the streets,
+[28:57] they can finally actually bring it
+[29:00] to the highest levels of policy and I think that's amazing.
+[29:06] >> Allen: All right, thanks.
+[29:08] Basak, maybe your comment on it is just a moment in time,
+[29:11] and especially since you sit in a different country, the UK,
+[29:14] do you see anything different, similar over there
+[29:17] to what you watch us doing here in the U.S.?
+[29:22] >> Saraç-Lesavre: I think in the U.S. there's a more vivid conversation
+[29:26] about these issues, especially regarding the nuclear sector,
+[29:30] but I mean, we are little bit moving forward,
+[29:33] for instance, in the UK now,
+[29:36] there's a whole effort to sites,
+[29:40] the nuclear waste repository based on volunteerism.
+[29:43] And there's a whole committee in charge of finding
+[29:50] the voluntary communities and providing them
+[29:53] with the research funds so that they can also
+[29:57] be part of the decision-making process.
+[29:59] So there is an evolution there,
+[30:03] but in terms of acknowledgement
+[30:08] of different kinds of injustice,
+[30:10] and I think it's not the same history either.
+[30:12] So there's not the same history, it's a different country,
+[30:17] so I don't think that there will ever be
+[30:19] this kind of awakening in the UK
+[30:23] as the one we see in the U.S.
+[30:25] From my perspective, what is important with nuclear waste
+[30:31] and its governance is the fact
+[30:32] that it has always been construed
+[30:35] as an intergenerational problem.
+[30:37] So, yeah, so since the 1970s,
+[30:41] even before international agreements
+[30:43] started saying that we need to take care of the present
+[30:46] and future generations, and it's our duty.
+[30:49] So in the sense that there was a nuclear waste policy
+[30:54] that's aimed at protecting present and future generations.
+[30:57] And there was a sense of moral and political engagement
+[31:00] and whatever, it's failed on all the things that went wrong,
+[31:06] there was a willingness
+[31:07] and there were some principles that were set up.
+[31:12] And even before anyone was discussing
+[31:16] (indistinct) climate change,
+[31:17] so now I find it extremely frustrating.
+[31:20] It's a little set as well,
+[31:22] that the management of nuclear waste is very test today,
+[31:27] the whole world is moving forward
+[31:30] towards what can we do for communities,
+[31:33] geographies, and geologists, and how we can remediate
+[31:38] the mistakes we have done and all these things.
+[31:41] So I felt the urge to write this piece and to grab attention
+[31:47] to the fact that once there were principles
+[31:50] and that can again be some principles
+[31:52] based on which we can manage nuclear waste,
+[31:55] and it's an historical case,
+[32:00] in the sense that we can draw a lot of lessons
+[32:03] from this case towards climate change mitigation
+[32:05] or pollution mitigation, or ocean plastics pollution,
+[32:10] and all these kinds of issues.
+[32:16] >> Allen: All right, awesome, thanks.
+[32:17] Last comment on this moment in time question Aditi.
+[32:21] >> Verma: Sure, Todd.
+[32:22] Actually, I also wanted to go back to a shout out to Dan,
+[32:24] so it's the editor of "Issues",
+[32:26] he was absolutely the dream editor.
+[32:31] He's not on this call, but if this is recorded
+[32:34] and Dan sees this someday, Dan, you were incredible,
+[32:37] I wish I could only work editors like you,
+[32:40] for the rest of my life.
+[32:42] But as for the moment in time,
+[32:44] I think there are several things that are happening,
+[32:47] which I think Dan also probably noticed.
+[32:49] "Issues" is always published scholarship
+[32:53] at the intersection of technology and policy
+[32:55] and at the intersection of nuclear technology and policy.
+[32:58] But I think what was probably evident to Dan
+[33:01] as he saw these three pieces,
+[33:04] is that the framing of these discussions
+[33:07] at the intersection of nuclear energy and policy,
+[33:11] I think is going through quite a significant shift.
+[33:17] And let me try to describe what that shift is.
+[33:20] I think for a long time,
+[33:22] nuclear engineers have sort of pursued innovation
+[33:27] almost for its own sake as a fundamental good.
+[33:30] If we have new nuclear reactors and we build them,
+[33:34] we revert climate change and we will save the world.
+[33:37] We sort of jumped from nuclear to fixing climate change
+[33:40] without really thinking about everything
+[33:43] that's in the middle, where are these reactors
+[33:45] going to be built and sited?
+[33:47] Are they designed in ways that communities might want them?
+[33:50] How might they impact the communities
+[33:54] where they might be sited?
+[33:56] And a number of other questions,
+[33:58] we've just sort of skipped that middle part for a long time.
+[34:01] But I think the change that's happening
+[34:03] in the field is that now
+[34:05] we're thinking about those questions,
+[34:07] not just the people on this call,
+[34:09] but I think a lot of students
+[34:11] are asking themselves this question.
+[34:13] And I think some of them are actually here,
+[34:15] I saw some names.
+[34:17] And so I think it's very important to ask those questions,
+[34:21] if we want nuclear energy to have any future,
+[34:26] we can sort of foist nuclear technologies
+[34:29] as a potential solution on society,
+[34:32] we have to think about whether it makes sense,
+[34:33] when it makes sense and why it makes sense.
+[34:37] So I think that is a shift that's happening,
+[34:39] where we're changing how we think about what nuclear energy
+[34:43] and nuclear technologies are for
+[34:45] and why we pursue innovation.
+[34:49] It's not the end, it's the means to it,
+[34:51] and it's the possible means to an end,
+[34:54] so I think that's a huge shift that's happening now.
+[34:58] Another shift that I think is happening,
+[35:00] which I think was also evident to Dan,
+[35:02] is that for a long time in the nuclear engineering field
+[35:07] and in the nuclear sector broadly,
+[35:09] there has been this dialogue of public acceptance.
+[35:15] If we could just get the public to accept our technologies
+[35:18] and accept what we are saying, we would fix everything.
+[35:22] And that has just never worked,
+[35:25] and the shift that's happening now, which again,
+[35:27] I think is mostly being orchestrated by young people,
+[35:31] and why sages such as Todd is that we are shifting
+[35:35] from public acceptance to public engagement.
+[35:40] We're not going to push our technologies on people,
+[35:42] we're going to ask them what makes sense when it makes sense
+[35:46] and whether it makes sense.
+[35:47] And that dialogue needs to be a two-way dialogue,
+[35:50] not just about all of the questions I've just listed,
+[35:53] but actually bringing in those perspectives
+[35:56] into the very early stages of design and engineering
+[35:59] and then siting and the way that Suzy
+[36:01] and Jessica talk about in their piece
+[36:03] and the ways in which Basak talks about in her piece,
+[36:06] all of these questions need to inform,
+[36:10] all of these considerations need to inform
+[36:12] how we think about our technologies
+[36:14] from the early stages of design
+[36:16] to when we are dismantling them and that waste.
+[36:19] And then I think the third change,
+[36:21] which Denia and Suzy have been talking about,
+[36:26] is this focus on environmental justice,
+[36:29] this mandate to actually do environmental justice work.
+[36:33] I think especially in the last year,
+[36:34] those calls have really been amplified,
+[36:37] and I think well as a community,
+[36:40] as a nuclear engineering community,
+[36:42] we're sort of figuring out
+[36:44] what environmental justice really means.
+[36:46] I think implicitly many of us have different definitions
+[36:49] and ideas of what it might mean, I think for some,
+[36:53] in some cases I see people sort of taking things
+[36:56] they've already been doing
+[36:57] and slapping the environmental justice label on it,
+[37:00] that's wrong, but there are a lot of people
+[37:03] who are truly well-meaning.
+[37:06] And I think as part of the conversations
+[37:08] that we're having within the sector
+[37:12] and within the field, now, we actually need to understand
+[37:14] and really probe what environmental justice means,
+[37:18] not jus to us, but to the frontline communities,
+[37:21] what does it mean to them?
+[37:23] And what would it mean to bring their ways of thinking
+[37:27] about environmental justice into our engineering
+[37:31] and design practice and into our policy making.
+[37:33] And I think that's where Suzy and Jessica
+[37:36] with their new organization, are really leading the way
+[37:40] and I'm excited to see what they do.
+[37:43] And then the fourth thing,
+[37:44] which is sort of a petition by the state anyway,
+[37:46] I think a lot of this change is coming from the students.
+[37:49] And that's why I think it's so exciting for young people,
+[37:52] such as ourselves to be in this field right now,
+[37:55] because really the students are calling
+[37:58] for a lot of this change and leading the way
+[38:00] and we're following.
+[38:04] >> Allen: Thanks, that's awesome.
+[38:05] So I wanna follow off
+[38:07] and multiple people sort of hinted at this,
+[38:10] is discussing this moment in time.
+[38:14] But about two weeks ago, the Department of Energy,
+[38:18] Office of Nuclear Energy released its requests
+[38:21] for research calls.
+[38:22] And for the first time I ever recall in my career,
+[38:26] they're asking for proposals in these areas,
+[38:30] they're asking for things and consent-based siting,
+[38:32] environmental justice, workforce development.
+[38:36] And I'm really curious what you all think of that,
+[38:41] and the importance of that,
+[38:43] the necessity for it becoming integral to what we do.
+[38:47] Just any comments you have
+[38:48] on the fact that we seem to be pivoting
+[38:51] the research organization
+[38:54] in a way that you projected, we should, from your pieces.
+[38:58] And in a nod to Suzy and Jessica's piece,
+[39:01] I will drop my hierarchical,
+[39:04] do it in an alphabetical reverse, alphabetical order thing,
+[39:07] and let you just jump in in whatever order you are,
+[39:09] maybe raise a hand, free for all.
+[39:17] Somebody jump in or I'm gonna have to do alphabetical order,
+[39:20] then you need to (indistinct).
+[39:22] >> Baker: Okay, I wanna circle back to a phrase
+[39:24] that Aditi just used, that I like jotted down very furiously
+[39:29] in my notes, but the idea of the shift
+[39:31] from public perception being considered the problem at hand,
+[39:36] that we're dealing with to public engagement,
+[39:38] being the thing that we need as sort of like a vehicle
+[39:43] for improving our relationships
+[39:47] with all kinds of stakeholders.
+[39:49] And I see this as a reflection of a deeper understanding,
+[39:54] which is that the reason people don't like nuclear
+[39:59] is not a science communication problem,
+[40:02] it's not that they just don't understand the science well
+[40:05] or the facts and therefore they're scared,
+[40:09] And it's an illegitimate kind of fear, right?
+[40:11] because that has been a really persistent narrative
+[40:14] within the sector for a long, long time,
+[40:17] and it has shaped so much work and research and outreach
+[40:21] and we haven't been able to budget, it hasn't worked.
+[40:26] That framework has fundamentally failed us,
+[40:31] and I think that this shift
+[40:33] in thinking about the work that needs to be done
+[40:36] to successfully engage across a whole spectrum of challenges
+[40:40] facing the sector, and to really meet the moment,
+[40:44] to me, it's like the finally this sort of like internalizing
+[40:48] of the fact that we're gonna have to build
+[40:50] a whole new tool belt, we're gonna have to bring in
+[40:52] all kinds of different expertise,
+[40:54] we're gonna have to fundamentally change
+[40:56] the way that we do business and include more people
+[41:00] in order to earn trust.
+[41:02] And so that's a shift of responsibility,
+[41:04] and this is pulling from many months of conversations
+[41:07] with Denia about how we understand who is responsible
+[41:11] for doing this work.
+[41:12] And it is the responsibility of the government
+[41:15] and of the sector and of the nuclear community
+[41:18] to work this stuff out
+[41:20] and to frame the way that we're working differently.
+[41:22] It is not the responsibility of the communities
+[41:25] to like get educated or like figure out the frameworks.
+[41:33] So I think it's just a real shift
+[41:35] in like where we think about the work happening
+[41:40] and who's doing it and how.
+[41:41] And so I was so pleased to see this sort of manifest
+[41:46] in the way that we're thinking about what needs to be funded
+[41:50] and why, 'cause it's a huge sort of shift,
+[41:55] I keep using that word, sorry.
+[42:00] >> Allen: Yeah, others on that?
+[42:03] >> Djokić: I have a thought or ton.
+[42:11] I'm gonna borrow from everything that's been said
+[42:14] in the last couple of people.
+[42:21] Starting with the call,
+[42:24] I will say that it is absolutely true
+[42:28] that it signifies a shift.
+[42:33] There is a mandate,
+[42:34] all the keywords that we've been throwing around.
+[42:37] I will also say, and I mean this in an encouraging way,
+[42:41] hopefully not a curmudgeonly way, but it's also not enough.
+[42:46] I think and I just mean that in like, awesome,
+[42:50] like we're at the start line,
+[42:52] like we've actually like walked a couple of steps,
+[42:54] this is amazing.
+[42:57] I would really, really love to see,
+[43:01] I wish I was on the other side,
+[43:02] I would love to see all the proposals coming in,
+[43:04] I would love to see sort of the demand
+[43:06] for this kind of work,
+[43:07] I would also love to see next year around
+[43:10] and beyond just the pot of money
+[43:14] to fund environmental justice work increasing
+[43:21] so that we can really expand our focus,
+[43:27] into every single strand of justice work.
+[43:31] So we can really elevate the voices as we've been saying,
+[43:36] really center the voices that haven't been heard yet,
+[43:39] really as an industry engage voices,
+[43:46] not from the top of our pedestal and reaching out to them.
+[43:50] I mean, I wanna unpack the public engagement vocabulary
+[43:54] a little bit as well, which just like environmental justice,
+[43:57] it can mean different things to different people
+[43:59] in different sectors of the industry.
+[44:01] And I think we have to be very careful about that as well.
+[44:03] And I think constant work and funding that work
+[44:07] to constantly just unpack and deconstruct,
+[44:12] and I just don't mean an academic theoretical way,
+[44:14] I mean that too, but that already all exists.
+[44:16] I mean, on the ground contextually-based,
+[44:21] every single project is different
+[44:25] and also we can learn from every single project
+[44:27] across the industry
+[44:28] and different communities learn from each other as well.
+[44:32] And I think Suzy, you can speak really well to this,
+[44:34] of how like the similarities and the differences
+[44:38] are connected across community experiences.
+[44:42] And I lost the beginning of my sentence,
+[44:44] but what I'm trying to convey (laughs),
+[44:48] is that I just wanna encourage the sector and the government
+[44:55] to just keep going, like, this is great, keep going,
+[44:59] this is great, keep going.
+[45:02] And I also want to sort of clarify something I said earlier,
+[45:09] and in the spirit of keep going,
+[45:12] I wanna say that there's also,
+[45:14] I say this a lot and I just can't say this enough,
+[45:17] there's a lot of work that already exists.
+[45:19] When I said that we don't really understand
+[45:21] what that is yet, I meant we, the nuclear sector,
+[45:26] we haven't built the knowledge bridges
+[45:30] that have been needed to be built ages and ages ago.
+[45:34] We're just now understanding the racial dimensions
+[45:38] of the injustices perpetuated.
+[45:41] I mean, I don't think we've gotten much beyond that,
+[45:45] but definitely the class dimensions
+[45:46] and the geographical distribution dimensions,
+[45:48] which are intertwined with racialized and class identities
+[45:54] or racialized identities and class politics, I should say.
+[46:01] And so I really, really want to honor
+[46:04] the work that has already been done
+[46:07] and reiterate that we need to do work on multiple fronts,
+[46:13] bringing that knowledge in, bringing people in,
+[46:17] centering the most vulnerable, asking them what they need,
+[46:21] both in terms of hey community,
+[46:23] what kind of energy system do you want
+[46:27] and hey community, how have we harmed you?
+[46:30] How can we do good by you?
+[46:33] How can we help you repair the harms
+[46:36] that have been perpetuated?
+[46:39] And by we, I mean the nuclear sector,
+[46:41] both industry, government and academia,
+[46:43] like research should be oriented around this as well.
+[46:46] And just pull in these strands from everywhere
+[46:51] because it exists.
+[46:54] And I think we can do really amazing work
+[46:58] if we are supported to have the time and the space
+[47:04] to invite people that have been doing this for years,
+[47:07] and also bring in their knowledge
+[47:10] to make new knowledge about specific contexts
+[47:15] as the nuclear industry moves forward
+[47:19] and reckons with this past.
+[47:23] >> Allen: Yeah, Suzy.
+[47:23] >> Baker: I just wanna echo something that Denia raised,
+[47:26] which is that in the sort of like current dialogue,
+[47:30] about the integration of EJ principles into nuclear work,
+[47:37] the willingness to be like, yes,
+[47:39] more people need access to nuclear technology,
+[47:42] that's super easy, everybody's excited
+[47:44] to get more people access to technology
+[47:48] and even on their own terms
+[47:49] and to be really creative about that.
+[47:51] Folks are really struggling still
+[47:54] to grapple with the restorative justice aspects
+[47:57] of like legacy issues that still haunt
+[48:01] and harm communities in this country.
+[48:03] And so I think some aspects of this work
+[48:08] feel really sort of easy and empowering
+[48:10] and aligned with the work that's already underway
+[48:14] and other parts are tougher
+[48:16] and are gonna take more reflection
+[48:19] and are gonna force us as a sector and as a community
+[48:26] to do some real introspection that I think is overdue.
+[48:29] And so I just wanted to sort of like break down
+[48:32] some of what Denia was alluding to in the ways
+[48:35] in which it's playing out in my world right now,
+[48:38] we can't just do the forward looking thing,
+[48:41] justice inherently asks us to grapple
+[48:45] with the legacy of the technology.
+[48:47] And so we can't skip that part, unfortunately,
+[48:51] we gotta deal with that too.
+[48:58] >> Djokić: Can I, oh, sorry.
+[49:00] >> Saraç-Lesavre: Sorry Denia, go on.
+[49:02] >> Allen: Yeah, Basak, go ahead.
+[49:05] >> Saraç-Lesavre: So I think there is something,
+[49:07] there is a need of making a little nuance here
+[49:11] because it's not only communities volunteering
+[49:14] to receive any kind of nuclear facility
+[49:17] against those who have legacy waste or whatever
+[49:21] to be dealt with, but which communities
+[49:25] are putting a situation for instance,
+[49:27] to be wanting a nuclear facility,
+[49:29] how do we define our roles and responsibilities
+[49:34] towards them, if they have been subject to socioeconomic
+[49:36] or political or environmental injustices in the past.
+[49:40] And if at the same time, if, for instance,
+[49:42] a community volunteers, then how do they account
+[49:46] for the community surrounding or the state or the states
+[49:49] or the transportation routes and all.
+[49:50] So I'm just trying to say that like there's a whole range
+[49:55] of concerned groups to account for and very different scales
+[50:02] and it's certainly very difficult
+[50:05] to come up with a sham or a procedure framework
+[50:08] that is pre-given and it needs to be built case by case,
+[50:12] situation by situation,
+[50:15] I just want to draw attention to that point
+[50:17] that it's not the dichotomy
+[50:20] between those who have been subject to injustice
+[50:22] and those who are wanting, but there's lots of issues
+[50:26] in between that we have to deal with.
+[50:31] >> Allen: Yeah, Aditi.
+[50:33] >> Verma: Oh, Denia has something to say first?
+[50:36] I think you were going to respond to something
+[50:37] that Suzy had said.
+[50:39] >> Djokić: Go ahead, I'll at go the end.
+[50:41] >> Verma: Okay, well, this is again,
+[50:44] maybe backtracking a little bit, but I again,
+[50:48] wanted to do another shout out.
+[50:51] I think the reason that we're seeing funding and the mandate
+[50:55] to do environmental justice work from the DOE is again,
+[50:58] because the incredible women
+[51:00] who are now sort of leading the way of that.
+[51:03] And specifically, I want to mention Katie Hoff
+[51:05] and Ashley Finan who I think are really changing
+[51:09] a lot of things at the DOE
+[51:10] and the National Reactor Innovation Center,
+[51:14] NRIC, respectively.
+[51:15] And I guess to sort of add to what Denia has said,
+[51:20] this funding in the current DOE funding
+[51:23] opportunity announcement, the work scope
+[51:26] that explicitly mentioned environmental justice
+[51:28] in the context of advanced reactors,
+[51:30] in the context of waste facility siting,
+[51:33] I think it's a start, it's a great start,
+[51:36] but we're going to need a lot more.
+[51:38] And I think what's so interesting about the work scopes
+[51:42] is that they explicitly call on nuclear engineers
+[51:46] to work with our colleagues
+[51:47] in the humanities and social sciences.
+[51:50] And I think that's an incredible thing,
+[51:53] it's incredible that the work scopes acknowledge this.
+[51:56] But what I do want to note
+[51:58] is that in order for these intellectual engagements,
+[52:04] with the disciplines that have typically
+[52:08] or colleagues from disciplines that have typically
+[52:10] not worked with nuclear engineers
+[52:12] for those intellectual engagements and partnerships
+[52:15] to really be sort of durable and long lasting,
+[52:19] and for that trust to be built between our disciplines,
+[52:23] we need this to be sort of an ongoing program
+[52:26] of research and work, and that's only going to be possible
+[52:30] if the DOE continues to fund this kind of work.
+[52:32] So that is the sort of intellectual longevity
+[52:37] of this kind of work that I think makes it important
+[52:39] for funding to continue for this kind of work in the future.
+[52:44] But then the even more important element,
+[52:46] which Suzy and Basak and Denia have already highlighted
+[52:50] is that sort of achieving environmental justice
+[52:55] in the nuclear sector is going to be an ongoing project.
+[52:59] We're going to have to look back in order to look forward,
+[53:02] we're not going to get to a point where we can say,
+[53:04] oh, we have achieved environmental justice,
+[53:06] that's never going ti happen.
+[53:07] It's going to be an ongoing project,
+[53:09] that's probably never going to end as it should,
+[53:14] and that's as it should be.
+[53:16] And so all of that is to really get to the point
+[53:19] that I'm trying to make is that for the research
+[53:23] that we're about to embark on in this field,
+[53:26] in what does it mean to achieve environmental justice
+[53:30] in a nuclear context?
+[53:32] Or what is the path to getting there look like?
+[53:36] In order for us to continue to do that work meaningfully,
+[53:40] we need to build those intellectual partnerships
+[53:42] with our colleagues from other disciplines
+[53:45] and in order for the work itself
+[53:48] to continue to be done for a long time
+[53:51] so that it has impact,
+[53:52] we will continue to need that funding.
+[53:54] And so what I hope will happen in the future
+[53:56] is that other funding agencies, including foundations,
+[54:03] will look at this kind of work,
+[54:05] which has implications both for research and also practice.
+[54:10] I hope that foundations will increasingly be open
+[54:14] to funding this kind of work,
+[54:18] and we can get into this later if we want to,
+[54:20] but I think, in some ways, for intellectual independence,
+[54:26] it would almost help to have some of that funding come
+[54:29] from a diversity of sources and not just from the DOE.
+[54:34] I think the DOE contribution is invaluable,
+[54:37] it's very important,
+[54:38] but we also need it to come from elsewhere as well.
+[54:45] >> Allen: All right, Denia.
+[54:47] >> Djokić: I will just add quickly to that,
+[54:49] that there's also a very important component
+[54:53] of responsibility in the DOE funding,
+[54:59] this kind of justice work.
+[55:01] And so yeah, I want to underline that it is important
+[55:06] to have the DOE continue to fund this kind of work,
+[55:09] but a diversity of funding
+[55:12] that allows for independent thought, I mean, it's central.
+[55:22] I think that I wanted to just tie or underline
+[55:27] what Basak was saying about what justice looks like
+[55:37] or what kind of even the work,
+[55:39] community engagement work looks like
+[55:41] is highly contextually dependent.
+[55:44] Every local situation has different material,
+[55:49] social, cultural, historical fabrics.
+[55:54] I think something that I've learned from Suzy
+[55:56] is Piketon Ohio is very, very different
+[56:00] from Nye County, Nevada, or even more of a contrast,
+[56:07] the Western Shoshone is the tribe that was affected
+[56:16] very heavily by the Yucca Mountain Project specifically,
+[56:19] and historically also the Nevada test site,
+[56:21] and they're of course,
+[56:22] entangled with each other, those histories.
+[56:26] So I think that as I was talking
+[56:30] about the racialized dimensions of historical injustices
+[56:33] in the nuclear field there, and as Basak was talking
+[56:37] about the differences between the UK and the U.S.,
+[56:38] I just want to also point out that the U.S.,
+[56:43] whereas the UK more specifically,
+[56:47] well, the UK let's say not to get into UK politics,
+[56:53] but the crown has been a colonizer whereas the U.S.
+[56:58] has been both a colonizer and the colonized,
+[57:01] at least in terms of the geographical area
+[57:03] that we now call the United States.
+[57:05] And there are very strong colonial dimensions,
+[57:09] both globally, but specifically in the U.S.
+[57:12] of the nuclear enterprise ever since its inception.
+[57:17] And so when we talk about environmental justice
+[57:21] in the nuclear energy field in the United States,
+[57:24] it's more than just intergenerational justice.
+[57:26] It's really understanding the colonial dimensions
+[57:32] in some of the communities that have been harmed
+[57:36] by upstream and downstream fuel cycle activities,
+[57:40] as well as the Piketon Ohios of the United States
+[57:44] that have also been, actually, Suzy,
+[57:46] you can talk to this better,
+[57:47] but to tie it back to the need for funding,
+[57:52] we really need funding to address all the realities
+[57:56] of all these local contexts.
+[58:00] And I think that only then can we really map out
+[58:06] and draw out the complete picture
+[58:08] of what the justice work entails,
+[58:11] at least in the United States?
+[58:16] And there was one more thing I was gonna mention,
+[58:17] but I forgot, I'll think about it in a minute.
+[58:20] >> Allen: Yeah, I saw Basak raise her hand,
+[58:22] so she probably knows what you were gonna say,
+[58:24] so we'll let her answer.
+[58:28] Go ahead Basak.
+[58:29] Now, you're muted, so.
+[58:32] >> Saraç-Lesavre: It was just an example
+[58:33] about what we're all talking about here.
+[58:37] So I connect to fieldwork in Carlsbad, New Mexico,
+[58:41] so a layer and it accounts here once more nuclear waste.
+[58:46] So they always looks at the capital, Alberqueque,
+[58:52] as the place of progress and modernity and all these things.
+[58:56] And now they have their facility with the jobs
+[58:59] and educated people, they want it to continue.
+[59:03] And on the other hand, obviously the State of New Mexico,
+[59:07] and Indian nations, there are lots of Indian nations
+[59:10] that are against the siting of these kinds of facilities.
+[59:13] So, I mean, so all these perspectives count
+[59:19] and these concern groups need to able to hear each other
+[59:22] and in that sense, both of them count,
+[59:26] it's what I want to say.
+[59:28] And it's very, it's very tricky
+[59:29] to reach to a consent-based decision-making
+[59:33] when things are like that, it just takes time.
+[59:36] I think they need to acknowledge that these things take time
+[59:39] as it was the case with me, it's less for the case,
+[59:42] a deciding process.
+[59:44] So, yeah, there's a need to acknowledge that these people,
+[59:49] concerned groups can hear each other,
+[59:51] but it will just take time to reach a politically
+[59:54] and moral desirable arrangements.
+[59:56] And in all these different contexts,
+[59:58] this was just an example to throw.
+[1:00:01] >> Allen: Suzy, do you have a comment?
+[1:00:04] >> Baker: Yeah, well, I was just gonna say,
+[1:00:07] one of the things I feel really proud and excited about
+[1:00:11] with fastest path is just that it's an entity that's set up
+[1:00:16] specifically to be able to house some of this research
+[1:00:21] and then to like immediately, and almost like seamlessly
+[1:00:26] plug it back into workforce development,
+[1:00:28] because to Basak's point,
+[1:00:31] we need like hybrid anthropologist,
+[1:00:34] community engagement practitioners, like technical experts.
+[1:00:38] We need like all kinds of weird teams
+[1:00:41] and specialized people and I think that, like broadly,
+[1:00:46] we're not set up to do this at all, as a sector.
+[1:00:50] And so I'm hopeful and excited
+[1:00:54] for what you all are going to be able to grow from here
+[1:00:59] with regard to like, just creating the spaces
+[1:01:02] and giving folks the opportunities
+[1:01:04] to prepare for this kind of work, because it is,
+[1:01:07] I think, all three of my academic colleagues described,
+[1:01:11] sort of these pathways of having to find
+[1:01:14] the different puzzle pieces sort of on their own,
+[1:01:17] and then find different places
+[1:01:20] to be supported or find each other.
+[1:01:22] And like, it would be so cool if it just weren't so hard,
+[1:01:25] like if folks could be like, I'm interested in this,
+[1:01:28] and then we could be like, great,
+[1:01:30] we're gonna be really supportive and like smooth you
+[1:01:33] into a well-defined program with lots of mentorship
+[1:01:36] and financial support.
+[1:01:37] And so it shouldn't have to be an uphill battle
+[1:01:41] for folks to prepare for some of these specialized needs.
+[1:01:45] And I'm hopeful based on just the whole conversation today
+[1:01:50] and sort of the tealeaves of the changing politics
+[1:01:53] and the work that you all are doing
+[1:01:55] at your respective institutions,
+[1:01:57] that we can start to make progress here.
+[1:02:01] >> Allen: Yeah, that's kind of a perfect segue to my next question,
+[1:02:04] but I wanna sort of repeat a couple of things I heard
+[1:02:08] that I think are important.
+[1:02:09] In retrospect, it seems very hard,
+[1:02:12] but we have traditionally set up R&D programs in the U.S.
+[1:02:15] where technologists, you're one group, go work over here,
+[1:02:19] security people, you're another group, go work over here,
+[1:02:22] STS type people, you're another group,
+[1:02:23] like there's no intersection in the Venn diagram.
+[1:02:26] And you look back and you're like, well, I did do that.
+[1:02:30] The second to your point about continuity,
+[1:02:35] I've noticed over the years that I've been doing this,
+[1:02:37] that the nuclear community is very good at all lining up
+[1:02:40] and flinging ourselves enthusiastically at something,
+[1:02:43] it's chin up, it's NGNP, it's whatever it is,
+[1:02:47] and then we're very good at stopping on a dime,
+[1:02:49] forgetting, we were doing that
+[1:02:50] and pivoting to something else.
+[1:02:51] And so one of my concerns, worries,
+[1:02:54] is that we'll get to the point
+[1:02:57] where we're doing interesting work,
+[1:02:58] and then we will decide that this was the thing
+[1:03:00] that we had been doing,
+[1:03:02] and totally forget that we're doing this
+[1:03:03] and filling ourselves some place else.
+[1:03:05] So it's not only establishing these intersections
+[1:03:09] as an important researcher for the U.S.
+[1:03:11] but figuring out how to make sure there's continuity
+[1:03:14] for multiple years,
+[1:03:15] not just it's the thing we're doing right now.
+[1:03:18] But the question I bring then
+[1:03:20] is sort of flip it from research to curriculum, right?
+[1:03:23] You've all sort of hinted at,
+[1:03:25] you need a workforce that develops these people
+[1:03:29] that have talent at the intersection of multiple skills.
+[1:03:33] I don't think that's what the educational system
+[1:03:36] looks like right now.
+[1:03:38] So like, what's your sense of that pivot and how we do that
+[1:03:42] and how we're thoughtful about it?
+[1:03:43] In no particular order,
+[1:03:45] and I said, I promised the audience
+[1:03:47] about roughly 20 minutes to get their questions.
+[1:03:49] We've got a couple minutes,
+[1:03:51] we'll talk about this for the next, five, 10 minutes,
+[1:03:53] and then we'll talk to the audience, so yeah.
+[1:03:58] Aditi, go ahead.
+[1:04:00] >> Verma: Yeah, I think, often when we ask
+[1:04:02] that workforce question, Todd,
+[1:04:05] we're just asking about the numbers,
+[1:04:06] like, where are the technicians?
+[1:04:08] Where are the engineers?
+[1:04:09] Where are the people we need how do we get them?
+[1:04:11] And that's not enough, that is not at all enough
+[1:04:14] because it's not just about the numbers,
+[1:04:17] it's also about what skills are we missing,
+[1:04:21] as you just pointed out.
+[1:04:23] We don't have an overlap in the Venn diagram,
+[1:04:26] and often a lot of people we need,
+[1:04:28] to do the work that needs to be done,
+[1:04:30] the skills that those people need to have
+[1:04:32] are actually on the overlaps that have long been missing.
+[1:04:36] And so we need new skills, but then we also have to ask,
+[1:04:41] who has those skills, who is at the table,
+[1:04:43] who makes up the nuclear field?
+[1:04:45] For a long time the sort of demographic represented
+[1:04:50] in our field has been very narrow,
+[1:04:52] it's been mostly male-dominated,
+[1:04:54] and it's been mostly white.
+[1:05:00] And there have been many efforts made by departments
+[1:05:02] to change that demographic composition of this field.
+[1:05:05] And these efforts have been well-meaning.
+[1:05:08] I would like to say that they've been going on
+[1:05:10] at least for the last decade,
+[1:05:13] or maybe even a little bit more,
+[1:05:14] at least in my department at MIT, where I was a student,
+[1:05:17] they tried for awhile and that's admirable too.
+[1:05:20] I know Michigan is trying as well, but it's not enough
+[1:05:25] to work just to change the demographic composition
+[1:05:28] of the field, if you don't change the field itself.
+[1:05:31] You can bring new people to it,
+[1:05:33] but if their voices are not heard,
+[1:05:34] if the contributions are not valued,
+[1:05:37] they're not going to stay.
+[1:05:39] And so I think we have to understand
+[1:05:40] not just the gap in terms of the numbers that are missing,
+[1:05:45] but who is missing,
+[1:05:46] what skills and perspectives are missing.
+[1:05:49] And if these people came to the field once and left it,
+[1:05:54] what about the field made them leave?
+[1:05:58] And those are the kinds of questions
+[1:06:00] that we should be asking
+[1:06:01] as we do not just curriculum development,
+[1:06:04] but also our DEI work, I mean, I think both of those things,
+[1:06:08] but then also these are not just questions to be asked
+[1:06:13] in the context of educational policy or strategy,
+[1:06:17] but these are the research questions
+[1:06:19] that we as nuclear engineers should be asking
+[1:06:22] in partnership with our colleagues in the humanities
+[1:06:25] and social sciences.
+[1:06:27] And at least one piece of that,
+[1:06:30] the part where those questions
+[1:06:32] sort of transform our pedagogy,
+[1:06:34] we then have to think about if these are the skills
+[1:06:38] that are missing and if these are the ways
+[1:06:40] in which the discipline is incomplete
+[1:06:44] intellectually, and epistemically,
+[1:06:46] how do we fill those gaps in the discipline itself
+[1:06:50] to make it potentially a more appealing field or sector
+[1:06:58] that people will want to come to and want to be a part of.
+[1:07:03] And I think in some ways it still goes back to the piece
+[1:07:06] that Denia and I wrote in "Issues".
+[1:07:09] What is it that we need to do
+[1:07:10] to reimagine nuclear engineering?
+[1:07:12] And at least part of that answer for us
+[1:07:15] is that we need to bring in some of these ways
+[1:07:18] of thinking about technology,
+[1:07:20] thinking about science and engineering,
+[1:07:23] that our STS scholars have long been developing,
+[1:07:26] that our sociology scholars have long been developing.
+[1:07:29] People like Basak, how do we bring that
+[1:07:33] to nuclear engineering?
+[1:07:36] That doesn't mean that we have to be the experts
+[1:07:39] on those topics, it doesn't have to mean
+[1:07:41] that we teach all of those courses,
+[1:07:42] but we can teach those courses with our colleagues
+[1:07:45] in the humanities and social sciences,
+[1:07:46] we can at least show our students
+[1:07:49] that these are other lenses
+[1:07:50] through which to look at the world.
+[1:07:52] And I think those are the types of things
+[1:07:54] that we need to be doing
+[1:07:56] as we think about what the nuclear energy workforce
+[1:08:00] of the future should look like.
+[1:08:08] >> Allen: Yeah, any other comments on that?
+[1:08:12] >> Saraç-Lesavre: I just want to rebound on what Aditi said.
+[1:08:15] I think, there's also this problem
+[1:08:17] that's as social scientists,
+[1:08:19] we often find ourselves in situation
+[1:08:21] that we are not understood and all these things.
+[1:08:23] And I think there's a learning curve
+[1:08:25] from both sides as well,
+[1:08:26] so the mutual needs to acknowledge that there is work
+[1:08:32] and efforts to be put, and if the questions are not the ones
+[1:08:35] that we were expecting or it's not exactly
+[1:08:39] what we thought we will be addressing in a meeting
+[1:08:42] or in a conversation, we also need to,
+[1:08:44] as social science that acknowledge
+[1:08:46] that we will need time and mutual patience
+[1:08:51] and interest in each other's perspectives,
+[1:08:54] so that we move forward.
+[1:09:01] >> Allen: Any other comments on that?
+[1:09:06] All right, Aditi, you said it so well,
+[1:09:08] no more comments are necessarily excellent.
+[1:09:14] I see two different questions,
+[1:09:16] some people are putting in the chat, some of the Q&A.
+[1:09:18] So the first one that I saw popped up
+[1:09:21] was about science communications, saying for two decades,
+[1:09:25] we've said that the things we talk about
+[1:09:27] are what's a reactor, or how does phishing work?
+[1:09:29] What's radiation?
+[1:09:30] What does it mean to be radioactive?
+[1:09:33] Should we be addressing different questions entirely?
+[1:09:35] Should we think about the answers from a different angle?
+[1:09:38] So it's more of a comms philosophy question.
+[1:09:43] And if anyone wants to take that on.
+[1:09:45] Hey Suzy.
+[1:09:46] >> Baker: Yeah, I would say your audience knows the answer to this.
+[1:09:52] What did they wanna know?
+[1:09:55] And it might be technical details, or it might not,
+[1:09:59] so I would say going in, you know your stuff,
+[1:10:07] if there are technical questions,
+[1:10:09] but don't assume that that is what is concerning folks.
+[1:10:15] And so I as much as possible always ask them
+[1:10:19] what they wanna talk about or what their concerns are
+[1:10:22] and respond in kind.
+[1:10:27] >> Allen: Yeah, I think sometimes we assume too,
+[1:10:29] I'll try not to give away the context,
+[1:10:31] but I was a part of a group
+[1:10:32] talking to state legislators once,
+[1:10:35] and there was some folks from a national lab
+[1:10:40] who went so deep into the technical complexities
+[1:10:45] of a recycle chemistry.
+[1:10:48] Like, can you just watch these legislators drift off
+[1:10:53] to the other things they'd rather think about that day.
+[1:10:55] I mean, it was just like the air left the room,
+[1:10:58] So, yeah, anyway.
+[1:11:01] >> Baker: In my experience doing community engagement work,
+[1:11:04] like if you just shut up and listen,
+[1:11:05] you will learn so much about the histories
+[1:11:09] of these communities and the conflicts
+[1:11:10] that they've experienced and the concerns that they have
+[1:11:13] are almost never what I expect.
+[1:11:16] I mean, I always come back to when I was doing work
+[1:11:21] in South Carolina near the Savannah River National Lab,
+[1:11:26] there was a group of equestrians
+[1:11:29] like people who own and breed and ride horses
+[1:11:34] who felt that they weren't adequately engaged
+[1:11:38] and like formed this coalition
+[1:11:41] against all kinds of projects.
+[1:11:43] I mean, it was really wild and it had to do
+[1:11:48] with the sort of socioeconomic dynamics of the region
+[1:11:53] and the sort of influx of new people
+[1:11:56] and like people with more money.
+[1:11:58] And anyway, I just shut up and listen
+[1:12:01] and I didn't help them necessarily solve this problem,
+[1:12:05] but it was very interesting to just find out
+[1:12:08] like what is going on here,
+[1:12:10] and it has nothing to do with the technical issues
+[1:12:14] of the research and development at the lab.
+[1:12:17] So anyway, that was similar Todd,
+[1:12:19] to your experience of the politicians
+[1:12:22] who they don't want a technical analysis necessarily,
+[1:12:26] some might, but-
+[1:12:27] >> Allen: Yeah, Aditi.
+[1:12:30] >> Verma: I would also say that we can flip some of that inward,
+[1:12:36] I think the science communicators can serve as a bridge,
+[1:12:39] what are the questions that the communities are asking them,
+[1:12:43] and can they bring those to the scientists and engineers?
+[1:12:47] And I guess, tell us what has been wrong
+[1:12:50] about the ways in which we've been approaching societies
+[1:12:56] that have writ large.
+[1:12:56] And so I think science communicators
+[1:12:59] can sort of function as that bridge.
+[1:13:03] And I think that's a very important role
+[1:13:05] that somebody needs to be playing
+[1:13:07] and they're the best group, I think positioned to do that.
+[1:13:14] >> Allen: Yeah, Suzy combining your comment about listening
+[1:13:17] and our previous comment on our conversation on curriculum,
+[1:13:20] I'm thinking that in order to get your PhD,
+[1:13:23] you need to get at least a B in the course,
+[1:13:25] how to be humble, like PhDs have to figure this out.
+[1:13:32] >> Djokić: I just add to that
+[1:13:34] that there's a very strong cultural component
+[1:13:39] in the sort of science communication paradigm
+[1:13:44] that I think is especially salient in the nuclear field
+[1:13:48] because the nuclear field,
+[1:13:51] feel free to disagree with me, but I mean,
+[1:13:55] it goes without saying, but the nuclear sector's history
+[1:14:04] has been so steeped in secrecy, right?
+[1:14:10] Alex Wellerstein's book talks about this a lot,
+[1:14:14] it came out earlier this year, I think or late last year,
+[1:14:19] and because it has been steeped in secrecy
+[1:14:24] and sort of we've constructed this mystery and aura
+[1:14:29] around nuclear knowledge that I think,
+[1:14:33] and I'm gonna skip a couple of steps here,
+[1:14:35] I'm not gonna kind of present the whole theory,
+[1:14:37] but I think that what we see now reflected in,
+[1:14:40] specifically the nuclear engineering culture
+[1:14:43] is this sort of epistemic superiority of nuclear knowledge.
+[1:14:48] And that I think is one of the dimensions of this idea
+[1:14:54] that feeds into the deficit model,
+[1:14:58] the nuclear knowledge deficit model,
+[1:15:00] I'm totally making this up with, it's not just nuclear,
+[1:15:04] but this, this whole concept
+[1:15:06] around like, well, if only we explained radiation to them,
+[1:15:08] or if only we said that bananas are radioactive too,
+[1:15:12] then everything will be fine.
+[1:15:15] And then we'll have a conversation.
+[1:15:17] But as Basak was saying earlier,
+[1:15:19] this is not how you necessarily find out
+[1:15:23] what the needs of different and what Suzy was saying
+[1:15:26] about the equestrians like this is not how you find out,
+[1:15:29] this is not how you listen to the needs of the communities,
+[1:15:32] to their viewpoints, this is not how you build consent,
+[1:15:36] this is not how you do deliberative democracy,
+[1:15:38] which is a whole other component
+[1:15:41] of the engagement piece that we were talking about.
+[1:15:44] So I think, and I'm not a science comms theorist,
+[1:15:48] but just from having watched the sort of nuclear knowledge,
+[1:15:53] superiority complex unfolding in front of my eyes
+[1:15:57] for many decades, there's really something to be learned,
+[1:16:04] I think from not just humility,
+[1:16:07] but I think the histories as well,
+[1:16:18] about why we're in this relationship
+[1:16:21] with different parts of the public sphere to begin with
+[1:16:27] and why we don't understand ourselves as a nuclear community
+[1:16:29] to be part of that public sphere.
+[1:16:40] >> Allen: All right, okay, Suzy go ahead please.
+[1:16:42] >> Baker: Just on the topic of like power dynamics in the space,
+[1:16:46] a thing that I've experienced and continue to witness
+[1:16:49] is that often the folks doing the engagement work
+[1:16:52] on the ground with communities
+[1:16:55] don't have the power to change the structures
+[1:16:58] that they're operating in.
+[1:17:00] So even if, and when the community is saying,
+[1:17:02] this needs to be dealt with differently,
+[1:17:04] this needs to change,
+[1:17:06] this stakeholder group hasn't even been addressed,
+[1:17:08] this stakeholder group is pissed
+[1:17:09] and you're getting this great information
+[1:17:12] because there is still such hierarchy in the space,
+[1:17:16] culturally, folks with this expertise
+[1:17:20] where they do exist and are skilled in the sector,
+[1:17:25] they don't always have the ability
+[1:17:28] to shift things in the way that would be appropriate
+[1:17:32] in response to these inputs.
+[1:17:35] So like, that's a sort of like immediate term,
+[1:17:38] like low-hanging fruit kind of problem,
+[1:17:40] which is that a lot of times this work is happening,
+[1:17:45] it's just not being utilized appropriately.
+[1:17:54] >> Allen: Okay, let me transition to the second question.
+[1:17:59] This is a little bit long, so I'll read it out.
+[1:18:01] So imagine you're working at one of the two dozen utilities
+[1:18:04] that has pledged to get zero carbon emissions by 2050,
+[1:18:07] and you're looking at some mix of winds
+[1:18:08] or hydro nuclear, all the zero carbon technologies,
+[1:18:12] what categories of questions would be most likely to elicit
+[1:18:16] insightful uses, sorry, insightful and useful responses
+[1:18:19] from the general public?
+[1:18:21] Is it a choice between technology?
+[1:18:23] The choice between small reactor, large reactor?
+[1:18:25] Do you expect to get feedback on siting beyond NIMBY?
+[1:18:32] Anyone wanna say something to that?
+[1:18:37] >> Verma: I would say Todd, that that input needs to start
+[1:18:42] before the siting stage,
+[1:18:44] it needs to start at the design stage even
+[1:18:48] so that when you bring something to be sited somewhere,
+[1:18:52] it already has accounted for the input,
+[1:18:56] from the community where it might potentially be sited.
+[1:19:01] And this approach to design and engineering,
+[1:19:05] is not one that we've adopted in the past,
+[1:19:08] but increasingly as our sources of energy
+[1:19:12] become more distributed,
+[1:19:15] including potentially nuclear reactors,
+[1:19:19] we don't know if we'll actually get there.
+[1:19:21] We have a lot of paper reactors now
+[1:19:23] that are going through the design
+[1:19:25] and even the licensing phases.
+[1:19:29] We don't know if we'll get there,
+[1:19:30] but in order to potentially get there,
+[1:19:32] we need to bring in these perspectives much earlier on,
+[1:19:38] not just at the sitings phase,
+[1:19:40] but actually at the design stage.
+[1:19:44] And in my conversations with reactor designers recently,
+[1:19:49] I will tell you that they are very open
+[1:19:51] to bringing in those perspectives very early on,
+[1:19:54] and that is extremely heartening.
+[1:19:56] We just have to figure it out what channels to build,
+[1:20:02] to bring in those community perspectives
+[1:20:07] at a relatively early stage of design and engineering.
+[1:20:11] And actually that's a tool, that's a tool or a methodology
+[1:20:15] or an approach to design that has been missing in the field
+[1:20:18] that I think we can build now,
+[1:20:22] and I think universities actually
+[1:20:25] such as our department Todd,
+[1:20:27] have a very important role to play in sort of redefining
+[1:20:31] and reimagining how we do design in engineering.
+[1:20:38] >> Saraç-Lesavre: Just to add quickly, I think we shouldn't qualify answers
+[1:20:44] from the general public as useful or unuseful.
+[1:20:48] I mean, they are that our responses, they are valuable,
+[1:20:53] whether we find them useful in preliminary stage or not,
+[1:20:57] we just need to hear them.
+[1:20:58] And then I think it's also important
+[1:21:01] to drop the labeling of some committees there
+[1:21:04] as not in my backyard or it's in my backyard,
+[1:21:10] these committees who have concerns
+[1:21:12] have always been reduced to not in my backyard communities,
+[1:21:15] which is, I think perpetuating the problem.
+[1:21:17] It's not solving in any way
+[1:21:19] to labeling some communities as either way.
+[1:21:22] That's all I'm want to say.
+[1:21:26] >> Allen: Suzy.
+[1:21:27] >> Baker: Yeah, one thing that I hope we can normalize
+[1:21:31] is the idea of a community saying no,
+[1:21:33] whether it's to a waste facility or an energy facility,
+[1:21:36] that's a success.
+[1:21:38] Like the sooner that a project stops moving forward,
+[1:21:42] because a community doesn't want it the better
+[1:21:45] versus like pushing something through
+[1:21:48] and escalating conflicts over time
+[1:21:50] and that always gets us in trouble.
+[1:21:53] So when we talk about
+[1:21:55] what is a successful engagement outcome,
+[1:21:58] a no, could be a great answer.
+[1:22:01] It means you're not dumping resources
+[1:22:03] into something that's doomed or something that gets built
+[1:22:06] and then is just mired in conflict and problems
+[1:22:09] for its entire lifecycle.
+[1:22:12] So just like, yeah, no is great (laughs).
+[1:22:21] >> Allen: Okay, so we have about five more minutes,
+[1:22:24] now we've got lots more questions that then we'll get to,
+[1:22:27] but I think Aaron Forge was next.
+[1:22:31] What are the nuclear responsibility paradigms
+[1:22:33] taught where you are?
+[1:22:36] What are the preeminent net zero technologies available
+[1:22:39] for commercial or government contract work?
+[1:22:41] So I think two very different questions,
+[1:22:44] I would say from Michigan Department of Nuclear Engineering,
+[1:22:48] I don't think we teach us very well right now, right?
+[1:22:50] You've you've got mainly technology courses, right?
+[1:22:54] We've been able to slide in a little bit on ethics,
+[1:22:56] socially-engaged design in the last couple of years,
+[1:22:58] but I would say it's not done well,
+[1:23:01] I think that's, what's important about these conversations.
+[1:23:03] I don't know Aditi or Basak,
+[1:23:06] I mean, you said at universities too,
+[1:23:08] you've said recently at different universities,
+[1:23:11] I'm curious to what you think.
+[1:23:12] And if they are taught,
+[1:23:14] like are they taught in separate bits,
+[1:23:16] or taught in a humanities department,
+[1:23:18] not in the engineering department?
+[1:23:24] >> Verma: I mean, I can say a bit and then Basak can tell us
+[1:23:25] about the new curriculum that she's developing
+[1:23:28] at Manchester, I think.
+[1:23:29] I will tell you that at MIT,
+[1:23:31] there were quite a few courses in this area
+[1:23:33] that were courses on nuclear, energy and society,
+[1:23:36] there were courses on managing nuclear technology.
+[1:23:39] But what I think was missing is that often this problem
+[1:23:43] of engaging with society was overintellectualized
+[1:23:47] in that we were bringing in these frameworks
+[1:23:49] often from political science or from sociology
+[1:23:54] to think about the technologies,
+[1:23:56] which was a great thing to be doing
+[1:23:58] but we were sort of making that leap from technology
+[1:24:02] to save the world too soon, missing all of the steps
+[1:24:06] in between missing the things that we've been talking about
+[1:24:09] for the last hour.
+[1:24:12] And so I think it's important to have that in the pedagogy,
+[1:24:15] and I hope that that's where we're headed, Todd,
+[1:24:19] at least Todd knows.
+[1:24:20] I mean, I think we have this great opportunity
+[1:24:22] to design a lot of that from the ground up,
+[1:24:25] and that's one of the things
+[1:24:27] that I'm very excited to do, honestly.
+[1:24:33] And I know Basak is already doing these things,
+[1:24:35] so we should help him up.
+[1:24:38] >> Saraç-Lesavre: So we are creating a course
+[1:24:41] called nuclear science and engineering gets social practice,
+[1:24:48] and it will be taught to both two anthropologists,
+[1:24:51] and nuclear engineers and the aim of the course
+[1:24:54] is to show that historical, cultural, moral,
+[1:25:05] political regulatory associates,
+[1:25:06] economic frameworks in which scientific
+[1:25:08] and technological knowledge is made
+[1:25:10] and how it effects and produces society.
+[1:25:14] And so we will be discussing about moralities
+[1:25:18] and economies in the nuclear field,
+[1:25:20] we will be talking about engineering energy infrastructures,
+[1:25:27] about nonexistent epistemologies, technophebia
+[1:25:33] and technophobia and about future imaginaries
+[1:25:37] and how futures have been imagined from science fiction
+[1:25:41] to anthropology and all these fields.
+[1:25:43] So the purpose of the course is to open up the perspective
+[1:25:49] of nuclear engineers to social sciences
+[1:25:53] and to make a social scientist more aware
+[1:25:56] of the questions that are raised by nuclear industry
+[1:25:59] and hopefully to have a nice cohort of people,
+[1:26:03] a group of people, a hybrid group of people
+[1:26:07] who will raise their different questions
+[1:26:09] and they'll generate
+[1:26:10] very different kinds of conversations collectively.
+[1:26:16] >> Allen: All right, so we only have two minutes to go,
+[1:26:20] I wanna respect the time that we asked of people.
+[1:26:22] So I think we'll quit there,
+[1:26:23] I apologize to all of the folks in the audience
+[1:26:25] who have teed up another question that we didn't get to.
+[1:26:28] So maybe this is interesting enough
+[1:26:29] that we'll do it again sometime.
+[1:26:31] Maybe once Jessica is back up
+[1:26:33] and we can get all five people talking
+[1:26:35] and that'd be fun to do, see if we're making any progress.
+[1:26:37] So I wanna thank the audience for joining us,
+[1:26:40] definitely wanna thank the panelists,
+[1:26:42] well A for writing the piece,
+[1:26:44] we'll see if that the fact that all these got published
+[1:26:47] at the same time as kind of a Martin Luther moment
+[1:26:49] for the nuclear engineering community.
+[1:26:53] But I appreciate that you did it,
+[1:26:54] and I appreciate that you both are talking about it,
+[1:26:56] I think that's good.
+[1:26:57] And I think I'll just close,
+[1:26:58] I'm gonna follow something you said earlier, Aditi,
+[1:27:02] I had been asked to give a talk
+[1:27:03] on career development, something,
+[1:27:06] and I was thinking about the last five, 10 years
+[1:27:10] in nuclear energy and how much the conversation is changing
+[1:27:13] in the technology space, but in other ways.
+[1:27:15] And I was trying to figure out how to capture that
+[1:27:18] in like a single image.
+[1:27:21] And weirdly when I just came up with
+[1:27:22] was like a whole bunch of pictures of women.
+[1:27:25] And I think what's important about that
+[1:27:27] is like it's different voices,
+[1:27:28] is looking at the problem different
+[1:27:29] and it's actually moving us forward,
+[1:27:31] and so I am glad that we could be in this panel,
+[1:27:34] I think more panels like this
+[1:27:36] are important to going forward.
+[1:27:38] And it's also conveniently convinced me
+[1:27:39] that I should accelerate my retirement.
+[1:27:42] I'm at that point, when did I like move along,
+[1:27:45] there are important people who should be heard
+[1:27:47] and that's you, so thank you for doing that,
+[1:27:49] and I appreciate it, anyway, and let's do it again.
+[1:27:54] And folks in the audience, if you liked it, didn't like it,
+[1:27:56] let us know, it'd glad to keep the conversation going.
+[1:28:00] All right, thanks everybody.
+[1:28:02] See ya, bye.

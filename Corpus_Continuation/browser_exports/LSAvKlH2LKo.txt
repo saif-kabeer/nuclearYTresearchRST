@@ -1,0 +1,2588 @@
+YouTube transcript
+Video ID: LSAvKlH2LKo
+Language: en
+Captions: auto-generated
+
+[0:00] So once again um hello I am um Stefan
+[0:04] Hutner from um N US National University
+[0:07] of Singapore and I'm also the president
+[0:09] of the Society of Floating Solutions
+[0:11] Singapore which is organizing this
+[0:15] webinar afternoon lecture or depending
+[0:18] where you are evening lecture and the
+[0:22] topic of today's talk is nuclear
+[0:24] reactors and the sea an old love affair
+[0:26] that may soon be rekindled
+[0:30] This may be one of our most poetic
+[0:32] presentation titles. Um I think um and
+[0:34] we are very honored to welcome today's
+[0:37] presenter, Professor Yakopo Bonjouro,
+[0:40] the director for advanced nuclear energy
+[0:43] at MIT, the Massachusetts Institute of
+[0:47] Technology.
+[0:48] Yakopo was um SFSS's very first keynote
+[0:52] speaker in early 2018. So we are
+[0:54] particularly pleased that he joined us
+[0:56] today for a second time which is also
+[0:59] very timely given the many important
+[1:01] changes in nuclear energy and the sea
+[1:04] that happened in the last 8 years. Let
+[1:07] me first introduce Yakopo. He is the
+[1:09] Battel Energy Alliance Professor in
+[1:11] Nuclear Engineering at MIT, the director
+[1:14] of science and technology of the MIT
+[1:16] nuclear reactor laboratory and a member
+[1:19] of the US National Academy of
+[1:21] Engineering. He teaches a variety of
+[1:24] undergraduate and graduate courses in
+[1:26] thermal fluids engineering and nuclear
+[1:28] reactor engineering. Yakopo has
+[1:31] published over 110 journal articles in
+[1:33] areas of reactor safety and design phase
+[1:36] flow and heat transfer and nanofluid
+[1:39] technology. He has for his research work
+[1:43] and his teaching at MIT. He won several
+[1:45] awards. Among which are the ANS nei
+[1:49] Henry DeWolf Smith nuclear statesman
+[1:52] award in 2006 26, the ANS um
+[1:55] presidential citation in 2022, the ANS
+[1:59] outstanding teacher award in 2019, the
+[2:02] MIT MAC Verum Faculty Fellowship in 2014
+[2:06] and ANS Landis Young Member Engineering
+[2:10] Achievement Award in 2011. the ASME heat
+[2:15] transfer best paper award in 2008 and
+[2:19] the ANS Mark Mills award in 2001. Jakob
+[2:23] was the director of the center for
+[2:25] advanced nuclear energy systems and in
+[2:30] 2016 to 2018 he led the MIT study on the
+[2:33] future of nuclear energy in a carbon
+[2:35] constrained world. He's also a
+[2:37] consultant for the nuclear industry in
+[2:41] the area of reactor thermal hydraulics
+[2:44] and safety and a member of the advisory
+[2:46] council of the institute of nuclear
+[2:48] power operations. Moreover, he is a
+[2:51] fellow of the American nuclear society
+[2:53] and multiple other groups.
+[2:56] I'm still admitting people which is good
+[2:59] to see. Um and um also um because
+[3:04] today's webinar topic is very important
+[3:07] if we see it from the perspective of an
+[3:09] ongoing energy transition in the
+[3:11] shipping industry as well in power
+[3:13] generation [clears throat] with many
+[3:14] open questions including fuel types and
+[3:17] their benefits and deficits, safety
+[3:19] costs, sustainability and environmental
+[3:22] impacts and social acceptance. For
+[3:23] example, during the last few years, news
+[3:26] about multiple countries, including some
+[3:28] of Singapore's neighbors and Singapore
+[3:30] itself,
+[3:33] all started investigating small nuclear
+[3:35] reactors as part of their energy
+[3:37] infrastructure.
+[3:38] As some of you remember, SFSS also did
+[3:41] two webinars on nuclear energy last
+[3:43] year, and I see that some of the
+[3:45] presenters are actually in the room.
+[3:47] Very recently, we also saw more news on
+[3:49] the United States, for example, and
+[3:51] considerations um about floating nuclear
+[3:53] power plants related to California.
+[3:56] There was an article, for example, on
+[3:57] the port of Long Beach. And given that
+[4:00] the use of nuclear reactors on
+[4:02] submarines and aircraft carriers since
+[4:04] many decades also shaped the development
+[4:07] trajectory of terrestrial nuclear power
+[4:09] plants and reactor types. The topic of
+[4:12] today's presentation is important not
+[4:14] only for floating structures and the
+[4:15] shipping industry. I think but also has
+[4:17] a multiplicity of connections to
+[4:20] terrestrial space including port
+[4:21] infrastructures, co-generation and use
+[4:24] of electricity and heat on land but
+[4:26] obviously also central topics such as
+[4:29] security.
+[4:31] So, Yakopo will first give one part of
+[4:34] his um afternoon lecture. Then we will
+[4:36] have a brief Q&A session. Then we will
+[4:38] continue with the second part and then
+[4:41] um conclude with a second um Q&A session
+[4:46] later. Please feel free to post your
+[4:48] questions in the Q&A box which I then
+[4:50] read out on your behalf or please use
+[4:52] the Zoom raise hand function. In that
+[4:54] case, I will call you up so you can ask
+[4:57] your questions yourself. Moreover, we
+[4:59] are recording the talk as you noticed
+[5:01] when you joined and we may later upload
+[5:03] it to our YouTube page. By being here,
+[5:05] you give consent to that. Yakopo, we are
+[5:08] very happy and grateful to have you with
+[5:10] us today. Please, the floor is yours.
+[5:14] >> All right. Thanks, Stefan, for inviting
+[5:16] me. Um, as you know, I was uh physically
+[5:18] in Singapore just a few weeks back, but
+[5:21] uh the timing didn't work out for an
+[5:24] in-person presentation. this is second
+[5:26] best option but I'm very very glad to to
+[5:29] connect with this community. Um I happen
+[5:32] to be based at the moment in in Sydney
+[5:34] so the uh time difference is not too bad
+[5:36] otherwise this time if I was in Boston
+[5:38] wouldn't work at all because we'd be
+[5:40] like 4:00 a.m. but it does work fine
+[5:42] now. Um all right so I hope you can see
+[5:45] the slides. Um Stefan if you can confirm
+[5:49] that I'm on slideshow mode and you can
+[5:53] see
+[5:54] >> right. So I'm uh first let me say I'm um
+[5:57] I'm very proud of the title as you said
+[6:00] it has some poetic value but let me sort
+[6:02] of unpack it. What are we really talking
+[6:04] about here? We're really going to talk
+[6:05] about two topics um which are related
+[6:08] but but distinct. Um the first is going
+[6:10] to be nuclear reactors for propulsion of
+[6:13] cargo ships. Um and the second is going
+[6:16] to be floating nuclear power plants. So
+[6:18] in both cases you have reactors at sea.
+[6:20] Hence hence the title. All right. Before
+[6:23] we start though, um usually I like to
+[6:26] show this um you know this curve. It's
+[6:29] called the bathtub curve. So you have
+[6:32] something on the y axis and then time on
+[6:35] the on the right axis. And usually when
+[6:37] there is a live audience and I can sort
+[6:39] of react off of the uh people's
+[6:41] expression, I ask you know what do you
+[6:42] think is going to be is plotted here and
+[6:45] and people have various um guesses and
+[6:48] uh you know what what's plotted here is
+[6:51] audience attention.
+[6:52] So this has been shown over and over
+[6:55] again by countless psychological studies
+[6:58] that human beings behave this way. So
+[7:01] when you're attending a webinar such as
+[7:02] this one at the beginning I do have your
+[7:04] attention um then sort of you're going
+[7:07] to you know fall asleep a little bit
+[7:09] throughout the presentation and then at
+[7:11] the end when I say hey conclusions uh
+[7:14] you're going to you're going to again
+[7:15] your attention is going to go up. So
+[7:16] what why am I showing this? uh because
+[7:19] the the um implication of this is that
+[7:21] you need to basically start with the
+[7:24] takeaway messages up front. Um and and
+[7:27] that's how exactly I'm going to do it.
+[7:29] So as I said two parts first nuclear
+[7:31] power ships then floating plants. So the
+[7:33] takeaway messages for this first part
+[7:36] about nuclear propulsion are as follows.
+[7:39] So first nuclear propulsion for the
+[7:40] merch marine looks economically
+[7:42] promising. This is important because if
+[7:44] you can show that you have an economic
+[7:46] case for any application of nuclear any
+[7:48] other technologies then you can have the
+[7:50] best technology ever but people will
+[7:52] just not adopt it and and we found I'll
+[7:54] show you through analysis that that we
+[7:57] think that actually the economic case
+[7:59] for nuclear Propel cargo ships is is
+[8:03] rather strong. Number two there are no
+[8:05] technical showstoppers.
+[8:07] I myself um
+[8:10] anticipated that would be the case. Um
+[8:13] but it was good to sort of prove it
+[8:14] again through through analysis and
+[8:16] examination of different reactor designs
+[8:18] and different ship uh form factors and
+[8:21] things of that type. Uh and then the
+[8:23] caveat in all of this is that however
+[8:25] major uncertainties still remain uh and
+[8:28] they are around issues related to
+[8:30] regulations in particular how do you
+[8:32] marry the uh sort of nuclear safety
+[8:34] regulations which were very uh familiar
+[8:38] with for landbased reactors with uh with
+[8:41] IMO international maritime organization
+[8:43] style regulations for for uh for
+[8:46] floating objects or for vessels and then
+[8:49] somewhat related to this also issues uh
+[8:52] of liability insurance. And finally,
+[8:54] security, physical security. How do you
+[8:56] secure a nuclear power ship? How does
+[8:59] that look different from, you know, from
+[9:01] a conventional ship? So, so those are
+[9:03] the takeaway messages. Now, I'm sort of
+[9:04] going to tell the story. Hopefully, I
+[9:06] will keep you awake, but but these are
+[9:08] sort of the the important takeaways. All
+[9:11] right. So, first, um I think on the
+[9:14] slide here, you still see the controls
+[9:17] now. They should be gone. All right. So
+[9:19] uh at a very high level a nuclear
+[9:21] propulsion system comprises the
+[9:23] following two sections if you will on
+[9:25] the left there is is what we call a
+[9:27] reactor compartment. What's shown here
+[9:29] is a so-called pressurized water reactor
+[9:31] is one particular design but no nuclear
+[9:33] reactor is a heat source. What we use
+[9:35] that heat for is to generate some steam.
+[9:37] Uh and then that steam is sent to the
+[9:39] engine room. And here you have two
+[9:41] approaches for propulsion. You have a
+[9:43] direct mechanical drive where basically
+[9:46] you pass that steam through a uh to to a
+[9:49] turbine which is connected through a
+[9:50] reduction gear and a clutch to your
+[9:52] propeller and that's how basically
+[9:54] nuclear propulsion has been done for
+[9:56] many decades for nuclearpowered
+[9:58] submarines and aircraft carriers. And
+[10:00] then the more modern approach is
+[10:01] so-called electric drive. In that case
+[10:03] the steam actually drives a turbine
+[10:05] which generates which spins an electric
+[10:08] generator. So you're generating
+[10:09] electricity and you're temporarily
+[10:11] storing that energy in a big battery and
+[10:13] then you have that battery providing
+[10:15] electricity to a to an electric motor
+[10:17] which spins the propeller. And the idea
+[10:20] of the electric drive is that it um uh
+[10:23] physically decouples the um mechanical
+[10:27] drive uh
+[10:30] of the reactor from the propulsion
+[10:32] system. And it will become apparent why
+[10:34] this is important in the design of a of
+[10:36] a cargo ship later in the presentation.
+[10:38] So keep keep this in mind you got these
+[10:40] two options either direct mechanical
+[10:41] drive or electric drive.
+[10:45] All right. So the um as as a way of
+[10:48] introduction here the um development of
+[10:51] propulsion reactors nuclear reactors
+[10:53] actually precedes that of commercial
+[10:55] nuclear power plant. So first came the
+[10:58] uh the the the uh propulsion the marine
+[11:01] application and then came the civilian
+[11:04] nuclear power plant application. And
+[11:05] that's part of why I titled the
+[11:08] presentation, you know, an old love
+[11:09] affair because really you go back to the
+[11:11] to the dawn of the nuclear era and and
+[11:14] people immediately started thinking of
+[11:15] using reactors for for propulsion. So
+[11:18] the PWR itself which is such a popular
+[11:21] design was developed submarine
+[11:23] propulsion by a company called
+[11:24] Westinghouse which is still very much in
+[11:26] business is still one of the leaders of
+[11:27] the uh of the nuclear industry and the
+[11:30] first scale um prototype reactor was
+[11:33] called the SDR Mark1 was actually tested
+[11:36] in 1953 ironically in Idaho which is if
+[11:40] you're familiar with the geography
+[11:42] United States has no access to the sea
+[11:45] but you know it is a good site for doing
+[11:47] tests. of reactors. And so you can see
+[11:48] an image there. This reactor, this
+[11:52] prototype SDR Mark1 was deployed within
+[11:54] a big pool to sort of simulate the
+[11:56] marine environment. And and the test was
+[11:58] successful. And two years later, which
+[12:01] is, you know, it's mind-blowing how fast
+[12:03] these things were developed back in the
+[12:04] days, the first nuclear power submarine,
+[12:07] the USS Nautilus, was launched and it
+[12:09] was underway on on nuclear power. That's
+[12:12] the famous phrase that that the captain
+[12:14] of the of the submarine uh uh stated as
+[12:18] they were heading out of the port. And
+[12:21] incredibly two years later, only a short
+[12:24] two years later, that prototype and and
+[12:27] that sort of submarine based reactor
+[12:29] became the first commercial pressurized
+[12:31] water reactor. It was, you know, it was
+[12:33] redesigned to be larger, 68 megawatts.
+[12:36] Um and what you're seeing here is
+[12:37] so-called ship import nuclear power
+[12:39] plant. So things happen very quickly.
+[12:41] But again the point here is that uh
+[12:44] earlier experience was with propulsion.
+[12:46] And another little known fact is that um
+[12:49] there are actually by far more reactors
+[12:52] that have been operated at sea naval
+[12:55] obviously primarily uh than the total
+[12:57] number of commercial nuclear power
+[12:58] plants roughly 800 versus 650. So again
+[13:01] the point is we have an enormous amount
+[13:03] of experience in operating nuclear
+[13:05] reactors at sea. This is not a new idea
+[13:07] by any stretch of the imagination. So
+[13:10] what has happened in the past few years
+[13:12] that has made this uh nuclear propulsion
+[13:15] for cargo ships so compelling? So first
+[13:18] as you guys most of you know this is
+[13:19] your your area the international
+[13:21] maritime organization now has a net zero
+[13:24] mandate for 2050 and often these big
+[13:27] organizations set these very ambitious
+[13:29] targets before even thinking of how to
+[13:31] meet them. And when you run down sort of
+[13:33] the list of uh possible technical
+[13:36] options for fully decarbonizing the
+[13:38] shipping industry by that date boils
+[13:41] down to three options and nuclear is
+[13:43] one. So that has really what has
+[13:45] motivated the uh the uh rekindling of of
+[13:49] that of that idea of using nuclear
+[13:52] reactors for for ships. Um I'll show you
+[13:56] later through the u you know explanation
+[13:59] of of a cargo ship of a container ship
+[14:02] that we have designed at MIT that
+[14:04] actually the propulsion system overall
+[14:07] ends up being more compact when you have
+[14:10] nuclear reactors than when you have your
+[14:12] traditional diesel engines. And so that
+[14:14] means for a given size of the ship you
+[14:17] have a higher payload which of course is
+[14:19] important. That's very positive because
+[14:21] it adds to the revenue stream of the of
+[14:23] the ship. Um the energy of nuclear is so
+[14:27] extraordinarily high that you can do
+[14:29] very infrequent refueling. In fact in
+[14:31] our project we have demonstrated that
+[14:33] you can go full life of the ship without
+[14:36] refueling 20 plus years which is
+[14:38] extraordinary simplifies operation quite
+[14:41] a bit. Uh, of course, again, because of
+[14:43] that extraordinary energy density and
+[14:45] that energy content of the fuel, you can
+[14:47] do long much longer ranges and and
+[14:50] higher speeds. I'll show you. Uh,
+[14:52] nuclear ships based on our economic
+[14:55] model optimize at 22 23 knots, which is
+[14:58] higher than than what you know,
+[15:00] conventional ships at the moment
+[15:02] optimize depending of course on the cost
+[15:04] of the fuel. But so this this means
+[15:06] basically that the nukea powers ships
+[15:09] can capture a a special market if you
+[15:12] will. If people really have a desire to
+[15:14] ship things around faster than they do
+[15:16] now and are willing to pay a premium uh
+[15:19] then the nuclear ships actually make
+[15:20] make sense there. Um now a nuclear
+[15:24] propulsion system will cost more but as
+[15:26] always with nuclear once you have made
+[15:28] that initial investment then the
+[15:30] projected cost over the lifetime of the
+[15:32] asset is pretty stable. there are
+[15:34] minimal cost fluctuations. That's
+[15:36] because the fuel uh it does not cost
+[15:38] much in this case. It's also capitalized
+[15:40] at the beginning of the project and the
+[15:42] operation and maintenance is also more
+[15:44] or less more or less fixed. And then
+[15:46] lastly, as I mentioned earlier, there is
+[15:48] excellent experience with Navy vessels
+[15:49] and ice breakers and that really
+[15:51] provides a foundation for um you know
+[15:54] for for now the commercial the
+[15:55] commercial applications. So that's why
+[15:59] um of course there are also downsides to
+[16:01] using nuclear. First, as I just alluded,
+[16:03] you know, the cost of the ship and the
+[16:06] um and the propulsion system will be
+[16:09] higher with nuclear. Uh no, no doubt
+[16:11] about that, the upfront cost. Uh larger
+[16:14] and more specialized crews. So, you will
+[16:16] need people that are qualified to
+[16:18] operate a reactor, not just to run a
+[16:20] ship and and you'll probably have to pay
+[16:22] them more because of that special
+[16:25] qualification. So, that adds a little
+[16:27] bit to operational and maintenance uh
+[16:29] cost. Um there is quite frankly an
+[16:32] immature regulatory framework for the
+[16:33] civilian application. Uh challenging
+[16:36] port access and public perceptions. This
+[16:37] is going to be highly country dependent
+[16:39] in the US at the moment. Interestingly
+[16:42] we have ports like port of Corpus
+[16:44] Christi, Port of Los Angeles and if I
+[16:47] remember correctly also a port on the
+[16:49] east coast uh that are actually
+[16:52] volunteering to be the um you know the
+[16:54] the the the first ports to accept
+[16:56] nuclear power ships. But that's the US.
+[16:59] China probably something similar. Uh in
+[17:01] the country that I'm leaving now,
+[17:03] Australia for sure will be at the other
+[17:05] end of the spectrum. I'm sure that
+[17:06] people will not feel immediately
+[17:08] comfortable having nuclear power ships
+[17:10] coming in. Um and then lastly, concerns
+[17:12] about physical security and nuclear
+[17:14] material safeguards. This is obvious,
+[17:17] you know, these nuclear power ships
+[17:19] could become targets of terrorism if
+[17:21] nothing else because because of the the
+[17:24] the publicity, the bad, you know, the
+[17:26] the sort of the the the the
+[17:30] resonance that an accident would have uh
+[17:33] in in the in the global media with a
+[17:36] nuclear power ship would certainly be
+[17:37] higher than than than a conventional
+[17:39] ship. All all actual safety and
+[17:42] radiological considerations aside.
+[17:46] All right. So I already mentioned a
+[17:47] couple of times we have s such great
+[17:49] experience with navy vessels and how
+[17:52] much of that experience actually
+[17:53] translate to the um to the merchant
+[17:56] marine. Some of it does some of it does
+[17:59] not. So the next two slides aim to
+[18:01] unpack this these two topics these
+[18:04] topics excuse me. So first I already
+[18:06] mentioned you can actually design life
+[18:08] of the ship reactor core. uh very very
+[18:11] convenient uh the u you know the latest
+[18:14] attack submarine in the US called
+[18:16] Virginia class and the the latest
+[18:19] version of it as a life of the ship
+[18:20] reactor car. Now there is a trick there.
+[18:23] The uh US nuclear navy uses highly
+[18:26] enriched uranium which is also
+[18:28] considered weapons grade material and
+[18:29] clearly that would not be acceptable for
+[18:31] the commercial uh for the commercial
+[18:33] application but as I'll show you later
+[18:35] we've designed reactors that can use
+[18:38] halo which is less than 20% and go for
+[18:41] 20 plus years or for life of a ship
+[18:43] reactor core. It's a matter of design
+[18:45] that's really the point. Um, also the
+[18:47] electric drive which is now sort of
+[18:49] state-of-the-art for Navy can be adopted
+[18:51] in in the merchant ship. Uh, separation
+[18:54] of nuclear versus non- nuclear sections.
+[18:56] Uh, we called the nuclear section a
+[18:58] reactor enclosure. I'll show you what it
+[19:00] looks like for our design later on. This
+[19:03] separation is important because you want
+[19:05] as little as possible on the ship to be
+[19:08] considered nuclear grade or let alone
+[19:10] safety grade within the nuclear section.
+[19:13] You want that ship to look essentially
+[19:15] the same as a conventional ship
+[19:17] operating the same way and have
+[19:19] everything that is nuclear related and
+[19:20] radiologically controlled within a very
+[19:23] uh within a very small section of the
+[19:25] ship. And so that's how it's done with
+[19:27] with Navy vessels and that's how should
+[19:29] be done I think for civilian ships. And
+[19:32] then this is the last bullet there is
+[19:33] more of a technical detail but how do
+[19:36] you shield radiation in in a reactor you
+[19:39] have in on land base we use concrete
+[19:42] because it's cheap. Um in naval ships
+[19:45] they use combination of steel and water
+[19:47] and um concrete at sea is not a good
+[19:50] material to be used primarily because of
+[19:52] fatigue and also the corrosive
+[19:54] environment. And so in our design we
+[19:57] basically going to go with still water
+[19:59] similar to navy vessels. So that's what
+[20:01] may translate uh what doesn't translate
+[20:05] uh over here. So as I mentioned you know
+[20:08] navy vessels these days at least in the
+[20:10] US not these days they've always gone
+[20:12] with hu over 90% rich here we have to
+[20:15] stay within 20%.
+[20:17] That's I would say you know over 20% is
+[20:21] a non-start just from a proliferation
+[20:22] and safeguards point of view. So that's
+[20:25] a constraint. Physical security model
+[20:27] must be reinvented for commercial ships.
+[20:29] Um in a nuclear power submarine or
+[20:32] aircraft carrier you have the whole crew
+[20:34] they're you know military personnel
+[20:36] physical security is built in uh on a
+[20:38] commercial ship will have to be will
+[20:41] have to be developed as a concept I
+[20:43] already mentioned crew qualification
+[20:45] performance requirements are vastly
+[20:47] different this is actually to the
+[20:48] advantage of commercial ships as opposed
+[20:50] to submarines and aircraft carriers in
+[20:53] for military vessels the performance
+[20:55] requirements for the reactors are very
+[20:57] very aggressive particularly in terms of
+[20:59] reactor to ramp up and surviv
+[21:00] survivability. Uh they don't have to be
+[21:03] that aggressive in in a commercial ship.
+[21:06] Uh if you have a if you have a problem
+[21:08] on a commercial ship, you you have a a
+[21:11] backup diesel that will take you home.
+[21:13] Um and for a submarine, that's not an
+[21:15] option. That reactor has to work
+[21:18] flawlessly all the time, and it has to
+[21:20] be uh able to ramp up and down in power
+[21:23] uh very very quickly. Again, very quite
+[21:26] different from uh from commercial ships.
+[21:28] Um, in a large commercial ship, you have
+[21:32] more space for the reactor and the
+[21:34] propulsion system. That's certainly true
+[21:36] in absolute terms, but because it is a
+[21:37] commercial vessel, you need to maximize
+[21:40] the payload. And so, in fact, it becomes
+[21:43] less
+[21:45] um less it becomes more restrictive um
+[21:48] for commercial than submarine in
+[21:50] relative terms. And then lastly, the
+[21:51] regulations for navies. There is usually
+[21:55] a domestic only you know in the US is
+[21:59] office of naval reactors there is one
+[22:01] agency that regulates no matter where
+[22:03] the vessels are whereas here of course
+[22:06] it will have to be a blended approach of
+[22:08] domestic and international regulators at
+[22:10] a minimum the domestic nuclear regulator
+[22:13] in the case of the US is called the NRC
+[22:15] and then the international maritime
+[22:17] organization so this is what doesn't map
+[22:19] between navy and and merchant
+[22:23] all right so now it gets It's a little
+[22:25] um a little nuclear engineering
+[22:26] specific. Uh the first question of
+[22:28] course is what reactor technology, what
+[22:31] reactor designs one uh could consider
+[22:34] for these applications. And I'm I'm
+[22:36] going to keep this short and sweet
+[22:38] because I imagine most people on the
+[22:40] call here are not nuclear engineers and
+[22:42] would be bored to tears. We love in this
+[22:45] community to confuse people and we use
+[22:47] the acronyms as our weapon. So there is
+[22:51] PWR, MSR, HDGR, SFR, LFR, OCR. What is
+[22:54] this stuff? Um they all mean different
+[22:56] reactor designs. PWR is the pressurized
+[22:59] water ex uses water as the coolant.
+[23:01] Water is a very good coolant, but to
+[23:03] operate at the desirable temperatures,
+[23:06] you need to pressurize it. So a water
+[23:08] cool reactor inherently is a high
+[23:10] pressure system uh which creates all
+[23:13] sorts of cost related
+[23:16] disadvantages. the second but but that
+[23:19] would be the obvious choice simply
+[23:20] because all those Navy vessels and those
+[23:22] ice breakers out there have used for
+[23:25] decades and decades this technology so
+[23:27] you can almost adopt it in the
+[23:30] commercial world it would not be
+[23:31] economically
+[23:33] ideal or optimized but it's certainly
+[23:35] technically viable then you have the
+[23:37] molten salt reactor here the coolant is
+[23:39] a liquid salt operates very high
+[23:41] temperature this has become for reasons
+[23:43] that I don't quite understand a very
+[23:45] fashionable choice uh for for the
+[23:47] maritime application. In my opinion,
+[23:49] it's probably the worst possible design
+[23:51] that you can put in on a ship. Um, the
+[23:54] fuel is dispersed within this molten
+[23:56] salt. So, the whole reactor becomes
+[23:59] incredibly uh radioactive. It's very
+[24:02] corrosive. And if you have a severe
+[24:04] accident in which the water comes in
+[24:06] contact with the with the liquid salt,
+[24:08] then you have direct dispersion of radio
+[24:11] nucleides into into the ocean, which
+[24:13] would be pretty bad. Plus it's not an
+[24:16] established technology by any stretch of
+[24:18] the imagination. So it's pretty
+[24:19] immature. The high temperature gas
+[24:21] reactor is a helium cool reactor. Very
+[24:23] expensive. Helium itself is expensive.
+[24:26] It operates a high temperature high
+[24:27] pressure which means the alloys that are
+[24:29] used here are specialty alloys. Um and
+[24:32] also because it's as we say moderated by
+[24:35] graphite the size of the reactor itself
+[24:38] is large for a given power output. So
+[24:40] it's not ideal for for um maritime
+[24:43] applications. uh sodium fast reactor
+[24:46] that liquid sodium is a u is a is the
+[24:49] coolant here. This concept has been
+[24:51] around forever. It's fairly mature, well
+[24:54] established. It works well on land. The
+[24:56] problem with sodium is that it's
+[24:58] chemically reactive with water. Again,
+[25:00] under normal operations, of course, the
+[25:01] water and the liquid sodium are well
+[25:04] separated. But you could think of some
+[25:06] extreme scenarios like uh sinking or or
+[25:09] collision in which this that sodium
+[25:12] comes in contact with water and then
+[25:14] that reaction would actually be
+[25:15] explosive. So I think I would not want
+[25:18] to go down that path. Uh LFR is a lead
+[25:21] fast reactor. Uh so here the coolant is
+[25:24] molten lead much more benign than sodium
+[25:28] toxic but more benign in terms of
+[25:30] chemical reactivity. it could make
+[25:32] sense, but outside Russia, nobody really
+[25:35] has tested these reactors and so pretty
+[25:37] immature. And then the last and my
+[25:39] favorite and full disclosure, I've been
+[25:41] working on this for several years and I
+[25:43] even have a you know launched a um a
+[25:45] small company on this. It's called the
+[25:47] organic cool reactor. So here the
+[25:49] coolant is an organic fluid uh which is
+[25:52] non-toxic, transparent, relatively
+[25:54] cheap, doesn't activate. So it has a lot
+[25:57] of benign characteristics and there is
+[25:59] pretty solid experience particularly in
+[26:01] Canada from the 1970s and 80s that um um
+[26:05] that give us confidence that this could
+[26:07] be a good choice for also for a reactor
+[26:10] at C. I'll tell you more about this
+[26:12] later on. So I hope you can see the the
+[26:15] table here. We systematically evaluated
+[26:17] all these different um technologies. Um
+[26:20] you can see there the different coolants
+[26:22] on the left. Each coolant in combination
+[26:25] of coolant and moderator determines the
+[26:27] fuel enrichment. All those reactors are
+[26:30] less than 20% but some are five 6% which
+[26:34] is an enrichment level that you can
+[26:36] procure today and some are closer to 20%
+[26:39] to the upper limit and for which there
+[26:42] is not really a supply chain. So that's
+[26:43] something to keep in mind depending on
+[26:45] what time scale you have in mind uh for
+[26:47] for deployment. Here you can see also
+[26:50] the operating temperatures. um as soon
+[26:52] as you go above 300 plus degrees you're
+[26:54] buying into you have to buy basically
+[26:56] specialty alloys which again are
+[26:58] expensive. Operating pressure drives a
+[27:01] lot of the cost. If you are down
+[27:02] atmospheric is good. If you have to
+[27:04] pressurize the system then your
+[27:05] components become thicker. The coolant
+[27:08] cost most of the time is not important
+[27:10] but sometimes for the for the example of
+[27:13] molten salt can be extraordinarily high.
+[27:15] Just the cost of the coolant. The helium
+[27:16] is also pretty high. Power density very
+[27:19] important. You want the reactor to be as
+[27:21] compact as possible. I mentioned earlier
+[27:23] every cubic meter that you take away is
+[27:26] from the from the ship of course is less
+[27:28] payload and that's that's a big deal
+[27:30] from a revenue point of view. Uh we talk
+[27:32] about supply chain has to be basically
+[27:34] mature and then operation and
+[27:36] maintenance complexity. Again we think
+[27:38] that this is not going to be a large
+[27:40] nuclear power plant. It's a it's a small
+[27:43] reactor but it's on a ship. Yes, we're
+[27:45] going to have qualified operators, but
+[27:47] you can't expect operation and
+[27:49] maintenance uh to be as choreographed
+[27:52] and as sophisticated as it is on a on a
+[27:55] on a landbased nuclear power plant. And
+[27:56] it does make a difference if you use
+[27:58] these different designs. So once you
+[28:00] pick the the the designs and in our
+[28:02] project we said okay we take the PWR
+[28:04] water as as our bas as as our baseline
+[28:07] and then the organic uh reactor as as
+[28:11] our sort of more advanced system. Then
+[28:13] the uh requirements become to minimize
+[28:15] volume and weight uh including the
+[28:17] shielding the containment structure and
+[28:19] the engineer safety systems. Uh minimize
+[28:22] the reactor operation to the marine
+[28:24] environment. What makes the marine
+[28:25] environment unique from a nuclear safety
+[28:28] point of view is two things. First the
+[28:30] um the the C motion of course uh which
+[28:34] can induce oscillations in the flow of
+[28:36] the coolant through the the core under
+[28:38] certain conditions and then the
+[28:40] materials degradation because of the u
+[28:42] uh because of the uh of the seawater
+[28:45] environment itself. Uh minimize
+[28:47] eliminate the need for external
+[28:49] intervention to cope with what we call
+[28:50] design bases events. This is the concept
+[28:53] of passive safety. Again the you have to
+[28:55] make the life of the operators as easy
+[28:57] as possible. So I don't want them to
+[28:59] have to intervene if there is a failure
+[29:02] or a or a malfunction. The system ought
+[29:04] to be put itself in a safe end state.
+[29:07] Again, that's the concept of passive
+[29:09] safety. And then finally, ensure safe
+[29:11] shutdown in extreme scenarios. Things
+[29:13] like ship collision, grounding, and
+[29:14] sinking. Um, which can happen more often
+[29:17] than than most people understand.
+[29:21] Um, in the interest of time, let me skip
+[29:23] this. I'm just going to say the choice
+[29:25] of the fuel uh form does matter. Um the
+[29:29] tradition is the first traditional fuel
+[29:32] is the first column here. Uranium
+[29:33] dioxide pellets that's absolutely
+[29:35] established very cheap to fabricate that
+[29:38] is a relatively high density which means
+[29:40] you don't have to push the enrichment.
+[29:41] Typical enrichment could be of the order
+[29:43] of 5% maybe a little bit above. Uh a
+[29:46] second form fuel form that is becoming
+[29:48] more popular now is called trio
+[29:50] particles. Uh because of the relatively
+[29:53] low uranium density in this fuel form,
+[29:55] you got to jack up the uh the enrichment
+[29:58] quite a bit. And so now you're into
+[29:59] halo, which means close to 20%. But more
+[30:02] importantly, the fabrication cost for
+[30:04] this fuel is is very high as you can see
+[30:07] there, as you can see my cursor. So
+[30:09] fabrication cost for uranium dioxide
+[30:11] pellets is less than $300 per kilogram
+[30:13] of uranium. for these more fancy fuels,
+[30:16] it's over 20,000. So, they have some
+[30:18] interesting technical characteristics,
+[30:20] which is why people choose them. But but
+[30:22] I think what people are missing often
+[30:24] when they make these design decisions is
+[30:26] the cost implications of their of their
+[30:28] decisions and picking tiso really
+[30:31] automatically puts you in a very
+[30:33] expensive category of fuel.
+[30:37] Oops. All right, let me skip that. All
+[30:40] right, so that was the reactor choice.
+[30:42] And uh now what about the ship sele the
+[30:44] the the ship selection? Um so before we
+[30:48] we converged on one or two ship designs
+[30:52] uh we wanted to ask first you wanted to
+[30:54] sort of apply some criteria. So first
+[30:57] you need to have enough room to
+[30:58] accommodate a reactor compartment. So
+[31:00] this nuclear propulsion application does
+[31:02] not make sense for very very small
+[31:04] ships. It has to be a big ship. Um it
+[31:07] has to operate on economically
+[31:09] attractive routes. uh and and also
+[31:12] because really here the u you know the
+[31:15] motivation to go nuclear is to displace
+[31:17] lots of emissions. You want to pick a
+[31:19] ship class that u has a ton of there's a
+[31:22] lot of tonnage um associated with it
+[31:24] worldwide. So the pie charts here sort
+[31:27] of show the breakdown of ships,
+[31:29] commercial ships. On the left is by
+[31:31] number of ships, which is not
+[31:32] particularly important, but on the right
+[31:35] is by the amount of of of
+[31:38] dead weight that they carry uh the
+[31:41] payload essentially. And there you see
+[31:43] that bulk carriers win. And then you
+[31:45] have oil tankers and then you have
+[31:47] container ships. And so if you want to
+[31:51] make a dent into global emissions in the
+[31:53] shipping industry, you got to focus on
+[31:55] these three bul carriers, tankers, and
+[31:57] container ships.
+[32:00] All right. So at MIT, we have had this
+[32:03] project now for two years. Uh it's
+[32:05] called the MIT Marit Maritime
+[32:07] Consortium, and we decided to go with a
+[32:09] neopanomax
+[32:11] uh container ship. And uh that's the
+[32:15] largest um container ship that can go
+[32:18] through the expanded Panama Canal. And
+[32:20] we made some highlevel decisions in
+[32:22] design. First go with the electric drive
+[32:25] because that allows us to um put the
+[32:29] reactor compartment, the reactor
+[32:31] enclosure in the ideal location on the
+[32:33] ship and have of course the propulsion
+[32:36] system at the um you know at the aft
+[32:39] side of the ship. Then so to decouple it
+[32:41] because what you're running then is just
+[32:43] some electric cables that carry the
+[32:45] electricity from the propulsion system
+[32:47] to the uh to the prop from the excuse me
+[32:49] from the reactors to the propulsion
+[32:51] system. And also we decided to go with
+[32:53] propulsion pods as opposed to shaft.
+[32:55] This is now a you know established
+[32:57] technology. Um, it's a little bit more
+[32:59] expensive capex wise, but actually is
+[33:03] more efficient one and it allows you to
+[33:05] also stir the ship and stop it much
+[33:08] faster than a traditional than a
+[33:10] traditional shaft. So, there are some
+[33:11] safety benefits there. Um, the next
+[33:14] question was where to put the
+[33:15] superructure and we put it in front that
+[33:19] maximizes the number of of TEU which is
+[33:23] the number of containers. The um the
+[33:25] typical question that comes up when you
+[33:27] put it in front is a bit a bitability
+[33:29] and comfort of the crew. But you know
+[33:31] we're working with ship engineers at MIT
+[33:34] that have done the analysis and has
+[33:35] shown that even under some extreme uh
+[33:38] scenarios for this large ship the uh you
+[33:40] know the crew would be would be
+[33:41] comfortable uh sitting at at the front
+[33:44] of the ship. the um the total number of
+[33:48] containers that this ship can carry is
+[33:51] 16,000 and that compares very favorably
+[33:54] 1500 more than the conventional ship.
+[33:56] Why is that? That may seem
+[33:57] counterintuitive.
+[33:58] But what you're doing here, you're
+[34:00] trading the diesel engines with the
+[34:02] nuclear reactors. And that in itself
+[34:05] does not make much of a difference. What
+[34:07] actually makes a big difference is the
+[34:09] fuel tanks in a traditional ship are are
+[34:11] enormous. And you don't need obviously
+[34:14] those fuel tanks in the in the nuclear
+[34:16] ship. So that creates quite a bit of
+[34:18] quite a bit of um of uh um space extra
+[34:23] space. And then by eliminating the shaft
+[34:24] and the rudder and going with the S pods
+[34:26] also that has increased the number of
+[34:28] the number of containers. So the reactor
+[34:31] placement was at midship or is at
+[34:33] midship that stabilizes the reactor
+[34:35] operation the most. Um, of course,
+[34:37] midship is where you have the least
+[34:39] pitching, rolling, even all the
+[34:41] accelerations. Um, and we analyze the uh
+[34:44] behavior of these reactors under the
+[34:46] scenario shown at the bottom of this
+[34:47] slide. So, roll 10, 20, 30° with 10-cond
+[34:50] period and eve accelerations 1 2 and 3
+[34:53] m/ second with 10-second period. And
+[34:56] also some static lists at 10, 20, and
+[34:58] 30°. And we've shown through the
+[35:00] analysis that the uh the reactor safety
+[35:03] systems perform adequately. So you're
+[35:06] able to after you shut down the reactor
+[35:08] in these extreme conditions, you're able
+[35:09] to continue to remove the decay heat
+[35:12] from the reactor long term without major
+[35:16] oscillations.
+[35:18] All right. So as I mentioned earlier, we
+[35:19] carry forward these two designs, the
+[35:21] organic and the pressurized water
+[35:23] reactor. both cases we were very pleased
+[35:24] to design a core uh that would keep the
+[35:28] life of the ship core um requirement
+[35:31] with less than 8% enrich which some
+[35:33] people call LEU plus and it's available
+[35:35] now so traditionally reactors have been
+[35:38] enriched up to 5% there is a very
+[35:40] established supply chain there up to 8%
+[35:43] now it's available so that's what we
+[35:45] designed it to uh all the other
+[35:47] materials in these two reactors are off
+[35:49] the shelf for reactor internals it's
+[35:51] typically zirconium alloy. Uh for other
+[35:55] components is carbon steel SA508 or
+[35:58] stainless steel 304 316H. This is all
+[36:01] absolutely state-of-the-art plain
+[36:04] vanilla materials that you find widely
+[36:07] in the nuclear industry. Uh to go with
+[36:09] that big container ship including the um
+[36:12] you know the shipboard demand. Some of
+[36:14] these containers are refrigerators. So
+[36:16] there is a hefty load on the ship
+[36:18] itself. Uh we need a two twin reactors.
+[36:21] So our our configuration here is two
+[36:23] reactors on the ship. Two identical
+[36:25] reactors produce about 74 megawatt and
+[36:29] they give you a propulsion um at full
+[36:31] speed of about 22 knots. Of course we
+[36:34] also have take-home diesels u small
+[36:37] diesels 3800 miles a range at 12 knots.
+[36:40] They require minimal amount of space and
+[36:43] very small uh fuel tanks for for for
+[36:46] that for that speed over that range. uh
+[36:49] I already mentioned life of the ship
+[36:51] core 20 years and then we adopted the
+[36:53] concept of the navy of having that
+[36:56] everything that is nuclear within a
+[36:57] separate compartment. We call it a
+[36:59] nuclear enclosure
+[37:01] and basically all all system structure
+[37:03] and components that are designated
+[37:05] safety grade are in there. Everything
+[37:07] outside is non non non- nuclear which is
+[37:10] which is a big deal. And then lastly to
+[37:13] turn heat or steam into uh into
+[37:15] electrons we use a ranking steam cycle.
+[37:18] Nothing new there. Essentially identical
+[37:20] for both reactor types. All right. The
+[37:23] last two slides I have on this section
+[37:24] of the presentation are about cost.
+[37:26] First we wanted to estimate the
+[37:28] levelized cost of transport which is
+[37:30] typically expressed in terms of dollars
+[37:32] per container mile. And you know the the
+[37:35] equation here is very simple. At the
+[37:37] numerator you have the capex and opex.
+[37:40] Essentially capex is the capex for the
+[37:43] ship and the reactor including the fuel.
+[37:46] In a life of the core, in the life of
+[37:48] the ship core, you're capitalizing the
+[37:49] fuel. So, you're buying it front and
+[37:51] then you use it over 20 years. So, you
+[37:53] treat it as a capital asset. You
+[37:54] amortize it. That's included in that C
+[37:57] subsr. Then you have fixed opexics,
+[38:00] annual cost of the crew insurance
+[38:02] premium, things of that type. And then
+[38:03] you have variable opex, transition,
+[38:05] transit fees, port fees, and and other
+[38:08] things. And then at the denominator, you
+[38:10] have the total number of TU miles that
+[38:13] that you can generate over a year. So
+[38:15] total number of TU transported per year,
+[38:18] average distance trip in miles. And so
+[38:21] the model takes into account things like
+[38:22] how the reactor cost scales with reactor
+[38:25] power, how the reactor power scales with
+[38:28] ship speed, uh which is very important.
+[38:30] It scales cubically as many of you know.
+[38:33] Uh and so that's a big effect. Ship or
+[38:36] electric demand I already mentioned.
+[38:37] number of TU containers per trip, port
+[38:40] productivity, how many crane movements
+[38:42] per hour that determines how much time
+[38:44] the ship spends in port per year, number
+[38:47] of trips per year, service life of the
+[38:48] ship, cost of capital, etc., etc. So all
+[38:51] the all the basic elements of the cost
+[38:53] curve are in there and then you can plot
+[38:55] things like the cost in dollars per or
+[38:58] cents per tu in this case as a function
+[39:02] of the speed of the ship. We were
+[39:03] curious about where would a nuclear
+[39:05] power ship optimize and uh in for for
+[39:09] our model and and you know full
+[39:11] disclosure we haven't done yet a lot of
+[39:13] sensitivity analysis here and so I'll
+[39:15] take this with a grain of salt but we're
+[39:17] showing a an optimum at 22 knots and
+[39:21] this is kind of interesting because
+[39:23] conventional container ships at the
+[39:24] moment they optimize around 17 knots. So
+[39:27] the idea here is that as I mentioned
+[39:29] earlier, if you do have a market that is
+[39:32] willing to pay a premium for um faster
+[39:36] shipments, the nuclear the nuclear fleet
+[39:39] basically could could provide could
+[39:41] capture that market. So that's
+[39:43] interesting from a from a commercial
+[39:44] point of view. The last thing we did was
+[39:46] a net present value analysis. So this is
+[39:50] where you're looking at the life cycle
+[39:51] cost or and revenue of the uh uh of of
+[39:56] the of the project. And so it's um uh
+[39:59] this we took the Busan Korea to LA Los
+[40:02] Angeles route which is quite busy and
+[40:06] and profitable. Uh we had to make some
+[40:09] assumption about the cost of the
+[40:11] conventional fuel $530 per metric ton.
+[40:14] My understanding is that the moment is
+[40:16] even higher which would make our numbers
+[40:18] look better. And then we look at two
+[40:20] scenarios, one with CO2 tax and one with
+[40:22] zero CO2 tax. And um we look at three
+[40:26] different sort of
+[40:28] three different cases. One space
+[40:30] limited. So you're you you basically
+[40:34] fill the ship with the full 16,000 or
+[40:37] 1450 if you are 500 if you are
+[40:40] conventional TUS. Uh the second is
+[40:42] weight limited. So here you're not able
+[40:45] to fill the ship to capacity in terms of
+[40:48] volume because you're hitting your
+[40:50] maximum draft first and then there is a
+[40:54] a third scenario in which we're looking
+[40:56] at optimized nuclear at 22 knots versus
+[41:00] optimized conventional at 17 knots. And
+[41:03] the bottom line now if you look at the
+[41:05] at the figure there whether you're
+[41:06] looking at blue which is nuclear base um
+[41:09] or conventional which is yellow or
+[41:13] conventional with sorry conventional
+[41:15] with CO2 tax which is yellow and
+[41:17] conventional without CO2 tax which is
+[41:20] with no which is which is sorry brown.
+[41:24] You can see that nuclear here the
+[41:26] nuclear ship seems to be uh attractive
+[41:29] in all three in all three approaches. So
+[41:32] that's encouraging and that leads us to
+[41:34] what I said at the beginning. Uh so it
+[41:36] looks promising. No shoppers, no
+[41:38] showstoppers found. Uh but major
+[41:40] nontechnical uncertainties remain. I
+[41:42] haven't really talked about regulations,
+[41:43] insurance and security too much, but
+[41:45] that's what we're focusing now because
+[41:47] we recognize those are the uh main
+[41:49] uncertainties. So let me stop there. Oh,
+[41:51] one more here. Uh so we we are working
+[41:54] in this consortium with the American
+[41:56] Bureau of Shipping uh plus um uh HD,
+[42:00] Korea ship building and offshore uh
+[42:03] engineering and then uh and then Capital
+[42:06] Maritime Group which is based in Greece
+[42:08] and um the ADS did a review of our
+[42:13] design of the ship and the reactors and
+[42:15] they granted an approval in principle
+[42:17] which sounds like an enormous under
+[42:21] achievement but it's less uh less grand
+[42:24] than it is. They basically look at the
+[42:26] at our design and they didn't see any uh
+[42:30] they they they felt that in principle
+[42:32] this could work. Okay, it's not a super
+[42:34] thorough review at this stage obviously
+[42:36] but it was important to get that sort of
+[42:38] pat on the back um after only two years
+[42:41] of work and so we received this approval
+[42:43] in principle uh just back in May in
+[42:45] Athens. Okay, with that I think yes I
+[42:47] can stop here and Stefan back to you if
+[42:51] we have time to take a few questions
+[42:52] before we go to the uh floating nuclear
+[42:54] power plant section.
+[42:56] >> Yeah, thank you uh very much Yakopo for
+[42:59] this first part of the presentation. Um
+[43:01] very interesting. I have a couple of
+[43:03] questions but um I first also would like
+[43:06] to um ask all our um participants here
+[43:10] if you have questions then either please
+[43:13] uh type them and send them. I will read
+[43:16] them out for you. Or you can also use
+[43:18] the Zoom raise hand function and then I
+[43:21] will call you up later and you can ask
+[43:23] your question yourself. And since typing
+[43:26] usually takes uh a little bit of time um
+[43:29] I would also like to use the chance
+[43:33] um to uh inform you about a few of our
+[43:36] upcoming events. I mean as you know SFSS
+[43:40] is a nonforprofit society based in
+[43:42] Singapore with international membership
+[43:44] and we are interested in discussing
+[43:46] innovative plotting structure solutions
+[43:49] um to solve various environmental social
+[43:52] economic and other problems and you can
+[43:54] find more information on us on LinkedIn
+[43:58] on our website and so on. If you are not
+[44:00] already members, uh please consider
+[44:03] checking this out. And also
+[44:06] yeah, um I would like to mention that
+[44:09] student members do not have to pay
+[44:11] membership fee. Nevertheless, if you
+[44:14] were to decide to become a member, even
+[44:16] though I know many of you are already
+[44:18] members, we would also give you a
+[44:21] discount for this year. Basically, the
+[44:23] remainder of this year would be free and
+[44:25] your membership then would also count
+[44:27] for next year. I also want to draw some
+[44:31] attention to our upcoming sixth world
+[44:33] conference on floating solutions which
+[44:35] will be held from 19th to 21st of
+[44:38] October 2026 at the Singapore Expo which
+[44:41] is our society's flagship event and
+[44:44] registration is still possible. So if
+[44:47] you are interested on that um topic,
+[44:50] it's a very uh broad event with hundreds
+[44:54] of participants, then please also look
+[44:56] up um more information on the event
+[44:59] website. I posted all of this in the
+[45:02] chat. I also would like to mention that
+[45:04] our seventh world conference in 2027 was
+[45:07] awarded to Sunborn International as the
+[45:09] local host. So we will co-organize the
+[45:12] event with them and it will take place
+[45:14] in London in October 2027 with the exact
+[45:17] dates to be released soon.
+[45:22] So now we I think can come back to the
+[45:25] questions and let me
+[45:27] >> lots of good activities. Great.
+[45:29] >> Yeah. Yeah. Yeah. Wonderful.
+[45:32] And I mean we will also have this one
+[45:34] here probably um in a couple of weeks on
+[45:37] the website. Um so you can also check
+[45:40] out our YouTube um channel about this
+[45:42] presentation if you want to recommend it
+[45:43] to other people and also um if you want
+[45:45] to go back to previous presentations.
+[45:48] Um yeah the first one um uh Yakobo you
+[45:53] can also um see in the um chat um I read
+[45:56] out um is um thank you for the very
+[46:00] interesting presentation. My background
+[46:02] is in operations management, AI and
+[46:04] digital twin applications for
+[46:06] manufacturing and supply chains. Where
+[46:09] do you see AI having the greatest
+[46:10] operational impact in future nuclear
+[46:13] power chips, predictive maintenance,
+[46:15] digital twins, anomaly detection or
+[46:18] optimal um operational optimization and
+[46:20] how can we use AI while keeping humans
+[46:23] firmly in control of safety critical
+[46:25] decisions.
+[46:26] >> Yeah, great question. I say all of the
+[46:28] above. All the things mentioned are
+[46:29] areas
+[46:31] of active interest in the nuclear
+[46:33] community for
+[46:35] application of AI. So as as as the
+[46:39] person who asked the question stated uh
+[46:42] we have digital twin predictive
+[46:44] maintenance uh assistance in operation.
+[46:48] Some people are going as far as doing
+[46:50] autonomous control which I think is
+[46:52] maybe
+[46:54] a bridge too far. But uh yeah all all
+[46:56] these are are excellent opportunities
+[46:59] and essentially they reduce the burden
+[47:01] on the operator as as was said you know
+[47:04] you want the operator to be firmly in
+[47:07] charge but the less they have to do the
+[47:09] more they simply have to sort of monitor
+[47:12] uh the better it is I think for them and
+[47:15] also for the reliability of the system
+[47:16] overall. So yeah, great great
+[47:18] opportunities I think for AI in in
+[47:20] nuclear in general and in particular for
+[47:22] the shape application.
+[47:27] Okay. Um then we have another question.
+[47:30] Um thanks. Oh there actually a couple of
+[47:33] them. They are flooding in now. Um
+[47:36] yeah this one from um Zita um Ramani. Um
+[47:40] you mentioned a gap in the framework in
+[47:42] earlier slides. To what extent is the
+[47:45] insurance policy framework needed to be
+[47:47] modified to accommodate nuclearpowered
+[47:50] vessels? What are the gaps in the
+[47:52] current regime?
+[47:54] >> So the question I think is about
+[47:55] insurance and and liability.
+[47:58] Um in I can speak about the US. So in in
+[48:01] the US for landbased reactors there is
+[48:04] so-called price Anderson act which sets
+[48:07] a cap on the uh liability um for an
+[48:12] operator for a nuclear operator in case
+[48:14] of an accident. Beyond that cap beyond
+[48:17] that threshold the government basically
+[48:19] takes care of things. This has been an
+[48:20] enabling piece of legislation for
+[48:23] decades because companies are not
+[48:25] willing to take sort of an open-ended
+[48:27] liability in case of major accident
+[48:30] where you may ramp up sort of the the
+[48:32] the price tag to hundred billion
+[48:35] dollars. Uh and so that's been very very
+[48:38] important to have on the landbased
+[48:40] reactor. Of course, having said this,
+[48:41] you know, this is not a license to
+[48:43] design reactors that are unsafe.
+[48:44] Reactors are very safe. there are all
+[48:46] sorts of uh uh barriers and mitigation
+[48:50] measures and the industry really does a
+[48:52] good job at running a safe operation but
+[48:56] theoretically you could have some
+[48:58] situations in which the the damage uh
+[49:00] the potential liability becomes very
+[49:02] large and Price Anderson act has been
+[49:04] has been important there I don't to my
+[49:07] understanding is the equivalent of Price
+[49:09] Anderson does not exist in the maritime
+[49:12] world uh but most likely uh the uh
+[49:16] future operators on nuclear power ships
+[49:18] will demand it. So this is one area that
+[49:20] I think is right for uh you know for for
+[49:24] contribution here some serious thinking
+[49:25] and and coming together. So I'll just
+[49:28] mention that as an example.
+[49:31] >> Okay. Thank you. I think um Ricardo's
+[49:33] question Ricardo from BV um was also one
+[49:37] of our um speakers last year um is
+[49:40] connected to what you just uh asked. um
+[49:42] any thoughts on the um Atlas initiative
+[49:44] and insurance for nuclear vessels or if
+[49:47] you want to expand on this.
+[49:49] >> Yeah, I I just spoke about insurance. I
+[49:50] think that the key really is to cap
+[49:52] liability. Um the um landbased reactors,
+[49:56] I'm not going to repeat what I just said
+[49:58] a minute ago, but they also buy
+[49:59] insurance for up to the price Anderson
+[50:02] cap. So they they are required to buy
+[50:04] insurance and so a uh healthy industry
+[50:07] insurance industry exists that serves
+[50:10] the insurance needs of the nuclear
+[50:12] industry and so something similar would
+[50:14] have to happen in the in the maritime
+[50:16] world. Atlas. Yes. Atlas is the newly
+[50:20] launched um uh initiative by the IEA,
+[50:25] the International Atomic Energy Agency,
+[50:26] which in typical IA fashion does not
+[50:30] have regulatory jurisdiction on anything
+[50:34] um other than maybe safeguards, but
+[50:36] that's not what we're talking about
+[50:37] here. uh but they're good at
+[50:40] coordinating and and stimulating
+[50:43] uh you know harmonization in in
+[50:45] regulations worldwide. And so it's a
+[50:48] very welcome initiative that uh speaks
+[50:50] directly to the government level
+[50:52] stakeholders in different countries that
+[50:54] are considering this application of
+[50:56] nuclear power ships. And so um it just
+[50:59] launched they had the first meeting in
+[51:01] Washington I think two weeks ago. I
+[51:03] heard it went well. Um, and so we'll see
+[51:06] what uh, you know, what they uh, what
+[51:08] they produce. But I I'm pretty sure that
+[51:10] issues related to security on the high
+[51:13] seas, insurance, liability,
+[51:15] um, safeguards of course will be will be
+[51:18] high on their mind.
+[51:21] >> Thank you. Um, okay. Then um, another
+[51:23] question um, from Max um, Chalwood um,
+[51:26] really interesting and promising work.
+[51:28] Um, thank you. I wanted to ask if you
+[51:30] have looked into any other drawbacks
+[51:32] from traveling at faster speeds for a
+[51:34] nuclear ship, eg environmental concerns,
+[51:36] disrupting species like whales. Um,
+[51:38] halformms not being optimized for these
+[51:40] speeds. Um, cavitations concerns for
+[51:44] propellers and so on, higher speeds
+[51:46] sound really intriguing, but I wonder if
+[51:48] there are any other limitations that
+[51:50] need considering. I was now thinking
+[51:53] actually when we talk about um animals
+[51:55] and so on I think um higher speed would
+[51:57] mean less bofouling and also potentially
+[52:00] less transfers unintentional transfers
+[52:03] of invasive species which is a topic um
+[52:06] not of this presentation but generally I
+[52:08] think um for the shipping industry but
+[52:10] um yeah uh please uh yakopo
+[52:13] >> yeah I'll try to address best I can is
+[52:15] not my area you guys are the expert in
+[52:17] these things but I'll I'll just say in
+[52:18] our project we've been working with um
+[52:21] uh with ship engineers, ship builders
+[52:23] and and so we are under constant advice
+[52:26] from them about what the you know the
+[52:29] the the uh the performance of the hull
+[52:33] over 20 years at higher speeds and
+[52:35] things like that. So they they they're
+[52:37] very comfortable that 22 knots is within
+[52:39] reach. Um but I understand if you go 25
+[52:43] 27 then it starts to be an issue for for
+[52:46] just things like fatigue uh of the of
+[52:49] the hull. Uh interesting question about
+[52:51] the uh the species, you know, the the
+[52:53] environmental arm. Uh that didn't come
+[52:56] up at all. That's something I'm I'm
+[52:57] taking a note here and take it back to
+[52:59] the team and see if somebody knows
+[53:01] something about this. It didn't really
+[53:03] come up that going faster would be an
+[53:05] issue environmentally.
+[53:07] >> Okay. Thank you. Um yeah. Um from
+[53:10] Chatau, um thank you for your
+[53:11] explanations. And then um from Jeremy,
+[53:14] hi, thank you um professor for your
+[53:16] wonderful and insightful sharing. I have
+[53:18] two questions. The first one is have you
+[53:20] published any papers so that I may be
+[53:23] able to site your work. I think okay you
+[53:26] maybe you can recommend um a couple of
+[53:30] them and
+[53:31] >> yeah yeah Stephan please please follow
+[53:33] up with me because I'm going to forget
+[53:35] um but please follow up with me and I'll
+[53:37] I'll share links to what we have
+[53:39] published so far.
+[53:40] >> Sure.
+[53:41] >> It is public information so not all of
+[53:43] it but but most of it is public
+[53:45] information. So I'm happy to share. We
+[53:47] we can also share this with the um
+[53:49] audience. Um so
+[53:51] >> yeah, of course that that's what I mean.
+[53:53] Yeah. Yeah. But we'll do it through you
+[53:55] because I I I don't have all the email
+[53:57] addresses.
+[53:58] >> Sure. Um and second one, you mentioned
+[54:00] that um there are no technical
+[54:02] showstoppers in which of the um
+[54:04] technical areas do you think needs
+[54:06] proper validation, testing, modeling and
+[54:09] simulation to validate to hopefully
+[54:11] accelerate the implementation of this
+[54:12] technology? Are existing firefighting
+[54:15] systems adequate in the cooling of DK
+[54:18] heat um during a blackout or ship
+[54:20] induced vibrations or turbine um
+[54:22] integrations? Some of the things on the
+[54:24] top of my mind to do further research.
+[54:27] Um German.
+[54:28] >> Yeah. So th those areas are of course
+[54:32] important. We started looking into them.
+[54:34] A couple I think we put to to bed so to
+[54:37] speak, right? So the uh uh the um
+[54:40] performance of the engine what we call
+[54:42] engineer safety systems which are those
+[54:44] systems dedicated to removing the decay
+[54:47] heat, shutting down the the reactors, um
+[54:51] making up water in case you have a leak.
+[54:54] Uh we've looked at the performance of
+[54:56] those systems under we call sea motion
+[54:59] or you know maritime conditions. So the
+[55:01] ship is rolling and pitching or or
+[55:05] static list and and we're convinced that
+[55:07] that's not going to be an issue. It it
+[55:09] is an important question that everybody
+[55:12] immediately comes up with because it's
+[55:14] different from what is uh typical for
+[55:17] landbased but I but we're confident that
+[55:19] that works. Um also generally because of
+[55:22] this concept of the enclosure we feel
+[55:25] that the influence of the um you know
+[55:29] the the salty air and water on the
+[55:32] materials degradation is going to be
+[55:34] minimal for the nuclear materials
+[55:36] because they're all within an enclosure
+[55:38] which is a really uh contained and
+[55:40] controlled environment that would not
+[55:42] look very different from a landbased
+[55:44] system. the rest of the ship. Again, you
+[55:47] guys are the expert. Of course, ships
+[55:49] have to be designed to to be able to
+[55:51] handle sea seawater corrosion, but
+[55:54] that's no different for nuclear versus
+[55:56] another ship. Uh but so the questions
+[55:59] brought up are are the good ones and I I
+[56:01] think the answers are going to be
+[56:03] positive. What needs to be validated? I
+[56:06] think at least at the beginning some
+[56:08] regulators may want to see more than
+[56:11] analysis actual tests and experiments in
+[56:14] non- nuclear facility that mimics the
+[56:16] motion of the uh uh of the of the sea
+[56:19] and and demonstrate directly through
+[56:21] experiment that the um that the engineer
+[56:24] safety systems work well. Uh these
+[56:26] usually are pretty expensive and l and
+[56:28] time consuming tests. Um but maybe they
+[56:32] can be done at reduced scale. uh I I
+[56:35] anticipate for a pressurized water
+[56:37] reactor if people decide to go with that
+[56:39] design this will not be needed because
+[56:41] there is a lot of a lot of experience
+[56:44] but for all the new designs including
+[56:45] the organic cool reactor most likely the
+[56:49] regulator will say okay show me with
+[56:52] experiments that the motion is not going
+[56:54] to affect the uh you know the behavior
+[56:56] of the of the system adversely.
+[57:00] >> Thank you. Um so a question from um
+[57:01] David um to um any views on floating
+[57:04] nuclear power plants bares and so on for
+[57:06] power production. Um I think this is the
+[57:08] second part of your present.
+[57:10] >> Yeah, if you have another hour I can
+[57:11] entertain you about that but no jokes
+[57:13] aside I'll keep this short and sweet but
+[57:15] yes this is the second part of the of
+[57:17] the talk of the talk here is going to be
+[57:19] about floating nuclear power plants. So
+[57:21] no more propulsion just uh you know how
+[57:24] do we use reactors to produce
+[57:26] electricity power at sea. Yeah, we are
+[57:29] using this FM um AQ um um question and
+[57:33] answer session here also I think in
+[57:35] terms of your chart to build up um
+[57:36] attention again for the uh up second
+[57:39] part you have two more questions three
+[57:42] more questions do you want to do them at
+[57:44] the end or do you want
+[57:45] >> let's do at the end yeah let's do at the
+[57:47] end because because this is not going to
+[57:49] be a five minute um second part is going
+[57:53] to take a little bit a little bit longer
+[57:55] than a few minutes so let let's yeah
+[57:58] Let's keep those two last questions at
+[57:59] the end if
+[58:00] >> we will come back uh to them. Um
+[58:04] >> yeah, thank you. So please uh go ahead
+[58:06] with the second part.
+[58:07] >> Okay, good. So I'll I'll try to shorten
+[58:09] it a little bit. Um so here we're
+[58:12] talking about floating nuclear power
+[58:13] plants. The acronym here is FNPP. The
+[58:16] idea here is to integrate a nuclear
+[58:18] reactor on a floating structure, not
+[58:20] necessarily a ship, not a ship actually
+[58:23] a static floating structure uh for the
+[58:26] purpose of generating electricity which
+[58:28] then can be used either offshore for
+[58:30] some offshore installations or most
+[58:32] likely for the grid. And so the
+[58:34] implication of course here is that you
+[58:36] would have a submarine cable that
+[58:38] connects that floating structure to the
+[58:40] to the grid on the coast. So at the very
+[58:43] high level, why would you do this? U
+[58:45] this could really unlock a new paradigm
+[58:48] for construction, for sighting and for
+[58:50] operation of nuclear power plants. Um
+[58:53] the first point I want to make is that
+[58:55] this concept is fairly reactor agnostic.
+[58:59] In other words, you can almost pick any
+[59:01] reactor design, any reactor technology
+[59:03] that you want and conceive a floating
+[59:06] structure that would accommodate and the
+[59:08] benefits would be substantial almost
+[59:10] regardless of the reactor design. The
+[59:12] first and most important is that the uh
+[59:15] that whole system would be fabricated in
+[59:18] a shipyard and shipyards are well known
+[59:21] to be
+[59:23] controlled and efficient environments uh
+[59:25] in which you can control scheduling
+[59:27] cost. Very different from construction
+[59:29] sites on land which typically have a uh
+[59:32] you know transient workforce uh that is
+[59:35] not used to working all together on on
+[59:38] the same on the same uh project. uh and
+[59:41] and you are exposed to the elements um
+[59:43] and um and and uh and it might not be
+[59:46] well connected uh with transportation to
+[59:49] factories that supply the components.
+[59:51] Now all of that goes away and you're now
+[59:53] starting working on a shipyard which
+[59:55] which is better. Um now our uh concept
+[59:59] here was um inspired in the wake of the
+[1:00:02] Fukushima accident by the desire to
+[1:00:05] eliminate tsunamis and earthquakes as uh
+[1:00:09] initiating event. And so if you have a
+[1:00:12] floating plant and and particularly if
+[1:00:14] you sight it offshore significantly
+[1:00:16] offshore then both seismic and tsunamis
+[1:00:20] uh go away as as concerns. And I'll, you
+[1:00:23] know, I'll get back to this in a minute,
+[1:00:24] but just sort of teeing up. Uh, passive
+[1:00:27] cooling becomes very easy. You're you're
+[1:00:30] basically connected to the ocean. Uh,
+[1:00:33] and removing the heat indefinitely is a
+[1:00:36] piece of cake. Um, the so-cal emergency
+[1:00:39] planning zone, no matter how big it is,
+[1:00:40] even if you keep the 10 mile radius
+[1:00:44] emergency planning zone, which is
+[1:00:45] typical for landbased reactors in the
+[1:00:48] United States, you would have no
+[1:00:50] resident population. So that simplifies
+[1:00:52] emergency response quite a bit. And
+[1:00:55] finally, of course, this inherently
+[1:00:57] becomes an international sighting
+[1:00:58] technology because you can build it in
+[1:01:00] one country and float it off to another
+[1:01:02] one. And so it can actually aid in
+[1:01:06] exporting nuclear. So that's at a very
+[1:01:08] high level why why you would consider
+[1:01:10] this. So as I mentioned, we were
+[1:01:12] inspired by the top top tire safety
+[1:01:16] objectives of Fukushima, lessons
+[1:01:19] learned. So I mentioned the earthquakes
+[1:01:20] and tsunamis. I also mentioned the I
+[1:01:22] didn't call it loss of ultimate heat
+[1:01:24] sink but this idea that you can
+[1:01:26] basically access the ocean and and keep
+[1:01:28] cooling the reactor indefinitely uh is
+[1:01:31] quite powerful in safety space. Um I'll
+[1:01:33] show you that you can eliminate
+[1:01:34] radioactivity releases altogether even
+[1:01:36] in case of severe accident which means
+[1:01:38] even if you have a effectively a
+[1:01:40] meltdown of the core you you don't have
+[1:01:43] to assume that there is going to be a
+[1:01:44] radiological release into the
+[1:01:46] environment. I'll explain why later. uh
+[1:01:48] eliminate the possibility of land
+[1:01:49] contamination should the release occur.
+[1:01:51] If you look at the experience in
+[1:01:52] Fukushima, what really ticked people off
+[1:01:54] is that there were sections of the
+[1:01:57] region around Fukushima that were that
+[1:01:59] have been still uh not returned to to
+[1:02:03] the people because of because of
+[1:02:05] contamination.
+[1:02:06] All right. So, as I mentioned earlier,
+[1:02:08] this is the integration of of two
+[1:02:10] technologies that are very mature and
+[1:02:11] successful. Floating rigs of some type
+[1:02:13] and nuclear reactors and you get your
+[1:02:15] FMPP. I'll show you the actual design.
+[1:02:18] So, um the idea as I mentioned building
+[1:02:20] in a shipyard transported to the site.
+[1:02:22] This should reduce the construction cost
+[1:02:24] and time. The target is 36 months which
+[1:02:26] for a large reactor would be very
+[1:02:28] aggressive. Um and at the back end of
+[1:02:31] the project, you have quick and cost
+[1:02:33] effective decommissioning. Essentially,
+[1:02:35] you're returning your site to green
+[1:02:36] field conditions immediately because
+[1:02:37] you're removing the floating structure
+[1:02:40] and the reactor. You're taking it to a
+[1:02:42] centralized shipyard where it's going to
+[1:02:44] be taken apart. That's the same model
+[1:02:46] that is used now for US submarine and
+[1:02:48] carriers.
+[1:02:50] If you mo 10 20 kilometers offshore in
+[1:02:53] let's say at least 100 meter depth then
+[1:02:55] there are no tsunamis concerns. Uh and
+[1:02:58] if of course is docked to the shore then
+[1:03:00] it makes the connection to the grid
+[1:03:02] easier but then you have to deal with
+[1:03:04] potentially with tsunamis because you
+[1:03:06] are you are in much more shallow water.
+[1:03:08] And finally, as I said earlier, the what
+[1:03:10] we call the nuclear island, which is
+[1:03:11] really sort of the reactor itself, is
+[1:03:13] below the water line. It's not in
+[1:03:15] contact with water, but it's below the
+[1:03:17] water line. So, accessing the ocean heat
+[1:03:19] sink becomes pretty straightforward. So,
+[1:03:21] as I said, uh totally design agnostic,
+[1:03:24] but for the project that we launched
+[1:03:26] several years ago on this, we had to
+[1:03:27] pick some designs. And so, since we are
+[1:03:29] in the US, we picked the um Westinghouse
+[1:03:32] AP1000, which is NRC certified, built in
+[1:03:35] the US. He uses standard uranium dioxide
+[1:03:37] fuel, no new material. So it's a good
+[1:03:39] it's a good design, 1100 megawatt. This
+[1:03:41] is the big machine, but also we carry
+[1:03:44] the design for a small modular reactor
+[1:03:46] 300 megawatt. And back then again,
+[1:03:50] Westing Gaus and I really don't mean to
+[1:03:52] endorse here the company, but we ended
+[1:03:54] up picking their two designs in had a a
+[1:03:57] 300 megawatt class reactor which they
+[1:03:59] call the WSMR and it was all pretty
+[1:04:02] compact which obviously is good for
+[1:04:05] integration in a floating platform. Uh
+[1:04:08] again for platforms this is this is your
+[1:04:10] your kingdom so you know it better than
+[1:04:12] me. Um what form factors exist? Uh you
+[1:04:16] could integrate the reactor in a barge
+[1:04:18] or in something that looks like a ship,
+[1:04:21] not necessarily with propulsion, a
+[1:04:23] semi-sub or a cylindrical floater. And
+[1:04:26] the four images here are all four uh
+[1:04:30] systems that integrate nuclear reactors.
+[1:04:32] So these are not there's not generic
+[1:04:34] barge or shape or cylinders
+[1:04:38] in there. However, the only one that is
+[1:04:40] real is the barge and that's the
+[1:04:42] academic lman. That's a Russian floating
+[1:04:45] plant, floating nuclear power plant that
+[1:04:46] has been in operation on the uh northern
+[1:04:49] slope of Siberia uh shore of Siberia
+[1:04:52] since 2019. Quite successful. The other
+[1:04:55] three are concepts at the moment.
+[1:04:58] So our own design uh back 10 years ago
+[1:05:01] at MIT we picked we picked a cylindrical
+[1:05:04] floater because it's rel conceptually
+[1:05:07] pretty simple and very stable and
+[1:05:09] according to the uh company that we work
+[1:05:11] with at that time was called San Marine
+[1:05:13] also very cost effective and so you can
+[1:05:15] see here roughly the dimensions on the
+[1:05:17] left for the smaller reactor on the
+[1:05:19] right for the larger reactor. I'm aware
+[1:05:21] that the crane design there is not
+[1:05:23] accurate but that's what we came up with
+[1:05:25] 10 years ago. Then we then we corrected
+[1:05:28] it. Um so you can see draft height
+[1:05:30] diameter displacement. Importantly the
+[1:05:33] uh the um the the frequency or the
+[1:05:36] periods I should say natural periods for
+[1:05:38] oscillations in the even pitch direction
+[1:05:40] of the order of between 20 and 30 36
+[1:05:44] seconds. And this is important because
+[1:05:46] you want that natural period to be lower
+[1:05:49] than the period of a tsunami wave.
+[1:05:51] Essentially the the the structure in
+[1:05:53] that case rides the the wave. So it it
+[1:05:56] rises gently and it sort of comes down
+[1:05:59] gently with the uh with the tsunami
+[1:06:01] wave. But you also want that period to
+[1:06:03] be much longer than the peak storm wave
+[1:06:06] period and that minimizes oscillations
+[1:06:08] in storms. So that's that's how we
+[1:06:10] designed those those platforms to be
+[1:06:12] there in sort of the sweet spot where
+[1:06:14] they're insensitive to tsunamis and
+[1:06:16] they're insensitive to storms.
+[1:06:18] Uh all the safety critical components
+[1:06:20] safety critical here means for the
+[1:06:22] reactor are in watertight under deck
+[1:06:24] compartments. Uh the high deck uh access
+[1:06:28] enhances the security because everything
+[1:06:30] has to and everybody have to come
+[1:06:32] through the the top. Uh minor
+[1:06:34] maintenance is C. If there is a
+[1:06:36] requirement for major maintenance, say
+[1:06:38] every 10 years, uh the idea here is to
+[1:06:40] basically take this structure back to a
+[1:06:42] centralized shipyard and and do that
+[1:06:44] maintenance every decade or every 20
+[1:06:46] years or whatever whatever is the right
+[1:06:48] frequency for operation. We were
+[1:06:50] thinking of monthly or semionthly staff
+[1:06:52] shifts similar to what's done in oil and
+[1:06:55] gas offshore platform. Uh refueling of
+[1:06:58] the reactor can this is a commercial
+[1:07:00] decision typically it can be between a
+[1:07:02] year and four years. Uh but importantly
+[1:07:05] we designed the uh spent fuel pool where
+[1:07:07] you put your your exhausted fuel if you
+[1:07:10] will uh for the lifetime of the plant.
+[1:07:13] So we don't have to move uh spend fuel
+[1:07:16] out of the sh out of the platform
+[1:07:18] throughout the life of the plant. Um and
+[1:07:21] finally we need to have some delin
+[1:07:24] dalination units uh small dissalination
+[1:07:26] students to to feed the condensate
+[1:07:28] storage tank for water makeup.
+[1:07:32] Uh the hall is is a double hall. Um all
+[1:07:35] vessels at water line and below are
+[1:07:37] water tight. Also we add multiple bal.
+[1:07:39] So this pretty pretty solid uh pretty
+[1:07:42] solid structure there. Importantly from
+[1:07:45] a cost point of view we compare to a
+[1:07:47] landbased reactor or landbased plant we
+[1:07:50] eliminated 90% of structural concrete.
+[1:07:54] And it's important because structural
+[1:07:56] concrete is a big source of one delay
+[1:07:58] and two cost on landbased reactors. So
+[1:08:00] here it's all basically steel plates
+[1:08:03] that are um very common in in shipyards.
+[1:08:08] I already mentioned this. So a thing
+[1:08:09] that we pay a lot of attention to in
+[1:08:11] nuclear is this concept of defense in
+[1:08:14] debt. Uh in in in its most obvious
+[1:08:17] embodiment it means that there are
+[1:08:18] multiple barriers between the source of
+[1:08:20] radioactivity which is the fuel itself
+[1:08:23] uh the nuclear fuel and the environment.
+[1:08:25] And in typical um landbased reactors you
+[1:08:29] have four of this. You have the fuel
+[1:08:30] matrix, the fuel meat itself. Then you
+[1:08:33] have the cladding, so it encapsulates
+[1:08:35] the the fuel. Then you have the pressure
+[1:08:37] boundary, what people call the reactor
+[1:08:39] vessel. Then you have the containment.
+[1:08:40] And then finally, there is the
+[1:08:42] environment. But here, because you've
+[1:08:43] integrated the reactor in a platform,
+[1:08:46] you naturally have three additional
+[1:08:48] barriers. You have the hall surrounding
+[1:08:50] the the reactor itself. And then because
+[1:08:52] the whole thing is a double hole, you
+[1:08:54] have the primary secondary hall. Now uh
+[1:08:58] they're not all equally sturdy, they're
+[1:09:00] equally tight, but the idea that you
+[1:09:03] have three additional barriers is
+[1:09:05] actually enhances the or reduces I
+[1:09:07] should say the likelihood of any sort of
+[1:09:09] rad radiological event quite quite
+[1:09:12] dramatically.
+[1:09:14] Uh so let me move on here. All right,
+[1:09:19] same idea. All right, this again gets a
+[1:09:21] little nuclear engineering focused, but
+[1:09:24] uh I mentioned already a couple of times
+[1:09:26] the oceanbased safety systems allow you
+[1:09:28] to have these containment and core
+[1:09:31] cooling passively. So without any diesel
+[1:09:34] generators or pumps and indefinitely,
+[1:09:37] you're never going to run out of water
+[1:09:38] outside. So your decay heat is removed
+[1:09:41] continuously. Um and then also there is
+[1:09:44] no need to vent uh radioactive gases
+[1:09:46] under severe accident conditions. And
+[1:09:48] that's explained or or it's shown
+[1:09:50] pictorially at the right. If you have a
+[1:09:52] very extreme scenario with full meltdown
+[1:09:55] of the core, it basically relocates to
+[1:09:57] the bottom of the vessel but it stays
+[1:09:59] within the vessel because the decay heat
+[1:10:02] at that point is removed by conduction
+[1:10:04] and boiling uh within the containment
+[1:10:07] which is flooded with with uh with fresh
+[1:10:10] water and the surrounding environment is
+[1:10:13] going to be flooded with flooded with
+[1:10:14] seawater and you can basically keep your
+[1:10:18] your molten core within the vessel uh at
+[1:10:21] all times. times, which of course you're
+[1:10:23] never going to be able to use that
+[1:10:24] reactor again, but from a radiological
+[1:10:27] point of view, this is quite attractive.
+[1:10:30] I mentioned emergency planning zone. The
+[1:10:32] two maps here are are a thought
+[1:10:34] exercise. Um you see there with the um
+[1:10:38] little arrow or the little pinpoint,
+[1:10:42] those are actual nuclear power plants in
+[1:10:44] the United States. The one on the right
+[1:10:45] is the Turkey point, which is a little
+[1:10:48] bit to the south of Miami. And the one
+[1:10:50] on the left is the Indian point reactor
+[1:10:52] which actually was shut down uh four or
+[1:10:54] five years ago. And in both cases the
+[1:10:57] circle is what we call the emergency
+[1:10:59] planning zone. It's 10 miles. And you
+[1:11:00] can see with at the table at the bottom
+[1:11:02] the number of people that live within
+[1:11:04] that 10 mile radius is pretty
+[1:11:06] substantial. And so in case of an
+[1:11:08] emergency uh those people would have to
+[1:11:11] know what to do which means either
+[1:11:13] shelter in place or evacuate or take
+[1:11:16] iodine peel. So there is a whole
+[1:11:18] choreography that in principle has to
+[1:11:20] take place and that adds cost and
+[1:11:22] anxiety. Um the other dots there are
+[1:11:25] your floating nuclear power plant. This
+[1:11:27] is purely notional. We're not proposing
+[1:11:28] to put the floating nuclear power plant
+[1:11:30] off of Miami or off of New York, but it
+[1:11:33] shows that that you can still have a
+[1:11:35] nuclear power plant pretty close to your
+[1:11:38] um to your users and have no resident
+[1:11:41] population in the emergency planning
+[1:11:43] zone, which is a very big uh very big
+[1:11:45] advantage.
+[1:11:47] All right. So what's the economic
+[1:11:49] potential for this for these reactors or
+[1:11:51] for this concept? So for traditional
+[1:11:53] plants, you build a large reactor at the
+[1:11:54] site. You can think about some
+[1:11:56] modularity. The AP1000 as modules u
+[1:12:00] mostly they're not there to reduce the
+[1:12:02] fabrication cost. They're there actually
+[1:12:03] to accelerate the schedule to basically
+[1:12:06] remove things from the critical path
+[1:12:07] preassemble them. Uh and in principle it
+[1:12:10] should reduce the schedule which by the
+[1:12:12] way helps with cost but not directly. It
+[1:12:14] helps with cost because by having an
+[1:12:16] accelerator schedule you're paying less
+[1:12:18] interest on the debt. Um, small modular
+[1:12:21] reactors on the other hand are meant to
+[1:12:23] build to be built in factories. Uh,
+[1:12:26] which is all good again in theory except
+[1:12:29] that dedicated factories would have to
+[1:12:31] be deployed or would have to be built to
+[1:12:34] uh to achieve those economies of
+[1:12:37] multiples that people speak about. And
+[1:12:39] the FMPP in a way marries the best of
+[1:12:42] both worlds. you get a good economy of
+[1:12:44] scale, a high power rating with a large
+[1:12:46] reactor, uh but you also get an economy
+[1:12:49] of modules or economy of multiples
+[1:12:50] because you would build these things in
+[1:12:52] series in existing shipyards. So we've
+[1:12:54] done a survey of existing shipyard
+[1:12:56] capabilities and we're convinced that
+[1:12:58] you can use existing shipyards to build
+[1:13:01] this machines these large floating
+[1:13:03] structures with the reactors in. So it
+[1:13:06] no longer is a chicken and egg sort of
+[1:13:08] situation. you can go straight to
+[1:13:10] existing facilities and and start
+[1:13:12] building them efficiently.
+[1:13:15] All right. So, here is an example of
+[1:13:18] large structures that would be uh that
+[1:13:20] would be uh consistent with what we're
+[1:13:23] thinking. On the right, you have the
+[1:13:24] AP-1000 which multiple units are
+[1:13:27] actually in operation both in the US and
+[1:13:29] China. So, this is a very established
+[1:13:31] technology at the moment. And to the
+[1:13:33] left you have one of the largest uh
+[1:13:36] cylindricical floaters that Savan put in
+[1:13:38] place um
+[1:13:41] several years ago. It's called it's
+[1:13:43] called Goliath. And so again this is two
+[1:13:46] robust supply chains that are that are
+[1:13:48] married if you will. Um this may be too
+[1:13:50] many details and it's not my area but
+[1:13:52] the way you build these large floating
+[1:13:54] structures you either do it on a skid on
+[1:13:56] a barge you do it in a dry dock. Uh but
+[1:13:59] then you literally float it off uh to
+[1:14:02] the to the site and you can move it by
+[1:14:04] transport ship. It's a dry toe. It will
+[1:14:06] be faster or but it does require
+[1:14:09] specialized ship as shown here on the
+[1:14:10] left or you literally just tow it which
+[1:14:13] is f which is slower but it doesn't
+[1:14:16] require specialized ship but both both
+[1:14:18] approaches are feasible for the for the
+[1:14:21] scale of the structures that we have in
+[1:14:23] mind here.
+[1:14:26] All right. key challenges finding
+[1:14:28] suitable sites. Well, first I'll say
+[1:14:30] over 40% of the world's population lives
+[1:14:32] within 60 miles of the ocean and sea
+[1:14:35] coast and coastal land is expensive real
+[1:14:38] estate. So, it's hard to actually site
+[1:14:41] new nuclear power plants on the coast
+[1:14:43] because people find it desirable to live
+[1:14:45] on the coast. I currently live in Kuji
+[1:14:49] which is in the eastern suburbs of
+[1:14:50] Sydney. I'll tell you I would not want
+[1:14:52] either a nuclear plant or any other
+[1:14:54] plant next to me because the view is
+[1:14:56] beautiful and this is what the coast is
+[1:14:58] about. Um but you want to be nearby
+[1:15:01] because we are the users right? So
+[1:15:04] population lives on the coast and they
+[1:15:06] they need electricity. So this floating
+[1:15:08] nuclear power plant actually is the
+[1:15:10] ideal situation. You are relatively
+[1:15:11] close to the coast without being on the
+[1:15:13] coast.
+[1:15:15] Um the other thing is uh how do you
+[1:15:18] select sites? You need to have favorable
+[1:15:20] topography,
+[1:15:22] relatively deep water if you want to do
+[1:15:24] it offshore, 100 meters. As I said,
+[1:15:27] that's important for the tsunami
+[1:15:28] elimination. Uh, but you want to be
+[1:15:30] within territorial waters because that
+[1:15:32] actually simplifies the model of
+[1:15:34] security. You can rely on the coast
+[1:15:36] guard. It's also cheaper and faster to
+[1:15:39] for the workers to rotate in and out of
+[1:15:41] the facility. Um and then probably you
+[1:15:44] want to start with places where the cost
+[1:15:46] of the incumbent the inc incumbent cost
+[1:15:49] of electricity or energy uh is very
+[1:15:52] high. So if you put together these um
+[1:15:55] sighting criteria then there are several
+[1:15:57] areas of the world that make sense. One
+[1:15:59] is yours um east and southeast Asia you
+[1:16:03] have high systemicity and tsunami risk.
+[1:16:05] So landbased reactors absolutely can be
+[1:16:09] designed and will be deployed and all of
+[1:16:11] that. But if you have a solution that
+[1:16:13] automatically eliminates the issue of
+[1:16:15] seismicity and tsunami obviously is is
+[1:16:17] the better high coastal population
+[1:16:19] requiring a lot of uh a lot of energy
+[1:16:22] and then in not all cases but in some
+[1:16:24] cases limited domestic energy sources
+[1:16:27] certainly that's the case for Japan,
+[1:16:29] South Korea,
+[1:16:31] Taiwan and and others.
+[1:16:34] Another one is the is the Middle East.
+[1:16:36] Um they have massive water dalination
+[1:16:38] plants. uh they they don't have fresh
+[1:16:41] water and so they require a lot of
+[1:16:44] energy there. They do have of course
+[1:16:46] great energy resources in the form of
+[1:16:48] oil and gas but one they
+[1:16:52] go bless them they want to decarbonize
+[1:16:54] but two also they figure out that it's
+[1:16:56] best to it's better to export and sell
+[1:16:59] their oil and gas rather than consuming
+[1:17:02] it domestically and so all these
+[1:17:04] countries have in one way or another
+[1:17:06] intention to deploy nuclear the UAE of
+[1:17:08] course has already done it quite
+[1:17:10] successfully then you have Africa and
+[1:17:12] South America they tend to be small
+[1:17:14] grids here high prices of electricity
+[1:17:17] again in some places water dalination
+[1:17:20] u no incentive to develop large domestic
+[1:17:22] nuclear infrastructure because the the
+[1:17:24] grid is not big enough to justify the
+[1:17:28] investment for many large reactors. So
+[1:17:30] the idea of bringing in a fully
+[1:17:33] constructed uh floating nuclear power
+[1:17:36] plant might be quite attractive in some
+[1:17:37] of these cases. Um and then even Europe
+[1:17:40] or large mining operations, small island
+[1:17:42] countries, military bases. Here there is
+[1:17:45] a potrii of coastal lines that we have
+[1:17:47] analyzed that we have examined that
+[1:17:50] would make sense for this for this
+[1:17:51] concept.
+[1:17:53] All right. So last slide here. So here I
+[1:17:56] want to compare again at a high level
+[1:17:58] nuclear business as usual which means
+[1:17:59] online. You know what we've been doing
+[1:18:01] and what people will continue to do. At
+[1:18:03] the moment we have 470
+[1:18:06] commercial reactors in operation. There
+[1:18:08] are another 74 uh under construction.
+[1:18:11] All all of them except poor. So are are
+[1:18:14] landbased. Okay. So clearly land base is
+[1:18:17] not going to go anywhere. It's there. Uh
+[1:18:19] but but my point here is that if we
+[1:18:22] start thinking seriously about floating
+[1:18:24] plant then there is a lot that you can
+[1:18:25] do that creates a new model really.
+[1:18:28] First on in licensing space um almost
+[1:18:31] immediately when you choose a different
+[1:18:33] site on land because of the ground and
+[1:18:36] seismic requirements you have to
+[1:18:38] customize a little bit the design. Uh
+[1:18:41] whereas on a floating it can truly be
+[1:18:43] standardized. It can be the same design
+[1:18:45] everywhere. You know you have an
+[1:18:46] envelope within which you're going to
+[1:18:48] have to site obviously. Uh but there is
+[1:18:52] really no reason to change the design of
+[1:18:54] the support of the reactors. uh they're
+[1:18:56] all going to have to be the same
+[1:18:58] regardless of where you are. So that's
+[1:19:00] that's the first advantage. Construction
+[1:19:02] I already talked about for land is
+[1:19:05] specialized in that site uses a lot lots
+[1:19:07] of concrete reinforced concrete which is
+[1:19:09] expensive and time consuming whereas
+[1:19:11] this would be centralized shipyards and
+[1:19:14] all structural control concrete is is
+[1:19:16] eliminated and replaced with steel. uh
+[1:19:19] ownership and operations. Typically for
+[1:19:22] landbased reactors, domestic utility
+[1:19:24] owns and operate and you have a
+[1:19:26] domestically trained workforce with
+[1:19:28] floating automatically you you can start
+[1:19:31] thinking about a a fleet a worldwide
+[1:19:34] fleet of plants uh that is owned and
+[1:19:36] operated by an international
+[1:19:38] organization uh with crews that receive
+[1:19:41] standardized training and operate as I
+[1:19:43] said in semionthly shifts. Uh safety we
+[1:19:46] I spent a little bit of time there. You
+[1:19:48] can you can design a landbased and and
+[1:19:51] we're now not just designing, we're
+[1:19:53] actually operating landbased reactors
+[1:19:55] that are fully passive. But the
+[1:19:57] additional advantage for a floating
+[1:19:59] plant, as I mentioned already a couple
+[1:20:00] of times, is that you're not going to
+[1:20:02] have a loss of heat sink issue.
+[1:20:04] You're never going to run out of that
+[1:20:06] water there. And then as I mentioned
+[1:20:07] also, superior defensing debt and no
+[1:20:10] evacuation needed from the emergency
+[1:20:12] planning zone. Plant lifetime. Um on
+[1:20:14] land, they're licensed for 60 years. Um
+[1:20:17] in fact they can easily go to 80. Now
+[1:20:20] some companies are pushing them to 100
+[1:20:22] years. So very very high longevity
+[1:20:25] assets for uh floating plants at C 60
+[1:20:29] years based on our analysis is feasible.
+[1:20:31] U beyond that you also you may be
+[1:20:34] limited not by the reactor but by the
+[1:20:36] life of the platform. But what I find
+[1:20:38] interesting about the floating plant is
+[1:20:39] that effectively is a mobile plant. Now,
+[1:20:41] you don't want to you don't want to move
+[1:20:42] it around a lot. But if say 20 years
+[1:20:45] into the uh you know into the life of
+[1:20:47] this plant, you determine that the local
+[1:20:49] market conditions are no longer
+[1:20:51] profitable, you can literally move it to
+[1:20:53] a different location. So you're not very
+[1:20:55] unlikely that you have a stranded asset
+[1:20:57] there. Whereas on land, of course, once
+[1:20:59] you build it, you're committing that
+[1:21:01] site for 60 to 100 years uh to to that
+[1:21:05] particular technology. And then finally,
+[1:21:07] decommissioning. as I said at the site
+[1:21:09] typically takes a decade uh if you're on
+[1:21:12] land but you'll be able to immediately
+[1:21:13] return your site to Greenfield if it's
+[1:21:16] floating. So with that um let me stop
+[1:21:20] here again and take uh any questions you
+[1:21:22] might have on the second part of the
+[1:21:23] presentation.
+[1:21:25] >> Back to you Stefan.
+[1:21:27] >> Yes. Uh thank you. Thanks a lot. Um
+[1:21:30] actually um may I ask you um I
+[1:21:32] understand in Australia it's uh already
+[1:21:34] pretty late. I mean um Do you need to
+[1:21:38] >> 720?
+[1:21:41] >> The initial plan was to um stop at um
+[1:21:44] half
+[1:21:45] >> Yeah.
+[1:21:45] >> Can you go over time or do we need to
+[1:21:47] make a cut at
+[1:21:48] >> I can but I imagine folks in the
+[1:21:51] audience may be exhausted. Yeah, I can
+[1:21:53] stay I stay on a little bit longer.
+[1:21:55] >> Okay. It's it's about the questions um
+[1:21:57] here. Um so then we can um I think uh
+[1:22:00] come back to um the three questions that
+[1:22:02] we still have.
+[1:22:04] >> Please. Yeah, let's start with those.
+[1:22:06] Yeah. people have a bit of time to type
+[1:22:08] new questions. So you're all encouraged
+[1:22:10] um also to ask questions on the second
+[1:22:12] part. Um so we can go back. Um Anthony
+[1:22:16] um Hamza um for the organic coolant of
+[1:22:19] the reactor you mentioned coolant
+[1:22:21] similar to that of Canadian reactor
+[1:22:23] designs I assume um ten teenils excuse
+[1:22:28] me I am not completely familiar with um
+[1:22:30] this but are you in the um MIT retor is
+[1:22:33] this true or is there any other organic
+[1:22:36] coolants optimized and developed for
+[1:22:38] this specific
+[1:22:39] >> there there's a range of organic
+[1:22:41] coolants that you could use so yeah that
+[1:22:44] That's one of them. I'll leave it to
+[1:22:47] that. We We have some IP that that
+[1:22:50] prevents me from disclosing what
+[1:22:52] specific BL we're using.
+[1:22:55] >> Okay, totally understandable. Thank you.
+[1:22:57] Um then another question, Max, um
+[1:22:59] Childwood again. Um
+[1:23:02] could you please expand on how you
+[1:23:03] manage to design for fuel life cycle
+[1:23:06] that may last um about 20 years without
+[1:23:09] using um HU? The highest fuel cycle
+[1:23:12] times I've typically seen is um four to
+[1:23:14] five years for LEU.
+[1:23:17] >> Yeah. Yeah, that's a good question. So
+[1:23:20] the the essentially boils down to the uh
+[1:23:23] the size of the core. So a nuclear
+[1:23:26] reactor in in most senses is very
+[1:23:29] different from a you know traditional
+[1:23:32] engine, but in some senses is similar.
+[1:23:33] It's almost like you you size the u the
+[1:23:37] tank where you keep the gasoline large
+[1:23:39] enough to last for 20 years. It's the
+[1:23:41] same thing here. If you put enough fuel
+[1:23:42] in the core, even if that fuel is not
+[1:23:45] highenriched, you have enough energy to
+[1:23:48] last for 20 years. But what really does
+[1:23:51] the trick is as follows. um over 20
+[1:23:54] years if you look at the um utilization
+[1:23:57] of the reactor is relatively low which
+[1:24:00] is bad for economics but it does allow
+[1:24:02] for 20 years to happen. Why is it
+[1:24:05] relatively low? because most of the time
+[1:24:07] the ship is not going 22 knots. Uh most
+[1:24:10] of the time a lot of the time is first
+[1:24:13] of all is in port even for a long route
+[1:24:16] like that one of Busan LA we estimated
+[1:24:19] that some 20% of the lifetime of the
+[1:24:22] ship is spent in port loading unloading
+[1:24:25] doing the occasional maintenance and
+[1:24:26] things like that. And you know we have
+[1:24:28] real data for container ships that go
+[1:24:30] back and forth and we we you know we
+[1:24:32] design you for that uh for that uh
+[1:24:35] service uh conditions but also at C you
+[1:24:39] know you you speed up then you pick up
+[1:24:41] speed and then you go for 22 knots and
+[1:24:43] then as you get closer you go down. So
+[1:24:46] when you look at that actual utilization
+[1:24:48] factor uh over the lifetime then you
+[1:24:51] actually need to design for something
+[1:24:53] like 12 effective power years the core
+[1:24:56] and that stretches out to 20 years. Uh
+[1:24:59] if you want to go beyond though then you
+[1:25:00] need to start thinking about slowing
+[1:25:02] down and and preserve you know your
+[1:25:05] energy because again remember the uh the
+[1:25:07] power the propulsion power goes like the
+[1:25:10] cubic like the third power of u of speed
+[1:25:14] and so there is an incentive in going
+[1:25:16] slower if you're trying to save uh fuel
+[1:25:20] whether it's nuclear fuel or or or
+[1:25:23] conventional fuel. So I hope I answer.
+[1:25:26] So two reactors with two cores uh that's
+[1:25:30] um and run with that sort of operational
+[1:25:34] profile gets you to the to the 20 years
+[1:25:36] even if you stay at 8% enriched.
+[1:25:42] Thank you. Um there's a question from
+[1:25:44] Patik but I think part of this was
+[1:25:46] already answered um in your second uh
+[1:25:49] presentation part. Um so if you take the
+[1:25:51] reactor off the propulsion duty and
+[1:25:53] treat the hull purely as a floating
+[1:25:55] power station as you did in the second
+[1:25:57] part of the presentation and export to
+[1:25:59] shore instead of um turning a shaft what
+[1:26:02] changes in the design technically. Do
+[1:26:04] you want to expand on this um Yakobo or
+[1:26:07] do you want to assume that um this was
+[1:26:10] already answered?
+[1:26:11] >> Yeah, I hope it it was answered. I mean
+[1:26:13] from an economic point of view it
+[1:26:15] wouldn't make sense to take those two
+[1:26:17] reactors that we use for propulsion and
+[1:26:19] turn them into power generators.
+[1:26:22] Certainly would not make sense to take
+[1:26:23] the whole ship and transform it into a
+[1:26:26] floating plant u with just those two
+[1:26:28] reactors. It's a waste of money up front
+[1:26:31] for the ship. So I don't we haven't
+[1:26:34] really looked into that. What we have
+[1:26:35] looked at was retrofitting an existing
+[1:26:38] conventional ship with nuclear reactors
+[1:26:41] for propulsion and again there a large
+[1:26:44] container ship like Manzanilo
+[1:26:47] Neopanax could could work. The question
+[1:26:51] there when you retrofit is how much life
+[1:26:53] you have left in the uh ship and does
+[1:26:57] that justify the big investment in
+[1:27:00] replacing the conventional propulsion
+[1:27:02] system with the nuclear propulsion
+[1:27:04] system
+[1:27:06] that the answer becomes a little bit uh
+[1:27:08] trickier there. So we we decided clearly
+[1:27:11] the way to go is in our opinion is to to
+[1:27:14] uh start with a nuclear ship in other
+[1:27:17] words you know design it from the bottom
+[1:27:19] up.
+[1:27:22] Thank you. Um then another question from
+[1:27:24] um Anthony. I I shorten this a bit. In
+[1:27:26] terms of the regulation of the floating
+[1:27:29] nuclear power plant in terms of legal
+[1:27:31] aspects, how do you foresee its
+[1:27:33] classification by a classification
+[1:27:35] society?
+[1:27:37] >> What would it be?
+[1:27:38] >> Question. I don't I don't know. Um
+[1:27:42] I I forgot this project ended for me
+[1:27:46] long time ago. I vaguely remember that
+[1:27:48] this came up, but I don't recall exactly
+[1:27:50] what what we picked there. Um, if it's
+[1:27:54] within territorial waters, the NRC would
+[1:27:57] have exclusive jurisdiction on
+[1:27:59] everything nuclear, but I understand the
+[1:28:00] question here is still a floating
+[1:28:02] vessel, so it has to be assigned a
+[1:28:05] certain class, and I don't remember what
+[1:28:07] what it would be. Again, maybe most
+[1:28:09] people in the audience might be more
+[1:28:10] knowledgeable than me on this.
+[1:28:13] >> Thank you. Um yeah, I think we talked a
+[1:28:15] bit about this um during a previous
+[1:28:17] webinar. So um we could if you're
+[1:28:19] interested I think it depends on the um
+[1:28:22] exact design and so on I think but um um
+[1:28:25] presentation um from BB last year um
+[1:28:29] uploaded to our YouTube may include some
+[1:28:31] of the answers.
+[1:28:33] >> Okay, then um we go on to uh David.
+[1:28:36] >> Yeah. What happens to the reactor if the
+[1:28:39] floating platform sinks and
+[1:28:43] do you want to do individually? Maybe
+[1:28:45] you can give uh some shorter answers we
+[1:28:49] try to go through.
+[1:28:50] >> Yeah. Yeah. Yeah. Yeah. Sure. Quickly.
+[1:28:51] Yeah. This this is a good question also
+[1:28:53] for the ship. Nobody really asked me
+[1:28:55] that. But so the um the reactors are
+[1:28:58] within what we call a containment
+[1:28:59] structure. This is different from the
+[1:29:01] enclosure that I talked about earlier.
+[1:29:03] This is a nuclear safety structure which
+[1:29:05] is sealed tight and retains all the
+[1:29:08] radionuclides if there is a severe
+[1:29:12] accident in which the the radionuclides
+[1:29:14] come out of the fuel. So it's normally
+[1:29:16] sealed tight. Obviously if it s if if a
+[1:29:19] ship or or this floating plant sink in a
+[1:29:22] very deep very deep water that structure
+[1:29:25] cannot be designed to withstand the
+[1:29:27] external pressure. It would basically
+[1:29:30] buckle. It would collapse. And so at
+[1:29:32] that point you you have lost the ship or
+[1:29:35] you've lost the vessel and the reactor
+[1:29:37] with it. So the the primary concern then
+[1:29:40] becomes ensure that you have long-term
+[1:29:42] cooling because if you have long-term
+[1:29:44] cooling of the fuel then basically the
+[1:29:46] radioactivity will stay in the fuel. 99%
+[1:29:49] of it will stay in the fuel. So what we
+[1:29:51] think in case of both the ship and the
+[1:29:54] floating plant is that you need to have
+[1:29:56] a mechanism that equalizes the pressure
+[1:29:59] inside and outside the containment. Uh
+[1:30:02] and this can be done passively like a
+[1:30:04] rupture disc so that as the whole thing
+[1:30:06] sinks the rupture disc opens allows for
+[1:30:09] seawater to go into the containment.
+[1:30:12] Again, the system is lost, but at least
+[1:30:14] you have that cooling, that long-term
+[1:30:16] cooling effect that prevents a a
+[1:30:19] significant release of radioactivity
+[1:30:20] into the environment.
+[1:30:23] >> Okay, thank you. Um, and then follow up.
+[1:30:25] Um, are consequences typically further
+[1:30:27] reaching like transport via water?
+[1:30:32] >> Yeah, we looked into that in some
+[1:30:34] details and we even published it was
+[1:30:36] over 10 years ago. Even if you have some
+[1:30:39] absurdly
+[1:30:41] in unlikely scenario, the amount of
+[1:30:44] radionuclides that would come out of
+[1:30:46] these systems is small and it it
+[1:30:50] disperses. It dilutes, you know, it's
+[1:30:52] not a very elegant solution, but
+[1:30:54] dilution is the solution. So, and the
+[1:30:57] the ocean is naturally radioactive. So
+[1:30:59] you're able to show that uh within a few
+[1:31:03] kilometers from the accident you would
+[1:31:05] have basically uh radioactivity levels
+[1:31:07] within the um within the the ocean that
+[1:31:10] are back to natural background. Um and
+[1:31:13] because nobody lives in that area even
+[1:31:15] in the first two kilometers or so for a
+[1:31:17] few hours after the accident there would
+[1:31:18] be no significant exposure. So yeah, and
+[1:31:21] that that's really some some under very
+[1:31:24] very extreme scenarios that you would
+[1:31:26] prevent to begin with, but looking at
+[1:31:29] those extremes even even in those
+[1:31:31] extreme scenarios, we don't think it
+[1:31:32] would be a a catastrophe, so to speak.
+[1:31:36] >> Thank you. So um next one then, will
+[1:31:38] floating nuclear power plants require
+[1:31:41] long-distance deep sea cables to connect
+[1:31:43] to grid? Does this limit um bability?
+[1:31:47] Well, at the moment, if you look at some
+[1:31:48] of the offshore wind uh farms that are
+[1:31:51] being considered, they go even much
+[1:31:53] further than what we envision. If you
+[1:31:54] stay within territorial waters, I think
+[1:31:56] that's 20 kilometers. If I'm not
+[1:31:58] mistaken, it's 20 20 miles. So, 30 km.
+[1:32:01] So, the technology exist for uh for
+[1:32:04] cables. Um over that distance, you're
+[1:32:07] going AC, not DC. So, it's alternative
+[1:32:10] current. uh if you go much further then
+[1:32:13] there is a uh an incentive in rectifying
+[1:32:16] your AC which is how it's of course
+[1:32:18] generated by a turbine uh turn it into
+[1:32:21] DC then transport transmit it over a
+[1:32:23] long distance and then recon convert it
+[1:32:26] into AC but that that adds cost so but
+[1:32:29] within within territorial waters it
+[1:32:31] would be a straight AC cable and they
+[1:32:33] exist in large size of 250 megawatt and
+[1:32:36] if you need more of course you put more
+[1:32:38] cables in parallel and you you carry it
+[1:32:40] to the uh to to the to shore a gigawatt.
+[1:32:43] It's it's not a big deal.
+[1:32:46] >> Thank you. And then um what is the
+[1:32:48] current status on establishing
+[1:32:50] international maritime laws surrounding
+[1:32:52] this technology? I mean you also
+[1:32:53] mentioned this a bit. Do you want to
+[1:32:56] >> Yeah, not much to add there. It's
+[1:32:58] basically the same situation of the of
+[1:33:01] the Nuga powers ship. a lot of interest
+[1:33:04] now, some investment, but the actual
+[1:33:08] regime has not be you know established
+[1:33:10] firmly yet and so that that is one of
+[1:33:12] the big impediments as usual as always
+[1:33:15] regulations and liability this kind of
+[1:33:17] stuff.
+[1:33:19] >> Thank you. So then we uh move on. I mean
+[1:33:22] we are going a couple of minutes over
+[1:33:23] time but I think we have only a few
+[1:33:25] questions left and you can feel free to
+[1:33:28] give short answers I think. Um will
+[1:33:31] floating nuclear power plant decom
+[1:33:33] decommissioning and the associated waste
+[1:33:35] disposal costs and risks make the
+[1:33:37] adoption unfeasible?
+[1:33:40] >> No. No, they don't. Uh so first the um
+[1:33:44] all the structures in the plant are not
+[1:33:47] radioactive at all at the end of life
+[1:33:49] and so they can be disposed the same way
+[1:33:51] that ships or floating platforms are
+[1:33:54] disposed. The structures that get
+[1:33:56] activated are the uh uh the core
+[1:33:59] internals and the uh reactor pressure
+[1:34:02] vessel. And of course, you have to spend
+[1:34:04] fuel itself. That's what people call
+[1:34:06] waste. Uh but but there is no reason to
+[1:34:09] treat those materials or those material
+[1:34:13] streams differently for a land base or
+[1:34:15] or or a floating plant. So for activated
+[1:34:20] structures like directive pressure
+[1:34:21] vessel pipings intern core internals
+[1:34:25] those are low-level waste. They're
+[1:34:26] designated low-level waste. They're not
+[1:34:28] highly radioactive and those go in
+[1:34:30] shallow trenches underground a few
+[1:34:33] meters underground. The span fuel of
+[1:34:35] course that is the big nuclear waste
+[1:34:38] debate and different countries have
+[1:34:39] different approaches. Um ultimately that
+[1:34:42] material has to go deep underground
+[1:34:44] geological repositories and uh at the
+[1:34:47] moment we have only one country that is
+[1:34:50] that basically has a an operational
+[1:34:53] repository or will have a operational
+[1:34:56] repository before the end of the year
+[1:34:58] and that's Finland. Sweden will fall um
+[1:35:02] France next and Canada next. So a few
+[1:35:05] countries now are getting close to the
+[1:35:07] finish line on this. In the US
+[1:35:08] unfortunately we don't. So we keep the
+[1:35:10] spend fuel at the um at the nuclear
+[1:35:14] power plant site. In this case it would
+[1:35:15] stay on the platform. When it comes to
+[1:35:17] decommissioning will have to be
+[1:35:19] offloaded from the platform and then
+[1:35:20] stays at the decommissioning shipyard
+[1:35:23] until the federal government finds a
+[1:35:25] location for the final repository but
+[1:35:28] that's just fuel which is a small
+[1:35:29] amount.
+[1:35:31] >> Thank you. I think the next one is on
+[1:35:33] regulations and uh yeah um safeguards
+[1:35:36] again between countries. Would you be
+[1:35:38] able to expand on how you see safeguards
+[1:35:41] being employed differently for an
+[1:35:42] application at sea, propulsion or
+[1:35:44] floating nuclear power plants? For
+[1:35:46] example, can we still ensure continuity
+[1:35:49] of data transfer and how does it work
+[1:35:52] moving between countries with different
+[1:35:54] safeguarding agreements?
+[1:35:56] >> Yeah. Well, and and when it comes to
+[1:35:58] safeguarding though, um IA standards
+[1:36:01] apply uh more or less uniformly. So I'm
+[1:36:04] I'm again I don't have a crisp answer
+[1:36:06] for you here but I I suspect that's not
+[1:36:09] going to be a huge
+[1:36:12] challenge. Um nuclear materials are
+[1:36:14] moved across international boundaries
+[1:36:16] all the time whether it's fresh fuel or
+[1:36:18] even spent fuel. Spent fuel has been
+[1:36:21] shipped dozens of times between France,
+[1:36:24] UK and Japan in the past. So going very
+[1:36:29] long distances on on floating on on
+[1:36:31] ships. So um so the uh I think that the
+[1:36:35] the structure the the framework exists.
+[1:36:39] Um now there might be specific
+[1:36:41] differences related to okay this is a
+[1:36:44] nuclear power ship as opposed to spent
+[1:36:46] fuel being shipped or this is a floating
+[1:36:49] nuclear power plant as opposed to spent
+[1:36:52] fuel being shipped. But I think I think
+[1:36:53] it's shouldn't be a big deal to adapt
+[1:36:56] the uh you know to adapt the existing
+[1:36:58] regulatory framework to that as far as
+[1:37:01] safeguards are concerned.
+[1:37:04] >> Thank you. Um so last question which is
+[1:37:06] actually a pretty nice last question um
+[1:37:08] since we can talk about the future. What
+[1:37:10] further research areas are you pursuing
+[1:37:13] or would you encourage academic
+[1:37:15] institutions to pursue?
+[1:37:19] So um I think floating plant floating
+[1:37:23] nuclear power plants when we started
+[1:37:25] this project in 2011 2012 nobody was
+[1:37:29] talking about and we finished that
+[1:37:32] project 5 years later and frankly we
+[1:37:35] failed to stimulate a lot of interest.
+[1:37:37] We have a lot of publications and I
+[1:37:39] myself went around and talk about this
+[1:37:41] including to to a lot of stakeholders
+[1:37:43] including government in the US and
+[1:37:46] nobody seemed interested. Now fast
+[1:37:48] forward to to today and everybody's
+[1:37:51] talking about floating plants. You look
+[1:37:52] at BWXT is a major company uh in the US
+[1:37:56] has partnered with Core Power. They're
+[1:37:58] going to have a floating nuclear power
+[1:38:00] plant. Um
+[1:38:04] many others in the US and of course I
+[1:38:06] mentioned the Russians since then have
+[1:38:08] actually been operating a nuclear plant.
+[1:38:10] There are a couple of floating nuka
+[1:38:12] plant. China is building floating nook
+[1:38:14] power plant. So now it's all the rage.
+[1:38:17] Um so what needs to be done? Um I think
+[1:38:20] from a technical point of view at this
+[1:38:23] point is probably best left to industry
+[1:38:27] versus academia.
+[1:38:28] Uh in other words, take a uh you know a
+[1:38:31] a welledeveloped
+[1:38:34] reactor nuclear reactor design and marry
+[1:38:37] that with a wellestablished platform and
+[1:38:41] the two companies you know that that own
+[1:38:44] the IP that own those technologies will
+[1:38:46] have to cooperate uh to collaborate and
+[1:38:49] um and make it happen. I see academia
+[1:38:52] they are not playing much overall for
+[1:38:55] the ships.
+[1:38:58] There are a couple of interesting
+[1:38:59] approaches that uh I'm pursuing. Uh, one
+[1:39:04] that new project just started is to take
+[1:39:08] existing ships that are close to the end
+[1:39:11] of life or heavily underutilized and um
+[1:39:16] uh load them with micro reactors
+[1:39:19] essentially plug and play like nuclear
+[1:39:21] batteries and turn those ships into
+[1:39:24] floating nuclear power plants. So there
+[1:39:27] you're just using the vessel as a
+[1:39:28] floating vessel. It's no, you no longer
+[1:39:30] want to move it around, self-propelled.
+[1:39:34] Um, but if you have enough floating
+[1:39:36] capacity, you can literally load up
+[1:39:40] micro reactors, which are really tiny
+[1:39:42] machines, and then use that ship as a
+[1:39:46] floating plant. So, that's an
+[1:39:48] interesting idea. At the moment, I don't
+[1:39:50] see a lot of uh industry, in fact, none
+[1:39:53] that I know of that would like to do
+[1:39:54] that. So I have a small project that has
+[1:39:56] just started but that's one one thing
+[1:40:00] that I think it's right for a little bit
+[1:40:01] more researchy work.
+[1:40:05] Thank you. Thanks a lot. I think from an
+[1:40:07] um perspective of floating structure
+[1:40:10] usage I think um one of the
+[1:40:12] considerations also to find uh multiple
+[1:40:15] functions. I mean we talked about
+[1:40:16] Fukushima and Fukushima is always a
+[1:40:18] problem when we talk about um public uh
+[1:40:20] perception and so on. But um Fukushima
+[1:40:23] is also a result of decades of looking
+[1:40:26] into multiple functions and in immediate
+[1:40:29] proximity. We have a hatchery that um
+[1:40:32] was using um some of the hot um water
+[1:40:35] from the plant um to accelerate fish
+[1:40:37] growth. Um we have a deselination
+[1:40:39] facilities and so on. So there's a
+[1:40:41] number of things that can be combined
+[1:40:44] here. Um also then we talk about the
+[1:40:46] broader situation of trying to get out
+[1:40:48] of the fossil fuel ecosystem that is
+[1:40:51] also characterized usually by having
+[1:40:52] multiple functions and benefits. Um so
+[1:40:55] to put something um as an alternative I
+[1:40:57] think um would really profit from um
+[1:41:00] these multiple functions. Um but that's
+[1:41:04] uh just uh here um also based on a
+[1:41:07] number of previous presentations that we
+[1:41:08] had um as a kind of summary of bringing
+[1:41:11] energy and um other forms of
+[1:41:13] industrialization together. So now um we
+[1:41:16] are a bit over time but um this was I
+[1:41:18] think a very very interesting um
+[1:41:20] presentation and also um we had um a
+[1:41:25] large number of questions um and thanks
+[1:41:27] a lot for really answering all of them.
+[1:41:29] there's a bit of uh discussion still
+[1:41:31] going on um but um I mean um if you are
+[1:41:34] interested um all of you in the audience
+[1:41:36] um please go ahead and um read it. It's
+[1:41:38] a follow up on one of the questions but
+[1:41:41] um let's also use the chance here and
+[1:41:43] thank our presenter for this wonderful
+[1:41:46] presentation. either unmute yourself and
+[1:41:49] clap or use uh one of the functions or
+[1:41:52] you see it already um coming up and um
+[1:41:58] yeah um we hope that uh at some point in
+[1:42:02] time in the future doesn't need to be in
+[1:42:03] eight years maybe it can be earlier we
+[1:42:05] can come back um to you and uh talk
+[1:42:08] again about the topic so um
+[1:42:11] >> be my pleasure thanks Stephan for
+[1:42:14] inviting me and thank you all for
+[1:42:15] enduring the hour 43 minutes [laughter]
+[1:42:20] or deal here.
+[1:42:22] >> Yeah. Wonderful. Um and uh yeah, maybe
+[1:42:24] we also see some of you um in the coming
+[1:42:27] years at more events. Um this maybe a
+[1:42:29] world conference on floating solutions.
+[1:42:31] Maybe at one point in time we bring it
+[1:42:34] to Australia or to the United States. Um
+[1:42:36] but also at um other webinars, seminars
+[1:42:40] and so on. Um yeah in terms of um other
+[1:42:43] announcements I really want to mention
+[1:42:44] again the world conference but we are
+[1:42:46] also working on um a webinar on um
+[1:42:51] floating data centers and which is also
+[1:42:53] to certainly preconnected I think to the
+[1:42:55] nuclear topic um in uh some
+[1:42:58] considerations to power floating data
+[1:43:00] data centers and we're also working
+[1:43:02] again on another form of um energy which
+[1:43:06] is um floating solar um and this is what
+[1:43:10] we hope to do um during the remainder of
+[1:43:12] the year in addition to probably a site
+[1:43:14] visit of the floating boardwalk here in
+[1:43:17] Singapore on Big Sister Island. But uh
+[1:43:20] yeah, once again um I would like to
+[1:43:23] conclude now
+[1:43:25] I will uh yeah probably leave this open
+[1:43:28] for another minute um if people want to
+[1:43:31] um write some messages to each other and
+[1:43:33] so on. But um basically we will uh stop
+[1:43:35] here and then um come back to all of you
+[1:43:36] via email with the publications and um
+[1:43:40] also um we can um upload. So thanks
+[1:43:43] again.
+[1:43:44] >> Bye-bye. Now
+[1:43:46] >> bye-bye.
+[1:43:53] The event in London is the next world
+[1:43:56] conference uh 2027 in October 2027. Um,
+[1:44:00] more information will be released uh
+[1:44:03] during the coming weeks. We are still
+[1:44:05] mainly working on um 2026.
+[1:44:10] Okay, bye-bye everybody.

@@ -1,0 +1,1505 @@
+YouTube transcript
+Video ID: yuviwYAUxb8
+Language: en
+Captions: auto-generated
+
+[0:03] hello and welcome to engineering with
+[0:06] Rosie live it's our first one that I've
+[0:08] done in quite a while so it'll probably
+[0:10] be even uh less technically proficient
+[0:13] than normal um so today engineering with
+[0:15] Rosie live is in collaboration with John
+[0:17] pauljack founder of key numbers hi John
+[0:21] hey Rosie how's it going good um so yeah
+[0:24] the motivation for this live stream was
+[0:26] the attention that nuclear power has
+[0:28] been getting recently in Australia since
+[0:30] um the opposition released its list of
+[0:32] seven sites that it wants to put nuclear
+[0:34] power plants on um I'm going to assume
+[0:37] most people watching especially at this
+[0:39] time of day are from Australia but for
+[0:41] those who aren't and don't know
+[0:42] Australia doesn't have nuclear power and
+[0:44] it's um currently legal both federally
+[0:47] and in um most of the individual states
+[0:49] I think as well um and I had a video on
+[0:52] the channel recently called four reasons
+[0:55] why nuclear is a bad idea for Australia
+[0:58] actually I said I think why it's a dumb
+[0:59] idea for AUST Australia a little bit
+[1:00] provocative um and in that video and
+[1:04] also when I posted it on LinkedIn and um
+[1:07] it actually got post shared a bit on
+[1:08] Twitter and people have a lot of
+[1:10] opinions about the numbers that I use in
+[1:12] that analysis and in general I think
+[1:15] that is a real feature about debate
+[1:17] about nuclear power more so than other
+[1:19] Energy Technologies that um yeah a lot
+[1:22] of people saying oh you chose super
+[1:24] pessimistic numbers purposely to make
+[1:26] nuclear look bad or basically the
+[1:28] opposite if you're um opposed to to
+[1:30] nuclear so um John and I thought hey
+[1:35] yeah key numbers can easily you know
+[1:37] calculate based on any assumption so
+[1:40] let's just do the numbers that people
+[1:41] want to see and that's what we're going
+[1:42] to be doing live today so before we get
+[1:45] to that I would love to hear in the
+[1:48] comments where you're watching from um
+[1:52] and if you have any assumptions related
+[1:55] to nuclear power that you want tested
+[1:57] then put it in the comments because yeah
+[1:59] we'll um
+[2:00] try and run through everything I also
+[2:03] need to mention the sponsor of these
+[2:06] live streams which is weather guard
+[2:07] lightning Tech weather guard makes
+[2:09] strike tape a retrofittable lightning
+[2:11] protection system for things that go
+[2:12] fast like wind turbine blades and
+[2:14] aircraft okay so um I might start just
+[2:19] with the the post that I made about
+[2:21] nuclear originally that got me kind of
+[2:23] thrust into talking about nuclear I talk
+[2:26] about nuclear constantly these days I
+[2:28] don't know about you John but for me
+[2:30] it's like the main energy technology
+[2:32] that I'm talking about the last couple
+[2:33] of weeks yes uh it's it's a trending
+[2:35] topic at the moment but um hopefully the
+[2:37] C the cardans will come back online in a
+[2:39] couple of weeks and we can get on to
+[2:40] some real stuff so yeah but um yeah I
+[2:44] will we'll see what how the new cycle
+[2:46] goes but I hopefully if we can get the
+[2:48] numbers right um we can explain to
+[2:50] people why it makes sense or why it
+[2:52] doesn't make sense and that's the that's
+[2:53] the purpose of today yeah yeah I yeah
+[2:57] for me too okay so just going to share
+[2:59] my uh LinkedIn post I I shared this
+[3:02] little short video um about this Nu
+[3:04] power a good idea for Australia and so
+[3:06] I've got four reasons why first one in
+[3:10] the Australian context nuclear is too
+[3:12] slow to build um because within a decade
+[3:14] or so a lot of people really queried
+[3:17] that idea that I've said that Australia
+[3:19] would have 90% renewable electricity
+[3:20] within a decade and yeah I will accept
+[3:22] that it could well be five years longer
+[3:24] than that the point Remains the Same
+[3:26] that by the time we manag to get a
+[3:27] nuclear reactor operating in Australia
+[3:29] the energ transition would have mostly
+[3:31] happened um second nuclear doesn't play
+[3:34] nicely with wind and solar so either
+[3:36] nuclear or Renewables need a
+[3:38] dispatchable energy source like Hydro
+[3:40] batteries or gas peers to match D demand
+[3:43] regeneration minute by minute um and
+[3:46] yeah when you combine nuclear with
+[3:48] variable renewable sounds like a match
+[3:49] made in heaven right like something
+[3:51] really stable with something that you
+[3:52] know varies but it when people have
+[3:55] actually studied it they found that it
+[3:56] doesn't actually decrease the amount of
+[3:57] storage that you need by very much if
+[3:59] any thing um then point number three
+[4:02] which is probably one that we will spend
+[4:03] a lot of time talking about today
+[4:05] nuclear power is expensive um in
+[4:08] Australian context again the nuclear
+[4:11] cost estimates range from double to more
+[4:14] than triple and in some estimates like a
+[4:15] lot more than triple what um Renewables
+[4:19] cost in Australia and even if you
+[4:22] include firming um and the basis for
+[4:26] that is U something that we're also
+[4:28] going to talk about today the was a CSI
+[4:30] AO um analysis they run it every year
+[4:33] looking at what the cost of different
+[4:35] energy systems are so they include like
+[4:38] um generation and storage in that needs
+[4:41] to go with variable
+[4:43] Renewables um and then the fourth point
+[4:45] because a lot of people criticize this
+[4:47] video they're like oh you say you got
+[4:48] nothing against nuclear but then you
+[4:49] just say how terrible it is but it's
+[4:52] it's all it is really location specific
+[4:55] you know I don't have anything against
+[4:56] nuclear in the places that have the
+[4:58] kinds of problems that it solves but
+[5:00] nuclear cells problems that Australia
+[5:02] doesn't have um we have so much rooftop
+[5:05] solar in Australia that it's killed the
+[5:07] need for Bas load you know there is no
+[5:10] time of day when you reliably need a
+[5:11] certain of energy at times Roop Sola
+[5:15] meets in nearly all and in case of South
+[5:17] Australia meets all of their demand um
+[5:20] in the middle of the day and our drle
+[5:23] flouter the long periods of that wind or
+[5:25] sun aren't as bad as people expect in
+[5:28] Australia where lucky there it is very
+[5:30] different to other countries you know
+[5:32] you wouldn't be doing the analysis and
+[5:34] getting the same answer in you know
+[5:36] Sweden or Canada for example but in
+[5:38] Australia even our very worst ever um
+[5:43] winter winter month was still I think
+[5:45] about 70% of the long run average so um
+[5:49] yeah and yeah dun FL in Australia
+[5:51] usually just last a few hours and
+[5:53] sometimes a day when you consider across
+[5:54] the entire length of the Australian grid
+[5:57] um yeah so that's my bit um mostly this
+[6:03] live stream to be honest the value is
+[6:05] all coming from John so I want to uh
+[6:09] yeah let's let's move and we need to we
+[6:12] need to get started on a couple of a
+[6:14] couple of topics first um yeah first of
+[6:18] all explaining a bit about the
+[6:20] Australian Energy System and I think
+[6:22] you're going to use C gen cost report
+[6:25] right to explain that or describe the
+[6:27] assumptions that a bit that's another
+[6:29] thing that I've learned from all this um
+[6:31] online talk about nuclear recently is
+[6:33] that there's like a camp of people that
+[6:34] think that CSO and the Australian
+[6:37] electricity Market operator Amo that
+[6:39] they're in some sort of like lizard
+[6:41] person conspiracy to um you know promote
+[6:45] promote Renewables and denigrate
+[6:47] anything anything else thanks for that
+[6:50] little pop up um yeah so we'll John will
+[6:56] yeah I'll hand over to you um actually
+[6:59] no before I do that let's just read some
+[7:00] comments first comment uh um what have
+[7:05] we got I have to say it German because
+[7:07] they're calling in from Germany Toyo I
+[7:10] guess um then we've got another one from
+[7:13] Cambridge UK so that's very interesting
+[7:15] both countries that have or have had
+[7:18] nuclear power and lots of controversies
+[7:21] around of those Technologies in both of
+[7:22] those countries and then a bunch from
+[7:24] Australia so got Steven Parov um New
+[7:27] South Wales um Adon from
+[7:30] Victoria um yeah stepen Brickwood from
+[7:33] Sydney we got Thailand
+[7:35] represented um yeah I've got a a
+[7:38] neighbor Visa in
+[7:41] camra um yeah so let's get onto um yeah
+[7:47] onto the mid of
+[7:49] it um yeah from you John and do you want
+[7:52] me to bring CSO gen cost report or you
+[7:56] you got it handled with your uh I can
+[7:58] just do the um actually what might be
+[8:00] useful do you have the N like a n um
+[8:03] chart handy or just like open yeah just
+[8:07] just to show what the um and just while
+[8:09] that's openening um the German instance
+[8:12] is actually quite interesting because
+[8:13] there's a they did a study on it and
+[8:15] there's a um term called system conflict
+[8:17] uh there's a German version of that word
+[8:19] but they kind of foresaw that that there
+[8:21] is a difference you can't have nuclear
+[8:23] and solar at the same time because
+[8:25] nuclear solar eats nuclear's lunch
+[8:27] during the summer when it's really cheap
+[8:29] and that means you're either running a
+[8:30] low low capacity Factor um and then you
+[8:33] got gas on the other side which is kind
+[8:34] of like so it's kind of nuclear's kind
+[8:36] of crunch between the two now of course
+[8:39] um Germany had the problem of they they
+[8:40] kind of threw out nuclear before they
+[8:42] had a plan B and then the gas stuffed
+[8:44] them up so um but I think what you're
+[8:46] seeing is is that most countries if they
+[8:49] they they have to what you're looking
+[8:50] for is um nuclear and Renewables both
+[8:53] need some sort of storage because
+[8:55] nuclear just runs constantly so you need
+[8:57] something that Peaks at 7:00 at night
+[8:59] night or for a couple weeks in the in in
+[9:01] the winter so and we'll get on to that
+[9:03] in terms of like um how how that can be
+[9:06] integrated into the goup yeah I know I
+[9:08] know by now I know the the Playbook of
+[9:09] um so the the angry response to that is
+[9:12] what about France um so I know that
+[9:15] you're planning to talk about France
+[9:17] later so anybody who was um feel free to
+[9:20] write that in the comments anyway but
+[9:21] yeah that that's that's under of control
+[9:24] yeah um so open nem yes I do have that
+[9:27] open so just saying one thing with the
+[9:28] nem there what you seeing there is like
+[9:30] um Australian uh renewal Australia's GD
+[9:34] very peaky so every day we're kind of
+[9:35] you know 7:00 at night which sing
+[9:37] switching on electricity we got a big
+[9:39] band of coal and gas there at the bottom
+[9:41] um but what the if you look at the ISP
+[9:43] which was just presented they're
+[9:44] expecting that to basically go in the
+[9:46] next nine years which is roughly the
+[9:47] time it takes to to present to you know
+[9:50] uh uh install nuar so you're in a
+[9:53] situation where you know maybe today if
+[9:55] you could install it magically you could
+[9:58] kind of replace like like but again the
+[10:00] problem with that is is that nuclear is
+[10:01] a lot more cheaper sorry a lot more
+[10:03] expensive than than solar on a on a CeX
+[10:05] basis so um yeah so that was just the
+[10:08] quick one that I just give people the
+[10:10] context of of the of of the of the grid
+[10:12] um just to see that you know like you've
+[10:14] got a lot of solar and wind coming in uh
+[10:16] and batteries is coming in there as well
+[10:18] so there's just kind of no real spot
+[10:20] there for for nucle maybe today but in
+[10:22] 10 in n new time uh and I've got a chart
+[10:25] I think on on on on the m in terms of
+[10:27] what the what the system's going to look
+[10:28] like in a few years so yeah because our
+[10:31] battery little battery sliver it's not
+[10:33] nearly as exciting as what we've been
+[10:35] seeing coming out of California recently
+[10:37] but we have a lot a lot under
+[10:39] construction at the moment um
+[10:41] exactly two two gws 10 G hours or
+[10:45] something in construction and we should
+[10:47] Al we should also highlight that as Paul
+[10:49] Martin commented today in today's post
+[10:51] we just like batteries are getting much
+[10:53] cheaper and you're in a situation where
+[10:57] storage is not just the traditional kind
+[10:58] of stor that's grid like utility scale
+[11:01] you're going to have a million you know
+[11:02] millions of EV cars coming onto the grid
+[11:04] and each one of those can provide
+[11:05] storage back to the power back back to
+[11:07] the back to the uh back to the um uh the
+[11:10] network so there's a lot of work around
+[11:12] b2g at the moment it's kind of expensive
+[11:14] but in the future I think it's a
+[11:16] no-brainer if you've already got a car
+[11:18] just use it for other purposes and you
+[11:20] save on all those Capital costs yeah St
+[11:22] Brookwood in the comments um commented
+[11:25] on yeah on the batteries and I I I don't
+[11:28] know I thought a lot of people I'm super
+[11:31] pro VG and think it's going to make a
+[11:33] big difference and even like not VG but
+[11:36] just smart charging you know just giving
+[11:37] people an incentive to charge when
+[11:39] there's solar power and not do it in the
+[11:41] evening Peak when um there's not a lot
+[11:43] of electricity around I think it will
+[11:45] make a bigger difference than than
+[11:47] people think um yeah so I'm looking
+[11:49] forward to it and just on that um that's
+[11:51] a good point because a lot of the times
+[11:53] um one of the things that we're going to
+[11:55] see is like you know who's who's willing
+[11:56] to change their habits because a lot of
+[11:58] the times you know are you willing to
+[11:59] change your habits to get cheap you know
+[12:01] you know do the do do the um I don't
+[12:03] know like stuff around the house when
+[12:05] electricity is cheap and basically not
+[12:07] you know maybe you have to cook dinner a
+[12:09] bit earlier or something like that so
+[12:10] you get a lot of people that are kind of
+[12:12] like setting their ways and um sorry to
+[12:13] say but like you know angry middle-aged
+[12:15] men or grumpy middle-aged men which I
+[12:17] which I'm kind of like part of part of
+[12:19] that thing where you know sometimes we
+[12:21] just don't want to change our habits but
+[12:22] in the future you can easily see that
+[12:25] there's benefits to kind of say plugging
+[12:27] in your car like like even plugging in
+[12:28] your car people are like oh it's too
+[12:30] much hustle I want to use my petrol car
+[12:32] and charge when I you know put Petrol in
+[12:33] whenever I want but why why is there
+[12:36] such a problem to change for five
+[12:38] minutes A Night to to change your cars
+[12:40] so anyway sorry I'm digressing but um
+[12:43] should I just share my screen share yeah
+[12:46] I'll put it on there you go okay um
+[12:49] thanks for having me here um I run the
+[12:51] key numbers website so all the
+[12:52] calculations that you see here will be
+[12:54] publicly available and you can play
+[12:56] around and wear away later on whenever
+[12:58] you want um
+[12:59] and I'm just a small little kind of like
+[13:01] like you know software developer doing
+[13:03] this kind of
+[13:05] stuff um if anyone wants to pay me yeah
+[13:09] we should put a buy me a coffee link for
+[13:11] for John in the in the description
+[13:13] actually I can sell a widget so also if
+[13:15] you want to buy a widget from me for 10
+[13:17] bucks no problems um so just to kind of
+[13:19] give a sense of the um you know the
+[13:23] first thing is is that what's a
+[13:24] levelized cost of electricity um and the
+[13:27] definition of it really is is that it's
+[13:28] the revenue required to cover costs of
+[13:30] constructing fueling maintaining and
+[13:33] financing a power plant and still
+[13:34] getting a profit for the investors so a
+[13:37] lot of people kind of look at like the
+[13:38] sticker price of like a nuclear power
+[13:40] plant they say billions of dollars and
+[13:42] then they'll just say right we've got 80
+[13:43] years worth of um you know generation
+[13:46] divide one by the other and you end up
+[13:48] with like you know the unit cost um but
+[13:50] what you've got to factor in is also is
+[13:52] that that means 80 years of profit for
+[13:53] the for the investor as well so having a
+[13:56] longer longest longer duration doesn't
+[13:58] NE neily equal a basically um uh lower
+[14:02] average cost or substantially lower
+[14:04] average cost of electricity but
+[14:06] effectively take the total costs and the
+[14:08] profits of the project which effectively
+[14:09] equals your Revenue um divided by the
+[14:11] energy production of the lifetime and
+[14:13] you end up with a levelized cost of
+[14:15] electricy um but a lot of times what
+[14:17] people are looking for is that they're
+[14:18] saying well you know you're saying that
+[14:20] solar is at 40 bucks a megawatt hour but
+[14:23] can it achieve that $40 a megab hour so
+[14:25] then all you know that's that's that's
+[14:27] the big question is like is the revenue
+[14:28] there to kind like justify the the
+[14:31] project um what Rosie was saying in
+[14:34] terms of the uh The Conspiracy Theory
+[14:37] the the lizards this is um anyone can go
+[14:41] to the CSR website and download the
+[14:43] spreadsheets that's behind the um behind
+[14:46] the numbers now um so if I can just kind
+[14:48] of like I'm just going to sorry to see
+[14:50] if I can just drag a drag a report
+[14:52] across okay so like like most Australian
+[14:56] businesses and governments all they do
+[14:58] is Outsource the consult consults to
+[14:59] actually do the work so if you're
+[15:01] looking at someone like CSO all they've
+[15:03] done is gone to oricon which is a big
+[15:05] kind of engineering firm in Australia
+[15:07] and they said give us the details behind
+[15:09] all the cost estimates of all the
+[15:10] different Technologies so this is just
+[15:12] like you know uh onshore winds solar etc
+[15:15] etc so if you want to blame csro all
+[15:19] they've done is kind of Outsource the
+[15:20] work to The Experts so a lot of the
+[15:23] times you kind of so just want to kind
+[15:24] of like point out that it's not quite
+[15:27] like um you know like there's some sort
+[15:29] of quango in the back of the CSI who are
+[15:31] kind of you know thinking of the
+[15:33] politics in terms of what the the cost
+[15:35] can be now when they get those costs all
+[15:38] they're doing is just doing a simple
+[15:39] formula and what I mentioned like take
+[15:41] all the all the costs and all the
+[15:43] revenues sorry costs and all the profits
+[15:45] divided by the production and you get
+[15:46] your levelized cost of electricity so
+[15:49] this is the this is the most this is the
+[15:50] most controversial formula in Australia
+[15:52] at the moment so that's it all they're
+[15:55] doing is taking the capex cost um adding
+[15:58] in and I'll kind of explain the formula
+[16:00] they're taking in a discount rate which
+[16:02] is basically what the investors expect
+[16:04] or kind of like you know between
+[16:05] investors and and debt
+[16:07] holders adding all those costs together
+[16:09] and dividing it by the production of of
+[16:11] what you're expecting from the from the
+[16:14] um from the the power plant and that
+[16:16] gives you your levelized cost and
+[16:18] they've just broken it down by Capital
+[16:20] fuel costs on andm and they've also
+[16:23] Incorporated a bit for CO2 storage for
+[16:25] some CCS options but again it's quite
+[16:28] minimal so so that's it so that's what
+[16:30] the big controversy is about this is
+[16:32] this is why we hire phds and C
+[16:34] scientists at csro to do this little
+[16:37] simple formula and we all get upset
+[16:39] about it so just to kind of like
+[16:41] alleviate the um the concerns there's no
+[16:43] real conspiracy theory and this is just
+[16:45] a straightforward you know organizations
+[16:48] around the world such as the US
+[16:49] Department of energy and I'm sure
+[16:51] there's organizations in Europe uh that
+[16:54] would do something similar to
+[16:56] this okay so that's just the basics in
+[16:58] the L
+[16:59] um okay uh Sor I'm just going to jump
+[17:02] across here sorry here um and sorry I'm
+[17:07] just going to show this is it was a bit
+[17:09] last minute so just a rush so big
+[17:11] question is is that that's the cost of
+[17:13] of power but can you get the revenue for
+[17:16] it so I'll just I did this post on
+[17:18] LinkedIn ages ago and what it means is
+[17:21] that we can look at in terms and this
+[17:22] comes down to Rosy's question I think
+[17:24] about um you know like can nucular can
+[17:27] nucular and
+[17:29] uh solar and wind coexist so the big
+[17:32] question is is that can they provide
+[17:33] electricity during during premium time
+[17:36] or when it when when the you can kind of
+[17:38] equate that to when's electricity price
+[17:41] high can can the Power Systems actually
+[17:43] deliver at those High time at those high
+[17:45] price times now the usual thing is is
+[17:47] that only solar can do it at the middle
+[17:49] of the day so you only have like um uh
+[17:53] you know so you're going to get a cheap
+[17:54] price whereas a pea plant is going to be
+[17:57] delivering electricity at a high price
+[17:58] so you like that so I'm just going to
+[18:00] just quickly show this quick it just
+[18:02] runs for about 30 seconds so this is the
+[18:06] um oops do you need the sounds I oh no
+[18:10] there's no sounds so this was in 2022
+[18:12] when prices were high the average price
+[18:13] of electricity was $183 a megawatt hour
+[18:16] but only 12% was actually this is the
+[18:18] spot price in in in New South Wales and
+[18:20] you can see that a lot of price a lot of
+[18:22] it was sold at a lot much cheaper price
+[18:24] and a lot of it was sold at a much
+[18:25] higher price $300 a plus for 15% now
+[18:29] just stop it there that's coal so
+[18:31] basically Coal's chugging along and it's
+[18:32] running at the time so whenever you know
+[18:34] if the price is high or the price is low
+[18:36] Coal's just doing its thing you can see
+[18:38] here this is uh gas so gas is waiting
+[18:40] basically for the big for the big for
+[18:42] the big for the big bucks so it's coming
+[18:44] along and saying right I'm basically
+[18:46] going to it if you were to measure when
+[18:48] gas was running and what the spot price
+[18:50] was at those times it got $400 a
+[18:52] megawatt hour in 2022 and that's the
+[18:55] just this I actually specific like n
+[18:58] like generators so that's Ur qu quiny
+[19:01] sorry apologies I can't pronounce it
+[19:02] properly um so the big question is is
+[19:05] that then everyone's like oh you know
+[19:07] like dispatch you know Renewables are
+[19:09] crap because they can't get the right
+[19:10] you know they're not they're not
+[19:11] providing electricity at valuable times
+[19:13] and you can see here solar okay it's
+[19:15] basically selling when it's really cheap
+[19:17] so it's selling a lot more sorry I just
+[19:19] kind of this bigger so it's selling what
+[19:22] it's like it's very very cheap so you
+[19:23] think oh well you know that's that's the
+[19:25] low value electricity but then you get
+[19:28] to wind
+[19:30] and what you find is wind's awesome
+[19:32] because basically it runs it in the
+[19:34] evening and the mornings so when you and
+[19:36] you'll know about I guess Ros is the the
+[19:38] wind expert so you'll know when when's
+[19:40] when wind is running but you got you
+[19:42] know you got a long coastline and you
+[19:43] know wind's coming in in the evening or
+[19:45] going in the morning and basically is
+[19:47] basically capturing a lot of this
+[19:48] Revenue at the top it's very similar to
+[19:50] what the what the grids requiring so
+[19:53] yeah and kind just inter intervene to
+[19:54] say that if you um did this same thing
+[19:57] for offshore if we had any then you
+[19:59] would get even more skewed to the right
+[20:02] um those are the sites where people are
+[20:03] building it so that's the answer to why
+[20:05] why bother building more expensive um
+[20:08] offshore wind but it's just a little
+[20:10] little diversion go go back to what
+[20:12] you're doing yeah because what you're
+[20:14] seeing is that you're not trying to um
+[20:16] you know you're not trying to provide
+[20:18] electricity um at a consistent like you
+[20:20] know um Capac or production rate
+[20:22] throughout the day you're trying to
+[20:23] match when people are demanding it and
+[20:25] wind's fantastic at that so and what you
+[20:28] see in the p is that they're trying to
+[20:29] build a lot more onshore wind to kind of
+[20:32] like I assume to kind of like um kind of
+[20:34] match when when people need it and then
+[20:36] plug in the gaps when you have those
+[20:38] kind of small little like lulls in the
+[20:40] winds so that just gives you a sense of
+[20:43] like you know like how does nucle fit
+[20:45] into that when um the problem is is that
+[20:48] the middle of the day this is what I
+[20:49] mean this is what Rosie was I assume was
+[20:51] meaning by like it did um Renewables and
+[20:55] nuclear cannot like play well together
+[20:57] during the middle of the day solar is
+[20:59] always going to be cheaper so it's just
+[21:01] always going to basically win win win
+[21:03] the bidding war against nuclear unless
+[21:05] nuclear sells below cost and then at
+[21:07] High Times uh you're either going to hit
+[21:09] PE PE of power like gas peer pants or or
+[21:13] or wind power which will also basically
+[21:15] match those when people actually want it
+[21:17] better so it's kind of it doesn't in in
+[21:19] the Australian context it doesn't really
+[21:21] fit that fit fit that
+[21:23] well um so that was just the kind of
+[21:26] like the the peing thought I just wanted
+[21:28] to kind of um so maybe just like last
+[21:31] one and then we can get into the
+[21:32] questions and stuff um so just getting
+[21:35] back to the so what Rosie was talking
+[21:37] about in terms of like what's the cost
+[21:38] of electricity and like you know is the
+[21:40] CSO kind of providing reasonable
+[21:43] estimates because there's a big whoa you
+[21:45] had the the federal opposition leader
+[21:47] basically Point Blank saying that he
+[21:49] doesn't trust the numbers um you know
+[21:52] like and kind of intimating that you
+[21:54] know maybe like the CSI is over
+[21:56] overestimating the costs
+[21:58] so what I did was I looked at all the
+[22:00] costs of all different projects uh see
+[22:02] if I can make a bit bigger and this is
+[22:05] where CSR csr's uh project ESAT for a
+[22:08] nuclear power plant is sitting uh
+[22:11] against projects across the VA so
+[22:13] they're actually sitting at a really
+[22:14] really cheap rate compared to like say
+[22:16] flamville which is in France which is a
+[22:18] bit of a disaster project I think that's
+[22:19] been taking 20 years to build burgle in
+[22:22] the US also another first of the kind
+[22:24] and the usual thing is is that people
+[22:26] will say oh it's a first of the kind uh
+[22:29] of course it's going to be expensive um
+[22:31] and if you kind and that's a relative
+[22:33] you can make a point if you go down to
+[22:35] say like Korea which is down here uh you
+[22:38] got this kco Shin Cory 5 and six plants
+[22:41] which is down almost just a $25,000 a
+[22:43] kilowatt oh sorry I just apologize I
+[22:45] think oh yeah I converted this to
+[22:46] Australian
+[22:47] dollars so what the Koreans did was they
+[22:50] said right we're going to build a lot of
+[22:52] power plants in in a sequence so we're
+[22:54] going to learn from our first mistakes
+[22:56] we're going to learn from the first few
+[22:58] and bu them again and again and again so
+[23:00] that's their their strategy um and
+[23:03] they've been relatively cheap for for
+[23:05] for cre like for the Korean Cs and the
+[23:08] CSI CSI CSI report actually has it in
+[23:13] their gen gen cost in their kind of you
+[23:15] go to the frequently asked questions
+[23:16] they said how did you get this number of
+[23:18] the
+[23:19] $85,000 a kilowatt and what they did was
+[23:22] they basically took um they of course we
+[23:25] don't have any nuclear power plants to
+[23:26] estimate cost so what they did they said
+[23:29] what's how much does it cost to build a
+[23:30] Cal Fire power plant in Australia how
+[23:32] much do it cost to build a Cal Fire
+[23:34] power plant in Korea and the ratio was
+[23:37] about two and a 2.8 times more in
+[23:40] Australia compared to the Korean o so
+[23:42] they just went we'll just use the same
+[23:43] logic for for nuclear but again what CSR
+[23:46] is doing and they've been very clear in
+[23:48] what their reports saying is that
+[23:49] they're assuming that you're building
+[23:51] this continuously so there's no kind of
+[23:54] half-hearted attempts to kind of just
+[23:55] build one or two and you're seeing in
+[23:57] the Liberal Party policy
+[23:59] I think they went with five nuclear
+[24:00] power plants large scale ones and two
+[24:03] smrs so the question is on those smrs
+[24:06] can you really be serious about driving
+[24:08] the cost down for an SMR if you're only
+[24:10] building tour of them in Australia so
+[24:11] that's just a question that that needs
+[24:13] to be kind of like highlighted for the
+[24:15] for that side of
+[24:16] things okay um and just um in terms of
+[24:21] the cost so the big question is is that
+[24:23] what does this mean like this you know
+[24:25] like $8,500 a kilowatt you know what
+[24:28] what does it mean you know we we get
+[24:30] called billions and billions of we get
+[24:32] shown billions and billions of dollars
+[24:33] and big scary numbers so what we can see
+[24:36] here is that if we're just to look at
+[24:37] the construction cost how much does that
+[24:39] impact electricity prices that $8,000
+[24:42] for 30 years um would give you $37 a
+[24:46] megawatt so that's the cost of just the
+[24:47] construction part doesn't include
+[24:49] financing doesn't in include fuel or or
+[24:52] or um o and m and again what you see
+[24:56] here I'm using a capacity factor of 89 %
+[24:58] which is on the high side if we went
+[25:01] lower of course the cost go you know if
+[25:03] we go down to say 60% I think we had a
+[25:05] low estimate of
+[25:07] 58% as you can see it's $56 but again
+[25:10] it's not it's not it's it's a it's a
+[25:12] it's a very cheap cost it's not really
+[25:14] that much the big shock is when you get
+[25:17] the the financing charges uh and a bit
+[25:20] of om M that's when it really hits you
+[25:21] and all that
+[25:23] okay uh so oh okay okay oh should should
+[25:28] I just keep on maybe well let's um I
+[25:31] don't want to go too far without pulling
+[25:33] back to some some comments but um
+[25:35] because there's some that are relevant
+[25:36] to um what you've just said so um for
+[25:42] example grant grant Charmers says as I
+[25:46] understand it gen cost assigns zero
+[25:47] value Beyond 30 years even though
+[25:48] nuclear is still churning out clean
+[25:50] energy and will for another 20 to 40
+[25:52] years um yeah so I mean that's a really
+[25:55] really it maybe even the most common
+[25:57] common criticism of this and I mean it
+[26:00] it uses conservatively you mostly when
+[26:03] you see calculated lcoe values they are
+[26:06] using conservative values for all
+[26:08] Technologies I think um it's not just
+[26:10] nuclear but it's on the low side um but
+[26:13] yeah can you just let's let's just see
+[26:15] what what happens when you change that
+[26:18] number okay so what happens is that um
+[26:21] we'll just go back to the construction
+[26:22] time of 6 years so that the idea is that
+[26:25] um if you take out the fuel cost and the
+[26:29] um in the omm um what you get is about
+[26:32] $114 a megawatt hour that's the cost of
+[26:34] just the the capital Cost Plus the
+[26:35] financing at 6% and that's assuming that
+[26:38] your fuel is free yeah exactly yeah so
+[26:41] if we would increase that to say 80 $80
+[26:44] so let's say we're doing it to say 60 60
+[26:47] years which is effectively we're
+[26:48] doubling the time we should see a Haring
+[26:50] of the you know the the simplistic way
+[26:52] of looking is we should see the Haring
+[26:54] of the levelized cost levelized cost so
+[26:57] let's just change that to 60
+[26:59] and we don't see oh sorry did I go the
+[27:02] right way my fault sorry we've gone from
+[27:06] 30 years and if we went down to if we
+[27:08] increase the time to 60 years we should
+[27:10] see that down to about $60 a megawatt
+[27:12] hour but we don't see that going down to
+[27:14] $60 a megawatt hour we only see it going
+[27:16] down about 105 $15 a megawatt hour
+[27:19] because so why is that because that I
+[27:21] think that most people would be like
+[27:23] that's that's wrong your um calculator's
+[27:25] broken uh know if you got your same your
+[27:29] same pie piece of kits making
+[27:30] electricity for twice as long it cost
+[27:32] half as much obviously why why is the
+[27:34] the instinctive obvious answer not
+[27:37] correct yeah because the re what what
+[27:39] the LC lco is saying is that this is the
+[27:42] revenue I need to get in order to
+[27:43] basically pay my costs and get a return
+[27:46] but if you're saying I want Revenue in
+[27:48] 30 years in 30 years in the
+[27:50] future
+[27:52] um the the revenue is worth how could I
+[27:55] say the the the value of that Revenue 30
+[27:57] years in the future is worth less than
+[27:59] Revenue today and what you see is is
+[28:02] that um because it's worth less it
+[28:05] basically effectively how can I say it
+[28:08] has less impact on cost if I could put
+[28:09] it that way um maybe if I can do it yeah
+[28:12] can I just do the the equivalent comment
+[28:14] from the other side what about the cost
+[28:17] to decommission a nuclear power plant
+[28:18] because that has the same the same
+[28:20] answer right it's all it's the same
+[28:21] concept that's relevant this time cost
+[28:23] of of money where like you know if you
+[28:26] say I'll give you a million doll
+[28:28] today that's worth a lot more to me than
+[28:31] if you say I'll give you a million doll
+[28:33] in 50 years time I'm like well you know
+[28:36] that's actually not not that oh I forgot
+[28:40] to update the record I was had a I had a
+[28:42] calculator for it hang on if you just
+[28:43] give me a second just might take a bit
+[28:45] of people are logging into the system um
+[28:48] yeah so
+[28:49] usually calculations for the LCA of
+[28:51] nuclear power don't include the cost to
+[28:53] decommission and often not the cost to
+[28:56] um to to dispose of nuclear waste at the
+[28:59] end because I understand usually nuclear
+[29:01] waste is stored on site for the duration
+[29:03] of the um of the Project's life and then
+[29:06] afterwards has to be taken somewhere
+[29:07] else very very expensive and um yeah
+[29:11] tricky to do that but usually they they
+[29:13] don't assign any value to that in lcoe
+[29:16] which um sounds like you know giving
+[29:19] nuclear an easy ride but um yeah can you
+[29:24] explain yeah I need to um if I can find
+[29:27] the oh here we go do commissioning cost
+[29:29] sorry it's just going to be the model oh
+[29:31] apologies it's going to look a bit funny
+[29:33] um people can get in get can get into
+[29:35] all these screens themselves is that
+[29:37] right or some yeah yeah yeah they can uh
+[29:39] they can get into all of them I kind of
+[29:41] make them um sorry it looks a bit funny
+[29:43] just to kind of explain let's say for
+[29:45] example you got a decommissioning cost
+[29:47] of $25
+[29:48] billion now what that cost means at the
+[29:51] moment what a what a what an economist
+[29:53] would say or a bean counter in a in a in
+[29:55] an energy company would say that cost to
+[29:57] me to today is only $800
+[29:59] million because what you're actually
+[30:01] saying is is that that cost 60 years in
+[30:03] advance I'm using my future profits to
+[30:05] pay it off so I'm basically going to
+[30:07] eventually accumulate that up to $25
+[30:09] billion after 60 years but today that
+[30:12] $25 billion liability is only worth $800
+[30:15] million so if we were to kind of like
+[30:17] say it's worth like say it's only 20
+[30:19] years then that is still about a third
+[30:22] or a quarter would be the so so
+[30:25] basically the reason why you you don't
+[30:27] see it in report or the CSI is because
+[30:30] okay like you know it's a double- edged
+[30:32] sword would would you go to 60 years and
+[30:34] say the plant last 60 years then that
+[30:37] cost basically is irrelevant um for for
+[30:40] fin like say for investment purposes
+[30:43] it's relevant for you
+[30:45] know you don't want radiation in the
+[30:47] atmosphere and you need to you need to
+[30:49] bury it and it's going to cost you a lot
+[30:50] of money to to decommission that plan
+[30:52] but from a finance perspective it's it's
+[30:55] it's not very
+[30:56] relevant yeah yeah okay that's a good
+[31:02] answer all right so what's
+[31:04] next
+[31:08] um uh any other questions or is it just
+[31:11] I can go on
+[31:14] question so there's a few technical ones
+[31:16] which you know I can answer a little bit
+[31:18] but I'm not the definitive um expert on
+[31:21] nuclear technology that don't nuclear
+[31:22] plants need refurbishing every 30 years
+[31:25] or so I mean there's om M included right
+[31:28] operations and and maintenance um I know
+[31:31] that they should be including if if you
+[31:33] had a lifetime further than that um in
+[31:35] yeah you would need to include that in
+[31:38] the value but but but even that if you
+[31:40] say like right you need to say I'll say
+[31:43] 10 billion1 billion 30 years in the
+[31:47] future it's only worth a 100 you know oh
+[31:50] sorry it's only billion dollars think I
+[31:51] just forgot a zero um it's not such a
+[31:56] big um um there's a there's a pych
+[32:00] there's a thing called subvertising
+[32:01] which is um our brain actually only
+[32:04] remembers the numbers one can only
+[32:06] recognize one two three and four and
+[32:08] everything goes into a bucket called
+[32:11] Lots so everything there's a great book
+[32:14] on it um we can put in the comments and
+[32:16] uh so yeah so $10 billion is only worth
+[32:18] $2 billion 30 years in the in the future
+[32:21] so it's not really so even even the
+[32:23] refurbishment cost is not really like a
+[32:25] a big a big issue for the for um for the
+[32:28] for the cost um could I maybe just go um
+[32:33] just one thing I think there was a few
+[32:34] comments on how long what happens if it
+[32:36] takes longer than
+[32:38] expected yeah um the csro does actually
+[32:42] CT capture the number of years of the
+[32:44] construction time so they assume it's
+[32:45] six years um and that's good I mean
+[32:48] that's definitely i' pulled out those
+[32:51] recent stats for the video that I did um
+[32:55] where have I got it uh so
+[33:00] um sorry now I've got a delay yeah so um
+[33:04] the average re of recent years is nine
+[33:08] nine years um that includes some like
+[33:10] really really long blowouts and it
+[33:13] includes some faster so and that's just
+[33:16] for construction so obviously in
+[33:17] Australia we need to do some things
+[33:19] before we can start constructing um some
+[33:22] countries are building reactors faster
+[33:24] than the ninee average China's recent
+[33:26] plants have taken 5 to n years but
+[33:28] others like the US and the UK are taking
+[33:30] longer um and yeah there's us and UK
+[33:33] examples of them taking much much longer
+[33:37] um but the thing that I was really um I
+[33:39] think is really important to take into
+[33:40] consideration is when you look at all
+[33:42] nuclear power plants and like do the
+[33:44] stats on it it's just it's a project
+[33:46] type that is really prone to C cost
+[33:48] overruns um and the definitive Source on
+[33:52] really big projects and how they've fed
+[33:54] um in their execution is bent puia who
+[33:57] WR this book How big things get done and
+[33:59] he in his analysis he has 191 nuclear
+[34:03] power projects and um of those large
+[34:07] number 93% of them took longer than
+[34:09] expected to complete and the the mean
+[34:11] schedule overrun was 65% so um yeah I
+[34:15] mean six years would
+[34:18] be that's so optimistic for
+[34:22] Australia right um can I tell you my um
+[34:26] um hang on I'll just quickly just
+[34:29] mention that like this six years let's
+[34:31] go to 12 years so just say it doubles
+[34:33] because we we we we rushed it and forgot
+[34:35] to do the planning so that went from
+[34:37] that's 138 so that's 98 so that's added
+[34:39] an extra 50% to the cost or 40% to the
+[34:42] cost just by delaying it by six years so
+[34:45] that's not increasing the actual cost of
+[34:47] the of the production of the facility
+[34:49] it's just literally delaying it now of
+[34:50] course that's the formula that they use
+[34:52] and um normally Engineers would use S
+[34:55] curves and they'd say right for the
+[34:56] first few years if you're delayed you've
+[34:58] hardly spent any
+[35:00] money um but it's a high-risk project
+[35:02] and then someone's um and what you're
+[35:04] seeing also is like for example with
+[35:06] Hinkley
+[35:07] c um they basically well behind schedule
+[35:12] but for their next I think it's SI well
+[35:14] is their next Plant the planning to use
+[35:15] and what they're doing EDF is what they
+[35:17] propos is actually to start getting
+[35:20] people to prepay the the the the cost of
+[35:22] it now but could you imagine going to
+[35:25] the Australian public and saying right
+[35:26] do you want to prepay your electricity
+[35:28] 20 years in advance or 12 years in
+[35:30] advance to pay for a you know
+[35:31] electricity for so there's there's a
+[35:33] whole bunch of equity issues in there as
+[35:35] well in terms of who's who's funding
+[35:37] these projects now and also when in
+[35:40] Australia you can prepay your next 20
+[35:42] years of electricity by putting rooftop
+[35:44] solar on your on your roof and putting
+[35:45] in a home battery and I mean that's
+[35:48] that's another thing it's just so
+[35:50] different between Australia and and
+[35:51] other countries that that that might be
+[35:54] the the right way to go when you have a
+[35:56] like a long dark harsh winter where you
+[35:58] need a lot of heating and your solar
+[36:00] panels are producing nothing then that's
+[36:03] where you do you know take the the hit
+[36:05] of a nuclear is a tricky technology to
+[36:08] get right and um it's in those kinds of
+[36:11] countries where they don't have Choice
+[36:14] um or don't have many choices and that's
+[36:16] just not us in Australia I think yeah
+[36:19] yeah um I published one I didn't put
+[36:22] inut in the in in the presentation but
+[36:24] um I published a diagram of how many
+[36:26] solar panels Europe would need to
+[36:28] replace gas sorry how many solar panels
+[36:31] would would Europe need to repl to to
+[36:33] generate hydrogen to replace natural gas
+[36:35] and of course you know we all know that
+[36:37] hydrogen's very inefficient but it's
+[36:39] literally covering countries uh it's
+[36:41] just like they just don't physically
+[36:42] have that space in Europe to um to be
+[36:45] able to do that so yeah in a in a place
+[36:47] where you don't have space it makes
+[36:48] sense to go with a high energy density
+[36:50] uh Power Generation system or doesn't
+[36:53] that doesn't take up too much space
+[36:59] okay um uh I guess just um there's also
+[37:03] a question in terms of um the investor
+[37:07] returns like you know they use
+[37:08] 6% so just to kind of quickly say that
+[37:11] if you go down to seven sorry I think we
+[37:14] just go to 156
+[37:16] to 175 so it's about $20 a megawatt so
+[37:20] you're talking like so every every
+[37:22] percent so as interest rates rise it's
+[37:25] an extra $20 a megawatt now to put put
+[37:27] that in context what Sol is only $40 a
+[37:29] megawatt in total so just a simple like
+[37:32] interest rate change could could impact
+[37:34] the the cost of this project quite
+[37:36] significantly so just to um you can play
+[37:39] around with the the assumptions on this
+[37:41] one um and I I use the cheap the Sydney
+[37:44] property as a good example but that's a
+[37:45] big thing where like why would you want
+[37:47] to like um Australia's Got a history of
+[37:51] just investing in Banks and property
+[37:53] because the returns are great so how
+[37:55] does how does nuclear attract those
+[37:57] funds
+[37:58] in order to uh develop the projects and
+[38:02] this is where they come into it from
+[38:03] like saying it's going to have to be a
+[38:05] government run project because there's
+[38:06] just no way no one's going to you know
+[38:09] investors in superannuation funds have
+[38:10] got better things to do with their
+[38:13] money all right can we move on to um
+[38:16] flexibility that's a a question that a
+[38:18] lot of a lot of people asking about
+[38:20] flexibility or variations of that so
+[38:22] this one um another ele who I think I
+[38:25] recall from an LA comment is watching
+[38:26] from Denmark and I don't know if that's
+[38:28] Denmark Western Australia or Denmark the
+[38:31] country fun fact when I lived in Denmark
+[38:34] my electoral forms um you know to vote
+[38:37] they got sent to me via Denmark in
+[38:40] Western Australia before they made it to
+[38:42] me in Denmark the country um anyway
+[38:45] another Elvis asks how fast can you
+[38:46] decrease or increase the power output of
+[38:49] a Power Nuclear Power Plant what other
+[38:51] the time scales um and so yeah I've said
+[38:55] in my analysis I've said how you know
+[38:57] nuclear it prefers to run constantly and
+[39:00] there are te te technology reasons why
+[39:04] that it prefers that but there's also
+[39:05] economic reasons why um and then
+[39:08] whenever I I say that yeah nuclear
+[39:11] doesn't really like to ramp up up and
+[39:12] down quickly and I think in my video I
+[39:15] just I showed the um I showed open open
+[39:19] Australia's electricity grid and um
+[39:21] showed how the nonvariable part you know
+[39:24] what you might like to call Basel load
+[39:27] if if you're thinking old school it
+[39:29] varies like the amount of
+[39:32] power in that kind of bottom section is
+[39:34] only 50% of what it is in the the top
+[39:36] section so you know if nuclear is making
+[39:38] up a big um proportion of your grid it
+[39:40] would want to be ramping up and down
+[39:42] like you know maybe half and then full
+[39:45] and then half and then full or at least
+[39:46] something close to that which um we
+[39:48] don't see and then everybody the common
+[39:52] response to that is yeah well what about
+[39:53] France France is got you know like about
+[39:56] 70% nuclear
+[39:58] they're managing it so yeah please John
+[40:01] talk us talk us through what's going I
+[40:03] just went to um Eno which is the I guess
+[40:07] it's the grid operator in Europe and
+[40:09] they' they've got all the statistics on
+[40:10] the hourly Generation by generation type
+[40:13] per country so what I did was I
+[40:15] downloaded a Year's worth of information
+[40:16] I just picked uh July 23 to June 24 so
+[40:20] it's relatively relevant and I just
+[40:22] looked at the nuclear generation and um
+[40:24] don't worry about the percentages there
+[40:26] what I was trying to say was is that
+[40:28] um if I just sorted it by um least
+[40:31] variable per day so how much does the
+[40:33] nuclear move on a daily basis between
+[40:35] the minimum amount of nuclear generated
+[40:37] that day and the
+[40:38] maximum um so I just went off of like
+[40:41] basically the 100% is like what's the
+[40:43] minimum off the minimum so you can see
+[40:45] here about half the time I'd say even
+[40:49] 60% of the time France is France's
+[40:51] nuclear generation Fleet hardly moved
+[40:53] between 10% each day so it's hardly you
+[40:56] know it's not really
+[40:57] it's not very flexible um and then as
+[41:00] you're going into maybe like a third of
+[41:02] the time yeah it's getting up to about
+[41:03] say 20% to 30% so if it's generating 30
+[41:07] gaw per day it might be generating 40
+[41:09] gaw by the end of the day so they and
+[41:12] they're controlling that by basically
+[41:13] shutting down G by they're not really
+[41:15] kind of varying every every nuclear
+[41:17] power plant they're just basically
+[41:18] shutting down part of the fleet and then
+[41:21] the right hand side here MH no you go
+[41:24] I'll say when you're sorry I was just
+[41:26] going to say and then just on the right
+[41:27] hand side you can see it basically um
+[41:30] the variance between the minimum and the
+[41:32] maximum for the day is quite a lot so
+[41:34] it's either a maintenance job or they're
+[41:36] shutting down a lot at one time for one
+[41:38] of the various Reas so possibly yeah
+[41:40] they're using that for a bit for
+[41:41] flexibility but throughout the year it's
+[41:43] a stable base load um um way of
+[41:48] generating electricity so and this is
+[41:50] actual numbers this is not me kind of
+[41:51] making hypothetical this is
+[41:54] just so let's let's relate that back to
+[41:56] Australia like um France is able to run
+[41:59] so stable because they're connected to
+[42:01] all sorts of other electric GRS that
+[42:04] aren't trying to run a nuclear power
+[42:05] Fleet at um yeah 70% capacity Factor so
+[42:09] you know Australia we don't have the
+[42:11] option to just um yeah export power to
+[42:14] our neighbors at least exactly not not
+[42:17] easily very very very hard to export
+[42:20] electricity from Australia and um maybe
+[42:23] another topic yeah okay you've just just
+[42:25] brought it up now there's this tension
+[42:26] right between either if you're being
+[42:28] very flexible um then you're going to
+[42:31] harm your capacity Factor but now I
+[42:34] think that you're about to explain
+[42:35] exactly what that means so what we see
+[42:38] this is coming from the Bal nuclear
+[42:39] Association that every year they kind of
+[42:42] I think it's every year they produce a
+[42:43] report a performance report which kind
+[42:45] of identifies per country what the
+[42:47] capacity factors are for for each um
+[42:49] country so we're seeing France here um
+[42:52] they're down to only 60% capacity Factor
+[42:54] so a lot of their fleets either out or
+[42:56] kind of I wouldn't say it's ramping as
+[42:59] we saw the the majority of the the year
+[43:01] they're not really ramping up and down
+[43:03] so this is just the fleets down um
+[43:05] they're not using it very often um and
+[43:07] you can see here the age of the fleet
+[43:08] down the bottom here um uh it's getting
+[43:11] older and older and older so it just
+[43:12] goes to the fact that as it's getting
+[43:14] older it's getting a bit less say
+[43:16] reliable um now at the moment CS
+[43:19] specified 89% capacity factor and that
+[43:22] gets us to $156 a megawatt hour now just
+[43:25] to kind of go back to Rosy's point of
+[43:26] two two to three times the cost of
+[43:28] electricity for nuclear um CSR I think
+[43:32] about like between 40 and 60 for the for
+[43:34] the cost of um for the cost of wind and
+[43:37] solar now if we go down to 60% what does
+[43:39] that do to the to the cost of
+[43:41] electricity so it's gone from 156 to 223
+[43:45] youve got a massive amount of capex that
+[43:47] you need to pay off and you just don't
+[43:49] have enough
+[43:50] electricity um generating at 60% to pay
+[43:53] it off so suddenly your price your costs
+[43:56] go up so as per LS lco what you're
+[43:59] saying is that I need to generate my
+[44:00] electricity I need to sell my
+[44:02] electricity now at 223 for 60% of the
+[44:05] time in order to pay off the costs and
+[44:07] get a return on investment for the for
+[44:09] the for the for the uh for the uh for
+[44:12] the investors or if you got the
+[44:14] government there then just suck it up
+[44:17] and they can just tax everyone and uh
+[44:19] pay pay pay pay it byy that way yeah
+[44:22] well here's um a comment related to that
+[44:24] um I don't want to get too political on
+[44:26] this but um uh maybe it's not political
+[44:29] won't nuclear from Rick Walters won't
+[44:30] nuclear simply be paid for by the
+[44:32] government taxpayer funded won't it
+[44:33] simply operate continuously and not have
+[44:35] to bid into the energy Market it just
+[44:36] reduces demand and yeah I think that
+[44:39] that's the current plan it is related to
+[44:42] another point that people um often say
+[44:44] about France that they have quite cheap
+[44:46] electricity bills but um yeah again like
+[44:49] if your government pays for your energy
+[44:52] then you don't see it on your bill but
+[44:54] it doesn't mean that you're not paying
+[44:55] for it so it's um it's really hard to
+[44:58] look at electricity bills and have that
+[45:00] say anything about the the yeah the cost
+[45:03] of the you know the whole system can I
+[45:06] um just on that point from Rick um I
+[45:08] just got this little chart this is how
+[45:10] the N Works in terms of a bid stack so
+[45:13] the idea is is that I mean you can say
+[45:15] what your costs are but at the end of
+[45:16] the day you got to sell it at the price
+[45:18] cheaper than everyone else in order to
+[45:19] kind of use it so the way just to kind
+[45:22] of quickly explain how how the the the
+[45:24] spot price work spot Market works
+[45:27] is that everyone's kind of putting their
+[45:28] bids in and you're saying right okay
+[45:31] let's say I've got I don't know I want
+[45:33] 10 gaw of electricity everyone's putting
+[45:35] their bids in and the cheapest one comes
+[45:37] in first so the way the system works is
+[45:40] that imagine you're a solar farm you're
+[45:42] saying right I've already spent my money
+[45:43] I'll just get whatever I want for it as
+[45:45] long as I pay my my variable costs I'll
+[45:47] just I'll bid whatever price so they're
+[45:49] bidding very low so you're seeing that
+[45:51] solar will solar and wind will be
+[45:52] basically at very low prices so they'll
+[45:54] get in first then after that if there's
+[45:56] still demand that hasn't been me then
+[45:59] maybe like you'll get like say like um a
+[46:01] gas peer to kind of come in and top it
+[46:03] up and if the gas peer can't meet it
+[46:06] then suddenly the price goes up through
+[46:08] the roof until you see until until
+[46:11] demand drops off that's what you seeing
+[46:13] that's what you know when you sing your
+[46:14] ,000 a megawatt hour for five minutes or
+[46:16] $10,000 or whatever um that's when it
+[46:19] suddenly like that's what what it's
+[46:20] doing is increasing the price so high
+[46:23] that demand people just go I got to
+[46:25] switch off my power my industry have to
+[46:27] switch off because it's just too
+[46:30] expensive um so this is what I mean by
+[46:32] like the cost of electricity to the to
+[46:34] the to the to the to the residential
+[46:36] people and Industry will be based on do
+[46:39] we have enough um capacity at those
+[46:42] times to pay off to to to bring the
+[46:44] price down if there's not enough
+[46:45] capacity or we haven't planned properly
+[46:48] then the prices are going to shoot up so
+[46:49] it doesn't matter what the technology is
+[46:51] if it's solar or wind or or gas if you
+[46:54] don't have enough it's just the price is
+[46:56] going to go through the roof so so we
+[46:58] got to watch out that this is comes down
+[47:00] to the system cost part of things um we
+[47:02] can't just look at the individual
+[47:04] generator driving down to co cost it's
+[47:06] it's do we have enough um generation
+[47:09] capacity on the on the network to to pay
+[47:11] it off um sry just on the cost of like
+[47:15] um gas and people go why is it so
+[47:18] expensive maybe like one generator works
+[47:20] for 1% of the time at that 1% It needs
+[47:24] basically $1,100 a megawatt hour in
+[47:26] order to make profit and you got
+[47:28] generators out there that just sit there
+[47:31] um waiting for these opportunities when
+[47:32] the price goes through the roof and then
+[47:34] it switches on and we have to remember
+[47:36] that when it hits that this like 1100 so
+[47:39] this one gets to the top all the other
+[47:41] biders get it as well so the wind gets
+[47:43] it solar gets it you know like um so all
+[47:46] the all the all the bids of that five
+[47:48] minutes will get that
+[47:51] price Dave Smith's a good one to be uh
+[47:53] to watch on LinkedIn and Paul mardle
+[47:56] they um they're they're on to this
+[47:57] subject quite a lot I quite enjoy watch
+[47:59] listening or reading up on their their
+[48:01] comments yeah I actually we're running
+[48:04] out of time but I did want that actually
+[48:05] ties into um an answer to um one of the
+[48:10] uh questions that we had that's a little
+[48:13] bit of a tangent actually um but think
+[48:15] John if there's one one more thing that
+[48:17] you want to quickly talk about before I
+[48:19] wrap up and I'll just answer this
+[48:21] question from um Grant Charmers he says
+[48:24] we recently had a long wind drought in
+[48:26] South east Australia and I um yeah I
+[48:28] think it's still kind of ongoing I I
+[48:30] pulled up um David Osman he runs this
+[48:33] simulation I've had him on the show
+[48:35] before he runs a simulation of what if
+[48:37] we had an you know like highly variable
+[48:39] renewable grid how would it have
+[48:40] performed in the last week and the long
+[48:43] run average was up over 99% until a few
+[48:46] weeks ago when it's um we had this wind
+[48:49] lull and it started um being more
+[48:51] challenging so yeah last week they it
+[48:53] only managed 85% the week before that it
+[48:56] was only 85% and um yeah so that's kind
+[49:00] of like a nice easy gentle way into oh
+[49:04] I'm not showing my screen I just
+[49:07] realized um you can you can see his
+[49:09] simulations on on on Twitter about how
+[49:12] um yeah if we just had the same type of
+[49:15] wind and solar that we have now but just
+[49:17] much more of it and with actual demand
+[49:19] um how would that have gone and it's
+[49:21] been bad recently but yeah speaking of
+[49:23] um Paul M what priority
+[49:27] the answer yeah he that works awesome um
+[49:32] just on that 5% thing we have to be
+[49:34] aware that doesn't mean 5% per day it
+[49:36] means 5% of the time per year so if you
+[49:39] if you think about it 5 5% of 365 days a
+[49:42] year that's what 17 18 days where you
+[49:44] could be running at Full Tilt gas so
+[49:47] when we're talking like these Dunkle
+[49:49] flouts or you know like these wind lws
+[49:51] yeah you might have three or four days
+[49:53] or even a week but again we've got the I
+[49:55] say you could think of it as like do we
+[49:57] have like a wind low budget and that
+[49:59] would be 17 full days where nothing
+[50:02] there was no wind or solar for for those
+[50:04] 17 days now of course you you know you
+[50:06] might have wind but you might not have
+[50:07] wind but you have solar that budget then
+[50:10] becomes 30 days because you're using not
+[50:12] 5% of the time using two and a half% per
+[50:15] day over for like you know for for for
+[50:17] 30 days so yeah yeah so I mean that's
+[50:21] the answer to the question about what
+[50:22] about the wind drought I mean it's not
+[50:23] an unprecedented wind drought by any
+[50:25] means um in the video that I did the
+[50:28] four Reasons video I included a
+[50:30] reference to some research that looked
+[50:32] at the last 42 years of um weather data
+[50:34] in Australia and how long the wind
+[50:37] droughts actually are and so you can go
+[50:38] have a look at that and you know the the
+[50:41] one that we're having now or maybe we've
+[50:43] finished it now fits within that it's
+[50:45] still not yeah unprecedented and the
+[50:47] answer is that you need something for
+[50:49] for those times that those are the times
+[50:51] when you either don't have 100%
+[50:53] renewable Grid or you're using green
+[50:55] hydrogen um yeah but nuclear isn't very
+[50:59] good for filling in those once a decade
+[51:01] kind of um things either so um exactly
+[51:05] yeah um as we're getting just just a
+[51:08] couple final things in terms of um the
+[51:11] system cost that got me scratching we
+[51:12] had we had this issue when we last did a
+[51:14] live stream and a really simple thought
+[51:17] experiment is just to go like an lco is
+[51:19] just saying what's the cost of the
+[51:21] generator divided by the total
+[51:22] production of that generator the you can
+[51:25] do a system version of the levelized
+[51:27] cost of electricity just total up all
+[51:29] the generation in in a in a grid all the
+[51:31] all the production sorry all the
+[51:32] generation assets I haven't included gen
+[51:35] uh generation in here but you know like
+[51:37] uh but theoretically like if you were to
+[51:40] say right okay like just total up all
+[51:42] the costs of the and I've included
+[51:43] nuclear in there as well so I got rid of
+[51:45] that let just out for a second so that
+[51:47] gives you basically if you were to build
+[51:49] a brand new NM
+[51:50] today the ISP has actually told you what
+[51:53] they need in 2040 you basically get the
+[51:56] numbers from CSR on a per kilowatt basis
+[51:59] and that's I think that's the gwatt the
+[52:01] number of megawatt hours you get $300
+[52:04] billion now this the isp's also told you
+[52:08] that in 2040 there's going to be 400watt
+[52:10] hours a year of generation it'll
+[52:13] go that gives you over the lifetime
+[52:15] let's assume 25 years that means that's
+[52:18] 10 10 whatever 10 billion sorry $10
+[52:21] billion sorry that shouldn't be a dollar
+[52:23] sign that should be just a comma my
+[52:24] fault um that gives you the total toal
+[52:26] amount of generation over the life of
+[52:28] that over the the next 25 years take the
+[52:31] total cost divided by the total amount
+[52:33] of production over 25 years and you get
+[52:35] to about with $30 a megawatt hour that's
+[52:38] the cost that you know that's that's the
+[52:40] simplistic cost of of the system cost uh
+[52:44] that we can see from for the m in 2040
+[52:47] addin financing $57 a megawatt hour bit
+[52:50] for om for 3% gives you about 20 bucks
+[52:53] 78 now I haven't included uh fuel cost
+[52:55] for a bit of gas
+[52:57] you must be looking at a system cost
+[52:59] sorry plus of just the production side
+[53:02] of things of $100 a mega hour um if you
+[53:06] include sorry I might have to just
+[53:08] quickly go
+[53:11] through well did I put in here oh sorry
+[53:16] transmission this is the um we used this
+[53:19] one before like but you can see in here
+[53:22] your electricity bill at 30 cents a
+[53:23] kilowatt hour is made up of roughly you
+[53:26] know like a third for production a third
+[53:29] for distribution and uh transmission and
+[53:32] a third for other stuff like retail and
+[53:34] stuff like that so you're within the
+[53:36] cost of the wholesale the current
+[53:37] wholesale cost at $100 $100 a megawatt
+[53:39] hour is like 10 cents a kilowatt
+[53:41] kilowatt which is roughly in line with
+[53:42] what you're paying at the moment or you
+[53:44] know like r that so so you're not
+[53:46] talking so this whole thing of like you
+[53:49] know we've got a grid that's like a huge
+[53:50] amount of Renewables in there with
+[53:52] storage when you divide it by the total
+[53:54] production it's actually not that much
+[53:56] so so of course this is this is just the
+[53:58] plan so um whether whether the market
+[54:01] can actually achieve this plan and make
+[54:04] money that's that's for the that's for
+[54:06] the for the for the a to kind of monitor
+[54:10] through their um through their programs
+[54:12] yeah if we can
+[54:13] actually build build all these projects
+[54:16] and all the transmission that we need
+[54:18] that uh kind of Monday and things seems
+[54:20] with the challenge at the moment okay we
+[54:22] got to have to yeah sorry one last
+[54:26] we can put the link of the public page
+[54:28] in here and we'll actually have the
+[54:29] actual the live stream video embedded in
+[54:32] there so people can watch the video and
+[54:33] then play with the numbers whatever they
+[54:34] feel like yeah yeah that's that's the
+[54:37] coolest thing about this is that people
+[54:38] can can get in and do it themselves and
+[54:40] you can you know you can always trust
+[54:42] something much more when you you put in
+[54:45] something that you know and you get the
+[54:47] expected answer and then change things
+[54:49] and I I find a much more intuitive
+[54:51] understanding by doing it myself than
+[54:53] from you know just taking CS
+[54:56] reports word for it
+[55:00] exactly yeah okay well um yeah thanks
+[55:04] thanks a lot we could always talk for
+[55:06] for longer um heaps of people tuning in
+[55:09] for a live one especially the time of
+[55:11] day you know it's going to be mostly
+[55:12] Australians watching probably the most
+[55:14] comments I've ever seen heaps of
+[55:16] comments about small modular reactors
+[55:18] and I am um planning a video on uh smrs
+[55:22] and maybe the same video maybe separate
+[55:25] video on um
+[55:27] uh like Advanced reactor designs um yeah
+[55:30] I don't know why I've got so much
+[55:31] nuclear content in the pipeline at the
+[55:33] moment um I complain about talking about
+[55:35] it all the time but um got lots of
+[55:36] content plans so keep an eye out for
+[55:39] them um yeah and I just need to once
+[55:42] again thank the sponsor um weathergard
+[55:45] they also have a great Tech newsletter
+[55:47] and a podcast that I co-host with Alan
+[55:49] Hall and Joel Saxon me each week and the
+[55:51] links are in the description we talk
+[55:53] about all kinds of clean energy Tech
+[55:54] news um the latest episode actually has
+[55:57] a really interesting technology in it uh
+[56:00] there's a company that's got this
+[56:02] approach where they're trying to use the
+[56:03] carbon within structures so carbon fiber
+[56:06] in a wind turbine blade for example to
+[56:07] actually store um electricity like use
+[56:10] it as a battery so yeah that's it's kind
+[56:13] of a bit funny there's not too many
+[56:14] details out there but in the podcast
+[56:16] episode we we talk through how that
+[56:18] might work and whether it's a good idea
+[56:20] and um some of the challenges they might
+[56:22] might face it's not yeah the first place
+[56:24] I would think to store electricity and
+[56:26] something that's you know rotating
+[56:27] around it's a big pain to get
+[56:29] electricity in and out of a wind turbine
+[56:31] blade um but anyway so yeah check that
+[56:34] out um thanks as always to engineering
+[56:37] with Rosie patreon team and you can sign
+[56:39] up the link is in the
+[56:41] description thanks mostly to John um and
+[56:45] yeah send him a donation because you
+[56:47] know provides his public this public
+[56:50] service for free um yeah have you got a
+[56:53] link on key numbers where you can donate
+[56:55] or if you don't
+[56:57] get with me yeah um or if you yeah if
+[57:00] you need key number Services then get in
+[57:02] touch but yeah thanks thanks so much
+[57:04] this has been a yeah a really good one
+[57:06] and I've really loved reading the
+[57:08] comments as well they've been especially
+[57:10] busy today so see you next time thanks
+[57:13] everyone

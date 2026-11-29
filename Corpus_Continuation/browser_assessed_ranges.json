@@ -1,0 +1,42 @@
+{
+  "6vRduf9uVPw": [
+    [2,16,["Low-carbon electricity","Reliability","Rationalization"],"The answer links low operating emissions and stable supply to avoided fossil generation; causal displacement supports the climate claim."],
+    [17,30,["Low-carbon electricity","Rationalization"],"In the nuclear comparison, the response challenges biomass carbon neutrality through combustion and recapture reasoning."]
+  ],
+  "QK_0UVYfBY4": [
+    [6,17,["Safety and health","Rationalization"],"The hydrogen-generation mechanism at Fukushima explains why different cladding materials are being developed."],
+    [18,25,["Safety and health","Empirical observations and experiments"],"Describes a concrete steam-oxidation experiment on zirconium alloys under accident-like conditions; no test outcome or demonstrated safety gain is invented."]
+  ],
+  "oxwopcYI5hc": [
+    [2,13,["Low-carbon electricity","Radioactive waste","Statistics and quantitative comparisons","Rationalization"],"Contrasts operating carbon emissions with long-lived waste across the fuel cycle, including a stated storage timescale."],
+    [14,28,["Low-carbon electricity","Unsustainable","Rationalization"],"The answer explicitly calls nuclear not a sustainable energy source while acknowledging carbon-free operation; unresolved adverse effects are the justification. The overall position is stated, not inferred from criticism alone."]
+  ],
+  "1Uy6aGhaYqA": [],
+  "Fc29y3tyP4M": [
+    [0,28,["Safety and health","Mythopoesis","Rationalization"],"A childhood account of family fear during Three Mile Island culminates in a lesson about technical communication and trust. The appeal to being the smart person is criticized rather than adopted as authority. Childhood memory is not professional scientific experience."]
+  ],
+  "EKszV0ipCnk": [
+    [0,6,["Authorization"],"The speaker introduces his professorial role and university as the basis for presenting reasons against new nuclear; credentials function as a warrant in this context."],
+    [7,12,["Economic viability","Low-carbon electricity","Statistics and quantitative comparisons","Rationalization"],"Compares delivery times and argues that new nuclear misses the stated climate-action window."],
+    [13,19,["Economic viability","Radioactive waste","Statistics and quantitative comparisons","Rationalization"],"Uses comparative electricity costs and stated waste/cleanup costs to argue against new construction. The caption's dollar amounts are retained without correction or factual endorsement."],
+    [20,22,["Low-carbon electricity","Statistics and quantitative comparisons","Rationalization"],"A numerical emissions comparison challenges the zero-emissions claim."],
+    [23,28,["Rationalization"],"Claims civilian nuclear expansion and transportable reactors increase proliferation risk. No dedicated proliferation code exists; it is not forced into fuel-supply security."],
+    [29,30,["Safety and health","Statistics and quantitative comparisons"],"Uses an asserted meltdown proportion as evidence of risk."],
+    [31,35,["Radioactive waste","Statistics and quantitative comparisons"],"Claims distributed spent-fuel storage creates long-term leakage risk."],
+    [36,37,["Water and resource use","Safety and health","Rationalization"],"Links underground uranium mining and radon decay to miners' lung-cancer risk."],
+    [38,44,["Economic viability","Low-carbon electricity","Radioactive waste","Safety and health","Statistics and quantitative comparisons","Rationalization"],"Synthesis combines delay, cost, pollution and hazard comparisons to reject new nuclear. General rejection is not automatically coded as an explicit overall sustainability classification."]
+  ],
+  "ME14hbgrX0Q": [
+    [0,5,["Authorization"],"Self-identification as a Stanford professor frames the response's authority."],
+    [6,30,["Water and resource use","Economic viability","Statistics and quantitative comparisons","Rationalization"],"Numerical electrification and energy-demand comparisons include the avoidance of uranium extraction and processing. Mechanisms, rather than an identifiable named model in the spoken passage, justify the claimed saving."],
+    [31,52,["Low-carbon electricity","Water and resource use","Economic viability","Statistics and quantitative comparisons","Rationalization"],"Compares health/climate costs and land demands for the alternative energy pathway introduced against fossil fuels and uranium; these are comparative pathway claims, not nuclear-specific causal estimates."]
+  ],
+  "c-AmonqiOEs": [
+    [0,12,["Water and resource use","Radioactive waste","Safety and health","Justice and intergenerational impacts"],"Describes contamination, illness and environmental-justice concerns in the Navajo Nation; the following passage links the mines to weapons and nuclear power."],
+    [13,46,["Water and resource use","Radioactive waste"],"Explains uranium recovery from mine residues and remaining radioactive dirt."],
+    [47,61,["Radioactive waste","Published studies and assessments","Empirical observations and experiments","Standards of evidence and disciplinary boundaries","Rationalization"],"Invokes a named contractor study and a claimed failure to meet Navajo background-radiation standards to challenge licensing. Allegations are coded as the speaker's claims, not independently established facts."],
+    [62,82,["Professional experience","Standards of evidence and disciplinary boundaries","Rationalization"],"Invokes experience reading environmental reviews to challenge the assessment's length and turnaround."],
+    [83,108,["Water and resource use","Radioactive waste","Rationalization"],"Uses the licensing and feedstock-reclassification sequence to argue that extraction was presented as cleanup."],
+    [109,134,["Water and resource use","Radioactive waste","Empirical observations and experiments","Uncertainty and limitations","Statistics and quantitative comparisons","Rationalization"],"Questions the scale and duration of reported testing and uses those limits to challenge the cleanup rationale."]
+  ]
+}

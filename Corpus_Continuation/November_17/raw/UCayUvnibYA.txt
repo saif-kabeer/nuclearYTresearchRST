@@ -1,0 +1,1385 @@
+YouTube transcript
+Video ID: UCayUvnibYA
+Language: en
+Captions: auto-generated
+
+[0:00] Uh I'd like to welcome everybody to this
+[0:03] next presentation in the community of
+[0:05] practice webinars.
+[0:07] Uh the riskinformed performance-based
+[0:10] principles and policy committee RP3C of
+[0:13] ANS has been putting on these events for
+[0:16] the past 5 years. Presentations and
+[0:19] recordings of the events are available
+[0:22] to the public at the ANS website under
+[0:25] the tab RP3C.
+[0:29] There are now over 50 such recordings
+[0:32] available.
+[0:34] The purpose of these webinars is to
+[0:36] offer practitioners of concepts and
+[0:39] methods related to risk informed and
+[0:42] performance-based approaches RIBB we
+[0:46] call it a chance to share their
+[0:48] knowledge and experience.
+[0:50] I would expect that such practice is
+[0:53] used for implementing nuclear technology
+[0:57] and evaluating its safety and
+[1:00] effectiveness.
+[1:02] The purpose of RP3C is to help modernize
+[1:06] ANS standards.
+[1:08] The Nuclear Energy Innovation and
+[1:10] Modernization Act NEMA of 2019
+[1:15] associated modernization with RIPB
+[1:19] approaches.
+[1:21] Congress reiterated and reinforced the
+[1:24] idea of using RIPB
+[1:27] in the advance act of 2024.
+[1:32] There's growing realization within the
+[1:34] nuclear community that conventional
+[1:38] prescriptive and deterministic
+[1:40] approaches are not going to support
+[1:43] increasing use of nuclear technology to
+[1:46] play its rightful role for the benefit
+[1:49] of society.
+[1:51] Socializing alternative approaches
+[1:54] could drive changes in industry and
+[1:58] regulatory practices.
+[2:01] ANS offers the COP files on its website
+[2:06] to serve as a knowledge repository
+[2:10] of the experience from a wide range of
+[2:13] practitioners in the field. We hope that
+[2:16] more people will use this knowledge base
+[2:20] to speed up needed changes in the
+[2:24] state-of-the-art
+[2:25] as well as the state of practice.
+[2:29] These events are generally scheduled for
+[2:32] the last Friday of a month. Today we
+[2:36] will hear from Tim Sandy who will
+[2:39] introduce himself and the subject of his
+[2:42] presentation.
+[2:44] Thank you and take it away, Tim.
+[2:51] Great. Thank you. Yeah, my name is Tim
+[2:53] Sandy. Uh I'm a senior manager
+[2:55] responsible uh for PRA and risk informed
+[2:58] engineering in the nuclear services
+[2:59] group at Intercon. Um my first uh
+[3:03] involvement with risk applications was
+[3:06] about 15 years ago. Uh I was actually
+[3:08] one of the the team members responsible
+[3:11] for developing a risk informed approach
+[3:14] for GSI 191 the emergency core cooling
+[3:17] system strainer performance evaluation
+[3:20] uh that was piloted by South Texas and
+[3:24] uh as part of that approach we actually
+[3:27] were able to show that it wouldn't be
+[3:30] necessary to um completely replace all
+[3:33] the insulation and containment which
+[3:35] would have cost on the order of $50
+[3:36] million and a couple hundred gramm of
+[3:38] dose. And it was um it was really an
+[3:42] incredible achievement. And several
+[3:44] other plants followed a risk-informed
+[3:46] approach. And even the plants that
+[3:47] continue to address the issue
+[3:49] deterministically were able to close it
+[3:52] much more easily because the
+[3:54] risk-informed approach showed that um
+[3:56] there was a significant amount of
+[3:58] conservatism in the deterministic
+[4:00] methods and it it was not a risk
+[4:01] significant issue anymore based on the
+[4:04] changes that plants had made over the
+[4:06] years. So that that really got me
+[4:09] excited about other areas that we could
+[4:11] apply uh riskinformed methods to. And
+[4:14] here about 15 years later now I'm I'm
+[4:17] the uh leader of of Intercon's P group.
+[4:20] And I I just love my job. I love what
+[4:22] I'm able to do. Um I've been involved in
+[4:25] risk informed security for about five
+[4:27] years now as a member of the JCNRM
+[4:30] security working group which I'll I'll
+[4:31] talk about a little bit more.
+[4:34] Uh so in my presentation I'm going to
+[4:36] kind of cover uh what the the security
+[4:39] working group is and our our objectives
+[4:41] and our progress so far. Um I'm going to
+[4:44] talk about a white paper for risk
+[4:47] informed security uh for the framework
+[4:49] for risk informed security uh that was
+[4:52] recently developed by the security
+[4:54] working group. I'm going to make a case
+[4:56] for quantifying attack likelihood which
+[4:58] is probably the most controversial
+[4:59] aspect of risk informed security and
+[5:02] leave you with some key points to
+[5:04] consider.
+[5:08] So um ASME and ANS have a joint
+[5:11] committee on nuclear risk management
+[5:12] which is responsible for developing P
+[5:15] standards within JCNRM is the
+[5:18] subcommittee on risk applications which
+[5:20] I'm also a member of. uh SCORA does not
+[5:23] uh actually develop any standards uh but
+[5:26] rather is is more of an advisory uh
+[5:28] subcommittee uh responsible for um for
+[5:32] supporting other organizations with risk
+[5:34] applications providing expert reviews
+[5:37] and and comments and things like that.
+[5:39] Um about seven years ago or so uh there
+[5:43] was some discussion about uh risk
+[5:45] informing security and a desire to form
+[5:48] a working group to develop guidance for
+[5:51] that. And so the security working group
+[5:53] was formed at that point. Um and uh it
+[5:57] it is not developing standards. The the
+[5:59] mission is to develop guidance for how
+[6:01] to risk inform physical and cyber
+[6:03] security.
+[6:06] I I joined it after it had already
+[6:08] started. Um I became a member back in
+[6:11] 2020. Uh and over time our our progress
+[6:15] was actually kind of slow. Uh we we were
+[6:19] developing some documentation but we had
+[6:20] kind of uh bit off more than we could
+[6:23] chew in terms of developing the overall
+[6:25] guidance. Um our mission uh for the
+[6:28] guidance is basically uh find a way to
+[6:31] improve the effectiveness and efficiency
+[6:33] of nuclear facility physical and cyber
+[6:36] security programs by applying the risk
+[6:38] methods that we know well from safety
+[6:41] applications.
+[6:42] And also um we want to integrate uh
+[6:46] safety and security risk together so
+[6:49] that we can make more uniform decision
+[6:53] um decisions using the insights that we
+[6:56] gain. Um basically a way to be able to
+[6:59] compare apples to apples uh the risk
+[7:02] from safety versus the risk from
+[7:04] physical security versus the risk from
+[7:06] cyber security and be able to make the
+[7:08] right decisions based on that
+[7:10] information.
+[7:14] So um I would say roughly a year and a
+[7:17] half maybe two years ago uh we started
+[7:20] uh through the process of developing a
+[7:23] white paper for the framework. Um one of
+[7:25] the things that we we had realized from
+[7:27] our initial efforts is that we need to
+[7:29] be able to focus better on the stuff
+[7:32] that that's really important and we had
+[7:34] lots of ideas of different pieces but we
+[7:36] wanted to be able to bring those
+[7:37] together and show how they all fit
+[7:39] together. um so that it the pieces make
+[7:42] more sense. So this white paper which
+[7:45] was released earlier this year um
+[7:47] basically has two purposes. One is a
+[7:50] communication tool with um various
+[7:52] stakeholders uh including this group um
+[7:55] to be able to explain what it is that
+[7:57] we're trying to do and and how we're
+[7:59] going about it. And the other is an
+[8:01] internal purpose for the working group
+[8:03] to basically uh be able to identify um
+[8:07] what the pieces are and which um which
+[8:10] pieces we should be working on as
+[8:12] priorities.
+[8:18] Our scope within the security working
+[8:20] group is very broad. It encompasses all
+[8:23] nuclear facilities. So that's power
+[8:25] plants, fuel processing facilities, test
+[8:27] reactors, basically any type of of
+[8:29] nuclear facility falls within our
+[8:32] charter. Um we also are looking at
+[8:36] physical security, cyber security and
+[8:39] combined physical and cyber attacks and
+[8:42] we're considering a range of potential
+[8:44] consequences.
+[8:45] Public health and safety is obviously
+[8:47] one of the most important ones. uh
+[8:49] radiological release. Um but also uh
+[8:53] there are potential financial
+[8:55] consequences that that we might be
+[8:57] concerned about whether that's property
+[8:59] damage or uh loss of power generation or
+[9:03] other things like that. And there may be
+[9:05] other consequences as well maybe just
+[9:07] loss of life uh that's not necessarily
+[9:09] directly related to radiological
+[9:11] release.
+[9:13] Um in addition uh we have not yet
+[9:17] developed the guidance for um risk
+[9:20] informing security and it's likely that
+[9:24] um the guidance that we end up
+[9:25] developing will include some combination
+[9:27] of qualitative and quantitative methods.
+[9:31] So based on that our our framework has
+[9:34] to be defined at a relatively high level
+[9:37] to address that broad scope to be able
+[9:39] to address the qualitative and
+[9:40] quantitative methods. The fact that um
+[9:43] power plants have P models but fuel
+[9:45] processing facilities do not. Typically
+[9:48] um physical and cyber security uh have
+[9:52] some overlapping terminology but they
+[9:53] also have some unique terminology. Uh
+[9:56] and our framework needs to to encompass
+[9:59] all of that. So sometimes you may not
+[10:01] see a specific term that you're used to
+[10:03] seeing as a a cyber security expert or a
+[10:06] physical security expert or a a P
+[10:08] expert, but that was intentional to
+[10:11] basically be able to have a broad enough
+[10:14] framework that covers all those things.
+[10:16] We also didn't want to make the
+[10:18] framework so high level and broad that
+[10:19] it really didn't have any any meaning.
+[10:21] We want to to be able to clearly show
+[10:24] how the pieces fit together and and
+[10:26] where where each um element fits as
+[10:30] we're developing things.
+[10:35] I'd also like to kind of cover the
+[10:38] fundamental risk assessment principles
+[10:39] that are the foundation for the
+[10:41] framework. And I think for this audience
+[10:43] probably these things are are very
+[10:44] familiar uh to most of you. um but uh
+[10:48] just want to go over them uh briefly. So
+[10:51] first of all uh the risk triplet is
+[10:53] important uh as the quantitative
+[10:56] definition of risk. What can go wrong?
+[10:58] How likely is it and what are the
+[10:59] consequences?
+[11:01] And likelihood specifically has been a
+[11:04] key point of contention because um it
+[11:09] has not typically been assessed as part
+[11:11] of deterministic security assessments.
+[11:14] Um, as most of you know, there are two
+[11:17] elements to likelihood. You have the
+[11:18] likelihood of an initiating event, which
+[11:20] for security would be basically the
+[11:23] attack likelihood, and then you have the
+[11:25] likelihood of a series of subsequent
+[11:27] failures that could result in the
+[11:29] undesired consequence. Both those things
+[11:31] are really important as we'll talk about
+[11:33] in in some later slides. There's already
+[11:36] been a lot of work done on that second
+[11:38] element of of the probability of
+[11:40] failures. um definitely for for safety
+[11:43] in our P models, but also for security.
+[11:47] Uh and so the likelihood of of the
+[11:48] initiing event, the attack likelihood is
+[11:50] really kind of one of the the key
+[11:52] elements that is um is most challenging
+[11:55] to address.
+[11:57] Another uh fundamental principle is that
+[12:00] a risk-informed approach should be
+[12:02] realistic. uh and we should avoid
+[12:07] conservatism or if we need to use some
+[12:09] conservatism we should use it with
+[12:11] caution. The reason for that is that
+[12:14] conservatism masks uh the real risk
+[12:17] contributors. If we evaluate something
+[12:20] realistically
+[12:21] uh we can uh identify what is um
+[12:25] impacting uh the risk significance most
+[12:29] significantly. Whereas if you use
+[12:31] conservatism, you may you might see
+[12:33] something that you say, "Well, this has
+[12:34] the most risk impact, but it may just be
+[12:37] the area where you added the most
+[12:38] conservatism and some other area where
+[12:40] you added less conservatism may be the
+[12:43] real risk driver. So it's important for
+[12:45] us to understand that. Um, but when we
+[12:48] do that, we we don't have perfect
+[12:49] knowledge of what reality is and so we
+[12:52] have to directly assess the uncertainty
+[12:54] as part of a risk informed application.
+[12:58] And then uh finally uh it's important
+[13:01] for us to focus on the ultimate
+[13:02] consequence of concern. For example, if
+[13:05] we're considering the health and safety
+[13:06] of the public, we want to know uh the
+[13:09] likelihood of radiological release uh as
+[13:12] opposed to an intermediate consequence
+[13:14] like um the the likelihood of an
+[13:17] adversary accessing a restricted area.
+[13:19] If an adversary gets to a place they're
+[13:21] not supposed to be, that's probably a
+[13:23] bad day for for the security manager and
+[13:26] his team. But it's not necessarily um
+[13:29] something that that would result in
+[13:31] radiological release. There may be
+[13:33] several other things that the adversary
+[13:35] would have to accomplish before the
+[13:38] release happens. And taking those other
+[13:41] things into account gives you a better
+[13:43] perspective of what the overall risk is.
+[13:49] One other thing I want to talk about
+[13:51] before showing you the framework itself
+[13:53] is um what a framework is. So the
+[13:55] dictionary defines it simply as a
+[13:57] supporting structure around which
+[13:59] something can be built. Basically it
+[14:01] defines the essential elements and shows
+[14:03] how those elements fit together. If you
+[14:06] picture the frame of a house um you can
+[14:08] walk through it. You can see uh how the
+[14:11] rooms connect together, where the living
+[14:13] room's going to go, where the kitchen's
+[14:14] going to go in the bedrooms. Uh you can
+[14:16] picture uh the plumbing uh where that's
+[14:19] going to come in. It doesn't tell you
+[14:21] everything. You don't know if the
+[14:22] finishing materials are going to be uh
+[14:24] really high-end expensive ones or or
+[14:27] inexpensive materials, but you can get a
+[14:30] pretty good picture of what the final
+[14:32] product will be. That's basically what
+[14:35] what we're trying to accomplish with the
+[14:37] risk informed security framework as
+[14:39] well.
+[14:40] I added this quote from the Journal of
+[14:43] Environmental Studies and Sciences that
+[14:45] I thought was really good and
+[14:46] specifically this last sentence I I
+[14:49] really like. Although most frameworks
+[14:51] are likely to have shortcomings, flaws,
+[14:53] or controversial features, the fact that
+[14:55] they motivate engagement around common
+[14:57] problems, and stimulate scholarly
+[14:59] engagement is a value of its own. So,
+[15:02] we're not claiming that the framework
+[15:04] we've developed is perfect, and there
+[15:06] may be changes and tweaks that we make
+[15:08] to it as we continue down the path of
+[15:11] developing guidance, but what this
+[15:14] paragraph says has already um proven
+[15:17] itself in the work that we've done.
+[15:19] We've had a lot of really good scholarly
+[15:21] engagement within the security working
+[15:24] group as we've debated whether elements
+[15:26] should or should not be included in the
+[15:28] framework and how they fit together. And
+[15:30] it's also been very useful for um
+[15:34] discussion purposes with other
+[15:36] stakeholders outside of the working
+[15:37] group.
+[15:42] So this is what we've got for the
+[15:44] framework. It's relatively simple. Um we
+[15:47] we uh tried to identify what all the
+[15:49] essential elements are and I'll step
+[15:51] through each one of these. Um I'm not
+[15:54] going to start at the top left though.
+[15:56] I'm going to actually start uh with
+[15:57] consequences.
+[15:59] Um and the reason for that so
+[16:01] consequences is basically just the
+[16:03] undesired outcome that you're assessing.
+[16:05] Uh so um with our safety P models, the
+[16:09] consequences that we typically consider
+[16:11] are core damage and large early release.
+[16:13] And so that might be the consequence you
+[16:15] care about for security or or might be
+[16:17] some other consequence. But why is that
+[16:19] important to think of first? Because the
+[16:22] targets and threats that you have are
+[16:24] dependent on the consequences that you
+[16:26] care about. If you're looking at
+[16:28] radiological release, there's a certain
+[16:30] set of things that an adversary could do
+[16:32] that could cause radiological release.
+[16:34] On the other hand, if you're considering
+[16:37] uh generation risk assessment, there's a
+[16:39] certain set of things that the adversary
+[16:40] could do to cause the power plant to to
+[16:43] go down either for a a limited period of
+[16:46] time or maybe permanently. Um so those
+[16:48] consequences are are very important to
+[16:52] identify upfront.
+[16:55] The threats basically just represents
+[16:57] your classes of adversaries. Who is um
+[17:00] who is it that wants or might want to
+[17:01] attack your plant or your facility? Uh
+[17:04] it could be a terrorist group. It could
+[17:06] be a a disgruntled employee. It could be
+[17:08] a criminal. Um identifying those classes
+[17:11] of adversaries and their capabilities,
+[17:14] their knowledge of the facility, uh
+[17:16] tools and equipment they've got, all of
+[17:18] that is important uh to be able to
+[17:21] define um the scenarios that you need to
+[17:23] assess.
+[17:29] So the the targets um represent the
+[17:32] system structures and components as well
+[17:34] as the operator actions that need to be
+[17:37] protected to prevent the consequence
+[17:38] that you care about from occurring. Um
+[17:41] so that um that could include a lot of
+[17:45] the things that are modeled in an
+[17:47] existing P for a power plant. Um but
+[17:50] basically you're you're identifying what
+[17:52] it is that uh you would need to protect.
+[17:56] Uh taking the the threats and targets
+[17:58] and combining those uh basically gives
+[18:02] you a set of scenarios that you need to
+[18:05] consider and the scenarios box and and
+[18:08] three of the other boxes are highlighted
+[18:10] blue. Um basically the reason for that
+[18:12] is that for each scenario you need to
+[18:14] evaluate that scenario um consistently
+[18:18] from the initiator the attack um uh
+[18:22] point up to the answer does it lead to
+[18:25] the consequence you care about. So
+[18:27] you're looking at security effectiveness
+[18:29] you're looking at facility response and
+[18:30] you're determining some likelihood of
+[18:32] proceeding to the consequence. Once you
+[18:35] finish that for one scenario, you move
+[18:36] to the next scenario and you basically
+[18:38] repeat that process.
+[18:42] The security posture is essentially
+[18:44] everything that you're doing to protect
+[18:45] the facility. Uh so it includes the
+[18:48] number of guards you have, how they're
+[18:50] armed, uh the fences and and doors and
+[18:53] card readers, your detection equipment,
+[18:55] your cameras and sensors and things like
+[18:57] that. All of that goes into the security
+[19:00] posture for the facility which is a
+[19:02] direct input for security effectiveness.
+[19:06] Um where security effectiveness is
+[19:08] essentially an assessment of the
+[19:10] likelihood that the adversary will
+[19:11] either partially or fully accomplish
+[19:13] their objectives. So, if they're trying
+[19:15] to um take out a certain target set, how
+[19:19] likely is it that they take out some
+[19:21] elements of the target set or all of the
+[19:23] elements of the target set, which is
+[19:25] really based on on the definition of the
+[19:28] scenario as well as your security
+[19:29] posture.
+[19:32] The uh dividing line between security
+[19:34] effectiveness and facility response is
+[19:36] really the the adversary neutralization.
+[19:39] Once you've neutralized the adversary,
+[19:41] you're able to say, "Okay, this is what
+[19:43] they accomplished before they were
+[19:44] neutralized. Now, what happens from
+[19:47] there?" If they took out um say three
+[19:50] out of four elements in a target set,
+[19:53] there's some likelihood that the fourth
+[19:55] element may fail randomly. Um and so
+[19:58] that's something that can be assessed
+[20:00] with an existing P model for a power
+[20:02] plant. Uh and so that that would be
+[20:05] basically the facility response piece
+[20:07] looking at um at that likelihood of
+[20:10] progressing to the consequence you care
+[20:13] about um following the the adversary
+[20:15] neutralization.
+[20:17] On the flip side, maybe the adversary
+[20:19] took out the entire target set, but
+[20:22] based on some analysis, you say, well,
+[20:24] it's going to be a an extended period of
+[20:26] time before I have radiological release,
+[20:29] and there are some mitigative actions I
+[20:31] can take that would prevent that
+[20:32] release. And so that would also uh be
+[20:35] considered as part of the facility
+[20:36] response assessment.
+[20:40] So the next element is attack likelihood
+[20:43] which is essentially equivalent to your
+[20:45] initiating event frequency for a safety
+[20:47] P model. Typically in a PRA model you
+[20:50] see the initiing event frequency upfront
+[20:53] that feeds into the scenario that feeds
+[20:55] into the the assessment. We
+[20:58] intentionally put it where we did
+[21:00] because you can postulate a bunch of
+[21:03] scenarios and you can evaluate each
+[21:05] scenario for the probability of of
+[21:08] leading to the consequence without
+[21:10] knowing the likelihood of the attack.
+[21:12] However, when you're trying to compare
+[21:14] scenarios to each other, you really need
+[21:16] to know the attack likelihood to be able
+[21:18] to compare apples to apples the risk
+[21:20] from one scenario versus another. For
+[21:22] example, if you have a DBT level attack,
+[21:25] maximum DBT level by say a terrorist
+[21:28] group, that's going to have probably a
+[21:31] higher likelihood of of proceeding to
+[21:34] radiological release compared to a
+[21:37] single insider. However, if the single
+[21:39] insider um is 100 times more likely to
+[21:44] to make the attack than that DBT level
+[21:47] um attack, that changes your
+[21:50] perspective. uh when you are looking at
+[21:53] the risk results. Um so we showed it
+[21:56] basically just as an input for results
+[21:58] ranking and prioritization
+[22:00] which is essentially just a comparison
+[22:03] of the scenario results uh in order to
+[22:05] gain the insights needed for risk
+[22:07] informed decision-m and what are we
+[22:09] making decisions on? We're we're really
+[22:11] making decisions on the security
+[22:12] posture. Is there something that we can
+[22:14] do to improve it? Can we reduce
+[22:16] unnecessary uh security measures that
+[22:19] aren't really significantly reducing
+[22:21] risk but have high cost? So, we were
+[22:23] able to do things more efficiently. Are
+[22:25] there some areas where we we have weak
+[22:27] security that we didn't didn't
+[22:29] previously know about, but the risk
+[22:30] informed evaluation revealed that to us
+[22:33] and and so we can beef that up. So,
+[22:35] that's really where we're making our
+[22:36] decisions.
+[22:38] Um there is also a a dash line from
+[22:41] security posture to attack likelihood.
+[22:43] The reason for that is uh the deterrence
+[22:46] factor for physical security
+[22:48] specifically.
+[22:50] If you have an adversary that um is
+[22:52] thinking about attacking the plant, if
+[22:54] that plant is heavily defended, they
+[22:56] might think twice because there's a good
+[22:58] chance they would lose their life trying
+[22:59] to attack it. Whereas, if you say,
+[23:02] "Well, I'm very secure and and my risk
+[23:04] is low, so I'm going to reduce my
+[23:06] security posture." that may um encourage
+[23:10] an adversary to make the attack if they
+[23:12] see that the the facility is not as
+[23:14] heavily guarded. So that's something
+[23:16] that does need to be directly assessed.
+[23:18] It's different from the way that we do
+[23:19] safety P um but it it needs to be
+[23:22] accounted for for risk informed
+[23:24] security.
+[23:29] So the framework is done now. Um but
+[23:33] there are are there's still a lot of
+[23:35] work left for the the working group to
+[23:37] do. Um one thing I wanted to point out
+[23:39] is that there are a lot of methods and
+[23:41] tools that currently exist for many
+[23:43] elements of the framework. For example,
+[23:45] we've got good security effectiveness
+[23:48] software that can be used for um
+[23:51] determining the probability of a a
+[23:54] physical adversary being successful in
+[23:56] their attack. We also have good P models
+[23:59] that can be used for the facility
+[24:01] response assessment. We don't have to
+[24:02] develop a new security PR to be able to
+[24:05] do that. And we don't want to reinvent
+[24:07] the wheel on things that that already
+[24:09] have good tools, but we do need guidance
+[24:13] to be able to address the gaps and show
+[24:15] how methods can be properly interreed
+[24:17] versus assessment.
+[24:20] Um there's again a lot of work left to
+[24:22] be done. Um, so we uh purposely chose to
+[24:26] narrow our our near-term focus and look
+[24:29] specifically at commercial power
+[24:30] reactors that includes both the existing
+[24:32] fleet as well as advanced reactors and
+[24:34] SMRs. Still a very um I would say
+[24:38] challenging scope there, but um it
+[24:42] eliminates some aspects of of things.
+[24:44] for example, um, uh, essentially all
+[24:47] power plants have a a P model, so we
+[24:50] don't have to really discuss as much
+[24:52] what you would do for a facility that
+[24:54] maybe has some other type of risk
+[24:56] assessment that's not P. Um, and then we
+[24:59] also chose to focus on the health and
+[25:00] safety of the public, specifically
+[25:02] radiological release due to sabotage.
+[25:05] um doesn't mean that that other types of
+[25:08] facilities or that uh theft of special
+[25:11] nuclear material or other types of
+[25:14] consequences, all of those things are
+[25:16] important and things that I I believe do
+[25:18] need to be addressed in the long term.
+[25:20] But by narrowing our focus, it gives us
+[25:23] um a smaller bite to chew uh to be able
+[25:26] to work through the methodology and
+[25:27] guidance.
+[25:29] We are still focusing on physical
+[25:32] security, cyber security and combine
+[25:34] combined physical and cyber attacks. Uh
+[25:36] we believe that's important because uh
+[25:39] there's a lot going on right now for the
+[25:41] the nuclear power industry with physical
+[25:43] and cyber security and we don't want to
+[25:46] develop a method that only works for
+[25:48] physical security and not cyber or vice
+[25:50] versa.
+[25:52] Um so what we're working on right now is
+[25:56] uh two elements uh that kind of fit
+[25:59] within uh the that overall approach. One
+[26:03] is attack likelihood which I believe is
+[26:06] the the hardest problem to solve and I
+[26:08] think that it's um there's a lot of
+[26:11] value in tackling that one early to see
+[26:13] if we can develop a good solution. It
+[26:16] may turn out that we can't and we need
+[26:18] to to shift gears a little bit and do
+[26:20] something that's um I I would say less
+[26:23] ideal. Uh but that would be good to know
+[26:25] sooner rather than later. So we are
+[26:26] actively working on attack likelihood
+[26:28] right now. And then the other area that
+[26:30] we're working on is scenario
+[26:31] development, which basically allows us
+[26:34] to wrap our arms around the problem. Um,
+[26:37] ranging from terrorists to to insider
+[26:40] threats um or criminals like being able
+[26:44] to say these are the scenarios that we
+[26:45] really care about and are important will
+[26:49] um will tell us how big the problem is
+[26:51] that we we need to address in the
+[26:52] guidance.
+[26:57] So I'm going to kind of shift gears a
+[26:59] little bit and focus specifically on
+[27:00] attack likelihood for the remainder of
+[27:02] this presentation. Uh as I mentioned
+[27:04] before, this is a challenging and
+[27:06] controversial topic. And um I I wrote a
+[27:10] a paper for the NS conference last week
+[27:13] um that uh if anybody is interested, I
+[27:16] can definitely get you a copy of that.
+[27:18] I'm not going to cover all the detail in
+[27:20] that paper, but I'm going to touch on
+[27:22] some of the highlights in this
+[27:23] presentation. Um, basically the bottom
+[27:25] line is that developing a robust
+[27:27] technical solution for attack likelihood
+[27:29] is difficult, but it's possible and it's
+[27:32] valuable. And so that's why I'm I'm
+[27:35] personally dedicating a a fair amount of
+[27:38] my time to be able to make that happen.
+[27:40] And I think it's going to allow us to
+[27:43] really do all all of the stuff for risk
+[27:44] informed security that we've been
+[27:46] talking about.
+[27:51] So kind of a little background of uh on
+[27:54] on uh kind of where we came from. So the
+[27:57] current fleet was designed and built
+[27:59] using deterministic methods with defense
+[28:02] and depth. We didn't have P models when
+[28:04] we first built most of the plants that
+[28:06] are operating today. And I would say
+[28:10] that th those methods the deterministic
+[28:12] methods and the defense and depth meth
+[28:14] methods were robust. We have very a very
+[28:17] safe nuclear fleet, but we can do
+[28:20] better. And and P showed that. When when
+[28:23] we first developed PRA models in the 80s
+[28:25] and and early 90s, we gained some
+[28:28] incredible insights that allowed us to
+[28:31] identify things that we can do better.
+[28:32] And um this figure from NEI
+[28:36] has core damage frequency on on the
+[28:38] y-axis. And you can see that there was a
+[28:41] significant drop in core damage
+[28:43] frequency based on those early insights.
+[28:46] And we continued to reduce uh safety
+[28:48] risk over time through the first risk
+[28:50] informed application maintenance rule
+[28:52] and numerous other risk informed
+[28:54] applications after that. So we've got
+[28:58] 30, 40, even 50 years of experience with
+[29:01] PRA for safety and um nobody nobody
+[29:06] argues with the value that we get from
+[29:08] P. Uh it has improved safety and it's
+[29:12] reduced cost and that's that and is
+[29:15] really important. It's not that we're
+[29:16] making a decision about are we safe or
+[29:18] do we save money. We're doing both.
+[29:21] we're we're becoming more safe and we're
+[29:23] saving more money by doing risk
+[29:25] applications. And the reason we can do
+[29:28] that is because we're focusing on what
+[29:29] matters most. So you look at security
+[29:33] and over the years there have been some
+[29:34] tweaks that have been done. People have
+[29:36] have tried to do refinements but it's
+[29:38] always deterministic and we don't have
+[29:41] the benefits um for security that we
+[29:44] have have gained for safety. So, um
+[29:47] really the goal is to be able to say how
+[29:50] can we um how can we reproduce what
+[29:52] we've done on the on the safety side for
+[29:56] security and get those same benefits.
+[29:59] Uh on this slide I'm going to talk a
+[30:01] little bit about um kind of the a
+[30:03] comparison between the deterministic and
+[30:05] probabilistic methods used for safety
+[30:07] and security. Uh on the deterministic
+[30:10] safety side, uh we have standard design
+[30:13] basis accident scenarios that have to be
+[30:15] addressed and they're evaluated based on
+[30:17] prescriptive rules and acceptance
+[30:19] criteria. For example, the single
+[30:21] failure criteria where you assume a
+[30:23] single active failure like one train
+[30:25] failure or things like that has to be in
+[30:28] included in a a safety analysis
+[30:32] because um we have an implicit
+[30:34] assumption that a design based accident
+[30:36] will occur. we end up focusing on the
+[30:39] bounding scenarios. So the the scenarios
+[30:42] basically cover anything up to and
+[30:43] including the DBA. But um because the
+[30:47] DBA is more likely to is a a bigger
+[30:51] challenge to the safety systems in
+[30:53] general, it gets more attention than the
+[30:55] the lesser challenges.
+[30:58] Um there are uncertainties in uh that
+[31:02] safety assessment, but they're
+[31:04] implicitly addressed through the use of
+[31:05] conservatism. So when we're evaluating a
+[31:08] large loca, we we use minimum water
+[31:11] levels and um maximum or minimum or
+[31:14] maximum temperature profiles depending
+[31:16] on what's more conservative and bounding
+[31:18] to be able to address that uncertainty.
+[31:22] If you look at the security side, it's
+[31:24] very similar. We have standard design
+[31:26] basis threat scenarios that are
+[31:28] evaluated using force onforce exercises
+[31:30] with prescriptive rules and acceptance
+[31:32] criteria. And again, we end up focusing
+[31:35] on the bounding scenarios due to the
+[31:37] implicit assumption that the DBT will
+[31:38] occur. If you have the full DBT level
+[31:41] attack, that's more likely to cause
+[31:44] radiological release than if you have
+[31:47] half the DBT uh trying to attack the
+[31:49] facility. So you you end up um I I kind
+[31:53] of call it like you're putting blinders
+[31:55] on and and you're you're focused on the
+[31:57] things that are showing up based on the
+[31:59] rules as the most risk significant and
+[32:02] potentially missing some stuff that that
+[32:04] may be bounded from an analytical
+[32:07] perspective but uh but could end up
+[32:09] being risk significant. And again we
+[32:12] address the uncertainties implicitly
+[32:14] through the use of conservatism.
+[32:17] On the safety side, we do safety P
+[32:20] models where we look at a wide range of
+[32:22] scenarios and we evaluate um those
+[32:25] scenarios uh including uh beyond design
+[32:28] basis events, but we look at uh things
+[32:31] that are are significantly less than
+[32:33] design basis including just a normal
+[32:35] react drip which does have the potential
+[32:37] to lead to core damage and radiological
+[32:40] release. and beyond design basis events
+[32:43] also as Fukushima showed us those have
+[32:45] the potential to lead radiological
+[32:47] release
+[32:49] in the P models we evaluate a
+[32:51] combination of active failures common
+[32:53] cause failures and human failures we're
+[32:56] not limiting ourselves to a single
+[32:57] active failure but we're looking at um
+[33:00] the fact that that combinations of
+[33:02] failures can and do occur and three
+[33:04] island was a good example of that where
+[33:06] you had multiple fail failures that
+[33:08] resulted in a core damage event and we
+[33:11] assess that based on the probabilities
+[33:12] of each of those types of failures.
+[33:15] We also directly uh estimate the
+[33:19] initiating event frequencies for each
+[33:21] type of initiator which is uh different
+[33:24] from what we do on the safety side where
+[33:25] we basically just assume that the
+[33:27] accident will occur. And because we're
+[33:30] evaluating things realistically rather
+[33:32] than conservatively, we have to
+[33:34] explicitly address the uncertainties.
+[33:38] On the security side, we don't currently
+[33:40] do security P. Um, but that doesn't mean
+[33:43] that we don't have any probabilistic
+[33:45] methods for security. We we do actually
+[33:47] have good uh security effectiveness
+[33:49] software that will give you the
+[33:52] probability of adversary success given
+[33:55] um that an attack is postulated to
+[33:58] occur. What we don't have is methods for
+[34:02] estimating attack frequencies. So that's
+[34:05] really what I I've identified as the
+[34:07] missing link. If we were able to solve
+[34:09] that one piece of it, we could
+[34:11] essentially do everything for risk
+[34:12] informed security that we do for safety.
+[34:16] Uh and again, we could um assess the
+[34:19] uncertainties explicitly using the same
+[34:21] types of methods that we use on the
+[34:23] safety side.
+[34:29] So already talked about this a little
+[34:30] bit but just to kind of reiterate the
+[34:33] quantitative definition of risk is
+[34:34] important as defined by Kaplan and
+[34:36] Garrick. What can go wrong? How likely
+[34:38] is it? What are the consequences?
+[34:41] Likelihood is a key element in that risk
+[34:43] triplet. And if you remove it, what
+[34:45] Kaplan Garrick said is that you no
+[34:47] longer have a risk assessment, you have
+[34:49] a hazard assessment. I think that's
+[34:51] important because uh there's been a lot
+[34:54] of debate over well can we solve the
+[34:56] attack likelihood problem? Maybe we
+[34:58] should just leave it out and and assess
+[35:00] things without attack likelihood
+[35:02] um or without likelihood at all. And I
+[35:06] would argue that you are potentially
+[35:08] changing the definition of risk by doing
+[35:10] that. You may be doing something that's
+[35:11] valuable that that helps uh to manage um
+[35:16] manage security and maybe even helps
+[35:18] reduce security risk, but you're really
+[35:21] not doing a risk assessment at that
+[35:22] point if you don't consider likelihood.
+[35:28] So I I think probably a lot of you are
+[35:30] very familiar with how likelihood is
+[35:32] used in safety applications but um
+[35:35] basically it's a a general term that
+[35:37] encompasses both frequency and
+[35:38] probability where frequency is a rate of
+[35:40] occurrence over a given period of time
+[35:42] and probability is a value between zero
+[35:44] and one. Uh both of those aspects of
+[35:47] likelihood are used in safety P models.
+[35:50] We have initiating event frequencies for
+[35:53] various initiators. And then we have uh
+[35:56] probabilities for basic event failures
+[35:59] like a a pump failing to start or run, a
+[36:01] valve failing to open. Um as well as
+[36:04] human failures and common cause
+[36:05] failures.
+[36:07] A lot of times I've I've heard people
+[36:09] say, well, it it's easy to to assess
+[36:12] likelihood in for safety uh P because
+[36:15] there's lots of data for security. You
+[36:18] don't have the data. So it's a lot it's
+[36:21] very difficult but that's not really a
+[36:23] true statement. It you can say it's easy
+[36:25] now because it's been done and accepted
+[36:28] but if you look at um some areas of of P
+[36:32] for example large LOCAS we can't use
+[36:35] statistical data because we've never had
+[36:37] a large LOCA occur. So you can't just
+[36:39] take the number of events that have
+[36:41] occurred over time and divide it by the
+[36:42] number of reactor years. um if if the
+[36:45] numerator is zero that doesn't give you
+[36:48] anything. So what has been done is um
+[36:51] local frequencies have been evaluated
+[36:53] through expert elicitation as documented
+[36:55] in new rig 1829. And if you look at that
+[36:58] new rig, there are large bands of
+[37:00] uncertainty. Uh there's orders of
+[37:03] magnitude difference in what the group
+[37:05] of experts thought the frequency would
+[37:07] be for large locas. Um, and so it's not
+[37:10] a it's not a a well settled science
+[37:13] where we know exactly what the frequency
+[37:15] is. It it's very uncertain. But even
+[37:18] with that uncertainty, we've been able
+[37:20] to gain very meaningful risk insights
+[37:22] for large locas and other events as
+[37:25] parts of as as elements in PRA models.
+[37:33] And I kind of want to illustrate that
+[37:34] with this table. This is from an actual
+[37:36] plant P model. I just took a a few of
+[37:39] the initiators that I thought were
+[37:41] relevant. Um, so we've got initiating
+[37:44] event frequency, a conditional core
+[37:46] damage probability. So assuming the
+[37:47] event occurs, what's the likelihood of
+[37:49] of having core damage? And if you
+[37:51] multiply those two columns together, you
+[37:52] get the core damage frequency
+[37:54] contribution.
+[37:55] So let's say that we don't have
+[37:57] initiating event frequency and all we've
+[38:00] got is this conditional core damage
+[38:01] probability. Well, you'd look at that
+[38:03] and you'd say, okay, so 10 - 7 - 5th -
+[38:07] 6. Oh my goodness. Reactor vessel
+[38:08] rupture 90% conditional core damage
+[38:11] probability. Well, that's that's huge.
+[38:14] That's my most significant initiator. I
+[38:16] probably need to do something about
+[38:17] that. But then you think about it and
+[38:20] you're like, well, okay, that's a a very
+[38:22] unlikely to event to occur. Um, it may
+[38:26] not even be credible. We're we're going
+[38:28] to um we're going to call this a beyond
+[38:32] design basis event which is is basically
+[38:35] what we do from a safety analysis
+[38:36] perspective. Reactor vessel rupture is
+[38:38] not considered as a design basis
+[38:39] accident. So we'll get rid of that one.
+[38:42] And what does what do we see in the rest
+[38:44] of the results? Well, we see that loss
+[38:46] of off-site power, medium and large
+[38:47] loca, those are the ones that are on the
+[38:50] order of 10 to the minus 5th um and and
+[38:53] u are are more risk significant than the
+[38:56] other events. So that tells you
+[38:58] something meaningful. Uh if those events
+[39:00] happen, uh there's a reasonably high
+[39:04] conditional core damage probability. But
+[39:06] now if you factor in the initiing event
+[39:08] frequencies, what do you see? You see
+[39:10] that reactor trip and loss of offsite
+[39:13] power are the two most significant
+[39:15] contributors with respect to core damage
+[39:18] frequency. And the other events are um
+[39:21] the the locas are a couple orders of
+[39:23] magnitude or even three orders of
+[39:25] magnitude or four less likely to occur.
+[39:28] Um and so those are are basically in the
+[39:32] weeds in terms of risk contribution
+[39:34] compared to the reactor trip and loss of
+[39:35] off-site power. So that's a very
+[39:38] significant insight. The other thing
+[39:39] you'll notice is that reactor vessel
+[39:42] rupture, it's lower than than reactor
+[39:44] trip and loss of off-site power, but
+[39:46] it's not a lot lower. it's still a a
+[39:48] fairly significant contributor to core
+[39:50] damage frequency. Those are meaningful
+[39:52] insights that you gain by having the
+[39:54] initiating event frequency and the the
+[39:56] types of insights that I I believe we
+[39:58] can gain on the security side from
+[40:01] quantifying attack likelihood as well.
+[40:05] So when we talk about attack likelihood
+[40:08] for for security applications, this has
+[40:11] been discussed for a long time. Um and
+[40:13] there are a lot of concerns that have
+[40:14] been raised. People will say well equip
+[40:17] equipment failures are intentional
+[40:19] rather than random. Uh so you can't just
+[40:22] use uh historical data. You also can't
+[40:24] use a simple Beijian approach uh to
+[40:27] estimate attack likelihood. Um an
+[40:30] adversary decision to attack is
+[40:32] dependent on the level of security the
+[40:34] deterrence factor which is different
+[40:36] from what we do for safety.
+[40:38] um attack likelihood changes over time
+[40:40] and may may be affected by political
+[40:42] decisions or other other factors that
+[40:45] could occur uh within countries or the
+[40:48] world. There's a high level of
+[40:50] uncertainty that could make it difficult
+[40:52] to achieve statistically meaningful
+[40:53] insights. And finally, the regulatory
+[40:56] requirements simply don't allow it. So
+[40:58] all of those are valid concerns and
+[41:02] things that that do need to be
+[41:03] addressed.
+[41:07] When people look at those concerns, they
+[41:10] generally form one of the following
+[41:12] conclusions.
+[41:13] Some people say it's an impossible
+[41:16] problem to solve. We just we can't do it
+[41:19] uh because it's impossible.
+[41:21] Others say, well, um, no, it actually uh
+[41:25] might be possible, but it would have so
+[41:27] much uncertainty that the results
+[41:29] wouldn't be meaningful.
+[41:31] And some people conclude that, hey, it's
+[41:33] just not worth the effort. It's a lot of
+[41:34] work to do it. We don't really know what
+[41:36] the results might show us and and it's
+[41:39] not worth the effort to do it.
+[41:42] Something I wanted to point out is that
+[41:44] all of those arguments could have been
+[41:45] made with respect to safety P models. If
+[41:48] we didn't have P as a wellestablished
+[41:51] and accepted practice today, people
+[41:54] could make exactly the same arguments
+[41:55] with respect to developing uh large
+[41:58] local frequencies or at frequencies. Any
+[42:01] of our initiators that are very rare,
+[42:03] you could you could say those exact same
+[42:05] things. And in fact, people have said
+[42:07] that uh the statement some hold a
+[42:10] philosophic view that there's no such
+[42:12] thing as a numerical value for the
+[42:14] probability of occurrence of a
+[42:15] catastrophic accident that such a thing
+[42:17] is unknowable. Basically, they're saying
+[42:20] that the the likelihood of having an
+[42:24] accident that causes core damage and
+[42:26] radiological release is not something
+[42:28] that you can possibly know. That was a
+[42:30] statement made in WASH 740 in 1957. some
+[42:36] 15 or so years before Norm Rasmusen
+[42:39] developed wash 1400 in the first Pure
+[42:41] model. Basically, Dr. Rasmusen proved
+[42:44] them wrong by actually quantifying the
+[42:47] likelihood of a catastrophic accident.
+[42:51] Now, there were a lot of people at the
+[42:53] time that questioned uh the work in Wash
+[42:56] 1400 and and didn't believe that that
+[42:58] the numbers were correct. And it was
+[43:01] actually at the point where um it it may
+[43:04] have been completely rejected and we
+[43:06] wouldn't have had P today if it hadn't
+[43:08] been for the three-mile island accident
+[43:11] which validated one of the major
+[43:12] conclusions in wash 1400 that a small
+[43:15] LOCA can be more risk significant than a
+[43:17] large LOCA. Remember when I I mentioned
+[43:20] earlier that the focus on the bounding
+[43:23] design basis accident uh causes you to
+[43:27] potentially miss a smaller accident that
+[43:29] may be less of a challenge for uh the
+[43:32] safety systems. But uh a small LOCA is a
+[43:36] lot more likely to occur than a large
+[43:38] LOCA and can in fact uh through
+[43:41] combinations of failures or human
+[43:43] failures uh result in the same uh
+[43:47] radiological release or or core damage
+[43:49] type event that we are are focused on
+[43:52] from a safety analysis perspective for
+[43:53] large locas.
+[43:56] So why not do this for security because
+[44:00] it's worked so well for safety. A lot of
+[44:02] people have pointed to some remarks that
+[44:04] Norm Rasmmanson made with respect to
+[44:06] that way back in fall of 1976.
+[44:10] Um, and these these remarks uh um
+[44:13] basically uh indicate that that he
+[44:16] didn't believe it was possible. He said,
+[44:18] "I do not believe that the safeguards
+[44:19] risk can be quantified using these
+[44:21] procedures." Referring to the wash 1400
+[44:24] P methods. He also said an overall
+[44:27] quantitative risk assessment of the
+[44:29] safeguards issue is at present beyond
+[44:31] the capability of the methodology.
+[44:33] So that's coming from the father of P
+[44:37] obviously someone well respected someone
+[44:40] we should listen to and he said you
+[44:42] can't really use P for safeguards or
+[44:45] security. So why am I saying today that
+[44:48] we can use it? Well, if you keep reading
+[44:52] in uh the remarks that he wrote, there's
+[44:55] another statement in there. Um he was
+[44:57] referring to some work that was ongoing
+[44:59] at the time looking at how you could use
+[45:01] PR methods for security. And he said,
+[45:04] "If this type of work continues, and I
+[45:06] hope it will, it is reasonable to hope
+[45:08] that these methods may someday produce
+[45:10] meaningful quantitative assessments of
+[45:12] the effectiveness of various systems.
+[45:14] These assessments would be particularly
+[45:16] valuable in the early stages of facility
+[45:19] design when modifications can be readily
+[45:21] made. So Norm Rasmusen was not saying
+[45:25] that we can never uh use PR methods for
+[45:28] security. He was essentially saying that
+[45:30] the methods at the time were not viable
+[45:34] uh to be able to to risk inform security
+[45:36] or or develop a security P. Um, and
+[45:40] there there are a couple specific things
+[45:42] that he identified, and I address those
+[45:43] more in in the paper that I wrote for
+[45:45] the NS conference. I'm not going to go
+[45:47] into it now, but basically the two
+[45:49] things that he identified, we do have
+[45:51] solutions to address both of those
+[45:53] things today. And it it's really not the
+[45:56] items that he identified as a roadblock
+[45:58] 50 years ago are not a roadblock today.
+[46:03] So my conclusions um are that uh there
+[46:07] are real technical challenges with
+[46:08] quantifying attack likelihood. It's
+[46:10] absolutely not an easy problem to solve,
+[46:13] but it's also not an impossible problem
+[46:15] to solve. And after 50 years of PR model
+[46:18] development and applications, I believe
+[46:20] we have all the tools we need to
+[46:22] quantitatively estimate attack
+[46:23] likelihood and address the
+[46:24] uncertainties.
+[46:26] And I believe that we can achieve the
+[46:28] same benefits for security that we've
+[46:30] gained for safety. and that it's
+[46:32] absolutely worth the effort. I just want
+[46:34] to leave you with a couple quotes.
+[46:37] Bob Budd said that there is nothing that
+[46:39] we know absolutely nothing about.
+[46:43] And Stan Kaplan said, "Statistics is the
+[46:45] science of handling data. Probability is
+[46:47] the science of handling the lack of
+[46:48] data." Essentially, what those two
+[46:50] quotes are saying is that um even though
+[46:53] we don't have all the details of what an
+[46:55] adversary might be thinking and and
+[46:57] wanting to do and and how likely they
+[46:59] are to do it, it doesn't mean we don't
+[47:02] know anything about about their
+[47:04] intentions and and the likelihood. And
+[47:07] so we can put some bounds on it. And
+[47:10] within those bounds, within that
+[47:11] uncertainty bounds, we can use
+[47:13] probabilities to represent uh that
+[47:16] likelihood. And so I I believe there is
+[47:18] a very real path forward to be able to
+[47:21] do for security what we're currently
+[47:22] doing for safety.
+[47:26] So um my contact information is listed
+[47:28] here if anybody would like to reach out
+[47:30] to me. And with that I'll open it up for
+[47:33] any questions.
+[47:36] Thanks. Excuse me. Sorry. Thanks Tim. Um
+[47:39] so we got one question in the chat and
+[47:40] then um if if there none other pop up
+[47:43] then I do have one for you. But Steve
+[47:46] Nesbbit's asking what is the
+[47:48] relationship between your work and the
+[47:50] ongoing number one the limited scope
+[47:53] rulemaking for advanced reactor security
+[47:56] and then number two uh security under
+[47:59] part 53.
+[48:01] Yeah, good question. Um so I I don't
+[48:04] necessarily have all the details on the
+[48:05] rule making but from what I've seen uh
+[48:09] basically the rule making is still very
+[48:11] deterministic. There are some mentions
+[48:13] of um risk informed uh methods or
+[48:18] application of the risk triplet for
+[48:19] security. But when you look at the
+[48:21] details of um of what the the guidance
+[48:25] says um it basically uh is a still a
+[48:29] very deterministic method. So sometimes
+[48:32] sharpening the pencil on things but but
+[48:34] certainly not what I would refer to as a
+[48:36] risk informed approach.
+[48:41] and part 53, Tim,
+[48:45] uh, for security under part 53. And
+[48:48] again, I I don't um I I haven't uh read
+[48:53] through all of the details on that. Uh,
+[48:55] so somebody may be able to correct me if
+[48:57] I'm wrong, but my interpretation from
+[48:59] what I have seen is is that it is still
+[49:02] essentially a deterministic approach on
+[49:04] the security side.
+[49:08] I I wonder Steve if you want to uh offer
+[49:12] uh more information on either of these.
+[49:16] I'm asking Steve Nesbbit.
+[49:22] First I have to find my unmute button.
+[49:25] And now that I've done that, um I I I I
+[49:29] agree with Tim's assessment. I I don't
+[49:31] think that the uh I think the uh the
+[49:36] current efforts underway are kind of uh
+[49:43] much smaller in scope than what the the
+[49:45] framework that they're developing is uh
+[49:48] is kind of aiming at.
+[49:52] Yeah. Thank you, Steve.
+[49:54] And thank you, Steve. Uh Tim, I'd like
+[49:57] to ask uh you know, have you thought
+[50:00] about uh incorporating the combination
+[50:03] of riskinformed and performance-based
+[50:06] approaches?
+[50:08] Because a performance-based approach
+[50:10] using an objectives hierarchy can do a
+[50:13] lot of the same things that you have
+[50:15] addressed in your slides. Uh so I I I
+[50:20] mean at this point I'm just asking the
+[50:21] question.
+[50:24] Yeah, good question. And I I really
+[50:25] believe this is both a risk-informed and
+[50:28] performance-based approach. We're
+[50:30] referring to it as risk informed, but uh
+[50:32] there would be performance monitoring
+[50:34] that would be uh included as part of it.
+[50:37] Um we we are not proposing the
+[50:39] development of a security P model uh by
+[50:42] any means, but but using the information
+[50:45] uh um that everything that goes into the
+[50:48] framework that I showed uh that would be
+[50:51] something that you don't just do once
+[50:52] and put on the shelf. you would you
+[50:54] would update it with changes at the
+[50:57] facility and and you would consider any
+[50:58] impacts uh so that you're you're
+[51:01] managing performance over time.
+[51:05] But uh have you thought about using an
+[51:07] objectives hierarchy that is spelled out
+[51:11] in Newur B303
+[51:14] uh guidance for performance-based
+[51:16] regulation?
+[51:18] I'm I'm not familiar with that new rig.
+[51:20] No, I'm sorry.
+[51:22] Okay, that's all right. Let's move on.
+[51:25] Uh Brandon, I think you had something.
+[51:29] Yeah. So Tim, I I really like the
+[51:33] starting with the framework, right? I
+[51:35] mean, I I think that, you know, roughing
+[51:37] out the idea and and kind of shaping
+[51:42] shaping it into
+[51:45] something from the top down gives folks
+[51:47] kind of the chance to test drive piece
+[51:49] parts and and allows refinements as you
+[51:52] move on. Um I I guess the the question
+[51:56] here is maybe is part regulatory and
+[52:01] maybe part conceptual, but you know the
+[52:03] the aircraft impact rule uh 10 CFR 5150
+[52:09] uh I you know that is kind of sitting
+[52:11] out on its own right now. I guess is
+[52:15] there any like technical reason I guess
+[52:19] I'm not looking for the regulatory piece
+[52:21] of it but like is there any technical
+[52:23] reason that this framework wouldn't be
+[52:24] able to be used for something like that?
+[52:27] I mean are there bounds that have been
+[52:29] identified as you looked at this
+[52:30] framework? Um or yeah anything anything
+[52:34] to those lines?
+[52:36] No. Yeah, the framework is is high
+[52:38] enough level that you certainly could
+[52:40] could incorporate the aircraft impact as
+[52:42] part of the overall risk informed
+[52:44] assessment for security.
+[52:47] That's not really something we've talked
+[52:49] about within the working group at this
+[52:51] point, but I don't see any reason at all
+[52:52] that you couldn't couldn't merge that in
+[52:54] with everything else if if there was
+[52:57] benefit to doing that.
+[52:59] Well, um this is Hi, this is Steve Cron.
+[53:02] I think what uh Brandon might have been
+[53:04] getting at is that the the uh air
+[53:07] aircraft crash
+[53:10] uh
+[53:12] standard is um updated not frequently
+[53:16] but updated on a fairly regular basis to
+[53:20] uh input actual experience with aircraft
+[53:24] crashes in the areas of concern of
+[53:28] nuclear facilities.
+[53:30] So that is a fairly clear performance
+[53:34] measure which allows you to take that
+[53:36] performancebased
+[53:38] action uh which I was recently involved
+[53:42] with in doing for Savannah River Cave
+[53:46] facility for example. Is there a figure
+[53:49] of merit that uh has that type of
+[53:54] weight within the security industry that
+[53:58] could be used uh for that but to for
+[54:03] that performancebased nature of your
+[54:06] standards development?
+[54:08] I'm not sure if I completely understand
+[54:10] the question. Are you asking um that
+[54:14] well first of all are are you
+[54:16] considering like an intentional crash or
+[54:18] an accidental crash which would I think
+[54:21] be kind of No, we're only using that as
+[54:24] an example of a performance measure.
+[54:26] Okay. So, so are there security
+[54:29] performance measures that have that
+[54:33] level of weight and consensus among the
+[54:37] security analysis community? I I would
+[54:40] say no. Well, so security effectiveness,
+[54:44] there's been talk about having a certain
+[54:46] probability of security effectiveness be
+[54:49] kind of the standard. If you're above
+[54:50] that probability, you're good. If you're
+[54:52] below it, you need more security. Um, so
+[54:55] that might kind of fit that. Um, but
+[54:58] security effectiveness within the risk
+[55:00] and form framework is just one piece of
+[55:01] it. And my intention if if you're
+[55:05] looking at radiological release
+[55:06] specifically for let's say an existing
+[55:09] reactor that has a safety P model that
+[55:11] that considers core damage frequency and
+[55:13] large early release frequency. I believe
+[55:16] you could um you could develop a
+[55:18] security assessment that also gives you
+[55:21] metrics in terms of CDF and LUR and the
+[55:25] and you could use those metrics for
+[55:27] performance-based uh assessments.
+[55:30] Does that answer your question?
+[55:33] Um I I understand that that's what you
+[55:36] presented. I was try trying to get at a
+[55:38] different range but that that's all
+[55:39] right. It's a good conversation. Thanks.
+[55:42] Okay. Yeah. Thank you. Sure.
+[55:44] But Tim, I think uh what you have
+[55:47] offered by way of uh uh a definition of
+[55:51] a framework I think is very very useful
+[55:55] because that's something a lot of people
+[55:58] are struggling with because uh you know
+[56:01] the NEMA of 2019
+[56:04] which calls for a regulatory framework
+[56:07] that is riskinformed and
+[56:09] performancebased
+[56:11] you know uh a lot of people looking at
+[56:13] that legislation say well what does a
+[56:16] framework mean you know and I think even
+[56:20] the NRC struggles with that so I I I
+[56:24] think the way you have presented it is
+[56:27] very useful and I would suggest should
+[56:30] be used as the sort of standard for
+[56:33] looking at what is a framework so thank
+[56:36] you for that
+[56:38] yeah thank you I appreciate that comment
+[56:42] t if go back to your wiring diagram
+[56:44] briefly. Um as a as a practic practicing
+[56:50] systems engineer, I would it it seems
+[56:55] interesting
+[56:57] that you know the when we set up uh
+[57:00] process flow diagrams in systems
+[57:04] engineering, we look at them in in the
+[57:07] way in the framework framework of
+[57:10] inputs,
+[57:12] processes and outputs
+[57:15] And it at least the arrows don't
+[57:18] indicate a clear output of this process.
+[57:22] Yeah, that's something that we've talked
+[57:24] about a bit. I I don't know that I would
+[57:25] necessarily call this a process diagram.
+[57:28] It's really more of a a relational
+[57:30] diagram. It shows how the pieces fit
+[57:32] together. You need to know the scenario
+[57:35] to assess security effectiveness and you
+[57:37] need to know the security posture to
+[57:39] assess security effectiveness. It's not
+[57:41] saying that you have to have a set of
+[57:44] XYZ inputs necessarily. It's it's really
+[57:47] just showing how those pieces fit
+[57:49] together.
+[57:52] Okay. Thank you. Sure.
+[58:01] Anything uh more on the board, Brandon?
+[58:05] No, sir. Well, then I think all that
+[58:07] remains uh is to thank Tim for a very
+[58:12] very informative and well put together
+[58:14] uh presentation and uh we look forward
+[58:18] to seeing the community practice again
+[58:20] in the in the July time frame.
+[58:24] Thanks for thanks for your time
+[58:26] everybody.

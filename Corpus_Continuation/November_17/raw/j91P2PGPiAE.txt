@@ -1,0 +1,871 @@
+YouTube transcript
+Video ID: j91P2PGPiAE
+Language: en
+Captions: auto-generated
+
+[0:00] And if you approach that golden 20%
+[0:01] mark, people really start to raise their
+[0:03] eyebrows because it looks like you're
+[0:04] making weapons grade uranium.
+[0:06] >> For no real reason, it's time for some
+[0:08] more of Dr. Ben Miles. Specifically, a
+[0:11] 10 billion problem. The inconvenient
+[0:14] truth about small modular react. Not
+[0:16] sure why it's in a cave. For those of
+[0:18] you who don't know me, I'm Tyler Fols.
+[0:19] I'm a nuclear engineer with a little
+[0:20] over 10 years of experience in the
+[0:22] commercial nuclear power industry. From
+[0:24] engineering operations to emergency
+[0:26] response. I don't claim to ever think
+[0:27] there is nuclear, but I can certainly
+[0:28] share some. Let's see. It feels like
+[0:30] everyone on the planet is building their
+[0:32] own nuclear reactor company at the
+[0:33] moment.
+[0:34] >> Small planned, very easy, very safe.
+[0:36] >> SMORs are the future.
+[0:38] >> This is real and it's happening right
+[0:39] now. [music]
+[0:40] >> The six-pack of small nuclear reactors.
+[0:42] >> But are we really entering the golden
+[0:44] age of fun-sized fision? Well, if you
+[0:46] ask me, maybe not. For the
+[0:48] >> So, it does seem like there's a lot of
+[0:51] reactor companies, at least on paper.
+[0:53] That's actually not new. There was the
+[0:55] Adams for Peace back in the 1950s, the
+[0:59] Fastreeder hype train back in the 1970s,
+[1:02] and then the generation 4 nuclear
+[1:05] renaissance of the early 2000s, right
+[1:08] before I went off to college. But the
+[1:10] point is, what really matters is how
+[1:12] many actually survived the licensing
+[1:14] process, supply chain, financing, and
+[1:18] pouring first concrete. And SMRs are not
+[1:22] unique here. any capital inensive energy
+[1:26] tech which that's what nuclear is goes
+[1:28] through this phase solar did wind did
+[1:32] gas turbines did nuclear in this case
+[1:35] gets singled out because its failures
+[1:37] are more visible and larger in magnet
+[1:40] both more expensive and more energy
+[1:44] production we're talking and as far as
+[1:47] the sound bites on small easy and safe
+[1:50] small does not mean easy does not mean
+[1:53] cheap and does not mean automatically
+[1:56] bet. What SMR is actually optimized for
+[1:59] is risk distribution, financing,
+[2:02] flexibility, grid compatibility, and
+[2:04] deployment options. They're not trying
+[2:06] to beat large nuclear on raw
+[2:09] thermodynamics. They're trying to solve
+[2:11] a different problem.
+[2:12] >> Majority of the 20th century, we built
+[2:14] nuclear power around very large
+[2:15] reactors. These plants were engineering
+[2:17] giants typically producing 1,00 to 1,600
+[2:20] megawatt of electricity designed to
+[2:23] supply power to entire regions. And with
+[2:25] that in mind, the actual reactor's
+[2:27] thermal output, at least at the plant
+[2:29] that I worked at, was upwards of 3,850
+[2:32] megawatt. And that one made about 1,400
+[2:35] megawatt electricity on a good day. They
+[2:37] worked, but they came with some serious
+[2:39] drawbacks. Gigawatt scale nuclear power
+[2:41] plants often cost more than $10 billion
+[2:44] and can take a decade or longer to
+[2:46] build. Looking at
+[2:48] >> they cost that much in western
+[2:51] regulatory environments that frankly
+[2:53] forgot how to build them. It's less a
+[2:57] physics and engineering problem and more
+[2:59] of a project management regulatory churn
+[3:03] and highly customized construction of
+[3:07] failure. Contrast to France that
+[3:10] developed a standard design and built
+[3:12] large reactors on time and on budget
+[3:15] with political continuity. The UAE has
+[3:18] also had some better recent results with
+[3:21] that.
+[3:21] >> You Hingley point C this only
+[3:24] >> that one $10 billion is a pretty big
+[3:27] underestimate for that one. That Hley
+[3:29] point C. Yeah, that's a money pit. makes
+[3:31] sense if governments can commit to
+[3:32] long-term planning, political stability,
+[3:34] and consistent funding, which
+[3:36] historically has
+[3:37] >> that was well timed
+[3:38] >> been a little bit optimistic. Small
+[3:40] modular reactors or SMRs aimed to flip
+[3:43] that model. A typical SMR produces
+[3:46] around 300 megawatt. Tiny compared to
+[3:48] traditional plants, but still enough to
+[3:50] power over a 100,000 homes. That's
+[3:53] actually at the high end of thermal. So
+[3:57] really, you should be comparing 300
+[3:59] megaww to 3,000 to 4,000 megaww because
+[4:05] the 1,600 megaww is the highend for
+[4:09] electric output.
+[4:10] >> They are designed to be manufactured in
+[4:12] factories, shipped by truck or barge,
+[4:14] and assembled on site like nuclear Lego
+[4:17] by
+[4:18] >> nuclear Lego. All right. So, SMRs, you
+[4:22] can modularize reactor vessels, steam
+[4:25] generators, and the reactor internals,
+[4:28] the reactor containment internals within
+[4:30] the vessel. So, all the things that say
+[4:32] the control rods connect to that sort of
+[4:34] thing. You cannot modularize site, civil
+[4:37] work, security, emergency planning
+[4:39] zones, grid interconnections, and the
+[4:42] licensing effort. So, they're going to
+[4:44] reduce some costs potentially, assuming
+[4:47] all of this gets fully optimized and
+[4:50] operationalized,
+[4:51] but they're not going to completely
+[4:53] delete the regulatory rule book.
+[4:55] Especially though, I will say earlier he
+[4:57] mentioned 300 megawatt SMRs powering
+[5:00] 100,000 gnomes, 100,000 homes. It's
+[5:03] actually conservative if you're
+[5:05] comparing it to other modular designs
+[5:07] like solar and wind because at a 90%
+[5:10] capacity factor and that is very
+[5:12] conservatively low for nuclear should be
+[5:15] upwards of 95. That's going to produce
+[5:17] more annual energy than a gawatt of
+[5:20] solar or 800 megawatt of wind because
+[5:24] they have low capacity factors and
+[5:26] that's going to hurt throughout the
+[5:27] year. But the real killer here as far as
+[5:30] the nuclear Lego thing, it's going to be
+[5:32] all the customized concrete and one-off
+[5:34] construction sequences. One potential
+[5:37] use for SMRs could be repowering coal
+[5:40] power plants, assuming things like
+[5:43] turbine compatibility, but that could
+[5:45] potentially save you some cost there.
+[5:47] Again, not all of it, but it could
+[5:49] potentially save you some of that.
+[5:51] >> Lots of identical units. The theory was
+[5:53] that the cost per reactor drops
+[5:55] dramatically. Some developers even claim
+[5:57] deployment timelines of just two.
+[5:59] >> That's the idea. Learning curves just
+[6:02] like producing anything else in a
+[6:03] factory.
+[6:04] >> 2 to 3 years once mass production
+[6:06] begins. That sounds good in theory. But
+[6:09] when you're looking at what's actually
+[6:10] happened so far, that promise hasn't
+[6:12] really materialized. The clearest
+[6:14] example is New Scale in the United
+[6:16] States. This was the most advanced SMR
+[6:18] project in the Western world.
+[6:20] >> Ah yes, Newscale, the big SMR punching
+[6:23] bag. backed by the US government and
+[6:25] approved by nuclear regulators. When it
+[6:27] was announced, New Scale claimed it
+[6:29] could deliver electricity for around $55
+[6:31] per megawatt hour and have reactors open
+[6:34] by the mid2020s. But as
+[6:36] >> that's actually not that that's actually
+[6:38] not even that cheap when you compare it
+[6:40] to large scale nuclear, but again,
+[6:42] you're talking first of kind. That's not
+[6:44] terrible. The design matured, costs
+[6:47] climbed, and projected electricity
+[6:48] prices rose to nearly $90 per megawatt
+[6:51] hour before financing, and the total
+[6:53] cost ballooned to more than $9 billion
+[6:55] for a relatively small [music] plant.
+[6:57] Finally, in November of 2023, the entire
+[6:59] project was cancelled. Yeah, look, all
+[7:03] that information is accurate. Man, that
+[7:05] was painful. New scale was very much
+[7:08] overregulated relative to the actual
+[7:10] risk involved which tells you something
+[7:12] about trying to do anything new with
+[7:14] nuclear these days. It was forced into a
+[7:17] multi-module turban island in that case
+[7:20] of that $9 billion project and had just
+[7:23] [clears throat] a nasty nasty financing
+[7:25] structure. But yeah, first of a kind
+[7:28] costs an inflation spike on things like
+[7:31] steel, labor and interest rates. But I
+[7:34] will say by itself that doesn't mean
+[7:37] SMRs don't work. It just means that bad
+[7:40] financing, nasty inflation, and first
+[7:43] ofind project like that doesn't work.
+[7:46] Globally, there are only a handful of
+[7:48] SMRs actually operating and they don't
+[7:51] paint a flattering picture. Russia's
+[7:53] floating nuclear plant, Academic
+[7:55] Linosov, is often cited as proof that
+[7:57] SMRs work, but construction began in
+[8:00] 2007, and the plant didn't enter service
+[8:02] until 2020. And estimates still put its
+[8:04] cost as several billion dollars for just
+[8:06] a 70 megawatt reactor, making it one of
+[8:09] the most expensive nuclear plants ever
+[8:11] built on a per megawatt basis.
+[8:13] >> That's true, but some context is needed
+[8:16] here. This is a barge. is hardened for
+[8:19] arctic conditions, designed for remote
+[8:21] heat and power. So it's kind of a dual
+[8:23] role as a heater and a electricity
+[8:26] provider. Not to mention this is Russia,
+[8:28] so a lot of sanctions are at work here
+[8:30] adding to the cost. So, if you're going
+[8:33] to compare this to grid connected
+[8:37] landbased plants, you're going to be
+[8:39] comparing a nuclear icebreaker boat to a
+[8:43] combined cycle gas turbine plant in
+[8:46] Texas where electricity is cheap.
+[8:48] Similar physics thing that provides heat
+[8:51] and electricity, but a totally different
+[8:53] mission statement.
+[8:54] >> It works, but it also directly
+[8:55] contradicts the claim that smaller
+[8:57] reactors are inherently cheaper. Or you
+[9:00] can argue that it means building stuff
+[9:02] in the Arctic is more expensive.
+[9:04] [laughter]
+[9:05] Come on.
+[9:06] >> And China's experience tells a similar
+[9:08] story. It's ACP- 100 SMR began
+[9:10] construction in 2021 and was originally
+[9:13] expected to come online in 2025. That
+[9:15] timeline has already come and gone. And
+[9:17] this is happening in a country with
+[9:18] state controlled nuclear industry,
+[9:20] central planning, and established supply
+[9:22] chain. That is about as favorable of an
+[9:24] environment as SMRs could possibly hope
+[9:26] for. One of Ooh. H so China's nuclear
+[9:30] industry prioritizes large standardized
+[9:32] build basically what France did in the
+[9:34] 1970s and China's thoughts on SMRs is
+[9:38] they're largely demonstration proof of
+[9:40] concept projects and they're actually
+[9:42] not rushing these first of a kind units
+[9:45] because they just have different
+[9:46] priorities. So, I don't know if that's
+[9:48] evidence of a systemic failure here. And
+[9:51] you could argue that the fact that
+[9:52] they're still building the thing is
+[9:54] evidence that it is potentially viable,
+[9:57] but using first of Kinds as proof that
+[10:00] SMRs don't work could be a bit like
+[10:03] cancelling airplanes entirely back in
+[10:06] 1912 just because engines kept failing.
+[10:10] >> The big problems behind SMRs is that
+[10:11] they rely on the assumption that things
+[10:13] keep behaving the same as you scale them
+[10:15] down. that economics and also I guess
+[10:18] physics both have something to
+[10:20] >> n they only don't work if you break out
+[10:22] the blue Koopa shell
+[10:23] >> say about that the issues being faced by
+[10:25] nearly all global SMR projects aren't
+[10:27] just the teething problems that you'd
+[10:28] [music] expect when creating a new
+[10:30] technology but it boils down to a more
+[10:32] fundamental set of problems
+[10:33] >> the goggles do nothing
+[10:35] >> oh my you might have heard me express a
+[10:38] mild level of disappointment at the end
+[10:40] of the day a lot of the clever fision
+[10:41] and even fusion reactor designs coming
+[10:43] out are just increasingly complicated
+[10:45] ways to boil oil water and that the
+[10:47] >> Yes, that's really not an insult. It's
+[10:49] just thermodynamics.
+[10:50] >> Steam engine that they rely on
+[10:52] ultimately hasn't really evolved since
+[10:53] the 1800s. Now, that sounds like a bit
+[10:56] of a flippant remark, but it's actually
+[10:58] kind of a huge problem. Regardless of
+[11:00] how clever the reactor is, ultimately
+[11:02] what a lot of the nuclear reactors are
+[11:04] at their core, no pun intended, are
+[11:06] devices that produce heat, then pump
+[11:08] that heat into a heat exchanger in order
+[11:10] to boil water, produce steam, and power
+[11:12] a turbine to generate electricity. That
+[11:14] steam is then cooled, condenses down
+[11:16] back into water, and the whole thing
+[11:17] goes round again in a process called the
+[11:19] ranking cycle. Named
+[11:21] >> I mean, yeah, that's true. Every heat
+[11:23] engine is going to be carno limited.
+[11:25] Think of the carno cycle as the
+[11:26] idealized version of the ranking cycle
+[11:29] after William Rankin, a 19th century
+[11:31] engineer.
+[11:32] >> Uh, he wasn't a nuclear wizard that it
+[11:34] was just steam cycle. If anything, I
+[11:37] would call him the balance of plant side
+[11:39] wizard. that is to say the turban steam
+[11:42] cycle
+[11:43] >> and strong contender for the most
+[11:44] intense beard in human history. The
+[11:46] efficiency of that process is
+[11:48] fundamentally limited by the temperature
+[11:49] difference between the hot sauce and the
+[11:51] cold sink. The efficiency follows the
+[11:53] carno rel
+[11:54] >> sauce really okay
+[11:55] >> relationship of one minus the ratio of
+[11:57] the cold temperature to the hot
+[11:59] temperature. So the bigger the
+[12:00] temperature difference the more
+[12:01] efficiently your heat turns into
+[12:03] electricity
+[12:04] >> and that's why your efficiency goes up
+[12:05] in the winter time cuz te cold gets more
+[12:07] colder. The other option is to make your
+[12:09] reactors hotter.
+[12:10] >> Problem number one, and it's a big one,
+[12:12] is pretty much every design, whether
+[12:14] it's for large nuclear or new small
+[12:16] modular reactors, uses the same steam
+[12:19] turbine generator as a way of converting
+[12:21] heat into electricity. And using this
+[12:24] architecture has a fundamental flaw, how
+[12:27] hot it can actually operate. To keep the
+[12:30] water only boiling where you actually
+[12:31] want it and not boiling where you don't
+[12:33] want it, pressures in the pipe work need
+[12:35] to be incredibly high. This places the
+[12:38] reactor vessel piping and heat
+[12:40] exchangers under constant mechanical
+[12:41] stress. And even though it is well below
+[12:43] the melting temperatures, sustained
+[12:45] operation above roughly 280 to 320° C,
+[12:49] causes permanent damage in shape or
+[12:50] length called creep, as well as a
+[12:52] long-term weakening that occurs in
+[12:54] steels and alloys exposed to neutron
+[12:56] radiation. Because these components are
+[12:57] safety critical and they're expected to
+[12:59] operate for 60 plus years, their
+[13:01] allowable temperature is capped
+[13:02] conservatively, usually below 300° C.
+[13:05] This limits the practical thermal
+[13:07] efficiency of the steam turbine to about
+[13:10] 30 to 35%. But there's another important
+[13:13] less talked about reason for the general
+[13:15] limit, which is that if we go any
+[13:16] higher, we start to approach the
+[13:18] critical point of water, which is about
+[13:20] 374° [music] C at 22 megapascals. So all
+[13:24] of this he's saying is accurate. And
+[13:26] there's a few other reasons why you keep
+[13:28] things well out of tolerance or well
+[13:30] within tolerance bands. There's also
+[13:32] corrosion over time. In the primary
+[13:34] systems, you have neutron embritlement.
+[13:36] But I don't see what any of this has to
+[13:39] do with SMRs or why they're failing
+[13:41] relative to either big nuclear or other
+[13:43] modular ways of producing electricity.
+[13:45] >> Beyond this, water exists in both a
+[13:48] liquid and a gas state at the same time.
+[13:50] [music]
+[13:51] >> Yeah, super critical fluid
+[13:52] >> reducing its ability to generate the
+[13:53] pressure needed to drive the turbines.
+[13:56] This places a strict limit on the
+[13:58] efficiency even if the material
+[13:59] constraints weren't a problem. However,
+[14:01] although it's rare, this has worked for
+[14:02] large nuclear in the past. But why will
+[14:05] this not be true if we take this same
+[14:06] approach for and there's so there's also
+[14:08] other ways to um fully a more efficient
+[14:12] ranking cycle and that is moisture
+[14:14] separator reheaters. You take some of
+[14:16] the steam out of some of the stages of
+[14:17] the turbine, send it down to feed water
+[14:20] heaters, and then heat up your cold
+[14:23] condensed feed water before it goes into
+[14:26] its interface with the reactor. So
+[14:29] overall your temperature cycle is more
+[14:32] efficient. Your ranking cycle is more
+[14:34] efficient. But I'm not sure what the
+[14:36] comparison is.
+[14:37] >> More modular reactors. Just how is
+[14:40] nuclear energy turned into electricity?
+[14:42] That's
+[14:43] >> so how is this a problem as far as this
+[14:46] comparison is concerned? The 30 to 35%
+[14:49] efficiency is not the problem. You get
+[14:51] similar efficiencies in say natural gas
+[14:53] or coal. What's going to matter? What
+[14:56] does matter is capacity factors north of
+[14:58] 95%. And that is where nuclear beats
+[15:01] almost everything else. So you take this
+[15:03] same 30 to 35% that exists in any
+[15:07] thermal plant and you multiply it by
+[15:09] 95%. Natural gas is a capacity factor of
+[15:12] maybe 60% and coal of about 40%. That is
+[15:16] the real difference here. Whereas SMR is
+[15:20] an large scale nuclear, it's going to be
+[15:22] about the same. Another factor is fuel
+[15:25] costs. Nuclear fuel cost is about 5 to
+[15:28] 10% of the levelized cost of
+[15:30] electricity. Nuclear also beats them in
+[15:33] terms of re reliability and overall
+[15:36] system value. The big disadvantage that
+[15:38] nuclear has in general is the high
+[15:39] upfront capital cost, but the
+[15:41] operational costs are far lower. So this
+[15:43] efficiency thing is a wash between all
+[15:47] everything that uses a steam cycle and
+[15:50] SMRs and large pressurized water
+[15:52] reactors still have the same
+[15:54] metallurgical limits that he was already
+[15:56] talking about.
+[15:57] >> 30 to 35% figure is a conversion
+[15:59] efficiency and it in of itself isn't
+[16:01] really a showstopper. What we actually
+[16:03] care about
+[16:04] >> okay so 0.1 as a problem wasn't really a
+[16:08] problem. Okay, [snorts]
+[16:10] >> about is how much absolute power [music]
+[16:12] we can get out of the other end. And at
+[16:14] huge scales, reactors compensate for
+[16:16] mediocre efficiency by operating at
+[16:19] enormous thermal powers. If we have only
+[16:22] 33% efficiency, a 3,000 megawatt reactor
+[16:25] is generating a,000 megawatt of
+[16:27] electricity continuously, day and night,
+[16:30] which is useful on a societal scale,
+[16:32] even with high upfront plant costs. And
+[16:34] it becomes economical because we cram as
+[16:36] much thermal power as possible behind
+[16:38] one big semi-efficient turbine island,
+[16:41] spreading the balance of plant costs
+[16:43] over lots of megawatts generated. And on
+[16:45] a levelized cost basis, new large
+[16:47] nuclear projects typically fall in the
+[16:49] range of $80 to $120 per megawatt hour.
+[16:52] That's higher than things like offshore
+[16:54] wind at roughly $30 to $60 per megawatt
+[16:56] hour and utility scale solar about $25
+[16:59] to $50. But it is broadly comparable to
+[17:01] offshore wind at 70 to 120 and gas fired
+[17:04] power at 45 to 75 once fuel price
+[17:06] volatility and carbon costs are
+[17:08] included. But back to where we started
+[17:10] this conversation, the problem with
+[17:12] deploying large nuclear is that it is
+[17:13] complex and often runs overtime and over
+[17:16] budget so never actually gets built in
+[17:19] the first place. This is exactly what
+[17:21] prompted us to switch to SMRs. But for
+[17:23] SMRs, if you shrink the plant, those
+[17:26] same systems become disproportionately
+[17:28] expensive. In a large reactor, the
+[17:30] turbine island might be 500 million to 1
+[17:32] billion. But for an SMR producing 5
+[17:35] times less power, the turbine island
+[17:37] might still cost 200 to 400 million,
+[17:39] only around 50% cheaper. So
+[17:41] proportionally, you end up paying a very
+[17:43] high cost for very mediocre
+[17:45] thermodynamics. A weird but very
+[17:46] accurate phrase that I wish was on a
+[17:48] t-shirt. and ultimately means that a lot
+[17:50] of the economic logic doesn't quite add
+[17:52] up to criticality when you shrink the
+[17:54] plant down.
+[17:55] >> Okay, so that was true for one build,
+[17:58] the new scale fiasco and all of these
+[18:03] highly customized builds. But if you
+[18:05] take into the same consideration that
+[18:07] say wind and solar had with the serial
+[18:10] deployment, learning curves, fleet
+[18:13] economics, economies of scale, then that
+[18:16] could make a difference. Wind dropped
+[18:18] 70%, solar dropped 90%, gas turbines
+[18:22] dropped 50%. Nuclear has been too
+[18:25] stopart in terms of progress that these
+[18:30] curves have not been realized. Hence the
+[18:34] unfavorable graph that he showed
+[18:36] earlier.
+[18:37] >> Even if you're able to modulize a
+[18:38] reproducible reactor, this is why many
+[18:40] SMR projects today are quoting a more
+[18:42] realistic LCE in the region of 90 to 150
+[18:45] megawatt hour range. more expensive than
+[18:48] large nuclear projects with the future
+[18:50] promise of it will come down at some
+[18:52] point due to learning costs. The final
+[18:54] and that's not unrealistic. So small
+[18:56] modular reactors have the potential to
+[19:00] have have the price come down faster
+[19:02] than large reactors just because their
+[19:04] duty cycle is shorter. I mean that's why
+[19:07] solar was able to get cheaper is because
+[19:10] it doesn't take much to build one of
+[19:11] those things. It's the same logic.
+[19:13] damper maybe on these sorts of projects
+[19:15] is that most SMR designs prioritize
+[19:17] passive safety features like natural
+[19:19] circulation and gravitydriven cooling to
+[19:21] avoid active pumping systems that
+[19:23] require human intervention and might
+[19:24] fail when you really don't want them to.
+[19:26] Those systems place even tighter limits
+[19:28] on the operating pressure and
+[19:30] temperature which pushes the efficiency
+[19:31] below the already fairly depressing 35%
+[19:34] ceiling of water cooled reactors.
+[19:36] >> Yeah, that was an active design choice.
+[19:39] SMRs deliberately trade some efficiency
+[19:41] for much lower accident risk, lower
+[19:44] emergency planning, reduced staffing and
+[19:47] insurance and licensing benefits. This
+[19:49] was part of the disconnect with the
+[19:51] regulator in that their requirements
+[19:53] should not have been nearly as strict
+[19:55] because of this added design margin and
+[19:58] that is where they would have saved it
+[19:59] with those capital costs, planning
+[20:02] costs, simple interactions with the
+[20:06] emergency planning system simplifying
+[20:08] that a lot more compared to large scale
+[20:11] nuclear plants. Efficiency is not the
+[20:13] only axis that matters even if you're
+[20:16] just talking cost comparison. As I look
+[20:18] at the current set of designs for SMR
+[20:20] projects out there in the world, it is
+[20:21] almost as if we forgot why we built
+[20:24] nuclear so large in the first place. Or
+[20:27] SMRs remember why large nuclear has
+[20:30] failed. Big reactors failed because they
+[20:33] require political continuity, massive
+[20:36] upfront capital, and they were easy to
+[20:39] cancel mid build. SMRs are designed to
+[20:43] survive this, not optimize your caro
+[20:46] efficiency. And back in the day when
+[20:48] nuclear was built large in bulk, grids
+[20:51] were centralized, financing was
+[20:53] statebacked, and demand growth was
+[20:56] predictable. Those assumptions no longer
+[20:58] hold. And that's before we even get to
+[21:00] the physics.
+[21:01] >> Go big or go home.
+[21:02] >> There is another underdised complication
+[21:04] for small modular reactors. Shrinking
+[21:06] the reactor down makes it harder to
+[21:08] sustain fision using conventional
+[21:10] nuclear fuels. [music] In large
+[21:12] reactors, the sheer size of the core
+[21:14] helps neutrons stay inside the reactive
+[21:16] material environment long enough to
+[21:17] collide with fuel and trigger more
+[21:19] fision events. When you make the core
+[21:21] smaller, neutrons can more easily end up
+[21:24] just embedding themselves in the reactor
+[21:26] sidewalls, ending the critical reaction.
+[21:28] This effect is
+[21:29] >> or just passing through, but I get what
+[21:32] he means less overall fisions
+[21:34] >> called geometric neutron [music]
+[21:35] leakage. And as the reactor core gets
+[21:37] smaller, its volume reduces at a faster
+[21:40] rate than the surface area, making
+[21:42] neutron leakage more likely. In order to
+[21:44] compensate for these losses, SMR
+[21:46] designers often need to use higher
+[21:47] enriched fuels, [music] increasing the
+[21:49] concentration of uranium 235 beyond the
+[21:51] normal 3 to 5% used in most normal large
+[21:54] reactors to between 5% and just under
+[21:57] 20%. [music] These are called Halo fuels
+[21:59] and this puts more reactive material
+[22:01] back in a smaller volume and helps keep
+[22:03] the reactor critical and allowing for
+[22:05] longer fuel cycles. But it also
+[22:07] introduces new problems. Halo isn't
+[22:09] widely available yet. It has a much more
+[22:11] limited supply chain and requires
+[22:12] stricter security licensing and handling
+[22:14] than conventional fuels. It's a weird
+[22:17] midpoint because naval reactors are
+[22:20] higher enrichment than that, but
+[22:21] civilian reactors are not. So, and part
+[22:25] of the reason why we don't have the
+[22:26] supply for it is there hasn't been much
+[22:27] of a demand for mass-roducing small
+[22:30] modular reactors that require it. This
+[22:32] is just like during the Manhattan
+[22:34] project where the Little Boy uranium 235
+[22:38] weapon had over 90% of the world's
+[22:40] supply of uranium 235 cuz we didn't use
+[22:43] it for anything else back then
+[22:44] >> for kind of obvious reason. You're
+[22:46] basically at this point making enriched
+[22:47] uranium which most governments of the
+[22:49] world frown on.
+[22:50] >> It's not weapons grade. Weapons grade is
+[22:52] north of 90%. The real bottleneck here
+[22:54] is going to be the enrichment
+[22:56] infrastructure and unfortunately the
+[22:58] political squeamishness with people not
+[23:00] actually knowing what this is relative
+[23:03] to current civilian nuclear designs and
+[23:06] current weapons designs. So it's more of
+[23:08] a policy problem than an actual physics
+[23:10] dead end.
+[23:10] >> Fuel enriched above 5% crosses into a
+[23:13] category that raises non-prololiferation
+[23:14] and export control concerns.
+[23:17] >> It it does, but it shouldn't. The
+[23:20] physics just doesn't make sense. You
+[23:22] can't you can't make a nuclear weapon
+[23:25] with 20% rich uranium. It's just not
+[23:27] going to work.
+[23:27] >> Complicating international deployment.
+[23:29] And if you approach that golden 20%
+[23:31] mark, people really start to raise their
+[23:32] eyebrows cuz it looks like you're making
+[23:34] weapons grade uranium
+[23:35] >> for no real reason. But that's only
+[23:38] because we're not It's weird because
+[23:42] making SMRs like this has not been
+[23:43] standardized. So people automatically
+[23:46] assume you're going to make a weapon if
+[23:47] you get higher than that. It's kind of
+[23:50] circular logic. At the same time as
+[23:52] this, the infrastructure to actually
+[23:54] produce Halo at scale barely exists
+[23:56] outside of a few countries. So while
+[23:58] smaller reactors sound simpler, they
+[24:01] quietly push designers towards more
+[24:02] complex fuel strategies. And in many
+[24:04] cases, SMRs are trading mechanical
+[24:06] simplicity for fuel complexity. And that
+[24:09] fuel bottleneck is now one of the
+[24:11] biggest practical barriers to turning
+[24:12] SMR concepts into real deployable power
+[24:15] plants.
+[24:15] >> So here's the thing. Um, highly halo
+[24:18] uranium is not required in every SMR
+[24:20] case. You're mixing things like other
+[24:23] design enhancements like optimizing
+[24:25] reflectors so less neutrons escape,
+[24:28] spectral hardening, adding more burnable
+[24:30] absorbers to creating more even neutron
+[24:34] flux distribution, and further
+[24:35] optimizing your fuel geometry without
+[24:37] enriching. And this is all assuming
+[24:39] you're sticking with uranium and using
+[24:41] lightwater reactor SMRs. Could also use
+[24:44] thorium. So this problem is not a
+[24:47] universal SMR problem. It's a temporary
+[24:50] infrastructure problem and weapons grade
+[24:52] does not start until you get to 90%.
+[24:54] He's absolutely right about the
+[24:56] political concerns and people are going
+[24:59] to be concerned about any new reactor
+[25:02] design that has above what they think is
+[25:05] typical civilian nuclear.
+[25:07] >> It is solvable with scale up time and
+[25:09] policy change, but it's definitely a
+[25:11] barrier. So with this problem to face,
+[25:12] what do you actually end up doing as an
+[25:14] SMR company?
+[25:16] >> Now tell them how to run a nuclear
+[25:17] plant.
+[25:18] >> What I'm seeing at the moment is you're
+[25:19] really left with one of two options. You
+[25:21] can combine many SMRs around a central
+[25:23] steam turbine called a multi-odular
+[25:25] small modular reactor. What a mouthful.
+[25:28] But this means that in principle we've
+[25:29] moved from supposedly cheap factory
+[25:31] reproducible reactors to once again
+[25:33] building large semi-bespoke nuclear
+[25:36] facilities. This was the exact story in
+[25:38] the
+[25:38] >> Yeah. basically getting a six-pack of
+[25:41] reactors. And it's the rest of the
+[25:43] facility though in this case, not the
+[25:46] reactor itself that's going to be
+[25:47] driving up your cost.
+[25:48] >> Cancelled project by New Scale Power in
+[25:50] Idaho that planned multiple small
+[25:52] reactors.
+[25:53] >> Yes, they were forced into this weirdo
+[25:55] design right from the start. Though,
+[25:58] even with this, the reactor modules are
+[26:00] still standardized and outages do not
+[26:04] zero out the site or half out the site.
+[26:06] In the case of the power plant that I
+[26:08] worked at with two reactors, you can
+[26:10] stagger all your outages and you can
+[26:12] have a six-pack of SMRs and you could
+[26:15] just have an outage for one or two
+[26:18] reactors at a time and the power plant
+[26:20] is still producing electricity. Not to
+[26:22] mention less points of failure. So if
+[26:24] one one reactor trip on a sixunit site
+[26:27] is less significant than a reactor trip
+[26:29] on a one or two unit side feeding into a
+[26:31] single shared turbine island. Also, if
+[26:33] we take this design approach, we
+[26:35] introduce the new problem of getting
+[26:36] these reactor modules to operate with
+[26:38] compatible pressures, flow rates, and
+[26:40] energy exchanges. So, projects require
+[26:42] additional complex systems and
+[26:44] engineering overheads that may be more
+[26:46] than anyone actually signed up for.
+[26:48] >> That would be easier than large scale,
+[26:51] possibly different designs though, cuz
+[26:53] again, they're all the same design. I'm
+[26:54] not sure what he means by that. The
+[26:56] other approach that I'm seeing these
+[26:57] companies take which maybe conflicts
+[26:59] with the outward facade of this power is
+[27:01] being generated for the people is that
+[27:04] you move your commercial strategy to
+[27:06] better take into account the smallcale
+[27:08] reactor systems that you're designing.
+[27:09] Selling SMRs into niches where
+[27:12] electricity prices are not the primary
+[27:14] constraint. Something like remote grids
+[27:16] or islands or mining operations or
+[27:18] >> Yes. Or that Russian boat he mentioned
+[27:21] earlier. That's why it was the most
+[27:23] expensive. that had a very specific use.
+[27:26] And yeah, some of these remote areas,
+[27:29] $150 per megawatt hour, that's not that
+[27:32] expensive cuz some of them already pay
+[27:34] $300 per megawatt hour depending on
+[27:36] where they are. If they're in like a
+[27:38] remote Arctic region or something and
+[27:39] it's all about reliability over price.
+[27:42] So, yes, this part makes the most sense
+[27:46] for what SMRs are starting out as. And
+[27:49] hey, it's where we already see some
+[27:51] SMRs. And this very concept has existed
+[27:53] in the military for quite some time.
+[27:56] >> Military bases where at the moment these
+[27:58] sites rely on diesel or imported fuels.
+[28:00] In these contexts, electricity is
+[28:02] already well over $100 per megawatt
+[28:05] hour. So SMRs can be competitive despite
+[28:07] higher generation costs while also
+[28:09] offering fuel security and lower
+[28:11] emissions.
+[28:12] >> If anything, this right here proves that
+[28:15] SMR works. This is the target market to
+[28:18] start with and then as your learning
+[28:22] curve matures, you get better at making
+[28:24] them. Then you can enter markets once
+[28:28] the cost goes down where you become more
+[28:30] competitive.
+[28:31] >> That's something the military decides to
+[28:32] care about. You might also try and
+[28:34] bundle electricity with other value
+[28:35] streams like combined heat and power
+[28:37] systems supplying not just electricity
+[28:39] but also industrial process heat,
+[28:41] district heating or hydrogen production.
+[28:43] But here again, your steam engine design
+[28:44] is a
+[28:45] >> This is kind of counter when he kind of
+[28:46] when he beat up on that Russian boat. I
+[28:48] mean, that's what it's doing. [laughter]
+[28:50] >> Massive limitation. You are capped at
+[28:52] about 300° C, which sounds hot, but is
+[28:56] actually referred to within industry as
+[28:58] low temperature heat and isn't useful
+[29:00] for most industry processes. These
+[29:02] fundamentals limit the current SMR
+[29:04] designs that are coming to the market to
+[29:07] actually making that much of an impact
+[29:09] in the common electricity market. Okay,
+[29:11] so 300° C heat. That's perfect for
+[29:16] things like district heating,
+[29:18] desalination,
+[29:20] hydrogen via electrolysis. I mean, I
+[29:23] know it's not making steel type of heat,
+[29:26] but to say 300° isn't useful, I don't
+[29:30] know where he's getting that one from.
+[29:32] [snorts] and us the consumer, which I
+[29:34] think is the one that was actually
+[29:35] excited about this all along. The first
+[29:37] generation of these SMRs aren't going to
+[29:39] be the silver bullet to the energy
+[29:41] crisis that we all have assumed that
+[29:43] they were built as.
+[29:45] >> No one seriously assumed that they were
+[29:47] never intended to replace large scale
+[29:50] nuclear.
+[29:51] >> So the big question on everybody's mind
+[29:53] is what do you actually do about it? I
+[29:55] think there are two things that would
+[29:57] materially move the world in the right
+[29:59] direction. Number one, if a country
+[30:00] committed to building tens or maybe
+[30:02] hundreds of the exact same small modular
+[30:04] reactor design, I think you would get
+[30:06] meaningful benefits from economies of
+[30:08] scale and cost of learning reductions
+[30:10] that would materially reduce the cost of
+[30:12] rolling out this technology. However,
+[30:14] you will always be limited by the
+[30:16] fundamental physics that is the steam
+[30:18] engine. So I
+[30:20] >> yes, which is more efficient than say a
+[30:22] solar panel or a wind turbine.
+[30:24] >> I think option number two [music] is
+[30:26] kind of more interesting to me. You
+[30:28] finally, as the human race, take the
+[30:30] bold move and step away from finding
+[30:32] increasingly complicated ways to boil
+[30:34] water and instead use a different
+[30:37] technology to turn the heat of a nuclear
+[30:39] reaction into electricity. Now, there
+[30:41] are some options out there already
+[30:42] bubbling the periphery, no pun intended,
+[30:44] which I think are pretty interesting to
+[30:46] look at, but beyond the scope of today's
+[30:47] video. But what All right. So, if we're
+[30:49] going to do this, then we've just
+[30:51] eliminated coal, natural gas, including
+[30:54] combined cycle, biomass, geothermal,
+[30:57] concentrated solar thermal, all types of
+[30:59] nuclear, and hydrogen power concepts,
+[31:02] climate, grid stability, energy
+[31:04] security. do not care if your electrons
+[31:07] come from steam, helium, superc critical
+[31:10] carbon dioxide, or unicorn magic. They
+[31:13] care when they are alive. They care when
+[31:15] they arrive and how reliably. Not saying
+[31:18] we should never pursue something that
+[31:20] does not make steam, but I don't
+[31:22] understand the arguments against it. Is
+[31:24] it an aesthetic argument? Does it just
+[31:26] feel old? Is it not sexy anymore? I I
+[31:30] don't know. Let me know in the comments
+[31:32] on that one. I've never understood that
+[31:34] argument. Thank you as always for
+[31:36] watching.
+[31:37] >> So large nuclear is still essential,
+[31:40] SMRs are not cheaper yet, and physics is
+[31:43] not your main blocker. It's policy,
+[31:45] financing, and continuity. Thanks so
+[31:47] much for the recommendation, and thanks
+[31:49] so much for watching. I'll see you next
+[31:51] time.

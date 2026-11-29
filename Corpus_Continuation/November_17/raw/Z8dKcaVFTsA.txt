@@ -1,0 +1,1422 @@
+YouTube transcript
+Video ID: Z8dKcaVFTsA
+Language: en
+Captions: authored or unspecified
+
+[0:00] [SQUEAKING]
+[0:02] [RUSTLING]
+[0:03] [CLICKING]
+[0:10] R. SCOTT KEMP: Welcome to 22.04 and 22.103.
+[0:14] This is a typical class, but it--
+[0:17] let me just tell you a little bit about the history
+[0:20] of this class.
+[0:21] It started out as it's just like a small focus.
+[0:24] Six students, and we were interested in exploring
+[0:28] some of these questions about why nuclear power has struggled
+[0:31] in the world.
+[0:33] The undergraduates petitioned the department to make it
+[0:37] a mandatory class, which meant migrating obligation went
+[0:41] way up.
+[0:42] And then the department decided to create a graduate version
+[0:47] of the class, which also then became mandatory thanks
+[0:50] to student petitions.
+[0:52] So here we are.
+[0:53] This class now is huge, and it's very strange.
+[0:59] This class will challenge everything
+[1:04] you believe, probably, about nuclear power for a reason.
+[1:08] We want you to know why you're doing what you're doing,
+[1:11] and we want you to understand the debate about why
+[1:14] nuclear energy has and will, in a way, struggled
+[1:19] to thrive, at least in the United States,
+[1:21] but also, if we're fair, increasingly struggling
+[1:24] in other parts of the world, including places like France,
+[1:26] Japan, Korea where nuclear power has historically,
+[1:30] in recent years, had a heyday-- and of course, it
+[1:33] had a heyday in the United States,
+[1:34] too, but much farther back.
+[1:37] So that's the idea behind this class.
+[1:42] It used to be there was lots and lots of reading in this class,
+[1:45] and the kind of Haas-style class where there's hundreds
+[1:49] pages a week of reading.
+[1:50] But as the class grew and became mandatory,
+[1:52] that became a little burdensome for a lot of students.
+[1:55] So there's still substantial reading,
+[1:57] and we want you to do the reading,
+[2:01] but that's kind of up to you-- oh my gosh.
+[2:06] We are way over the number of students I anticipated.
+[2:14] The syllabus-- current syllabus is posted on Canvas.
+[2:19] The syllabus goes in chronological order,
+[2:21] so if the readings are shown before the lecture,
+[2:25] try to do those readings before the lecture.
+[2:28] If the readings are shown after the lecture,
+[2:30] you do the readings after the lecture.
+[2:35] There are-- so now let me talk about homework.
+[2:38] So one of the goals of this class
+[2:41] is to teach you how to write coherently
+[2:46] and convincingly, which is a skill that
+[2:50] is, of course, increasingly becoming lost as AI
+[2:54] becomes our crutch for writing.
+[2:59] I would contend that even though AI can fix your writing,
+[3:02] it would still be nice to be able to write
+[3:04] and, more precisely, read what you-- read things critically.
+[3:09] And so the goal--
+[3:11] one of the goals of this class is to do that.
+[3:13] In fact, it's a core requirement for the undergrads.
+[3:16] And it's not technically a core requirement
+[3:19] for the grad students, but I will remind you
+[3:21] that you will have to write--
+[3:24] if you're a PhD student-- you have
+[3:26] to write a thesis no matter what.
+[3:28] And if you're a PhD student, you also need to write a prospectus
+[3:32] and defend your prospectus in front of the faculty.
+[3:35] For many of you, this will be your first chance
+[3:38] to write about a nuclear topic and defend it
+[3:42] with faculty review.
+[3:43] It's a great opportunity to dry run that experience
+[3:47] to help you pass calls.
+[3:49] So that is part of the motivation for asking
+[3:52] you to do a lot of writing.
+[3:54] The only writing that you absolutely must do in this class
+[3:58] is the final paper.
+[4:00] It is-- so I'll talk about the final paper in a moment,
+[4:02] but to help you do your final paper more successfully,
+[4:07] we have this idea that you can do these small writing
+[4:10] assignments over the course of this semester in response
+[4:13] to the readings--
+[4:14] or either directly in response or the subject of the readings,
+[4:19] we'll see how they're structured.
+[4:21] And those will be reviewed, you will get feedback on them,
+[4:26] and then you would turn in a revised copy later in the week.
+[4:32] So historically I had a TA that would grade all these readings.
+[4:35] You can see how much readings-- how many essays
+[4:38] I would have to grade.
+[4:39] It takes about, for a class of this size,
+[4:41] about 35 hours of grading a week to handle all the essays.
+[4:46] Since-- because of the Trump budget cuts,
+[4:51] there are university budget cuts,
+[4:52] and I now no longer have a TA for this class.
+[4:57] So in consultation with the department head and others,
+[5:02] we have devised the following process to grade the readings.
+[5:06] Your initial submissions would be submitted,
+[5:10] if you opt into the homework, believe it or not,
+[5:13] to an AI review that I have trained on a data set,
+[5:19] and actually does a really good job,
+[5:21] better than I can do, honestly, of finding logical errors
+[5:24] in your arguments.
+[5:25] AI is extremely good at textual analysis.
+[5:28] For all the flaws, it can sometimes make with facts--
+[5:31] it's very good at textual analysis.
+[5:33] You would get an AI-generated response,
+[5:37] and then you would have to write-- you would treat it
+[5:39] like a little peer review that you would get if you submitted
+[5:41] a journal article.
+[5:42] You have to respond to all of the criticisms.
+[5:46] So you would say, you've made some kind
+[5:49] of logical fallacy error in this section,
+[5:54] and then you can either fix it or you
+[5:56] can say, I believe the review is incorrect,
+[5:59] and write in your cover sheet to your submission
+[6:02] why you're not going to change it, but you need to look at it.
+[6:06] As long as you go through that process, you turn it in,
+[6:09] and I'm convinced that the final version has had your attention
+[6:14] and is a meaningful thing, you get 100% score.
+[6:19] Because the purpose is just to get you motivated to practice
+[6:26] reading-writing-revising, reading-writing-revising,
+[6:29] reading-writing-revising.
+[6:30] And so you would do that about seven
+[6:33] times-ish over the course of the semester.
+[6:36] The exact number will have to be adjusted
+[6:38] because I have to revamp the syllabus to accommodate
+[6:41] the capacity of the AI grading system, which
+[6:45] is limited in exactly the kinds of writing responses
+[6:48] it can respond to.
+[6:49] So the final version will be looked at by me.
+[6:53] But you just-- like, full credit, no credit,
+[6:56] kind of response.
+[6:57] If all that sounds like a waste of your time,
+[6:59] and you are really busy and you're taking 83 units,
+[7:04] and you just don't want to deal with this, check the box
+[7:08] that says, I want to opt out of homework,
+[7:10] and you can just write the final paper.
+[7:13] So it's up to you.
+[7:14] If you want to practice learning, do the homework.
+[7:19] Total homework score is only going to be about 15%
+[7:21] of your total grade, it's just there
+[7:22] to give you a little bit of motivation.
+[7:24] If you don't do your homework, you can't get an A, but if you
+[7:29] miss an assignment because you've got to go to a conference
+[7:31] or you're sick or whatever, 1/7 of 15% is 2% of your grade,
+[7:37] it's not going to kill you.
+[7:39] So that's the logic of that.
+[7:42] So if you want-- please check your box of choice.
+[7:44] If you want some more time to think about it, go ahead,
+[7:47] but please get that form back to me by Friday.
+[7:50] And you can put-- if you're not going to fill it out
+[7:53] now and leave it up here, you can put it
+[7:55] in my mailbox on the second floor of Building 24.
+[7:59] Or shoot me an email with your choice.
+[8:02] OK.
+[8:04] Let me talk a little bit about the final paper.
+[8:08] So the final paper is either--
+[8:11] the final paper includes a process of peer review,
+[8:14] reviewing someone else's paper, and revised paper,
+[8:18] and then I grade the final revised paper.
+[8:20] Now AI has also changed how this was done.
+[8:23] In the past, that was it, you turn in the final paper
+[8:25] and I would grade it.
+[8:26] Now I get final papers and I can't tell what--
+[8:28] where the final paper--
+[8:29] I can't tell if you know anything
+[8:30] or if this is generated by a computer.
+[8:34] So as a result, everyone in this class
+[8:37] will have a one-on-one oral exam with me
+[8:41] in the last week and a half.
+[8:43] I will read your paper, I will put questions on the paper,
+[8:48] you will meet with me, and I'll talk to you about it,
+[8:50] and be quick and painless, and all
+[8:52] we want to make sure is you know what you're talking about.
+[8:55] And if you know what you're talking about
+[8:57] and I'm convinced you wrote the paper,
+[8:59] then you get whatever score is on the paper.
+[9:03] If I'm not convinced you know what you're talking about,
+[9:05] we have a longer conversation.
+[9:07] So that's how the final paper will be graded.
+[9:12] OK.
+[9:13] So what should a good final paper look like?
+[9:17] It's a research paper.
+[9:19] It is not-- and I need to underscore this a thousand
+[9:22] times, it is not a book report.
+[9:26] Do not just summarize some topic in the literature
+[9:32] and write it into a paper.
+[9:34] You need to come up with an idea over the course of the semester,
+[9:39] a question that you want to answer, and refine it to a point
+[9:44] where you can go do a little bit of original research
+[9:48] and answer your question.
+[9:51] And that is what your final paper is about.
+[9:54] And that is really excellent practice for the qualifying exam
+[9:58] for the graduate students.
+[9:59] That is exactly what you need to do to write your prospectus.
+[10:02] If you can't do that, if you're simply summarizing the field,
+[10:05] you have not identified a research direction
+[10:07] and you will not pass your exams.
+[10:09] So this is your first practice at being
+[10:13] able to actually identify an interesting and tractable
+[10:18] question.
+[10:19] And we will have workshops where you meet with students
+[10:22] and groups, and people will help you get to that point
+[10:26] where your question is well-thought-out and tractable
+[10:29] within the scope of what we can do in this class.
+[10:32] So we'll give you lots help.
+[10:33] There's also the Writing Lab in the department, which
+[10:35] has been doing this for a long time
+[10:37] and is very well-versed at helping
+[10:38] people go through this process.
+[10:40] But I just-- if you leave it to the end and you're like,
+[10:44] oh, I'm just going to write a review of the Westinghouse
+[10:47] AP1000 about why all of its safety features,
+[10:50] and you don't have a question, you're
+[10:53] not going to get anything more than a C on that paper.
+[10:57] So that is really important that you understand,
+[11:01] this is a research paper.
+[11:05] There is a whole document on the syllabus,
+[11:09] on this Canvas site called Guidelines
+[11:11] for Writing Your Final Paper.
+[11:12] Go read it.
+[11:13] It tells you how to start, it tells you
+[11:15] how to organize a research paper,
+[11:17] it tells you the expectations and length.
+[11:21] I think it tells you probably everything you need to know.
+[11:24] So I also have posted papers from previous students that
+[11:30] got A-pluses on their papers.
+[11:32] So you can look at their papers and be like, oh, OK, I get it,
+[11:36] and it's pretty straightforward.
+[11:37] They've all agreed to have their papers shared
+[11:40] on Canvas with you guys.
+[11:42] And if you aren't satisfied, I have a whole collection
+[11:46] of people who have such papers and I can give you more.
+[11:50] And I will be very happy to meet with you throughout the course
+[11:53] of the semester to help you refine your paper,
+[11:57] to think through it if there's any challenges.
+[12:00] OK.
+[12:01] So any questions about the syllabus, the homework,
+[12:06] or the final paper?
+[12:11] All right.
+[12:12] So that's kind of it for expectations.
+[12:14] Let's talk about what you're going to see-- this
+[12:17] is very thin.
+[12:19] Yeah, question?
+[12:20] STUDENT: Will we have an opportunity
+[12:22] to see what a homework assignment will look like before
+[12:26] opting in or out of?
+[12:27] R. SCOTT KEMP: Yeah.
+[12:28] So they're just prompts.
+[12:29] And they're basically one-page essays.
+[12:33] That's the expectation.
+[12:35] You write a page.
+[12:37] Most people find it hard to write a page.
+[12:40] They want to write a page and a half or two pages.
+[12:43] And the goal is, if you've written two pages,
+[12:47] look at it again.
+[12:48] What is here that I really don't need to say?
+[12:51] And practice being concise, clear,
+[12:55] take out extraneous stuff.
+[12:57] There are some-- yeah.
+[12:58] So I can also give you some guidelines.
+[13:00] If your paper in any place, just, like, well, in my opinion,
+[13:04] this is how it should be, and you
+[13:06] don't give arguments to back it up,
+[13:08] then that's not a good response.
+[13:11] I really-- you need to back up your responses.
+[13:14] It needs to be like pointed and concise.
+[13:17] That's what makes a good reading response.
+[13:20] Yeah.
+[13:20] But remember, there's no A or B or C. If you do it,
+[13:24] you go through the exercise, you get the critique,
+[13:26] and you turn in the revised copy, you get 100%.
+[13:29] So don't fret too much about that.
+[13:31] It will teach you, as you go along, what you need to do.
+[13:35] There was a question here?
+[13:39] No?
+[13:41] Yep.
+[13:42] STUDENT: Would you train the model
+[13:44] using as a past assignments?
+[13:45] R. SCOTT KEMP: Yeah.
+[13:46] Yeah.
+[13:47] I used past reading responses.
+[13:51] It's really good.
+[13:53] It's amazing.
+[13:54] I'm like, oh yeah, I didn't catch that.
+[13:57] It's really good.
+[13:59] It's also not your normal-- it's a very high token AI,
+[14:04] so I think it's 100,000-token output or something.
+[14:07] So it's an expensive model to run.
+[14:16] Yeah?
+[14:17] STUDENT: Is there any potential for using that AI
+[14:19] on our final paper to check--
+[14:22] R. SCOTT KEMP: Oh, yeah.
+[14:23] So, yeah, so let me talk to you about your final--
+[14:25] I assume you will use AI tools.
+[14:28] I can tell you not to use them, but I can't prove
+[14:31] that you will not use them.
+[14:32] So help yourself to AI tools, but don't forget,
+[14:37] you have to defend-- you have to internalize
+[14:39] that information, and the argument, and defend it.
+[14:42] And AI is still not good enough not
+[14:45] to make technical mistakes, factual mistakes on the scale
+[14:49] of writing a paper.
+[14:51] I have tried and tried and tried to get
+[14:52] them to write final papers and they will not
+[14:54] write good final papers.
+[14:56] So you need to-- using an AI to help you find information
+[15:02] is great, but it's kind of up to you
+[15:06] to make sure that information is complete,
+[15:09] that it's relevant, that you believe it.
+[15:11] And we can talk a little bit about a good way to use AI--
+[15:16] basically, if you do not-- it might tell you things,
+[15:20] and if you do not understand what it's telling you,
+[15:22] you need to keep studying.
+[15:23] You need to keep digging in until you understand it
+[15:26] because it's too easy to make--
+[15:30] to just count on the answer and make mistakes.
+[15:32] I'll give you an example.
+[15:34] I was recently writing a paper about melanocortin receptor 1,
+[15:39] which is part of the melanocortin system
+[15:41] in your neurotransmitters.
+[15:42] This is one of my hobbies as I work on biotech.
+[15:46] And I was like, oh, I need to know which peptides have binding
+[15:53] affinity for this receptor.
+[15:55] So I asked the AI because I didn't
+[15:58] want to look up the molarity binding affinities in all
+[16:00] the literature, and it gave me a table, and I was like,
+[16:03] fantastic.
+[16:04] And then I was proceeding along, and later on I
+[16:06] was like, something is not right here.
+[16:10] And it turns out, yes, it gave me the binding affinities
+[16:12] for mouse melanocortin receptors,
+[16:15] not for human melanocortin receptors.
+[16:17] Now, you can trip yourself up with your prompts,
+[16:22] and you really need to know what data you're getting,
+[16:25] check the sources.
+[16:27] If there are no sources, don't trust it.
+[16:30] So that's just an example of how AI can lead you astray.
+[16:34] And you are on the hook for getting the right answer.
+[16:37] OK.
+[16:39] Yeah?
+[16:40] STUDENT: Does the AI critique for the sake of critiquing,
+[16:43] or does it also point out what you do well?
+[16:45] Because I can make an AI argue for or against the same point.
+[16:48] R. SCOTT KEMP: It writes two sections.
+[16:50] The first one is like, oh, you did a good job on this,
+[16:52] but you could have done a better job on that.
+[16:54] And then it says, and here are all the mistakes you made.
+[16:59] So, yeah.
+[17:01] OK.
+[17:05] Any opposition to this?
+[17:07] People feel good about where they're settling down
+[17:09] and where they're going to check the box on
+[17:10] whether they're going to do homework or not?
+[17:12] Sounds good.
+[17:13] All right, let's talk a little bit about the class lectures.
+[17:16] I want this to be a discussion friendly-class.
+[17:18] In the beginning it was like a seminar.
+[17:20] Now it's too big to be a seminar.
+[17:22] But if you feel that something isn't right
+[17:28] and you want to speak up, definitely
+[17:31] do it because it will enrich all of our experience.
+[17:34] There's no canon of knowledge in this class
+[17:37] that you need to walk away with.
+[17:39] This is not differential equations
+[17:41] where if you don't get to the series solution
+[17:44] at the end of the semester, you screw yourself
+[17:47] on knowing how to solve complex differential equations,
+[17:49] it's not like that.
+[17:50] There's so much information about policy choices around
+[17:54] nuclear energy that we cannot conceivably cover even 10% of it
+[17:58] in this class.
+[18:00] This is just to give you a smattering of what's
+[18:03] going on out there, in my perspective,
+[18:04] on what is the most defensible position on different things.
+[18:11] But if you feel like I have ignored something
+[18:15] or you don't understand something
+[18:16] and you want to push back, do it.
+[18:19] I totally encourage this kind of debate
+[18:21] because that's what we're all about.
+[18:23] This class is not really debate, more dialectic,
+[18:27] that we want to have this back and forth in pursuit
+[18:31] of the truth, and that's the goal.
+[18:35] And everyone brings biases to these issues.
+[18:39] I bring my own set of biases.
+[18:40] I've been in been here for 14 years
+[18:44] and have a sense of what the nuclear industry does,
+[18:49] and I see it a certain way, and I'm going to present that.
+[18:53] But you may wonder, why-- this is not how you've heard--
+[18:58] this is not what you've heard, and I completely
+[19:01] welcome you to give your perspective and share it
+[19:05] with the class.
+[19:08] OK.
+[19:11] Let's see.
+[19:13] All right.
+[19:14] That's it for preview.
+[19:18] Any last questions?
+[19:21] In that case, in the remaining hour,
+[19:25] I'm going to try to cover 110 years of history.
+[19:31] And I don't-- people come to nuclear from all different
+[19:34] backgrounds, and a lot of people here--
+[19:39] I know for a fact that many undergrads join the department
+[19:43] because they like the people, and they don't really
+[19:46] know a lot about nuclear.
+[19:48] Whereas the grad students, you've
+[19:50] been around nuclear for a while and you probably
+[19:52] know something about it, but not all grad students.
+[19:54] Sometimes people have undergraduate degrees
+[19:56] in chemistry or physics, and now they've decided to try nuclear.
+[19:59] So they may not know the whole history of nuclear.
+[20:02] So we're going to go just go through the history.
+[20:04] It's very basic, but it's just to give you a sense
+[20:07] to set up an understanding of why
+[20:11] things look the way they do, especially here
+[20:13] in the United States.
+[20:14] Most of this class is focused on the United States,
+[20:17] and so it was just going to give you some of that history.
+[20:21] OK.
+[20:22] So this strikes me as very dim, but I don't know
+[20:26] if I can do anything about it.
+[20:30] I'm sorry.
+[20:31] I'll work on that later.
+[20:33] So the discovery of nuclear energy
+[20:37] is fascinating in the sense that its origins are actually
+[20:44] the question, why do the stars shine?
+[20:48] I don't know, has anyone-- do people know this?
+[20:50] How many people knew that nuclear energy
+[20:52] was discovered for a reason?
+[20:54] All right.
+[20:54] So what happened is, early on, it
+[20:57] was assumed that the sun was burning like a lump of coal
+[21:04] in the sky.
+[21:05] And Hermann von Helmholtz then showed that this probably
+[21:11] couldn't be right.
+[21:12] Given the sun's luminosity, which
+[21:14] is a measure of its total power output,
+[21:16] if it-- and its apparent size, which they could measure,
+[21:20] they said if it were just burning chemical reaction,
+[21:23] then it would have burned out in a few thousand years.
+[21:27] But they knew that that at that time,
+[21:29] human history had already extended
+[21:31] more than a few thousand years, so it couldn't be--
+[21:34] it couldn't be burning.
+[21:35] So Helmholtz proposed a new mechanism.
+[21:38] He decided that perhaps gravitational contraction
+[21:41] from the mass of the sun was actually driving
+[21:45] the expulsion of energy.
+[21:46] If you will, a conversion of gravitational potential
+[21:49] energy into heat energy.
+[21:51] This is called the Kelvin-Helmholtz mechanism.
+[21:53] It's a real mechanism, and it is active in stars.
+[21:56] And he did a calculation.
+[21:57] He said, oh, if we take into account this mechanism,
+[22:00] the sun would burn for 20 million years.
+[22:04] And that seemed like a suitable explanation for the sun.
+[22:08] 20-- what did I say?
+[22:10] 20 million?
+[22:10] 20 million years.
+[22:11] 20 million years.
+[22:13] So that was, for a moment, considered a good answer,
+[22:18] but the problem was that at the time,
+[22:21] geologists believed that Earth was essentially timeless,
+[22:26] that it had existed forever.
+[22:28] And that raised this weird question.
+[22:30] Like, if the sun were, in fact, only at most 20 million years
+[22:34] old, how did the Earth hang around and do things
+[22:43] while the sun got formed?
+[22:45] Why didn't it somehow disrupt the Earth at that time?
+[22:50] So that was a problem.
+[22:54] But then Lord Kelvin, of the Kelvin thermometer, came around,
+[23:01] and he measured the cooling rate of the Earth.
+[23:06] He said, let us assume that the Earth starts as a ball of lava,
+[23:12] or molten rock, and then it cools at a certain rate,
+[23:15] how long would it have to cool in order
+[23:17] to get the crust depth that we estimate exists today?
+[23:21] And he said, well, it turns out, it
+[23:23] looks like it must have been cooling for somewhere between 20
+[23:26] to 100 million years.
+[23:28] And since we know that the sun is 20 million years old,
+[23:31] then this is more or less consistent
+[23:33] and everyone was happy.
+[23:35] So the Kelvin-Helmholtz mechanism was great.
+[23:39] But then, this other guy came along named Henri Becquerel.
+[23:44] Becquerel is, of course, the unit of radioactive decay,
+[23:47] and Becquerel said, oh, wait a second,
+[23:49] there's all this radioactivity in the Earth,
+[23:52] and when it decays, it's contributing heat.
+[23:55] So yes, it is cooling according to Kelvin's calculation,
+[23:57] but it's also being warmed by radioactive decay.
+[24:01] And then when you add that warming,
+[24:03] it implies that the Earth can't possibly
+[24:05] be just a few tens of millions of years old,
+[24:07] it has to be billions of years old.
+[24:10] And now we had a problem.
+[24:11] How was it that the Earth was billions of years old,
+[24:14] but the sun was only 20 million years old?
+[24:17] So there was a paradox.
+[24:20] And it strongly suggested that this Kelvin-Helmholtz mechanism
+[24:25] was not sufficient.
+[24:26] The clue came from this plot, which
+[24:29] is called the Hertzsprung-Russell diagram.
+[24:32] Many of you may know this is as a main line sequence.
+[24:37] It's a plot showing the star's luminosity on the y-axis,
+[24:41] and on the x-axis, its surface temperature, and its blackbody
+[24:46] radiative temperature.
+[24:47] And what stood out was that the stars were not scattered--
+[24:53] each one of these dots represents a star,
+[24:55] and the stars weren't scattered uniformly.
+[24:57] If the Kelvin-Helmholtz mechanism applied,
+[25:01] we would expect that the luminosity of the star
+[25:06] would scale directly with the mass.
+[25:09] But that did not appear to be the--
+[25:12] in this case, there would be no order necessarily on this chart.
+[25:15] But there was this weird order on this chart,
+[25:19] and that led to the conclusion that there
+[25:24] must be some underlying mechanism that
+[25:26] controls both luminosity and the temperature,
+[25:29] but they didn't know what it was.
+[25:31] But there's something that gave rise to this effect.
+[25:34] Then they started measuring the mass of stars.
+[25:36] They did this by looking at binary stars that
+[25:38] orbit each other, and they can calculate the masses,
+[25:42] and they found out that this is, in fact, a plot of mass.
+[25:46] So that indicated that, in fact, the luminosity
+[25:53] did not scale linearly with mass,
+[25:54] but actually, it scaled to the third or fourth power of mass.
+[25:59] And from that, they concluded that a homogeneous energy
+[26:03] source, like the Kelvin-Helmholtz mechanism,
+[26:05] was not a sufficient explanation.
+[26:08] There had to be something where the energy production had
+[26:13] great dependence on temperature so that as the mass went up,
+[26:18] it would-- the energy production was skyrocket maybe
+[26:22] at the center of the star.
+[26:24] And indeed, the existence of these different regions
+[26:28] suggested there might be different mechanisms.
+[26:31] It turns out, as labeled here, these
+[26:33] are all different fusion mechanisms that come into play.
+[26:37] But they didn't know what these were initially.
+[26:40] They just recognized that there was some other process.
+[26:44] One year after the end of World War I, in 1920,
+[26:48] the greatest probably astronomer of the 20th century,
+[26:51] Arthur Eddington, wrote this.
+[26:56] "The sun is drawing on some vast reservoir of energy by means
+[27:02] unknown to us, this reservoir can scarcely be the other than
+[27:05] the subatomic energy, which is known very recently--"
+[27:08] the discovery isotopes was 1919, a year earlier,
+[27:11] "that existed abundantly in all matter.
+[27:13] The suspicion has been generally entertained that the stars are
+[27:16] the crucibles in which the lighter atoms,
+[27:18] which abound in the nebulae, are compounded into more complex
+[27:22] elements."
+[27:22] This is the R process.
+[27:23] This is how we get heavy isotopes.
+[27:27] You just-- it's just a suspicion.
+[27:30] "We sometimes dream that man will one day learn how
+[27:32] to release his energy for its use."
+[27:37] He was completely right.
+[27:38] This is indeed what is going on in the stars.
+[27:41] But the very prescient Eddington is even more prescient than we
+[27:44] might realize because he concluded,
+[27:48] "This latent power could be controlled for the well-being
+[27:53] of the human race--
+[27:55] or for its suicide."
+[27:57] See, he recognized, even in 1920,
+[28:01] that having the ability to manipulate something
+[28:04] with such energy density as exists in nuclear energy
+[28:07] meant that you could do wonderful things,
+[28:10] like make electricity and power the world,
+[28:12] and you could do terrible things,
+[28:14] like make nuclear weapons.
+[28:16] So long before-- this is why nuclear weapons show up
+[28:19] in sci-fi literature well before they
+[28:22] were ever invented, because of this understanding
+[28:25] and realization.
+[28:28] And, in fact, this is more true than you may realize.
+[28:31] Of course, Eddington is not talking about fission,
+[28:35] he's talking about energy release from fusion,
+[28:38] but in most modern nuclear weapons,
+[28:41] the majority of energy--
+[28:42] the vast majority of energy comes about because
+[28:46] of fusion processes.
+[28:48] So, yeah, this is, in fact, the exact same stuff
+[28:50] that is driving the bombs.
+[28:52] All right.
+[28:53] So fast forward 13 years, we are in 1933,
+[28:57] the same year the Nazi Party took over Germany.
+[29:00] It began to blame the Jews for the economic distress
+[29:03] of the country imposed on it by the agreements that
+[29:08] ended World War I.
+[29:09] Einstein, as a Jew, flees to the United States.
+[29:13] Many in we're in Europe are, of course, worried
+[29:16] about this German nationalism, German rearmament
+[29:19] that's happening.
+[29:22] They had just finished World War I,
+[29:23] no one wanted to see another World War,
+[29:25] and people were trying to get out of there fast.
+[29:29] That September, this guy, this is Leo Szilard.
+[29:34] He's a Hungarian physicist, and he's really the father
+[29:38] of nuclear engineering.
+[29:40] He invented the nuclear reactor, he invented the breeder reactor,
+[29:47] and he invented the closed nuclear fuel cycle.
+[29:49] So he's a very important figure in our field,
+[29:52] although we don't talk about him very much,
+[29:54] but he was at the beginning of it all.
+[29:57] And here in September 1933, he had just
+[30:02] imagined the idea of a nuclear chain reaction.
+[30:07] He said-- this is from his memoirs,
+[30:10] "I was waiting for the light to change,
+[30:12] and as the light changed to green and I crossed the street,
+[30:15] it suddenly occurred to me that if we could find an element
+[30:18] which is split by neutrons and which would emit two neutrons
+[30:22] when it absorbed one neutron--" like uranium, "such an element,
+[30:28] if assembled in a sufficiently large mass,
+[30:30] could sustain a nuclear chain reaction.
+[30:32] I didn't see at the moment just how one would go about finding
+[30:36] such an element."
+[30:38] Now, since the early experiments from Eddington
+[30:44] and others, the idea of binding energy
+[30:46] had come about, people had measured the binding energy
+[30:49] and found the curve of binding energy
+[30:52] so that if you break apart large isotopes, you get energy out,
+[30:55] if you fuse light isotopes, you get energy out.
+[30:59] And people were manipulating these isotopes
+[31:02] by shooting various things at them
+[31:05] and looking at what happens.
+[31:07] But to be clear, nobody knew of anything called fission.
+[31:12] It was mostly end-to-end reactions, p, n reactions,
+[31:17] very simple nucleon-nucleon kinds of things,
+[31:20] and some radioactive decay.
+[31:24] So he had this idea of some chain reaction.
+[31:28] In fact, there are various proposals using--
+[31:30] I forget, like beryllium and weird things
+[31:34] on how to create the chain reaction in the early days.
+[31:37] Of course, none of them would work.
+[31:38] But because a chain reaction would
+[31:41] lead to the uncontrolled release of energy,
+[31:43] he knew immediately that that was going to be a problem.
+[31:46] And so he filed a secret patent with the British Navy
+[31:49] on the concept of the chain reaction
+[31:52] in an attempt to control the technology.
+[31:55] OK, so the next year, an Italian physicist
+[32:00] named Enrico Fermi, who is my advisor's advisor,
+[32:05] was playing around with uranium, and he
+[32:08] noticed that when he shot neutrons at the uranium,
+[32:12] all kinds of stuff came out.
+[32:15] And he wasn't sure what was going on.
+[32:18] This wasn't recognized initially as splitting of the nucleus.
+[32:22] That the nucleus could be split was originally
+[32:25] proposed by this German woman named Ida Noddack,
+[32:28] but she is completely lost to history
+[32:31] and has never received any credit for the fact
+[32:33] that she had originally proposed this idea of fission.
+[32:37] Four years later, in December 1938--
+[32:39] STUDENT: Can you say her name one more time?
+[32:41] R. SCOTT KEMP: Ida Noddack.
+[32:43] STUDENT: Thank you.
+[32:43] R. SCOTT KEMP: Yep.
+[32:45] Four years later, in 1938, another German, Otto Hahn,
+[32:50] and another woman, Austrian Lise Meitner,
+[32:53] Fritz Saltzman, shown here, argued that--
+[33:00] and experimentally demonstrated that, in fact, the nucleus
+[33:03] was fission.
+[33:05] They are the ones who popularly received the credit,
+[33:08] but it was originally Ida's idea.
+[33:10] This fissioning of uranium was not yet linked
+[33:12] to any chain reaction.
+[33:14] It was simply thought that when you shoot neutrons in uranium,
+[33:18] it breaks apart.
+[33:19] The idea that it could sustain a nuclear chain reaction
+[33:21] would require it to generate more than one neutrons, that
+[33:24] had not yet been observed.
+[33:27] But then, four months later, in March of 1939,
+[33:32] Frédéric Joliot, French physicist,
+[33:34] showed that uranium fission, indeed, neutrons came out.
+[33:39] How many?
+[33:40] Not exactly clear, but neutrons came out.
+[33:43] And then he eventually showed that it was more than one.
+[33:48] While this is all going on in the world,
+[33:50] the discovery of fission, there's
+[33:53] also a lot of work going on in fusion.
+[33:55] So in 1934, this is the same year
+[33:58] that Fermi discovered that uranium does weird things,
+[34:03] there was all this work on plasma confinement.
+[34:07] A lot of people were talking about the linear pinch
+[34:10] and Z-pinch.
+[34:12] And there were some early ideas, mostly developed by Bennett
+[34:15] in the United Kingdom.
+[34:17] This stuff was not really being done early on in the US.
+[34:21] But the basic idea here is that you pass a current
+[34:25] through this ionized gas, it creates a magnetic field,
+[34:29] right-hand rule, and it compresses the compresses
+[34:32] the gas on itself.
+[34:34] And if you could get that to happen fast enough,
+[34:36] potentially you can make fusion.
+[34:38] And we still have people who are working
+[34:40] on Z-pinch drivers for fusion.
+[34:43] You may be aware of the Z Machine, which
+[34:45] is a giant bank of capacitors that basically does this
+[34:49] not by pinching the gas, but in a little metal capsule,
+[34:53] and it compresses the capsule and attempts--
+[34:56] and does actually successfully work and create fusion,
+[34:59] you just probably can't make it economic.
+[35:02] But we use this machine to create fusion neutrons
+[35:05] for diagnosing nuclear weapons and doing all kinds of stuff
+[35:07] here in the United States.
+[35:11] So by the time fission was confirmed in 1938,
+[35:15] these studies were just starting to show up in the United States.
+[35:19] So Joliot was busy trying to count the number of neutrons
+[35:23] coming out of uranium.
+[35:25] And meanwhile, the Nazis are violating the Treaty
+[35:28] of Versailles that ended World War I. The Japanese imperialist
+[35:32] government had begun attacking China.
+[35:36] Fascist Italy withdrew from the League of Nations.
+[35:39] Germany begins to annex Austria.
+[35:42] The whole world is falling apart.
+[35:45] And the last straw was in that September,
+[35:48] the Germans invaded Poland, which the rest of the world
+[35:52] can no longer close its eyes to and say, oh, of course,
+[35:54] it was part of the traditional German fatherland.
+[35:58] Yeah, it was a clear invasion, and that
+[36:00] led to the Allied powers declaring war on Germany.
+[36:05] So understandably, Mr Leo Szilard,
+[36:07] who, from the beginning, was worried
+[36:09] about the chain reaction--
+[36:12] and you heard about Joliot's experiments counting neutrons,
+[36:17] he went to Joliot and said, if it is more than one,
+[36:22] please do not publish your result
+[36:25] because it will show that uranium can be used for a chain
+[36:28] reaction, and everyone knows, going back to Eddington,
+[36:32] that that means we can make a bomb out of nuclear energy.
+[36:35] So here is the first real moral dilemma of the nuclear age.
+[36:43] What would you have done?
+[36:53] Yeah?
+[36:55] STUDENT: I think published the research because someone would
+[37:00] find out eventually and I still kind of believe
+[37:05] that the information itself is neutral and it's how we use it.
+[37:09] R. SCOTT KEMP: Yeah, that has always
+[37:11] been the argument that has always been made.
+[37:15] There's another famous person, Gernot Zippe,
+[37:18] who invented the uranium enrichment gas centrifuge,
+[37:20] which, of course, Iran has used to try
+[37:22] to build a nuclear weapons program, among other countries.
+[37:25] And he is always on-- he is quoted as saying,
+[37:28] "With a kitchen knife, you can make a sandwich or kill
+[37:30] a person," the technology is neutral.
+[37:33] It's a certain perspective.
+[37:36] But Szilard had a different view.
+[37:39] He's like, maybe the technology is neutral,
+[37:42] but we can also wait.
+[37:44] This is not the time, we are going to war
+[37:46] with Germany, let's just wait.
+[37:50] Joliot published the results.
+[37:53] He showed that, indeed, more than one neutron
+[37:57] could be released-- was released,
+[37:59] and that meant any nuclear physicists worth their salt
+[38:04] here at the dawn of World War II knew that a nuclear weapon was
+[38:09] possible.
+[38:13] OK, so what happened?
+[38:17] So Szilard panicked.
+[38:21] Joliot published in March of 1939,
+[38:23] and Szilard decided to write a letter
+[38:27] to the President of the United States saying,
+[38:30] this is an emergency, we need to do something about this.
+[38:33] But nobody knew who Leo Szilard was.
+[38:36] And so Leo Szilard took his letter out to Einstein's house
+[38:40] on Long Island and said, would you please sign this letter
+[38:44] and pretend it's from you?
+[38:46] And so that's what Einstein did.
+[38:48] And as a result of receiving this letter
+[38:51] signed by Albert Einstein, the President
+[38:54] set up the Uranium Committee.
+[38:56] The Uranium Committee's job was just
+[38:58] to investigate uranium fission.
+[39:02] various sites were set up around the United States.
+[39:04] The reactor in Chicago, a place at University of Chicago,
+[39:10] a place at University of Columbia
+[39:13] was set up to look at uranium extraction from the ground.
+[39:18] When I was a grad student at Princeton, their version of EHS,
+[39:24] Environmental Health and Safety, called me up one day and said,
+[39:27] there is a radioactive filing cabinet
+[39:29] in the basement of the engineering building,
+[39:32] can you please come and have a look and tell us what this is?
+[39:34] And it turned out, it was the Uranium Committee original lab
+[39:39] notebooks from doing uranium separation from ores,
+[39:44] and there was all this liquid spilled on the pages,
+[39:47] and thus, very mildly radioactive.
+[39:51] So yeah, that was a fun little thing to do as a grad student.
+[39:58] This was basically not-- this was not the Manhattan Project.
+[40:01] It was a little more than just organized research.
+[40:04] It was-- the President wasn't panicking in the way
+[40:08] that Szilard was panicking.
+[40:09] And Szilard didn't want a bomb to be made,
+[40:12] he just wanted to investigate to see what the situation was
+[40:17] because he didn't want the Germans to get
+[40:18] there first because we did nothing but sit on our hands.
+[40:22] So that's all it was.
+[40:23] It was just a research project.
+[40:25] Then two English physicists, Otto Frisch and Rudolf Peierls,
+[40:30] wrote a memo to their British government saying, hey,
+[40:34] we could build a bomb.
+[40:36] And here's their memo.
+[40:38] "The attached detailed report concerns the possibility
+[40:40] of constructing a," quote, "'super-bomb' which utilizes
+[40:43] the energy stored in atomic nuclei as a source of energy.
+[40:46] The energy liberated in the explosion of such a super-bomb
+[40:50] is about the same as that produced by the explosions
+[40:52] of 1,000 tons of dynamite."
+[40:55] a factor of 15 off for first generation.
+[41:00] Not too bad, a little low.
+[41:01] "The energy is liberated in a small volume, in which it will,
+[41:05] for an instant, produce a temperature comparable to that
+[41:07] of the interior of the sun.
+[41:09] The blast from such an explosion would destroy life
+[41:12] in a wide area.
+[41:13] The size of this area is difficult to estimate,
+[41:15] but it will probably cover the center of a big city."
+[41:20] This is very remarkable because at the time
+[41:24] they wrote this memo, no chain reaction
+[41:26] had yet been demonstrated.
+[41:28] There was no nuclear cross-section data
+[41:30] for these isotopes.
+[41:34] They just did this from first principles.
+[41:37] This is the magic of being a really good physicist.
+[41:42] And they basically got it right.
+[41:43] The British started a program, which was codenamed the Tube
+[41:46] Alloys Program.
+[41:48] As soon as the British started this weapons program,
+[41:50] the United States says, well, we're
+[41:52] not going to let the Brits do this by themselves.
+[41:54] And so the United States, the British, and the Canadians,
+[41:59] often forgotten, got together and started the Manhattan
+[42:03] Project, and that, of course, led
+[42:05] to the production of the bomb.
+[42:07] Of course, the rest of the Manhattan Project history
+[42:10] is nuclear weapons history.
+[42:11] I won't get into that today, but the important reason
+[42:15] to bring this up is to get you to realize
+[42:17] that here now at the birth of the discovery of nuclear energy,
+[42:23] this was now a wartime weapons program,
+[42:26] and it was instantly surrounded by enormous amounts of secrecy.
+[42:31] So for fission, the connections are obvious.
+[42:33] The first reactor built at Stagg Field at University of Chicago,
+[42:38] and the production reactor's later built during the Manhattan
+[42:41] Project at Hanford in Washington State, were all done in secret.
+[42:48] How you build reactors were secret.
+[42:50] Nuclear data was secret.
+[42:52] Everything was secret.
+[42:53] It also actually applied also to fusion.
+[42:57] Initially, all the fusion concepts--
+[42:59] most of the fusion concepts were secret
+[43:01] if they were developed in the United States.
+[43:03] We were late to the game on fusion,
+[43:05] so things like the Z-pinch which came from the UK,
+[43:08] were not secret, but the stellarator, for example, it
+[43:12] was invented by Lyman Spitzer, secret.
+[43:16] And Princeton-- the Princeton Plasma Physics Lab,
+[43:18] if you are in the fusion world, about PPL, PPPL, and that
+[43:22] was all set up in response to the Manhattan Project.
+[43:29] Secrecy means big bureaucratic institutions.
+[43:34] Secrecy means a security apparatus.
+[43:38] And it means two classes of people, those who get to know
+[43:42] and those who don't get to know.
+[43:44] And when you have that kind of arrangement,
+[43:47] you have the people who are in the
+[43:49] know having a vested interest in protecting
+[43:52] their community and their groups,
+[43:55] and saying all kinds of stuff to people who don't know
+[43:59] to make sure that their activities get protected
+[44:03] and keep this club exclusive and so on and so forth.
+[44:08] And so this set the stage for strong government involvement
+[44:14] and all nuclear research, including research on things
+[44:17] like just peaceful nuclear power.
+[44:19] The government owned everything, it's deciding what was secret
+[44:23] and what was not secret.
+[44:25] There was a report called the Smyth Report, which
+[44:28] was the initial decision about what,
+[44:31] from the Manhattan Project-- what information we
+[44:33] would release and what information
+[44:35] would be kept secret.
+[44:37] If you want, one of the first mimeograph copies
+[44:39] of the Smyth Report stapled is sitting in my research group,
+[44:44] well before it was ever printed by any government printed
+[44:47] office--
+[44:48] printing office, so you want to come see it.
+[44:53] And that meant that there was also
+[44:56] going to be just a lot of money going into this because this
+[44:59] was a national security priority of the US government.
+[45:02] People today like to complain that the renewable people are
+[45:06] getting subsidies from the government and so on.
+[45:10] The nuclear people got subsidies.
+[45:12] In the beginning, nuclear had so much government support
+[45:16] for the first 11 years of its existence.
+[45:21] In the end, Congress created the Atomic Energy Commission,
+[45:25] better known as the AEC, that would control
+[45:27] all nuclear research, public and private, whether for military
+[45:32] or for peaceful purposes.
+[45:33] And never before or since has a government been so heavily
+[45:37] involved-- or has imposed itself so directly
+[45:41] in the emergence of a new industry.
+[45:43] And that has completely shaped how things have turned out.
+[45:47] So as this was happening, there was an important change
+[45:54] happening in the post-war environment.
+[45:56] No longer was this a wartime project,
+[46:02] but it was still very political and strategic.
+[46:05] After World War II, the rest was concerned
+[46:08] about the Soviet Union.
+[46:09] And the Soviets had been, of course,
+[46:12] our allies in World War II, and many, many, many Soviets
+[46:15] died fighting the Germans on the behalf of the Western countries,
+[46:22] but then popular communism in Russia,
+[46:27] and this was leading to criticism
+[46:31] of Western capitalist approaches.
+[46:34] And as a result, the world appeared
+[46:37] to be dividing along ideological lines.
+[46:39] Eastern European countries increasingly
+[46:41] turned towards Russia, joining the Soviet Union.
+[46:45] The West was opposing this because they
+[46:48] saw this divide that happened once again,
+[46:52] just like the divide that led to World War II,
+[46:55] but no one had an appetite for another hot war, a third World
+[46:59] War.
+[47:00] And so this became what is known as the Cold War.
+[47:03] And it was going to be a war fought
+[47:06] on the territory of ideology, and nuclear power
+[47:11] turned out to be one of the first Battlefronts.
+[47:15] So the generals of this nuclear power battle
+[47:19] were the commissioners of the Atomic Energy Commission.
+[47:22] The head of the commission was David Lilienthal.
+[47:26] Lilienthal had been an American attorney
+[47:30] who ran the Tennessee Valley Authority, TVA.
+[47:34] TVA was, at the time, the biggest electric utility
+[47:38] in the United States.
+[47:39] It's still one of the biggest utilities.
+[47:41] It was formed after the attempt to build a bunch of dams
+[47:46] to control flooding along the Mississippi River,
+[47:49] and as a result, you have a bunch of dams,
+[47:51] you have a bunch of electricity, they became a giant energy
+[47:53] producer.
+[47:54] And when you built the enrichment facilities
+[47:57] to make enriched uranium to build the first nuclear weapon
+[48:00] during the Manhattan Project, you needed a ton of electricity,
+[48:04] so they went to TVA, and TVA was very intimately engaged
+[48:07] in the Manhattan Project, basically powering
+[48:11] all these facilities.
+[48:12] And so afterwards, the head of the TVA
+[48:14] was selected to be a commissioner
+[48:17] of the Atomic Energy Commission.
+[48:18] Another guy, Strauss, Lewis Strauss,
+[48:22] is the evil villain in the recent Oppenheimer movie.
+[48:26] If you saw the guy trying to take on Oppenheimer,
+[48:30] that was Strauss.
+[48:32] He was a philanthropist, very rich from the beginning,
+[48:36] very politically connected, and he
+[48:39] believed that nuclear energy--
+[48:41] basically viewed nuclear energy in a way like people view
+[48:43] AI today, this is going to be the way to get rich.
+[48:47] So he wanted to do this.
+[48:50] Gordon Dean, actually not on this photo,
+[48:53] was an investment banker.
+[48:54] I mean, all these guys were basically business guys.
+[48:57] And they worked side by side with nuclear physicists,
+[48:59] but none of them were nuclear physicists themselves.
+[49:01] None of them really understood anything
+[49:03] about science or technology, but they understood business.
+[49:06] And they saw a bright future for nuclear energy,
+[49:09] a big, beautiful, bright business
+[49:11] future that was going to make them all very, very rich.
+[49:16] So they didn't know how it was going to be done.
+[49:19] Strauss was actually a very big proponent of fusion.
+[49:23] He went on to famously say that thermonuclear fusion was going
+[49:27] to be so revolutionary that it would power the world and it
+[49:29] would be, quote, "too cheap to meter."
+[49:32] If you've heard that quote before, that came from Strauss.
+[49:36] But basically, they all wanted to get in on the ground floor.
+[49:40] They all wanted to be Nvidia, making the hardware that
+[49:44] would power this nuclear revolution that would
+[49:46] power the world.
+[49:48] And who better to provide this--
+[49:50] the chips, if you will, for the atomic revolution
+[49:55] but US companies?
+[49:57] Fission companies that they have ownership stakes in.
+[50:00] And so to do this, the AEC adopted this plan
+[50:04] of open-ended research, as any good business person would do.
+[50:09] We don't know how to do this.
+[50:10] We get all the smart people in the room
+[50:12] together and let them just come up with ideas
+[50:15] and see which ones stick.
+[50:17] They didn't want to prematurely settle
+[50:21] on any particular technology and then make a mistake.
+[50:25] They knew from the beginning that they needed a commercially
+[50:28] viable product, and their goal was
+[50:30] to find a way to make nuclear energy cheaper than coal.
+[50:34] That was their official goal.
+[50:37] But all of this had to be done in classified channels
+[50:41] through the government, which actually suits their interests.
+[50:45] That gives them tremendous control
+[50:46] and means there are no competitors that they have
+[50:48] to worry about, no startups.
+[50:49] It's going to be their people, they get contracts,
+[50:52] and that was great.
+[50:55] Well, in the world of fusion, the AEC
+[50:58] said, OK, let's support the toroidal pinch, the mirror
+[51:02] machine, and the Lyman Spitzer stellarator idea.
+[51:06] All these programs were built up in the United States in secret.
+[51:10] In the land of fission, the AEC searched around
+[51:13] for reactor designs.
+[51:14] They did the RFP, Request for Proposals,
+[51:18] on how to-- we had built reactors
+[51:20] at Hanford to make plutonium, but those were not
+[51:22] power reactors.
+[51:23] They were not optimized for power,
+[51:24] so we need power reactor ideas.
+[51:27] So we put out an RFP-- you know how
+[51:28] many ideas for different reactor designs they got back?
+[51:33] 80.
+[51:34] 8-0.
+[51:34] I mean, it blows--
+[51:35] I cannot possibly list 40 reactor concepts, nevermind 80.
+[51:39] I mean, this was really the true-- truly the beginning.
+[51:43] Of these 80, and they downselected to five reactors
+[51:47] to pursue in parallel.
+[51:48] There was the homogeneous reactor,
+[51:50] which is a uranium and water sludge in a ball
+[51:54] because the idea was it would be very simple to build.
+[51:59] Maybe it will actually be cost-competitive with coal.
+[52:03] Unfortunately, things like precipitates
+[52:05] happen, and then that affects the criticality,
+[52:09] and that is not a good concept.
+[52:11] But that was one of the early ideas they pursued.
+[52:14] Sodium graphite reactor, they're experiments that
+[52:16] went on to become EBR-I and II.
+[52:20] And EBR-I and II is here.
+[52:22] Sodium reactor-- I guess this probably
+[52:24] was a fast reactor, but maybe not a breeder reactor.
+[52:28] A lot of ideas.
+[52:30] Sodium graphite reactor because it would use less uranium,
+[52:34] and, of course, a water-based reactor
+[52:36] because it seemed to be technologically straightforward.
+[52:39] All this was happening with giant government-funded
+[52:43] programs.
+[52:44] This was the golden era of nuclear engineering.
+[52:47] As long as you were part of one of the ordained companies,
+[52:49] you got lots of money and could do lots of crazy things.
+[52:54] 1953.
+[52:56] President Eisenhower-- General Eisenhower,
+[53:00] one of the only people who could probably do this,
+[53:03] said, we need to cut-- we spent so much on the war,
+[53:08] we need to cut government spending.
+[53:10] And across the board, including in militarily significant
+[53:15] domains, there were major budget cuts,
+[53:18] and the AEC was forced to terminate all of these programs.
+[53:24] But then something saved fission, but not fusion--
+[53:30] the US Navy.
+[53:32] So it had-- the US Navy had its own interest in nuclear power.
+[53:37] It didn't care about making electricity,
+[53:40] but it wanted nuclear reactors to power ships,
+[53:42] and in particular, submarines.
+[53:46] The submarines of the US Navy at the time were diesel submarines.
+[53:51] They had to snorkel with something to suck in fresh air,
+[53:54] they ran diesel generators that were charged batteries,
+[53:57] and then they had batteries they could submerge.
+[54:01] At that time, American submarines kind of sucked.
+[54:05] Soviet submarines were much better than American submarines.
+[54:09] They had better batteries, they were quieter,
+[54:12] they could stay submerged longer,
+[54:14] and that drove the US Navy nuts.
+[54:17] And they were particularly concerned about a revisit
+[54:22] of what happened during World War II, when the Germans,
+[54:26] who made the famous U-boat, which were basically
+[54:29] death traps, but they were churning these U-boats out
+[54:34] at the rate of 25 per month, about one submarine per day.
+[54:38] And the Navy was saying, if the Soviets, who we're now in a Cold
+[54:44] War with, attain German production levels,
+[54:48] and their boats are already better than our boats,
+[54:50] they can basically have free reign
+[54:51] and do whatever they want in the oceans, and this is a crisis,
+[54:54] and there's going to be a second Pearl Harbor,
+[54:56] and we need to do something about this.
+[54:58] So their idea was to leapfrog ahead
+[55:01] by using nuclear power to build a better submarine that
+[55:05] could stay submerged indefinitely,
+[55:07] did not need to snorkel, and would
+[55:10] be faster and better in all sorts of ways
+[55:13] than the Soviet boats.
+[55:15] And they went around to Congress trying to drum up money for this
+[55:19] and kept saying, second Pearl Harbor,
+[55:21] and that was a very effective line of argumentation.
+[55:27] So what was the Navy's objectives here?
+[55:32] Well, they wanted a--
+[55:34] they want just a reactor that was going to be small enough
+[55:38] to fit in the hull of a submarine, more than anything,
+[55:43] and that was comfortable and familiar for naval engineers.
+[55:47] So naval engineers were comfortable designing things
+[55:50] with water.
+[55:52] The chemistry of water and chemistry of corrosion
+[55:55] is something that-- water-based corrosion
+[55:56] was something they understood.
+[55:58] Water makes a great working fluid because a lot of energy
+[56:03] goes into the phase change.
+[56:04] And it is a great moderator because there's
+[56:07] a lot of hydrogen, which means that you
+[56:09] could make the reactor small, the core small.
+[56:12] So for all of these reasons, the pressurized water reactor
+[56:17] was selected as the optimal reactor for powering boats.
+[56:22] It was not selected for its economic competitiveness,
+[56:28] and it was not selected because it was safe.
+[56:31] On a submarine, the principal concern
+[56:34] is that when the torpedo is coming at you,
+[56:37] your boat can go fast and get out of the way of the submarine.
+[56:40] That's how you save the people on board.
+[56:43] If the nuclear reactor has a meltdown once every 100 years
+[56:47] or once every 10,000 years is irrelevant.
+[56:50] You need to go fast, that's what's relevant.
+[56:52] And that's what the nuclear reactor enabled them to do.
+[56:55] So they didn't care about things like overall safety
+[56:59] of the reactor.
+[57:01] And so now we have two parallel efforts.
+[57:05] We have the Navy pursuing the pressurized water reactor,
+[57:08] very singlemindedly because they need to defeat the Soviets,
+[57:12] and we have these business guys over at the AEC who
+[57:15] are doing this open-ended research, exploration
+[57:17] of the entire phase space and just had their budget cut.
+[57:21] And so you can guess, when the budget cut came,
+[57:25] how this shook out.
+[57:27] The Navy wanted, of course, to keep their program going.
+[57:32] They wanted to escape the budget cuts.
+[57:34] And they had built a whole lot of political support
+[57:37] in Congress by saying, second Pearl Harbor, second Pearl
+[57:39] Harbor.
+[57:40] And in order to further cement that they
+[57:44] would have ongoing funding, they went to Congress and said, look,
+[57:49] we know the AEC is doing this reactor thing.
+[57:52] We're also doing the reactor thing.
+[57:54] And guess what?
+[57:55] You can put Navy reactors on land.
+[57:58] They look like little submarines.
+[58:01] And you can make electricity with them.
+[58:03] So there's no need to send money to the AEC.
+[58:06] Just give us all the money, and we'll do all the research,
+[58:09] and you'll kill two birds with one stone,
+[58:11] and you'll save lots of budgetary money,
+[58:12] and everything will be happy.
+[58:14] And, of course, you don't really have any option
+[58:16] because second Pearl Harbor.
+[58:18] And it worked.
+[58:19] And so the AEC was, of course, very unhappy.
+[58:26] Not only did the AEC want its own money,
+[58:29] like every institution, but their experts
+[58:32] had already looked at the pressurized water reactor
+[58:35] and dismissed it.
+[58:36] It was not one of the initial five choices.
+[58:38] And the reason they dismissed it is because they
+[58:40] felt it was too hardware-intensive, it was not
+[58:43] going-- because you had to deal with high-pressure water,
+[58:47] you had to deal with steam heat exchangers,
+[58:51] you have to do with a whole bunch of stuff.
+[58:54] You have to deal with water flow and cavitation and all
+[58:57] these things that made the engineering hard.
+[59:00] And they just thought it was not going to be economical.
+[59:04] There was no way that, in their view,
+[59:06] that this reactor was going to compete with coal,
+[59:09] which their original objective.
+[59:12] And it's worth noting that the AEC was not the only group
+[59:15] to have this perspective.
+[59:17] So nuclear power is taking off all over the world,
+[59:20] primarily in France and in the Western countries.
+[59:26] It's happening in the Soviet Union, too,
+[59:27] but France and UK were the first countries in Europe
+[59:32] to really stand up a big nuclear research program.
+[59:36] And they had also decided the pressurized water reactor was
+[59:39] not going to be competitive.
+[59:41] And they chose gas graphite reactors.
+[59:43] That's what they thought was the way to go.
+[59:46] Unfortunately, the AEC failed, and back here in the United
+[59:51] States, Shippingport was indeed built.
+[59:54] It was, in fact, on budget and on time, probably
+[59:59] the last on-budget, on-time reactor built in the United
+[1:00:02] States.
+[1:00:05] I did a calculation recently to figure out what the electricity
+[1:00:08] cost was from this reactor, and it's actually
+[1:00:11] about the same as the current modal reactors
+[1:00:16] that were just completed a couple of years ago,
+[1:00:18] when you inflation-adjust it and everything else.
+[1:00:21] Now this had none of the safety that a modal has,
+[1:00:23] but it's amazing because the cost is basically
+[1:00:26] unchanged in all this time.
+[1:00:30] OK, so the competition with the Soviets was heating up.
+[1:00:34] We had the space race.
+[1:00:36] We had the arms race.
+[1:00:38] And now there was a kilowatt race
+[1:00:40] to see who would put nuclear power on the grid first.
+[1:00:45] Congress decided that this was another battleground in which
+[1:00:48] America needed to demonstrate the superiority
+[1:00:50] of the capitalist system, and particularly, they
+[1:00:54] wanted American-made nuclear power
+[1:00:57] to be the nuclear power that was going to power the world.
+[1:01:01] And that would bring all freedom-loving people together
+[1:01:04] and make everyone an ally of the United States.
+[1:01:07] It was very strategic and we had to do this.
+[1:01:10] So strangely, this belief had a rather positive effect
+[1:01:13] on Fusion, but it turned out to be a really strangely
+[1:01:17] negative effect on fission.
+[1:01:19] So in the fusion world, there are all these conferences
+[1:01:22] that happened, and ideas were declassified,
+[1:01:26] and the tokamak was shown to the world, and things moved forward.
+[1:01:29] It was all done in vein of just research,
+[1:01:32] not making competitive nuclear power.
+[1:01:35] But in the competitive nuclear power space,
+[1:01:37] things went-- in fission, things went a little differently.
+[1:01:41] So in 1954, to cement this new perspective,
+[1:01:48] Congress passed a revised version of the Atomic Energy
+[1:01:51] Act, and this law was supposed to fix
+[1:01:53] the stoppage that was caused a year earlier by Eisenhower's
+[1:01:59] budget cuts.
+[1:02:00] And what they said was, OK, we're
+[1:02:02] going to support nuclear power, but private industry is
+[1:02:07] going to build these reactors.
+[1:02:09] So instead of this huge amount of money
+[1:02:12] coming from the government, the government
+[1:02:15] is going to declassify all these concepts
+[1:02:19] and let private companies build power,
+[1:02:22] and that's how you do it in a capitalist system, not
+[1:02:26] a state-sponsored system like the Soviet Union.
+[1:02:29] So the AEC licensed their designs.
+[1:02:32] They went around and they said, well
+[1:02:34] since we have a bunch of private companies,
+[1:02:36] we can have more designs.
+[1:02:37] And they said, OK, they licensed 10 concepts to private industry,
+[1:02:43] and the private industry was supposed
+[1:02:44] to fund this R&D themselves.
+[1:02:48] Well, the race for the Soviet Union was on.
+[1:02:53] And just to illustrate how people looked at this,
+[1:02:58] this is a quote from one of the senators.
+[1:03:00] "If we are outdistanced by Russia in this race,
+[1:03:03] it would be catastrophic.
+[1:03:05] If we are outdistanced either by the United Kingdom or France,
+[1:03:08] there would be tremendous economic tragedy to our commerce
+[1:03:11] and international commerce of this great nation of ours."
+[1:03:14] People really thought that this--
+[1:03:16] we had to win this race, and that this private industry
+[1:03:20] method was going to be the way to do it.
+[1:03:23] There is the problem.
+[1:03:24] We license these 10 reactor concepts
+[1:03:26] to 10 different companies, and the companies
+[1:03:28] sat on their hands.
+[1:03:30] They didn't do very much.
+[1:03:32] Why?
+[1:03:34] A, nobody knew which technology was going to work,
+[1:03:37] and this company got this design and they're like,
+[1:03:40] oh, yeah, no, we didn't invent this.
+[1:03:43] And on top of it, there were nine other competitors out there
+[1:03:48] and there were zero customers.
+[1:03:51] So why are we going to mortgage the bank of our company
+[1:03:58] to satisfy the AEC's pet project to build nuclear power?
+[1:04:04] This is not our business obligation to do this.
+[1:04:07] So the AEC fixed this problem.
+[1:04:10] They went to Euratom.
+[1:04:14] Does anyone know what Euratom is?
+[1:04:16] All right.
+[1:04:17] So Euratom was one of the first three European communities
+[1:04:20] created after World War II.
+[1:04:23] These communities were ways to prevent European nations
+[1:04:28] from going to war with each other again.
+[1:04:33] The three of them were the European--
+[1:04:40] the European Economic Community.
+[1:04:42] That eventually gave rise to the euro currency.
+[1:04:47] The second one was the European coal and steel community,
+[1:04:50] which, of course, coal and steel was the principal sources
+[1:04:53] of war-making machinery, and everyone exchanged,
+[1:04:56] and had equal access.
+[1:04:58] This would prevent any of asymmetric uprising
+[1:05:01] of military power.
+[1:05:03] And the third one was this new forward-looking technology,
+[1:05:08] nuclear power, and there was a cooperative arrangement
+[1:05:12] to have all the European countries work together
+[1:05:14] on making peaceful nuclear energy,
+[1:05:18] and that way, there wouldn't be any one
+[1:05:19] country who got ahead and could make a bomb and so on.
+[1:05:23] So that was the idea.
+[1:05:24] The nuclear part was called Euratom.
+[1:05:29] And negotiations for Euratom began in 1955, included in 1958,
+[1:05:35] but here at the very beginning of the negotiations,
+[1:05:38] the EEC is trying to solve this problem with companies sitting
+[1:05:40] on their hands, and so they said, great, you guys
+[1:05:43] want to do this whole nuclear thing in Europe,
+[1:05:46] and you have a lot of countries, why
+[1:05:49] don't you buy a gigawatt of nuclear power from US companies?
+[1:05:56] Now today, a gigawatt sounds not very much power, one reactor.
+[1:06:00] But back then, it was a lot of power.
+[1:06:03] It was about 10 reactors because reactors were a lot smaller
+[1:06:06] at that time.
+[1:06:08] People forget, we started with small modular reactors.
+[1:06:11] So that was one European customer
+[1:06:15] for each American company.
+[1:06:17] Problem solved.
+[1:06:19] That created an instant market for the Americans
+[1:06:22] who were not willing to start.
+[1:06:25] Now they had a guaranteed customer,
+[1:06:27] they would invest money, that was the idea.
+[1:06:30] Well, why did Euratom agree to do this?
+[1:06:33] Why didn't they just say, no, no thanks,
+[1:06:36] we'll develop the technology ourselves.
+[1:06:40] Doesn't seem very strategic.
+[1:06:42] STUDENT: Weren't they just destroyed post-war?
+[1:06:45] And had fewer resources?
+[1:06:46] R. SCOTT KEMP: They did have fewer resources.
+[1:06:48] That probably factors in at some levels.
+[1:06:52] Yeah?
+[1:06:53] STUDENT: They were considered to be more safe under the US
+[1:06:55] umbrella.
+[1:06:58] R. SCOTT KEMP: Yeah, I think the US umbrella
+[1:07:00] is emerging at this time.
+[1:07:03] It is certainly-- everyone is deferential to the United States
+[1:07:06] because it played such an important role in World War II.
+[1:07:11] But it's still early days.
+[1:07:13] And I think countries like France
+[1:07:14] and the UK really still saw themselves
+[1:07:18] as wanting to develop their own technology.
+[1:07:20] Italy.
+[1:07:21] Also Germany-- also with Germany.
+[1:07:24] Yep?
+[1:07:24] STUDENT: Would it be because of one
+[1:07:25] of the countries developed it first,
+[1:07:27] it would create a power imbalance?
+[1:07:29] R. SCOTT KEMP: No, that was the idea.
+[1:07:30] It was like-- the Euratom thing was like a share.
+[1:07:33] All right, I'll tell you-- oh, there was more guesses.
+[1:07:35] OK, two more guesses and then I'll tell you the answer.
+[1:07:38] STUDENT: Was it because they wanted the transfer of knowledge
+[1:07:40] from the Manhattan Project?
+[1:07:42] R. SCOTT KEMP: That's an interesting question.
+[1:07:44] I don't know whether that was active or not.
+[1:07:47] One more.
+[1:07:48] STUDENT: They thought it was unsafe?
+[1:07:50] No.
+[1:07:50] R. SCOTT KEMP: No.
+[1:07:51] No one-- the Americans paid them to do it.
+[1:07:55] The Americans said, look, buy 10 reactors
+[1:07:58] and we'll pay for 50% of the reactor.
+[1:08:01] All right.
+[1:08:01] But wait, the 1954 Atomic Energy Act
+[1:08:04] prohibited the American government from spending money
+[1:08:08] on private industry.
+[1:08:10] Ah, this wasn't spending money on private industry,
+[1:08:13] this was foreign aid.
+[1:08:14] So they basically laundered their money
+[1:08:18] through the Europeans to fund American corporations.
+[1:08:23] This is the kind of business backroom deals
+[1:08:27] that happened in order to make this work out.
+[1:08:30] So in fact, it was still government-funded,
+[1:08:33] it was just being laundered through the Europeans.
+[1:08:37] All right.
+[1:08:38] So that was the idea.
+[1:08:41] They were supposed to kickstart the American industry,
+[1:08:44] and things didn't work out.
+[1:08:47] What happened?
+[1:08:48] The Soviets beat the United States as the first nation
+[1:08:50] to put a nuclear reactor on the grid.
+[1:08:53] This is Abinsk, if you've never heard of the reactor.
+[1:08:56] And connected to the grid in June of 1954.
+[1:09:00] The British then beat the Americans
+[1:09:03] to put the first Western reactor on the grid.
+[1:09:06] This was Calder Hall, a gas graphite reactor shown here.
+[1:09:09] Queen Elizabeth flipping the switch
+[1:09:11] to connect reactor to the grid, very politely.
+[1:09:17] And 1956, Shippingport, our submarine reactor,
+[1:09:23] was finished in December 1957.
+[1:09:26] So we just could not catch up.
+[1:09:31] The Europeans were beating us.
+[1:09:33] OK, so what happened?
+[1:09:35] The AEC is like, this is not working out.
+[1:09:39] And so instead of selling Europeans one of every design
+[1:09:43] from the 10 different companies, they said,
+[1:09:45] we're going to lose the market to this British reactor,
+[1:09:49] and what we're going to do is instead just
+[1:09:52] sell 10 copies of whatever American reactor gets
+[1:09:55] finished first, and that reactor was the PWR.
+[1:10:01] And so that's how the PWR became the reactor du jour.
+[1:10:10] The other nine designs basically fell by the wayside
+[1:10:13] once the AEC announced this project
+[1:10:15] that they were going to sell 10 copies of the PWR, Pressurized
+[1:10:19] Water Reactor.
+[1:10:20] Corporations were no longer interested in spending
+[1:10:22] their money to develop other, potentially cheaper, potentially
+[1:10:26] safer reactor concepts.
+[1:10:29] It was not-- there's no more customer for them.
+[1:10:32] And so we chose a technology--
+[1:10:37] a technology winner without ever doing a technology evaluation.
+[1:10:42] It was chosen for political reasons,
+[1:10:45] for reasons of having American business win, but one can ask,
+[1:10:52] what would have happened if we had actually
+[1:10:55] done that systematic evaluation of all
+[1:10:57] the different possible type of nuclear power?
+[1:11:00] Would the history be different?
+[1:11:02] Would it have cost less?
+[1:11:04] Would there have been fewer accidents or safety issues
+[1:11:07] to deal with?
+[1:11:08] Would the safety cost burden be lower
+[1:11:11] because it didn't have to deal with pressurized water?
+[1:11:13] These are all kind of questions that we can't answer.
+[1:11:18] One of the challenges, of course,
+[1:11:20] is that once you choose a technology,
+[1:11:23] it becomes the only obvious way to go forward because there's
+[1:11:28] so much sunk cost investment, R&D in that technology,
+[1:11:32] so much about it, it's the obvious path forward,
+[1:11:36] and it's really hard to escape that and look
+[1:11:38] at other ways of doing things.
+[1:11:40] The internal combustion engine is a great example of that.
+[1:11:45] It's just very, very sticky.
+[1:11:47] It gets institutionalized because that's
+[1:11:49] how people are trained.
+[1:11:51] They learn on that design.
+[1:11:52] Then in the case of the internal combustion engines,
+[1:11:55] all these gas stations showed up to pump gasoline,
+[1:11:59] which could have been something else, and so on and so forth.
+[1:12:03] And it just becomes entrenched.
+[1:12:06] And that is what happened to the PWR.
+[1:12:09] So, of course, the history of the PWR is a strange history,
+[1:12:16] and we will pick up on this in the next class.

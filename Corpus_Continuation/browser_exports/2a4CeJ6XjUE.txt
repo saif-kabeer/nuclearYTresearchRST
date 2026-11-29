@@ -1,0 +1,387 @@
+YouTube transcript
+Video ID: 2a4CeJ6XjUE
+Language: en
+Captions: authored or unspecified
+
+[0:00] Nuclear energy is one of those topics that elicits very
+[0:03] passionate responses from people both for and against it. But I'm
+[0:07] actually not one of those passionate people, I don't have
+[0:09] strong feelings one way or the other about nuclear, I tend to
+[0:13] ignore it because I live in Australia. And despite being the
+[0:16] world's second largest supplier of uranium, we don't have any
+[0:19] nuclear energy in Australia. And in fact, it's prohibited by law
+[0:22] here, outside of research and medical purposes, for now, at
+[0:26] least. But nuclear energy can be a source of zero emissions
+[0:29] around the clock all year long energy, and that is a very
+[0:32] appealing combination, as we race to decarbonize electricity
+[0:36] grids around the world. And it's a mature technology having been
+[0:39] a major contributor to some country's electricity grid since
+[0:42] the 1970s. In recent years, however, as other types of
+[0:46] electricity have grown rapidly, new nuclear power installations
+[0:50] have barely kept pace to replace retiring nuclear generators. In
+[0:54] this video, we're going to talk about why that is and whether
+[0:56] small modular reactors are a solution to the nuclear
+[0:58] industry's problems. We'll be talking with Dr. Jose Reyes from
+[1:02] NuScale power about their Small Modular Reactor design.
+[1:12] I'm Rosie Barnes. Welcome to Engineering With Rosie. I'll
+[1:15] just start by very quickly explaining how nuclear energy
+[1:18] works. And probably most of you know as well as I do. Anyway, I
+[1:21] haven't studied nuclear physics since high school when my
+[1:23] favorite teacher stayed back off to school to run nuclear physics
+[1:26] labs for me and another kid who just couldn't get enough physics
+[1:30] from regular science classes. We had Geiger counters and little
+[1:34] samples of radioactive materials. It was so amazing, so
+[1:37] shout out to Mr. Philby, the best physics teacher ever.
+[1:40] Anyway, currently all nuclear reactors use nuclear fission to
+[1:45] generate electricity. In nuclear fission, you take a big atom
+[1:48] like Uranium, and you fire neutrons at it to get it to
+[1:51] split into two or more smaller atoms, the small atoms together
+[1:54] weigh less than the big one you started with. And because energy
+[1:57] equals mass times the speed of light squared, the reduction in
+[2:00] mass means that energy has been released. And as well as energy
+[2:04] neutrons are released, which can then go on to split more uranium
+[2:07] atoms, which release more energy and more neutrons, which can
+[2:10] split more atoms, and so on. If you want a slightly more
+[2:13] detailed, but still very accessible explanation of how a
+[2:16] nuclear reactor can keep this chain reaction in balance and
+[2:19] control it, then I recommend the fantastic HBO show Chernobyl,
+[2:22] which is one of my favorite engineering TV shows ever made.
+[2:25] So obviously in Chernobyl, they didn't keep things fully under
+[2:28] control, the chain reaction led to a meltdown. And it caused a
+[2:31] massive and tragic accident, which made everyone incredibly
+[2:35] aware that nuclear energy is potentially very destructive. If
+[2:39] they didn't already know that because of you know, nuclear
+[2:41] bombs and stuff. Now I need to add a "but". But, nuclear power
+[2:46] isn't the only technology with potentially lethal consequences.
+[2:49] And when you look at the number of deaths per megawatt hour
+[2:52] generated from various energy sources, you actually get
+[2:56] nuclear coming out as one of the very safest energy technologies.
+[3:00] However, the potentially horrific nature of nuclear
+[3:02] accidents makes people worry more about nuclear than the
+[3:06] relentless trickle of thousands of deaths each day that occur
+[3:09] from air pollution associated with burning fuels. It's not
+[3:13] rational, but it's understandable. Then there is
+[3:16] also the issue of nuclear waste, which perhaps poses future
+[3:19] safety risks. And for sure, there are not too many
+[3:22] communities who are happy to have nuclear waste stored in
+[3:24] their backyards. So both the safety and waste issues caused
+[3:27] problems with community acceptance. Nuclear is simply
+[3:31] not a popular energy technology with a lot of people, which
+[3:33] makes projects harder to develop. And that's pretty much
+[3:36] the reason why Germany is planning to retire the last of
+[3:39] their fully functioning nuclear reactors by the end of 2022.
+[3:43] decades before their useful life is up. And then aside from being
+[3:46] unpopular with some communities, nuclear energy in recent years
+[3:49] has been held back by high costs and long development timeframes.
+[3:53] Take a look at this chart, which shows the change in price for
+[3:56] various forms of energy over the 10 years up to 2019 Solar
+[4:00] Photovoltaics price dropped by 89% in that period, onshore wind
+[4:04] dropped by 70%, combined cycle gas by 32%, coal was pretty flat
+[4:08] with a 2% drop. Nuclear was the only one that rose by 26%. And
+[4:13] I'll just specify that this is for new build nuclear, existing
+[4:17] nuclear reactors, ones that were built decades ago and have
+[4:19] already paid off what it cost to build them. Their electricity is
+[4:22] quite competitive with other sources. But new build nuclear
+[4:25] has not been going well recently. In addition to cost
+[4:28] increases project development timeframes have blown out with
+[4:32] practically all recent and ongoing new build nuclear
+[4:35] experiencing delays of a decade or more. So does all this make
+[4:39] you think that starting a new nuclear energy company would be
+[4:41] a great idea? Well, today I'm talking with someone who has
+[4:45] done just that. Dr. Jose Reyes is co founder and chief
+[4:49] technology officer of NuScale Power, who are currently
+[4:52] developing a brand new nuclear reactor design. It's a Small
+[4:56] Modular Reactor or SMR. And you may have heard people saying
+[5:00] SMRs are coming to solve all the problems with traditional
+[5:02] nuclear energy. Dr. Reyes is going to tell us all about the
+[5:06] NuScale design and how they plan to bring to market a nuclear
+[5:09] reactor suitable for the modern economy by addressing safety,
+[5:13] development time and cost, plus the capability to produce
+[5:16] Hydrogen using High Temperature Steam Electrolysis, and how they
+[5:20] can operate flexibly to suit the needs of a grid with a lot of
+[5:23] variable generation and of course, variable demand. So
+[5:26] we'll start with cost, doesn't this chart paint a pretty
+[5:29] pessimistic picture for nuclear? And the further we might try to
+[5:32] project into the future, the larger the gap between nuclear
+[5:36] and renewables, or even the gap between nuclear with renewables
+[5:40] plus energy storage, the larger that gap is going to get, has
+[5:44] nuclear time simply passed, or can small modular reactor
+[5:47] technologies start to reverse the direction of this trend.
+[5:50] So that's it, this is a great trend. And it's very telling,
+[5:53] because it's one of the reasons we started our company, we, we
+[5:56] went to Small Modular Reactors, because we recognize that there
+[5:59] were significant cost savings by doing that. And the first part
+[6:04] of the course is the module itself. It's it's a very small,
+[6:07] it's all factory manufactured. So that's the reactor vessel and
+[6:10] the containment, which is, instead of a big concrete dome,
+[6:13] is now just a relatively small steel pressure vessel, which is
+[6:18] immersed in water. And that's our concept. It's a reactor
+[6:21] inside of an evacuated containment. So it's in a
+[6:23] vacuum, immersed in water below ground. And so what that does
+[6:27] for us is it allows us to build the plant and to do all the
+[6:32] civil construction on site in parallel with manufacturing the
+[6:36] modules in the factory. Just doing that reduces the
+[6:40] construction time from five years, down to three years, they
+[6:43] can be shipped by truck, rail, or barge, depending on the
+[6:46] location from the factory to the site. The second part of that is
+[6:49] the level of safety that's offered, and you might not think
+[6:52] of safety tied to cost. But in nuclear power today, a lot of
+[6:57] the expense of operating the power plant is tied in the
+[7:00] safety systems by going to this very small module with a
+[7:04] relatively small core, only 37 fuel assemblies, everything that
+[7:08] you need for safety is right there with the containment
+[7:10] vessel which sits in the pool. So once I isolate that
+[7:13] containment vessel, now I've isolated it from the world, and
+[7:17] I don't need to, to add water at all. So in this design, under
+[7:21] the worst case conditions, the reactor will shut itself down
+[7:25] without any AC or DC power without any operator action. And
+[7:29] it remained cool for an unlimited period of time without
+[7:32] the need to add water. And so that's the revolutionary
+[7:35] breakthrough that we've done is really in the safety. And we've
+[7:39] done it by reducing the number of active safety systems and
+[7:43] going through a very simple, passively cooled containment
+[7:47] design.
+[7:48] Okay, and is that possible because it's small is, would
+[7:52] that kind of thing be impossible to achieve the same safety
+[7:54] mechanism on a large Chernobyl style reactor?
+[7:59] Exactly right. You couldn't, you really can't because the fact is
+[8:02] that I'm using our steel containment shell, which is
+[8:05] immersed in water, as a heat exchanger. So basically, any
+[8:10] heat that's released into that, that containment will get
+[8:13] rejected to the pool, once the control rods fallen by gravity,
+[8:17] the the power will decay over time, within a few seconds,
+[8:19] you're from, you're from 250 megawatts thermal down to about
+[8:24] 12 megawatts thermal. After three hours, you're down to
+[8:27] about one and a half megawatts thermal. And after three days,
+[8:32] you're you're down to about 500 kilowatts of thermal energy that
+[8:35] needs to be dissipated. Well, the containment shell, that
+[8:39] surface area is so large, that that just the motion of air at
+[8:43] at 100 degrees C on the outside of that shell is sufficient to
+[8:46] remove all of the decay heat. So it goes from, it's a very simple
+[8:51] approach.
+[8:52] And have you tested that physically?
+[8:54] Yeah, yeah. So we've, you know, we've spent about $100 million
+[8:58] in testing. We've built, we built facilities all over the
+[9:01] world. The integral system tests which were tested, some of our
+[9:06] key safety systems was done here at Oregon State University. We
+[9:10] built the 1/3 scale prototype and have been running those
+[9:13] tests since 2003, actually, so we've got a lot of good data.
+[9:17] And, of course, we submitted all that information with our
+[9:20] application to the NRC and received the standard design
+[9:24] approval back in September of last year.
+[9:26] What do you think about the cost potential? I'm looking again at
+[9:29] that same chart, uh was 2019. So it's a couple of versions old,
+[9:33] but that had nuclear power at $155 per megawatt hour, whereas
+[9:38] you know, wind and solar obviously down around 40. How do
+[9:42] you see that going forward? Can you ever compete with
+[9:46] renewables?
+[9:47] Where we're at right now with this first project with the Utah
+[9:50] Associated Municipal Power Systems, our target there is $58
+[9:54] per megawatt hour. So that's the target that's been established
+[9:57] by the by the the customer And that does benefit from some
+[10:02] production tax credits and things like that. But as we move
+[10:06] forward with more, more modules and more plants, we we want to
+[10:10] be in that in that range, it's an opportunity to really develop
+[10:15] a standardized module that can be continually reproduced and
+[10:21] reduced cost as as you develop modules. In that first plant, we
+[10:24] will have reduced the cost of that the sixth module by about
+[10:29] 20%, just from learning how to manufacture those modules out
+[10:32] more completely.
+[10:33] So that is NuScale's approach to cost reduction, which comes in a
+[10:36] couple of parts. Reduced manufacturing costs, because the
+[10:39] size and modularity of the reactors mean they can be
+[10:41] manufactured off-site in a dedicated factory, I believe
+[10:44] that will be a first and the other part of NuScale's cost
+[10:47] reduction plan is their self-contained, largely passive
+[10:50] safety system, which should be less expensive compared to the
+[10:53] safety systems in traditional nuclear reactors. But reduced
+[10:56] cost is just one part of a profitable project. The other
+[10:59] part is the value that's produced. NuScale has two
+[11:02] interesting sources of value that I want to talk to Dr. Reyes
+[11:04] about, hydrogen production via High Temperature Steam
+[11:08] Electrolysis and flexible operation. First, the hydrogen.
+[11:12] What was the reason they decided to go down that route? Didn't
+[11:15] they already have enough complexity on their plate with a
+[11:17] brand new nuclear reactor design? Why did they add in
+[11:21] hydrogen capability as well, instead of you know, just
+[11:23] supplying electricity to someone with a regular electrolyzer to
+[11:26] make garden variety green hydrogen.
+[11:28] So for commercial scale, what we've learned is that customers
+[11:33] are looking for 250 metric tons of hydrogen per day or more in
+[11:37] order to meet their hydrogen demands. So that's a significant
+[11:42] amount of hydrogen, because of our very small footprint, and
+[11:45] because we are carbon free, it's a perfect fit for clean chemical
+[11:50] plants and other industries that use significant quantities of
+[11:53] hydrogen.
+[11:53] Okay, so can you tell me how the, it's a High Temperature
+[11:56] Steam Electrolysis, right. HTSE? Is that the process? Can you
+[12:01] tell me how that differs from just regular temperature
+[12:03] electrolysis?
+[12:04] Yeah, so right now, you think about room temperature
+[12:07] electrolysis, and what's currently available as a
+[12:10] technology, this approach is about 30% more efficient, so
+[12:14] you're able to produce hydrogen in a more efficient manner. And
+[12:17] that means you can actually reduce cost. The second part of
+[12:21] it is a because it is a this type of technology is also
+[12:26] reversible. So what that means is I could produce hydrogen
+[12:30] during the day, when maybe you don't need to use as much power
+[12:34] to the grid, store that hydrogen, and then you can run
+[12:38] it through the same cells in reverse as a fuel cell to
+[12:41] produce electricity. So what makes an ideal hydrogen storage,
+[12:45] energy storage system that the challenge has been getting it
+[12:49] close to the process, that's going to use it, who, that's
+[12:53] going to use the hydrogen. So in the analysis that we shared with
+[12:58] with some different companies, they want to build a NuScale
+[13:01] plant in the proximity of their, their end use, and they need it
+[13:06] to be very compact, so they don't have thousands of acres to
+[13:11] collect energy to produce hydrogen then transported. And
+[13:15] so this provides a very compact system within within less than
+[13:19] 35 acres or so you can actually build a six-module plant that
+[13:25] could produce roughly 270 metric tons of hydrogen per day. So
+[13:29] it's a very compact footprint, and they could do it reliably.
+[13:33] And it's not just the hydrogen, it's also oxygen and, and
+[13:35] process heat that they're looking for.
+[13:37] Okay. I mean, that's definitely one of the big problems where
+[13:40] this you know, hydrogen economy that we're supposed to be
+[13:44] getting is that you know, up until now, all the hydrogen that
+[13:47] was made was used, right where it was made. And now all of a
+[13:50] sudden, we think that we're going to be, you know, putting
+[13:54] it in in ships and pipes, in long distance pipes and stuff
+[13:57] like that. So is that like a key, a key part of your point of
+[14:00] differentiation?
+[14:01] It is, reducing the the transportation costs by having
+[14:05] it in the proximity of the plant, because we're, our new
+[14:08] Small Modular Reactor, which is the only one approved in the
+[14:11] United States. Because of its very high level of safety, it
+[14:15] could be placed closer to these types of processing facilities
+[14:18] and operate very safely.
+[14:19] The amount of land needed for nuclear is small compared to how
+[14:22] much you'd need to generate the same amount of wind and solar,
+[14:25] assuming that people are happy to use the land surrounding the
+[14:28] reactor for other purposes. And I will just add that while a
+[14:32] nuclear power plant, or most solar farms generally need
+[14:35] exclusive use of the land, wind farms and certain types of solar
+[14:39] like rooftop or Agrivoltaics can coexist with other land uses. So
+[14:43] it's not so easy to directly compare the land needs for
+[14:46] different energy sources. Still, nuclear is definitely more
+[14:50] compact than wind and solar, which would be a benefit in
+[14:52] places where there isn't a lot of land available. The other
+[14:55] aspects that Dr. Reyes mentioned being able to locate the
+[14:58] hydrogen production where it's needed, that's that's a benefit
+[15:01] as hydrogen is so tricky to transport long distances and the
+[15:04] reduced energy consumption by using some of their waste heat
+[15:08] to get them closer to the temperatures needed for the more
+[15:11] efficient High Temperature Steam Electrolysis that will help to
+[15:15] bring down the costs a little bit of the hydrogen, which would
+[15:17] otherwise no doubt be very expensive, it will if it was
+[15:20] made from nuclear electricity, Dr. Reyes also hinted at the
+[15:23] possibility of matching hydrogen production to suit a variable
+[15:26] electricity grid, which takes us to the other point of added
+[15:29] value, that new scale is aiming for increased flexibility of
+[15:32] output.
+[15:33] We've designed our plant with three different modes of load
+[15:35] following, so we can work with the winds and renewable we can
+[15:38] increase the penetration of, of these variable generators,
+[15:42] because we can stabilize the grid. So there's a lot of
+[15:44] features we built into this very modern design. Because it's a
+[15:48] modern grid, the greatest change, we need to be able to
+[15:50] adapt to that three different modes of load following, were
+[15:54] developed separate and apart from the applications like
+[15:57] hydrogen, or desalination. So the first mode of load following
+[16:01] is just steam bypass. Because our modules are small, we can
+[16:05] dump 100% of our steam to bypass the turbine and go straight to
+[16:08] the condenser, or any fraction thereof. And so that's for
+[16:12] rapid, rapid changes in power. So that we did a study with with
+[16:17] UAMPS with one of their wind farms, to show that we could
+[16:20] stabilize the grid using this approach. To really build on
+[16:25] that approach, though, you would like to be able to do some of
+[16:28] the power maneuvering as well. And so we built that feature
+[16:32] into it. So our four central control rods, we can raise and
+[16:36] lower and change the power from 20% to 100% in about 96 minutes.
+[16:42] So the combination of maneuverability and steam bypass
+[16:46] really gives you a very strong tool for load following wind and
+[16:50] very good tool for load following solar.
+[16:52] Thanks, Dr. Reyes for taking the time to talk to us, NuScale's
+[16:55] SMR does seem to address many of the key disadvantages of
+[16:59] traditional nuclear and hydrogen. To me, the most
+[17:02] interesting aspects are NuScale's efforts to reduce
+[17:04] costs by working to improve the safety system and to reduce
+[17:07] development timeframes. There are other nuclear reactors
+[17:10] already that are installed and call themselves small modular.
+[17:14] But I believe that NuScale, if they pull it off will be the
+[17:17] first where most of the manufacturing is done in a
+[17:19] factory, the others while yeah, they're smaller than traditional
+[17:23] nuclear reactors, they've still been manufactured on site where
+[17:26] labor costs are higher timeframes are longer, and
+[17:29] there's less opportunity to see cost decreases as more identical
+[17:32] units are made one after the other. So perhaps new scale will
+[17:36] be the first to realize the potential benefits of Small
+[17:39] Modular Reactors, which have been talked about for ages now.
+[17:43] But they're not achieved in reality yet, NuScale have a
+[17:47] project underway in Utah. And we'll have to keep an eye on
+[17:50] that and wait until the end of this decade to see whether it
+[17:52] progress is on time and on budget. In terms of safety, the
+[17:57] NuScale design does sound like a very different approach to
+[17:59] traditional nuclear. And they've done the testing and actually
+[18:03] gotten the safety approval. They're the first SMR to get US
+[18:06] approval with several others following behind. But as I
+[18:10] mentioned at the start, that actual safety performance of
+[18:13] even traditional nuclear is really not as bad as its
+[18:16] reputation. If I look at the stats with my engineering eyes,
+[18:20] nuclear is already incredibly safe on average. But despite
+[18:23] this, there is so much community opposition to it, both for the
+[18:26] safety and the waste, which NuScale is approaching in the
+[18:29] same way as traditional nuclear. So I think the biggest test for
+[18:33] NuScale's new SMR may not be the technology but rather community
+[18:37] acceptance. The small modular nature sounds like it offers
+[18:40] excellent flexibility to locate a lot of small reactors near to
+[18:43] demand instead of a huge centralized reactor that you
+[18:47] need to build power lines to connect to where the demand is.
+[18:50] But more reactors also means more people living near them. Do
+[18:54] people want Small MModular Reactors near their communities?
+[18:57] Or maybe will these projects get bogged down in dozens of
+[19:00] community consultations instead of just one if an equivalent
+[19:04] amount of traditional nuclear generators were built? So where
+[19:09] do I stand on nuclear? At this point in in pretty much any
+[19:12] video, it's kind of tempting to say something like "we need to
+[19:15] use every clean energy technology of we're ever going
+[19:18] to solve the climate crisis." That's a pretty easy way to
+[19:21] conclude any video about any energy technology that has both
+[19:24] pros and cons. And guess what, that's every technology. But I
+[19:28] won't say that because what we need is a variety of good
+[19:31] technologies. We don't need everything. I mean, we can
+[19:34] manage the energy transition just fine without say flapping
+[19:37] wing wind turbines or space space solar power or Solar
+[19:41] Freaking Roadways. But nuclear power is different. It currently
+[19:44] makes up a not insignificant chunk of the world's electricity
+[19:47] generation, and it has really different downsides to wind and
+[19:50] solar. So it can be a nice compliment. I think it makes
+[19:53] sense to consider it on its merit and where nuclear can be
+[19:57] achieved safely and cheaply. There wouldn't really need to be
+[20:01] a very good reason if you were to roll it out. But I do really
+[20:05] want to stress that even if Small Modular Reactors do do
+[20:09] everything that we hope that they will, they still won't be
+[20:12] ready until the end of the decade at the absolute earliest.
+[20:15] And we need to reduce emissions faster than that, we need to
+[20:18] reduce emissions from the electricity sector by 30 to 90%
+[20:21] by 2030. If we want to limit global warming to two degrees,
+[20:24] or 1.5 degrees, respectively, so it is 100% definitely not a
+[20:29] matter of simply sitting back and waiting for new nuclear
+[20:32] technology to mature without also ramping up renewable energy
+[20:36] as fast as is humanly possible. So I said at the start that I
+[20:40] don't have strong feelings about nuclear, but I know most people
+[20:43] do. And I know that because of the huge number of comments that
+[20:46] I get about nuclear even on videos that have absolutely
+[20:49] nothing to do with that technology. So now's your
+[20:51] chance. Comment below on whether you think NuScale's reactor is
+[20:54] going to put nuclear back in the race to zero emissions economy.
+[20:58] And if I left out an issue that you think is an important part
+[21:01] of the nuclear debate, then let me know these kinds of comments
+[21:04] really helped me figure out which topics to dive deeper into
+[21:07] in future videos, so please keep them coming. This video topic
+[21:10] was voted on by the Engineering With Rosie Patreon community. I
+[21:14] asked my Co-Producer tier of Patroens to vote on tricky and
+[21:17] time consuming video topics to help me prioritize where to
+[21:20] spend my, unfortunately limited, time. If you'd like to support
+[21:24] the channel and help shape the future direction then we would
+[21:27] love to welcome you to the team. I'll see you on the next video.

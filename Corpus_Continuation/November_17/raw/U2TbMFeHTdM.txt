@@ -1,0 +1,1425 @@
+YouTube transcript
+Video ID: U2TbMFeHTdM
+Language: en
+Captions: authored or unspecified
+
+[0:00] [SQUEAKING]
+[0:01] [RUSTLING]
+[0:03] [CLICKING]
+[0:10] PROFESSOR: OK, so let me just contextualize where we are.
+[0:15] So I showed you this, we developed these screening curves
+[0:19] in the previous class.
+[0:21] And for dispatchable technologies,
+[0:23] they are a way of figuring out what is the optimal technology.
+[0:28] The first key lesson here is that it's never one.
+[0:32] It depends on how frequently you use it.
+[0:35] If you're building a peaker plant,
+[0:37] you're going to use a technology with low capital cost,
+[0:39] but higher fuel cost, or higher variable costs.
+[0:43] So it's steeper.
+[0:44] That's like this brown line here.
+[0:46] If you're building something that's on all the time,
+[0:49] then you're going to use something that is 8,000 hours
+[0:52] a year, for example.
+[0:54] You're going to use something over here,
+[0:56] which has maybe a higher capital cost, nuclear to high capital
+[1:00] costs, but very low fuel costs.
+[1:02] And so it turns out, when we take the whole suite of things
+[1:05] into consideration, that there is
+[1:08] a role, if you will, for high capital cost technologies,
+[1:12] like nuclear.
+[1:14] Geothermal kind of eats his lunch.
+[1:17] But it's not geothermal everywhere.
+[1:19] It's not geothermal in the southwestern United States.
+[1:23] But we see that here, these are US prices.
+[1:28] If we set the social cost of carbon to $100--
+[1:31] Yes.
+[1:32] AUDIENCE: So could you remind me what the y-axis is?
+[1:34] PROFESSOR: Oh, the y-axis is dollars per kilowatt of--
+[1:40] I think this is either per kilowatt
+[1:43] or per megawatt of capacity.
+[1:46] I don't know what I multiplied it by.
+[1:49] So this is the amount you basically
+[1:51] have to pay to have that capacity, even
+[1:54] if you don't generate any electricity from that plant.
+[1:57] And then this is the amount that it takes,
+[2:00] if you run the plant for 4,000 hours a year, is here.
+[2:04] So this is the capital charge that you pay every year.
+[2:08] We calculated it.
+[2:09] And then this is essentially the variable cost is the slope.
+[2:12] And that's determining your net price.
+[2:17] So we wind up with all these lines.
+[2:19] And there are certain technologies
+[2:21] that are optimized for different things.
+[2:22] And we talked about the idea of base load.
+[2:25] And base load is something that just means
+[2:28] it operates most of the time.
+[2:31] And we reminded ourselves that base load
+[2:33] isn't a special feature.
+[2:34] It's actually kind of a limitation.
+[2:37] There are technologies, like geothermal,
+[2:39] like nuclear, that only make sense, meaning they're only low
+[2:42] down on the plot, when operated in a base load type capacity.
+[2:48] But there's nothing special, technically, about base load
+[2:51] otherwise.
+[2:54] So what we found is this.
+[2:58] Everyone's good with this plot?
+[2:59] Any other questions we might need to refresh?
+[3:00] Yep.
+[3:01] AUDIENCE: Could you just show this graph
+[3:03] with no social cost of carbon?
+[3:05] PROFESSOR: Yes.
+[3:06] AUDIENCE: Thank you.
+[3:08] PROFESSOR: But that's less exciting.
+[3:14] OK, there it is at zero.
+[3:19] So, does anyone know what the current EPA prediction is?
+[3:23] Social cost of carbon?
+[3:27] So during the Biden administration,
+[3:29] they revised their methodology.
+[3:33] Initially, the way it was done, it was a higher discount factor.
+[3:38] So making the social cost lower.
+[3:40] And they considered only the damages in the United States,
+[3:44] because it was a federal entity looking
+[3:47] at the welfare of the United States.
+[3:49] And in the Biden administration, they revised that procedure.
+[3:53] And they said, we should take into account
+[3:55] the damages done to the entire world in our calculation.
+[4:00] And they also lowered the discount factor.
+[4:04] And I think they went from a $22--
+[4:08] we should go look this up-- $22 to something
+[4:10] like $30 for the near term.
+[4:13] And then this number slowly rises over time.
+[4:18] In like 100 years, I think it reaches
+[4:20] like $100, something like that.
+[4:22] Yeah.
+[4:23] AUDIENCE: 21 to 33.
+[4:25] PROFESSOR: 21 to 33.
+[4:26] Yeah, thank you.
+[4:28] It's great to have just in time fact checking.
+[4:33] So let's just say we're way in the future,
+[4:39] things are much worse than we thought.
+[4:41] And so it happens earlier.
+[4:42] So there's 35, and let's go to 100,
+[4:49] like hundreds, something like that.
+[4:53] So what we see is that if we don't have access to geothermal,
+[4:58] definitely a role for nuclear.
+[5:00] And this was the story in the '90s and early 2000s,
+[5:04] when people like your professors and me were getting into nuclear
+[5:07] power, this is how we looked at the problem.
+[5:11] But then something happened in the 2010s,
+[5:16] and that was solar and wind just got cheaper and cheaper
+[5:20] and cheaper and cheaper and cheaper and ate our lunch.
+[5:27] So I just showed you results that said,
+[5:29] if you allow solar and wind into the equation,
+[5:32] things sound really bad for nuclear.
+[5:34] And it's just like it was a technology that was essential,
+[5:38] but solar and wind, like I said, ate our lunch.
+[5:41] But there are still places in the world where
+[5:44] solar and wind are not very good, where there's
+[5:48] either high latitude, or high amounts of cloud cover,
+[5:52] or very low available land.
+[5:55] And in those places, the situation looks more like this.
+[6:02] The other part of the story is that all of this
+[6:07] is predicated on what I'm calling nuclear fast, which
+[6:09] is to say that we can build these reactors essentially
+[6:11] at the cost and at the timescales that the vendor says
+[6:15] we can do it.
+[6:17] In the United States, we didn't build any reactors after
+[6:21] the '80s, early '80s, the last reactor was ordered in the '70s.
+[6:26] And then we built two, and they were extremely expensive and not
+[6:31] actually that long in their construction duration,
+[6:33] but they were extremely expensive.
+[6:35] So if nuclear is actually closer to this,
+[6:39] which I call it empirical cost, which
+[6:41] is the average of the Western countries in the last decade,
+[6:46] then it actually doesn't have a role.
+[6:49] So the other part of the story is
+[6:50] that we do have to figure out how to get nuclear cheaper.
+[6:55] Now, if you go back to--
+[7:03] let me just push Play.
+[7:06] If you go back to this, you see that there
+[7:08] are plenty of predictions that nuclear would be cheap
+[7:10] and somehow it wound up expensive.
+[7:13] And part of the variability in these predictions
+[7:18] is because they come from Oklo and TerraPower, and companies
+[7:22] that are trying to sell the reactor,
+[7:24] and they've never built it, and they had no idea.
+[7:26] And they're making very highly optimistic predictions
+[7:30] about what things will cost.
+[7:31] And they're going to get all this discount because they're
+[7:34] going to order so many things.
+[7:35] This is exactly what CFS is currently
+[7:38] doing with its cost estimates.
+[7:39] I sat down with them and they're like, really?
+[7:42] You're going to get that major discount?
+[7:44] Oh yeah, we think we can get.
+[7:45] OK, then.
+[7:47] So that's to be expected.
+[7:49] These are sort of now more realistic numbers.
+[7:52] We're going to talk about this one a little bit later today,
+[7:54] The Future of Nuclear Power report.
+[7:56] This is run by [INAUDIBLE].
+[7:58] They're median number of 7,520.
+[8:02] And then this is currently what the Department of Energy
+[8:07] is saying--
+[8:08] I guess-- wait.
+[8:08] Yeah, this is the median number, 7,520,
+[8:10] something in this kind of range of around 7,500, 7,700.
+[8:16] What is that?
+[8:17] What does that mean?
+[8:20] Now, just to remind you, these are overnight costs.
+[8:22] So that finance is excluded.
+[8:25] The effect of construction delays is excluded.
+[8:28] And so what we're really trying to measure
+[8:31] is just the inherent cost of the technology
+[8:35] and indirectly a measure of the complexity of the technology.
+[8:39] Or to put it another way, the cost of the inputs,
+[8:42] the amount of labor and the amount of goods
+[8:44] required to build this out.
+[8:48] And so where do these numbers come
+[8:50] from if we didn't build any plants in the US,
+[8:54] until we built this?
+[8:56] They came mainly by looking at what was
+[8:58] happening in other countries.
+[9:00] And people saying, well, if that country can do it,
+[9:04] then we can do it.
+[9:05] So I want to talk about what other countries have
+[9:09] done to see if we can glean some additional phenomenological
+[9:16] insight and what lessons we have.
+[9:20] So this for reference is construction duration
+[9:28] for all US reactors.
+[9:30] And what you see is that it took longer and longer
+[9:35] to build our reactors.
+[9:36] This explains some cost increase,
+[9:38] but not in the overnight cost.
+[9:40] Most of these reactors were supposed to take about half
+[9:43] the time that they actually took.
+[9:45] And those estimates were bad.
+[9:47] And the reason they were bad is because
+[9:50] of safety-related considerations.
+[9:53] So for example, they would pour concrete
+[9:55] and the concrete wouldn't be as strong as it was supposed to be.
+[9:58] They'd have to rip it out and put new concrete.
+[10:00] Or there were issues with improperly installed rebar
+[10:04] in the basement.
+[10:05] So then they had to rip it all out.
+[10:07] And so this suggests, these are, if you will,
+[10:11] measures of the complexity of the technology
+[10:14] and all the safety versions associated
+[10:16] with a complex technology.
+[10:19] So duration is a really useful measure.
+[10:24] And the reason it's a useful measure
+[10:26] is it's directly comparable between different companies.
+[10:30] If someone takes five years to build a reactor,
+[10:35] and someone else takes 10 years to build the reactors,
+[10:37] and those reactors are comparable,
+[10:40] then we have some sense of country-specific variation.
+[10:44] But if you look at dollars, it turns out
+[10:46] there's so many confounding factors about how they count,
+[10:51] who pays what, and do they include the price of the land?
+[10:54] Do they include the price of the engineering?
+[10:56] And a lot of that is opaque.
+[10:59] They don't really issue numbers.
+[11:01] They don't tell you what goes into that number.
+[11:04] So I will give you both the dollar estimates,
+[11:08] and I will give you duration estimates
+[11:10] so that you can have some better apples to apples comparison.
+[11:14] All right.
+[11:14] So let's just look around and see
+[11:16] what other countries have done.
+[11:18] I think the country that everyone learns about first
+[11:22] as being a success is
+[11:25] AUDIENCE: France.
+[11:26] PROFESSOR: France.
+[11:26] Yeah.
+[11:28] All right.
+[11:28] So let's look at France.
+[11:31] All right.
+[11:31] So I'm misbehaving a little bit by putting the DOE cost
+[11:37] prediction on this plot.
+[11:38] Because French numbers are not done
+[11:42] under the same kind of accounting as American numbers.
+[11:45] They have a state-owned utility.
+[11:48] They have a state-owned reactor company.
+[11:50] They have a lot of sites.
+[11:51] They recycle their reuse of land.
+[11:53] Like, they're not apples to apples,
+[11:55] but it gives you some rough estimate.
+[11:58] So the officially reported cost data for France stayed low
+[12:03] for quite a long time in the early fleet,
+[12:06] up until maybe the '90s.
+[12:11] And then between the '90s and the 2000s,
+[12:13] there was a little uptick.
+[12:15] And part of the problem with having that data
+[12:18] point on the plot is it compresses this.
+[12:20] It's hard to see, but it's basically a 50% cost increase
+[12:25] between the '90s and the 2000s in France.
+[12:27] Per unit, kilowatt hour, and inflation adjusted, right?
+[12:32] These are all overnight costs that are inflation adjusted.
+[12:37] So something is going on.
+[12:39] And the most recent plant, Flamanville,
+[12:41] is just outrageously expensive.
+[12:44] Five times more expensive than anything
+[12:47] the French have built previously.
+[12:50] And twice as expensive as the DOE estimate.
+[12:54] And part of this is that Flamanville is a first-of-a-kind
+[12:58] reactor that was never be built. It's a gen III reactor,
+[13:02] AP1000 Gen III+ reactor with a lot of extra safety features.
+[13:06] And there was a lot of challenges
+[13:11] in getting that reactor to be built directly.
+[13:15] Giant lawsuits, issues related to the casting of the head,
+[13:20] the pressure vessel.
+[13:21] It had carbon precipitates in it that may limit its life.
+[13:26] It was a big mess.
+[13:27] They also had the first, I think, entirely virtual control
+[13:31] system, and it took a long time to certify all the software.
+[13:35] And so there were a lot of issues
+[13:37] associated with that reactor.
+[13:39] All right.
+[13:40] The more interesting question is, why were these passed?
+[13:43] Why were the earlier reactors cheap?
+[13:46] In part, it seems to have something
+[13:48] to do with standardization.
+[13:51] There's more standardization in France than there is in the US.
+[13:55] We have [INAUDIBLE], which is running at full copies.
+[13:58] So they kind of knew what to do.
+[14:00] And the US, even though we had a notional standard design,
+[14:03] like the Westinghouse four-loop, every time
+[14:05] it got built, it was different because things
+[14:09] had to be adjusted for the site, and the owner wanted
+[14:11] to connect it with a different turbine
+[14:14] than the one that was designed for.
+[14:16] And all of these other issues.
+[14:17] So they have some advantages on that front.
+[14:23] And if you look at the engineering cost
+[14:27] for mapping out where everything goes, where all the pipes go,
+[14:30] before the reactor gets built, France's average engineering
+[14:34] cost is about 15% of the total cost.
+[14:37] The US average engineering cost is about 25% of the total cost.
+[14:41] So you can see there's a little bit of cost savings right there.
+[14:44] 10% just from this standardization.
+[14:49] So given the wonderful prices for these reactors, which,
+[14:55] again, are not really apples to apples comparisons to what
+[14:58] the US has, we might ask, what is the cost of electricity
+[15:04] in France?
+[15:06] According to the French government,
+[15:10] the price is about $70 per megawatt,
+[15:13] if we convert it to dollars.
+[15:15] So about $70 per megawatt hour.
+[15:17] Which puts the price of nuclear in France
+[15:20] in between the price of, say, wind and offshore wind, if you
+[15:27] remember those things, right?
+[15:29] So it's still more expensive than wind, regular wind,
+[15:33] onshore wind and solar.
+[15:35] But it's not the most expensive thing.
+[15:38] And it is dispatchable.
+[15:40] So it fits into that role where you
+[15:45] have some kind of low-carbon dispatchable power
+[15:48] source that is useful for setting of variability.
+[15:52] So I think it would still make sense in France,
+[15:54] if those numbers are true.
+[15:56] The construction durations, however,
+[15:58] tell a little bit of a different story.
+[16:01] If France was building all these reactors,
+[16:04] and they were all cheap, and they
+[16:06] were learning on how to build them cheaply,
+[16:09] why did it take more and more and more and more
+[16:13] time to build each reactor as it went along?
+[16:19] So far, I don't have a really convincing answer
+[16:24] to the details.
+[16:26] But there is a correlation that I want to talk about.
+[16:29] I can't prove this is the cause.
+[16:32] And the correlation is that it turns out
+[16:36] France's reactors are not very reliable.
+[16:39] So at any given moment, about one in four
+[16:43] [INAUDIBLE] reactors is down for repair.
+[16:45] So they have about a 74.5% uptime availability-- sorry.
+[16:52] This is probably where the noise is coming up.
+[16:57] 74.5% availability over their fleet.
+[17:03] Historically up until 2024.
+[17:06] So that's pretty low.
+[17:09] The US availability is about 99%.
+[17:11] And so what is causing that?
+[17:16] Well, they have all these unplanned outages.
+[17:19] And they've had some major issues, like stress corrosion
+[17:24] cracking, but they just have other maintenance stuff
+[17:26] that they do that we don't have to do.
+[17:29] And so the kind of intuitive takeaway
+[17:33] is that as they've built these reactors,
+[17:36] they've realized they need to build them to higher standards.
+[17:39] And they were cheaper, but that's
+[17:41] why they kind of took longer and longer
+[17:43] is they're trying to get that reliability up there.
+[17:46] So to put it another way, you pay either upfront
+[17:53] or you pay later to do the maintenance.
+[17:55] And when you pay later, you have to pay that capital charge
+[17:59] on the reactor every year, even though the reactor is not
+[18:02] producing electricity.
+[18:03] And so that drives up the cost of electricity,
+[18:08] the effective cost of electricity
+[18:09] on the fleet-wide average.
+[18:11] The other problem with this strategy of build it cheap,
+[18:15] fix it later is every time something
+[18:19] fails, you have a potential safety-related issue, right?
+[18:24] It becomes a precipitating event for a scram or some kind
+[18:28] of valve failure or something or other.
+[18:31] There isn't a strict one-to-one correspondence
+[18:34] between unplanned outages and safety issues,
+[18:38] but you can see that there would be some kind of correlation
+[18:42] between those two factors.
+[18:44] So arguably, France's fleet, while cheap,
+[18:48] is maybe not super safe.
+[18:52] And it turns out this kind of correlation between safety
+[18:55] and cost actually shows up over and over, as you're
+[18:57] going to see in a moment.
+[18:59] So another big success story is Japan.
+[19:04] Cost and duration in Japan were exceedingly well controlled.
+[19:08] They were building the reactors really, really fast.
+[19:11] On average, they didn't have any increase
+[19:14] in the duration of construction, and they were about four years
+[19:19] to build a reactor, compared to our predicted number
+[19:22] of around six years and actual number of around 10 years.
+[19:26] And we can just go look at the French numbers.
+[19:28] Just go back.
+[19:29] You see, they were like six in the beginning
+[19:31] and they went up to 10 to 12 later on, which is
+[19:34] kind of what we see in the US.
+[19:37] So how was it that Japan was able to keep
+[19:41] these numbers so low?
+[19:44] And you'll see that all these reactors are just
+[19:47] being constantly built. Prices were not nearly as
+[19:50] low as the French reactors.
+[19:52] They're closer to what the MIT numbers were based on or closer
+[19:57] to the MIT predictions.
+[19:58] And the reason is that this is the numbers
+[20:00] they were based on initially.
+[20:03] And then you see, of course, they stopped building reactors
+[20:06] after the Fukushima incident.
+[20:11] Another interesting just upfront observation
+[20:14] is most of these reactors in Japan
+[20:16] were actually US designs being just
+[20:19] being built by the Japanese.
+[20:20] So a lot of people in the United States were saying, well,
+[20:24] these are US reactors that we can build here.
+[20:27] So presumably we can build them at the same speed
+[20:30] and at the same cost.
+[20:32] And that was the assumption that went
+[20:33] into a lot of the estimates, like these estimates here.
+[20:41] All right.
+[20:47] What actually happened?
+[20:49] Well, it turns out they also had major safety issues.
+[20:53] So I guess I can read it to you or you can read it.
+[20:57] Maybe you just read it and raise your hand
+[21:00] when you're done reading it.
+[21:06] Good?
+[21:08] Yeah.
+[21:09] So it turns out that basically the regulator
+[21:13] was completely neutered and it had no power in Japan.
+[21:22] And this prevents all kinds of delays during construction.
+[21:29] You just build a reactor and you just get what you get,
+[21:32] and it's fine.
+[21:37] Even with all of this, it's interesting to note
+[21:39] that TEPCO, the company that built most of these
+[21:42] and owned the Fukushima plant, still
+[21:45] kept losing money because the plants were just not profitable
+[21:51] with all the maintenance that they were having to do.
+[21:53] Not surprising because they were so shoddily built,
+[21:56] and that was leading to this downward spiral
+[22:00] where they would try to cut further cost to try to make
+[22:05] the company profitable again.
+[22:11] And just as an example of that, when the Fukushima
+[22:13] accident occurred, TEPCO, the company who owned the plant,
+[22:18] did not even have a diagram of the internal pipework
+[22:23] of the plant for the emergency responders.
+[22:27] They had an original draft of what they thought it might be,
+[22:32] but no one had actually kept track of what was actually
+[22:34] built in the plant.
+[22:36] It was really cutting every possible corner.
+[22:40] And so it's true that Japan's reactor fleet
+[22:44] is kind of an economic miracle, but maybe it's
+[22:48] just too much miracle.
+[22:52] And it turns out there's no free lunch.
+[22:56] They didn't just get out of jail with one Fukushima accident
+[23:01] card.
+[23:02] They continued to pay the price.
+[23:04] So we are now 14 years after the Fukushima accident,
+[23:09] and most of the reactors are still shut down.
+[23:14] And they are paying for all of these reactors,
+[23:18] and they're not producing electricity.
+[23:20] And why are they still shut down,
+[23:22] is that they are working on fixing the safety
+[23:24] problems associated that they've discovered
+[23:28] after these reactors were shut down.
+[23:32] So when you factor in all of this shutdown time,
+[23:35] even the ones that are operational, by the way,
+[23:37] are only operating about 60% of the time.
+[23:40] They're that unreliable.
+[23:42] So when you factor all of this in, their price per kilowatt
+[23:48] of capacity, effective price per kilowatt of capacity,
+[23:52] it's not $5,000 per kilowatt, or $7,000 per kilowatt,
+[23:57] or $19,000 per kilowatt, which is what it is for Vogtle.
+[24:00] It's $44,000 per kilowatt.
+[24:04] So it's really easy to look at this historical data
+[24:08] and say, look, we could do what Japan did.
+[24:10] But unless you look at the whole picture
+[24:12] about their availability, the safety, maintenance issues
+[24:14] and so on, you don't get an understanding
+[24:17] what really happened.
+[24:19] And now they have probably some of the most expensive
+[24:22] nuclear power on the planet, in real terms.
+[24:26] So it did not save money in the end.
+[24:27] It actually cost them a lot of money.
+[24:29] And that just goes to say that building fast and cheap
+[24:32] probably isn't the way to do this.
+[24:37] There was a similar trend happening in Korea.
+[24:40] Total investment costs and overnight costs in Korea
+[24:44] were trending downward for many years.
+[24:47] Even construction durations were going very slightly downwards.
+[24:53] And then there was a turnaround, as you can see here,
+[24:58] right here at the Fukushima accident, things turned around.
+[25:03] And I had a conversation.
+[25:05] The former chairman of Korea's version of the NRC,
+[25:09] their safety regulator, is a friend of mine.
+[25:12] And he was telling me that they had all these unsafe labor
+[25:18] standards for workers building these reactors.
+[25:23] So let's see.
+[25:25] Do I have some number here?
+[25:28] So it turns out, they passed a law,
+[25:34] after somewhere around here, that said that workers cannot
+[25:39] work for more than 56 hours a week on the reactor.
+[25:43] So before that, their construction workers were
+[25:45] working 80-hour weeks.
+[25:47] Can you imagine being a construction worker working
+[25:51] an 80-hour week, how exhausted you would be?
+[25:54] How prone to making mistakes you might be?
+[25:58] And this is how they were making this happen.
+[26:03] There were also a bunch of scandals.
+[26:05] So in 2003, it was revealed that some 8,000 parts in at least six
+[26:15] different reactors supplied between 2002 and 2013,
+[26:19] which come with safety certificates,
+[26:21] in this country we call them the N-Stamp,
+[26:24] they were completely falsified safety certificates.
+[26:26] They were just fake.
+[26:29] So all of those parts had to go back
+[26:30] and be inspected and checked.
+[26:34] A bunch of reactors got shut down
+[26:35] and some people went to jail because of this.
+[26:38] So now because of these fake parts,
+[26:46] the reactors are undergoing retrofits which cost roughly 7%
+[26:49] of the total construction cost of a reactor
+[26:53] every five years or so.
+[26:55] So they have a very chunky maintenance bill
+[26:59] on top of their operating costs because of this.
+[27:02] And they also have very low reliability.
+[27:05] About 23% of the time their reactors
+[27:07] are being shut down for maintenance and service.
+[27:10] Again, in the US, only 1% of the time.
+[27:15] So then there were safety standard increases
+[27:19] for the designs after both the Fukushima and Gyeongju
+[27:22] earthquakes that they implemented.
+[27:26] And all of this has basically driven the price up
+[27:29] and the construction up, construction duration up.
+[27:33] They've stopped publishing the prices for their reactors.
+[27:36] So we don't know how much they actually cost.
+[27:39] But we do know when the reactor turns on.
+[27:41] So you can see there's more data here in the duration time.
+[27:47] And what you see is essentially, Korea
+[27:50] went from being something similar to Japan,
+[27:53] of an economic miracle, to having
+[27:55] construction durations of about 10 years, just
+[27:58] like the US and the French.
+[27:59] And their costs are turning upwards.
+[28:02] And we'll see where they come out,
+[28:06] if they ever publish their data again.
+[28:09] Korea does publish predicted pre-construction costs, still,
+[28:15] for new reactor projects.
+[28:18] And their current predicted price is $9 billion a reactor,
+[28:22] which is slightly above what the US
+[28:25] DOE is predicting per reactor.
+[28:29] So they've learned that essentially they cannot do it
+[28:33] so cheaply.
+[28:35] Basically, the Korean industry has turned into the US industry.
+[28:39] All right.
+[28:40] India is a very interesting and unusual country.
+[28:45] The cost of reactors in India has been systematically coming
+[28:48] down.
+[28:51] And we will say, what is going on there?
+[28:54] Is this evidence that India is the only country that
+[28:57] can actually figure out how to learn?
+[29:00] We'll talk about that in a moment.
+[29:02] However, construction durations are going up.
+[29:04] And this is, if they were really learning,
+[29:09] why do the durations go up?
+[29:11] Also, you'll notice that they start at around eight
+[29:14] and they go up towards 14 years.
+[29:16] They actually take quite a long time to build.
+[29:19] So India is a bit of a strange case.
+[29:24] The nuclear power in India is financed only partly by loans,
+[29:29] and until recently, at least half of the cost of the reactor
+[29:32] was just paid every year out of the central government's budget.
+[29:36] So they don't have to borrow money.
+[29:38] They don't have to worry about finance charges.
+[29:40] And one of the effects of that, though,
+[29:42] is that they have a certain budget of what they can spend
+[29:44] this year, and that's all the construction
+[29:46] they can afford to do.
+[29:48] And so the construction duration is
+[29:51] going to go very methodically and plod along slowly, as
+[29:57] opposed to in the US, where people are taking loans
+[29:59] for billions of dollars, paying interest,
+[30:01] and they better get that damn plant built as fast as possible.
+[30:03] So it's a different dynamic, and that probably results
+[30:08] in basically fewer errors during construction and better safety.
+[30:14] And indeed, India's fleet is one of the most reliable
+[30:17] in the world.
+[30:18] They're down only 4.4% of the time,
+[30:21] compared to the 23%, 25% that you see in other countries.
+[30:25] 40% for Japan now.
+[30:27] So this slower method of construction
+[30:32] appears anecdotally to be related
+[30:37] to this high availability, high safety record
+[30:43] that India has at the moment.
+[30:46] So just if we step back and look at all the countries,
+[30:50] we see that all the major nuclear countries--
+[30:55] USA, France, Japan-- costs have been going up.
+[30:59] India, the costs have been coming down.
+[31:02] Korea had costs going down for a while, but they've turned
+[31:06] and their new predicted costs are way up here. $9 billion
+[31:11] a reactor.
+[31:15] There are still residual differences
+[31:17] between these countries that are not
+[31:22] revealed in the conversation we just had.
+[31:24] For example, labor productivity in Asia
+[31:26] is much higher than it is in the US.
+[31:29] There, employees don't have as many safety standards.
+[31:34] They get more done, basically.
+[31:38] You can look at that in two ways.
+[31:39] You can say, oh, they're more efficient
+[31:43] and we should do the same.
+[31:45] Or you could say, well, they're exploiting their workers
+[31:47] and we would never do that.
+[31:49] And so this is not something that we can replicate.
+[31:52] And that's up to you.
+[31:54] But that's one of the reasons why labor costs in the US
+[31:56] are as high as they are.
+[31:59] One insight that appears to emerge
+[32:01] is this correspondence between, as I've mentioned,
+[32:05] nuclear costs and availability.
+[32:06] Cheaper programs have more outages
+[32:09] in the long run, more failures, and that
+[32:11] implies more safety risk.
+[32:12] And it's very visible in the countries
+[32:14] that had scandals, like Korea and Japan,
+[32:17] where people went to jail.
+[32:19] We also saw a correlation between reactor generation
+[32:22] and costs.
+[32:24] Both Vogtle, which is the AP1000--
+[32:27] yeah.
+[32:28] AUDIENCE: You can finish.
+[32:29] PROFESSOR: OK, let me finish this.
+[32:30] Both Vogtle, which is the AP1000,
+[32:32] which is the Gen III+ reactor, and EPR2,
+[32:36] which is the French reactor, are both new Gen III+ reactors,
+[32:41] and they both have outrageously high cost compared to everything
+[32:44] that we've seen historically.
+[32:46] And whether those are first-of-a-kind costs or not,
+[32:50] or are they something related to the technology,
+[32:52] we won't know unless we build a bunch of them.
+[32:54] But there does seem to be something going on,
+[32:56] because the first copies of older reactors
+[32:58] were not nearly as expensive.
+[33:01] So an important question for us as a class will be,
+[33:07] is there too much safety?
+[33:10] So we saw that when they tried to cut costs,
+[33:15] they paid later on with reliability
+[33:19] that potentially leads to more safety issues down the road.
+[33:22] But then when we designed really safe reactors,
+[33:25] like the French and the American reactor,
+[33:28] the price went through the roofs.
+[33:30] So we need to do a calculation to estimate
+[33:36] the true safety of nuclear power in order
+[33:38] to make a decision about what is the right technology to build,
+[33:41] in order to make a decision about whether nuclear
+[33:44] has a future to address climate change.
+[33:46] And so we will do that.
+[33:48] Yeah.
+[33:48] AUDIENCE: What's your perspective
+[33:50] on engineering safety versus operations safety?
+[33:54] So for commercial reactors in the US,
+[33:57] we typically rely on more engineering safety.
+[33:59] But for naval reactors, the theory
+[34:01] is basically you just have a bunch
+[34:03] of very overqualified reactor operators
+[34:05] who are always on shift.
+[34:07] PROFESSOR: Oh, I think there's lots of engineering
+[34:09] safety in naval reactors.
+[34:10] AUDIENCE: There is a lot, don't get me wrong.
+[34:11] PROFESSOR: Yeah, no, there's a lot.
+[34:13] But we do have a better safety culture in the US industry
+[34:20] than in other countries.
+[34:22] And that's driven by a whole lot of things.
+[34:26] Liability drives that.
+[34:29] It's driven by the supporting structure set up
+[34:32] by INPO, which is Institute of Nuclear Power Operators, INPO.
+[34:44] It says, essentially, if there are small issues at your plant,
+[34:48] you can share this information with others
+[34:51] and without it becoming public.
+[34:54] And so people learn from each other without being embarrassed,
+[34:58] which is not something that necessarily
+[34:59] happens in other countries.
+[35:01] And it also turns out that the insurance that the plant
+[35:05] operators have to purchase, the price of that insurance
+[35:08] is related to how many safety incidents they have.
+[35:11] So that drives them to have a lot of pressure
+[35:14] for safe operation of the plant.
+[35:17] For state-owned enterprises, where
+[35:20] it's just person showing up to their government job,
+[35:24] and they don't give an F, that might not be the case.
+[35:28] So questions, questions, questions?
+[35:31] Yeah.
+[35:32] AUDIENCE: Are there any insights on the other countries,
+[35:34] like China and Russia and all that, or is the data just--
+[35:37] PROFESSOR: There's no good data.
+[35:38] And that's largely because the plants in those countries
+[35:42] are built entirely outside of the free market system.
+[35:46] So they have Institute of Machine Building 44
+[35:53] making this part for the reactor.
+[35:55] But that Institute of Machine Building would exist anyway.
+[35:59] And its budgetary costs show up somewhere
+[36:02] that is unrelated to the nuclear plant.
+[36:04] And so there's no good way to actually price it.
+[36:07] China does publish prices for their reactors,
+[36:10] but you basically just can't trust them.
+[36:13] It's not even clear they really know what they cost.
+[36:17] So, yeah.
+[36:20] AUDIENCE: It's like approximately 20-year gap
+[36:23] between us building a reactor and also France that plays
+[36:27] into that trend of the heavily increased costs?
+[36:29] PROFESSOR: Yeah, I do.
+[36:30] I think there's definitely some component of that.
+[36:34] We have certainly lost a lot of industrial capacity in the US
+[36:40] and probably in the West as things have been offshored.
+[36:43] Korea has fantastic industrial capacity.
+[36:48] Again, their predicted prices are higher.
+[36:51] So I do think it's a combination of all of these things.
+[36:54] Yeah.
+[36:55] AUDIENCE: Is the Indian technology different?
+[36:57] Are they also using US designs?
+[36:59] PROFESSOR: No, they use completely their own designs.
+[37:02] Yeah, it's a fascinating history for a nuclear program.
+[37:06] The original design was they stole a CANDU design
+[37:10] from the Canadians, and then they just
+[37:13] couldn't build it because they didn't have the industrial base.
+[37:17] So they said, OK, well, if it has some fancy, let's say, root
+[37:24] style pump or some kind of fancy pump,
+[37:26] we'll just replace it with a propeller pump
+[37:28] because we can make a propeller pump.
+[37:30] And then they just systematically went through
+[37:31] and changed things.
+[37:33] And they have a really weird regulatory process also.
+[37:36] They have these people who are kind
+[37:38] of gods in their little area.
+[37:42] So they'd be like the god of pump safety,
+[37:46] and whatever that person says, goes.
+[37:50] But the result is that there's these high concentrations
+[37:54] of expertise in different areas in the regulatory structure.
+[37:59] It's a really interesting system,
+[38:02] completely different from the rest of the world.
+[38:04] Yeah.
+[38:05] Yeah.
+[38:05] AUDIENCE: So how does someone become the god of--
+[38:08] PROFESSOR: I have no idea.
+[38:09] Yeah.
+[38:10] Yeah.
+[38:12] It's not at all like with computer codes
+[38:15] in teams and stuff.
+[38:17] It's just like-- yeah.
+[38:19] AUDIENCE: They seem to be experts, by training or--
+[38:22] it's like political appointee?
+[38:24] PROFESSOR: No, no, no, no, no, no.
+[38:26] Yeah.
+[38:26] Yeah.
+[38:26] No, they are people who have spent
+[38:28] their life, being the Indian expert on pump
+[38:30] design for reactors.
+[38:32] And then they become--
+[38:34] yeah, it's a very interesting kind of model.
+[38:41] All right.
+[38:42] So we do need to figure out what the situation.
+[38:45] Any other questions on this or other countries?
+[38:48] Yeah.
+[38:49] AUDIENCE: You may be about to cover this,
+[38:50] but how does nuclear accident rates
+[38:54] compare to other energy sources?
+[38:56] Is there a socially acceptable accident rate
+[38:59] when it comes to coal spills or oil spills?
+[39:03] PROFESSOR: We will cover that, but weeks from now.
+[39:07] AUDIENCE: OK.
+[39:07] PROFESSOR: Yeah, we will get to that.
+[39:10] So yeah, we do need to do that calculation of what
+[39:13] is acceptably safe.
+[39:14] And that is going to be based on a comparative analysis
+[39:18] with other technologies.
+[39:20] So yeah, and we'll do the deaths per kilowatt or terawatt hour
+[39:24] calculation, which is floating around on what-- yeah.
+[39:27] AUDIENCE: You touched on it for India.
+[39:30] Could you discuss what the regulatory structure looks
+[39:33] like in France, and Japan, and Korea,
+[39:34] and how that might contrast with the US?
+[39:36] PROFESSOR: Oh, OK.
+[39:37] So if you're really interested in this, go read on DSpace.
+[39:42] Everyone know about DSpace?
+[39:44] DSpace is an MIT website where all your theses are stored
+[39:48] and people can put papers up there.
+[39:51] You'll probably find on DSpace a PhD dissertation
+[39:54] by Aditi Verma, who did a comparative study
+[39:57] of the French, Indian, and US regulatory histories
+[40:00] and how they came about.
+[40:02] The French regulator has--
+[40:08] they're kind of like the NRC, but they work more
+[40:13] intimately with the designers.
+[40:16] So in the US, you design your reactor,
+[40:18] you're a private company, you design your reactor,
+[40:20] and you pay $1 billion to the NRC,
+[40:23] and they run all of their codes and they check
+[40:26] to see if your reactor is safe.
+[40:28] And it's like going for a test.
+[40:32] And in the French system, the regulatory safety people
+[40:37] work with the designers as they're designing the reactor.
+[40:41] So well, we think this should be improved here.
+[40:44] And then they say, well, but then we're
+[40:45] going to have to do this.
+[40:46] OK, well, then why don't we do this other thing?
+[40:48] And there's like this back and forth all through the process.
+[40:52] So it seems like a good way to more efficiently make trade-offs
+[40:59] between safety and cost.
+[41:01] But unfortunately, this number doesn't back it up.
+[41:07] So it is what it is?
+[41:10] Yeah.
+[41:10] And then I think the Japanese and Korean regulatory
+[41:16] structures, but I'm not 100% sure of this,
+[41:18] but I think they're basically just modeled on the US NRC.
+[41:21] But they are much disempowered relative to the NRC,
+[41:27] or historically were disempowered.
+[41:32] Further questions?
+[41:34] OK.
+[41:35] So a big part of this is, we would like to get the cost down.
+[41:42] And people talk about learning.
+[41:44] And there hasn't been a lot of evidence of learning here.
+[41:49] Oh, I want to answer the mystery before I go on.
+[41:55] OK.
+[41:57] So it turns out, India--
+[42:00] this will come up in a moment.
+[42:01] I'll just tell you what the answer is.
+[42:03] Why did India's costs come down?
+[42:07] Because their reactors got bigger.
+[42:10] Dramatically bigger as they print.
+[42:11] And so their cost per unit of electricity came down.
+[42:16] And their times to build those reactors
+[42:18] got longer because the reactors got bigger.
+[42:20] So that turns out to be the answer.
+[42:22] And the fact that wasn't obvious from these data
+[42:28] is an important point.
+[42:32] There are all these unobserved variables.
+[42:34] And people looking at these data, trying to draw conclusions
+[42:38] about what things cost, but without looking
+[42:42] at all of the parameters, are often
+[42:45] drawing the wrong conclusions.
+[42:47] And so we are going to try to measure
+[42:52] this in a more robust way.
+[42:54] So let's look at how we would do this rigorously.
+[42:57] How we would look at the potential
+[42:59] for bringing the cost down through learning.
+[43:03] So there are various ideas for how learning
+[43:07] occurs when you build things.
+[43:09] Probably all of you have heard of Moore's law.
+[43:13] Moore's law basically says that the cost, beta is minus,
+[43:18] comes down as a function of time.
+[43:21] Or you could say that the number of transistors per unit cost
+[43:26] goes up per, or something like that.
+[43:29] The problem is that if you don't do anything,
+[43:33] there's no reason for the cost to come down.
+[43:35] If you don't practice making reactors,
+[43:37] they're not going to magically get cheaper.
+[43:39] So it's a poor correlation where time is correlated with output.
+[43:44] But it's a bad measure.
+[43:47] It's a bad model.
+[43:49] Unfortunately, NREL, the National--
+[43:54] AUDIENCE: Renewable Energy Laboratory.
+[43:56] PROFESSOR: Yeah, Renewable Energy Laboratory,
+[43:58] has a giant cost model that they use
+[44:03] to predict the future cost of all kinds of generation
+[44:06] technology, including reactor.
+[44:08] And in fact, if we go back to this number, this 2018 number,
+[44:17] this came from NREL.
+[44:20] That is NREL's number.
+[44:22] That's where they got it.
+[44:24] And the problem is that, if we don't build reactors,
+[44:29] we shouldn't expect them to get cheaper.
+[44:31] But the NREL model just magically lets
+[44:33] them get cheaper with time.
+[44:35] So we shouldn't do that.
+[44:37] And we can't trust the annual data for that reason.
+[44:40] So there are other cost models that
+[44:42] are based on something called Wright's law.
+[44:45] This was developed by TP Wright in 1936
+[44:48] to predict the cost of airplanes.
+[44:50] This is not the Wright brothers.
+[44:52] This is a different Wright, but it was also
+[44:54] associated with airplanes.
+[44:56] And there have been a number of statistical analyzes
+[45:00] of different cost models to see which cost models actually
+[45:03] fit historical data best.
+[45:04] And indeed, these cost models, this capacity-based cost models,
+[45:10] or units built, or capacity kilowatts built,
+[45:13] or hours of time spent building, are the best models.
+[45:20] All right.
+[45:21] The problem with just having a simple cost model that
+[45:24] looks like this, the cost is number of units
+[45:27] that I built to some exponent, which is to say,
+[45:32] if the exponent were negative, we would be like,
+[45:35] the cost comes down for every doubling by the same amount
+[45:39] for every doubling or every tripling of capacity
+[45:42] is logarithmic.
+[45:43] Problem is that you have these, you can't really
+[45:48] solve this equation because of something called collinearity.
+[45:52] So let me just show you what I mean.
+[45:55] This is the history of construction of US reactors.
+[46:00] Starting in the 1950s, these were called small modular
+[46:04] reactors--
+[46:04] I mean, these early reactors, they were basically
+[46:07] the same size as our small modular reactors
+[46:10] that we're talking about building today.
+[46:13] And they got bigger and bigger and bigger.
+[46:17] And they got bigger because you had better economies of scale.
+[46:21] And to keep the cost per unit kilowatt down,
+[46:25] we made the reactors large.
+[46:26] But here's the problem.
+[46:28] There's almost perfectly linear correlation
+[46:31] between the number of reactors built
+[46:34] and the size of the reactor.
+[46:37] So if you look at the historical data
+[46:40] and you attribute the cost reduction
+[46:44] to the number of reactors built, you
+[46:46] may accidentally be measuring the cost reduction associated
+[46:50] with the change in reactor size.
+[46:52] So you have to control for this.
+[46:58] And there are a number of other variables
+[47:00] that people should be controlling for.
+[47:03] So this is what explains the India stuff.
+[47:08] Here is the Indian reactor size.
+[47:10] And you can see that the reactors are getting larger.
+[47:14] And this basically accounts for the cost trend.
+[47:19] OK.
+[47:22] Also describes some of what was going on in Korea.
+[47:27] The reactors were getting larger,
+[47:29] the costs were coming down.
+[47:31] And then the better safety standards
+[47:34] pushed the cost back up.
+[47:35] So it's kind of rough, because you
+[47:39] have to remember that these are not points.
+[47:42] These are the durations of construction
+[47:45] are large and so on.
+[47:47] So it's hard to see the correlation.
+[47:50] But the problem.
+[47:52] So organizations like NEI have published
+[47:57] all kinds of statements about the ability
+[47:59] to bring the cost down based on the slope of these curves,
+[48:04] but they are ignoring the slope of these curves
+[48:06] when they make those statements.
+[48:09] So here's a generalized cost model.
+[48:15] Let me just explain to you why it has the shape that it does.
+[48:19] I guess I'll write right over here.
+[48:22] So we have the idea that the cost
+[48:28] is equal to something like A, some factor, some input
+[48:32] B to some power alpha, some input C to some power gamma,
+[48:37] and dot, dot, dot, dot, and so on.
+[48:39] And this is called a Cobb-Douglas production
+[48:42] function.
+[48:43] And the reason why people like this shape of production
+[48:47] is that you can take the first partial of cost
+[48:51] with respect to any input.
+[48:53] So let's say the partial with respect to B.
+[48:56] And then, of course, we get B times alpha times B
+[48:59] to the alpha minus 1, C gamma, dot, dot, dot, dot.
+[49:03] And then we can do the following math.
+[49:06] Partial cost, partial B times B over cost is equal to--
+[49:20] and we'll just write out-- the denominator is A,
+[49:26] B alpha, C gamma, dot, dot, dot.
+[49:28] And the numerator is--
+[49:31] let's write it as alpha--
+[49:34] numerator is B, times alpha, times A,
+[49:38] times B to the alpha minus 1, C to the gamma, dot, dot, dot.
+[49:43] And of course, this B joins up with this B to make this alpha.
+[49:49] And then this whole base cancels this.
+[49:53] And what we're left with is this equation
+[49:55] where this is proportional.
+[49:57] So now I just rearrange this side, and I get partial cost.
+[50:02] Sorry, I'm blocking the board here.
+[50:04] Over cost is equal to alpha times partial B over B.
+[50:13] Did I do that right?
+[50:14] Yeah.
+[50:16] So what does that mean?
+[50:18] How do we interpret that?
+[50:20] That means a change in the cost of some input B,
+[50:28] and say a 1% change in the cost of input B,
+[50:31] will have an alpha percent change,
+[50:33] a constant effective percent change
+[50:37] in the change of cost in the reactor.
+[50:40] And so that idea that there's this constant percent
+[50:45] for percent change is a nice assumption
+[50:49] that seems to more or less hold and is independent of scale.
+[50:54] And so this is why people use this type of model.
+[50:57] So there it is just written out.
+[50:58] And there's the B, and the C, and the D,
+[51:00] and the E. All these controls will be in here.
+[51:04] And then there's the key one that we're
+[51:06] interested in is experience.
+[51:09] And another nice thing about this
+[51:10] is you can take the log of the whole equation.
+[51:14] So you take the log of cost.
+[51:15] And then all of these exponents come down, right,
+[51:18] when you take the log of something.
+[51:20] So you get this format.
+[51:23] And the nice thing about this format
+[51:25] is it's a linear equation.
+[51:28] And that means it can be solved with least squares regression.
+[51:32] So this is how people essentially
+[51:36] do the fitting to estimate these parameters.
+[51:43] So what kind of controls are we interested in?
+[51:47] So controls could be something like,
+[51:50] is it the first of a kind for that reactor design?
+[51:54] Is it the first reactor built at a site
+[51:56] or is it the second or third reactor built at a site?
+[51:59] What country was it built in?
+[52:01] What labor cost is showing in that country?
+[52:05] Was it built before Three Mile Island
+[52:08] when we didn't care about reactor safety
+[52:10] or after Three Mile Island?
+[52:11] You have a binary variable?
+[52:13] Yep.
+[52:13] AUDIENCE: It's just a kind of weird question regarding
+[52:16] the equation.
+[52:17] What actually are we measuring for experience?
+[52:19] Is that literal years spent in building reactors?
+[52:23] PROFESSOR: You can do it in different ways?
+[52:25] I think ideally it would be, man years in reactor construction,
+[52:30] but these data are hard to come by.
+[52:32] So the way most people do it is just by number
+[52:35] of reactors built. Yeah.
+[52:38] AUDIENCE: Cool.
+[52:39] PROFESSOR: Yeah.
+[52:41] Some people have proposed looking
+[52:42] at kilowatt of capacity built, but I think
+[52:45] that's probably sub-ideal.
+[52:49] But you could do that also.
+[52:54] All right.
+[52:55] So if we control for-- oh, OK.
+[52:57] So let me just give you some more terms of art.
+[52:59] You can basically solve this equation.
+[53:02] And then you get these betas out when you solve.
+[53:06] When you do the linear regression,
+[53:08] you get betas for all the inputs.
+[53:10] And we have this thing called 2 to the beta
+[53:13] is the progress ratio.
+[53:16] Or we have the learning rate, which is 100% times 1 minus 2
+[53:20] to the beta.
+[53:21] And so the way to put this into words
+[53:24] is, the cost reduction in percent terms
+[53:28] for every doubling of experience,
+[53:31] that is the way we talk about it.
+[53:34] If we double the number of reactors built, a beta of 0.2
+[53:39] means a 20% cost reduction for every doubling of reactors
+[53:42] built. All right.
+[53:44] So let's look at some historical estimates
+[53:49] of learning and critique them.
+[53:54] And then we'll do our own.
+[53:55] So the early ones--
+[53:59] actually, these are not organized by time.
+[54:03] The first two found that, indeed,
+[54:06] if you build more reactors, the cost would come down.
+[54:09] 4% per doubling or 12% per doubling.
+[54:12] But they made no attempt to control for reactor size.
+[54:16] So their models confused the fact
+[54:19] that reactors got larger with the cost coming down.
+[54:23] These second two focused on construction firms
+[54:28] rather than on the cost to the utility.
+[54:34] And they concluded that actually, construction firms
+[54:39] were bringing their costs down.
+[54:44] They were actually building reactors faster,
+[54:46] but the costs were not coming down.
+[54:48] And they concluded that might be because of what they called
+[54:53] rent capturing, which is to say, they're now the company that
+[54:58] builds reactors.
+[55:00] And so they give you the first one at actual cost,
+[55:02] but now they want to make some profit,
+[55:04] and they're just squeezing the utilities for profit.
+[55:09] That may be true.
+[55:11] And there's some evidence that one of the big construction
+[55:13] companies in the US, Fluor, has been doing
+[55:15] that with the NuScale reactor.
+[55:19] But the other explanation that would produce the same effect
+[55:24] that these people observed is that, yeah, so 7%
+[55:30] learning to firm to construction firms at minus 49% industry.
+[55:35] The other thing that would explain this
+[55:37] would simply be that there's a lot of extra regulatory crap
+[55:42] going on.
+[55:43] So while the construction is maybe becoming more efficient,
+[55:46] there's more to do, build the same reactor because
+[55:51] of regulatory pressure.
+[55:54] Zimmerman, Cantor and Hewlett both have
+[55:58] really good statistics.
+[56:03] I can't remember which one, maybe Cantor and Hewlett,
+[56:08] one of these guys is on the board of the Fed.
+[56:13] He's like a real econometrician and knows what they're doing.
+[56:19] But they did not fit the traditional Cobb-Douglas style
+[56:24] function.
+[56:24] They instead found that the data was better
+[56:28] fitted by a hyperbolic-learning function.
+[56:31] So instead of a logarithmic decrease in cost,
+[56:37] they have something that basically looks like this.
+[56:45] And then the cost savings asymptotes to basically
+[56:48] zero instead of continuously going down, down, down,
+[56:51] and down.
+[56:53] AUDIENCE: That makes sense, though?
+[56:54] PROFESSOR: It does kind of make sense.
+[56:56] AUDIENCE: Because you're going to reach
+[56:56] a minimal cost at some point.
+[56:58] PROFESSOR: Well, that's what people thought.
+[57:00] But the whole learning literature
+[57:01] actually shows the opposite.
+[57:04] It's amazing how things just keep getting cheaper, more
+[57:07] and more and more slowly.
+[57:09] But they seem to get cheaper, almost like in perpetuity.
+[57:13] But this says it very quickly after there's
+[57:15] three or four reactors, there's no more learning to be had.
+[57:19] And that model, I think, is a good model that describes
+[57:22] the difference between first-of-a-kind
+[57:25] and Nth-of-a-kind.
+[57:26] The first time you build a reactor, oh, you didn't realize,
+[57:31] this pipe is not going to fit through this doorway.
+[57:34] And so you make some changes.
+[57:36] But after a while, you debug it, and then there's
+[57:39] no more construction based learning to be had.
+[57:41] And so I think that is a good model for the first-of-a-kind,
+[57:45] Nth-of-a-kind.
+[57:46] The question is, though, that does not give you
+[57:48] the long-term steady cost reduction that we would want
+[57:50] to see to bring the cost down.
+[57:52] So unfortunately, while these are very good models,
+[57:57] they don't tell us anything about long-term learning
+[57:59] potential.
+[58:03] This Grubler and Escobar both focused on France.
+[58:10] This guy is accused of using bad data.
+[58:14] And so Escobar, Rangel, and Leveque--
+[58:19] or however you say this name--
+[58:21] redid the study using better quality data.
+[58:28] So initially, Grubler was saying,
+[58:31] prices going up by crazy amounts, negative learning.
+[58:35] And they said, oh, this is not fair.
+[58:38] And so they redid it, and they said, something in this range.
+[58:43] And basically there was no statistical significance
+[58:46] in their data set.
+[58:48] So it's like approximately zero.
+[58:51] And then Buongiorno, along with Eash-Gates,
+[58:56] did this study of a few different kind of reactor types,
+[58:59] looking at particular key components,
+[59:01] and found, depending on what they
+[59:04] were looking at, somewhere between minus 115% to minus 31%
+[59:08] learning.
+[59:08] So again, costs are going up and up.
+[59:12] But basically, they did not do any of these controls
+[59:15] that we talked about.
+[59:16] They just looked at the prices and didn't control for things.
+[59:19] So we need to do--
+[59:21] none of this, this is all the entire literature on cost,
+[59:24] and it's all crap.
+[59:27] So we need to do a better job.
+[59:28] And so for this class, I have produced a regression
+[59:33] with 428 reactors.
+[59:36] Painfully data collected.
+[59:40] The eight largest nuclear countries.
+[59:41] Extensive controls on experimental reactors
+[59:43] have been removed.
+[59:45] Heteroskedastic and autocorrelation
+[59:46] robust estimation model.
+[59:50] And the various models are selected based on the Akaike
+[59:54] information criterion.
+[59:57] We can talk about that at some future point.
+[59:59] But basically this is a very robust way
+[1:00:01] of attempting to estimate the learning potential.
+[1:00:05] And I will just show you some results.
+[1:00:09] This is the screenshot of the output.
+[1:00:14] In the end, only 341 reactors are
+[1:00:18] in the model because of the, what, 428 we started with, yeah,
+[1:00:25] we removed all reactors that were one-offs,
+[1:00:29] for which that particular design was not built multiple times,
+[1:00:32] and therefore, we can't measure learning.
+[1:00:34] We do this by reactor design.
+[1:00:40] I guess that's principally the cause.
+[1:00:42] Experimental reactors are the same.
+[1:00:46] Everything is statistically significant.
+[1:00:53] What is this?
+[1:00:55] Unless you're in Canada, so is Canadian, is German, is French,
+[1:01:00] is British.
+[1:01:01] So these are different controls for different countries.
+[1:01:05] Log of capacity factor.
+[1:01:07] First at a site.
+[1:01:09] Number of reactors that you've completed,
+[1:01:11] whether or not the reactor is built before or after Three Mile
+[1:01:14] Island.
+[1:01:15] Also we control for the total number
+[1:01:17] of reactors in the project and the number of total projects
+[1:01:20] that the country has built or licensed,
+[1:01:24] so they did some separate measure.
+[1:01:27] So just let me just put the results
+[1:01:29] in a way that is easier to read the data table.
+[1:01:34] So if your reactor was built before Three Mile Island,
+[1:01:39] this says it will cost 40% of what it would
+[1:01:41] cost after Three Mile Island.
+[1:01:44] That's basically the cost of the safety improvements
+[1:01:48] that evolves.
+[1:01:49] Again, get back to this question.
+[1:01:52] Is there too much safety?
+[1:01:53] Because if we can drop the cost by that much, basically 50%,
+[1:01:59] that would have a big impact.
+[1:02:05] Reactor size.
+[1:02:06] No surprise here.
+[1:02:07] For every doubling of reactor size,
+[1:02:10] there's a 20% cost reduction.
+[1:02:13] So this is why reactors got big in the first place,
+[1:02:17] as you saw in the data.
+[1:02:20] But here's the problem.
+[1:02:21] Now we're talking about making reactors small.
+[1:02:24] So what that do to the cost?
+[1:02:27] So we can just do a quick calculation.
+[1:02:30] The NuScale reactor is about 77 megawatts electric.
+[1:02:37] And the AP1000 is about 1,100 megawatts electric.
+[1:02:42] So we can ask, how many doublings are there to go from--
+[1:02:47] inverse doublings-- to go from the AP1000, where we
+[1:02:52] have cost data, to the NuScale?
+[1:02:54] And so we can do this by taking this, log base 2, which
+[1:02:59] will tell us how many doublings, which, of course, is equal to,
+[1:03:02] what?
+[1:03:04] Ln of 77 over 1,100 divided by ln of 2,
+[1:03:10] which I believe is minus 3.84.
+[1:03:16] So with minus 3.84 doublings, and so then we want to know,
+[1:03:22] what is the change in cost?
+[1:03:24] So the new cost will be 20% reduction.
+[1:03:27] So 1 minus 0.2-- or 0.8--
+[1:03:31] to the minus 3.84.
+[1:03:34] Because for every doubling, we have a 20% cost,
+[1:03:37] and we have minus 3.84 doublings.
+[1:03:39] And this turns out to be 2.35.
+[1:03:43] So on a per kilowatt capacity basis,
+[1:03:47] the fact that we've gone small, we would predict we'll increase
+[1:03:51] the cost by a factor of 2 and 1/2, roughly.
+[1:03:55] And so NuScale has to make up, these small modular reactor
+[1:03:59] concepts, have to make up that loss of cost reduction
+[1:04:04] somewhere else.
+[1:04:05] And the place they hope to make it up is in factory fabrication.
+[1:04:10] And we'll have a lecture on whether they're
+[1:04:12] getting there or not.
+[1:04:13] All right.
+[1:04:15] So this comes out of the data.
+[1:04:18] That's a 95% confidence interval.
+[1:04:21] And you'll see that it's pretty good.
+[1:04:22] Reasonably tight.
+[1:04:26] If you build it first reactor at a site,
+[1:04:28] it will cost you 12% more because you
+[1:04:31] have to deal with this site purchase and issues like that.
+[1:04:35] If your project size is larger, two reactors
+[1:04:40] instead of one reactor, your cost comes down by 4%.
+[1:04:43] If it's four reactors instead of two reactors,
+[1:04:45] your cost comes down by 4%.
+[1:04:47] So it's a little bit of savings, but it's
+[1:04:49] one of the reasons you see that we never build
+[1:04:51] one reactor at a time now.
+[1:04:55] And this section is a weird phenomenon.
+[1:05:02] It's not a weird phenomenon.
+[1:05:04] It's kind of an expected phenomenon.
+[1:05:05] Let me just explain what's going on.
+[1:05:07] The model is attempting to apportion the variability
+[1:05:11] that it sees between the number of licenses granted, or projects
+[1:05:17] completed, if you will, and the number of reactors built.
+[1:05:21] But there's an almost perfect one-to-one correlation
+[1:05:24] between these things.
+[1:05:25] So it doesn't know exactly how to apportion that variability.
+[1:05:31] And this is a big, big uncertainty in how that does,
+[1:05:35] they call it "horse racing" when you do regression.
+[1:05:38] So basically, if you just want total number of everything's,
+[1:05:44] licensed and built, we would add these two numbers together
+[1:05:48] and we would get 1% as the learning per project license
+[1:05:55] and completed.
+[1:05:57] Does that make sense?
+[1:05:59] OK.
+[1:06:00] So that's interesting because a 1% learning
+[1:06:04] per every doubling kind of is consistent with the data
+[1:06:08] we've seen.
+[1:06:09] The data is all over the place.
+[1:06:10] We don't see dramatic learning.
+[1:06:12] And what it says is that you can build a lot of reactors
+[1:06:16] and they will come down in price,
+[1:06:19] but it will happen very, very, very slowly.
+[1:06:23] To get to the cost that we need, we're
+[1:06:25] going to have to double and double and double and double
+[1:06:28] and double.
+[1:06:28] And we're going to go down 1%, go down 2%, go down 3%.
+[1:06:31] It's going to be really slow.
+[1:06:35] Building a lot of reactors is not
+[1:06:36] going to be the answer to getting the price down.
+[1:06:39] It's got to be something else, like reducing safety
+[1:06:42] or switching how they're built from stick-built
+[1:06:45] to factory-built, or something else.
+[1:06:46] And so that's kind of the result of this.
+[1:06:49] And that's also, if you will, consistent with all of this.
+[1:06:57] Basically, the person who was the economist
+[1:07:00] and really knew what he was doing
+[1:07:02] said there's basically no learning.
+[1:07:03] These people said there's basically very little learning.
+[1:07:06] And it's consistent.
+[1:07:09] We don't see any really good studies that
+[1:07:11] show there's lots of learning.
+[1:07:14] All right.
+[1:07:15] So that's kind of the end of this.
+[1:07:23] Will nuclear power be cheaper if we just build more?
+[1:07:28] Yes, but insignificantly.
+[1:07:30] So we have to fix it somewhere else.
+[1:07:35] While I have this license and built story up here,
+[1:07:39] I think I will use the next few minutes
+[1:07:42] to tell you about the combined operating license.
+[1:07:46] In the United States, we used to have a process where
+[1:07:50] you would go to the NRC and get a construction permit,
+[1:07:57] and then you would tell them what you were going to build.
+[1:07:59] And then after you built it, and it will never
+[1:08:03] be built in the way that you thought
+[1:08:04] it was going to be built, they would come back
+[1:08:07] and they would give you an operating license.
+[1:08:12] The problem there is, I don't remember
+[1:08:14] when it was, there was a shorthand nuclear plant built
+[1:08:17] in New York.
+[1:08:18] And they were doing this and they built the whole plant
+[1:08:22] and they were going for their operating license.
+[1:08:26] It was built in Long Island.
+[1:08:28] And the local community, anti-nuclear activists
+[1:08:31] got all activated.
+[1:08:33] And they said, if there's a reactor accident
+[1:08:35] and we're on the far side of Long Island,
+[1:08:37] there's no way for us to evacuate except to go
+[1:08:41] into the radioactive plume.
+[1:08:43] And this led to a lot of public pressure
+[1:08:48] to delay the issuance of the operating license.
+[1:08:52] And eventually they just gave up.
+[1:08:54] So there's a whole plant that was built, ready to go,
+[1:08:59] never operated.
+[1:09:02] So the industry said, never will we let this happen again.
+[1:09:06] And they went to the NRC and they said,
+[1:09:08] we need you to change the rules so that this can't happen.
+[1:09:13] And so the NRC said, well, our obligation
+[1:09:15] is to make sure that the plant that is built is a safe plant,
+[1:09:18] and we need to know what has been built.
+[1:09:22] And so they came up with this agreement
+[1:09:24] called the COL, Combined Operating License.
+[1:09:28] And it works like this.
+[1:09:29] You tell us what you're going to build,
+[1:09:31] and as long as you build exactly what you say,
+[1:09:34] then you can operate it.
+[1:09:36] But if you make any changes, you have to get a license variant
+[1:09:42] exemption, basically.
+[1:09:44] So that is how plants have been built since.
+[1:09:47] But now what happens is, inevitably
+[1:09:50] they have to change something during the construction,
+[1:09:52] and then they have to go back and get NRC approval
+[1:09:55] for that change as they're doing the construction, which then
+[1:09:58] slows down the construction, which then causes the interest
+[1:10:02] payments to accumulate, which increases
+[1:10:05] the cost of nuclear power.
+[1:10:07] And so this is what happened in part with the Vogtle design.
+[1:10:12] There were something like of order 100 license modifications
+[1:10:17] during the construction.
+[1:10:19] And it's not a surprise that pervades everything and pushes
+[1:10:22] up the price.
+[1:10:23] So we have not yet figured out how
+[1:10:27] to modify stick-built construction to make it
+[1:10:30] so that this won't happen.
+[1:10:31] Yeah.
+[1:10:31] AUDIENCE: So given the obvious risk,
+[1:10:33] I don't know that this ever would happen.
+[1:10:35] But does the NRC still allow you to do the construction
+[1:10:37] permit and then the--
+[1:10:39] PROFESSOR: I think it's still on the books.
+[1:10:41] AUDIENCE: OK, I'm curious as to if there's any marginal savings
+[1:10:45] there, if you have a community that's very down
+[1:10:47] to have nuclear power.
+[1:10:48] So you don't have to worry about.
+[1:10:50] PROFESSOR: Yeah, so I think the sociologists who
+[1:10:53] study nuclear energy would probably say,
+[1:10:56] if you do more consent-based siting, where you get everyone
+[1:11:00] to buy-in before you start building the plant,
+[1:11:03] then you could go back to the other model
+[1:11:07] and it would probably save you time.
+[1:11:08] Yeah.
+[1:11:09] So I mean, the way the new model works is, they
+[1:11:12] get their construction permit.
+[1:11:15] Nobody in the community really is paying attention.
+[1:11:17] And suddenly there's a nuclear power plant being built
+[1:11:19] and people are like, wait a second, we're opposed.
+[1:11:21] You're like, oh, sorry, too late.
+[1:11:22] You should have come to the meeting before--
+[1:11:24] now the COL has been granted, nothing you can do.
+[1:11:28] And it's honestly not fair to those communities,
+[1:11:32] but the better way would be just to do as you say.
+[1:11:36] Do the consent-based siting first, and then build the plant
+[1:11:40] under the old licensing model.
+[1:11:42] Yeah.
+[1:11:43] AUDIENCE: It sounds like the COL that
+[1:11:47] reinvented the French system.
+[1:11:50] Your company has to be in constant conversation
+[1:11:53] with the NRC.
+[1:11:53] You know, it would like.
+[1:11:55] And they'll be like, I don't know, maybe try this instead.
+[1:11:58] And then if you do that time after time for the whole period
+[1:12:02] that you're building, is it--
+[1:12:04] I guess, do we know that the French system isn't the worst?
+[1:12:09] Because maybe this is better long term
+[1:12:11] if we actually have the NRC more involved at each stage
+[1:12:16] rather than if they actually--
+[1:12:18] Well, these would be, I can't imagine a time where
+[1:12:22] someone would actually just build a whole plant
+[1:12:24] and then everything would be perfect,
+[1:12:26] and at the end of the day, ah, great job.
+[1:12:28] No notes.
+[1:12:29] PROFESSOR: So your analogy is apt.
+[1:12:33] It's not exactly the same as the French system
+[1:12:36] because the French regulator doesn't work with them
+[1:12:40] during construction.
+[1:12:41] Well, they probably do, but it's more during design phase.
+[1:12:45] And what's happening in the US is
+[1:12:47] it's back and forth during construction,
+[1:12:50] and that's where then the interest
+[1:12:51] payments are accumulating.
+[1:12:53] And then remember, the French reactors
+[1:12:54] are being built by state-owned enterprises.
+[1:12:57] So they notionally pay interest.
+[1:12:59] But it's basically like their bond rate
+[1:13:01] to the-- at the rate at which the state issues a bond.
+[1:13:05] They don't have to pay the bank's profit.
+[1:13:08] So delays in France do not cost anything
+[1:13:11] like they cost in the United States.
+[1:13:13] So there's all of these system-specific things
+[1:13:19] that go in.
+[1:13:19] Whether in the end you get a safer reactor or whatever,
+[1:13:23] what is better, I don't think anyone has really studied it.
+[1:13:25] It would be a wonderful PhD thesis to try to undertake.
+[1:13:30] It would be hard to pull off, but yeah.
+[1:13:34] All right.
+[1:13:35] Any other questions before we wrap up?
+[1:13:38] All right.
+[1:13:39] So that's the international situation and the learning
+[1:13:41] situation.
+[1:13:42] And we will now move towards--
+[1:13:45] we're going to look briefly at whether small modular will
+[1:13:48] fix the problem.
+[1:13:49] We'll look at what wind and solar has done.
+[1:13:52] And then we'll look at safety.
+[1:13:54] All right.

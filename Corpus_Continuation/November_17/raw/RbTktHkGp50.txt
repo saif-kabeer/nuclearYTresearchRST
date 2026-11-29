@@ -1,0 +1,2342 @@
+YouTube transcript
+Video ID: RbTktHkGp50
+Language: en-US
+Captions: authored or unspecified
+
+[0:05] Good afternoon.
+[0:08] Welcome to session Wednesday 11 of 2023
+[0:12] Nuclear Regulatory Information Conference.
+[0:15] I'm Commissioner Andy Caputo and I
+[0:17] will be chairing this afternoon's
+[0:19] timely session focused on how risk is
+[0:21] being used to inform current and future
+[0:24] licensing of advanced reactor technologies.
+[0:26] There's a significant amount of interest,
+[0:28] especially judging from
+[0:29] how many of you are here,
+[0:31] significant amount of interest.
+[0:34] Surrounding the topic of advanced
+[0:35] reactors right now and the NRC's ability
+[0:38] to safely and effectively license
+[0:40] these technologies will be a key factor
+[0:42] in determining whether any of these
+[0:44] technologies are ultimately deployed.
+[0:46] Today, we're going to hear from stakeholders,
+[0:48] both internal and external to the NRC
+[0:50] to gain their perspectives on several
+[0:52] issues related to advanced reactor licensing,
+[0:55] including ongoing licensing activities
+[0:57] and related policy initiatives.
+[0:59] Such as the development of 10 CFR part 53,
+[1:03] which was recently released.
+[1:08] Next slide please.
+[1:12] Next slide please.
+[1:15] Today's session will include three
+[1:17] live polling questions that will
+[1:19] be posed throughout the session.
+[1:20] I will post the results at various
+[1:22] points in the session as well.
+[1:24] At the end of the panel,
+[1:26] at the end of panelist presentations,
+[1:28] we'll have a question and answer session
+[1:30] where we will respond to questions that
+[1:32] are submitted throughout the session.
+[1:34] For the question and answer session,
+[1:35] I will read aloud the questions
+[1:37] that get submitted and we'll try to
+[1:39] bundle questions that may be similar.
+[1:41] You can direct questions at a specific
+[1:44] panelist or at the entire panel.
+[1:47] As many of you know,
+[1:48] this year's Rick is the first
+[1:50] ever hybrid Rick.
+[1:51] So I'd like to take an opportunity
+[1:53] to talk through the logistics
+[1:54] of how to engage in the session,
+[1:56] whether you are attending in
+[1:58] person or virtually.
+[2:00] For those participating in the session,
+[2:02] virtually your session dashboard
+[2:04] includes options for submitting
+[2:06] answers to today's live polling
+[2:08] questions and submitting questions
+[2:10] for the Q&amp;amp;A session and for providing
+[2:13] feedback on today's session.
+[2:16] For those who are attending here
+[2:17] in person today,
+[2:18] you will need to scan the QR code
+[2:21] there we go that will be presented
+[2:24] on this slide so that you can
+[2:26] log into the session dashboard.
+[2:28] Some of you may have already scanned the
+[2:30] QR codes as you enter the room today.
+[2:33] Once you scan the session QR
+[2:34] code and log into the session,
+[2:36] you will be able to submit questions
+[2:38] for the Q&amp;amp;A session and also provide
+[2:41] feedback on today's discussion.
+[2:44] In person,
+[2:45] attendees can also participate in
+[2:47] live polling questions using the text
+[2:49] messaging feature on your phone.
+[2:51] When I present each question,
+[2:53] the slide will contain specific
+[2:55] instructions for how in person
+[2:57] attendees can respond to each question.
+[2:59] On those slides,
+[3:01] you will see each answer to a question
+[3:03] has a code that can be sent to
+[3:11] 223-322-2333. To record your response,
+[3:15] this session has the highest number
+[3:17] of registered attendees of any
+[3:19] session at the REC, over 1200 in fact.
+[3:21] So we are expecting a lot of engagement
+[3:24] during the live polling and the Q&amp;amp;A session.
+[3:27] We're going to try to get as many
+[3:30] questions in as possible during Q&amp;amp;A,
+[3:32] but it's possible and we may not get to
+[3:34] all of them before the end of the session.
+[3:37] Next slide please.
+[3:44] I would like to introduce the
+[3:46] panelists for today's session.
+[3:47] Speaking first will be Rob Taylor,
+[3:49] Deputy office director for new
+[3:51] reactors in the NRC's Office
+[3:53] of Nuclear Reactor regulation.
+[3:55] Rob will be followed by Stephen Burns,
+[3:57] senior visiting fellow at 3rd
+[3:59] way and our former NRC chairman.
+[4:02] Speaking third will be Jennifer Yule,
+[4:04] Vice President of generation and
+[4:07] suppliers at the Nuclear Energy Institute.
+[4:10] 4th is our fourth speaker is George Wilson,
+[4:12] Vice President of Regulatory Affairs
+[4:15] at Terra Power and another NRC alumni.
+[4:19] Rounding out our distinguished panel is Dr.
+[4:21] Adam Stein,
+[4:22] director of Nuclear Energy Innovation
+[4:24] at the Breakthrough Institute.
+[4:27] Thanks to all of our panels for taking
+[4:29] time out of your busy schedules to
+[4:31] join us here today and thank you.
+[4:33] Thanks to all the attendees for
+[4:35] tuning into the session.
+[4:39] Next slide, please
+[4:44] think
+[4:48] we're supposed to have our
+[4:50] first live polling question.
+[5:05] All right, so our first live
+[5:06] polling question, how satisfied
+[5:08] are you with the NRC response to
+[5:11] stakeholder suggestions on part 53?
+[5:16] So text the code to 22333
+[5:21] or follow the QR code.
+[5:24] And with that I will turn over
+[5:27] the microphone to rob Taylor. I
+[5:30] got one here. Thank thank you
+[5:35] Commissioner and good afternoon.
+[5:36] I appreciate the opportunity to talk
+[5:38] about Nrc's experience with risk
+[5:40] informed licensing for advanced reactors.
+[5:43] And our ongoing activities to develop
+[5:45] the related regulatory infrastructure.
+[5:47] The NRC staff recognizes that more
+[5:49] and more the federal government,
+[5:51] states, industry and the public see
+[5:53] nuclear power is playing an important
+[5:55] role in combating climate change,
+[5:57] in decarbonizing our energy supply.
+[6:00] We know that we are a pivotal element in
+[6:02] helping the country achieve its goals.
+[6:04] While our mission is public health and
+[6:06] safety, we recognize that achieving
+[6:08] our mission in a riskinformed,
+[6:09] safety focused, timely and costeffective.
+[6:13] Manner is critical.
+[6:14] We acknowledge that some are skeptical
+[6:16] of our ability to deliver based on
+[6:18] the duration and cost of past reviews.
+[6:20] We accept the skepticism and it
+[6:22] is a driver for why we're working
+[6:24] so hard to transform ourselves.
+[6:26] Ultimately,
+[6:26] we are committed to conducting sound
+[6:29] safety reviews that make the safe
+[6:31] use of nuclear technology possible.
+[6:33] Today,
+[6:33] I'm not just going to talk about PRA
+[6:35] and how to make safety decisions.
+[6:38] I'm going to talk more broadly about
+[6:39] how we apply risk informed decision
+[6:41] making throughout our regulatory programs
+[6:43] to deliver on our principle of efficiency,
+[6:45] principles of efficiency,
+[6:47] clarity and reliability.
+[6:48] Next slide please.
+[6:51] The NRC is ready and in some cases has
+[6:54] already begun to license advance reactors
+[6:56] on expedited schedules using risk
+[6:58] informed principles to manage reviews.
+[7:00] Our success is the result of the substantial
+[7:03] progress we have made in preparing
+[7:04] to license new and advanced reactors.
+[7:06] However, our journey continues as
+[7:08] we push forward to apply lessons
+[7:10] learned and improve our regulations,
+[7:13] guidance and processes.
+[7:14] In accordance with our principles
+[7:16] of good regulation,
+[7:18] advanced reactor designers are
+[7:19] proposing a range of technologies
+[7:21] at varying stages of readiness to
+[7:23] submit applications under part 50.
+[7:25] The Kyros Power Hermes construction
+[7:27] permit application is progressing on
+[7:29] budget and meeting milestones associated
+[7:31] with the aggressive 21 month review schedule.
+[7:34] The staff recently completed the Advance
+[7:37] Safety Evaluation report with no open items.
+[7:40] Our success is due to the
+[7:41] risk informed approach.
+[7:42] We have taken the exemplary
+[7:44] preapplication engagement with Chiros
+[7:45] and the highly effective communications
+[7:47] with chiros during the review.
+[7:49] In addition,
+[7:50] the staff has completed this review
+[7:52] of the Shine Medical Technologies
+[7:54] Operating license application on budget
+[7:56] and schedule with the recent issuance
+[7:58] of the final safety evaluation report
+[8:00] and Environmental Impact statement.
+[8:02] For part 52,
+[8:03] the staff completed the APR 1400
+[8:05] pressurized water Reactor and
+[8:07] new scale small modular reactor
+[8:09] design certifications on schedule.
+[8:11] We recently completed a significant
+[8:13] milestone with the issuance of the 10
+[8:15] CFR 52.1 O 3G finding for Vogel Unit
+[8:17] 3 that authorized fuel load in the
+[8:20] first reactor built under part 52.
+[8:22] Throughout Vogel construction,
+[8:24] the staff worked to ensure the NRC was
+[8:26] not a barrier to timely construction and
+[8:28] enjoyed a strong working relationship
+[8:30] with Southern Nuclear Company.
+[8:32] We've also made substantial progress
+[8:34] in developing 10 CFR part 53,
+[8:36] a risk informed,
+[8:37] performance based and technology inclusive
+[8:40] regulatory framework for advanced reactors.
+[8:42] Last month the NRC staff provided the
+[8:44] draft proposed rule and associated key
+[8:46] guidance to the Commission for consideration.
+[8:49] While the final part 53 May not
+[8:51] may only be available after the
+[8:53] early licensing of some designs,
+[8:55] the Staffs work to develop a risk.
+[8:56] The risk informed requirements is
+[8:58] paving the way for thinking differently
+[9:00] about early movers for example.
+[9:02] Some advanced reactor developers
+[9:04] are leveraging the risk informed
+[9:06] methodologies being considered
+[9:07] in part 53 to provide additional
+[9:09] certainty for future submittals.
+[9:11] 15 vendors are engaging us in
+[9:13] preapplication activities such as the
+[9:15] reviews of topical reports and white papers.
+[9:17] Over the last two years,
+[9:18] the NRC has completed 63 preapplication
+[9:21] reviews and executed executed these
+[9:23] approximately 90% of the time
+[9:26] on schedule and within budgets.
+[9:27] This early engagement and timely
+[9:29] resolution of issues will facilitate
+[9:31] more efficient reviews of future
+[9:33] licenses and permits. Next slide please.
+[9:37] We're building on previous accomplishments
+[9:38] and applying lessons learned to our
+[9:41] advanced reactor licensing reviews.
+[9:42] For example, last year we issued the
+[9:44] new skill lessons learned report,
+[9:45] which describes how the staff and
+[9:47] applicants can apply lessons from
+[9:49] our earlier experience to enhance
+[9:51] current and upcoming reviews.
+[9:52] In addition, the staff is conducting.
+[9:55] A vocal lessons learned assessment
+[9:56] to capture any insight for future
+[9:58] licensing and construction.
+[10:00] Lastly, the staff will continue
+[10:02] to identify and institutionalize
+[10:03] best practices as we gain more
+[10:06] experience with the ongoing reviews.
+[10:08] Next slide please.
+[10:11] Part 53 is part of a tapestry of
+[10:14] innovative advanced reactor activities,
+[10:16] including proposed updates
+[10:17] to other regulations.
+[10:19] For example, the staff provided the
+[10:21] Commission for its consideration
+[10:22] the Advanced Nuclear Reactor generic
+[10:24] environmental impact statement,
+[10:26] and the rulemaking is for alignment of
+[10:28] the licensing processes and lessons
+[10:30] learned from new reactor licensing,
+[10:32] for emergency preparedness for small modular
+[10:34] reactors and other new technologies,
+[10:36] and for alternative physical security
+[10:38] requirements for advanced reactors.
+[10:40] These activities encompass considerable
+[10:43] innovations for advanced reactors.
+[10:45] We recognize that updating our
+[10:47] guidance can also be crucial.
+[10:48] And ensuring clear and reliable
+[10:50] safety reviews.
+[10:51] Accordingly,
+[10:52] we've invested significantly in
+[10:54] enhancements to our guidance to provide
+[10:56] applicants clearer and more efficient
+[10:58] approaches to satisfying NRC regulations.
+[11:01] We've also made substantial improvements
+[11:03] to our regulatory processes.
+[11:05] 10 years ago,
+[11:06] request for additional information
+[11:07] or REI's were the default on how
+[11:10] we obtained information and this
+[11:12] led to many requests per review.
+[11:14] We have since overhauled how we
+[11:16] prepare an issue REIS to ensure they
+[11:18] had include a clear regulatory basis,
+[11:20] explain the safety significance
+[11:22] and what information is needed
+[11:24] to make a safety finding.
+[11:26] We're also supplementing REIS with
+[11:27] other regulatory tools such as audits
+[11:30] and preapplication engagement.
+[11:31] We expanded and enhanced our use of audits,
+[11:34] streamlined how we prepare our
+[11:36] safety and environmental reports and
+[11:38] developed an enhanced process to track
+[11:40] and elevate issues early in reviews.
+[11:42] For example,
+[11:43] for our review of the new skills
+[11:44] standard design application,
+[11:45] we audited the PRA early and are
+[11:48] building those insights into a holistic,
+[11:50] risk informed review.
+[11:51] We also changed how we organize and
+[11:53] prepare ourselves by implementing core
+[11:55] or interdisciplinary review teams
+[11:57] and streamlining the faces of our reviews.
+[12:00] Lastly,
+[12:01] we're leveraging data for performance
+[12:03] monitoring and accountability
+[12:04] and developing new ways to track
+[12:07] and monitor review progress.
+[12:08] Through data we're better allocating
+[12:10] resources to the most safety
+[12:11] significant portions of reviews and
+[12:13] providing more granularity and how
+[12:15] we are performing so we can adapt
+[12:17] quickly to resolve challenging issues.
+[12:18] For example,
+[12:19] the Kyros review is the first
+[12:21] application with a public facing
+[12:23] dashboard for the applicant and
+[12:24] public to track the review.
+[12:26] We've developed and published similar
+[12:28] dashboard for the Appling Christian
+[12:29] University review and we'll soon put
+[12:31] one out for the new scale review.
+[12:33] Next slide please as I mentioned
+[12:37] near term dance reactor.
+[12:38] Designers are submitting applications
+[12:40] under 10 CFR part 50 and 52
+[12:43] regulations designed for large light
+[12:44] water reactors that may contain
+[12:46] requirements that are inappropriate
+[12:48] for nonline water reactor designs.
+[12:50] The proposed part 5052 rulemaking
+[12:52] can help address this challenge,
+[12:54] for example,
+[12:54] in addition to aligning parts 50
+[12:56] and 52 licensing requirements and
+[12:58] incorporating lessons learned from the
+[13:00] recent new power Reactor licensing review.
+[13:03] The staffers proposed applicability
+[13:05] statements to several
+[13:06] requirements for non LWR designs,
+[13:08] reducing the need for exemptions.
+[13:10] Next slide please.
+[13:13] In the long term, completing part 53 is
+[13:16] critical to effectively positioning the
+[13:18] NRC to address the changing landscape
+[13:20] of new nuclear reactor development.
+[13:22] The proposed part 53 represents a paradigm
+[13:25] shift and how the NRC performs reviews.
+[13:27] Introduces transformational approaches
+[13:29] to addressing technical and programmatic
+[13:31] issues and offer significant
+[13:34] flexibilities for the rulemaking.
+[13:35] We're using a novel approach to
+[13:37] help promote regulatory stability,
+[13:38] predictability and clarity.
+[13:40] The proposed rule provides an equivalent
+[13:42] level of safety that is as robust as that
+[13:45] provided by the current regulations.
+[13:47] Part 53 builds on risk informed and
+[13:49] performance based policies and regulations
+[13:51] and will enable advanced reactor designs.
+[13:54] With demonstrated safety attributes
+[13:56] to leverage safety margins and
+[13:58] gaining operational flexibility.
+[14:00] Some of these include a strategy
+[14:02] for operator licensing that creates
+[14:04] considerable flexibility including
+[14:05] allowance for generally licensed operators
+[14:08] and integrity assessment program to
+[14:10] address uncertainties associated
+[14:12] with limited operational experience
+[14:14] for some new nuclear technologies,
+[14:16] a risk informed seismic design alternative,
+[14:19] a facility safety program to provide
+[14:21] flexibility and addressing new information.
+[14:23] The introduction of the alternative
+[14:25] evaluation of Risk insights approach
+[14:27] to provide flexibility for facilities
+[14:29] with maximum accidents of very low
+[14:31] consequence and graded requirements
+[14:33] for physical security, cybersecurity,
+[14:35] access authorization and fitness for duty.
+[14:38] On the whole,
+[14:39] these changes represent a significant
+[14:41] shift from the more prescriptive
+[14:43] and deterministic requirements in
+[14:44] parts 50 and 52.
+[14:45] I want to leave you with the thought that
+[14:47] this is not the same NRC of a decade ago.
+[14:49] We're committed to setting and meeting
+[14:51] aggressive schedules using risk informed
+[14:53] principles to focus and manage reviews.
+[14:56] We continue to learn from our past
+[14:57] experiences to make our processes and
+[14:59] regulations more efficient and risk informed,
+[15:02] and we are successfully applying these
+[15:03] lessons to our reviews in the development of
+[15:06] advanced reactor regulatory infrastructure.
+[15:07] The NRC staff recognizes the important
+[15:09] role we play in the nation's efforts
+[15:12] to deploy safe,
+[15:13] reliable and clean nuclear power.
+[15:15] We look forward to working with all of
+[15:17] our stakeholders to achieve this goal.
+[15:18] Thank you.
+[15:20] Thank you,
+[15:21] rob.
+[15:21] All right.
+[15:22] Can we have the results of
+[15:24] the first polling question?
+[15:31] All right. Well, that's quite a
+[15:34] difference of opinion and quite
+[15:36] a spread of opinions about the
+[15:38] response to stakeholder suggestions.
+[15:40] Thank you for that.
+[15:44] Next I'd like to introduce Steven Burns,
+[15:46] our former chairman and now a
+[15:49] visiting fellow with 3rd way.
+[15:50] Thank you, Steven. Oh, thank.
+[15:52] Thank you, Commissioner Caputo.
+[15:53] And it's a pleasure to be here.
+[15:55] I sort of it tells you how much time
+[15:58] has passed, but the last live event,
+[16:01] a live Rick, was when I was still
+[16:04] a Commissioner 4 years ago.
+[16:05] So this is, you know,
+[16:07] I just can't stay away I guess.
+[16:09] No, thanks very much in preparing for this.
+[16:14] And and it's some of my activities,
+[16:16] extracurricular activities in my retirement.
+[16:19] I've gone back and looked at some of
+[16:22] the history and in terms of NRC and a EC
+[16:25] regulation and just to put this out there,
+[16:28] the original part 50 framework was it,
+[16:32] there was a proposed rule in April 1955.
+[16:35] That was adopted in June 9th or January 1956.
+[16:40] And just as you know,
+[16:43] you have to publish rules in the
+[16:44] Federal Register for them to be good.
+[16:46] That part 50 took 6 pages,
+[16:49] but all they did that proposed Rule
+[16:51] 6 pages in the Federal Register.
+[16:53] I know there's been a lot of talk about
+[16:56] how long the part 53 proposed part 53 is,
+[16:58] but the interesting thing the AEC says,
+[17:00] well,
+[17:00] just here is this is what we're going to do.
+[17:03] Those want some of us could say
+[17:05] maybe those were the good old days
+[17:08] but anyway here we here we are.
+[17:10] But seriously pursuing a risk inform
+[17:14] framework and content has always
+[17:17] been a challenge and I think one
+[17:20] that is perhaps magnified in part
+[17:22] 53 because of the scope and and the
+[17:25] purpose of it and there has been
+[17:29] over the years a lot of focus on.
+[17:32] Trying to do things better
+[17:34] through a risk informed process.
+[17:36] I can think of things when for example
+[17:39] the maintenance rule in the early 90s,
+[17:41] late 80s, early 90s.
+[17:42] That was a the passion of my former Boss,
+[17:45] Vice Admiral Kenneth Carr,
+[17:47] who served as chair in in the
+[17:50] late 80s to the 1991.
+[17:52] And we think of the resactor
+[17:55] oversight process is another
+[17:56] one where instead of when I.
+[17:58] Came to the agency,
+[18:00] was working enforcement,
+[18:01] every little violation, we sort of bang,
+[18:03] Bang, bang, here's a civil penalty,
+[18:05] Bang Bang bang,
+[18:06] here's another civil penalty.
+[18:08] But we sort of didn't get things
+[18:11] thinking about them right.
+[18:12] And some of the incidents like Mill
+[18:15] at Millstone and others really sort
+[18:17] of set us down a path of rethinking.
+[18:20] How do we evaluate in a greater way?
+[18:22] The impact of particular violations
+[18:25] or particular occurrences even if
+[18:28] they didn't involve a violation in
+[18:30] terms of impact on safety and the
+[18:33] reactor oversight process which is
+[18:35] has been I think considered a success
+[18:38] is one of those things that is has
+[18:41] been risk informed as it's gone for forward.
+[18:44] And and I think we take that as
+[18:47] something is a principle as we
+[18:50] move toward a part 53.
+[18:52] That is focused on licensing
+[18:55] particularly for the non light
+[18:58] water reactors and and small
+[19:00] modular and advanced reactors.
+[19:02] So there is always been at what I
+[19:05] would call a tug and push between
+[19:08] industry and the Agency regarding
+[19:10] where the right outcomes are and
+[19:12] I think we're going to see that.
+[19:14] You were to continue to see that and
+[19:16] we should see that and NRC should
+[19:18] expect that and NRC should be.
+[19:20] Prepared to engage in dialogue with
+[19:24] industry and other stakeholders
+[19:26] it as we go forward on this.
+[19:28] I think Commissioner Caputo made
+[19:30] some useful observation this morning
+[19:33] regarding a risk inform framework
+[19:35] in terms of ideals or goals we can
+[19:39] set and that is in some respects
+[19:42] one of those goals is providing
+[19:44] a simple not a simplistic,
+[19:46] but a simple in other words,
+[19:48] and comprehensive.
+[19:49] Or comprehensible framework and
+[19:51] as well as an innovative framework
+[19:54] for where we ought to be going.
+[19:57] And one that ought to be direct
+[20:00] data-driven but not so much
+[20:02] data-driven that we are down chasing
+[20:04] chasing things and chasing data that
+[20:07] really goes beyond where we need
+[20:10] to go in terms of the risk impacts
+[20:13] of the tech of the technology or
+[20:16] the OR beyond risk insights that.
+[20:19] That really require us to
+[20:21] take regulatory action,
+[20:23] I've characterized this before is
+[20:25] that the task before is is really
+[20:28] straightening a crooked and bumpy Rd.
+[20:30] creating one that is more adaptable
+[20:34] to the newer technologies and in
+[20:37] terms of enabling them within the
+[20:40] construct of adequate protection of
+[20:43] public health and safety and security.
+[20:48] That means, I think,
+[20:50] that to ensure that that happens,
+[20:53] we have to look at a risk inform
+[20:56] framework that is useful.
+[20:58] It's one that we really creating, not the.
+[21:01] Perhaps what we see is the best
+[21:03] of all possible machines,
+[21:05] or best of all possible routes,
+[21:08] but one that is useful to those
+[21:10] who may be used,
+[21:12] who who may be wanting to engage in it.
+[21:15] To pursue the technology,
+[21:17] their technologies,
+[21:18] it's one that needs to be adapt.
+[21:20] I think adaptive because I think we
+[21:24] will not understand everything at
+[21:26] this point in time with respect to
+[21:30] the technologies we may have put in
+[21:32] front of us right now or that may
+[21:35] come down the path with within a few years.
+[21:38] And we also need I think to this
+[21:40] is a topic that's come up.
+[21:42] It came up in Chairman Hansen's
+[21:45] and and Bill Magwood's conversation
+[21:48] about harmonization and there's been
+[21:51] there also the acknowledgement of I
+[21:53] think Ramina Velshi's particularly
+[21:55] her her views on this in a number of
+[21:59] instances in terms of the greater
+[22:02] framework around the world.
+[22:03] In coming together with respect
+[22:06] to understanding how we regulate
+[22:08] across different countries and
+[22:11] and and internationally.
+[22:13] So I I think that's another thing
+[22:15] that looking at that risk inform
+[22:18] framework is it is it harmonize
+[22:20] not only with what are the non
+[22:23] enforceable these socalled soft law
+[22:25] general standards say issued by the
+[22:29] IAEA but the common understandings.
+[22:31] That we may have across regulatory bodies
+[22:34] and again I I emphasize I think
+[22:37] the engagement with stakeholders,
+[22:38] we've learned from that over the years.
+[22:40] I I think one of the good examples in the
+[22:43] last decade was in the response to the
+[22:46] Fukushima Daiichi accident where looking
+[22:48] at what the requirements ought to be,
+[22:51] one of the things the industry came up
+[22:54] was with was the FLEX initiative is as
+[22:57] a way of providing those necessaries.
+[22:59] Backup supplies in the event of a
+[23:03] severe disaster that broke off of
+[23:06] equipment and and other things that
+[23:09] places would need and that that
+[23:12] shows how I think the sometimes we be
+[23:15] reluctant to call it a partnership,
+[23:17] but that sort of collaboration
+[23:19] between industry and the regulator
+[23:21] can have an effective outcome.
+[23:25] I sort of would say too,
+[23:27] we will not create the perfect part 53.
+[23:31] I mean that is a lesson learned
+[23:33] from part 52 and that you know,
+[23:34] the interesting thing about part this,
+[23:36] part 53 is it may be used well before
+[23:40] part 52 was substantially used.
+[23:42] You know, part 52 people kept
+[23:45] calling in the early 2000s the
+[23:48] new regulatory system I said.
+[23:50] Folks, this was adopted in
+[23:52] 1989 as a post TMI innovation,
+[23:56] but we really weren't using it except
+[23:59] some design certifications for the
+[24:02] AP600 and the A/B WR which actually
+[24:05] the Japanese relied upon in the 1990s.
+[24:08] It wasn't really into the mid 2000s
+[24:11] with further design certification
+[24:12] from Westinghouse for the AP1000.
+[24:15] For the the Vogel in the summer COL's
+[24:19] that it had a substantial progress,
+[24:22] but we've learned from some of those things.
+[24:24] For example,
+[24:24] in Vogel we learned that the change
+[24:27] control process was perhaps too
+[24:30] restrictive for design certifications,
+[24:32] but we've looked at ways to adapt that
+[24:34] and then we have to have that same
+[24:36] viewpoint I think going forward with Part 53.
+[24:41] I know there is a,
+[24:42] you know, we,
+[24:42] I used to teach when I was general counsel.
+[24:44] There was one quotation I always
+[24:46] made the lawyers learn,
+[24:47] and that is the seagull versus the A EC case.
+[24:50] How this agency,
+[24:51] the Nuclear Regulatory Commission,
+[24:53] is virtually unique with respect to
+[24:56] the broad discretion vested in the
+[24:59] agency in determining its standards.
+[25:01] And it needs to apply those things
+[25:04] judiciously and and reliably
+[25:06] and in a way that does not.
+[25:13] Stifle innovation.
+[25:14] And that means finding a sweet spot,
+[25:17] I think, between under
+[25:19] regulation and over regulation.
+[25:22] I know I in a prior Rick
+[25:24] speech I quoted Justice Breyer,
+[25:26] who wrote a terrific book in
+[25:28] 1991 called Breaking the vicious
+[25:30] circle on risk regulation,
+[25:32] and he said when we treat small risks,
+[25:35] medium risks and large risks,
+[25:37] largely the same.
+[25:38] We're not much different than the
+[25:40] boy calling Wolf and that's something
+[25:43] I think we need to be conscious of.
+[25:45] And that's I think the challenge
+[25:48] we have for us that that we
+[25:50] all have in front of us,
+[25:52] whether we're on their industry
+[25:54] side or on the regulatory side
+[25:56] in terms of approaching the risk
+[25:59] informing regulation and in
+[26:01] this particular context.
+[26:02] So thank you.
+[26:14] All right. Thank you, Steve. I'd like
+[26:17] to introduce a live polling question 2
+[26:25] for applications in 2025 and beyond,
+[26:27] how likely are you to use
+[26:30] the part 53 Framework A?
+[26:43] All right. Let's leave that up for a
+[26:45] few minutes so the people can cast their
+[26:48] votes and we'll move on to Jennifer Okay.
+[26:51] Thank you, Commissioner.
+[26:53] And I apologize for the
+[26:55] rearrangement of the flowers.
+[26:56] I couldn't see that over them
+[26:58] to look at my slides.
+[26:59] So anyway, thank you for inviting me
+[27:04] to provide my viewpoints here today.
+[27:07] So my presentation,
+[27:08] we will focus on how the use of risk
+[27:12] and determinism really complement
+[27:14] each other in providing a really
+[27:17] strong but flexible fabric of safety.
+[27:20] If we go to the first slide,
+[27:23] you're going to focus on how we've used
+[27:26] risk and determinism for operating plants.
+[27:29] So I think we're all aware
+[27:32] regulations for the operating fleet.
+[27:34] We're first based on
+[27:36] deterministic requirements.
+[27:37] They were the foundation for the
+[27:40] safety of the operating fleet.
+[27:42] And when I say deterministic,
+[27:44] that means we looked at
+[27:45] failure modes of the plants.
+[27:47] We identified what we thought
+[27:50] were credible scenarios.
+[27:51] We were not designing for a
+[27:54] meteor strike for example.
+[27:55] We looked at what the worst
+[27:57] case scenario of those credible
+[27:59] scenarios were and the plants were
+[28:01] designed to accommodate them.
+[28:03] Then we got smarter and PRA was
+[28:07] used probabilistic risk assessment
+[28:09] and we took a look at that.
+[28:11] We assumed all of the regulations
+[28:14] were being met and we evaluated
+[28:17] what we can call the residual risk.
+[28:20] After all of the regulations are met,
+[28:23] what is the remaining risk?
+[28:25] And the residual risk in any
+[28:27] system can never be zero.
+[28:29] There is always a failure mode.
+[28:31] The question is,
+[28:33] as a regulator and ARC's tough job
+[28:36] is to determine what right level
+[28:39] of residual risk ensures reasonable
+[28:41] assurance of adequate protection.
+[28:44] And in fact we looked at this
+[28:47] residual risk when it came to station
+[28:50] blackout and said this is too high.
+[28:53] NRC promulgated station blackout,
+[28:55] the station blackout rule,
+[28:57] and that was implemented in the
+[28:59] residual risk. Dropped time went on.
+[29:02] More operating experience, we got smarter.
+[29:05] The question about filtered
+[29:07] vents came up after Fukushima,
+[29:10] and in the same way the NRC looked
+[29:12] at what the risk reduction from
+[29:15] filtered vents would be determined.
+[29:18] That that risk reduction would
+[29:20] not be large enough to warrant the
+[29:23] imposition of those requirements.
+[29:25] Now we have seen and we have proven
+[29:29] that risk analysis combined with
+[29:32] deterministic approaches improve safety.
+[29:35] Absolutely.
+[29:35] And in fact,
+[29:36] if we look at the core damage frequencies
+[29:39] before we were really using risk insight,
+[29:42] say the beginning of the 80s.
+[29:44] And compare them to the court
+[29:46] image frequencies of today.
+[29:47] We have reduced the court image
+[29:50] frequencies by an order of
+[29:52] magnitude and conversely stated,
+[29:54] we've improved safety by an order
+[29:57] of magnitude through the use of
+[29:59] this determinism and risk insights.
+[30:02] So the next slide,
+[30:04] but residual risk cannot be 0.
+[30:07] Can we please go to the next slide?
+[30:14] Thank you. So residual risk can't be 0.
+[30:17] So let's just again take a
+[30:20] really simplistic look here.
+[30:21] These points that I'm making,
+[30:23] I know that they're just a
+[30:25] repeat of what you already know,
+[30:27] but I do think they're,
+[30:28] they're worth highlighting.
+[30:29] So let's look at the risk of operating
+[30:32] plants if we had no diesel generators,
+[30:34] operating plants rely on a C power.
+[30:37] We had no diesel generators.
+[30:39] Residual risk would be high.
+[30:41] We would be meeting all the requirements,
+[30:43] but we wouldn't have diesel generators
+[30:45] and that residual risk would be high. OK.
+[30:48] So let's require one diesel generator.
+[30:52] The residuals risk drops 2O K it drops
+[30:56] appreciably, you know, down to two.
+[30:58] But for example, if the NRC were to say,
+[31:01] I'm going to impose 27 diesel
+[31:05] generators on the industry.
+[31:07] Well, there's common cause failure
+[31:09] across those diesels and we would be
+[31:12] in a situation where we are imposing
+[31:15] regulatory burden and not getting
+[31:17] much safety benefits out of it
+[31:19] because of the common cause failure.
+[31:21] And we probably should have provided
+[31:24] a diverse means of performing
+[31:26] the safety function.
+[31:28] But even that diverse means has a
+[31:31] failure probability of failure mode.
+[31:34] So if we go to the next slide.
+[31:37] Let's just start comparing safety of
+[31:40] the operating fleet and and how we
+[31:43] are determining that safety with the
+[31:45] advanced fleet that we're proposing
+[31:47] and are all looking forward to.
+[31:50] So the operating plants,
+[31:51] we again started with a determinism,
+[31:54] then we applied to risk insights,
+[31:56] looked at the residual risk
+[31:57] adjusted as we needed it.
+[31:59] Now we've come out with,
+[32:00] we have reliance on a C power.
+[32:04] We also have diverse means of
+[32:07] performing safety functions,
+[32:08] turbine driven injection systems for example,
+[32:11] we have redundancy for safety systems.
+[32:14] We've added margin in our assessment,
+[32:18] we've got diversity,
+[32:20] we've looked at or we've
+[32:22] imposed a fence in depth,
+[32:24] multiple barriers to vision product release.
+[32:29] We've addressed human error
+[32:31] probability through human factors
+[32:34] and we have over 47 or 40,
+[32:37] let me just say 4000 plant operating
+[32:40] years of experience as Commissioner
+[32:43] Caputo had discussed this morning.
+[32:47] Okay, we're safe.
+[32:49] Plants are safe advanced reactors.
+[32:52] Now we have a different approach.
+[32:54] Some advanced reactor vendors want to
+[32:57] use risk 1st and then determinism.
+[33:01] They and that should be okay.
+[33:04] Others may just want to use all determinism.
+[33:07] That should be okay.
+[33:09] And our C's approach should be flexible.
+[33:11] We have designed out a number
+[33:14] of failure modes.
+[33:16] We are providing diverse means
+[33:18] to perform safety functions.
+[33:19] We've got defense in depth.
+[33:22] We are addressing human factors issues,
+[33:25] how to reduce human error probability,
+[33:27] but we do realize uncertainties are larger.
+[33:31] We have operating experience
+[33:33] with these designs.
+[33:34] These designs are based on proven
+[33:37] reactors that have operated,
+[33:40] but it's larger than what we have for
+[33:43] the operating fleet and this knowledge
+[33:45] base will grow over time and will adjust.
+[33:48] So if we go to the next slide though,
+[33:50] there is a natural tension
+[33:53] between use of PRA in a realistic
+[33:57] manner and conservative
+[33:58] decision making that we've
+[34:00] used in the operating fleet.
+[34:03] In the operating fleet,
+[34:04] we've had deterministic requirements,
+[34:07] we've added conservatisms there,
+[34:10] we've added diversity, redundancy,
+[34:13] defense and depth and then we've.
+[34:16] Come back in,
+[34:17] we've used a realistic assessment
+[34:19] of the risk through PRA and we've
+[34:22] identified the residual risk and we've
+[34:25] adjusted and uncertainties have been
+[34:28] addressed through the CONSERVATISMS
+[34:30] and double checking through the PRA.
+[34:33] Now we have more uncertainty with
+[34:37] these advanced reactors and some
+[34:39] vendors want to use a real PRA
+[34:42] focused approach still going to have.
+[34:46] Some determinism of course,
+[34:48] but will the PRA's now have
+[34:51] more margin in them?
+[34:53] Will the success criteria in
+[34:55] the PRA's have conservatism?
+[34:57] Is that going to,
+[35:00] in an unintended way,
+[35:02] mask those areas of risk that
+[35:05] do need to be addressed?
+[35:08] We've got to think about these things,
+[35:09] but nonetheless we do need
+[35:12] a balanced approach of risk.
+[35:14] And Determinisms and we need to make
+[35:17] sure that the state of practice
+[35:19] is being able to accommodate
+[35:21] that concern of introducing
+[35:23] conservatism in the success criteria.
+[35:26] The PRA, next slide.
+[35:29] So really my key takeaways here again,
+[35:32] you all know this,
+[35:34] just wanted to reinforce risk informed
+[35:36] decision making has served us really well.
+[35:39] It will continue to do so.
+[35:41] Advanced reactors,
+[35:42] we have a great future for the industry
+[35:45] and for the nation ahead of us and
+[35:48] we need to realize that future.
+[35:50] We've removed failure modes.
+[35:52] We're using passive systems.
+[35:55] We have natural processes
+[35:56] to reduce source term.
+[35:58] We have uncertainty larger
+[36:00] than the operating fleet,
+[36:02] but we're going to address that
+[36:04] through additional margin.
+[36:05] But the residual risk is not zero.
+[36:08] An example of failure mode
+[36:10] for passive systems is in fact
+[36:13] a very large seismic event.
+[36:15] But the NRC is going to have to
+[36:18] determine how large of a seismic event
+[36:21] do these advanced designs have to consider.
+[36:25] And that's the rub.
+[36:26] No matter which approach that you use,
+[36:29] PRA 1st and determinism or
+[36:31] determinism and then PRA.
+[36:33] NRC is always going to have to assess
+[36:36] the residual risk and figure out
+[36:39] how much risk can be accommodated
+[36:43] and still have still have reasonable
+[36:46] assurance of adequate protection,
+[36:48] reasonable assurance,
+[36:49] not absolute assurance.
+[36:51] And we need an efficient right
+[36:54] sized Reg framework for this
+[36:56] widescale deployment that we all are
+[36:59] looking forward to and to conclude.
+[37:02] Being efficient as well as
+[37:04] effective is critical.
+[37:06] The Atomic Energy Act indicates that
+[37:08] the US should use nuclear power
+[37:10] to make the maximum contribution
+[37:12] to the general welfare.
+[37:14] That's right out of the act.
+[37:16] That is what NRC's mission is.
+[37:19] So nuclear power powered,
+[37:20] we need to play a key role in carbon
+[37:24] reduction and the NRC's got to be effective,
+[37:26] but it also needs to be efficient.
+[37:29] Thank you.
+[37:31] Thank you,
+[37:33] Jennifer.
+[37:33] Could we have the results of
+[37:35] live polling question #2.
+[37:40] So how likely are you to use
+[37:43] part 53 framework a, framework a
+[37:46] likely to be the first choice 27%?
+[37:48] Once again, this is a pretty broad
+[37:51] spread of opinions and level of
+[37:55] interest in part 53 framework A.
+[37:57] Thank you very much for your voting.
+[38:02] Now we'll turn it over to George.
+[38:05] Take it away, George.
+[38:06] I'm going to focus my presentation a
+[38:08] little bit on the part 53 rulemaking.
+[38:10] Next slide please.
+[38:14] I think the staff had a big undertaking here.
+[38:16] The new 10 CFR part 53 rule
+[38:19] encompasses 4 rules, part fifty,
+[38:21] 5255 and 100, all in the same rule.
+[38:25] In addition, it has to go from what
+[38:27] I would consider a micro reactor,
+[38:28] which would be a heat tubes up to a
+[38:30] macro reactor which would be some sort
+[38:32] of reactor bigger than what we have
+[38:34] on the grid now as a major energy hub.
+[38:37] So that's a pretty large undertaking
+[38:39] that the NRC staff has to do.
+[38:41] You know there's different
+[38:42] approaches to this.
+[38:43] You know, one approach could have
+[38:45] been that you did it in different
+[38:46] phases based on the potential
+[38:48] outcome of the reactor size.
+[38:49] Next slide please.
+[38:53] One of the things in part 53,
+[38:55] it had three new regulatory requirements,
+[38:59] facility safety program beyond design basis,
+[39:02] event design requirements and
+[39:04] a Laura design requirements.
+[39:06] And these these requirements
+[39:08] are based on programs in the
+[39:10] operating reactor fleet right now.
+[39:13] So it's when you look at why would there
+[39:15] be an additional requirement for an
+[39:16] advanced reactor which has a better,
+[39:18] all better overall safety profile than
+[39:20] what the operating reactors do now.
+[39:22] It would have seemed that you could
+[39:24] have handled and addressed those
+[39:25] the same way with the programs
+[39:26] that were already in place.
+[39:27] Next slide please.
+[39:30] There also some differences between
+[39:33] frameworks alpha and Bravo PRA led
+[39:35] approach for us a traditional approach.
+[39:37] I know the NRC had to address both so that's
+[39:40] why they came up the different framework.
+[39:43] But you know framework B doesn't
+[39:45] have the facility safety program.
+[39:46] Framework B clearly eliminates
+[39:48] some of the three Mile Island
+[39:50] requirements in a better way.
+[39:52] I can't find it hard that that you
+[39:53] know there there's some deltas
+[39:55] between the different frameworks.
+[39:56] Next slide, please.
+[39:57] I want to give the NRC credit
+[40:00] for credits due.
+[40:01] I think the rule has a lot of operational
+[40:04] and licensing flexibility in it.
+[40:06] I know we plan on utilizing this
+[40:09] from part of our license.
+[40:11] It eliminates certain exemptions.
+[40:12] We're using a risk inform
+[40:14] performancebased approach in the
+[40:16] licensing modernization process.
+[40:17] So it eliminates us some exemptions
+[40:19] you have to have from part 1552.
+[40:20] Very open with the way that you can
+[40:22] go about for operator licensing.
+[40:25] Gives you a lot of resiliency.
+[40:27] The rule along with the security and
+[40:30] Emergency preparedness rulemaking
+[40:31] will give you a lot of variations in
+[40:33] different ways that you can build your
+[40:34] security program or your EP program.
+[40:36] It eliminates some of the three
+[40:39] Mile Island requirements.
+[40:40] It also has a reliability integrity
+[40:42] management program for doing
+[40:44] your in service inspections.
+[40:45] And it changes the way you use a risk and
+[40:48] form performance based methodology for
+[40:49] the evaluation of the seismic requirements.
+[40:52] These were great ideas that
+[40:53] they put in the rule.
+[40:55] Next slide please.
+[40:57] That's all I have. Thank you.
+[41:01] Thank you, George.
+[41:03] All right,
+[41:04] live polling question #3.
+[41:08] In developing Part 53, has the NRC
+[41:10] set the right level for what will
+[41:12] be the licensing basis versus what
+[41:14] would be under licensee control?
+[41:21] Let's leave those numbers up for just a
+[41:24] minute or two and we'll turn over to Adam.
+[41:41] Thank you, Madam.
+[41:43] All right, thank you. I'm Adam Stein.
+[41:45] I'm the director of nuclear energy
+[41:47] innovation for the Breakthrough Institute.
+[41:48] Next slide, please.
+[41:51] For those of you that are not aware
+[41:52] of the Breakthrough Institute's an
+[41:54] independent Research Center not
+[41:55] affiliated with industry or the regulator,
+[41:57] we identify and promote technological
+[42:00] solutions to environmental
+[42:01] human development challenges.
+[42:03] We represent the public here.
+[42:05] Next slide, please.
+[42:07] There's a strong public interest
+[42:09] in nuclear energy.
+[42:10] There's strong consensus that's
+[42:12] needed for climate goals,
+[42:14] reducing health and safety
+[42:15] impacts from the energy system,
+[42:17] and just energy transition,
+[42:18] especially for fossil fuel communities.
+[42:21] Nuclear energy can improve reliability,
+[42:23] safety, energy security,
+[42:25] and environmental justice goals,
+[42:28] for instance,
+[42:29] with significant potential for just
+[42:31] transition for fossil fuel communities
+[42:34] in almost every state of the country.
+[42:37] We and our modeling and many others
+[42:39] have found that there is significant
+[42:41] deployment needed to achieve that goal.
+[42:43] That means roughly 50 to 150 gigawatts
+[42:47] in the next decade and a half.
+[42:49] That's hundreds of new reactors in
+[42:51] the coming decades and that's the
+[42:53] scope that we need to think about how
+[42:55] to license safely and efficiently.
+[42:57] Next slide please.
+[42:58] The
+[43:01] NRC needs to have a commitment
+[43:03] to the public welfare.
+[43:05] And should consider that overall general
+[43:07] public welfare and all decision making.
+[43:10] As Jennifer mentioned,
+[43:13] the Atomic Energy Act specifically says
+[43:15] that nuclear energy should be used to the
+[43:18] maximum contribution to the general welfare.
+[43:20] The Energy Reorganization Act that
+[43:22] sets up the NRC and removes it from
+[43:24] the A EC specifically does not change
+[43:26] that purpose to look at the General
+[43:28] General welfare of the public NRC
+[43:31] safety goals state that societal risks.
+[43:35] From nuclear power should be
+[43:37] comparable to or less than the
+[43:39] risks generating electricity from
+[43:41] viable competing technologies.
+[43:44] That particular comparison is not actually
+[43:46] made by the NRC and a decision making.
+[43:49] I'll talk about what they do
+[43:51] use a little bit later on.
+[43:52] Next slide please.
+[43:55] The proposed part 53 draft
+[43:57] rule which as I note.
+[43:59] Just was released to the Public March
+[44:01] 6th and thank you to the Commission
+[44:02] for getting it out a little bit
+[44:03] early so we could take a look at.
+[44:05] It represents a once in a generation
+[44:08] opportunity for regulatory innovation
+[44:10] that considers the public interest.
+[44:13] As Steve Burns mentioned,
+[44:16] part 52 happened in the late 80s.
+[44:20] That was the last generations
+[44:23] approach at modernizing this.
+[44:24] This does not happen often,
+[44:26] so there's significant public
+[44:28] interest in getting it right.
+[44:29] That doesn't necessarily mean doing it fast,
+[44:32] that means getting it right.
+[44:35] The draft rule does have some significant
+[44:37] benefits as those others have mentioned
+[44:39] Kristen's form seismic approaches.
+[44:41] I'm not going to go through the list
+[44:42] because others have already done that.
+[44:44] So there are improvements here where
+[44:46] there are still some challenges.
+[44:48] The rule is evolutionary,
+[44:50] not revolutionary.
+[44:51] It is based largely on part 1552
+[44:54] as the Staffs proposed rulemaking
+[44:56] plan said that it would be.
+[45:01] However, there's also
+[45:02] challenges with efficiency.
+[45:04] In the new draft package in enclosure 3,
+[45:08] they did a regulatory analysis and found
+[45:10] that between the applicant and the NRC,
+[45:12] savings would be between 28
+[45:15] and $32 million in savings.
+[45:18] As extrapolated from personnel savings,
+[45:21] that represents about a 5 to 6%
+[45:23] savings if you compare that to,
+[45:24] say, the published cost.
+[45:26] Of both direct and indirect costs that
+[45:29] new scale undertook 5 to 6% is not
+[45:33] significant efficiency improvement.
+[45:35] It also includes specific features
+[45:37] of major issues such as the
+[45:39] QHO's and frequency requirements
+[45:41] for the alternative evaluation
+[45:43] for Risk Insights methodology.
+[45:46] Next slide please.
+[45:47] I
+[45:49] want to talk a little bit about
+[45:51] the quantitative health objectives
+[45:52] in part 53 is this is an area that
+[45:54] I've had a significant involvement.
+[45:56] It's an example of a major policy issue that
+[45:58] has had significant stakeholder feedback,
+[46:00] not just from myself.
+[46:03] My conclusion is that the quantitative
+[46:05] health objectives should not
+[46:06] specifically be in on the rule.
+[46:07] It is a measure of cumulative cancer
+[46:09] risk that is decoupled from the
+[46:12] qualitative health safety goals of
+[46:14] comparing to other energy sources.
+[46:16] This is what the staff currently
+[46:19] uses as guidance from the Commission
+[46:22] on how safe rulemaking should be.
+[46:26] In part 53 it's included directly in
+[46:28] framework A, which proses other challenges.
+[46:31] It's not fundamentally performance metric.
+[46:34] Licensees cannot demonstrate that
+[46:36] they actually meet this requirement.
+[46:38] There's no way to show that this
+[46:41] is being observed in the public,
+[46:44] and even if there was a,
+[46:45] say, maximum accident,
+[46:47] as the area approach says,
+[46:51] assumes of about a 25 REM dose to the public.
+[46:54] Not only could you statistically
+[46:56] not show that that affected the
+[46:58] public in with statistical power
+[47:00] as a different session,
+[47:02] I believe right after this we'll
+[47:04] discuss statistical power,
+[47:08] but it also suggests that further
+[47:11] complexity doing PRA as a requirement
+[47:14] to meet the QHO's to show that you do
+[47:17] through PRA doesn't fundamentally help you.
+[47:21] Reduce risk below the safety goals.
+[47:23] You've already met it if you have
+[47:25] this very high dose of the public
+[47:28] that no reactor with a severe
+[47:30] accident would actually have.
+[47:32] So we need to focus on to test
+[47:34] detectable risks and consider impacts
+[47:36] relative to other forms of energy.
+[47:38] Next slide please.
+[47:41] The part 53 rule structure itself
+[47:43] is a challenge in our view.
+[47:46] It should be high level performance
+[47:49] objectives that allow flexibility on
+[47:51] innovative pathways to meet those objectives.
+[47:54] Back a slide please
+[47:58] back a slide. Thank you.
+[48:01] The existence of a framework A and
+[48:03] B in the draft suggest there could
+[48:06] also be a framework CDEF and on for
+[48:10] Infinity meeting the requirements
+[48:12] of the rule should be in guidance.
+[48:15] For example, LMP is one way
+[48:17] to meet the part 53 rule.
+[48:20] That methodology is in guidance.
+[48:24] The multiple or multitude of
+[48:25] approaches to meet a part 53 rulemaking
+[48:28] could be done in the same way and
+[48:30] allow flexibility in the future.
+[48:32] Otherwise a framework C would
+[48:34] either need to be promulgated
+[48:36] as a rulemaking which would be.
+[48:38] Tedious or it would have to
+[48:40] address the various requirements
+[48:42] in either framework A or B,
+[48:44] as LMP has to do in part 50.
+[48:46] Next slide please.
+[48:46] The
+[48:49] NRC should be forward-looking
+[48:51] and forward moving.
+[48:52] We have heard this concept from every
+[48:54] Commissioner this week, which I applaud.
+[48:58] The NRC can be more proactive
+[49:00] in not just identifying,
+[49:02] through lessons learned,
+[49:03] solutions that need to be.
+[49:05] Implemented, but also actually propose
+[49:07] and implement the solutions quickly.
+[49:10] Here are several examples.
+[49:13] The part 53 regulatory analysis found
+[49:16] that there would be significant savings
+[49:18] by averting the need for 35 exemptions
+[49:21] per applicant versus existing frameworks.
+[49:23] I suggest that this is not
+[49:25] a benefit of part 53,
+[49:26] but a failure to address an issue
+[49:28] in the existing frameworks.
+[49:30] They also found that.
+[49:32] The area approach could it require
+[49:34] half of the resources versus using
+[49:36] a PRA under framework a ACRS also
+[49:38] recommended that the area approach
+[49:40] could be used for every framework.
+[49:42] The NRC staff said at the time to
+[49:45] a CRS that that's out of scope of
+[49:47] this rulemaking and didn't include
+[49:49] a recommendation in their Seki
+[49:50] for the current rule package to
+[49:52] consider that another rulemaking.
+[49:54] So might it be outside of
+[49:55] the scope of part 53?
+[49:56] Yes.
+[49:57] Is this something that we can
+[49:59] propose and implement a solution
+[50:01] to another frameworks?
+[50:02] Also yes,
+[50:04] review timelines don't necessarily
+[50:06] show an improvement with experience.
+[50:08] The generic milestones,
+[50:09] granted they're generic but all
+[50:11] things being equal if you get a well
+[50:13] qualified applicant is 42 months for
+[50:15] light water reactors that we have
+[50:17] a lot of experience with and less
+[50:19] time for non light water reactor
+[50:22] that has not been licensed yet.
+[50:25] And rule making timelines are also
+[50:27] challenge the emergency preparedness
+[50:28] for small modular reactors.
+[50:30] With which had a corollary in part
+[50:33] 53 that now only points back to
+[50:36] part 5047 which would be modified
+[50:38] by this proposed rule has been
+[50:41] has a review timeline in front of
+[50:43] Commission of 18 months at this point.
+[50:45] The new scale design certification
+[50:47] was finalized in August of 20 and
+[50:50] beyond came effective only last
+[50:52] month 30 month timeline on the
+[50:54] back end after the staff found
+[50:56] that it was a safe design.
+[50:58] Next slide please.
+[51:00] So in conclusion,
+[51:01] the NRC has a vested interest or
+[51:04] the public has a vested interest in
+[51:06] the NRC being timely and effective
+[51:08] in licensing nuclear reactors.
+[51:10] She consider how the safety Nexus
+[51:14] supports that approach for efficient
+[51:16] and review while enabling innovation.
+[51:20] Open discussion is critical to this and
+[51:23] that's why the Breakthrough Institute in.
+[51:25] Combination with other stakeholders
+[51:27] is going to hold a workshop to
+[51:30] develop an alternative approach to
+[51:31] part 53 to allow the Commission
+[51:33] to consider a different option.
+[51:36] Thank you.
+[51:41] Thank you. Appreciate all of the
+[51:44] panelists presentation so far.
+[51:46] Right now, we'll have the results
+[51:48] of the last polling question
+[51:50] and we'll start our Q&amp;amp;A session.
+[51:57] Developing Part 53 has the NRC set
+[52:00] the right level for what will be
+[52:02] the licensing basis versus what
+[52:03] would be under licensing control.
+[52:08] So 41% at yes, once again a wide range
+[52:13] of opinion in the polling question
+[52:18] and people are still voting.
+[52:22] Thank you everyone for contributing
+[52:23] to the polling questions.
+[52:25] So let's start our Q&amp;amp;A session.
+[52:29] I would like to start with Steve.
+[52:40] What do you think a successful
+[52:42] outcome would be for part 53?
+[52:48] Well a a rule that some that people
+[52:51] are willing to use that is and I you
+[52:54] know sort of draw on some of what
+[52:57] Adam was saying is that one that gets
+[52:59] you through the process and and you
+[53:02] know an efficient and effective way.
+[53:06] I I think those are the things and and
+[53:09] it I think it is something and some of
+[53:11] this dialogue in in terms of the you
+[53:14] know comments what we're hearing is.
+[53:16] Is it focusing, is it focusing
+[53:19] on the right things?
+[53:21] Are are you are you focused on what
+[53:23] are the critical things and the
+[53:25] the some of the other aspects which
+[53:28] may be programs and other things
+[53:30] that licensees have to do through
+[53:33] implementation and always have done.
+[53:36] Are they really,
+[53:37] are those really able to be
+[53:41] accommodated through other aspects of?
+[53:43] Of the licensing process or
+[53:45] the operating process.
+[53:47] So that's not a particularly specific answer,
+[53:50] but I do think it is a focus on how
+[53:54] you're going to get through the
+[53:56] process and turns a timely way,
+[53:59] how the the information that's required
+[54:02] is really the critical things needed
+[54:05] to assess the technology and then
+[54:08] you know other aspects in terms of
+[54:10] how one operates, how one functions.
+[54:13] Are dealt with as well,
+[54:16] but not necessarily in terms of sort
+[54:20] of the design specific aspects of it.
+[54:25] Thank you for that answer.
+[54:27] I have another question here for Rob.
+[54:30] You mentioned the reconciliation
+[54:32] rulemaking for part 50 and 52 and that
+[54:35] purpose is to bring consistency to
+[54:37] applicants pursuing pathways in either.
+[54:39] However, aren't there inherent
+[54:41] differences built into those rules
+[54:43] based on expectations of citing first
+[54:46] citing conclusions versus safety?
+[54:48] Absolutely.
+[54:49] There are some things we'll never
+[54:51] perfectly aligned between part 50
+[54:53] and 52 that that relate to the.
+[54:55] The construct of how you go through
+[54:57] the licensing process and what you need
+[54:59] to demonstrate it at different points.
+[55:00] And there's benefits to part 50,
+[55:02] which we're seeing with many of the
+[55:05] SMR's and advanced reactors who are
+[55:06] pursuing it because it allows them
+[55:08] to move forward with a construction
+[55:10] permit and begin construction while
+[55:11] they finalize design details,
+[55:13] whereas part 52 requires are
+[55:15] more fully developed design.
+[55:16] So we'll never achieve perfection
+[55:18] between the two because they're meant
+[55:20] to accomplish two different things.
+[55:21] Our goal was to to attempt to
+[55:24] identify everything we could to
+[55:26] make them as reasonably aligned.
+[55:29] And when the Commission
+[55:30] makes the determination on,
+[55:31] on whether to move forward
+[55:33] with that rulemaking,
+[55:34] I think we're going to get good
+[55:36] public comments on it of areas
+[55:37] where we've achieved that,
+[55:38] areas where we might want to look to do more.
+[55:41] So I think it's a great opportunity
+[55:43] for further dialogue as we progress.
+[55:46] Thank you.
+[55:47] Jennifer,
+[55:47] what are your thoughts on including
+[55:50] cost benefit analysis to new reactor
+[55:53] licensing activities similar
+[55:54] to the BACKFIT process?
+[55:58] Well, I'm a big fan of the backfit process.
+[56:00] I've been, I've worked at the NRC for
+[56:03] over 20 years and I've had to justify.
+[56:07] Decisions through the BACKFIT process and
+[56:10] then I've worked for the industry and I've,
+[56:13] you know, requested the backfit analysis
+[56:15] on some areas where I thought the
+[56:18] staff was imposing new requirements.
+[56:20] I think having a backfit type approach
+[56:23] is crucial for a regulator because we
+[56:26] want stable regulations and we want
+[56:29] decisions to impose new requirements based
+[56:33] on a systematic assessment of safety.
+[56:36] The particular question I would say
+[56:41] is leaning to whether the facility
+[56:44] safety program is in some way
+[56:47] circumventing the backfit process,
+[56:49] I think where the questioner was going.
+[56:52] I would prefer if I had 100% control,
+[56:56] which obviously I don't.
+[56:58] I would prefer that the facility
+[57:00] safety program not be included.
+[57:03] I think the onus is on the NRC when
+[57:06] imposing new requirements to justify
+[57:08] that they are prudent and worthwhile.
+[57:11] Thank you for that.
+[57:13] I've got a question here.
+[57:15] I'm think I'm going to post the entire panel.
+[57:19] Given the insights that operational
+[57:20] experience can provide in improving
+[57:23] regulatory processes and outcomes,
+[57:27] excuse me, how can we manage the lack
+[57:31] of experience with new technologies
+[57:32] and how is this incorporated into
+[57:35] the rulemaking process so that once
+[57:38] operational experience accumulates,
+[57:39] this can inform future application
+[57:41] reviews and oversight?
+[57:48] Rob, would you like to start?
+[57:48] Charles, I'll start.
+[57:51] It's an absolutely great question
+[57:52] and one I think both the industry
+[57:55] and the NRC are are wrestling with.
+[57:57] It's true that the advanced reactor
+[57:59] technologies have been used in the
+[58:00] past and have been demonstrated and
+[58:02] there is information out there,
+[58:03] especially on fuel performance in
+[58:05] other areas where we have a wealth
+[58:07] of insights of operating experience
+[58:09] and the goal should be to leverage
+[58:11] those to the maximum extent possible.
+[58:13] Recognizing how these will be used in
+[58:16] the new designs as well and understanding
+[58:18] the differences that may exist there.
+[58:21] We had the same challenge 50 years
+[58:23] ago as we licensed reactors,
+[58:25] but we had less effective tools for
+[58:27] measuring it I think than we do today.
+[58:30] So operating experience and
+[58:31] uncertainty are going to play a role.
+[58:35] PRA is a tool that can help
+[58:37] us address that uncertainty,
+[58:38] but other things can as well.
+[58:40] So I think we all have to be open to.
+[58:43] Recognizing where uncertainty exists,
+[58:45] acknowledging it,
+[58:46] and then asking the question does it
+[58:47] really matter at the end of end of the day,
+[58:49] does it impact public health and
+[58:51] safety and a manner that raises
+[58:53] a concern about the facilities
+[58:54] ability to safely operate?
+[58:56] Or can we make a reasonable assurance,
+[58:57] determination,
+[58:58] understanding and knowing that uncertainty,
+[59:01] but not imposing additional requirements?
+[59:06] Anyone else? You know there's a lot of
+[59:10] operating experience whether it was
+[59:12] on light water reactors either boiler
+[59:13] pressurize that you can take a valves,
+[59:15] a valve, a Breakers, a breaker.
+[59:17] I can take all the reliability data
+[59:19] from there and do it one of and and
+[59:21] utilize it in my plant for reliability
+[59:23] and you know looking at maintenance.
+[59:25] But some of the advanced plants I
+[59:27] know when we're looking at ours we're
+[59:28] going to have a complete digital
+[59:30] twin and with the digital twin I can
+[59:32] run all kinds of scenarios through.
+[59:34] And actually show the NRC different
+[59:36] things that some of the operating
+[59:37] reactors can't and using the digital
+[59:39] twin actually will increase the
+[59:41] capability for the NRC to come and
+[59:43] analyze stuff to a great deal.
+[59:45] So that's another tool that we'll
+[59:46] be able to use to show the NRC.
+[59:48] We're taking all the operating experience,
+[59:50] all the positives and the lessons
+[59:52] learned from the operating fleet and
+[59:54] incorporating into our design to
+[59:56] minimize human factor evaluations or
+[59:57] to and minimize equipment failures
+[59:59] because our plants are passive and.
+[1:00:01] You know, like with ours,
+[1:00:03] our safety systems always running.
+[1:00:04] So we can utilize that to help the
+[1:00:06] NRC and teach the NRC to show why our
+[1:00:09] plants are safe and move on. Thanks.
+[1:00:11] But anyone else like to comment?
+[1:00:16] Yeah, I mean I do think we all realize
+[1:00:18] that we're going to learn lessons as
+[1:00:21] these plants are deployed and operated.
+[1:00:23] We're learning lessons in the operating
+[1:00:25] fleet with over 4000 plant years of
+[1:00:28] operating experience just in the US alone.
+[1:00:30] And so the red process needs to
+[1:00:32] be able to account for that.
+[1:00:34] And I go back to one,
+[1:00:37] the industry needs to be aware of
+[1:00:40] new information that comes in.
+[1:00:41] It's the responsibility of
+[1:00:43] the industry to ensure safety.
+[1:00:46] They need to be aware of of
+[1:00:48] the app experience, share it,
+[1:00:50] question whether does anything needs
+[1:00:53] to be adjusted in the design and the
+[1:00:57] operating fleet does that marvelously.
+[1:01:00] Now, when we look at it from the NRC
+[1:01:04] point of view, they have to do the same.
+[1:01:06] They're aware of changes,
+[1:01:08] they're assessing whether or not
+[1:01:10] additional regulation is required.
+[1:01:12] But.
+[1:01:13] We need the regulation to be
+[1:01:16] systematically assessed again,
+[1:01:18] how much residual risk is coincides with
+[1:01:22] reasonable assurance of adequate protection.
+[1:01:25] We cannot be in a situation where
+[1:01:28] new information automatically
+[1:01:30] leads to more regulation beyond
+[1:01:33] reasonable assurance or otherwise.
+[1:01:35] We just will not be able to deploy
+[1:01:38] these plants and address the the
+[1:01:40] climate issues that we all face.
+[1:01:43] So I think the red process
+[1:01:46] needs to be systematic,
+[1:01:49] needs to be flexible,
+[1:01:51] but that question of residual
+[1:01:53] risk is just vital in order to
+[1:01:56] make the process efficient.
+[1:02:01] I'd like to approach this from a little
+[1:02:04] bit different point of view if you are.
+[1:02:07] Trying to be innovative and
+[1:02:09] you are deploying 10s, dozens,
+[1:02:11] hundreds of the same reactor design.
+[1:02:14] You make small changes or gain
+[1:02:16] performance experience from the first,
+[1:02:19] second, third plant.
+[1:02:20] You want to be able to easily apply that
+[1:02:23] to following on designs without having
+[1:02:25] to go through a challenging process.
+[1:02:28] I'm not saying that necessarily is the case.
+[1:02:31] With part 53 right now,
+[1:02:33] but you want to make sure that there
+[1:02:35] it is very streamlined to be able to
+[1:02:37] use those risk insights in applications
+[1:02:40] that might be already underway being
+[1:02:42] reviewed because you're building
+[1:02:43] many of these at once and not one per
+[1:02:46] decade applications that will come in
+[1:02:47] the future for the exact same design.
+[1:02:49] You just have more experience.
+[1:02:51] We need to make sure that enabling
+[1:02:53] the innovation along the timeline
+[1:02:55] even with concurrent parallel reviews
+[1:02:57] or deployment is also possible.
+[1:03:02] Thank you. I'm going to pose another
+[1:03:04] question to to the entire panel though.
+[1:03:07] We'll start with Rob on this one.
+[1:03:09] Would the Staffs draft of draft of part
+[1:03:12] 53 reduce the number of hours required
+[1:03:15] to review advanced reactor license
+[1:03:17] applications compared to historic reviews?
+[1:03:21] So I think part 53 can be
+[1:03:23] a key piece in doing that.
+[1:03:24] It's not the only piece of that possible.
+[1:03:28] Given that it allows for a graded
+[1:03:30] performance based approach to
+[1:03:32] to beating the regulations,
+[1:03:33] plants that demonstrate the margin
+[1:03:35] that that Jennifer talked about
+[1:03:37] should be able to demonstrate that
+[1:03:39] they meet the requirements in a
+[1:03:40] much more efficient manner and with
+[1:03:42] less rigorous review by the NRC.
+[1:03:44] So it has that flexibility.
+[1:03:46] Now the other end of the the spectrum is,
+[1:03:48] is the what we talked about
+[1:03:51] operational experience right,
+[1:03:52] the extent of testing and analysis and
+[1:03:54] the quality of that testing and analysis.
+[1:03:56] Will play a huge factor in the
+[1:03:58] level of effort for the applicant
+[1:04:00] and for the NRC to do a review.
+[1:04:03] So there's a number of factors that compete,
+[1:04:05] but part 53 can certainly enable it.
+[1:04:08] Thanks anyone else.
+[1:04:13] I I can add, I'm not,
+[1:04:16] I'm not sure yet because it's not finalized.
+[1:04:19] Certainly I do think the NRC recognizes
+[1:04:22] that in the case of some designs,
+[1:04:25] micro reactors for example,
+[1:04:27] you can assume the worst situation,
+[1:04:30] again assuming it's credible and if the.
+[1:04:34] Dose guidance is is met or the
+[1:04:37] dose recurrence are met and then
+[1:04:39] other deterministic factors and
+[1:04:41] the plant is safe and that should
+[1:04:44] allow a very efficient process.
+[1:04:47] There will of course I think just by
+[1:04:49] the NRC being intrusive by nature would
+[1:04:51] would double check the assumptions.
+[1:04:53] So it's not going to be rubber
+[1:04:56] stamped certainly I think going
+[1:04:58] to a PRA focused approach.
+[1:05:00] That I'm not as confident could
+[1:05:03] be done very efficiently.
+[1:05:06] Just to give you an idea,
+[1:05:07] we have light water reactors been
+[1:05:10] operating very well right now it takes
+[1:05:13] 18 months to allow for a risk informed
+[1:05:17] approach to alternate treatments
+[1:05:19] of components and that's and now
+[1:05:22] we're talking about developing the
+[1:05:25] design basis as a function of of the
+[1:05:27] PRA with with determinism as well.
+[1:05:30] And I, you know,
+[1:05:31] in my mind,
+[1:05:32] I just see that as being fraught with a whole
+[1:05:37] lot of questions about modeling approaches,
+[1:05:39] you know, what's considered in the PRA,
+[1:05:40] etcetera.
+[1:05:41] And you can't consider everything in a PRA.
+[1:05:45] There's all qualitative factors
+[1:05:46] that have to be considered.
+[1:05:48] So you know that that that
+[1:05:50] approach I think is,
+[1:05:51] is going to be difficult for
+[1:05:53] the first person going through
+[1:05:54] it and I I wish them well.
+[1:06:00] Well, and nuclear, there's a saying.
+[1:06:03] Second Mouse gets the cheese,
+[1:06:05] nobody wants to go first.
+[1:06:07] I got an interesting question here.
+[1:06:10] Thinking out-of-the-box,
+[1:06:11] could we ever expect a flat fee
+[1:06:14] for a reactor license, Rob?
+[1:06:21] Can I hypothesize a flat
+[1:06:23] fee for a reactor license?
+[1:06:24] Yeah, I can hypothesize it.
+[1:06:26] I mean the Commission is the ultimate
+[1:06:28] arbiter of of our fee structure
+[1:06:29] and we propose to the Commission.
+[1:06:31] But I think I'll, I'll take it to
+[1:06:34] something that we've talked about
+[1:06:35] maybe not not enough publicly is we're
+[1:06:38] asking ourselves what does to through
+[1:06:40] end of a kind of a reactor look like.
+[1:06:42] And how long does a review really
+[1:06:44] need to take in that case?
+[1:06:46] If you achieve standardization in the design
+[1:06:49] or the design changes are of minimal effect,
+[1:06:52] is Adam kind of talked about?
+[1:06:54] And when you get to two through end
+[1:06:56] of a kind, you're down to just a few
+[1:06:57] things that have to be addressed,
+[1:06:58] citing external hazards,
+[1:07:00] environmental,
+[1:07:00] so you get to a much more structured review.
+[1:07:04] You should have a very
+[1:07:07] predictable licensing cost absent.
+[1:07:09] Unforeseen circumstances like
+[1:07:11] substantial high seismic risk
+[1:07:12] in a site that's being proposed.
+[1:07:14] So you should see a very predictable
+[1:07:17] repeatable schedule and resource estimate
+[1:07:19] for those kind of designs when standard is.
+[1:07:22] So I can see certainly getting to
+[1:07:23] that whether we get to a true flat fee
+[1:07:25] would be something we'd have to take
+[1:07:27] up and discuss with the Commission.
+[1:07:28] All right.
+[1:07:29] Thank you.
+[1:07:31] Steve,
+[1:07:31] could you elaborate on why the vocal
+[1:07:35] change control process is too restrictive?
+[1:07:38] Well, I think this is a said, said,
+[1:07:40] this is a lesson learned out of in
+[1:07:43] terms of the application of part 50,
+[1:07:46] part 52 again part 52 adopted in in
+[1:07:51] 1989 survived judicial Review was
+[1:07:53] confirmed by the Congress in the early 90s,
+[1:07:57] but going through you know where you
+[1:08:00] actually had somebody constructing
+[1:08:02] a facility under a part 52 license.
+[1:08:06] Which you know was a a combined
+[1:08:08] license and a design sort of using
+[1:08:11] a design certification didn't occur
+[1:08:14] until you know nearly 2010 or maybe
+[1:08:17] a little bit before that.
+[1:08:19] And what it was it what the the
+[1:08:23] the issue was as I recall was the
+[1:08:26] question of how with respect to
+[1:08:29] making changes that arguably are
+[1:08:31] design changes within the scope
+[1:08:34] of the design certification.
+[1:08:36] It's the flexibility to be able to do
+[1:08:39] that and I know Rob may hopefully can
+[1:08:41] confirm that I'm sort of saying the right,
+[1:08:44] the right thing here,
+[1:08:44] but that that was one of the issue.
+[1:08:46] And so normally under a
+[1:08:49] license license process,
+[1:08:50] if you look at the good oldfashioned
+[1:08:52] licenses, the Part 50 license,
+[1:08:54] the part 50 license.
+[1:08:56] You have your part,
+[1:08:57] you have your 5059 process and if
+[1:09:00] you go through that and determine
+[1:09:02] that there's you know the basically
+[1:09:04] you're within the the scope of
+[1:09:07] the existing license you can make
+[1:09:09] that change you have to record
+[1:09:11] it report it etcetera.
+[1:09:13] But that wasn't really provided for in
+[1:09:15] the design in the design certification.
+[1:09:18] So yes I'm I'm it would still be if there
+[1:09:22] was a major change in in the design.
+[1:09:25] That you would need to go
+[1:09:27] through that process but
+[1:09:29] minor things that could be considered
+[1:09:31] you know that considered with if you
+[1:09:33] applied like 5059 wouldn't necessarily go.
+[1:09:38] So Steve breaks this great points
+[1:09:40] and it's something we we recognized
+[1:09:42] going through the vocal process and
+[1:09:44] and what we did when we approved
+[1:09:47] the AP1000 design and certified it.
+[1:09:49] There's tier one information which
+[1:09:50] is controlled by the certification
+[1:09:52] and is part of the rule.
+[1:09:53] So you need exemptions to change it.
+[1:09:55] We use a lot of Tier 2 star,
+[1:09:56] which required license amendments to the NRC,
+[1:10:00] and then there's Tier 2 information
+[1:10:01] which can be changed under a change
+[1:10:03] control process by the applicant.
+[1:10:04] We've changed how we're approaching
+[1:10:06] those things.
+[1:10:06] We wrote a paper to the Commission
+[1:10:08] a couple years ago that said we're
+[1:10:10] going to apply new standards to
+[1:10:11] what really needs to be in Tier 1,
+[1:10:13] so we're going to reduce the amount of
+[1:10:15] information that goes into tier one,
+[1:10:16] and that requires exemptions.
+[1:10:17] In future reviews that use part 52.
+[1:10:20] That means more will fall into the
+[1:10:22] bins that give licensees more control.
+[1:10:24] And we eliminated Tier 2 star in
+[1:10:26] new scale and I envision we will
+[1:10:28] not use Tier 2 star going forward
+[1:10:30] except in extraordinary cases.
+[1:10:32] So that's putting more and more things
+[1:10:34] into the change control process that the
+[1:10:36] licensee would have the capability to
+[1:10:38] adapt and adjust using their programs.
+[1:10:40] And we can always inspect it
+[1:10:42] and check and confirm.
+[1:10:43] And if we have concerns,
+[1:10:44] we'll raise those and through
+[1:10:46] the proper oversight program.
+[1:10:48] Thank you.
+[1:10:50] Well,
+[1:10:51] I have a question here that
+[1:10:53] specifically is for George,
+[1:10:54] but I think probably all the panelists
+[1:10:56] would like to comment on this.
+[1:10:58] But we'll start with George.
+[1:10:59] Under the new part 53 arrangements,
+[1:11:02] how will the NRC make a determination
+[1:11:04] of how safe is safe enough?
+[1:11:09] I think it's would be our capability has
+[1:11:12] a licensee to demonstrate to the NRC on
+[1:11:15] our safety profile that we're safe enough.
+[1:11:18] We would look at what our safety systems
+[1:11:21] were were done doing that LMP process.
+[1:11:23] You look at the different accident
+[1:11:26] analysis then you rate your SSC's based
+[1:11:29] on the accident analysis and I think
+[1:11:31] through teaching the NRC how our plant
+[1:11:33] worked and where it was we would lay
+[1:11:35] out here is where our safety case is.
+[1:11:36] Here's why we're safe to have
+[1:11:38] from we prove it to the NRC,
+[1:11:39] it becomes my has the applicant we
+[1:11:41] need to prove the safety case and if
+[1:11:43] we don't agree with the staff or the.
+[1:11:46] We would move it up to the chain
+[1:11:47] of command saying here's why we're
+[1:11:48] safe because here's the safety
+[1:11:50] profile for the operating plants.
+[1:11:51] Here's the safety profile for us.
+[1:11:52] Why are you changing us?
+[1:11:53] So that'd be the methodology that
+[1:11:55] we'd work with the staff to prove it.
+[1:12:00] Thanks. Go ahead.
+[1:12:03] I I'd say in Terra powers done this
+[1:12:04] well and a number of applicants have
+[1:12:06] is one of the best things that we
+[1:12:08] get in preapplication is to get a
+[1:12:10] discussion of the safety strategy.
+[1:12:12] Or that facility to get an overall
+[1:12:14] picture of how that facility is
+[1:12:15] going to demonstrate reasonable
+[1:12:17] assurance of adequate protection.
+[1:12:18] The earlier we understand that and the
+[1:12:21] more comprehensive within reason it is,
+[1:12:23] the better we'll have a holistic
+[1:12:25] way of assessing the plant safety
+[1:12:27] profile as we do our reviews in
+[1:12:30] whatever regulatory framework it is.
+[1:12:32] So as George was indicating,
+[1:12:34] he is going to make a safety case.
+[1:12:36] The question is what threshold is
+[1:12:38] he making that safety case for?
+[1:12:41] And I know Adam has some pretty
+[1:12:43] firm opinions on this topic.
+[1:12:45] Adam, would you like to discuss
+[1:12:46] that for a minute?
+[1:12:51] So a safety case in our view should
+[1:12:55] be something that is 1 comparable
+[1:12:58] compared to other energy sources,
+[1:13:00] meaning that you.
+[1:13:02] You have to have the context
+[1:13:03] of what you're replacing.
+[1:13:04] If you are regulating to something
+[1:13:07] that has no context, as the safety
+[1:13:10] goals currently to say it should,
+[1:13:12] then you could be potentially limiting
+[1:13:15] some deployment of something that
+[1:13:17] could help society help the public.
+[1:13:20] Second, the safety threshold should
+[1:13:22] be something that you could actually
+[1:13:24] measure or observe and what the QHO's
+[1:13:26] are potentially okay as a goal.
+[1:13:29] But they're not an observable metric.
+[1:13:31] Even if you did have that
+[1:13:32] sort of dose to the public,
+[1:13:34] you couldn't actually
+[1:13:35] statistically observe it.
+[1:13:37] And that doesn't align with good regulation.
+[1:13:41] If it's something you can't actually show,
+[1:13:43] then you can't say whether you're
+[1:13:46] providing the safety to the public or not.
+[1:13:49] It's also well below what other
+[1:13:51] agencies such as the EPA use as their
+[1:13:53] threshold and therefore is not in
+[1:13:55] line with other safety regulators.
+[1:14:00] Would anyone else care to come in?
+[1:14:06] Another question for the for the full panel,
+[1:14:09] what do you see as the biggest
+[1:14:12] barrier to effectively licensing
+[1:14:14] and deploying advanced reactors?
+[1:14:18] Rob, do you want to start or
+[1:14:20] Jennifer, you want to start?
+[1:14:21] Volunteer to start to give Rob a break?
+[1:14:26] In my opinion, decision making
+[1:14:30] efficiency I think and again I've
+[1:14:32] been at the NRC for over 20 years,
+[1:14:34] so now industry side now and and so I
+[1:14:37] have it I think a unique perspective.
+[1:14:42] The NRC makes decisions I believe
+[1:14:45] based on consensus and the purpose of
+[1:14:48] that was to ensure that everybody's
+[1:14:51] opinion is heard and dispositioned
+[1:14:53] professionally respectfully.
+[1:14:54] I do think it has.
+[1:14:57] The pendulum is has swung too far and
+[1:15:00] I think now that there's a drive for
+[1:15:03] consensus and to continue to discuss an
+[1:15:06] issue without raising new information
+[1:15:09] to allow everyone involved in the
+[1:15:12] decision to be comfortable and and I
+[1:15:15] I don't think that that leads to an
+[1:15:19] efficient decision making process.
+[1:15:22] And, and it's hard as a regulator to
+[1:15:25] determine how safe is safe enough,
+[1:15:27] right, because we can't just use the
+[1:15:29] risk values because there are issues
+[1:15:31] that can't be addressed using the PRA.
+[1:15:34] And qualitative factors have to
+[1:15:36] come into consideration.
+[1:15:38] So I'm not saying it's easy.
+[1:15:41] But I do believe that focusing,
+[1:15:44] the decision making to be more efficient,
+[1:15:47] to be predictable,
+[1:15:48] consistent is an area that the
+[1:15:51] NRC could could improve in.
+[1:15:56] So I'll agree with Jennifer,
+[1:15:59] maybe that's because we work
+[1:16:00] together so much in the past.
+[1:16:02] I think that's a great point.
+[1:16:02] I think the challenge we face is
+[1:16:05] balancing safety culture with.
+[1:16:06] Timely decision making and we're
+[1:16:08] working on that through things like
+[1:16:10] we talked about like elevating
+[1:16:11] issues quickly and trying to drive
+[1:16:13] decisions based on a holistic
+[1:16:14] picture of safety for the facility,
+[1:16:16] not just a narrow slice
+[1:16:18] of that particular issue.
+[1:16:20] I'm trying to take a bigger picture
+[1:16:22] perspective related to that.
+[1:16:23] I'll tell you what keeps me up at
+[1:16:25] night and we talked about it a lot in
+[1:16:26] the Commissioner Plenaries is making
+[1:16:27] sure that we have the workforce ready
+[1:16:29] to do the the work and having enough people.
+[1:16:31] Capable of doing it and then making sure that
+[1:16:34] we're consistent across the reviews, right,
+[1:16:36] as we form core teams and do the reviews,
+[1:16:38] how we treat a terror power should be
+[1:16:40] the same as how we treat an X energy
+[1:16:42] as a chiros and and a GE and others.
+[1:16:44] And that we're applying that.
+[1:16:46] And I know that's going to be a
+[1:16:48] significant challenge for us and it's
+[1:16:49] going to require a high level of staff
+[1:16:51] and management engagement to make sure
+[1:16:53] that we do that because if we're not.
+[1:16:56] Doing fair and equitable
+[1:16:57] treatment of those designs,
+[1:16:59] I guarantee we're going to hear
+[1:17:01] about it and and I want to be
+[1:17:03] ahead of those kinds of issues.
+[1:17:05] And Jennifer another question for you,
+[1:17:07] although maybe others want to comment,
+[1:17:08] what are the practical implications of
+[1:17:11] design rated related requirements to
+[1:17:14] achieving doses that are ALARA as low
+[1:17:16] as reasonably achievable in a manner
+[1:17:19] in which they've been presented in part 53?
+[1:17:23] Well, I guess as an engineer I start
+[1:17:26] with if something is still working,
+[1:17:28] it's not broken, then don't fix it
+[1:17:31] because you never know if you're
+[1:17:33] adding unintended consequences.
+[1:17:34] And I understand the principal behind
+[1:17:39] putting a Lara as a design criteria,
+[1:17:43] but you know to me a design criteria that
+[1:17:47] says as low as reasonably achievable.
+[1:17:50] To me there's no clear.
+[1:17:52] Answer to to okay, what is reasonable.
+[1:17:56] So we've gotten the cumulative dose
+[1:17:59] down throughout the operating fleet
+[1:18:02] to you know just extremely low numbers
+[1:18:05] and we've done that without having
+[1:18:07] a Lara as a design requirement.
+[1:18:10] We've done that through operating
+[1:18:13] programs and it's worked.
+[1:18:15] So I would recommend that the NRC
+[1:18:17] take a look at that and say OK,
+[1:18:20] what are we,
+[1:18:21] what problem are we fixing by
+[1:18:23] putting it in the design requirement.
+[1:18:26] Thank you.
+[1:18:26] Any other panelists like to comment?
+[1:18:32] All right, I could I could put just a
+[1:18:35] little bit of context on that for for some
+[1:18:38] mentioned that the design requirements
+[1:18:40] aren't currently in 5052, but it's.
+[1:18:44] Directly in 53 the the
+[1:18:47] context is where's the bottom?
+[1:18:50] At what point is your design?
+[1:18:53] As you're designing,
+[1:18:54] it's considered safe enough for the NRC
+[1:18:57] to say this is alera through design
+[1:19:00] requirements and we can make the
+[1:19:02] safety determination for the license.
+[1:19:05] Reactor designers are already thinking
+[1:19:06] about how do we make the system safe
+[1:19:09] and it has to meet the the risk profile.
+[1:19:13] For the NRC make a state determination now.
+[1:19:16] So should they be required to go beyond
+[1:19:19] actually making a safety determination
+[1:19:21] for alera in the design phase?
+[1:19:23] And if so, where's the bottom of that?
+[1:19:26] Well, that's that's the real question here.
+[1:19:29] How do you even determine where
+[1:19:30] the bottom is?
+[1:19:35] Thank you. I've got a couple questions
+[1:19:38] on a facility safety program too.
+[1:19:40] So let's start with Rob.
+[1:19:42] Could you explain why the facility safety
+[1:19:44] program and framework A is important
+[1:19:46] and how it can benefit licensees?
+[1:19:48] And we also have a question about
+[1:19:50] the advantages and disadvantages.
+[1:19:51] So let's start with Rob and
+[1:19:54] and have anyone else come in.
+[1:19:56] So we've talked about the idea
+[1:19:58] that we're going to find and
+[1:20:00] identify new things as we progress
+[1:20:02] through these plants as they.
+[1:20:04] Get licensed and they start up and and
+[1:20:07] hopefully at one point we'll have fleets
+[1:20:09] of these out there contributing to
+[1:20:11] decarbonization and and climate change.
+[1:20:13] The facility safety program gives
+[1:20:15] the licensees a methodology for
+[1:20:17] addressing whether a issue is of
+[1:20:19] significance that they need to
+[1:20:21] consider doing something about it.
+[1:20:23] It includes screening criteria
+[1:20:24] to so that they can scope out.
+[1:20:27] Issues that aren't of significance like
+[1:20:29] kind of like how you do a 5059 where
+[1:20:32] you do an initial evaluation and some
+[1:20:34] things never even get into the 5059 process,
+[1:20:36] but it gives them that capability
+[1:20:38] to do those assessments themselves
+[1:20:40] when new information is presented
+[1:20:42] and then we become an inspection
+[1:20:44] tool at that point to assess.
+[1:20:47] So it's not meant to drive
+[1:20:49] substantial changes at these plants
+[1:20:51] and impose new requirements on the
+[1:20:53] plants as they they progress.
+[1:20:55] It's a tool to say when
+[1:20:57] there's substantial risk,
+[1:20:58] something contributes substantial
+[1:20:59] risk that we didn't know about,
+[1:21:01] then something needs to be done and it
+[1:21:02] needs to be addressed at the facility,
+[1:21:04] and we'll look and see how they did
+[1:21:06] that and whether it's sufficient to
+[1:21:08] continue to demonstrate reasonable
+[1:21:10] assurance of public health and safety.
+[1:21:15] Anyone else advantages and disadvantages.
+[1:21:20] I guess I would say that I I think by
+[1:21:23] imposing the facility safety program
+[1:21:27] that is going to impose a burden that
+[1:21:30] I think is unnecessary in my opinion.
+[1:21:33] Obviously there are several
+[1:21:35] opinions out there.
+[1:21:36] I'm just I'm just going to
+[1:21:38] try to describe my.
+[1:21:40] Certainly we're going to learn
+[1:21:43] more information,
+[1:21:43] new situations are going to arise that
+[1:21:46] are going to question whether or not
+[1:21:48] the plants need to adjust or their
+[1:21:51] design or or operation as a result of it.
+[1:21:53] That happens the the industry will
+[1:21:56] respond as we always always do.
+[1:22:00] And there currently is not a requirement
+[1:22:02] to impose a facility safety program,
+[1:22:06] yet there's number of voluntary
+[1:22:08] initiatives the industry has
+[1:22:10] taken to address such issues.
+[1:22:12] I also think that or maybe it's
+[1:22:16] some pessimistic and and knowing
+[1:22:19] the NRCI can't imagine that.
+[1:22:22] The NRC with new information coming
+[1:22:25] in wouldn't on their own be assessing
+[1:22:28] the regulatory significance of that
+[1:22:30] information and questioning whether
+[1:22:32] or not orders need to be written or
+[1:22:34] or regulations need to be promulgated
+[1:22:37] to address that that new information
+[1:22:40] and so by requiring the utilities
+[1:22:43] to do it in a systematic way.
+[1:22:46] That then can be violations.
+[1:22:49] Pin can be granted as a or issued as a
+[1:22:52] result of coming to a wrong conclusion.
+[1:22:54] And oh by the way,
+[1:22:55] the NRC is doing the work anyway.
+[1:22:57] I I don't really see the net benefit.
+[1:23:01] I find that duplicative and think
+[1:23:04] it should stay with the NRC.
+[1:23:07] Thank you.
+[1:23:09] I'm Adam,
+[1:23:09] I have a question for you.
+[1:23:11] What issues with proposed rule are
+[1:23:13] the most important to resolve to
+[1:23:15] ensure part 53 can be replicated
+[1:23:17] to review and approve multiple
+[1:23:19] reactors of the same design instead
+[1:23:21] of just focusing on first of a kind
+[1:23:30] for that particular issue?
+[1:23:32] The ability to be flexible to new innovations
+[1:23:35] as I said is is the most important.
+[1:23:38] To get to nth of a kind,
+[1:23:40] some developers say nth of a
+[1:23:42] kind is for reactors and that'll
+[1:23:44] happen in their very first plant,
+[1:23:46] but for reactors is not going to push
+[1:23:49] us towards national goals, right?
+[1:23:51] So we're thinking way larger than that,
+[1:23:55] not on the plant level,
+[1:23:56] but on the multiple plant level.
+[1:23:57] And to get there,
+[1:23:59] we need to be able to take lessons
+[1:24:01] learned from a first plant or first
+[1:24:04] reactor in the first plant and apply them.
+[1:24:07] Which changes easily to licenses
+[1:24:09] for subsequent reactors in the same
+[1:24:11] plans or every other plan after that,
+[1:24:14] without changing the whole design
+[1:24:16] basis and requiring say,
+[1:24:17] LR licensing amendment as we currently do.
+[1:24:22] More flexibility to design certification
+[1:24:25] process would be beneficial of that
+[1:24:28] standard design envelopes being
+[1:24:30] the norm instead of the exception
+[1:24:33] both in environmental review and.
+[1:24:35] Characteristics,
+[1:24:35] the reactor would certainly
+[1:24:37] help towards that.
+[1:24:39] The part 53 framework currently
+[1:24:41] takes the licensing types from
+[1:24:43] 1552 being designed for patient
+[1:24:46] might offspring license.
+[1:24:48] But if we make some adjustments
+[1:24:49] to that instead of just adopting
+[1:24:51] them that will definitely help
+[1:24:52] with a more rapid deployment.
+[1:24:56] OK, great. Steve,
+[1:24:59] International question based on your
+[1:25:01] experience and interactions with
+[1:25:03] regulators and other countries.
+[1:25:04] How do the regulators and their
+[1:25:07] stakeholders view the NRC's efforts to
+[1:25:09] risk inform advanced reactor licensing?
+[1:25:12] Are they doing something different
+[1:25:13] that the NRC could learn from?
+[1:25:17] Well, one of the things I'd start with,
+[1:25:19] and that some of you may
+[1:25:21] have heard me before,
+[1:25:22] I cringe when I hear this characterization,
+[1:25:24] is that NRC is considered the gold
+[1:25:27] standard in terms of regulation.
+[1:25:30] Across across the world and I I
+[1:25:33] cringe on that only because what
+[1:25:36] I think that can sometimes do is
+[1:25:39] encourage you not to continue to
+[1:25:41] innovate and continue to progress be
+[1:25:44] that learning organization etcetera.
+[1:25:46] So we're we're often look to that way now.
+[1:25:50] Some of you know what I think we
+[1:25:53] have things to to learn from and you
+[1:25:56] know we're doing that I I appreciate
+[1:25:59] particularly the Memorandum of
+[1:26:01] understanding with the CNSC in
+[1:26:04] Canada and and others in terms of how
+[1:26:07] they're they're approaching that but
+[1:26:09] I I would not necessarily say and I
+[1:26:11] think I I can recall Bill Magwood.
+[1:26:13] At some earlier conference along the
+[1:26:15] same way is that other than you know
+[1:26:18] the mature regulators such as as Canada,
+[1:26:21] France,
+[1:26:22] the UK which has a slightly
+[1:26:26] different approach as well,
+[1:26:28] you're not there isn't a lot more
+[1:26:30] out there what what what there is
+[1:26:33] and I think a continuing need for
+[1:26:36] is the dialogue among among those
+[1:26:38] agencies and those regulators.
+[1:26:40] It's provided for,
+[1:26:42] there's an SMR regulators forum within
+[1:26:46] the IAEANEA is providing that kind of
+[1:26:50] opportunity for dialogue and that's
+[1:26:52] where I think you have to continue to to go.
+[1:26:56] And one of the you know one
+[1:26:58] of the aspects of that is,
+[1:26:59] is particularly if you look at and
+[1:27:02] we we've talked some of the speakers
+[1:27:04] and I think of the discussion between
+[1:27:06] magwood and and Chair Hansen this morning.
+[1:27:09] Focus on is that you're looking at
+[1:27:12] deployment in a number of countries
+[1:27:14] that are basically what we would call
+[1:27:17] new entrants, new entrant countries,
+[1:27:21] places like Poland where you're
+[1:27:25] you're looking at the Estonia another
+[1:27:28] one that where you're looking at
+[1:27:31] deployment of nuclear technology
+[1:27:33] for the for the first time.
+[1:27:35] And So what they're looking for is
+[1:27:38] really reliance on what we would
+[1:27:41] call a mature regular regulator.
+[1:27:43] And that often means you know
+[1:27:46] particularly if the technology is
+[1:27:47] coming from here you know for example
+[1:27:50] the you're going to see them looking
+[1:27:53] at how does the NRC approach it,
+[1:27:56] what is the NRC said about that technology
+[1:27:59] at this point and it and where it's going.
+[1:28:02] I mean I think that's an advantage.
+[1:28:05] To places like or to companies like
+[1:28:09] new scale to GE Hitachi in terms of
+[1:28:13] some of the technology they're starting
+[1:28:14] to go and and probably will be for
+[1:28:16] others as they go through that process.
+[1:28:18] So again the the regulatory system
+[1:28:23] has been basically nationally
+[1:28:25] based since the outset.
+[1:28:27] And even after Chernobyl,
+[1:28:29] with the adoption of the Sienna,
+[1:28:31] the Convention on Nuclear Safety,
+[1:28:33] there's been no approach to make it
+[1:28:35] an international regulatory body.
+[1:28:37] I don't think that's going to happen.
+[1:28:39] I don't think it should happen necessarily.
+[1:28:41] But the dialogue either bilaterally,
+[1:28:44] multilaterally,
+[1:28:44] internationally should continue
+[1:28:46] among the various regulatory bodies.
+[1:28:49] Thank you.
+[1:28:52] Steve, we're going to stay with
+[1:28:54] you and have you put on your
+[1:28:57] former General counsel hat,
+[1:28:58] do you see, how do you see,
+[1:29:00] do you see codifying the QH O's as
+[1:29:04] opening legal exposure to operators
+[1:29:06] given there is no way to prove what
+[1:29:10] causes cancer that there's no way
+[1:29:12] to to prove what causes cancer?
+[1:29:15] The QHO specifically target
+[1:29:17] lowering cancer risk,
+[1:29:19] there's no way to prove what
+[1:29:21] causes cancer to this.
+[1:29:23] So if you're codifying if if the NRC
+[1:29:26] codifies QHO's does that open legal
+[1:29:29] open operators to legal exposure.
+[1:29:34] Well that that's an interesting question
+[1:29:36] and and I'll answer more in the context
+[1:29:39] of what I think we've seen historically.
+[1:29:42] For example with the part 20 requirements
+[1:29:45] and all that is my the if you want
+[1:29:47] if you're going to force me twist my
+[1:29:50] arm make a yes or no answer my answer
+[1:29:52] might be yes but it's always because
+[1:29:55] it's open the opportunity will they
+[1:29:58] be successful and I have a lot of
+[1:30:01] doubts about that and and the and the
+[1:30:05] reason why is I think because of.
+[1:30:09] Some of the what,
+[1:30:10] what's historically happened with
+[1:30:12] respect to some of these cases
+[1:30:14] when they look at what the actual
+[1:30:17] standards are in terms of a radiation,
+[1:30:23] a radiation protection and I think
+[1:30:25] there will be a tendency to look
+[1:30:28] still look at those and the QHO's
+[1:30:32] while they may be there to.
+[1:30:36] You know if the objective is to minimize
+[1:30:39] any kinds of exposures they're still
+[1:30:41] there to do that but they're not,
+[1:30:44] they're not saying that this in
+[1:30:46] effect at that lower exposure rate
+[1:30:49] is an enhanced cancer risk.
+[1:30:51] It doesn't change the for example
+[1:30:53] of part 20 standards and even within
+[1:30:55] I think Internet even with an IRCP
+[1:30:58] standards it doesn't change that.
+[1:31:00] So I think you'd it's an uphill struggle but.
+[1:31:03] Hey, lawyers out there,
+[1:31:04] there might be some more business.
+[1:31:06] I don't know
+[1:31:12] anyone else like to comment. I think
+[1:31:14] the lawyer should have the last word.
+[1:31:19] Isn't that generally the case
+[1:31:23] folks with that we're out of time.
+[1:31:25] So I'm going to wrap up the discussion.
+[1:31:26] Thanks to our panel for being here
+[1:31:29] and contributing your comments.
+[1:31:31] On to our discussion today.
+[1:31:32] Thank you for the audience to for
+[1:31:34] participating in the polling questions,
+[1:31:36] participating in the
+[1:31:37] questions on the Q&amp;amp;A session.
+[1:31:39] And with that, we are adjourned.
+[1:31:42] Thank you very much.

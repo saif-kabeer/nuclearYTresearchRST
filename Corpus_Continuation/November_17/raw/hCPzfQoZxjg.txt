@@ -1,0 +1,1664 @@
+YouTube transcript
+Video ID: hCPzfQoZxjg
+Language: en
+Captions: auto-generated
+
+[0:02] so just a I'll say it again before we
+[0:05] start in a couple of minutes but just a
+[0:07] a reminder for every or a heads up for
+[0:09] everybody that we will be recording
+[0:10] today's uh meeting um so if you ask a
+[0:14] sort of a question in the chat and I
+[0:15] call it out so you could expect that to
+[0:16] make its way into the recording and then
+[0:18] this will be posted to the cnsa Western
+[0:21] Branch page um at some time following
+[0:23] this say following this webinar but I'll
+[0:25] I'll give a few more minutes for
+[0:26] everybody to kind of trickle in before
+[0:28] we kick things off
+[3:42] okay here we go so I have a uh noon
+[3:44] Eastern Time by by my by my watch so
+[3:47] we'll we'll kick things off so hello
+[3:49] everyone thank you for coming forward to
+[3:50] the a CNS Western Branch webinar today
+[3:54] um so a few housekeeping things to begin
+[3:56] with um so for today's talk it will be
+[3:58] recorded and we will be posting this to
+[4:00] the CNS a um the CNS site on the Western
+[4:03] Branch page um sometime following the
+[4:06] the presentation um also when it comes
+[4:09] to the Q&A um I ask that people use the
+[4:12] the chat for any kind of questions it's
+[4:14] kind of just easier keeping everything
+[4:16] uh within the chat um in terms of both
+[4:18] discussions and and questions and so I
+[4:20] myself will be sort of monate moderating
+[4:22] the chat and then asking a um asking the
+[4:24] questions of Chris um for the end of the
+[4:26] um uh at the end of his presentation um
+[4:29] um some other things so I'm I'm pleased
+[4:31] to announce that this year we'll be
+[4:33] holding a a Western Branch kind of AGM
+[4:36] um at the annual meeting since the
+[4:38] Western Branch is so large it's hard for
+[4:40] us to have our the general gathering on
+[4:41] a yearly basis um outside of the AGM and
+[4:44] so that there'll be a room and an
+[4:45] announcement for that for anybody who's
+[4:47] in the actual Western Branch for us
+[4:48] meeting and and deciding on our new
+[4:50] executive and and some sort of General
+[4:52] Outlook stuff so with all of that let's
+[4:55] get started um so my name is Arthur sdam
+[4:58] I'm the co-chair of the the Western
+[4:59] Branch and the professor uh assistant
+[5:01] professor at the University of Virgina
+[5:03] in small modular modular reactors safety
+[5:06] and Licensing and I'm pleased to here to
+[5:09] introduce you to Chris R so Chris is a
+[5:12] highly experienced safety and Assurance
+[5:14] engineer with over 16 years of
+[5:16] experience Chris started his career in
+[5:18] 2007 with British nuclear group since
+[5:21] then he has worked with various
+[5:22] Industries in the UK Australia and
+[5:24] Canada including space oil and gas
+[5:27] Automotive nuclear in academic research
+[5:31] his experience focuses on conducting
+[5:33] safety assessments for high Hazard
+[5:35] facilities and safety critical systems
+[5:38] including nuclear reactors
+[5:40] decommissioning activities waste storage
+[5:42] facilities spacecraft oil pipelines
+[5:46] autonomous vehicles and nuclear research
+[5:49] Chris is currently employed with risk
+[5:50] Tech Solutions Canada as a technical
+[5:52] expert in nuclear safety Chris has also
+[5:55] spent over a decade lecturing in
+[5:57] universities on nuclear disasters safety
+[6:00] cases and atomic and nuclear physics is
+[6:03] currently finishing a part-time PhD in
+[6:05] near space Flight Risk engineering
+[6:07] focused on radiation risks from space
+[6:10] weather effects with that I'd like to
+[6:12] hand it over to
+[6:14] Chris thanks Arthur and uh thanks for
+[6:17] that introduction good morning all and
+[6:19] thank you first of all to the CNS for
+[6:21] setting this one up so I will just bring
+[6:24] up
+[6:28] presentation
+[6:31] so yeah good morning good afternoon uh
+[6:33] depending on where you're based so yeah
+[6:35] I'm Chris ree uh technal expert in
+[6:37] nuclear safeties and again thanks to CNS
+[6:39] for putting this one on today uh today
+[6:41] I'm going to be talking you to about the
+[6:43] evolution of safety analysis or safety
+[6:46] cases and how they can help in enhancing
+[6:48] risk mitigation specifically in the
+[6:50] nuclear
+[6:54] industry so the contents of today what
+[6:56] we're going to hear about we'll give you
+[6:58] a little bit about RIS Tech that's who I
+[7:00] work for at the moment you might not
+[7:02] have heard of us then I'll give you a
+[7:03] bit of background and some of our
+[7:04] nuclear expertise just to set the scene
+[7:05] a little bit then we'll talk about the
+[7:08] history the origin the methodology of
+[7:10] all around safety analysis in the
+[7:12] nuclear industry uh the importance of
+[7:15] safety analysis not ensuring regist
+[7:17] compliance but ensuring robust risk
+[7:19] mitigation so we all go home safely at
+[7:21] the end of the day uh we'll present some
+[7:23] case studies and the safety analysis
+[7:25] challenges behind some of those case
+[7:27] studies and some of those are worldwide
+[7:29] some Canada some in Europe and then
+[7:31] we'll discuss sort of the scalability
+[7:33] and Analysis efforts for decommissioning
+[7:36] activities as well as operational and
+[7:38] and new build and the hazard analysis
+[7:40] behind that and then we'll talk about
+[7:42] the future and evolution of safety
+[7:44] analysis with the liks of digital safety
+[7:46] assessments and the use of AI and
+[7:48] machine learning and some conclusions
+[7:50] around safety analysis so uh I like this
+[7:53] little picture here so yeah my accent I
+[7:56] am based in Canada but I am from the UK
+[7:57] originally as I said
+[8:00] uh so I'm very much a big fan of Marmite
+[8:02] so if you do see Marmite in the
+[8:03] supermarket you either supposed to
+[8:05] either love it or you hate it and
+[8:07] similar I think with safety cases you
+[8:08] either love them or hate them so by the
+[8:10] end of this presentation hopefully
+[8:11] you'll love them a little bit
+[8:15] more so RIS Tech Solutions Canada so I'm
+[8:18] based out of Calgary and we've been
+[8:20] operating in Canada since 2011 and we
+[8:24] have a number of offices in North
+[8:27] America and some facts about us so we
+[8:31] currently have about over 300 full-time
+[8:34] employees 16 offices across the uh
+[8:37] across the world uh we work across a
+[8:40] number of Industries so transport
+[8:42] defense nuclear clean energy oil and
+[8:45] gas so work with various different
+[8:48] companies and clients on sort of high
+[8:51] Hazard high-risk
+[8:52] Industries um and that can we'll talk
+[8:55] about some of the nuclear examples
+[8:58] today some of our sort of Consulting
+[9:01] Services just to give you a little bit
+[9:03] of a background on where we're coming
+[9:04] from so nuclear safety side of things
+[9:06] which we're going to be talking about a
+[9:07] lot today so safety case authoring
+[9:09] safety analysis and planning Hazard
+[9:12] identification determined probity risk
+[9:14] HF and consequence assessment and then
+[9:17] nuclear security culture and behavior
+[9:20] and we do some training as well and sort
+[9:21] of some Consulting and I'll I'll put the
+[9:24] links to our sort of various Pages for
+[9:26] LinkedIn and for our website at the end
+[9:28] of the presentation so you can further
+[9:33] look so the evolution of safety cases so
+[9:36] we need to set the scene first of all we
+[9:38] need to understand where safety analysis
+[9:40] comes from why is
+[9:43] important so safety analysis or
+[9:47] sometimes safety cases we refer to them
+[9:49] as one and the same here it originated
+[9:51] in the field of high Hazard Industries
+[9:53] such as nuclear Aviation and chemical
+[9:56] processing uh the concept gained more
+[9:59] more prominence in the late 20th century
+[10:00] as a systematic approach to assess and
+[10:03] manage the risks associated with complex
+[10:06] and potentially dangerous operations now
+[10:08] the idea is to provide a structured
+[10:10] document or a safety case that outlines
+[10:12] the safety measures the risk assessments
+[10:15] safeguards that you claim that are in
+[10:17] place to ensure that there safe
+[10:19] operation Within These High Hazard
+[10:21] Industries uh and the the approach is
+[10:24] designed so it enhances that
+[10:25] transparency that accountability and
+[10:28] that regulatory comp science in high
+[10:30] risk
+[10:31] activities so to understand the role in
+[10:34] modern risk risk management we need to
+[10:37] understand where safety cases safety
+[10:39] analysis comes
+[10:43] from now looking back to sort of the
+[10:46] late 1980s um Piper Alpha was an
+[10:50] offshore oil platform operated by o o
+[10:54] edental I think that's how I say it I
+[10:56] probably said that wrong but uh
+[10:58] Petroleum in the North sea uh it was the
+[11:01] time it was one of the largest and most
+[11:02] complex Platforms in the North Sea uh
+[11:05] and on the sixth of July 1988 an
+[11:08] explosion and fire destroyed the
+[11:10] platform completely U killing 167 of 226
+[11:14] crew on board now the explosion itself
+[11:17] was caused by a leak from a pump that
+[11:19] was temporary removed for maintenance
+[11:21] and there were several factors that that
+[11:23] contributed to the incident including
+[11:26] inadequate safety procedures lack of
+[11:27] proper communication between staff and
+[11:30] in emergency Arrangements the design of
+[11:32] the platform so the location of the crew
+[11:34] quarters was in close proximity to sort
+[11:36] of operations and the explosion itself
+[11:39] and the emergency response systems and
+[11:41] actions following this the color inquiry
+[11:44] made 106 recommendations to the North
+[11:47] Sea safety program and the disaster
+[11:50] prompted significant changes in
+[11:52] regulation and practices leading to the
+[11:54] introduction of safety cases so that's
+[11:56] why it's important Piper ala that is
+[11:58] where the modern term safety case of
+[12:00] safety analysis really comes from uh and
+[12:03] just a couple of the photos here so the
+[12:05] top right one here shows Piper Alpha
+[12:07] before and then the bottom one Piper
+[12:09] Alpha during sort of fire and explosion
+[12:11] so quite a catastrophic
+[12:16] incident so following on from Piper
+[12:18] Alpha we saw safety cases and safety
+[12:21] analysis being brought in across a
+[12:23] number of different Industries including
+[12:25] the UK Ministry of Defense now
+[12:29] the important again to learn how the
+[12:31] evolution of safety cases progressed is
+[12:34] looking at some of the incidents so the
+[12:35] Nimrod mrr2 was a royal Air Force or RAF
+[12:39] Maritime Patrol
+[12:40] aircraft um shown here in the picture
+[12:43] now it had a safety case for operations
+[12:46] uh and subsequent safety analysis to
+[12:49] support that in Risk Management risk
+[12:51] assessment and
+[12:52] safeguards uh on September 2nd 2006 the
+[12:56] Nimrod was on patrol in Helman prop
+[12:59] in Afghanistan and it suffered a
+[13:02] catastrophic midair fire and this was
+[13:04] only minutes after it completed air to
+[13:07] refueling and it led to the complete
+[13:09] loss of the aircraft and death at 14 on
+[13:13] board so the explosion itself was
+[13:15] attributed to the fuel system namely
+[13:18] fuel leaked onto a hot element and the
+[13:21] inquiry concluded that the safety case
+[13:24] for Nimrod was fundamentally flawed and
+[13:26] effectively it was just a paper exercise
+[13:28] you know was a large stack of paper
+[13:30] there was little control for
+[13:31] modifications on the system maintenance
+[13:33] or true safety oversight from the
+[13:35] ministry of
+[13:36] Defense further the recommen the inquiry
+[13:39] recommended um that safety cases should
+[13:41] be renamed as risk cases rather than
+[13:43] safety cases and that they should be
+[13:45] shaped so they should be succinct they
+[13:47] should be homegrown they should be
+[13:50] accessible and proportionate and easy to
+[13:52] understand in document lights and not
+[13:54] safety case in paper and they they
+[13:57] recommended the simple definition of a
+[13:58] risk case as a reasonable confirmation
+[14:00] the risks are a lot or as low as
+[14:02] reasonably practical
+[14:04] levels so safety cases we we need to
+[14:08] understand the evolution to understand
+[14:09] where we are to understand where we're
+[14:10] going and Piper Alpha and Nim mod are
+[14:13] some of the key instance that lead to us
+[14:16] where we are
+[14:18] now so since the creation of safety
+[14:21] cases there have been many myths or
+[14:23] misconceptions about safety cases some
+[14:25] reflecting the difficulties in the 1980s
+[14:28] and 1990s and then later and the
+[14:30] incidents like Nimrod and pipal that
+[14:33] discussed so further there is this
+[14:36] conception that the safety analysis that
+[14:38] you do is just for the regulator where
+[14:40] in reality the case is developed by the
+[14:43] operator for the
+[14:45] operator at the end of the day we all
+[14:47] want our staff or our employees to go
+[14:49] home safe and that safety analysis is
+[14:52] part of that to go home safe at the end
+[14:53] of the day whether irrespective of what
+[14:56] you're demonstrating to the
+[14:57] regulator so safety analysis represents
+[15:00] good practice uh is the working document
+[15:04] to improve safety produced by those who
+[15:06] have the most knowledge that's one of
+[15:07] the key things is produced by people who
+[15:09] understand the plant understand the
+[15:11] operations the plans the build
+[15:14] Etc um so while in the US the NRC still
+[15:18] requires quite a prescriptive approach
+[15:19] for nuclear Assurance um some of the an
+[15:22] the American nuclear Society
+[15:23] recommendations is called for risk-based
+[15:25] uh performance-based regulations so see
+[15:29] see that starting to evolve and we do
+[15:30] see that starting to come in more and
+[15:32] arguing that risk informed regulations
+[15:35] um use insites for probalistic risk and
+[15:38] things like that to focus safety
+[15:40] resources on the most risk significant
+[15:43] issues uh thereby achieving an increases
+[15:46] safety while simultaneously reducing
+[15:49] unnecessary regulatory burden so we're
+[15:50] not sending everything to the regulator
+[15:52] we're actually doing some deterministic
+[15:54] assessment as
+[15:57] well so where do we sit at the moment in
+[16:00] the Canadian nuclear market so current
+[16:02] safety analysis in Canada so I'm sure
+[16:05] some of you on the call will be aware of
+[16:06] the regulatory regime and how it sits
+[16:08] but for those that are not this is an
+[16:10] overview so Canadian nuclear sites are
+[16:13] governed by the cnsc so the Canadian
+[16:15] nuclear safety commission and that sits
+[16:16] under the nuclear safety and Control Act
+[16:19] uh so the cnsc provides the regulatory
+[16:22] guides for licenses and how to comply
+[16:24] with regu requirements so how do we if
+[16:28] you're operating a nuclear site how do
+[16:29] you comply with the reg requirements how
+[16:31] do you get a license to operate uh the
+[16:33] safety analysis for a proposed activity
+[16:36] or facility is covered by the cnse rdocs
+[16:39] so they include advice on Hazard
+[16:41] identification safety measures
+[16:43] Etc and all nuclear sites operators in
+[16:46] Canada must present a strong case to
+[16:49] obtain a license from the
+[16:51] cnsc and the safety case is part of that
+[16:53] and that includes the documents on how
+[16:55] the regular requirements are met or
+[16:58] exceeded did uh these documents cover
+[17:00] all the major safety areas such as
+[17:02] physical design Human Performance
+[17:04] Management safety analysis Waste
+[17:05] Management radiation protection Etc and
+[17:09] then the safety case needs to be
+[17:10] maintained and updated through the
+[17:12] facili life cycle so that might be
+[17:14] construction that might be operation
+[17:16] that might be
+[17:18] decommissioning uh and the assessment
+[17:19] will include both a deterministic and a
+[17:22] publicistic safety
+[17:25] assessment so how do we actually go
+[17:27] about the safety analysis so we know
+[17:30] that we need to produce a case we need
+[17:32] to produce a strong case that shows why
+[17:34] all our control measures are identified
+[17:37] all our hazards are identified so this
+[17:39] section will discuss the methodology for
+[17:41] safety analysis uh presenting a
+[17:43] systematic and a comprehensive approach
+[17:45] to Hazard identification risk assessment
+[17:47] and identification of safety
+[17:52] measures so in our nice little uh Pi
+[17:56] diagram slhe it shows steps 1 to 7 and
+[18:00] they present the steps for the
+[18:01] development of a comprehensive Suite of
+[18:03] documents that will form the basis of
+[18:06] the safety analysis for any nuclear
+[18:08] activities this includes a systematic
+[18:11] and comprehensive approach to Hazard
+[18:13] identification to risk assessment and
+[18:16] identification of safety measures and in
+[18:18] the next couple of slides we'll discuss
+[18:20] each of these sections and the ideal
+[18:23] safety analysis as part of
+[18:27] that so step step one is that Hazard
+[18:30] identification so we're identifying the
+[18:32] potential hazards associated with
+[18:34] operation of the system or the plant uh
+[18:37] this can be done by various Hazard
+[18:39] identification techniques we sort of
+[18:42] hazop FMEA um Swift so failure modes
+[18:47] effects analysis for fmeas Swift is
+[18:49] structured what if technique so asking
+[18:52] the questions what if this happens what
+[18:53] if that happens um and these various
+[18:57] Hazard identification Tech techniques
+[18:58] are scalable to the level of Hazard
+[19:00] presented from the proposed activities
+[19:02] and we'll talk a little bit more about
+[19:04] that later in the presentation but that
+[19:06] becomes key for sort of going forward
+[19:08] and the best practice safety
+[19:12] analysis so step two uh risk assessment
+[19:15] so we're going to assess the likelihood
+[19:17] and the consequences of the identified
+[19:19] hazards um we're going to use
+[19:21] deterministic or propis risk assessment
+[19:24] and when we say likelihood we mean how
+[19:26] often is this going to happen a year you
+[19:28] know are we going to have an aircraft
+[19:30] impact once a year or is it going to be
+[19:32] once in 10,000 years are we in an
+[19:33] earthquake zone are human human
+[19:37] operators going to get things wrong we
+[19:39] we we're flawed as humans we get things
+[19:41] wrong quite a lot so what are the
+[19:43] performance what's the likelihood of
+[19:44] things actually going to happen and then
+[19:46] the consequence what's the radiological
+[19:48] consequence in this case for
+[19:50] nuclear uh so
+[19:52] specifically we would then look at
+[19:54] deterministic and probabilistic risks of
+[19:56] where we can screen things out so
+[19:58] deterministically looking at them and
+[20:00] then when perhaps we can't looking at
+[20:02] the probabilistic risk to determine the
+[20:04] tolerability of the identified
+[20:09] hazards so safety measures step step
+[20:12] three so identification of safety
+[20:14] measures now we need to establish the
+[20:17] safety requirements and the standards
+[20:19] based on the level of risk associated
+[20:20] with hazards so if we have something
+[20:22] that's very low risk low Hazard we're
+[20:25] not going to have a very robust safety
+[20:27] measure against that because it's not
+[20:28] required so it might be something
+[20:30] procedural etc etc um if we've got
+[20:33] something that's high risk High Hazard
+[20:35] then we may have engineered controls we
+[20:37] may have shielding in the case of
+[20:38] radiation things like that so we have to
+[20:41] scale those safety requirements and
+[20:43] safety measures partly to what the
+[20:45] requirements to bring the doses down to
+[20:46] acceptable levels but partly for regory
+[20:48] requirements as well so here we would
+[20:51] look to identify assess and Implement
+[20:54] those safety measures and those controls
+[20:55] to mitigate the identifiers and record
+[20:58] that in our safety
+[21:01] analysis so step four one of the key
+[21:04] ones so we've produced the safety
+[21:05] analysis we've started to build our case
+[21:07] of why our plant or activity is safe
+[21:10] then we need that verification so we
+[21:12] need that independent review and the
+[21:14] verification of Assessments in case and
+[21:16] then we look for that regulatory or an
+[21:18] internal approval of the case as
+[21:23] well and then step five so we've got
+[21:25] we've got our case we've done our
+[21:27] internal verification but then the
+[21:28] design changes the plant changes the
+[21:30] activity changes um so we need to
+[21:33] implement a process to review the status
+[21:35] of the case or the analysis and ensure
+[21:38] that it Remains live now keeping that
+[21:42] case live or keeping that analysis live
+[21:44] forms a crucial part of the process um
+[21:47] because any modifications to the
+[21:49] proposals of the plant can change what
+[21:52] we previously said so we need to ensure
+[21:54] that we are keeping that case live we
+[21:56] actually access it we actually keep keep
+[21:58] it up to
+[21:59] date and then Communications and
+[22:01] training step six so communication of
+[22:03] the safety measures claims from the case
+[22:05] to the key stakeholders um we'll talk a
+[22:07] little bit more about this later on but
+[22:10] if we make claims on on from the
+[22:13] analysis that an operator is going to do
+[22:14] x y and Zed they need to be aware of
+[22:16] that we need to communicate to our
+[22:18] stakeholders what we're going to do what
+[22:20] safety measures we have and how we
+[22:22] actually
+[22:25] perform and then the final step of the
+[22:28] is of the cases the close out so the
+[22:30] close out of the the case itself and the
+[22:32] associated
+[22:33] documentation this ensures that the
+[22:35] current state of the plant the systems
+[22:37] Etc is captured and any claim safety
+[22:39] measures removed so we're not leaving
+[22:41] things in onerous for future and further
+[22:44] the lessons learned from the project are
+[22:46] actually captured for future works and
+[22:48] then documentation we can compile all
+[22:50] those that safety case for documentation
+[22:54] and we can actually finally close it
+[22:56] out
+[22:59] Okay so we've spoken a little bit about
+[23:02] setting the scene and where we are and
+[23:04] how to get best practice and how we
+[23:06] actually do safety assessments excuse me
+[23:07] a
+[23:09] second um we've got a number of case
+[23:11] studies today that we'll talk through
+[23:13] and some of the safety analysis
+[23:15] challenges behind that so the first one
+[23:18] is a site that I worked at so this is H
+[23:20] point in Somerset in the UK um we were
+[23:23] talking about the interim storage
+[23:25] facilities and the safety cases behind
+[23:27] that for PR Barkley and Hinkley Point um
+[23:30] nuclear sites and this is the the first
+[23:34] interim storage facilities for magns who
+[23:37] operate the
+[23:42] sites so magn limited they've just
+[23:45] rebranded as nuclear restoration
+[23:47] services but they constructed these
+[23:48] stores when they were still known as
+[23:50] magns um they're responsible for the
+[23:53] safety safely decommissioning the first
+[23:55] generation of nuclear U re apts and
+[23:58] research sites across the UK and here we
+[24:01] focus on the safety analysis for new
+[24:04] plant or interim storage facility to
+[24:06] support the decommissioning activities
+[24:09] specifically at the Bradwell Barkley and
+[24:11] hinley
+[24:14] sites so the interim storage facilities
+[24:16] are designed with a lifetime of 50 to
+[24:19] 100 years they're constructed along
+[24:21] alongside reactor sites so they're still
+[24:23] on their licensed sites uh the photos
+[24:25] you see here show construction and and
+[24:29] complete loading so the top right one is
+[24:31] interin storage facility in construction
+[24:33] and the bottom right we've got a
+[24:35] concrete waste package being
+[24:37] loaded now the challenges for safety
+[24:40] analysis Behind These interim storages
+[24:42] is that they are uh they are quite
+[24:45] unique they're new they are holding new
+[24:47] types of waste packages and these waste
+[24:49] packages are of varying types so some
+[24:51] are concrete some are ductile cast iron
+[24:54] um some are square some are round there
+[24:56] are all sort different shapes and they
+[24:58] hold a number of different waste
+[25:00] types so production also for an analysis
+[25:04] and a case that will be for a store
+[25:06] that's in operation for 50 to 100 years
+[25:09] including inspection and monitoring
+[25:11] regimes so that had to be included as
+[25:13] well um we had to look at the impact of
+[25:16] potential external events over extended
+[25:18] period of time so rising sea levels
+[25:20] earthquake risk you dest Staffing of the
+[25:24] site is part of the concerns for Safety
+[25:26] and Security because you imagine most of
+[25:28] these sites are going through
+[25:29] decommissioning there won't be anything
+[25:31] left on those sites they will be largely
+[25:33] dest staffed so how do you maintain
+[25:35] security Etc and how do you maintain the
+[25:37] case whether you haven't got many staff
+[25:38] on board they're Regional stores so they
+[25:41] have slightly different uh
+[25:42] decommissioning timelines and they have
+[25:44] slightly variations in design and
+[25:46] size uh they have varying waste types so
+[25:49] some of these are they're primarily all
+[25:52] intermediate level waste some of them
+[25:54] are wet some of them are dry so how do
+[25:56] you process that how do you store that
+[25:58] and then the licensing challenges so the
+[26:00] case for construction separate case for
+[26:03] construction for operations and for
+[26:08] storage and the second case study that
+[26:10] we'll talk around today so the uh safety
+[26:12] analysis of Norwegian nuclear
+[26:14] decommissioning activities at
+[26:17] nnd uh so in 2018 and 2019 the two
+[26:20] research reactors in Norway were
+[26:22] permanently taken out of operation uh
+[26:25] and nnd is an agency under the Ministry
+[26:27] of trade industry and Fisheries in
+[26:30] Norway responsible for decommissioning
+[26:32] of the research reactors another nuclear
+[26:35] infrastructure uh so n&d is responsible
+[26:38] for Safe Handling storage and disposal
+[26:40] of nuclear waste in Norway
+[26:45] itself so the use of previous
+[26:49] assessments for safety safety assessment
+[26:52] and engine processes that were
+[26:53] appropriate for new operation or or new
+[26:58] I'm sorry before operational plant um
+[27:01] were not appropriate for decommissioning
+[27:03] activities here so what we had if you
+[27:05] imagine we've got procedures and
+[27:06] Analysis for an operating plant and then
+[27:08] we move into a decommissioning phase the
+[27:11] hazards are not the same so once the
+[27:12] fuel is removed you've got a different
+[27:14] Hazard profile and therefore the
+[27:17] procedures that you use for sort of
+[27:19] assessment for operations may not be
+[27:21] appropriate for decommissioning so
+[27:23] deterministic safety assessment
+[27:26] criteria for example that was used to
+[27:28] prevent cor melt um was unsurprisingly
+[27:32] onor when applied to comparatively low
+[27:34] consequences associated with
+[27:36] decommissioning activity
+[27:38] scenarios so some of the revised
+[27:40] strategies that come out the challenges
+[27:41] were you know the screening out of
+[27:43] faults with low radiological consequence
+[27:45] so talk what we talked about a little
+[27:46] bit earlier on a scalable approach to
+[27:48] safety analysis considering the use of
+[27:51] safety measures that are lower in the
+[27:54] risk reduction hierarchy uh defining a
+[27:57] safety classification scheme that avoids
+[28:00] over classification of engineering
+[28:02] structures uh emphasizing the role of
+[28:05] optioneering plays in both coste
+[28:07] effective solution but also that safety
+[28:09] justification so including safety
+[28:11] analysis and safety engineers in that
+[28:14] optioneering uh and ensuring that
+[28:17] supporting evidence such as design
+[28:19] substantiation is appropriate to the
+[28:21] robustness and extend the associate
+[28:26] risk so case study three we'll talk
+[28:29] about today is uh the Canadian based
+[28:31] terrestrial energy mod salt reactor uh
+[28:34] and the preliminary safety analysis and
+[28:36] citing
+[28:39] report so risc were involved in
+[28:41] developing and authoring the the molten
+[28:44] salt reacted vendor design review for
+[28:47] phase one and phase two submissions to
+[28:49] the cnsc and this was for the Darlington
+[28:52] site um so some of the challenges behind
+[28:57] this so it's a first of a Kind Advanced
+[28:59] reative design so there's little
+[29:01] precedent and failure data associated
+[29:04] with that um it uh it had some novel
+[29:07] challenges to model passive sa Safety
+[29:09] Systems and failure modes of the the
+[29:12] safety systems such as the reactive
+[29:13] vessel itself uh it was the first
+[29:15] reactor in Canada to go through the vdr
+[29:17] assessment with the cnsc and the concept
+[29:20] design was changing so we had those
+[29:22] modifications coming in so constant
+[29:24] change in design uh and which could
+[29:26] often significantly AFF affect the
+[29:29] safety analysis that was done uh it also
+[29:32] was set in a scene where changing there
+[29:34] were changes in the regulatory regime
+[29:36] especially sort of security side of
+[29:37] things and the developing of SMR
+[29:39] guidance from Canadian standards point
+[29:41] of view but also from the
+[29:43] cnsc so there was a significant
+[29:45] opportunity here with this sort of
+[29:47] safety analysis to apply a risk informed
+[29:49] design uh so the early development of
+[29:52] PSA uh was able to feed into the design
+[29:54] options and Analysis of requirements and
+[29:56] name and demonstrate you know secure by
+[29:59] Design and also safeguards by Design
+[30:04] principles and then the last case study
+[30:06] that we'll talk about today is size will
+[30:08] be so size will be is an operating pwr
+[30:12] site and we talk about replacement of
+[30:14] the condensate tanks and the case behind
+[30:18] that so for those not aware so
+[30:20] condensate sanks or csts uh they're
+[30:23] important structures for temporar
+[30:24] storing con condensed steam before going
+[30:26] into the steam generator after it
+[30:29] returns from the turbine in a
+[30:30] pressurized water Rector at
+[30:32] pwr now some of the challenges here so
+[30:35] this was development of a safety case
+[30:38] strategy first off before even any of
+[30:40] the analysis was done and then looking
+[30:43] at the safety functional requirements
+[30:45] and substantiation reports for this
+[30:46] condens tank so this was replacement of
+[30:49] the tanks the critical
+[30:51] infrastructure so they have to be
+[30:54] maintained and still still operational
+[30:56] while the replacement is going on and
+[30:58] this required multiple submissions to
+[31:00] the regulator covering construction
+[31:02] Foundation deconstruction tanks pipe
+[31:06] workk uh across the board a lot of
+[31:07] different areas uh and then then
+[31:09] demonstration of nuclear safety during
+[31:12] construction where you've got new tanks
+[31:13] adjacent to existing and operating plant
+[31:17] uh has a qualification for extended feed
+[31:20] water pipe work and then development of
+[31:22] a commissioning plan that aligns with
+[31:24] tight time scale so this was an
+[31:25] operating plant and this demonstrates
+[31:28] you know some of the things we were
+[31:29] talking about control of modifications
+[31:31] control of impact on adjacent plant and
+[31:34] then multiple submissions to the
+[31:37] regulator so where do we see the future
+[31:40] of safety analysis and what areas can we
+[31:42] focus
+[31:44] on excuse
+[31:50] me firstly we need to note that you know
+[31:54] in addition to the new build and
+[31:55] operations there is a sign significant
+[31:57] decommissioning problem worldwide um
+[32:01] with the number of reactors already in
+[32:03] decomission decommissioning and an aging
+[32:04] Fleet so we have 70% of reactors
+[32:06] worldwide are older than 30 years 25% of
+[32:10] reactors are older than 40 years uh this
+[32:13] problem is is only going to get bigger
+[32:15] so safety commissioning activities must
+[32:18] be completed successfully in orders for
+[32:19] new reactors to be constructed and we
+[32:21] need to maintain that stakeholder
+[32:23] support so if we don't have the
+[32:24] stakeholder support and we can't show as
+[32:27] an industry that we can actually
+[32:28] decommission reactors we're never going
+[32:29] to move into a future safety
+[32:33] world so like I said not only the demand
+[32:35] for decommissioning will increase um but
+[32:39] also we have to keep new build in mind
+[32:41] and how we successfully decommission is
+[32:44] and we should be under no Illusions the
+[32:46] decommissioning phase in nuc industry is
+[32:48] very different to the previous AG so the
+[32:50] hazards might be lower but the
+[32:51] challenges are
+[32:54] unique what can we bring to that
+[32:57] decommissioning problem uh so safety
+[33:00] cases uni decommissioning need to evolve
+[33:02] to the unique challenges of shutting
+[33:04] down reactors and safely dismantling
+[33:06] nuclear facilities uh the evolution of
+[33:09] safety cases or safety analysis
+[33:12] typically involves some of the key
+[33:15] considerations we've put here so
+[33:16] removing of safety systems that we could
+[33:19] potentially erode defense in depth so we
+[33:21] need to keep that in mind that things
+[33:23] that were claimed during operations
+[33:25] perhaps now we are going to start
+[33:28] removing but we need to look at the
+[33:29] vents in depth we may introduce new
+[33:31] activities and Associated hazards so
+[33:33] we're going to be breaking into areas
+[33:34] that perhaps were never intended to be
+[33:36] broken into we're going to be removing
+[33:38] waste that was planned for very longterm
+[33:40] storage or was never planned for
+[33:43] retrieval accurate characterization of
+[33:45] radioactive waste so a lot of these
+[33:47] plants that built in the 60s and 70s
+[33:49] that we need accurate characterization
+[33:51] data of what is actually put in some of
+[33:53] these vaults of storage areas and it's a
+[33:56] focus on Waste Management opposed to
+[33:58] power operations so it's a different
+[33:59] mindset you know we are we are taking
+[34:01] things apart we are knocking things down
+[34:03] we are managing the waste opposed to
+[34:05] continuous
+[34:06] operations and then things like periodic
+[34:09] safety reviews so looking at the state
+[34:10] of the plant periodically and revising
+[34:13] that safety
+[34:14] analysis and then wider considerations
+[34:16] we've got an aging Workforce you know
+[34:18] the operations ceased we may have people
+[34:21] retiring people leaving um we have a
+[34:24] knowledge drain aging plant upkeep
+[34:26] maintenance and then challenges of waste
+[34:28] retrieval so I was talking to Arthur
+[34:30] before this presentation and um I think
+[34:32] the CNS last year gave a presentation
+[34:34] where they said they needed 5 to 10,000
+[34:37] new Engineers just for Canadian nuclear
+[34:40] industry over sort of the next decade so
+[34:43] that is a lot of people to bring in a
+[34:45] lot of
+[34:48] Engineers so wider challenges and uh the
+[34:52] future of safety
+[34:53] analysis so we've got challenges from
+[34:56] first of kind safety assessments for
+[34:58] novel works for smrs for new reactor
+[35:00] designs and the challenges around
+[35:03] continued operations as well as well as
+[35:05] waste management and
+[35:07] characterization so what are some of the
+[35:09] evolving or new tools of methodology
+[35:11] that we can look at to bring to some of
+[35:13] these new designs and these new problems
+[35:15] even in operations and decommissioning
+[35:17] world so deterministic and faultry
+[35:20] Analysis um we've talked a little bit
+[35:22] about deterministic assessment and how
+[35:24] that can screen out faults but also
+[35:25] problemistic risk side of things that
+[35:28] integration of human factors so
+[35:30] something that was not considered in
+[35:32] sort of the 1960s 1970s design of human
+[35:35] factors and ergonomics and safety claims
+[35:37] behind operator interactions we can
+[35:39] bring that into the design but also into
+[35:41] the safety
+[35:42] analysis Safety and Security concerns so
+[35:45] that's something that we see more and
+[35:47] more in safety analysis and the
+[35:49] associated cases that uh a lot of these
+[35:52] sort of sites are lower staffings and
+[35:55] lower levels of securities we don't have
+[35:57] armed guards etc etc so why why is
+[36:00] what's the what's the safety
+[36:02] justification about that and a holistic
+[36:04] approach to uh decommissioning
+[36:06] activities so when we say holistic
+[36:08] approach to decommissioning activities
+[36:09] what we mean is that they then start to
+[36:11] consider environmental impacts
+[36:13] industrial Safety Not Just nuclear
+[36:16] radiological uh the use of AI and
+[36:18] machine learning to identify potential
+[36:20] safety risks in in
+[36:23] activities and then the the use of
+[36:25] digital safety cases so and we'll talk a
+[36:28] little bit more about that in the next
+[36:31] coming
+[36:32] slides and then carrying on so the The
+[36:35] Wider challenges and opportunities for
+[36:37] us going forward Regulatory Compliance
+[36:39] so evolution of the regulatory regime
+[36:41] funding uh funding for new build but
+[36:44] also for decommissioning activities and
+[36:46] ensuring that that the analysis we do is
+[36:48] fit for purpose and there is value in
+[36:50] that in that safety
+[36:52] analysis um we talked a little bit about
+[36:55] the human resource and the Staffing to
+[36:57] actually continue operating some of
+[36:59] these plants but also moving into sort
+[37:00] of the new world U we've got an aging
+[37:03] infrastructure we need to look at
+[37:06] emergency preparedness from those sort
+[37:09] Legacy hazards and then the regulatory
+[37:11] landscape so risk informed regulation
+[37:13] where prioriti those safety critical
+[37:15] issues and then we look at deterministic
+[37:17] and probalistic risk assessment possible
+[37:20] flexible licensing strategies continuing
+[37:22] that stakeholder engagement throughout
+[37:25] the whole process of that we talked
+[37:27] about steps 1 to seven but also that
+[37:29] wider International collaboration so
+[37:31] sharing of knowledge with best
+[37:36] practice so just to start start to wrap
+[37:39] up a little we'll talk about the future
+[37:41] safety analysis and we'll just pick on a
+[37:42] couple of those key areas that I talked
+[37:44] about
+[37:46] before so namely we'll talk about
+[37:50] electronic live safety cases or E safety
+[37:52] cases um which is very nicely
+[37:54] demonstrated by our Legends of Rick risk
+[37:57] Tech here so you must be our new
+[37:59] electronic safety case officer I hope he
+[38:01] doesn't look like that but we'll talk
+[38:02] about what an e safety case actually
+[38:05] looks like uh we'll talk about
+[38:07] integration of protection measures and
+[38:09] the claims from safety
+[38:12] analysis we'll talk about
+[38:13] operationalizing a case and engaging the
+[38:16] workforce and then a succinct and uh
+[38:20] scalable safety analysis and this is all
+[38:23] while still engaging with that regulator
+[38:26] the key stakeholders and then learning
+[38:28] from the from the wider
+[38:33] industry so electronic safety case or an
+[38:35] e safety case concept has been around
+[38:37] for a long time um it's struggled to
+[38:39] gain widespread traction perhaps because
+[38:42] of its perceived complexity in the past
+[38:45] um and the the need for bis spoke
+[38:47] software in reality these days we see
+[38:50] sort of electronic safety cases with
+[38:52] relatively simple software and making
+[38:54] them a lot more accessible but it's
+[38:56] purpose and the information presented
+[38:59] Remains the Same as a traditional
+[39:01] traditional safety analysis I.E to
+[39:03] describe the case for safety um for
+[39:05] example identifying the most significant
+[39:07] hazards and controls available to ensure
+[39:10] the risks are acceptably low uh it
+[39:12] includes safety critical equipment and
+[39:15] human actions that need to be taken uh
+[39:17] the key difference between sort of your
+[39:19] stack of paper though and your e- safety
+[39:21] cases that it's interactive you know the
+[39:23] diagram that we've got here you can see
+[39:25] that you can click link
+[39:27] this means you can navigate you can
+[39:28] connect to the information uh so this is
+[39:31] a risktech example it's available on
+[39:34] sort of an iPad or an iPhone sort tablet
+[39:36] side of things and the idea is it's
+[39:38] accessible anywhere on site and you can
+[39:41] just click and see the relevant
+[39:42] information but in developing that case
+[39:45] we need to say who are the users you
+[39:47] know who who needs what information and
+[39:50] what level how is that information
+[39:52] accessed so the level of sophistication
+[39:55] interactivity can be tailored for an e
+[39:57] safety case and to suit the organization
+[40:00] intended use so for example if we were
+[40:03] pushing uh producing an e safety case
+[40:05] for submission to the regulator they
+[40:07] would focus on sort of the key hazards
+[40:10] uh and leading through the arguments to
+[40:11] show that they are a lab Ora whereas an
+[40:14] operator may be more interested in
+[40:16] understanding the day-to-day critical
+[40:17] context of the day-to-day roles you know
+[40:19] why shouldn't I push that button why do
+[40:20] I need to push that button why is that
+[40:22] shielding there what's protecting
+[40:25] me
+[40:28] so in order for a safety case to be
+[40:31] effective the information and the
+[40:33] document and any supporting document
+[40:35] studies need to be available to the
+[40:37] people who need to use them so the
+[40:39] protection measure claims are key so
+[40:41] managers will need to see an overview
+[40:44] why what protection measures they've got
+[40:45] claimed out on plant Engineers will need
+[40:48] to see the details under their relevant
+[40:49] discipline or their job and understand
+[40:52] why the things that they've got in their
+[40:53] area are important while where they
+[40:55] claimed back to that safety analysis so
+[40:58] that's where sort of e safety case comes
+[41:00] in they can trace that golden thread
+[41:02] back to that safety analysis you know
+[41:04] why is it important that I push this
+[41:05] button when I push this button because
+[41:07] it does x y and Zed and it's claimed in
+[41:08] the safety analysis and that all links
+[41:10] back to our license to
+[41:12] operate so further barrier management
+[41:15] allows those responsible for managing
+[41:17] and maintaining the barriers to
+[41:19] understand and record progress so for
+[41:22] future developments in safety analysis
+[41:25] we see sort of the use of Bai software
+[41:27] to visualize safety measures controls
+[41:29] but we also see an integration of
+[41:32] Maintenance Management systems and
+[41:33] barrier auditing as well into that sort
+[41:36] of protection
+[41:39] controls and then operationalizing your
+[41:43] safety case so engaging your Workforce
+[41:46] so once that case is delivered um there
+[41:49] is an opportunity to truly embedded in
+[41:51] day-to- dat operations and we need to
+[41:52] think about how do I use it and what's
+[41:54] expected of me so the aim of that
+[41:57] operation Ling is to provide the right
+[41:58] information to the right people in the
+[42:00] right way uh so what a technician might
+[42:03] might need to be aware of or understand
+[42:05] is quite different to what the
+[42:06] supervisor might need to be so we look
+[42:08] at sort of role a roll out at level one
+[42:11] would be an awareness for for the sites
+[42:13] of posters Etc um leaflets Etc level two
+[42:17] would be an understanding of those
+[42:18] safety critical roles and more specific
+[42:21] targeted training so it would depend on
+[42:22] what your role is and what what you're
+[42:24] doing and then level three of knowledge
+[42:25] will be like detailed copies of the case
+[42:28] and something that you're using day in
+[42:30] day out so if if they're unsure of
+[42:33] something they need to know why there's
+[42:34] a claim in there or why there's an
+[42:36] assessment in there then they can look
+[42:37] it up within the case
+[42:41] itself so succinct safety analysis we
+[42:44] talked a little bit about this learning
+[42:46] from Nimrod um the basic function of a
+[42:49] safety case document is to provide that
+[42:50] information to the stakeholders and
+[42:52] demonstrate that you are being safe and
+[42:56] your operations as is kindly
+[42:57] demonstrated by our Legend of rist tech
+[42:59] here so the ministry would like to know
+[43:01] why all this paper needs to be carried
+[43:02] in the safety case they very similar to
+[43:04] the Nimrod giant stack of paper not an
+[43:07] operational safety
+[43:09] case um so the problem we've seen in the
+[43:13] past is it can can have safety cases
+[43:15] that are very large so they're very
+[43:16] large difficult difficult to navigate
+[43:19] and this leads to a concept of that sort
+[43:21] of paper exercise you know as the legend
+[43:23] of rch is showing very well here um some
+[43:26] of the best safety cases in reality have
+[43:28] a relatively small amount of information
+[43:30] and they make reference to detailed
+[43:31] reports so they reference out to that
+[43:33] information rather including into it
+[43:35] that comes back to that shaped safety
+[43:39] case and then finally scalability so the
+[43:42] time and effort spent producing a case
+[43:44] should be proportionate to the risk so
+[43:46] we talked a little bit about that
+[43:47] earlier with sort of our screening
+[43:49] things out but it should be
+[43:50] proportionate to the risk presented by
+[43:52] facility and the operation so a small
+[43:54] plant with a high fatality potential may
+[43:56] need more effort than a very large plant
+[43:58] with a low fatality potential and we
+[44:00] shouldn't be afraid to screen out faults
+[44:02] with justification in documentation so
+[44:04] rather than doing that paper exercise we
+[44:06] can screen things out we just need to
+[44:07] justify and document like that and then
+[44:11] working on that culture where operators
+[44:12] believe that every study needs to be
+[44:14] completed so we do need to do a safety
+[44:17] analysis but what is that level of rigor
+[44:19] and justifying
+[44:24] why okay so starting to wrap up now
+[44:29] so we'll just talk about some of the
+[44:31] safety analysis conclusions for today um
+[44:34] like Arthur said you'll have a copy of
+[44:36] this presentation afterwards and if
+[44:37] there's any sort of things that I've
+[44:39] rushed over today we can please feel
+[44:41] free to reach out afterwards but
+[44:43] successful safety analysis for
+[44:45] nuclear so we need to embrace uh a
+[44:49] dynamic safety analysis strategy across
+[44:51] our nuclear operations um we need to
+[44:54] note that that nuclear decommission
+[44:55] missioning is a challenge as well as
+[44:57] operations and new build uh and Legacy
+[45:00] is going to be a growing problem across
+[45:02] the world in terms of sort of the the
+[45:04] more plant and the challenges presented
+[45:07] behind that and to ensure that they are
+[45:09] safely cost effectively And Timely
+[45:11] completed otherwise no one is going to
+[45:12] give money for new operations if we
+[45:15] can't decommission the old ones and then
+[45:18] that good practice and lessons Le can
+[45:19] help us meet those challenges so for
+[45:22] every stage of life cycle for a plant um
+[45:25] we can look at sort of early Gathering
+[45:28] of critical information as part of that
+[45:31] scaled
+[45:32] approach and we can use some of that
+[45:36] wider learning and sharing of worldwide
+[45:38] industry so some of the lessons learned
+[45:40] from history that we we've touched on
+[45:42] today we've got that scaled approach to
+[45:44] safety assessment from sort of nimrod
+[45:47] and then the continuous Improvement and
+[45:49] Analysis and assessment process so learn
+[45:51] using new techniques using um new
+[45:55] methodologies using the new technology
+[45:57] advancements so Ai and machine learning
+[46:00] that greater regulatory alignment
+[46:02] guidance so working closer with the
+[46:04] regulator but also that International
+[46:05] collaboration so the cnse working with
+[46:08] the NRC and the RNR uh across the world
+[46:11] on on aligning especially where designs
+[46:13] of new reactors are sort of being
+[46:15] proposed across the world now and then
+[46:17] continued stakeholder engagement through
+[46:19] the process so we maintain that buying
+[46:22] from not just our regulator but our
+[46:23] stakeholders on-site and offsite to show
+[46:26] show that we're doing a good job with
+[46:27] safety analysis and case production and
+[46:30] then use of new methodologies to we've
+[46:32] talked about a little bit for hazard
+[46:34] identification and then finally the use
+[46:36] of digital sa safety cases especially
+[46:38] with an aging plant and a Workforce you
+[46:41] know that knowledge drain is real and it
+[46:43] is going out the door so when we have
+[46:45] that sort of use of a digital safety
+[46:47] case where we have that accessible
+[46:49] knowledge it will be beneficial in good
+[46:51] practices going
+[46:54] forward okay then that is the end of our
+[46:57] presentation for today I've rattled
+[46:59] through a few things um some of them are
+[47:01] a little bit high level uh there's my
+[47:04] contact details on there as along with
+[47:05] our business development manager and I
+[47:07] will hand back to Arthur but please feel
+[47:11] free to reach out if there are any
+[47:14] question let me stop this one all right
+[47:17] perfect great thank you very much Chris
+[47:19] it's a great presentation so uh for any
+[47:23] questions I just remind the audience
+[47:24] that you can uh post post them within
+[47:26] the chat um and you can also send them
+[47:28] to me privately if you if you don't want
+[47:30] them being a uh uh to for for your name
+[47:32] to be to be known for the for the actual
+[47:34] question um so the the first one I have
+[47:37] here for you Chris uh is regarding your
+[47:39] slides um do you want them do you want
+[47:42] it just for people if they have
+[47:43] questions they want a copy of your
+[47:44] slides they can reach out to you you
+[47:45] think that's probably better uh
+[47:48] certainly they can do both so I'm quite
+[47:50] happy for them to reach out to me
+[47:52] directly or I think Laura who's the CNS
+[47:54] host today is recording as well so they
+[47:56] have access both but yeah um I can put
+[48:00] my details back up or whatever they like
+[48:03] okay perfect so yeah so if anybody if
+[48:05] anybody would like a copy of the the
+[48:06] slides they can reach out to Chris and
+[48:07] then of course the recording itself will
+[48:09] be will be up on the CNS site um good
+[48:12] good good so I guess I'll I'll just
+[48:14] start off by asking a question myself so
+[48:16] I'm you know one thing you talked about
+[48:19] a little bit was the um uh sort of the
+[48:21] aspect of the vendor design review um so
+[48:25] this is you know something that we've
+[48:26] we've seen the CNC Implement and and
+[48:29] trest real energy was the first ones out
+[48:30] the door to submit for that um I guess
+[48:33] in terms of that process did you find
+[48:36] that the significant that that the
+[48:39] process this sort of changes in terms of
+[48:41] the actual vendor modifications um were
+[48:45] a um it was easy to accommodate in that
+[48:47] overall process when it come when it
+[48:48] came to building the safety case for the
+[48:50] for the vendor design review or is that
+[48:52] something that sort of the the overall
+[48:53] process is a little bit cumbersome for
+[48:56] I think looking at terrestrial energy I
+[48:58] mean they were unsuccessful
+[48:59] unfortunately at Darlington for their
+[49:00] reactor design but I think it was a
+[49:03] learning process um but I think the
+[49:05] process did accommodate it quite well
+[49:07] but I think it is those challenges going
+[49:10] forward of how do you cope with changes
+[49:12] in the design as things progress and I
+[49:15] think things will get better U and we
+[49:18] will get better at sort of and analyzing
+[49:21] new designs and sort of new proposals
+[49:23] and things like that but I think the
+[49:25] process did work quite well there um but
+[49:28] certainly it is a challenge from sort of
+[49:30] here's my Baseline design and there are
+[49:32] going to be things that change and it's
+[49:34] how do you control those modifications
+[49:36] how do you control those changes
+[49:37] especially as you're going through a
+[49:38] design process but that all forms part
+[49:41] of that sort of safety analysis and um
+[49:44] your internal procedures for
+[49:46] modifications
+[49:49] controls Fair um so I guess I'll take
+[49:52] the next question here and this is maybe
+[49:53] one with a little bit more of an
+[49:54] international Outlook so a lot of risk
+[49:57] text work um on the decommissioning
+[49:59] cases um are are done over in Europe so
+[50:02] the UK and the Netherlands or Norway are
+[50:05] the two examples that you brought up um
+[50:07] so in Canada we've only just relatively
+[50:11] recently gotten some clarification on
+[50:12] how sort of the ownership process will
+[50:15] work for intermediate level waste um
+[50:17] which is of course a a large sort of
+[50:18] consideration when it comes to
+[50:19] decommissioning activities um do you
+[50:22] think that from um is there less that
+[50:25] Canada should be drawing from from some
+[50:27] of these other cases I'm particularly
+[50:29] thinking of something sort of like the
+[50:31] uh the magnox case in the UK where
+[50:33] there's lots of a um uh sort of
+[50:35] experience they've got with with
+[50:36] decommissioning an intermediate level
+[50:38] waste
+[50:39] repositories yeah certainly I know I
+[50:42] mean they all face the same challenges
+[50:44] magnos is a little bit unique in that
+[50:46] they dissolved some of their fuel in the
+[50:48] 1980s and stuff so they've got some
+[50:50] sludgy plutonium loaded waste so their
+[50:52] sores have to be a little bit more
+[50:54] shielded and robust for certain areas
+[50:56] and certain waste streams but yeah there
+[50:58] are lessons to be learned especially
+[50:59] with things like the Deep geological
+[51:01] disposal facilities so um Europe is a
+[51:04] little bit probably ahead of Canada that
+[51:06] on the moment and I think they are like
+[51:08] the NWO is having discussions with the
+[51:10] relevant agencies in the in Europe on
+[51:13] sort of the lessons they can learn from
+[51:15] that from the safety analysis point of
+[51:16] view and the sort of hazards that
+[51:17] they're facing um for long-term storage
+[51:20] but yeah definitely um for sort of
+[51:23] interim storage it depends on the waist
+[51:25] streams a little bit but there are
+[51:26] lessons to be learned on sort of package
+[51:29] container package design and things like
+[51:30] that I think the UK and sort of Germany
+[51:33] have gone through that pain of sort of
+[51:35] package design for interim storage and
+[51:38] the likes of sort of Canada can learn
+[51:40] from that
+[51:42] definitely that's fair one I guess one
+[51:45] question that sometimes comes up is the
+[51:46] sort of the question of package design
+[51:48] for for intermediate versus long-term
+[51:50] storage for particularly for something
+[51:52] like intermediate level waste um is this
+[51:55] is is something where you think that
+[51:56] there's sort of a a direct lesson a uh
+[51:59] to be to be drawn from in terms of how
+[52:01] best to sort of stagger that for for
+[52:03] climbing yeah definitely I think because
+[52:06] if you look at sort of like the German
+[52:08] case they sort of ducked our cast IR
+[52:10] containers for intermediate level waste
+[52:12] and they they will sort of put them in a
+[52:14] salt mine and they're grouted in whereas
+[52:16] the UK is storing them above ground for
+[52:18] 50 to 100 years and then wanting to to
+[52:21] sort of dispose of them because they
+[52:22] don't have a a disposal facility for
+[52:24] long long longterm storage at the moment
+[52:28] um so the safety analysis is is
+[52:30] different if we bring it it from that
+[52:31] sort of side of things you you then need
+[52:33] to look at a package that's going from
+[52:35] the site to the disposal facility that's
+[52:38] a relatively straightforward assessment
+[52:40] whereas magnox is saying actually we
+[52:42] want to keep it for 50 to 100 years
+[52:44] above ground before we put it in in into
+[52:46] our disposal facility that we don't know
+[52:48] what it's going to look like yet so you
+[52:50] have to write a case and you have to do
+[52:52] an analysis based on some assumptions
+[52:54] for the future but also noting that
+[52:56] you've got a 50 to 100e storage problem
+[52:59] for a container that perhaps wasn't
+[53:00] really designed to just be stored above
+[53:02] ground for 50 to 100 years yeah okay we
+[53:06] we're getting some U some good questions
+[53:08] in the chat here um so from a uh I'll
+[53:11] start with I'll start with you Thomas um
+[53:14] so Thomas really asks to find that nucle
+[53:17] uh that the nuclear industry uh adopts
+[53:19] more conservative assumptions in
+[53:20] implementing this methodology than other
+[53:22] industries that you have described uh
+[53:24] sorry the first sort of part of his
+[53:25] comment is I find that all the different
+[53:28] Hazard identification methodologies come
+[53:29] down to an expert Judgment of a whether
+[53:32] a system will or will not fail in a a
+[53:34] given credible scenario due to limited
+[53:36] publicly available Opex information and
+[53:39] um in your experience do you find that
+[53:40] the nuclear industry has a more
+[53:42] conservative Outlook when it comes to
+[53:43] that that that a professional
+[53:46] judgment yeah I would probably say there
+[53:48] certainly is a little bit on that so
+[53:50] there are various reliability databases
+[53:52] that we can look at for failure rates
+[53:54] and things like that we have have a
+[53:55] reasonable amount of historic data for
+[53:57] nuclear operations so in that side of
+[53:59] things it's a little bit more than
+[54:01] engineering judgment it's looking at you
+[54:02] know how often is a crane a nuclear
+[54:05] rated crane failed things like that and
+[54:06] we can we can then apply some numbers
+[54:09] and then if we look at sort of things
+[54:10] like even like human factors you know we
+[54:12] we could say well we all make an error
+[54:15] and everything goes wrong and we're very
+[54:17] conservative but we can actually do some
+[54:19] more detailed calculations behind that
+[54:21] and actually substantiate the claims
+[54:23] we're putting on it so would I say that
+[54:25] slightly more conservative than maybe
+[54:26] like oil and gas and Aerospace I I would
+[54:29] say it's proportionate to the level of
+[54:30] Hazard you know um so I think that's
+[54:34] probably the
+[54:35] best way I can justify it
+[54:39] um the example with Nimrod with the mod
+[54:42] with it being a paper based
+[54:45] exercise that you know as tragic as that
+[54:48] accident was it's one aircraft loss and
+[54:50] and with with nuclear if we have an
+[54:52] incident we're talking of sort of
+[54:53] hundreds to thousands of potentially
+[54:55] impacted and the long-term effects from
+[54:58] sort of contamination and things like
+[54:59] that so it's proportionate to the level
+[55:01] of Hazard but we do have the ability to
+[55:04] substantiate stuff more than just sort
+[55:07] of saying well I think it's going to
+[55:08] fail um because I've worked here for 40
+[55:11] years and you know a little bit like one
+[55:13] of those wrist Tech diagrams and rist
+[55:14] Tech Legend you know it's never gone
+[55:16] wrong to this point so therefore it's
+[55:18] fine it's it's more than that it's very
+[55:22] interesting especially the the the
+[55:23] parallels to the um aviation industry I
+[55:26] think is is one that often gets brought
+[55:27] up um for for good reason um okay
+[55:30] another question here from bill um so I
+[55:33] think this is referring to my some one
+[55:34] of my previous questions about the waste
+[55:36] dreams so um what are the current
+[55:38] International thoughts on disposal of
+[55:41] waste contaminated materials I think
+[55:43] Canada was intending a deep storage
+[55:45] recoverable for future processes that uh
+[55:47] may be developed are most countries
+[55:49] thinking in a similar way um and then he
+[55:52] has a sort of a followup uh what about
+[55:53] New Concepts uh for transmutation to
+[55:55] stable elements um probably high high
+[55:58] level materials only um so I think
+[56:00] that's some of the work we've seen
+[56:02] lasers one on a would maybe some
+[56:03] thoughts on on
+[56:05] that yeah I mean CNL gave a presentation
+[56:08] yesterday lunch and learn on some of
+[56:09] their sort of insitu disposure for some
+[56:11] of their early reactor designs and I
+[56:13] think that is they have their near
+[56:15] surface disposal facility which just
+[56:16] been approved but also looking at sort
+[56:18] of test reactor disposal in situ so
+[56:21] that's probably the most relevant for
+[56:23] sort of Canadian side of things um the
+[56:26] other one I've worked on is Australia s
+[56:27] Anto they they have a similar sort of
+[56:30] insitu disposal at the moment because
+[56:31] they don't have a root for anything so
+[56:33] they've got a couple of test reactors
+[56:35] they don't have a root for disposal at
+[56:37] the moment so it's a lot of insitu thing
+[56:40] with regards sort of Europe we see sort
+[56:41] of vitrification side of things so sort
+[56:44] of saying about reuse of things so
+[56:45] turning things into glass for long-term
+[56:47] storage um processing of waste even
+[56:50] metal recycling so metal melt on some
+[56:52] lowlevel contaminated things and then
+[56:54] reused in the nuclear industry again so
+[56:57] that's probably the best examples I can
+[56:59] think of of the top of my head okay fair
+[57:01] enough it's sort of a um I think one
+[57:03] question that sometimes comes up in my
+[57:05] mind is if some of these SMR designs
+[57:06] will end up using insu um disposal as
+[57:09] part of their decommissioning case um
+[57:11] but I think that's sort of an open an
+[57:13] open question in many ways um the a
+[57:17] question here from a Paul citan so Chris
+[57:21] uh in predictions of the probability of
+[57:23] worker or public fatality
+[57:25] are they ever calibrated using actual
+[57:29] deaths um so yes they are so there will
+[57:32] be an acceptable level of risk basically
+[57:34] for site operations so that might be one
+[57:37] fatality in sort of every 10,000 members
+[57:39] of the public or something from from
+[57:41] normal operations and that will come
+[57:43] down from sort of icrp guidance so icrp
+[57:46] will say for every cver that we give
+[57:49] someone the you know there'll be 5% of a
+[57:52] chance of death or five deaths
+[57:53] effectively from that so that level of
+[57:55] risk for site operations will feed down
+[57:58] from that so they they are based on
+[58:00] historical sort of things like Hiroshima
+[58:02] nuclear accidents things like that so
+[58:05] yeah they they're best on based on the
+[58:07] best available data that icrp guidance
+[58:10] and you'll see that worldwide that that
+[58:11] will filter down into sort of CNC
+[58:13] regulations even the NRC and then
+[58:16] European regulations as well okay good
+[58:19] good good just to sort of reminder
+[58:20] people we're going to we're going to go
+[58:22] to the sort of the the top of the hour
+[58:24] and then we'll we kind of cut things off
+[58:25] there but yeah we're getting a lot of
+[58:27] good questions in the chat so another
+[58:28] one from Alex C in your experience what
+[58:31] elements of performing a safety case
+[58:33] caused the greatest delay and how could
+[58:35] these be improved oh good question what
+[58:39] elements cause I think it's probably
+[58:41] that transition I've seen from
+[58:43] operations to decommissioning so where
+[58:46] um to use a ukan ISM we would say you do
+[58:49] a Rolls-Royce job of the of the safety
+[58:51] case for a decommissioning world and in
+[58:53] reality that level of Hazard isn't as
+[58:56] high and it's it's that mindset that
+[58:58] transition from operations to
+[59:00] decommissioning where you have to Pro
+[59:03] present a Le present a case but with a
+[59:06] proportionate hazard assessment so
+[59:08] that's probably the biggest delay I
+[59:09] would say is um seeing that transition
+[59:13] across um with regards sort of
+[59:15] operations or new safety cases it can be
+[59:18] the major delay can be the changes in
+[59:20] design so if the design isn't Frozen um
+[59:23] and if that keeps evolving that can
+[59:25] cause delays in the safety analysis
+[59:26] going forward but probably those are the
+[59:29] two that sort of spring to mind from
+[59:30] recent
+[59:31] experience fair enough so have another
+[59:34] good very topical question here from a
+[59:36] um of Daniel a uh he asks can you
+[59:39] provide some examples of the
+[59:41] applications of AI machine learning on
+[59:44] the development of these cases and what
+[59:46] are the regulations supporting the use
+[59:48] of these
+[59:50] Technologies yeah so probably the only
+[59:53] real one I've seen example of at the
+[59:54] moment is external events so releases
+[59:57] offsite and looking at sort of AI sort
+[59:59] of interface to look at how can actually
+[1:00:02] an off-site release so if you have an
+[1:00:03] accident on site you assume a plume goes
+[1:00:06] x y and Zed and members of the public
+[1:00:08] are exposed Etc but actually using sort
+[1:00:12] of AI and machine learning to look at
+[1:00:14] the direction of that plume the
+[1:00:15] likelihood of it and more where will
+[1:00:18] that actually go um with regards sort of
+[1:00:21] regulation of it I'm not up to speed at
+[1:00:24] the on sort of where the cnse stands on
+[1:00:26] it I know that we've had some
+[1:00:28] discussions about bringing in machine
+[1:00:30] learning and AI side of things but it's
+[1:00:32] that justification again for how you
+[1:00:36] know if you're going to use machine
+[1:00:37] learning in AI why is it appropriate or
+[1:00:39] why is it giving you a better answer or
+[1:00:40] Worse answer than what you had before
+[1:00:42] but primarily I've seen it used for
+[1:00:44] external hazards so looking at off-site
+[1:00:48] releases okay so really bleeding edge
+[1:00:50] stuff there in terms of what you know
+[1:00:51] how this might can play out um you know
+[1:00:54] I'm sure that'll be talked about in the
+[1:00:55] years so another question from a mitch
+[1:00:57] Meyer uh it's a relatively new process
+[1:01:00] but is there an example of a Canadian V
+[1:01:02] process leading to
+[1:01:04] licensing sorry can you say that one
+[1:01:06] again Arthur sorry it's a um he's asking
+[1:01:09] if the um uh the Canadian vdr process
+[1:01:12] has ever actually led to to
+[1:01:14] licensing oh so yeah so the darington um
+[1:01:18] Tei one that I discussed today didn't
+[1:01:20] they didn't get selected so that didn't
+[1:01:22] go forward so um I can't speak to um
+[1:01:26] another successful one at the moment
+[1:01:28] that we've been involved with directly
+[1:01:30] I'm
+[1:01:30] afraid okay fair enough um it maybe a
+[1:01:33] little bit outside your whe house we're
+[1:01:35] getting a last couple of questions in
+[1:01:37] here um unit PSA currently um important
+[1:01:41] topic uh this is interesting um one from
+[1:01:45] Alex so is it is uh multiple unit PSA
+[1:01:48] currently an important topic in
+[1:01:51] Canada multiple unit PSA so interesting
+[1:01:55] interesting question um so I would say
+[1:01:59] that yeah it's definitely a
+[1:02:00] consideration isn't it looking at some
+[1:02:02] of the designs going forward and some of
+[1:02:04] the proposals that are coming in at the
+[1:02:06] moment the sort of SMR designs that that
+[1:02:08] we've been looking at are sort of single
+[1:02:10] unit PSA sort of side of things but
+[1:02:13] certainly I think it will come into play
+[1:02:15] uh depending on the sighting and the
+[1:02:16] location and whether even SMR side of
+[1:02:20] things but even full scale reactor new
+[1:02:22] design you see in the us as well um so
+[1:02:24] yeah I think it will come into
+[1:02:26] play okay fair enough I'm going to take
+[1:02:29] one last question and this is going to
+[1:02:30] be sort of a combination of what bill
+[1:02:32] has asked here and then what Mel has
+[1:02:34] asked and this is in regards to sort of
+[1:02:36] Workforce um a general sort of training
+[1:02:39] we talked about needing 5,000 new
+[1:02:41] Engineers um on on the job um sort of
+[1:02:44] Bill's comment are the our retiring
+[1:02:46] workers being effectively listened to um
+[1:02:49] when it comes to that transfer of
+[1:02:50] knowledge and Mel's a um comment here is
+[1:02:53] is a uh
+[1:02:55] um when it comes to sort of the transfer
+[1:02:57] of knowledge so um you mentioned 5,000
+[1:03:00] new Engineers are needed in nuclear uh
+[1:03:02] my own company is experiencing that with
+[1:03:04] many new Engineers being hired from
+[1:03:05] University and the numbers uh uh an
+[1:03:08] experienced Engineers supervising these
+[1:03:10] decreasing dramatically um so you're
+[1:03:13] seeing a sort of a ratio in Balance new
+[1:03:15] Engineers out of uni do not have asme
+[1:03:17] code knowledge or a uh n destructive
+[1:03:21] examination experience um both of these
+[1:03:23] are critical component Integrity um how
+[1:03:26] is this accounted for in the safety
+[1:03:29] analysis yeah that's a very topical
+[1:03:32] question and is a difficult one there's
+[1:03:34] a lot of knowledge going out of the door
+[1:03:36] I think you do see it with the likes of
+[1:03:38] sort CNL they have an alumni and they do
+[1:03:40] keep in touch with their relevant staff
+[1:03:42] but unfortunately people age and
+[1:03:45] knowledge disappears with age um so it
+[1:03:48] is a tricky one within regards to safety
+[1:03:50] analysis what we're starting to see more
+[1:03:52] and more is that digital recording of
+[1:03:54] safety you know safety analysis and
+[1:03:57] safety cases Associated but also the the
+[1:03:59] references and supporting information so
+[1:04:02] some of these plant you know designed in
+[1:04:03] the 60s built in the 70s and the 80s the
+[1:04:06] drawings are not electronic you know
+[1:04:09] they are
+[1:04:10] not it's getting better and better but
+[1:04:12] previously some of them were on like
+[1:04:14] micro fish and stuff so you know you you
+[1:04:17] have to then bring that into a modern
+[1:04:19] world where it is digitally accessible
+[1:04:22] um so it's it's that Handover from
+[1:04:25] experienced staff to junior staff and
+[1:04:27] things like apprenticeships
+[1:04:29] apprenticeships but getting people
+[1:04:30] interested in safety analysis certainly
+[1:04:33] we have struggled historically and I I
+[1:04:35] can talk about Australia and the Europe
+[1:04:37] to to bring people into safety analysis
+[1:04:39] it's not a seen as a glitzy field it is
+[1:04:41] very much that Marmite jar if you either
+[1:04:43] love it or you hate it um and to bring
+[1:04:46] people into that world to train them up
+[1:04:48] it is tricky and I don't know where
+[1:04:50] we're going to get 5,000 to 10,000 new
+[1:04:53] Engineers just in Canada let alone the
+[1:04:55] rest of the world that's recruiting um
+[1:04:57] if you look at the US even if you look
+[1:04:59] at China and the builds that they've got
+[1:05:01] going on where they're going to come
+[1:05:03] from I don't know um I think we can just
+[1:05:06] say the use of sort of for a safety
+[1:05:08] analysis point of view that use of
+[1:05:10] digital safety cases and that knowledge
+[1:05:13] bank that you have is
+[1:05:16] critical good good good i' say so that's
+[1:05:19] very insightful I think that's something
+[1:05:20] the industry is going to be struggling
+[1:05:22] about and maybe a good topic for a
+[1:05:23] future presentation about Workforce
+[1:05:25] Development um one last thing I'll throw
+[1:05:26] out here Bill comments uh marites great
+[1:05:30] um okay so with that I think we're we're
+[1:05:32] GNA we're going to wrap things up here
+[1:05:34] um so thanks Chris for a great
+[1:05:36] presentation there's lots of a uh lots
+[1:05:38] of accolades in the comments I hav't
+[1:05:40] gotten to mention um so for everyone
+[1:05:42] again so we're a um for those sort of
+[1:05:44] who arrived a little bit late the
+[1:05:45] Western Branch is looking to hold an AGM
+[1:05:47] at our annual the overall CNS general
+[1:05:50] meeting so look out for an email about
+[1:05:52] that from either myself or Chris in the
+[1:05:53] future future um and then if you are
+[1:05:56] interested in potentially giving a
+[1:05:58] seminar um through the Western Branch if
+[1:05:59] you think you've got topics that are are
+[1:06:01] relevant um to to sort of nuclear
+[1:06:03] development out west a feel free to send
+[1:06:05] a myself an email um and maybe that's
+[1:06:07] something that we can sort of work into
+[1:06:09] a larger a larger schedule um anyway
+[1:06:11] thank you everyone for coming again uh
+[1:06:13] and so you can expect this video up on a
+[1:06:15] the CNS site in the U sort maybe about a
+[1:06:17] week or so great thanks everyone for
+[1:06:21] coming thanks ala think so
+[1:06:25] byebye

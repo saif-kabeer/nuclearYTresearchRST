@@ -1,0 +1,1496 @@
+um he's gonna
+um
+talk about uh one of their
+uh typing designs
+and the design courses associated with
+it
+um
+but
+before
+you get started uh just a little bit
+about the speaker
+dr christopher has worked for new plants
+engineering in g since 2008
+uh he's the co-inventor of the design
+that he's gonna speak about and
+currently the manager of light water
+reactor technologies plant integration
+team
+as a background there's a phd in nuclear
+engineering from the university of
+maryland college park
+and worked as a senior reactor operator
+at salisa nuclear michigan
+first there is only from from sweden
+and currently resides
+very close to us in wilmington and north
+carolina
+firster
+you have the flow
+hello how are you doing can you guys
+hear me okay
+yep
+great
+i'm trying to make the screen look a
+little
+i'm not used to zoom i guess
+okay that looks wow there's a lot of
+people on here
+thanks everyone for joining this talk
+sorry i couldn't be there in person
+today i had too many meetings can you
+see my screen
+too
+okay and it's the right screen it's the
+one that shows the
+vw 300 innovative deployable smr good
+okay then i'll get started
+um so uh just first of all i wanted to
+just remind everybody that
+hitachi has a rich history
+of nuclear innovation
+and
+you know we have basically been
+constantly designing or building nuclear
+plants since basically the 50.
+and we've been working in nuclear since
+1939 continuously
+we have a ge atomic or a ge nuclear
+division since 1955 and over the years
+built uh 67 reactors in 10 different
+countries
+and so we have successfully been able to
+take us-based technology outside of the
+u.s and
+that's in europe and taiwan japan
+mexico north america and the u.s
+also boiling water reactors in in europe
+but some of them we built and some of
+them were built by siemens or assaya
+atom or abb which is now westinghouse
+but anyway so we have a rich
+basically rich history in nuclear and we
+actually started out building very small
+reactors
+things like we were thinking we were
+going to fly
+reactors as airplane in airplanes and
+space and
+test reactors reactors for
+universities we've done a lot of small
+and lately a lot of big reactors and
+here lately there's been a shift
+about since
+2016-17 we've shifted strategy from very
+very large reactors down to smaller
+reactor types
+we're probably familiar with this but i
+don't know
+it's a fission reactor and boiling water
+reactors uses fission to boil water
+basically and send them through a once
+through
+heat cycle rankine cycle
+recycled no secondary steam generator
+traditional balance of plant
+for electricity generation so it's just
+a turbine generator condenser feed water
+drain
+we used low enriched
+fuel three to five percent
+uh the water coolant is also used as a
+moderator
+which slows down the fast nutrient to
+the thermal spectrum so it's a has a
+better fission cross cross section
+and finally
+coolant is circulated through the core
+with natural circulation so
+we use feed water pumps to get the feed
+water back into the core to into the
+vessel to replace the water coming out
+but inside the vessel there are no pumps
+uh circulating water it's all done by
+natural circulation
+pretty simple reactor it's once through
+and if you look at the safety class or
+piping classes and safety classes of
+systems we have a lot less
+pipe class one and safety class one
+equipment than a pwr would have or other
+active nuclear plants would have the
+passive
+plants are very simple in that respect
+why is nuclear so exciting at the moment
+and i want to just to give you this is
+kind of like i'm not a
+economic
+economist or anything but
+if you look at
+for instance this is mit and i'm sure
+you guys do similar modeling of
+different
+of different uh
+grids
+without dispatchable
+carbon free power so if you only have
+renewables
+variable
+power sources on the grid versus if you
+have dispatchable power sources such as
+hydro or nuclear
+your total system cost and electricity
+cost variation can be very high if you
+have a lot of
+variable power sources so here is a
+modeling where there is no
+firm low carbon which is
+water or new
+or nuclear
+so you can see you can save a lot of
+system costs and you can definitely
+dampen the variation of power spike
+power prices spiking
+if you have more base load capability
+and you know in europe it's becoming a
+problem with this these variations are
+becoming a huge problem uh for both for
+people of course paying for electricity
+but also for companies that rely on
+electricity for output of product
+at the same time you can see
+the carbon economy in in europe
+is actually in full swing they're
+getting paid for or
+punished or whatever you want to call it
+they're getting fees for carbon that
+they release and you can see certain
+countries are having a very hard time
+with their carbon footprint and paying a
+lot of money for it so that that
+actually gets pushed down to the
+customers so the the countries with more
+brown or black in them
+in those countries they're paying a lot
+more for their power
+so you can see there's certain
+uh like this is estonia
+this is poland
+the uk is yellow finland is yellow which
+is interesting
+because they are a nuclear country but
+they're building more nuclear actually
+in finland so you can see that france
+who is that is a very large nuclear
+country that's green sweden is green
+because of nuclear and hydro and so
+norway is also green because of hydro
+they don't have any nuclear but you can
+see that certain countries are
+definitely looking for a carbon
+footprint
+eventually the hydrogen production
+is expected to take a big chunk
+or to increase quite a bit and bwx 300
+is a
+is expected to provide a low-cost
+hydrogen production uh basis so all
+these things are working together to
+drive up the interest for nuclear in the
+world in europe and in the us
+you can also see that if you look
+these are pretty nice they're from the
+lawrence livermore national laboratory
+is that we want to try to
+electrify the the energy transformation
+so you can see that where
+for instance uh electricity generation
+can be actually used
+in more buckets than it is today in a
+much greater uh fashion for instance
+transportation
+is a uh
+a great example where that little small
+orange line will probably become much
+thicker and you can see that nuclear is
+gonna could be a big contributor to
+electrification of transportation but at
+the same time we also want to look for
+electrification for industrial use
+and commercial use and residential use
+another way to look at this to take over
+from natural gas and coal is to use
+nuclear for and use the waste heat from
+nuclear to provide residential
+or commercial heat up for instance of
+district heating in europe not so much
+in the us
+so there's definitely a push to have
+more nuclear in the world
+so what is this fbw x300
+we've actually had a senior project with
+nc state students on the bw x300 it was
+a few years ago
+i
+led a senior project on it but the bwx
+300 is the x stands for the 10th
+generation boiling water reactor
+and it is a 300 megawatt electric
+about in that range
+it leverages a
+a previous design called the esbwr which
+was a us nrc licensed reactor
+but it's smaller we've scaled it down
+quite a bit it still has world-class
+safety
+we're using what we call a design to
+cost approach where we set cost targets
+for the engineers and
+engineers are aware of
+their status when it comes to cost for
+each system and piece and component that
+they're working on so we try to keep
+costs from running away from us
+we're trying to achieve a capital cost
+reduction per megawatt
+it's capable of load following
+it's really ideal for electricity
+generation but it can also be used for
+industrial application
+hydrogen production and district heating
+worked we've had a constructor on since
+basically very early in the project as a
+subcontractor
+to help us with constructability reviews
+and making sure that we have a design
+that can actually be
+constructed in the field
+and we don't have any showstoppers from
+the constructability
+[Music]
+we've initiated licensing in both the us
+and in canada
+and our goal is to be operational by
+2028.
+so how did we achieve the simplification
+um
+so we look on the left here is the esbwr
+and i'm not going to go over all the
+safety features of the esp wr or all the
+features
+here but if you look at it you can see
+that there's a lot of water
+the blue a lot of pools
+and a lot of piping but it's really the
+gray
+that i'm looking for the con the
+concrete
+you can see that there's a lot of
+concrete needed to
+to basically support the safety features
+of a bwx for esp wr
+and when we looked at previous projects
+we spent actually several months looking
+at
+why can't we
+sell nuclear plants because in 2016 we
+were basically
+not we didn't have any customers we
+needed to rethink the way we do business
+so we looked at
+our projects and why they had failed and
+usually costs were too expensive it took
+too long to build
+and the customers basically customers or
+energy policy or customer strategy
+changed because the projects were so
+uh such long duration and so expensive
+but one thing we learned was that most
+of the cost of a product of a nuclear
+plant is not
+connected to
+the the met metal and the pieces that we
+design
+so the reactor vessel and the safety
+features heat exchangers and so on it's
+related to how much money and labor and
+time it takes to put the concrete
+in the ground to big dig dig a hole and
+putting concrete in and making that work
+is really
+the reason construction projects take so
+long and get delays
+so our goal from the beginning was to
+simplify the constructability
+and simplify the concrete structures of
+this plant
+so we had
+i guess an idea that we wrote several
+patents on
+which basically and we also made the
+plant smaller so we were able to
+basically
+change the safety case of the esvw by
+adding a few features making it smaller
+so we went from this relatively complex
+set of
+safety systems
+and some of these had been actually
+added because we had made the esp wr so
+large
+so when we make made it smaller
+we were able to simplify the safety case
+down to just basically
+uh
+containment and containment isolation
+and reactive vessel isolation and this
+isolation condenser system
+and we we got basically we are have
+eliminated the suppression pool
+and all and the gdcs system from the
+design by making the plant very small
+and making it uh making the isolation
+function more strong
+and so we were able to simplify and
+eliminate and downclass a lot of systems
+in the bwx 300
+but the overall goal if the the
+simplification of the met the the
+process systems
+wasn't really what saves you money in
+fact making a plant smaller makes the
+steel much more expensive
+because the way that
+it scales
+however if we were going after making
+sure we could fit this into a simple
+structure that can be built much faster
+than the esbwr structure can be built so
+we were going after basically a 50
+building volume reduction per megawatt
+so we were going to have more than 50
+percent less concrete per megawatt
+and since the plant is 20
+a fifth basically of the size of the
+sbwr the sbwr was 1500 megawatt electric
+output and this one is 300 megawatt
+electric output we have reduced
+the concrete volume by 90
+so if concrete volume drives schedule we
+have reduced the schedule by 90
+so this takes
+much a much shorter time to build than
+the esp wr
+that was the whole
+that was the whole point that was what
+was driving the simplification
+that though that yes without the the bwx
+300 is really utilizing proven
+technology in the industry
+if you look at the so to speak the
+complex part of the bwx 300
+is the reactor vessel and all the
+components in the reactor vessel
+are either directly
+taken from a previous design
+or is an as an adaptation of a previous
+design that
+that is simple but all of it as you can
+see has been used before so
+the fine motion control rods drives are
+the same as abwr and espwr the control
+rod blades are the same as the latest
+design for the bwr fleet and we manage
+that design we own the control rod you
+know design product line so we're using
+the latest version
+we're using fuel that's already been
+delivered to
+70 percent of the bwr fleet in the world
+including non-ge bwr so over
+almost 20 000 bundles have been in
+operation
+already
+chimney chimney means we're just
+creating a steam space above the core to
+drive
+thermal driving head from the down comer
+so we get more flow in the core
+the chimney is the same as the swr and
+dodivar but we're simplifying it so we
+we're having some experiments done
+to prove that simplification is working
+and the reason we can simplify it is
+that we're using a smaller vessel
+beam separators are the same as
+the basically the same as the bwr fleet
+but improved for natural circulation
+um
+the steam dryer is the same as the
+esbwr and same as the upgrades that
+we're putting in the current fleet
+and but the size is very ident or near
+or identical to
+a plant in switzerland that ran for many
+years so we know this size vessel
+already
+finally the reactor pressure vessel is
+done using traditional methods and the
+same way we've done pressure vessels
+before
+and the diameter diameter is about is
+the same size as a
+swiss plant actually the core geometry
+and the core
+the controller geometry is the same as
+kkm
+um
+so we've already have like the core
+design is already proven as well
+proven components prior testing and
+operational history greatly accelerates
+the deployment schedule
+so that was the whole idea
+if you can look at this key to
+simplicity is this isolation condenser
+and here you can see kind of like a
+simplified diagram on how it works
+when it's in operation it takes steam
+from the reactor
+and it goes inside in this riser and it
+goes on the inside of these heat
+exchanger tubes
+which then boils the water on the
+outside so these bubbles that are shown
+here it's not the same steam it's uh you
+know separated by a class one
+boundary
+steel boundary and then the condensate
+is returned to the vessel so you're
+removing the k heat without actually
+removing inventory
+which is a great feature of an isolation
+condenser so we don't lose
+reactor board water mass in the water
+coolant mass
+but we can remove a lot of heat because
+we're using the latent heat of
+vaporization to remove the heat so it's
+an extremely effective
+uh
+heat removal
+and also in this case pressure control
+system
+what we did was we made the vessel and
+the plant five times smaller
+compared to the esbwr but we're actually
+using the esbwr sized ics so it's
+relatively speaking five times larger
+than it was for the esvr so it really
+helps
+the performance for this plant
+we have three isolation condensers where
+we really only need one to operate
+in order to accomplish the safety
+functions
+so we're triple redundant
+in addition to that obviously we have
+diverse actuation and a lot of other
+protections on the system but that are
+not shown on this drawing
+you can also see here that we've really
+tried to simplify the plants over time
+here we started with a very simple
+little reactor called valacitos bwr
+and then we both built more
+natural circulation plants humboldt bay
+and dodebarb but then we were pushed to
+make the plants much bigger
+and we started
+using forced circulation and the first
+four circulation plants were very very
+complex as you can see
+with steam generators and external pump
+pump piping like this which you can
+imagine is you know you could have a
+pipe break on on this uh any of these
+external loops and you know those plants
+are very
+complex compared to the current land
+then we went to jet pumps
+and two external loops then we went to
+internal research pumps inside the
+vessel for the abwr
+then the simplified boiling water
+reactor was a smaller vessel that was
+basically built from dodebart
+then we went to espdr which was too big
+to build
+and now we're back to bwx 300. so it's
+kind of like
+two steps forward one step back
+type of design approach so now when
+we've gotten smaller again we can go
+back to sbwr dodevart
+for design solutions that we may have
+abandoned in the past
+uh so that's a lot of the work that
+we're doing here uh is to try to
+resurrect our design history on this sim
+on the simple boiling water reactor side
+i'm going to talk a little bit more
+details maybe about how
+we're reducing pra
+and deterministic safety analysis to
+to design this plant uh from the very
+beginning pra team
+probabilistic risk assessment team and
+the design uh the deterministic safety
+assessment team has been involved
+in this plant design from the very
+beginning
+so first of all we are designing this
+plant in accordance with defense lines
+so
+we've uh basically instituted a design
+principle to follow these defense lines
+from the very start
+so one thing that we did was we made a
+rule that
+auto
+so let me just go over these a little
+bit defense line one is basically saying
+this plant is designed
+with certain quality requirements in
+mind
+it says conservatism's margins
+strengthens and and and defense line one
+basically strengthens the subsequent
+defense lines
+so this is
+mostly telling you how to design the
+plant
+and so
+what the rules are for each defense line
+in terms of quality
+requirements
+redundancy requirements diversity
+requirements separation requirements
+things like that that you can basically
+set out rules for to make sure that the
+plant is going to be safe
+fence line 2
+is basically your front line systems so
+in a boiling water reactor that would be
+let's say reactor vessel level control
+reactor vessel level control is
+accomplished by
+well of course you have to measure the
+level
+and you have to compare it to a target
+which is usually
+dependent on power level and then you
+would send that difference between the
+level and the target to a controller
+that would then control
+in our case feed water pump speed
+so pump speeds up when the level is low
+and it speeds down when the level is
+high based on the based on that target
+error that's a that's a perfect defense
+line two system
+so that system
+is a com it's basically a computer and
+it interacts with two systems so it's a
+frontline system and it has support
+systems like an inc system there's a
+feed water pump that pumps water into
+the rpv and there's a inc system and
+there's electric systems that
+power everything
+and there's probably some maybe a
+cooling system that makes sure the feed
+water pump doesn't overheat
+and there's other support systems in
+that defense line
+so that's a frontline system that
+frontline system it's available and it
+can so that with if you have a perturbed
+level this system can basically
+restore a level without help from any
+other system so you can just basically
+adjust for sudden changes in level to a
+certain point
+but at some point if you completely
+let's say you lose a pump the pump trips
+this this front line system cannot no
+longer support
+uh the level control anymore so then you
+have a defense line behind it basically
+the fence line three will then look for
+let's say the rpb the reactive vessel
+level becomes really low because we lost
+the pumps in the feed water pump system
+this system
+completely separate from the support
+systems that are used in defense line 2
+will then trip the reactor
+and isolate it on low reactor vessel
+level
+so it's a completely separate system
+that does that that is in completely
+separate
+sensors actuators everything is in a
+completely separate
+system completely separate room powered
+by a separate power supply
+even
+using a separate technology so different
+technology bases it can't be the same
+inc system
+so this independence is very important
+here between defense line two and three
+because this has to be independent of
+two whatever failed the two cannot
+propagate into defense line three
+then as a backup to defense line three
+we have defense line four we call it
+four alpha which is then a backup system
+so if you have the fence line three
+failures okay this tried to really trip
+the reactor but it couldn't because it
+had a failure in it
+let's say then this defense line four
+alpha backs that up as a backup
+so then we set a rule for plant level
+that two out of these three defense
+lines should be available for any event
+progression coming through here
+so
+that means that three
+defense line three has to be independent
+from two and four alpha but we we never
+we never count on four alpha to back up
+two so they can actually have the same
+support oops same support systems
+and in addition to that we made defense
+line three passive and fail safe which
+means that it has very few support
+systems for instance it doesn't need any
+ac power
+it doesn't need any cooling water uh it
+doesn't need any hvac or anything like
+that to maintain its safety functions
+so it becomes very easy to keep the
+independence between the fence line 3
+and the rest of the plant
+and this is how you design
+a safe plant
+in addition to that we have a fifth
+defense line which we call defense line
+for bravo which is kind of like severe
+accident systems in case
+you know we have just this unexplained
+event that fails all this stuff we still
+have uh what if systems in defense line
+for bravo that can take care of very
+very rare extreme events
+like extreme external events
+or maybe some type of extreme
+common cause failure
+that takes out more than one of these
+frontline systems or maybe both of
+support systems so they are in two
+different buildings and two different
+uh manufacturers and so on
+so we have that as well
+and then the fence line five is
+basically your management of
+if you have a release what do you do
+with public relations and making sure
+that people
+shelter in place and so on as needed
+but this is basically defined in iea
+guidelines and we've designed the plant
+with this in mind from the very
+beginning
+so it's important to think about when
+you think about nuclear plants that
+they're usually defined designed this
+way with many many defense lines in
+place
+to stay to be safe
+in addition to this so this is defense
+in depth then we set up a safety
+analysis framework
+where
+the hazards evaluations that i talked
+about you know these different faults
+can be from fires or floods or
+internal missiles or just internal
+random failures
+we do what we call we we create what we
+call a fault list
+which basically lists all the different
+postulated events and we do
+deterministic safety analysis on the
+fault list but at the same time we also
+do probabilistic safety analysis
+and the probabilistic safety analysis is
+also done with these defense lines in
+mind
+so they have they know
+in their entries what defense lines each
+thing that they're we're crediting in
+the pra is as well as the deterministic
+safety analysis also
+keeps these defense lines in mind when
+they do their work
+and
+then we have these of course so we do we
+set up some fault lists we know what
+we're doing because we know bwrs pretty
+well
+you know we emalliate failure modes we
+come up with limiting cases we
+categorize events based on frequency
+uh and we do deterministic and
+probabilistic safety analysis to
+validate plant responses
+but then we have these feedback loops
+where
+you know deterministic safety analysis
+might find the case where
+yeah we need to look at this other case
+that we didn't think about ahead of time
+but the same thing with probabilistic
+safety assessment that usually finds
+relationships between systems that we
+hadn't considered when we looked at them
+you know on face value like for instance
+a fire in the turbine building can take
+out
+a weird system that we didn't even
+consider
+as part of the design but they come up
+with
+other relationships so they have this
+feedback loop to default list
+where we get
+we basically get the feedback loop both
+from pra and deterministic safety
+assessment but also this fault list
+centers everybody around the same
+plant so
+what's happened in the past in ge at
+least probabilistic safety assessment
+and deterministic safety assessment have
+been kind of lived in their own little
+worlds and not combined
+not haven't cooperated as well
+so this helps keeping everybody on the
+same page
+especially when it comes to these very
+very rare extreme events that i talked
+about it's very good to have both
+deterministic and probabilistic safety
+assessment
+together working on the same thing
+if you look at the isolation condenser
+system and how we treat it it's
+basically a category c passive safety
+system based on iea
+it operates without power or external
+cooling it the condensate return line
+opens on signal or low
+or or loss of power it's not low wall
+power sorry
+steam generator and rpv and condensation
+in the elevator heat exchangers drives
+slow
+through the system so you can kind of
+see how
+how we how we did that
+it's three by one hundred so one each of
+these heat exchangers are is 100
+capacity for decay heat removal and over
+pressure protection
+we have mechanic mechanically diverse
+valves on the return lines
+and the instrumentation and controls is
+safe fail safe and with multiple
+redundant and diverse inc platforms
+it's like a multi-layered passive
+cooling system
+which achieves the same required safety
+functions as traditional boiling water
+reactors emergency core cooling system
+but with much greater reliability and i
+would also add without any alternating
+current we don't need any power supply
+to keep this design feature in place and
+keep
+the k heat removal going
+[Music]
+i think this is gonna
+play
+normal operation
+you can see that the steam which is the
+yellow
+is going towards the turbine
+through this main steam lines
+and you can see that the the feed water
+is coming back into the vessel in the
+blue
+lines
+that's normal so what happens then
+during a
+turbine trip or and mean main steam line
+isolation
+event
+it's going to be a mild transient
+because we have a very very large steam
+volume but you can imagine that if you
+suddenly stop flow on a steam line there
+will be a pressure transient
+in normal bwrs or existing bwrs maybe i
+should say
+usually that results in a pressure
+transient which
+opens safety relief valves
+and when they open when the safety
+relief valves open
+they relieve inventory
+basically mass
+of water into a suppression pool in the
+containment
+and then you use a pump
+to pump that water back into the vessel
+to maintain water level
+but in this plant
+since the the response is very mild we
+don't
+have safety relief valves
+we have designed the plant to not need
+safety relief valves and so there is no
+need to replenish
+or pump back in water
+in order to maintain the inventory
+instead we use the isolation condenser
+to remove heat and we and it retains the
+inventory right because it just
+circulates steam and returns water and
+we don't have to pump in water so this
+is a huge simplification compared to
+existing boiling water reactors
+sort of shift here
+so you can see that
+the normal
+configuration of the ics is to have open
+valves
+and
+but the return valve is closed here the
+supply valve is open but the return
+valve is closed
+so all that has to happen for the ics
+isolation condenser system to get into
+service is to open
+these valves and you'll establish the
+flow
+circulation loop through the isolation
+condenser heat exchanger
+we do have a seven day coping time for
+design basis accidents which includes
+station blackouts and loca and so on
+small brake loca
+we have simple action after seven days
+to increase time to uh much much longer
+than seven days
+so let's look at what happens when you
+have a turbine trip
+then the return valve will open and then
+you have steam flow going up to the
+isolation condenser and then
+condensate water going back into the
+vessel so you're basically
+uh
+i'll play that again
+you can see that the valves close on the
+reactor vessel
+and then
+the isolation valves open
+actually they fail open
+also they fail safe and the isolation
+condenser system is in service
+and then you start after a while you
+start boiling the water and react in the
+isolation condenser pool
+but i had a another page in here
+so that's how the safety case kind of
+works for the boiling water reactor bwx
+300
+now i'm going to just talk a little bit
+more about
+project implementation
+and what we're doing on the
+constructability side
+so this is the page that i'm supposed to
+have first i'm sorry it ended up in the
+wrong place
+so simplified construction i'll start
+here and then i'll go here
+you can see that we have
+constructability in the scientific cost
+in mind and i'm going to explain why so
+we're using a cylindrical building
+uh
+one key aspect of this is that this
+building in the middle here is the only
+safety class one
+uh
+building seismic category one building
+in the whole plant and this is a
+cylindrical building because that gives
+us the most strength for this building
+and a cylinder is the strongest
+uh
+building instead of a square
+and it's sitting basically
+two-thirds in the ground
+and we're using underground construction
+methods used
+used in other industries such as tunnel
+boring and so on so we use a minimum
+excavation method
+maximum use of catalog items because the
+plant is small so we don't have to build
+the biggest
+you know turbine ever biggest feed water
+pump ever the that type of equipment
+especially on the bop
+we're taking
+basically building blocks that have
+already been used in the 300 megawatt
+class natural gas and the coal plants
+and which there are a lot of those
+plants already for instance the turbine
+generator package is from a
+standard combined
+natural gas plant but with some
+modifications for nuclear
+here's the control building and here's
+reactor building
+and this is the turbine building the
+other thing you see we don't have the
+turbine building is not
+underground it's sitting on on ground so
+we have minimized excavation
+uh both for the control building and
+the turbine building
+in addition to that we're using
+something called steel bricks
+uh which is a modular approach to
+putting the building together the
+reactor building together actually we're
+probably going to use this for all
+buildings
+you can see that it's an adaptable
+way of
+doing modular construction based on how
+big of a piece you can bring to site so
+you can make these small if you need
+them or you can make them really big if
+you need them to be depending on the
+site and how close it is to
+let's say a barge
+port with a barge or if you have to
+truck in things on a car on a truck
+so it depends that will basically
+dictate the sizes of these modular
+pieces
+it's i
+basically it's similar to lego kit
+you can
+use the lego pieces you can put them
+together before you put them into the
+big model or you can
+basically ship them in individually
+we're going to use vertical shaft boring
+basically usage vertical shaft boring
+then we do a circular slurry
+and you basically do minimum excavation
+you don't do the what we call bathtub
+excavation
+and
+we make we eliminate a one million cubic
+yard of excavation engineering backfield
+compared to traditional methods
+and i don't know if you
+have thought about this but moving dirt
+around is usually the most time
+consuming thing in a construction
+project
+uh i mean i know when i drive into
+raleigh and you have all those road
+construction projects and they're all
+moving dirt around uh you know truck by
+truck and they have to move just you
+know
+probably millions of cubic yards of dirt
+and it takes a long time because you
+have to move them track by truck
+and that truck takes about 10 to 20
+cubic yards of dirt so it's like a lot
+of trucks
+so if you can eliminate
+excavation you you basically can shorten
+the time schedule of a project
+a great amount
+at the same time we're then also
+leveraging our capabilities
+for geh
+reactor technology because we are doing
+outages we're doing service work all
+over the world
+we have a mock-up facility
+in california where we actually have a
+real
+mock-up of a refueling outage area where
+we can practice you know fuel moves with
+dummy bundles we can practice
+disassembly and reassembly of a vessel
+and
+you can
+you know you can basically use it for
+tours but also for qualification we use
+it for qualification of refueling
+area workers
+you can also practice
+installing modifications and tooling
+and we also practice our investor visual
+inspection
+and
+craft
+here as well because we have
+real indications that you have to
+basically get to
+in in this pool that you can practice on
+on your ivvi tools which is a very very
+important
+part of an outage
+so this uh basically this world-class
+training leads to
+that we're like the best-in-class
+services in the world when it comes to
+servicing boiling water reactors
+we also use 3d
+we have been using 3d in the design of
+this plant from the very start
+we started
+in 2d but it became too complicated and
+hard to manage so we have moved into 3d
+design from the very beginning so we use
+that 3d capability to then transfer it
+over to virtual reality so you can do
+uh well it's a great demonstration tool
+but it's also really handy for walk
+downs and so on
+and finally we are basically located all
+over the world
+not all over the world there are certain
+places we're not in but
+we are definitely represented in many
+countries in the world
+and
+so that was the last slide i had except
+yeah we want to try to do
+of course we
+with this plant we want to try to build
+a fleet of plants and then start out
+basically having a fleet
+basically mindset
+so one thing with the current fleet of
+the pwrs is that they're all very
+similar no they're all very different
+from each other we've allowed them to be
+different um
+and we've allowed uh even on one site
+the plans can be completely different
+and where
+the intention here is to keep more of a
+fleet mentality in mind for the bw x300
+i think that's it
+this is the last
+picture of my presentation but also a
+very fancy version of the
+bw x300
+do you guys have any questions
+thank you very much
+we have one question in chat and while i
+do this
+we'll be ready for questions as well
+uh mostafa is asking
+how will you deal with the heat
+exchanger tube rupture and the isolation
+condenser system
+yeah that is a postulated initiating
+event and we have isolation valves on
+the each isolation condenser that will
+isolate on an indication of a leak and
+we have several indications of that leak
+that feeds those isolation valves
+and how would you detect such an event
+before a release
+um it if we're we're working on several
+ways of detecting that right now with
+both flow differential meters and elbow
+taps
+and also we'll use radiation detection
+in the
+in the compartment that the heat
+exchanger is sitting in
+all right thank you
+um another one for most of uh how many
+modules per plant are you considering
+and how many operators
+uh the modules uh it depends on the
+plant so at the specific location
+i can't really answer that it really
+depends on the transportation plan
+and it's different for each
+project that we're working on right now
+and when it comes to operating staff
+it'll be staffed very similar to
+uh when it comes to operators it'll be a
+step the minimum complement in the
+control room is i think we want to go
+for about three people but we'll have
+five or six shifts but we still need
+about five to six people per shift
+so what's on the site also depends on
+how many units we have there are some of
+those that can be combined for several
+units and there's some of those that
+have to be dedicated to a control room
+another one from rob uh when are you
+going to do another senior design
+project with us
+yeah i guess we can sign up for that um
+i'm not really i haven't been involved
+in the senior design project selection
+as in uh i haven't been asked to provide
+any more uh cool ideas but i will try to
+look out for that next time around when
+it's
+next year or this fall i'll look for
+that this
+fall yep let's talk during the summer
+all right another one from ed
+how does ge hitachi address common cause
+failures in digital inc
+systems if a
+diverse actuation system is implemented
+do you think having a data system is an
+economically efficient alternative
+or does the nrc need to change their
+regulatory perspective on defense intent
+for digital systems
+i think nrc needs to change
+but how we took care of it was basically
+through this defense in depth um
+it's proven it's we we started this
+without well we started this knowing
+that
+when we had this when we started this
+plant work we had no u.s customers
+whatsoever so we actually ignored the us
+rules and we went straight to iea and up
+and outside of u.s because we thought
+that was where the market was
+and i think u.s is going to have to
+adapt a little bit to
+be more like the rest of the world
+that's my personal opinion it's probably
+not if you ask ge
+they might have a different opinion but
+that's what i think
+and but i think this defense and depth
+scheme actually works when you look at
+if we have complete independence between
+the support systems in different defense
+lines
+this provides very good protection and
+you can see that in our pra numbers
+which are very very low
+uh do you have any slide on the pre
+numbers i don't have any final pra
+numbers to present
+okay we're working on it but it's going
+to be very low that's all i can say
+yeah all right look um please go ahead
+yes hi um i'm a pra engineer i'll i'd
+first like to say i'm impressed with
+your consideration of
+diversity and separation in the layers
+of defense and depth i think that's
+often something that's lacking in
+existing designs
+um i did see you have a goal of the epc
+at the site boundary
+uh that's that's an ambitious goal
+especially with the us nrc
+i'm wondering whether
+i mean that's it's a risk-based goal so
+you can either address it from the
+frequency either arguing that it's so
+unlikely you would get the kind of large
+release that would require an epz
+or you can say that well the dose
+wouldn't be that bad uh knowing that
+you're a bwr have you do you have
+already postulated doses if you were to
+get the kind of catastrophic accident
+that would both cause core damage and
+failure containment
+so what we've done is
+uh it's a little bit interesting because
+we're working on
+actually to achieve this goal this has
+been an aspirational goal as you may
+understand
+so that's been a what i call an a
+stretch goal for us to achieve gold apc
+at site boundary
+since we are a light water reactor we
+know that
+it's going to be harder for us than it
+is for maybe
+other reactor types but what we have
+done is basically um we're at the point
+where we
+are limiting reactor
+our limiting postulated events for gold
+for epc dose is reactor vessel rupture
+and if you think about reactive vessel
+rupture it's a at least for our reactor
+vessel we estimate it to be very very
+low frequency
+so uh in that sense so if you look at
+frequency boundary frequency argument
+and your
+postulated initial event is that the
+reactor vessel breaks it's going to be
+well i about 10 to the minus 8 or 10 to
+the minus 9.
+so it's very low frequency so
+we're getting very close to that goal in
+my mind so our reference source term for
+epc
+is not going to be rpv rapture because
+we're going to basically it's outside
+it's beyond design basis or residual
+risk almost
+so we come up we have to come up with a
+representative
+source term
+you cannot achieve this goal using the
+us framework that is in place today if
+you read the reg docs today
+but actually even the nrc is moving in
+the direction of
+not having the
+the postulated those
+uh being done the way that it's done in
+the red guides today is extremely
+conservative for a plant like pwx300
+yes i absolutely agree with that that
+it's conservative a quick observation uh
+the ten to minus eight numbers uh make
+sure you specify that it applies to
+random internal events i've got some bad
+news about extreme external hazards yes
+i'm talking about
+events
+yes i've been through this it's going to
+be a problem you'll get severe
+diminishing returns with your defensive
+depths but we have
+for seismic events we also have um
+we have worked on the fragilities for
+all of our key systems for seismic to
+get to where we need to be for seismic
+events in the same ballpark
+do you have a safe shutdown earthquake
+already defined
+we do but i don't know all the details
+but we have worked on the seismic pra
+quite a bit because that's been hard
+like you said it's very hard
+it's very hard to do and it's very hard
+you need to
+the uncertainties take over and become
+the dominating
+impact the uncertainty of a large
+earthquake is
+it's the pro it's not a problem but it
+needs to be accounted for
+in the design and that's what we're
+working on right now
+thank you
+all right thank you
+thank you
+please go ahead
+yeah thank you uh yeah so uh yeah my
+name is glenn lawson uh full disclosure
+i'm a pra engineer at x energy um so i
+really appreciate your um
+presentation here i learned a lot and i
+think one of your slides already
+answered um
+the question i was going to ask you
+is the the mission time we're trying to
+find a fair emission time for the pra
+and i think your slide here says that
+you're applying a seven day coping time
+to all accidents so all your initiators
+will have to ex will have to run through
+a seven day
+mission time is that correct that's
+correct but we are setting some rules on
+the seven-day coping time because
+like an sbo 7-day sbo
+is not just a regular old sbo it's a
+little bit less especially if you're
+right next to let's say four reactors
+uh you're gonna have a low frequency
+event that starts that's gonna last for
+seven days you know if i mean if you
+know what i mean so we are setting some
+design rules around it but our goal
+actually if everything works
+as it should this plant should have a
+16-day coping time
+okay wow okay that's impressive okay and
+i don't i have lots of questions i'll
+just ask one more question that uh the
+next life for safety analysis framework
+when you talk about the the centralized
+fault list are you referring to
+essentially your uh
+events your event sequences that you
+essentially get all your event sequences
+listed and the and then the company
+works on that same list is that what you
+mean by the fault list
+yeah pretty much it has a lot more than
+that but that is the basis for it yeah
+okay all right great well thank you very
+much
+just basically
+it's an agreed-upon list of
+postulated initiating events yeah
+based on our hazards based on our
+probabilistic safety based on our fault
+evaluation and deterministic safety
+assistance
+so you put internal external everything
+in there
+and drive the work
+great thank you
+so piggyback on glenn's question on
+default valuations so if you
+keep a list of initiating events
+what is going to be the interface to the
+system engineers
+very good question
+and it depends since this is a public
+record i we have a way to
+pass along functional requirements and
+performance requirements to the systems
+from there
+okay
+is that the systems engineering approach
+uh that's what i do that's what we do in
+our group is
+coming up with a scheme to recoordinate
+this fault list even though everybody
+around us are different groups
+and then we pass along the plant level
+requirements down to system level that's
+our that's why our group exists
+sounds good
+all right another one from ed
+what is the major difference between the
+ia requirements for
+digital instrumentation and control
+systems and dnrc requirements
+i think the nrc requirements are written
+uh what should you call it
+they're way too
+old school and they have not taken iec
+requirements and and codes and standards
+into account and they're way too like um
+ad hoc they're not really thinking about
+this as as far as
+using a defense line approach
+they're more thinking individual system
+and backup to individual systems and
+looking at it from a high level plant
+level like this
+that's what i think the difference
+all right um another question also from
+chad
+given the expected need for nrc changes
+to accommodate the reactors
+do any of the expected customers have
+the political lobbying networks
+necessary for such changes
+or is it mostly a hopeful idea rather
+than a planned course of action
+it's a planned course of action we do
+license topical reports on key items
+we've already submitted i think six
+and have we've gotten them approved
+we've waited to do the defense lines and
+the inc
+because we have no we have had no
+current customers in the us so there
+hasn't been really that much push for it
+uh but it's it's coming
+we have if you look on the docket you
+can look in atoms you can find several
+licensing topical reports for bw x300
+on there
+any questions from the audience here
+i'm not just wondering what tools does
+they use for the puree do they have
+their own tool or they randomly kept
+our tools
+what pr solvers are using they're using
+capital or other tools yeah we're using
+standard f3
+tools
+tool suite winmax and
+yeah
+kafta yep
+and we're following the askme standard
+any other questions
+did i say ask me i probably meant the
+ans anyway the u.s standards
+and i say the same theory
+all right
+one last time
+any more questions
+if you're in chat submit your question
+all right let's thank the speaker one
+more time
+[Applause]
+um
+let us know and i'll pass on the
+information
+thank you thank you very much everyone
+um i promise i will do a senior project
+or one of my guys will do
+sounds good
+and i appreciate the opportunity to talk
+to all of you and have a good day

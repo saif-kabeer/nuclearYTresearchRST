@@ -1,0 +1,1436 @@
+All right, why don't we go ahead and get
+started?
+My name is Eric Jebson. For those who
+don't know me, I'm the current chair of
+the American Nuclear Society Chicago
+section. I'd like to welcome everyone
+here to our June
+presentation. This one from Alex Wheeler
+of Curio Corporation.
+Before we get started though,
+um
+just a housekeeping item. Please put all
+your questions in the Q&A
+and we'll monitor those and
+um
+before we get going on the meeting
+proper,
+I wanted to share some information with
+the folks on the screen who may not be
+as familiar
+with all the things that
+Chicago section has done.
+We run in a almost an academic year
+situation or a fiscal year that runs
+from July 1st through June 30th and I
+had a request from one of our board
+members um that maybe I should
+highlight some of the things that we've
+done through the years. So
+without taking away too much from our
+speaker,
+I'm going to go ahead and share my
+screen and just show
+um
+some of the things that we're doing or
+we've done through the year.
+Let me know someone if they can see the
+slide on the screen.
+Looks good, Eric.
+Okay, thank you. So again, just um
+introductory slide and um
+you know, the things that we've done
+just a couple of slides here. We are
+almost complete
+of our merger with the Michigan and Ohio
+section.
+We'll have a new section called Chicago
+Great Lakes. Um
+and uh
+you know, just Michigan by itself
+borders four of them. So,
+um if you have anything to do with
+Michigan, you've got four of the Great
+Lakes right there.
+Um and we we expect that to be approved.
+It was approved by our boards
+um actually last fall and um
+we've just uh been tweaking the
+um
+the bylaws and rules and getting we have
+a couple of committees uh that we have
+to get approval from. And um
+we've gotten those and then we're just
+waiting for the final approval
+um at the national conference, which is
+uh the week after next.
+Um in terms of section meetings, we've
+had a number of really interesting
+presentations this year.
+Um
+new scale um for those who could attend
+uh presented in November. Uh we had a
+student showcase of work from uh three
+universities um
+in the in February and that was very
+interesting wide diversity of topics, as
+you can imagine.
+Um Halo fuel uh
+impact
+uh presentation from uh Dr. Bachman in
+March. Curio or we're meeting now and we
+might have a meet the with the president
+uh
+um Ken Peterson, current president
+American Nuclear Society, wanted to just
+uh get together in person and we're
+working on that. So, for those
+um
+on the meeting, just pay no take note
+that uh we'll be sending out a notice at
+time after the um
+the annual convention
+uh or meeting, we'll we'll meet with Ken
+and technically he won't be the
+president then, but he will have just
+been. So, um
+it's a good opportunity to get his his
+input on things, his experience over the
+past year.
+And then finally, we did a lot of
+outreach uh things this year. We had a
+Boy Scout nuclear science merit badge.
+Uh we participated in that for um
+I guess it was uh
+eight scouts and very well received. We
+had a cloud chamber and they they
+dressed out and uh it was really well
+done well received. A Washington award,
+very prestigious engineering award. We
+helped support that financially and
+attended. In February, very interesting
+there. Pi night, which as was March
+14th, 314,
+was a STEM activity. Chicago public
+schools, we were judges
+for their exhibition. They had a lot a
+lot of student papers and projects
+presented and we judged those and handed
+out six awards.
+And then
+the last thing
+to kind of closing things out as you can
+imagine these run in their own academic
+year. They kind of wind down
+in April and we had a STEM Fest all day
+at the Romeoville library, which had
+approximately 2,000 people attend. And
+we attended last year and had a table
+kind of um
+like in the back of one alcove and it
+was I guess well received cuz we were we
+were kind of front and center when you
+walked out of the stairwell. Um
+We were right there. So and again it was
+was really good
+really good day spent. So um with that I
+just wanted to pass on what we have been
+doing.
+I'll stop sharing here.
+And um
+with that I will turn it over to Alan
+Metzger, one of our members to do
+introduction proper for our speaker. So
+Alan to you.
+Okay, thanks Eric. Um
+I
+want to introduce Alex Wheeler here.
+Alex is a
+senior network engineer with Curio and
+Curio kind of focused on closing the
+fuel cycle. As some of you saw the
+the the short introduction we sent out
+um
+about this meeting and so you probably
+seen that.
+I saw a presentation from Alex at the
+Thorium Energy Alliance conference uh
+a couple of months ago down in Abilene,
+Texas. Um I thought it was pretty
+compelling and I I thought that it would
+be uh similarly compelling to those of
+you in this section. So,
+with that, Alex, the floor is yours.
+All right. Thanks for the introduction
+and thanks for the opportunity to
+present here.
+I'm going to share my screen real quick.
+Um
+Wait a minute.
+This is it.
+All right. You guys should be seeing a
+presentation.
+Uh let me know if not.
+Yes, it's good.
+Okay, great.
+Okay.
+I'm Alex Wheeler. I'm a senior nuclear
+engineer at Curio.
+Uh I'm here today presenting about uh
+what Curio is doing, what we want to do.
+Um
+So, without further ado,
+uh so, Curio is a nuclear startup
+company. Uh we are primarily focused on
+closing the back end of the fuel cycle.
+We are pursuing
+uh several other opportunities that
+closing the back end of the fuel cycle
+opens up.
+There's a a lot of fun technology, a lot
+of fun science that can happen there.
+So, we want to pursue all of that.
+So, the problem with nuclear waste. Now,
+if you talk to the average person, they
+will say that nuclear waste is a
+problem.
+Uh once you become a bit more educated
+on the matter and you talk to other
+educated people here like in a in ANS,
+um they'll say it's really more of just
+a perception problem.
+I'm going to tell you why I think this
+is also still just a problem.
+So, first off with fuel, when you put it
+in a reactor, you're only going to use
+about 4% of it depending on the burn-up.
+Uh, that leaves like 96, 95% of the the
+stuff that's in that you know, waste is
+still fuel material.
+Uh, back in the day we had the
+uh,
+we we thought we could put it all in
+Yucca Mountain, right?
+Uh,
+issue being that Yucca Mountain did not
+come to pass. It was in the law that it
+was supposed to happen
+uh, forever ago.
+Uh, Obama said we're not doing it and
+then Trump confirmed that we're not
+doing it. So, it's it's pretty
+bipartisan that Yucca Mountain is just
+not going to happen.
+Instead, we just leave the fuel on site.
+And
+because the utilities paid into the
+nuclear waste fund,
+uh,
+now they they sued the government
+saying, "Okay, we paid a bunch of money
+for you guys to take this, to throw it
+away,
+and you're not doing anything with it."
+So, instead we pay
+the US government pays about a billion
+dollars a year just to store this spent
+lightly used nuclear fuel
+on site. Uh, in in some cases in
+abandoned sites, places where there
+isn't a reactor that isn't generating
+power at all.
+Um,
+as a result, we have close to
+about 90 metric tons, pretty close to
+that. We add 2,000 metric tons to that
+every year.
+It's at 81 different sites all over the
+place. Um,
+and
+really when it comes down to it, it is
+also
+the perception problem is a big problem.
+Uh, and we have about 12 states that
+have bans on nuclear power.
+And about half of those mentioned that
+there is
+no solution to this nuclear waste.
+So,
+we feel the solution to this is
+recycling.
+Uh
+what our vision is to eventually
+commercialize a large new cycle
+facility.
+Uh this would be our patented recycling
+process, and we want this to be a large
+facility, something that would recycle
+4,000 metric tons a year.
+Uh
+right now that is that is significantly
+more than the world's combined uh
+recycling
+uh power, right? Um the biggest site is
+La Hague, which is 1,600 metric tons a
+year.
+Uh this is this is going to double the
+world's capacity for recycling.
+But we need that. We need that because
+we have this 2,000 every year coming in.
+And even with that coming in, if no more
+nuclear is ever built, uh with just the
+reactors that are
+here right now,
+this facility would run for 50 years,
+still recycling material.
+Um
+I do hear from some technical people
+sometimes that, you know,
+kind of encouraging that, you know, we
+recycling's a good idea, you have to
+recycle.
+Uh I also want to be clear here, you
+don't have to recycle.
+Uh the only thing we had to do was we
+had to put this in Yucca Mountain, but
+we didn't end up doing that, right? So,
+you really have to present uh a strong
+uh
+economic case, a strong value case for
+why we actually need to recycle.
+And
+that's what we are looking at here and
+with our recycling technology, what
+products can we get out?
+And the uranium that is in this in this
+spent nuclear fuel,
+if you re-enrich that and put that into
+reactors, that will provide something
+close to 40% of the nation's uh
+fuel needs. Um
+We'll also produce uh quite a lot of
+this transuranic
+uh
+fuel. That's something I'm going to talk
+a bit about a bit more later. It's going
+to be something uh kind of I guess our
+take on MOX. Uh
+but we're not just looking at you know,
+this fuel. We're looking at several
+other products. Uh
+Specialized radioisotopes that you only
+find in nuclear waste. Uh there's other
+uh material that is in there that is
+worth a lot of money. Uh and
+with this, you can take a strong case to
+say, "Yes, uh
+the nation should recycle its nuclear
+waste."
+Um
+And in doing so, we we want to take the
+current waste volume, high-level waste
+volume, and reduce that by at least 96%.
+And we want to really take this what
+everyone talks about as uh you know,
+10,000-year plus, million-year plus uh
+storage uh uh
+uh burden and take that down to about
+300 years.
+So, the technology that we think would
+unlock this is what we call new cycle.
+Uh this is uh a patented process. Uh
+Curio actually has a patent that is
+published out there if you guys want to
+look it up.
+Uh it focuses on I guess um
+uh three main unit vessels.
+And that would be our uh decladding
+vessel, our chemical decladding, and we
+do that via oxidation.
+Then we have our fluorination
+vessel.
+And so, you get this decladding at the
+first unit vessel. We'll turn this into
+a a nice homogeneous powder. We take
+that to our fluorination vessel.
+What we want to do it different from
+other uh past fluorination efforts. We
+want to do this thing called a selective
+fluorination.
+Right now we're looking at NF3 and that
+is a fluorinating agent that is
+very weakly fluorinating. It's not It's
+not as dangerous as say fluorine gas or
+HF.
+Uh but it has this
+really
+neat property to it that at low
+temperatures it will not fluorinate
+things. You have to increase the
+temperature to get it to react to
+certain things.
+So,
+what this ends up happening What What
+ends up happening is that the fission
+products, these you know, what you would
+actually call the waste material,
+uh that would react and fluorinate and
+volatilize out at lower temperatures
+and you can raise the temperature and
+then get out pretty pure UF6.
+And that can go straight into uh the
+current
+uh enrichment uh
+uh
+front end of the fuel cycle process that
+we have today, right? It doesn't need
+any any new supply chains for that.
+Um
+it is also NF3 is also not a strong
+enough of a fluorine agent fluorinating
+agent to get these transuranics. So,
+that it will fluorinate them, but it
+will not volatilize them.
+That makes it a a great candidate to
+pair it up with these you know,
+current pyroprocessing techniques and do
+some of electrolysis on them. And And
+that's where we get true fuel out. So,
+you get pretty pure uranium stream and
+then you can get this, you know,
+metallic
+uh advanced reactor fuel that you can
+put for advanced reactors or even for
+current light water reactors.
+So,
+we set up a proposal to study new cycle
+and we had a series of tech goals.
+We wanted to with our de-ox or chemical
+decladding uh
+significantly
+uh
+take the fuel that is currently reacted
+and in contact with the the cladding and
+separate that and get these nice
+homogeneous particles.
+We also want to look at some off-gas
+management. Krypton-85, it is something
+that is
+a very important for uh regulatory
+purposes. You can't emit too much of
+that, but it's also a very important
+isotope for uh leak detection.
+Uh right now
+uh Krypton-85 is only produced in
+Russia.
+And we use this for leak detection for
+things like our subs, right? We use it
+for defense purposes.
+Uh and in the last couple of years, we
+just found out that's probably not a
+good idea to rely on Russia for some of
+these critical isotopes of that.
+So, we really want to recover a lot of
+these
+these key isotopes.
+Uh in fluorination, we want to show that
+we can
+uh
+take out
+99% of the uranium, that bulk material
+that is waste.
+Um and we want to show that it can be
+pretty pure.
+Uh right now we have some, you know,
+lab-scale demonstrations on stimulant
+material.
+Um
+but in that, we're meeting ASTM
+standards for uh
+UF6. So, that's
+pretty
+pretty game-changing when it comes to
+recycling of uranium in the fuel cycle.
+Uh and then we also want to look at the
+end with electrowinning. Here we want to
+look at the co-extraction co-extraction
+of these transuranic products.
+We at no point in time want to extract
+pure plutonium.
+This is from uh a safeguards by design
+perspective. We We don't want pure
+plutonium whatsoever.
+Um we want to make sure we get all of
+these actinides cuz these are all
+a lot of these uh actinides, these are
+the things that are the 10,000 year
+uh a waste burden, right? We want to get
+rid of that.
+Uh there's also several precious metals
+that we want to get out as well. And you
+know, we're looking at uh seeing what
+sort of production potential we need to
+get those out.
+Uh and then strontium 90 and
+uh
+cesium 137,
+those two are
+some of the most important isotopes when
+it comes to disposal of nuclear waste.
+They
+alone account for something around 80%
+of the heat generation.
+But
+something like strontium 90,
+that is excellent when paired with uh
+uh RTGs or things like that. There's uh
+companies like uh Zeno Power and Nano
+Diamond Batteries that are looking at
+utilizing this as a power source.
+We want to use that. And cesium 137,
+that could be a gamma source. Um
+if used correctly, but we really want to
+get those out cuz those those really
+constitute a lot of the waste volume as
+well or heat generation, I should say.
+Um
+we proposed this to ARPA-E and
+to our luck, they decided to fund us. Um
+we're looking in the ARPA-E program
+mainly at the first two uh
+unit processing uh processes, uh the
+deox and the fluorination.
+Uh the deox will be happening at Oak
+Ridge National Lab and the fluorination
+will happen at Pacific Northwest
+National Lab.
+We have uh Sandia National Labs to do
+safeguards by design for us. And we're
+also partnered with Spectratech uh to
+look at the uh
+what is the handling of the fuel
+assemblies when you'd get them to a
+facility like this before you'd put them
+into a new cycle
+uh facility.
+Uh
+with all that, at the end of it, we have
+a fully integrated lab scale demo that
+we'll be demonstrating at INL.
+Uh they have a space for us in the hot
+cell where we can demonstrate this with
+actual used nuclear fuel. We have about
+3 kg set aside uh from a Byron Nuclear
+Power Plant. We're really excited to see
+what it looks like in actual radiated
+fuel.
+Uh these are the PIs in the project. Uh
+Vic Singh is the inventor of this. He's
+uh a chief innovation officer here at
+Curio. And you know, he's he's pretty
+smart guy. He's looking into this. Uh
+but we have Lee Martin at Oak Ridge
+doing decladding, Bruce McNamara doing
+fluorination at Pacific Northwest, uh
+Ben Cipiti at Sandia.
+Uh we used to have Ken Marsden uh for
+IML, but he got conflicted out. So, but
+now we have Morgan Crop. She's very
+capable and she's been with us the whole
+time, so she really knows what she's
+doing there.
+And uh we'll partner with John John
+Scaglione uh at Spectra Tech to look at
+the reprocess uh the front end.
+So, what happens if you pull out all
+this waste material? What are you left
+with? Um it might not be exactly fair to
+compare with Purex cuz Purex, I guess,
+they're really only been implemented as
+uh energy independence means, but
+you know, we are looking at dramatically
+reducing the waste volume that comes out
+of it.
+You know, when they're looking at Purex,
+they're looking at uh had a different
+value set. They're looking at resource
+utilization at um energy independence.
+Nowadays, it's different. It's it's all
+about uh the environment now.
+And I I think you really need to show
+how your processes in the future are
+are really environmentally friendly, and
+that's something we want to look at
+here.
+But when you have such small waste
+volumes left over,
+you open up these other opportunities
+for waste disposal.
+Uh
+the reason they went with Yucca Mountain
+is they had multiple options. They
+thought that would be the cheapest given
+the amount of volume that would come out
+to just have one singular repository.
+Uh there are other options that were
+proposed and one of them was deep
+boreholes.
+Uh
+these are just very small, incredibly
+deep holes that go, you know, so far
+down into the rock that uh even if
+something like the container broke, it
+would take millions of years for these
+isotopes to transport back up to the
+bio- biosphere. So, once you put it down
+there, it it's not coming back.
+I mean, it
+Originally, they thought that you need
+so many boreholes that it you won't have
+the economics, but if we take out all of
+these waste products, um
+and find a market for them, that's
+including strontium 90 and cesium 137,
+we could fit all of the waste that's in
+the US right now in four boreholes.
+And with that heat generation loss from
+strontium and cesium, you could have
+them less than 10 m apart. So, that is
+that's tiny. You know, that's like a
+small office that could really hold all
+of the nation's waste.
+Um
+right now we're partnered with uh we
+have a public facing MOU with deep
+isolation. They are a company that is is
+looking at
+uh a deep borehole methodology.
+Uh and they're currently working on
+their universal canister. So,
+we're hoping some of our waste forms can
+fit into that.
+Um
+So, a lot of these products have a
+pretty straightforward market. Like
+uranium would go directly into the
+market right now. But, what do you do
+with this, you know, plutonium-based
+true fuel.
+Uh
+there has been a MOX program.
+Hey, Alex.
+Yes.
+Hey, let me slow you down cuz I I think
+we're getting into the next little
+section here. So, there were a couple of
+questions um
+Sure.
+that I saw
+just to slow you down. Now, one of
+these, I think you touched on comparing
+the PUREX process cuz that was a
+question I had myself, was, you know, if
+you're doing this, are you going to end
+up with a huge amount of waste liquid
+waste um that's going to be in tanks,
+they leak, you know how
+sort of those legacy problems from the
+earlier re- reprocessing we've done. And
+so, one question I had, and you touched
+on it versus the PUREX, was the um
+So, this this
+the waste
+product that comes out that's true waste
+that you would bury in the deep
+borehole,
+is it a is it a pallet, a solid, a
+liquid? Do Do you know enough yet to
+know what that form is or all of them?
+Yeah, so and
+let me go back a little bit more. In our
+three-unit processes, uh our deox
+fluorination and electrowinning, we'll
+have waste forms that come out of each
+one.
+Um
+right now, we're talking with some
+people at Pacific Northwest about doing
+a study
+for what is the
+optimal waste form for each one of
+these.
+Uh so, I can't give you a definitive
+answer on what they look like.
+But, uh
+the big problem with PUREX is you're
+really just chopping up that fuel.
+You're dunking it in nitric acid to
+begin with to dissolve it all, and
+that's where you start to get these
+large volumes of waste.
+Right.
+Our process is meant to be dry. We're
+just putting it in the first unit
+vessel, we're exposing it to oxygen,
+uh converting that UO2 to U3O8 powder
+that is separated from the cladding.
+And then with fluorination, we're just
+uh whatever will volatilize with the
+fluorine
+will turn into a gas that we can
+capture.
+And then we would convert or
+I mean it's at high temperature, right?
+So, it might not be a a gas at lower
+temperatures.
+Uh and then the last
+uh step there will be a salt form.
+So, we'll be doing a study
+um I'm not exactly sure when, probably
+at the starting at the end of this year
+uh next year
+on what the exact form will be.
+Uh
+Yeah, hopefully that answers your
+question.
+Yeah, so I think that the root of the
+question was sort of a large volume of
+basically contaminated sulfuric acid
+waste versus what seemed to be
+um
+I was you know, there was the gas that
+might be used for you know, further
+enriching, but um
+you know, at least a dry powder form
+which seemed like way easier to handle
+um and you don't worry have these um the
+problems associated with
+uh with a liquid.
+Um
+Yeah. Yeah, it's it's these big vats
+that you put them in initially. Like you
+dissolve it
+and that is your problem.
+And a lot of this also volume reduction
+comes down mainly because most of it's
+uranium, but also cesium and strontium,
+those tend to be your limiting factors.
+You can only If you put into a waste
+form
+you can only put so much in there,
+right? To meet heat limits for that.
+Mm, okay.
+So, so
+Right.
+Right.
+Right. Okay.
+So, we're looking
+uh for possible markets to put true
+fuel.
+This is plutonium uh
+primarily plutonium and uranium
+uh based uh fuel material.
+Uh
+so one of the people we are partnered
+with is Lightbridge. If anyone's
+familiar with their fuel, they kind of
+have this, uh, twizzler looking fuel
+uh, that you see here at the top left.
+Uh, that shape is actually spun around
+and you don't need spacers with that.
+Uh, that is a metal fuel they want to
+put in light water reactors and they
+according to the the results, uh, they
+can increase the the safety
+uh,
+the safety parameters of the reactor
+itself. So, they can have these nice
+power up rates with it.
+Uh,
+they also really want to get to higher
+levels of burn up with this.
+Um,
+right now what you're seeing is some
+stuff that I pulled out of, uh, an
+open-sourced publication on their fuel
+for neutronics.
+Uh, they had it in the publication for
+15% halo.
+I think, uh, Lightbridge himself wants
+to go up to even higher, uh,
+enrichment levels of halo and or even
+lower at the beginning. I
+But, uh,
+depending on the application, but we
+have some of our comparisons for true
+fuel with that and you can see in black
+on the right here
+that is halo that you would have in the
+system.
+And then the other colors are, uh,
+different forms of true fuel depending
+on how you want to extract it.
+Um,
+one of the things with the volume of
+material that we'll be getting through
+we have some room to play with
+what the
+actual material concentration of true
+fuel will be. Right, depending on
+how long your fuel has been sitting
+there, it will have more americium than
+pluton- uh, and more americium because
+some of the plutonium will decay into
+it. Um,
+higher burn up material uh, fuel will
+have more of these transgenics that are
+built up in it. So, we can really
+homogenize this with this large volume.
+So,
+we have a question of, you know, what
+form do we want true fuel to look like?
+And for something like light bridge
+something like true fuel without the
+minor actinides, that looks pretty good.
+I can get to very high levels of burn
+up. So, you could have this fuel in
+there for quite a long time.
+And of course, when you're comparing
+metal transuranic bearing fuel, you have
+to really look at the EBR-II.
+A lot of these fast reactor companies
+they'll say uh
+I've seen a lot of them say
+that they're basically just the EBR-II
+or they use all the same principles as
+EBR-II. So,
+that's a really good open-source
+uh reactor
+that you can compare how your fuel would
+act in it.
+So, on the right side you can see the
+neutronics of that. So, this is the
+multiplication factor. In black, EBR-II,
+they actually had uh 66%
+enriched HEU.
+Uh you can't get that anymore. So, on
+the dotted line, that's what
+uh HEU would look like in this.
+And you can see true fuel, it does great
+in the fast spectrum. You get these
+really high uh neutronics uh these
+really great neutronics in the fast
+spectrum.
+Uh and the thing is you also get more
+neutrons per fission.
+Uh
+especially in this fast spectrum when
+you want a lot of these companies who
+want to
+have these breed and burn fuel cycles,
+this is something ideal for them.
+Uh
+so, those are just a couple of results.
+We also looked at a couple of other
+reactors like a triso fuel reactor and a
+molten salt reactor.
+Um
+the primary
+idea with those studies and it's
+something where
+we will probably publish sometime in the
+future here.
+Um
+is can true fuel fit into reactors that
+people are proposing?
+Uh
+but the real value would be in having a
+reactor
+that is ideal for this fuel that you're
+going to produce.
+So, that is something else we want to
+look at. What type of reactor would look
+best with this?
+That's something our CEO
+Ed McGinnis, he'll always say like he'll
+bring up the comparison of
+back in the day, you probably would have
+thought I IBM would be much bigger than
+Microsoft, but Microsoft is really the
+software is something that drove
+computers more than the chip design did.
+So,
+we are proposing a HOPE reactor. This is
+the homogeneous plutonium eliminating
+reactor.
+Uh this is going to be a molten salt
+reactor. So, with these other fuel forms
+like metal fuel forms, triso fuel forms,
+we can get these really high burn up
+levels. Uh you really don't have to
+worry about the material degradation of
+the uh molten salt. Uh you really just
+have to worry about your reactor at that
+point.
+But,
+we're hoping to put
+true fuel into HOPE itself
+and to bring out uh some really
+really good Well, we really want some uh
+great economics for this. We want to
+look at beating current reactors right
+now and have another case
+for increased nuclear in the reactor
+side as well.
+Uh so, the HOPE reactor itself is a fast
+mixed spectrum reactor.
+Um
+one of the limiting factors with molten
+salt is you have this uh material
+concentration. It's it's like uh you'd
+have a certain percentage
+of your molten salt being uh actinides.
+That's where you'll get these great
+hydraulic levels. You'll get this
+eutectic melting temperature.
+You kind of get limited at that point
+though, right? And you're looking at a
+fast reactor, you want to make it small,
+you want to lower your CAPEX.
+Um
+you have to increase the enrichment, but
+you're kind of limited with
+uh halo at
+20%.
+True fuel is going to have
+fissile content-wise something closer
+to, you know, 45-50%.
+So you can make the reactor core itself
+significantly smaller.
+So with this, the hope reactor, you have
+this small central fast core
+and then you have a secondary blanket
+salt around it
+that would be filled with transmutation
+targets.
+Now, inside this blanket salt
+you'll have a lot of what what we plan
+to do is have a lot of graphite to
+thermalize these neutrons that get into
+the blanket region.
+Uh this will make the transmutation
+targets much more likely to capture
+neutron at that point.
+So you could look at this as either
+something like starting up a thorium
+fuel cycle. You could have thorium in
+there capturing neutrons
+and producing U-233 to start a thorium
+fuel cycle reactor.
+Or you could have some of these
+long-lived fission products like iodine
+uh 129, something with a 15 million-year
+half-life. You could put that, dissolve
+that into the salt, and just wait till
+it transmutes.
+So you can do all of this
+uh while burning waste and hopefully
+making a lot of money doing it, too.
+Uh we have some of the neutronics here.
+Uh in the solid line, that is what
+the the flux
+uh spectrum looks like for the entire
+reactor.
+And the dashed line, the thick dashed
+line, that's just the core region. So,
+you can see that
+looks like a fast neutron spectrum.
+But, this dotted line, that is the
+secondary fuel salt.
+That is
+much closer, not quite, but much closer
+to a thermal neutron spectrum. So, we
+can show here that we are getting these
+two different spectrum for the these two
+different salts.
+So, now we can use this
+hard neutron spectrum
+to really eat up all these leftover
+actinides.
+And this more thermalized neutron
+spectrum to do transmutation with.
+Um
+One of the the things we want to look at
+doing as well is making sure that the
+core region of the reactor, that's
+primarily driving the the chain
+reaction,
+we want that to be somewhat dependent on
+thermalized neutrons bouncing back in.
+And when you have that, you can now use
+reflector control. You can just drop in
+absorbers and cut off these thermal
+neutrons.
+Um and just
+wind down your reaction in a more
+typical way.
+Uh with these fast molten salt reactors
+right now, they have these very large
+centralized regions that are
+unobstructed by anything.
+Uh that's how they can get these fast
+spectra, but it makes it much harder to
+control. You have to come up with
+different control methods. Well, right
+now,
+you can
+with the HOPE reactor, you could use
+more traditional control methods to
+control your reactor.
+Uh so, at the end of the day,
+uh the only real waste is
+the the way we handle spent nuclear
+fuel. There's a lot of value in it. And
+with all these isotopes, all these
+different fuel forms, these reactors
+that can come out of this, we're hoping
+to kind of foster
+a a new downstream economy, not just our
+new cycle facility, but many other uh
+nuclear companies, nuclear uh research
+that can be done with this type of
+stuff.
+So,
+that is the end of my presentation.
+I'll take any questions if you guys have
+them.
+Oh, thank you so much, um
+Ellis, for for presenting this. Um my
+mind is kind of blown away here by like
+the potential of everything.
+Um for folks who have questions, please
+remember to put them in the
+the chat. Um
+had a couple of questions. Um
+W- well, one was um
+you could sort of envision using um
+you know, with the with the move to
+behind-the-meter type reactors or uh
+you know, taking taking power um that
+would go to the grid and and using it
+for commercial uses behind the meter, um
+you could almost envision um
+you know, the closed cycle here having a
+reactor right there um
+sort of breeding the fuel and and then
+using that reactor to power
+um
+power the the um
+sort of the industrial process that that
+does all this uh recycling. Um is there
+any estimate of
+like I don't even know um
+like megawatts per ton recycled, any any
+feeling of a sense of how big a reactor
+it take to
+say run the
+or how much energy it would take to run
+the
+plant like this?
+Uh yeah, we're currently
+uh working with uh a company on
+kind of the full life cycle analysis of
+a new cycle facility in in terms of
+energy, carbon output, things like that.
+Um
+the new cycle facility itself will need
+significantly less than what like a
+typical gigawatt reactor puts out. Um
+I can't remember the calculation
+exactly, but it's it's more of like a
+couple
+I think it's like 100 200 megawatts that
+it needs.
+Maybe don't quote me on that, but it's
+something uh around uh 100 200
+megawatts. Yeah, something like that.
+Okay.
+Um
+the other thing I thought of um
+let's see.
+Okay, so here is a question. Um
+how does it the more than 20% fissile
+material Oh, I lost it. Hold on a
+second.
+I lost the
+question. Somehow I can't see it. Um
+Where where had that Oh, it's in the
+chat. Hold on a second. Here we go.
+Um
+how does the greater than 20% fissile
+material affect the licensing?
+Uh the Halou was picked, you know,
+because it's
+licensable. Um
+is it is it a loophole because the the
+U-235 is still less than 20%? Um
+so that was the question.
+Yeah, so the limit with uranium is
+it's more of a I guess a a weapons
+material type thing. You can't go above
+20% cuz then you get into HEU.
+And we're banned on using
+HEU
+uh
+for civilian purposes.
+Um
+True fuel itself
+uh its fissile content is above that,
+but that's not U-235.
+Uh the biggest
+fissile that's in there
+is plutonium 239.
+Uh there's also plutonium 241.
+Um
+but in that case, you can't really, you
+know, change the isotopics
+of true fuel. Uh
+True fuel will also be extracted with
+some fission products. Um
+we're looking at exactly how much
+fission products to
+uh you know, actinide ratio that's going
+to be right now with a a game proposal
+with INL.
+Um
+but you know, this is not
+you know, weapons-ready material. You'd
+have to take this to another facility to
+use that as a weapon. So, this is this
+is one way of a sense uh
+essentially getting around that.
+Okay, thanks. And then um
+uh and maybe
+Dan Gobert can weigh in here, too. Um I
+had a question um
+that some folks may not be able to type
+questions in the Q&A, in which case I'd
+say go ahead and put them in the
+the chat. Um we don't want to lose the
+questions, that's for sure.
+Um
+let's see.
+The other question I had was um
+and perhaps I should know this, is how
+um can you talk at all about the
+arrangement with how you got um
+Curio got some uh has access to some of
+the Byron
+uh used fuel.
+Yeah, so INL has some fuel.
+Um
+some spent nuclear fuel that's on site.
+We
+um had some of that fuel with our name
+on it for this project.
+Uh luckily, right at the beginning of
+our project
+uh I guess by some miracle
+INL got a a new shipment
+of spent nuclear fuel. So, that this
+Byron nuclear power plant fuel was
+shipped to INL for research purposes.
+So, we are
+they said, "Do you want to use some of
+this?" It's a much fresher spent nuclear
+fuel. So, we said, "Yes, of course."
+That's how we were able to get it.
+Okay.
+Um and then again for those who are
+asking questions, uh try again in the
+just at the bottom of your screen
+there's a Q&A feature. Just type your
+questions in there.
+Um
+uh apparently there there should be no
+should be, you know, fingers crossed no
+issue asking questions that way. Um
+Let's see.
+I'm going to wait just a second to see
+if additional questions come in.
+But I don't
+see any right off.
+Um
+Oh, so one of the other questions um I
+had was just in terms of
+shipping
+um
+to get the reprocessing,
+you know, there are some states that
+don't allow fuel to be shipped across
+state lines and so forth and so on. So,
+uh can you talk a little bit about
+um
+you know,
+any aspects of that that you've thought
+of or
+have uh
+you know, tried to get around that
+issue.
+Yeah, uh that is definitely an important
+issue. Uh you know, the DOE is going
+through this right now
+with interim storage, right? They're
+trying to
+take all this uh this diaspora of spent
+nuclear fuel and put it in consolidated
+interim storage.
+Uh so, they're they're currently working
+on a lot of these transport casts and
+stuff. Um
+But they're going to face some
+resistance and
+us uh
+maybe less.
+So, right now with a lot of these states
+uh
+interim storage is getting challenged a
+lot, right? Uh
+there was a recent court case in Texas,
+right? Where they challenged it and they
+won that to keep it out of the Permian
+Basin there. Um
+We're receiving much warmer welcomes.
+People seem to like recycling more than
+just uh interim storage. Uh I guess
+interim storage
+is kind of it's just like a big parking
+lot for these casks, right? And
+but recycling
+this is opening up an industrial process
+and we're getting a lot of people who
+want these like long-term jobs uh that
+want um to really reduce waste. They
+kind of see it as a problem and they
+want to overcome it. So
+we're getting a little bit better from
+that. Um
+right now we're spending a lot of we're
+spending a a good bit of time engaging
+with states and
+uh
+local areas that could possibly host a
+recycling facility.
+Um
+we have been you know getting a lot of
+positive feedback. We haven't really
+committed to an area and uh there hasn't
+really been an area that is you know
+publicly said they want us there. I
+guess some of these local places have.
+Uh but we haven't really got to the
+state level yet.
+Um one possible way around this is to
+use waterways. I've heard that proposed.
+Uh so it might be a good idea to have
+some port access for a new cycle
+facility. But we'll see, you know.
+That's a
+long way down the road.
+Right. Right. Right.
+Um let's see. I had another one.
+Um
+Oh, yeah. And then um
+just you know there's so many uh
+participants in the group uh
+partners that you've got. Um
+you know my it seems like that the
+political will is uh strong at this
+point. You know, there's a lot of
+cooperation.
+Um
+Do you see um and I guess you know it's
+going to be hard for you to answer this
+one is
+do you see like a major stumbling block
+or what would what would kind of
+slow you down, you know, like what would
+be the thing you'd say, well, we got to
+go back to the drawing board and it
+could be anything at top of your head
+could be the election, could be, you
+know, anything at all, you know.
+Well, I I mean, right now nuclear is
+pretty bipartisan, right? It's always
+been
+traditionally liked by Republicans and
+Biden's talking about tripling nuclear
+by 2050, right? So,
+we're kind of in a good spot uh
+politically.
+Um
+yeah, there there's a lot of these
+groups going on and there's a lot of
+moving wheels going on.
+Uh
+a difficult point would probably be the
+NRC, right? They have not
+licensed a recycling facility.
+Uh so, it's going to be
+you know, fun getting pushing through a
+lot of these new things with them.
+Okay.
+Uh I don't see any questions. Um
+additional questions
+right now. So, uh if anyone has a
+question, please put it either in the
+chat at the bottom of your screen or the
+Q&A. Again, we don't want to lose any
+questions. Um
+let's see.
+And then alternately, if you do
+uh you're continue if you have a
+question and then you're frustrated, you
+can also raise your hand and I'll try to
+unmute you somehow.
+Uh Eric, there's a couple questions in
+the Q&A.
+Oh, very good. Okay.
+Oh, yeah. So, one was have you started
+talking to the NRC? So, that we kind of
+opened the door on that one. Um what
+have you gotten any feedback or what's
+the preliminary feedback from them?
+Yeah, we've had a couple of drop-in
+meetings with them.
+Um
+with them, you know, you're not going to
+get an affirmative on this or that until
+you really start paying them
+to actually give you an affirmative.
+We're hoping to push that paying clock
+back as much as possible. I mean, you
+can't push that back too much, right?
+Cuz you want to actually build your
+project on time.
+Uh
+but you know, we've informed them about
+our scale-up path. You know, right now
+we are with ARPA-E doing a lab-scale
+demonstration.
+Uh we want to move after that to a pilot
+plant facility.
+Uh this would be moving it up from the
+the sub-kilogram scale to the you know,
+several kilograms scale.
+Uh and then after that move to an
+engineering
+scale facility and that will be pushing
+it up from this, you know, kilograms to
+up to a metric ton
+uh a year or a metric ton of batch uh
+facility.
+And then we want to move to our our
+large-scale facility. So, this is
+we'll have a lot of engagement with them
+throughout that process.
+And that we actually want to pursue
+under DOE authority.
+Oh, okay. Okay.
+And then I have a question that kind of
+goes back to the um beginning uh in a
+way. It says after the decladding
+fluorination and winning out, what's the
+state of the final product that comes
+out of the new cycle
+process?
+Yeah, it would the last stuff that you
+can't uh get out via electrolysis
+will be
+in a salt form.
+And you'd have to do you'd have to
+distill your salt every once in a while
+to get that out. Um
+but you know, I guess it
+you get
+gas forms and the
+de-ox and the fluorination.
+You get a metal form if can electrowin
+it out. Uh
+then you have a salt form in that final
+stage after if you can't get it out via
+distillation.
+Okay.
+All right, very good. I don't see any
+other questions.
+And we're close to the end here. So, um
+again, uh
+Alan, I'm going to turn it over to you.
+Do you have any final thoughts? Uh
+again, I have to thank you for bringing
+Curio to um our section's attention. So,
+just giving you a chance to
+add anything you want, really.
+Uh no, just really to say thanks so much
+to to Alex and uh and to Curio for
+making time for this. Um
+I hope that everybody thought it was
+compelling like I did. Um obviously,
+there's
+as I I always say about everything,
+there we have a lot of work to do.
+Uh but but uh we have a looks like
+there's a pretty good road map for that.
+And uh and that's pretty exciting
+because this is a question that comes up
+a lot. You know, what do we do about the
+waste, right? And so,
+having for me anyway, having knowledge a
+little bit more knowledge about
+something that's actually being worked
+on
+and that actually has,
+you know, a plan to uh to to deal with
+it as as responsibly and effectively as
+as has been shown here.
+Um that's uh that's a pretty big deal.
+So, thanks, Alex.
+Thanks for having me.
+And now, in my thanks um and final
+close-outs,
+um
+I will echo Alan, uh this is really
+interesting how you can sort of monetize
+or collect all the
+um you know, there's a saying before you
+collect the garbage, you you ought to
+know what you're going to do with it.
+And this really really answers a lot of
+those questions. So, as always, you
+know, good luck to the team there at
+Curio. Um again, a lot of work to do,
+but very very
+interesting. So, thanks again, Alex, to
+you and to Curio. And uh
+of course, we're
+we're not going away way hopefully, and
+hopefully curio is not going away so
+we'll have to have you back and and give
+us an update on on what's going on.
+Um
+with that I'll close things out thanks
+always um
+to uh
+Dan for um setting these things up uh
+Dan Goldberg from ANS National
+uh for helping set these up and get
+these going and thanks uh for those who
+took time out of their evening uh
+hopefully you found it um interesting
+and then for those who were there at the
+beginning that our ANS section is is
+actually pretty active and hopefully
+we'll stay we'll become more active. And
+with that we'll um we'll call it um an
+evening and have a good rest of your
+evening wherever you are.

@@ -1,0 +1,2772 @@
+YouTube transcript
+Video ID: HFbhn-L-1B4
+Language: en
+Captions: auto-generated
+
+[0:10] uh good afternoon everybody my name is
+[0:13] Eddie Patterson it's a privilege to meet
+[0:15] today I'd like to honor the traditional
+[0:18] owners the gun of people
+[0:20] and uh pay my respect to their Elders
+[0:24] past and present and emerging and all
+[0:27] Torres Strait Islander and Aboriginal
+[0:29] people
+[0:30] uh are included in that that respect
+[0:33] which I'd like to show
+[0:35] it's great to be here today uh to talk
+[0:38] about what nuclear energy could do in
+[0:42] Australia at this time
+[0:45] we have approached uh putting this panel
+[0:48] together and reflecting on this based on
+[0:51] deep concerns that we have
+[0:53] that there is a very inaccurate
+[0:56] representation of what it will take to
+[0:59] have a reliable and effective grid and
+[1:03] we're going to concentrate on the the
+[1:05] Eastern grid but I believe our
+[1:08] colleagues from Western Australia can
+[1:10] also show equally that we already
+[1:12] entered the area of unreliability and
+[1:15] unpredictability
+[1:16] that is starting to drive the costs up
+[1:19] and the plan is to increase that
+[1:22] unreliability and that unpredictability
+[1:24] by following the same menu that we've
+[1:27] been following for the preceding years
+[1:29] decarbonization of the grid needs firm
+[1:33] dispatchable resources as the anchor
+[1:35] tenant of what we do
+[1:39] and so today
+[1:41] we have gathered a group of people
+[1:43] together who I will introduce as we work
+[1:46] through the uh
+[1:50] a plan that we have to share a wide
+[1:52] range of information
+[1:53] but just before we do that I'd like to
+[1:55] say something that I didn't think I'd
+[1:57] ever have to say in the next 10 years
+[2:00] but which came true over the last two
+[2:03] weeks
+[2:04] over the last two weeks
+[2:07] California who had shut a number of
+[2:10] nuclear plants and had one left
+[2:13] the House of Representatives in
+[2:14] California voted 157 3
+[2:18] to keep their one remaining nuclear
+[2:20] plant open
+[2:22] why did they do that
+[2:24] it is because the intermittent and
+[2:27] unreliable sources of electricity on
+[2:29] which they are relying
+[2:30] has proven insubstantial in the current
+[2:33] conditions that they have in their
+[2:35] market economy
+[2:37] and remember that California still gets
+[2:39] 35 percent of its power from other
+[2:42] states around it and so it's protected
+[2:45] by a blanket if you will
+[2:47] our Eastern grid is not protected by any
+[2:50] blankets
+[2:51] and therefore we are starting to see
+[2:53] what I would call the California effect
+[2:55] more profound perhaps is Germany
+[2:58] Germany is integrated and connected into
+[3:00] the European grid one of the most
+[3:02] integrated Goods in the world
+[3:04] they have built over the last 15 to 20
+[3:07] years many many wind turbines and many
+[3:11] many solar panels
+[3:14] The fraunhofer Institute in Germany
+[3:16] which is the equivalent of our csiro in
+[3:18] particular their solar energy group
+[3:20] three years ago produced a report after
+[3:23] that had some problems in their grid
+[3:25] and there's one graph in that report
+[3:28] which is really interesting it's got a
+[3:30] big red circle
+[3:32] on the solar power piece and it said 50
+[3:36] percent too little what they meant was a
+[3:39] hundred percent but being scientists
+[3:41] they sort of fudged it what they meant
+[3:43] was we have to build this all again if
+[3:45] we're going to have enough solar
+[3:47] and they've been doing this for nearly
+[3:48] 20 years
+[3:49] we cannot rely in Australia
+[3:53] on this sort of planning
+[3:55] and yet this is the planning that we're
+[3:57] a bit we are being told is being done
+[4:00] and so what I'd like to do today
+[4:03] is to hand over initially to Tim Stone
+[4:07] who I believe should be on a link
+[4:10] um to the UK is has Tim been dialed in
+[4:13] but he was going to talk about what is
+[4:15] happening in the UK so in the absence of
+[4:16] Tim I'll say a couple of words about the
+[4:19] UK
+[4:20] the UK also on a journey towards large
+[4:23] amounts of intermittent Renewables uh
+[4:26] particularly in Scotland which doesn't
+[4:27] really have any other backup at the
+[4:29] moment
+[4:30] has also decided to continue
+[4:32] reinvestment in nuclear power plants
+[4:34] their particular choices that they are
+[4:38] making are based on their history of
+[4:40] deep investment in nuclear and in fact
+[4:42] Tony who said a few words a little bit
+[4:44] earlier in the other session Tony how
+[4:47] many of the plants did you start in the
+[4:49] UK system so Tony Irwin switched on and
+[4:52] operated eight nuclear power plants in
+[4:54] the UK system he then came to Australia
+[4:56] to help us set up the early operations
+[4:59] of the Opel reactor a non-power reactor
+[5:02] that does not make electrons
+[5:04] in Australia and it's been a privilege
+[5:06] to work with Tony over the years
+[5:09] the UK ran down its Fleet I think with
+[5:12] the similar argument that went on in in
+[5:14] Germany that somehow we were going to
+[5:15] escape
+[5:17] um uh the need to have this firm
+[5:19] dispatchable safe power that comes from
+[5:21] nuclear power plants but in fact the UK
+[5:25] is now switching back quite strongly
+[5:27] into a rational policy of having firm
+[5:31] nuclear power available in order to
+[5:34] provide that resilience to the grid
+[5:37] so whatever you hear today you will not
+[5:40] find people objecting to intermittent
+[5:42] Renewables I personally was responsible
+[5:45] for the group that developed the wind
+[5:46] map in the eastern part of South Africa
+[5:49] I was involved in the commercialization
+[5:52] of battery technologies my battery
+[5:54] Technology Group developed intellectual
+[5:56] property that we sold to Toshiba and
+[6:00] licensed that lithium battery technology
+[6:02] in the 1990s before lithium batteries
+[6:04] were famous
+[6:05] and so in a sense one sense we're
+[6:08] technology agnostic but one thing we're
+[6:10] sure about
+[6:11] it has to be low carbon it has to be
+[6:14] completely predictable
+[6:15] and it has to be low cost
+[6:18] and we believe that small modular
+[6:19] reactors fit that bill for our Eastern
+[6:22] grid and likely will fit that bill for
+[6:25] all electricity Supply in Australia in
+[6:27] the future
+[6:29] and we believe that the modern greens
+[6:32] movement the one that follows the
+[6:34] anti-nuclear greens movement is in
+[6:36] support of that
+[6:37] and we have a short video
+[6:40] from Finland where the greens had become
+[6:43] pro-nuclear because they live in the
+[6:46] straightened circumstances of being
+[6:48] nestled between Russia and the rest of
+[6:51] Europe being in a very cold place
+[6:55] and adding the benefit of of nuclear
+[6:59] power so if we could roll that video
+[7:05] at the moment we're globally facing two
+[7:08] crises climate crisis and the loss of
+[7:11] biodiversity and
+[7:14] these challenges was a lot down to
+[7:16] energy policy and in energy policy one
+[7:19] highly debated issue is the role of
+[7:21] nuclear in the future the problem we're
+[7:23] facing the parameters we're facing the
+[7:25] amount of energy we need to decarbonize
+[7:28] to get rid of fossil fuels and ensure
+[7:30] human development what are the actual
+[7:32] tools that can be used what is the
+[7:35] portfolio that we should have of
+[7:37] different vintage sources are
+[7:40] Renewables alone enough and I encourage
+[7:43] everyone to do this math and and kind of
+[7:45] look out uh
+[7:47] and then as robust strategies as
+[7:50] possible for tackling This Global crisis
+[7:52] this is what the greens of Finland have
+[7:54] been doing and as a result we've
+[7:57] actually adopted a more technology
+[7:59] neutral pragmatic and to some extent
+[8:01] pro-nuclear stance on energy policy so
+[8:04] that's the position in in Finland and I
+[8:08] think it is The Logical end of a process
+[8:11] of thoughtful reflection about all of
+[8:13] the issues that will face society as we
+[8:16] decarbonize for the future
+[8:20] now we've got a group of people today
+[8:22] and I'm going to introduce them as they
+[8:24] come up in the program
+[8:26] first up is James Flay
+[8:29] and he is going to outline for us the
+[8:33] problem with the Australian energy
+[8:35] Market operators integrated system plan
+[8:38] now some people might start saying ISP
+[8:40] when they say ISP they mean the
+[8:42] integrated system plan
+[8:44] and that is the published plan for the
+[8:48] Eastern grid which is currently being
+[8:51] imposed on us James
+[8:53] so before I talk about the Amo plan I
+[8:56] just want to be careful to point out
+[8:59] that this is not a critique of Amo as an
+[9:01] organization they fully understand the
+[9:03] challenges that we have ahead of us
+[9:06] they are between a rock and a hard place
+[9:08] they feel the need understandably to
+[9:11] implement
+[9:12] government policy both at federal and
+[9:14] state levels I think left of their own
+[9:17] devices their ISP would look different
+[9:19] from the one that we
+[9:21] that we examine today but nevertheless
+[9:24] firstly the ISP hasn't seriously
+[9:26] considered any alternatives to nearly
+[9:29] 100 percent wind and solar in any large
+[9:33] engineering project
+[9:35] generating and comparing alternative
+[9:37] Concepts is a prerequisite to a good
+[9:39] plan
+[9:41] the only concept that's been proposed
+[9:44] seems to want to shoehorn a fun
+[9:47] political Daydream into an essential
+[9:50] physical system
+[9:52] okay and this failure to consider
+[9:55] alternative Concepts means
+[9:57] this plan shouldn't get past any project
+[10:00] review board
+[10:02] it also inadvertently proposes that we
+[10:04] reverse a 300 year old trend
+[10:07] towards ever higher quality fuels
+[10:09] and instead revert to being wholly
+[10:11] dependent on weak intermittent flows of
+[10:14] energy
+[10:16] seems to conclude that there's no
+[10:18] downsides or risks to this approach
+[10:21] but of course if it were that simple
+[10:22] it'd be difficult to explain why 19th
+[10:25] century merchants
+[10:27] quickly replaced their sailing ships
+[10:29] powered by free wind
+[10:31] with same ships powered by coal
+[10:35] a lack of awareness or perhaps
+[10:37] disinterest in recent overseas events
+[10:39] is another feature of the plan
+[10:42] which honestly seems stuck in the recent
+[10:44] past
+[10:46] no other G20 nation is still working
+[10:49] towards an electricity grid nearly
+[10:51] exclusively powered
+[10:54] by intermittent flows of energy
+[10:56] the Japanese the South Koreans
+[10:59] and other serious Nations
+[11:01] all understand that we will always need
+[11:04] a large amount of Base load and flexible
+[11:06] power to work alongside a sensible
+[11:08] amount
+[11:09] solar and wind
+[11:11] the ISP also ignores the accrued
+[11:13] technical knowledge of generations of
+[11:15] electrical engineers by accepting that a
+[11:19] holy speculative grid transformation
+[11:22] is both inevitable and good
+[11:26] and this seems strange because I don't
+[11:28] really recall hearing many complaints
+[11:30] about the cost and reliability of the
+[11:32] old grid the one that we're being asked
+[11:34] to abandon
+[11:35] sure it was heavy on co2 but it did the
+[11:37] job
+[11:39] the old grid sort of the current grid I
+[11:42] suppose
+[11:43] was centrally planned it was centrally
+[11:45] operated and it was optimized around
+[11:48] large base load power stations and
+[11:51] actual customer demand
+[11:55] this philosophy
+[11:56] worked for a hundred years
+[11:58] on six continents
+[12:01] the distributed alternative
+[12:03] philosophy of of a grid
+[12:07] forced to accommodate sort of take it as
+[12:09] it comes renewable electrons
+[12:11] hasn't yet worked anywhere at scale and
+[12:13] certainly not on an isolated grid like
+[12:15] Australia's
+[12:16] and that's despite the best efforts of
+[12:18] places like California and Germany who
+[12:21] have far more economic resources than we
+[12:22] do
+[12:25] the plan doesn't consider that each
+[12:26] technology has a unique set of
+[12:29] attributes okay and shortcomings
+[12:32] which may make it uniquely suited to
+[12:34] fill a particular role within the
+[12:37] overall grid system
+[12:39] instead by focusing on a single outdated
+[12:43] and misunderstood cost metric
+[12:46] it essentially treats these different
+[12:48] generating Technologies as competitors
+[12:51] in a you know Winner Takes all
+[12:53] popularity contest
+[12:55] and and unfortunately this is why the
+[12:57] energy Minister can continue to insist
+[12:59] that by adding
+[13:00] more solar and more wind to our nation's
+[13:03] grid will bring down Energy prices
+[13:04] that's in the face of or real world
+[13:07] observations to the country
+[13:09] so using a systems approach to
+[13:12] intelligently combined Technologies in a
+[13:14] way that's complementary
+[13:16] is much more sensible than trying to
+[13:18] pick winners
+[13:21] finally
+[13:22] the plan is not purposeful
+[13:25] it doesn't really set out to build the
+[13:27] grid of the future
+[13:28] it merely tries to anticipate a future
+[13:30] that it apparently cannot influence
+[13:33] it's submissive and it meekly concedes
+[13:36] control or at least won't push back
+[13:38] against self-interested investors and
+[13:42] well-intentioned but ultimately
+[13:43] ill-conceived government policy both
+[13:45] state and federal
+[13:46] and yet it admits of no role for
+[13:49] intelligent engineering design and
+[13:50] optimization
+[13:52] instead of building a grid that is
+[13:55] simple to operate and minimizes costs to
+[13:58] the end user we are getting ready to
+[14:00] build a grid design for investors
+[14:03] okay to connect far-flung renewable
+[14:07] projects and to maximize the
+[14:08] transmission access they have
+[14:11] The Operators of this future grid be
+[14:14] forced to accommodate
+[14:15] or absorb every last renewable electron
+[14:19] regardless of the mismatch between their
+[14:22] production
+[14:23] and you know actual customer demand
+[14:26] throughout the day
+[14:27] so in short it's unlikely this plan will
+[14:30] work and while it's probably hard to
+[14:32] believe
+[14:33] our energy situation stands to get worse
+[14:36] structurally expensive electricity
+[14:39] loss of energy intensive Industries
+[14:43] and more frequent blackouts by 2030 all
+[14:45] seem very plausible
+[14:48] coal to small modular nuclear reactors
+[14:51] is this sensible transition that we need
+[14:53] to start working towards
+[14:56] it makes the best use of the existing
+[14:58] grid
+[14:59] to provide always on zero emissions
+[15:03] affordable power
+[15:05] okay
+[15:06] so this I contend this nation needs an
+[15:10] alternative ISP
+[15:11] independently produced
+[15:13] that's balanced on Technologies
+[15:17] and that considers a sensible role for
+[15:19] smrs and I'll I'll leave it at that
+[15:21] thank you very much James
+[15:23] um
+[15:25] [Applause]
+[15:28] I just want to reinforce the fact that
+[15:30] Applause is permitted and it was
+[15:32] generally worthy for that that really
+[15:34] good explanation thank you James
+[15:37] um
+[15:39] Stephen Wilson
+[15:41] is one of our top people on the complex
+[15:45] integration between the origin of
+[15:48] electrons on one side of the grid and
+[15:50] how much comes out of your pocket at the
+[15:53] other
+[15:54] he is one of the most rounded and
+[15:56] globally I think respected people in
+[16:01] terms of understanding the grid often
+[16:03] because we see him talk about nuclear
+[16:04] power plants we don't realize that he's
+[16:07] got a background in the economics of how
+[16:09] electricity works as well as the
+[16:11] politics I think he's got a pretty good
+[16:13] idea about that as well it's been an
+[16:16] honor to sit at his feet and have many
+[16:18] discussions about where our grid is
+[16:20] going
+[16:21] and I'm going to ask Stephen to answer
+[16:24] the question today what happens when
+[16:26] there are too many and too few electrons
+[16:28] going into the Grid at any time yeah
+[16:31] okay thank you very much Adie um what
+[16:35] happens when there's too many electrons
+[16:37] or too few electrons on the grid the
+[16:39] short answer to that question is you'll
+[16:43] have over frequency or under frequency
+[16:47] um but this is a very good point and and
+[16:48] the question is actually reinforcing I
+[16:52] think some of the points that James had
+[16:54] just addressed
+[16:56] um we're talking about a system this is
+[16:59] really important
+[17:00] and that system has to be balanced
+[17:04] almost exactly
+[17:06] in real time
+[17:08] to the second
+[17:10] the sub second level
+[17:12] which means that you can't really put
+[17:15] too many electrons or too few electrons
+[17:17] on the grid as as 80s phrased the
+[17:19] question you need to keep the generation
+[17:21] in balance with the load you need to
+[17:24] keep the supply in balance with the
+[17:26] demand
+[17:27] it's not like bottles of milk in the
+[17:29] supermarket it's real time balancing and
+[17:33] that's why we call it an AC synchronous
+[17:35] grid on that synchronous grid where the
+[17:38] frequency is the same from Port Douglas
+[17:42] through Brisbane and Sydney and Canberra
+[17:44] and Melbourne to Adelaide and up to
+[17:45] Olympic Dam 5000 kilometers long the
+[17:48] frequency has to be matched and balanced
+[17:51] all the time and if you walk into the
+[17:52] control room at aimo and you look up on
+[17:55] the the screen
+[17:57] it'll it'll show 50.0 if it's perfectly
+[18:00] balanced it'll show
+[18:02] 49.9 if there's a bit much load or a
+[18:06] little bit too little generation
+[18:09] 50.1 if there's too much generation and
+[18:12] not quite enough load so that this is
+[18:16] this is not some nerdy technical issue
+[18:19] this is crucial
+[18:21] um to the balancing to to the operation
+[18:23] of the system and if you can't maintain
+[18:25] that frequency stability you're at risk
+[18:27] of collapsing the whole system and
+[18:29] blacking out the whole system
+[18:31] with something like that's called an
+[18:32] under frequency load shedding event you
+[18:34] can also have over frequency events so
+[18:37] that's the that's the technical answer
+[18:38] to 80's question there's another answer
+[18:41] to 80's question which I was surprised
+[18:44] pleasantly surprised to see in the
+[18:45] newspaper yesterday The Reserve Bank of
+[18:48] Australia Governor Philip Lowe has
+[18:50] issued a blunt warning
+[18:52] saying that the renewable energy
+[18:54] transition would probably spark higher
+[18:58] and more volatile Energy prices in the
+[19:01] years ahead
+[19:02] it's actually the first paragraph in the
+[19:04] article in the fin review from a speech
+[19:06] I think he made at the cedar conference
+[19:09] um
+[19:10] now
+[19:11] the only thing I would disagree with I I
+[19:13] would probably not use the word probably
+[19:16] I think that there's a much higher level
+[19:19] of certainty that that's exactly what
+[19:21] we're facing the reason I was pleasantly
+[19:23] surprised is I've been trying to give
+[19:25] this message for three four five six
+[19:27] years privately and publicly at
+[19:29] conferences and so to hear that the
+[19:32] message is now getting through to people
+[19:33] like Philip Lowe is quite encouraging
+[19:36] now there were some other things in that
+[19:38] article I think we need to pay attention
+[19:39] to and this is this is to 80's point
+[19:42] the problem in my view is not just the
+[19:46] transition people will say oh yeah it's
+[19:48] a transition problem transitions are
+[19:50] hard of course they're hard
+[19:51] I think the problem is the destination
+[19:55] we're being told we're being sold that
+[19:58] you can have a system configuration
+[20:00] there's no evidence whatsoever that it's
+[20:02] actually going to work
+[20:04] if we can make it work the evidence is
+[20:07] it's going to be extremely expensive
+[20:10] or reliability and power quality
+[20:13] frequency all over the place voltage all
+[20:15] over the place is going to be
+[20:16] compromised or a combination of both so
+[20:20] the reason that this is what we're
+[20:22] looking at and this is not something
+[20:23] that might happen in 10 years this is
+[20:25] something we can see the symptoms of
+[20:26] already so we're violating a
+[20:28] long-established principles of systems
+[20:31] architecture and planning
+[20:33] engineering design and principles that
+[20:35] are very technical and specific to Power
+[20:37] Systems and we're being told that we
+[20:40] should be striving for this 100
+[20:41] renewable energy you know with storage
+[20:44] 100 this is totalitarian
+[20:48] now a lot of people are afraid to say
+[20:51] this you know you've got a mortgage
+[20:53] school fees to pay people are afraid to
+[20:55] spend there's a lot of people who know
+[20:56] this but are afraid to say so
+[20:58] and and you know as an Australian from
+[21:00] my perspective it doesn't matter any
+[21:02] Australian person from any political
+[21:04] party whether they work for the market
+[21:06] operator aimo or Arena or the Alp or
+[21:10] down at the local Aldi they should have
+[21:12] no fear of losing their job
+[21:15] or being sidelined for saying I believe
+[21:19] in well-balanced diversity of power
+[21:22] generation
+[21:24] I am open to the inclusion of nuclear
+[21:27] power in the future
+[21:30] and all Aussies have an equity stake in
+[21:33] a strong reliable affordable grid
+[21:37] and at the moment it's very hard to say
+[21:39] those things
+[21:40] so this is unbalanced literally and
+[21:42] metaphorically you know balancing I've
+[21:44] said it's the it's the essential thing
+[21:46] uh and and we've we've got to recognize
+[21:48] that saturation is a real problem
+[21:51] uh and we and we need to understand this
+[21:54] and stop take a deep breath and look at
+[21:58] what's a sensible Way Forward now for
+[22:00] more technical explanations of this come
+[22:01] along to the seminar tomorrow morning in
+[22:03] the theater at thank you very much
+[22:05] [Applause]
+[22:11] uh Robert Barr has made a deep and
+[22:14] ongoing and intensive study on the
+[22:17] predictability of electrons on our grid
+[22:20] and he has looked very very deeply in
+[22:25] that context
+[22:26] at the aimo plan
+[22:30] and so I think the question building on
+[22:33] what Stephen has just been said based on
+[22:36] that high resolution modeling based on
+[22:38] his experience and his deep reflection
+[22:40] on these things the model for the actual
+[22:43] grid and the one that you've been
+[22:45] modeling how do they join up and what
+[22:47] would be your Reflections on the nature
+[22:49] of that good
+[22:50] related to the very careful and
+[22:52] thoughtful modeling that you've done
+[22:54] thank you thank you Odie um okay
+[22:58] um I'm going to be very brief I'm going
+[22:59] to talk about the integrated system plan
+[23:01] the ISP that comes from my email and
+[23:04] within it there are four scenarios
+[23:06] there's a step change scenario slow
+[23:08] change Progressive change and hydrogen
+[23:11] superpower now with my modeling I've
+[23:14] been able to model all those and there's
+[23:17] a Common Thread and what I what I look
+[23:19] particularly and I teach this to my
+[23:21] students at the University of Wollongong
+[23:22] in these that when you do these plans
+[23:24] you look at the end the end game and the
+[23:26] end game for this plane is 2050. do I
+[23:29] want to end where this plan leads me in
+[23:31] 2050. now if I go through my modeling
+[23:34] what it shows is that
+[23:36] I'm going to have blackouts in 2050.
+[23:39] it's not going to work with the
+[23:40] resources that I see inside the plan in
+[23:43] fact I need 40 percent more resources 40
+[23:45] more generation 40 more storage and more
+[23:49] Transmissions required to make that that
+[23:51] system work
+[23:52] when I go and look at the wind we talk
+[23:55] about wind and the wind the power system
+[23:58] has got to work under worst case
+[23:59] conditions and the worst case conditions
+[24:01] is in the middle of winter
+[24:02] where the solar resources are at their
+[24:04] lowest
+[24:05] and then we have wind droughts and we
+[24:07] have very significant wind droughts in
+[24:09] eastern Australia and I just find that
+[24:12] the resources are not in the ISP to get
+[24:15] through those
+[24:16] then I go and look at the costing they
+[24:18] with the way aimo do the costing they
+[24:21] look at the transmission they look at
+[24:22] the generation on the transmission side
+[24:25] they list all the resources they want on
+[24:28] the low voltage they want to put solar
+[24:30] on my roof they want to put batteries in
+[24:31] my garage but in the process they don't
+[24:34] cost it and the costing is really poorly
+[24:38] done because it doesn't come up with a
+[24:39] cents per kilowatt hour the actual cost
+[24:41] that customers have to pay
+[24:44] so we've got this plan I think it's it's
+[24:47] really a poor plan it needs a lot more
+[24:49] work doing on it and what what does it
+[24:52] lead to it leads to the Australian
+[24:54] energy regulator regulating and putting
+[24:57] forward approving projects that I don't
+[24:59] think are probably economically viable
+[25:02] it leads to organizations like reputex
+[25:05] reputex do their economic studies and
+[25:08] when they do their economic studies they
+[25:09] take the technical input from these
+[25:11] plans and feed it straight in as if it's
+[25:14] gospel and so if you put
+[25:16] applaud information into your economic
+[25:18] model like Rapid Tax I think you've done
+[25:20] you end up with flawed outputs and I
+[25:22] think we're seeing that and we're seeing
+[25:23] the results of that now
+[25:25] we see poor inputs into I see other
+[25:28] modeling from access economics access to
+[25:31] economics they accept the plan the ISP
+[25:34] as gospel and then it leads through I
+[25:37] think very poor conclusions and I also
+[25:39] see it with the Gratton Institute the
+[25:41] Gratton Institute they they take these
+[25:43] plans they think that they're all gospel
+[25:45] it's the way forward and that's why
+[25:48] we're in this very delicate situation at
+[25:50] the moment we're 15 years into a
+[25:52] transition and it's just getting worse
+[25:55] every year all the easy fixes are gone
+[25:58] and we are heading for a very difficult
+[26:01] time ahead there's no easy fix to the
+[26:04] problem that we're in no matter what we
+[26:06] do it's going to take 10 or 15 years to
+[26:09] get out of the situation that we're in
+[26:10] at the moment
+[26:12] thank you
+[26:17] it's going to take 10 or 15 years to dig
+[26:20] ourselves out of this
+[26:21] um
+[26:22] I think it's important therefore to ask
+[26:25] what other challenges and concerns there
+[26:27] might be in relation to this plan
+[26:31] and to think through that I'm going to
+[26:34] ask James Taylor Dr James Taylor to say
+[26:37] something
+[26:39] thank you very much is Seth coming
+[26:41] through now
+[26:43] okay uh
+[26:45] well from an engineering point of view
+[26:48] most people would agree it's all about
+[26:49] the numbers
+[26:51] and uh regrettably after studying the
+[26:55] aemo
+[26:56] plan for the future
+[26:59] the numbers just don't cut it
+[27:01] now the reason boils down to
+[27:05] a major factor and that is
+[27:07] there's an attempt to put so many
+[27:09] Renewables into the market which are
+[27:11] highly variable intermittent as everyone
+[27:13] knows
+[27:14] and there is insufficient
+[27:16] base load power generation there's a
+[27:19] completely insufficient storage as well
+[27:22] so that the grid is unstable and it's in
+[27:27] sufficient power many times
+[27:30] to
+[27:31] cover the maximum loads
+[27:34] Amo talks about
+[27:37] having a
+[27:39] dispatchable Reserve margin in the grid
+[27:42] that means that the total of all
+[27:44] generation
+[27:46] must exceed the maximum load by a
+[27:49] certain percent it's always been 20
+[27:51] percent
+[27:52] the new plan for the future
+[27:54] that 20 goes down to minus 50 percent by
+[27:58] 2030 to 2050.
+[28:00] that's not going to produce a reliable
+[28:02] output for anybody
+[28:04] and what is shocking to me as a systems
+[28:07] engineer is there's very little systems
+[28:09] engineering evident in aemos plan
+[28:13] uh there's uh
+[28:16] many other reasons why renewable energy
+[28:19] is incompatible with grid scale
+[28:22] electricity production
+[28:25] the cost of backup the cost of energy
+[28:31] storage is extremely high
+[28:33] the cost of renewable energy generation
+[28:35] is High I mean you need five times more
+[28:39] capacity with renewable energy than with
+[28:42] a base load power plant because a base
+[28:45] load power plant will run quite
+[28:47] comfortably at 65 to 80 percent and be
+[28:51] go to 100 outputs on demand
+[28:55] whereas renewable energy typically has
+[28:58] an average of around 25 to 30 percent
+[29:01] and it's completely at the whim of the
+[29:04] weather
+[29:05] and the day night cycle
+[29:08] so
+[29:10] it is very difficult
+[29:12] to imagine the economics working out
+[29:16] and yet during the daytime when solar
+[29:18] which is two-thirds of all renewable is
+[29:20] plentiful there's too much
+[29:23] as Stephen was saying there's too much
+[29:26] too many electrons going into the system
+[29:29] and you have to Spill the energy this is
+[29:31] what emo calls it
+[29:33] you spill the energy that means
+[29:36] the generator isn't producing any income
+[29:40] and just as it's happening right now
+[29:42] with renewable energy forcing the base
+[29:45] load power plants to run at a very low
+[29:48] utilization
+[29:50] the whole grid will run at a very low
+[29:53] utilization when you have so much
+[29:55] capacity in the daytime and not enough
+[29:58] to get through a single night
+[30:01] so I think there needs to be a major
+[30:03] rethink this is where
+[30:05] nuclear energy has a major role to play
+[30:08] thank you thank you very much I think at
+[30:11] this point I just need to note that
+[30:13] there are more facts on the table in
+[30:15] this room about the future of
+[30:16] electricity than anywhere else in
+[30:18] Australia
+[30:19] I think it's important to realize that
+[30:21] the experts that have been assembled
+[30:23] here
+[30:24] have qualifications in engineering and
+[30:27] the application of engineering to the
+[30:30] systems we are talking about
+[30:32] and that therefore it's important to
+[30:34] recognize that as we build on their
+[30:35] knowledge for the future we will be
+[30:37] seeking more reliability and a better
+[30:40] grid
+[30:41] now Dr David Hayden Collins is with us
+[30:44] and he's going to pick up a couple of
+[30:47] issues and I'm going to let him run
+[30:49] through those um at the pace that he
+[30:52] chooses the first one is to do with the
+[30:54] cost of the new grid
+[30:57] but not just the cost in dollars because
+[31:00] he will also reflect on the
+[31:02] environmental cost of construction
+[31:05] production and end of life
+[31:07] disposal in relation to that grid
+[31:11] and then finally to wrap it up we'll
+[31:13] pull together the cost to the economy
+[31:16] and Industry so Dave will let you pick
+[31:20] up all three in a row and just keep
+[31:22] going thank you ready which first mayor
+[31:24] say it's wonderful to see a critical
+[31:26] mass here today
+[31:28] um I was you guys were waiting for that
+[31:31] one weren't you
+[31:32] um I'm going to start with what Eddie
+[31:35] and I call the Integrity triangle
+[31:37] so this is environment
+[31:39] economics
+[31:41] and security
+[31:42] I'll start with environment
+[31:45] year after year we see an ever
+[31:47] increasing emission of greenhouse gases
+[31:49] and Associated climate change
+[31:51] destruction
+[31:53] despite Decades of negotiations and
+[31:55] agreements that frustrated all of us
+[31:58] the world's best efforts
+[32:00] for more than three decades I can
+[32:02] remember
+[32:03] Jimmy Carter put PV cells on the White
+[32:06] House in the 1970s
+[32:09] I only
+[32:10] you know that's a long time ago guys and
+[32:12] we've been working on this problem for
+[32:13] that long
+[32:15] and still
+[32:16] if you have a look at graph
+[32:19] of the rate of global
+[32:21] greenhouse gas emissions
+[32:23] it's still Rising
+[32:25] it's not plateauing it's not dropping we
+[32:28] see these wonderful graphs coming out of
+[32:30] all these computer models from csro and
+[32:32] others who do great work but we're
+[32:34] nowhere near
+[32:36] even starting
+[32:38] to get in the right direction it's it's
+[32:40] extremely disturbing
+[32:42] what's the problem
+[32:44] well realistically it's a global problem
+[32:46] Australia's contribution is Tiny
+[32:50] right now all we see here at the moment
+[32:52] in our country is
+[32:54] discussion around what we're doing and
+[32:57] how we're going to put in renewable
+[32:58] energies and and how everyone's behavior
+[33:01] is going to change we're going to have
+[33:02] to change to meet those commitments
+[33:05] and even if we're successful
+[33:09] in the words of Bill Clinton it's the
+[33:11] world stupid
+[33:13] it's the world stupid
+[33:15] we will have failed
+[33:18] the reality is that global missions are
+[33:20] dominated by China and India's growing
+[33:22] emissions which increase year on year
+[33:27] the elephant in the corner is China
+[33:30] the rest of the world committed to NZ
+[33:33] NetZero at 2050. not China
+[33:38] to ensure that Australia and the world
+[33:40] are not held hostage we must persuade
+[33:42] China
+[33:44] to meet in Net Zero 2050 and lock step
+[33:47] year on year in their progression
+[33:51] otherwise we will be held hostage
+[33:53] internationally
+[33:56] the only proven viable alternative to
+[33:58] renewable energy is nuclear
+[33:59] land area
+[34:01] and the associated environmental impacts
+[34:03] of PV solar wind farms are over a
+[34:06] thousand times greater than a nuclear
+[34:07] power station's footprint
+[34:10] solar panels turbine blades and
+[34:12] batteries will need to be replaced about
+[34:14] every 20 years
+[34:15] we can't even recycle them there is no
+[34:18] viable method at the moment for
+[34:20] recycling these things they get just
+[34:22] thrown into the tube
+[34:24] into landfill the approvals process is
+[34:27] for the thousands of of kilometers of
+[34:31] new transmission lines
+[34:34] um have to be approved
+[34:36] we have trouble even getting one
+[34:38] approved there's one at Dale Street at
+[34:39] the moment that
+[34:41] um that's been contentious for some
+[34:43] years now
+[34:45] and and clearly nobody wants a
+[34:47] transmission line on their property
+[34:49] neither would your voters in your
+[34:51] electorate
+[34:52] every line is bitterly contested can you
+[34:54] imagine those of you who have a property
+[34:57] someone says from government here I'm
+[34:59] here to help we're going to put a
+[35:00] transmission line on your property and
+[35:02] you're going to have to suffer for the
+[35:03] rest of Australia
+[35:05] it's not a very good argument it doesn't
+[35:07] win their vote that's for sure
+[35:09] check out the article on yesterday
+[35:11] yesterday's Guardian
+[35:14] that's worth looking at it it talks
+[35:16] about the dalesford problem
+[35:18] the alternative underground power is
+[35:19] wickedly expensive there's no way that
+[35:21] Australia can afford that no one can
+[35:25] and
+[35:26] um the only response from some
+[35:28] government officials is hey let's let's
+[35:30] compromise our environmental standards
+[35:31] really
+[35:33] so we have to destroy the environment to
+[35:35] save the planet
+[35:36] how ironic
+[35:39] I'll move on to economic aimo ISB has
+[35:43] been talked about quite a bit let me put
+[35:44] some numbers against this
+[35:46] the explicit nominal costs of the ISP
+[35:49] according to Amo are only 383 billion
+[35:52] dollars up until 2050.
+[35:56] um
+[35:57] Community Capital costs I.E the the
+[35:59] solar cells that that you know we each
+[36:01] put on our rooftops that's not accounted
+[36:04] for but Amo are using those
+[36:07] those emissions those generation in
+[36:09] their calculations
+[36:10] so effectively we have to include those
+[36:13] if we're looking at an Australian cost
+[36:17] how much are they well it's
+[36:18] unfortunately Amy don't tell us but
+[36:21] we've calculated there are about 250 240
+[36:24] billion dollars hence the total Capital
+[36:26] cost is not 383 billion
+[36:29] it's more like 623 billion
+[36:31] and then of course the lifespan of PV
+[36:33] panels wind turbines and so on
+[36:36] means that you're only going to you're
+[36:38] gonna have to replace them about every
+[36:39] 20 years
+[36:40] so what does that mean well that means
+[36:42] that if you said say 50 of them have to
+[36:44] be the cost has to be replaced your
+[36:46] all-up cost is 1.5 3 trillion dollars
+[36:49] this is five times greater than the Amo
+[36:52] statement of 383 billion
+[36:54] they have to be held to account for that
+[36:56] explain you know how can you justify
+[36:59] this difference and and
+[37:01] um
+[37:02] no doubt that will increase next year
+[37:07] um
+[37:07] the other problem is that the costs have
+[37:09] not that they've allowed for haven't
+[37:11] included High Cost of fifo Labor because
+[37:13] you're going to have to put these PV
+[37:15] cells remotely
+[37:17] fly and fly out is much more expensive
+[37:20] than you know if you put a facility near
+[37:22] Melbourne or other large large Center
+[37:25] well energy generation electricity
+[37:27] generation is is only about a quarter of
+[37:30] the total greenhouse gas emissions this
+[37:31] is something that unfortunately the ISP
+[37:35] hasn't really addressed adequately
+[37:37] transport fuel industrial emissions
+[37:40] can be addressed with abundant low-cost
+[37:42] energy such as nuclear agriculture is
+[37:45] much tougher
+[37:47] and uh I think there's a profound change
+[37:49] in Innovation structural change
+[37:52] that will I think last well beyond 2050
+[37:55] and I think there's a there's an
+[37:56] argument for agriculture to be studied
+[37:59] separately and more intensively
+[38:01] fortunately a Consortium of University
+[38:02] of Melbourne University of Queensland
+[38:04] and Princeton engineers and academics
+[38:06] are part way through a privately funded
+[38:08] project called NetZero Australia 2050.
+[38:11] I'm sure you've heard of that
+[38:13] there was a industrial sorry industrial
+[38:15] and Technical update last night
+[38:18] they showed maps with solar panel Farms
+[38:20] larger than the size of Tasmania
+[38:24] yeah right
+[38:25] Hydro dams wind farms
+[38:28] Etc massive basically an entire
+[38:31] restructuring of the Australian Society
+[38:34] the estimated Capital cost to achieve
+[38:36] and maintain this scale of change
+[38:38] are between 100 billion these are not my
+[38:41] numbers these are theirs and 150 billion
+[38:44] every year year in year out
+[38:48] for this foreseeable future
+[38:50] if you add up those costs just for the
+[38:53] 60-year period that I used before
+[38:55] that's a total of 7.5 trillion dollars
+[39:00] so the real costs of the Amos ISP or an
+[39:03] equivalent program that would actually
+[39:06] address
+[39:07] Australia's greenhouse gas emissions by
+[39:10] 2050 is more like 7.5 trillion dollars
+[39:15] that would be interesting to find out
+[39:17] whether or not people at home are
+[39:19] prepared to pay a lot more for their
+[39:21] power
+[39:23] and the other problem of course how will
+[39:25] industry deal with this
+[39:27] they won't come
+[39:29] the ones that are here will go away
+[39:32] other Western countries at a more
+[39:34] advanced stage of implementation are
+[39:35] finding renewable plants to be much more
+[39:37] expensive and much more difficult than
+[39:39] expected just look to Germany and the
+[39:41] and the tribulations and trials they're
+[39:43] going through at the moment
+[39:44] increased electricity prices about
+[39:46] double out of France where they use have
+[39:48] nuclear
+[39:49] massive uncertainty of Supply obviously
+[39:51] that's you know multiplied at the moment
+[39:53] because of the situation in Russia which
+[39:55] I'll talk about in a moment and when I
+[39:57] come to security
+[39:58] the uncertainty of supply of Renewables
+[40:01] is basically untenable as a viable
+[40:04] country
+[40:05] we cannot afford to take a chance
+[40:08] given the existential consequences of
+[40:10] climate change
+[40:11] what's the alternative well let's
+[40:13] examine that
+[40:15] high volume manufacturing is not
+[40:16] Australian strength we can never compete
+[40:18] with low-cost labor and Global economies
+[40:20] of scale that we see other countries
+[40:22] close by it is a Fool's errand to
+[40:26] suggest that we could set up and
+[40:27] manufacture PV and solar and wind here
+[40:30] in Australia competitively however
+[40:32] Australia it's not all Gloom Australia's
+[40:35] terrific at efficient mining mineral
+[40:36] processing and building large complex
+[40:38] engineering structures that leverage our
+[40:41] highly skilled and well-paid Workforce
+[40:43] just look around the largest mining and
+[40:47] mineral processing companies in the
+[40:48] world are led by Australian engineers
+[40:51] the major buildings and infrastructure
+[40:53] projects across Australia right now are
+[40:55] led by highly experienced
+[40:56] australian-owned engineering and
+[40:57] construction companies
+[40:59] these are precisely the skills that we
+[41:01] need to deploy nuclear energy
+[41:04] costs are often used as an excuse
+[41:07] this is why we're not considering
+[41:09] nuclear because it's not cost effective
+[41:10] they say
+[41:12] how is it that over 30 countries around
+[41:14] the world rely on nuclear energy
+[41:17] the only place that have a systemic
+[41:19] problem with cost blowouts and delays is
+[41:21] in West certain Western countries where
+[41:24] the regulations are so complex that it
+[41:27] takes 10 to 20 years to navigate
+[41:29] introducing delays unproductive hurdles
+[41:33] and costs that make nuclear uneconomic
+[41:36] maybe that was their intent
+[41:39] security
+[41:41] firstly defense China is the dominant
+[41:43] and lowest cost supplier of both PV
+[41:45] solar and wind turbines eight of the 10
+[41:48] top PV solar manufacturers are based in
+[41:50] China 10 of the top 15 wind turbine
+[41:52] companies are based in China
+[41:54] by committing to ourselves to a
+[41:57] renewable energy-based Net Zero plan we
+[42:00] are impoverishing Australia and
+[42:02] empowering an autocratic and aggressive
+[42:04] China
+[42:06] look no further than Russia and Ukraine
+[42:08] to see the influence that autocrats
+[42:09] derive from dependent States as we sit
+[42:12] today several of Australia's largest
+[42:14] companies have already been bullied into
+[42:16] long-term costly contracts and energy
+[42:18] technology sharing agreements with China
+[42:22] this is the elephant in the corner
+[42:24] the taxi driver on the way here today
+[42:26] had the answer
+[42:27] he's from Vietnam he says the only way
+[42:30] to withstand this threat is to be strong
+[42:32] and gain respect even with a hundred
+[42:35] million people he said Vietnam is too
+[42:37] weak
+[42:38] the underlying Foundation of an
+[42:40] effective defense is a wealthy and
+[42:41] robust economy that is immune to
+[42:43] autocratic aggression
+[42:45] if I if I could please implore you read
+[42:48] Jim mullen's book to reach to understand
+[42:50] the risk that we face
+[42:53] if we fail to do so this is urgent
+[42:56] there's another aspect of security
+[42:58] that's very timely at the moment the
+[43:00] security of global resources
+[43:02] it is impossible and this has been known
+[43:04] for some time by environmental Engineers
+[43:06] to meet the world's needs using for Net
+[43:11] Zero using Renewables the world cannot
+[43:14] do it it is a Fool's errant
+[43:17] we've known this for a long time however
+[43:19] this has been reinforced by an excellent
+[43:20] study by an Australian engineer working
+[43:22] in Finland csiro
+[43:25] and he he found that on many many
+[43:27] different minerals there is it's
+[43:30] impossible for the world to meet
+[43:32] or Net Zero objective using Renewables
+[43:36] it's impossible there just isn't enough
+[43:38] known minerals even allowing for the
+[43:40] rate of new discoveries
+[43:43] we might be able to achieve that here in
+[43:45] Australia if we hoard all of our
+[43:47] minerals because we have quite a few
+[43:48] here but it would be a kind of pointless
+[43:50] achievement a quick side of Victory
+[43:52] given that it's a world problem
+[43:54] I don't think our friends overseas would
+[43:55] thank us
+[43:57] so conclusion
+[43:59] the scientific engineering and
+[44:01] experiential evidence is building that
+[44:03] nuclear energy is an essential
+[44:04] technology to address climate change
+[44:08] proven simple nuclear energy technology
+[44:11] that can be plugged in
+[44:13] with 100 chance of working without the
+[44:16] need to rewire Australia
+[44:19] can be deployed now
+[44:22] neither Amo or Australian governments
+[44:24] have seriously considered nuclear energy
+[44:26] despite nuclear's greater social
+[44:28] strategic geopolitical cost ecological
+[44:31] and human health impact benefits
+[44:34] we have a critical in Australia
+[44:36] obligation and the people in this room
+[44:38] and this in this building
+[44:40] have a critical leadership obligation to
+[44:42] fulfill we must quickly build our own
+[44:45] Net Zero system so that we can assist
+[44:46] developing countries and meet their
+[44:49] global net zero objectives
+[44:51] our our efforts have to be intensive we
+[44:54] have to act now this decade
+[44:57] not waiting for the next election cycle
+[45:01] if we spend
+[45:03] this decade fulfilling our needs using
+[45:05] nuclear we can then focus on
+[45:07] strengthening the world's economy and
+[45:09] helping them achieve their objectives
+[45:12] the first priority must be to remove the
+[45:14] federal and state Nuclear prohibitions
+[45:16] So that nuclear energy can be given
+[45:18] urgent consideration consideration on
+[45:20] its merits
+[45:21] by Amo defense Foreign Affairs industry
+[45:24] mining States and other arms of
+[45:27] government and most importantly we must
+[45:30] inform and accurately accurately inform
+[45:33] us the Australian people
+[45:36] Renewables or nuclear is the question
+[45:40] in the words of Winston Churchill
+[45:42] when the facts change I change my mind
+[45:45] what do you do
+[45:47] thank you very much
+[45:51] thank you very much Dave
+[45:54] uh one of Australia's uh most important
+[45:58] exports is knowledge
+[46:00] and we are incredibly privileged today
+[46:03] to have uh Helen cook with us
+[46:07] you would not uh understand how the
+[46:11] nuclear world that is building plants
+[46:14] around
+[46:16] different geographies in different areas
+[46:18] I have to navigate a a kind of a forest
+[46:22] of of regulations and laws and
+[46:25] international treaties and settings
+[46:27] uh there is one book in the world that
+[46:30] has been written about nuclear law that
+[46:32] is read by everybody and it has just had
+[46:34] its Third Edition I think approved
+[46:37] the person who wrote that book uh and is
+[46:41] the sole author of that book and who has
+[46:43] fixed all three editions is Helen cook
+[46:45] she is a National Treasure and I think
+[46:48] we already give her Applause for having
+[46:50] achieved that
+[46:54] now that she has crossed with me
+[46:58] uh I think we would love to hear uh
+[47:01] Helen what the legal constraints are
+[47:04] and what it would take uh for us to to
+[47:07] move Australia forward and build nuclear
+[47:09] in this country thank you very much well
+[47:12] thank you very much uh 80 you are as
+[47:14] ever far too kind uh but thank you so
+[47:18] you know it's an interesting question
+[47:20] um you know that you've asked me what
+[47:22] are the legal constraints well of course
+[47:23] in Australia we have a couple of pretty
+[47:25] significant constraints being the
+[47:27] federal prohibitions that we have on
+[47:29] nuclear energy and then also the
+[47:31] prohibitions that we have in some
+[47:32] Australian States so as um as Dave just
+[47:35] said of course at some point we need to
+[47:37] address those prohibitions
+[47:39] now the nuclear energy sector is one of
+[47:43] the most heavily regulated around the
+[47:45] world and there is good reason for this
+[47:48] efficient and effective nuclear
+[47:50] regulation ensures the high levels of
+[47:53] nuclear safety the high levels of
+[47:55] nuclear security and ensures nuclear
+[47:57] non-proliferation which of course are
+[47:59] absolute fundamentals to any nuclear
+[48:01] energy program
+[48:03] so it would not be sufficient for
+[48:06] Australia to Simply overturn the
+[48:08] prohibitions that we have today we would
+[48:10] actually need to put in place and this
+[48:13] would be in accordance with
+[48:14] International obligations that we have
+[48:16] already signed up to we would need to
+[48:18] put in place a legal and Regulatory
+[48:20] regime that would oversee the nuclear
+[48:24] activities involved in the construction
+[48:26] and operation of nuclear power plants in
+[48:29] this country
+[48:31] but maybe even more importantly it's not
+[48:34] just a matter of putting those laws and
+[48:35] regulations in place it's ensuring that
+[48:37] they do two things that they strike an
+[48:41] appropriate balance between responsible
+[48:44] nuclear regulation ensuring safety
+[48:46] security and non-proliferation but also
+[48:49] enabling and facilitating nuclear power
+[48:53] projects nuclear construction projects
+[48:56] importantly as well on time and on
+[48:58] budget
+[48:59] and this is where there's a lot of work
+[49:01] that is currently being done
+[49:03] internationally there's a lot of work
+[49:05] being done by countries around the world
+[49:06] that are looking at deploying new
+[49:09] nuclear power plants and in particular
+[49:11] small modular nuclear reactors and
+[49:13] there's a lot of work being done by the
+[49:15] iaea the international atomic energy
+[49:16] agency in this space trying to think
+[49:19] about how we can put in place more
+[49:21] efficient and more effective nuclear
+[49:23] regulatory Frameworks that actually
+[49:26] facilitate nuclear power projects as
+[49:29] well as maintaining that high level of
+[49:32] of nuclear regulation that promotes
+[49:34] safety security and safeguards now this
+[49:36] is where I think Australia is
+[49:38] particularly well placed together with
+[49:41] other similarly situated countries that
+[49:43] also have sophisticated legal and
+[49:46] Regulatory existing sophisticated legal
+[49:48] and Regulatory regimes not for not for
+[49:51] nuclear energy but in other areas
+[49:54] um that also have international
+[49:57] obligations that of course they plan to
+[49:59] to maintain and Implement and they also
+[50:03] have a relatively blank regulatory
+[50:07] canvas when it comes to nuclear energy
+[50:09] so this is an opportunity for these
+[50:11] countries to think about how to overcome
+[50:14] some of the um the challenges and the
+[50:16] complexities that have developed over
+[50:19] Decades of regulation of large nuclear
+[50:21] power plants and Dave you know mentioned
+[50:23] that there are some regulatory regimes
+[50:25] in the world that are arguably overly
+[50:27] complex overly difficult overly
+[50:29] time-consuming uh overly costly so it's
+[50:32] really an opportunity for countries like
+[50:34] Australia and certainly other countries
+[50:36] that are currently engaged in this
+[50:37] process to think about how to develop
+[50:40] efficient and effective legal and
+[50:43] Regulatory regimes to facilitate small
+[50:46] modular reactor projects on time and on
+[50:50] budget and in the volume that we need to
+[50:52] see smrs actually make the contribution
+[50:54] to decarbonized energy systems that we
+[50:57] know they can
+[50:58] thanks lady
+[50:59] thank you very much
+[51:05] next up uh we want to continue to look
+[51:08] at Financial constraints and we have
+[51:10] with us David Carland and David you're
+[51:13] up now on financial constraints and how
+[51:16] they might hinder delivery
+[51:18] thanks uh 80
+[51:20] um your base load power stations of any
+[51:23] sort of Technology not Renewables but
+[51:25] base load are going to be difficult to
+[51:26] finance in the current market
+[51:28] because of the way our energy only
+[51:30] Market works
+[51:32] there is a hidden subsidy for Renewables
+[51:35] and apart from a small amount of
+[51:36] spinning Reserve in each region
+[51:39] the Renewables get preferential
+[51:41] treatment
+[51:42] this is exacerbated by the roof solar
+[51:46] panels on roofs which is a sort of a
+[51:48] negative load it's behind the meter and
+[51:50] you don't see it
+[51:52] this issue was investigated by the a
+[51:54] Triple C about two or three years ago
+[51:56] identified this Gap in the financial
+[51:58] market and recommended the government
+[52:01] look at underwriting ppas particularly
+[52:04] in the middle to latter part of
+[52:05] contracts for the types of power
+[52:07] stations you might want to build and an
+[52:09] obvious example would be for smrs thank
+[52:12] you very much
+[52:13] next up we have Robert Parker Robert has
+[52:18] worked
+[52:19] um intensively on understanding how the
+[52:22] world is changing in relation to nuclear
+[52:24] and Robert I'd like to kind of give you
+[52:27] uh two questions in a row here the first
+[52:30] one is what does all of this thinking
+[52:33] mean for a deeply
+[52:35] Renewables Grid in terms of retail
+[52:37] electricity prices and the expansion of
+[52:40] the grid
+[52:41] and how does that then translate into
+[52:43] our food and consumer goods prices
+[52:47] thank you all righty first off I'd like
+[52:50] to
+[52:51] mention that price
+[52:54] is not the same as cost
+[52:56] and we sometimes forget this particular
+[53:00] issue because people tend to focus upon
+[53:02] the costs of Renewables versus nuclear
+[53:07] but I'll touch on the cost issue first
+[53:09] because it's important and I mentioned
+[53:11] earlier today that we've got this energy
+[53:14] model that we use that Dr Barr devised
+[53:18] and using that model we've gone to amo's
+[53:22] integrated system plans now they've got
+[53:24] one particular plan which you might say
+[53:27] is the favored one that's called the
+[53:29] step change
+[53:30] this is where
+[53:32] we we basically swallow the snake or
+[53:35] take the whole bottle down and get right
+[53:37] into it
+[53:39] and so having done that we go to this
+[53:41] this
+[53:42] step change where we're very robust and
+[53:45] we get stuck in and when we look at the
+[53:47] model and so what we do is we say okay
+[53:49] let's look at a nucleus scenario an
+[53:52] Optimum nuclear scenario and let's take
+[53:55] the step change scenario and what the
+[53:57] step change has is a lot of Renewables
+[54:01] wind and solar and it's got a lot of
+[54:02] batteries and it's got a lot of Pumped
+[54:04] Hydra it's also got a bit of gas and we
+[54:06] see that out around 2050 it's still got
+[54:09] 10 percent gas we've still got emissions
+[54:12] up around 100 grams
+[54:14] per of carbon dioxide per kilowatt hour
+[54:16] if we go to our nucleus scenario we find
+[54:19] well hey Presto it's got emissions down
+[54:22] around 20 grams but the important thing
+[54:24] when we compare these two scenarios
+[54:28] is that the cost the renewable scenario
+[54:30] is about 2.2 times that of the nuclear
+[54:35] scenario it is much more expensive
+[54:39] and so that covers off you like on the
+[54:42] cost issue and as Dave Collins has
+[54:44] mentioned it's not hard to imagine why
+[54:46] we should be getting such a large rise
+[54:48] when we look at the tremendous
+[54:50] investment that we've got to make in all
+[54:52] these Renewables so we've got a real
+[54:54] cost problem here
+[54:56] but the next thing we suffer with a
+[54:59] predominantly renewable system is price
+[55:01] fluctuations and as we saw in July of
+[55:04] this year when the nem was suspended
+[55:07] we had Energy prices in our pool system
+[55:11] going up to 300 per megawatt hour
+[55:14] that was over the month and that's when
+[55:17] the thing was suspended now sure it
+[55:19] settled back a bit
+[55:21] but price is determined by this real
+[55:24] problem we've got with a predominantly
+[55:27] renewable system if you think like a
+[55:29] juggler trying to hold a bunch of balls
+[55:31] in the air
+[55:33] and he's got a bit of solar here and a
+[55:35] bit of wind here and he's got pumped
+[55:37] hydro and he's got a bit of gas and he's
+[55:40] got all of these balls and when you look
+[55:41] at the complexity of trying to juggle
+[55:43] this
+[55:44] there are times when the wind and solar
+[55:47] don't cooperate and that's when we've
+[55:49] got not enough Reserve margin in the
+[55:52] system and that's when the costs go
+[55:55] right up through the roof that happened
+[55:57] in July cold weather high demand we
+[56:00] could well see another sort of event
+[56:02] occur in this coming summer time and so
+[56:07] volatility is a part and parcel of
+[56:11] Renewables and volatility is what drives
+[56:14] price
+[56:15] and cost is another Factor but
+[56:18] volatility is the main one
+[56:21] if that then we flow over into the cost
+[56:24] implications for what it means to mums
+[56:27] and dads
+[56:28] for Commodities but also the standard
+[56:30] living this high cost in underperforming
+[56:34] assets
+[56:35] driven by the huge numbers that Dave
+[56:37] Collins mentioned drives a massive
+[56:39] amount of inflation into the economy and
+[56:42] it means that we will not have enough
+[56:44] left in the pie for families to have a
+[56:48] decent standard of living
+[56:50] and this is the net outcome and so food
+[56:53] prices will rise
+[56:54] food producers and people value-adding
+[56:58] to the food chain their prices will go
+[57:01] up and our standard of living will go
+[57:03] down as we try to populate our economy
+[57:06] with these high levels of Renewables
+[57:08] I'll leave it there thank you thank you
+[57:10] very much Robert
+[57:12] [Applause]
+[57:16] next up is Professor Peter Tyree uh
+[57:20] Peter and I have worked together quite a
+[57:22] lot he's been a great mentor to me thank
+[57:24] you Peter
+[57:26] um but Peter has has represents the
+[57:30] industry that actually helps us good
+[57:32] keep together
+[57:33] and uh he has got a deep knowledge of
+[57:36] what happens when the grid is not
+[57:38] reliable to manufacturers and Industry
+[57:40] suppliers and to Mining and minerals and
+[57:44] Peter your question today is what effect
+[57:46] is the uh intermittent renewable world
+[57:49] that we are facing uh have on these two
+[57:52] sectors
+[57:54] thank you lady first of all like just
+[57:57] let me say in addition to what age just
+[57:59] said I speak as an engineer who studied
+[58:03] Power Systems I worked in Sydney County
+[58:07] Council
+[58:08] which is today osgrid Australia's
+[58:11] largest utility and also in the
+[58:14] manufacturing sector after setting up my
+[58:17] own company in making a high voltage
+[58:21] components for the ESI and I just
+[58:23] cheekily say that the reason you've got
+[58:25] air conditioning and Lighting in this
+[58:26] building today is due to Tyree
+[58:29] Transformers
+[58:30] I'm qualified to say
+[58:33] Australia is almost at if not already at
+[58:38] crisis point
+[58:40] we as we've heard previous speakers say
+[58:44] our time is running out to make sure we
+[58:48] get stable reliable low-cost electricity
+[58:51] industry will not exist
+[58:54] anywhere in the world if
+[58:58] in any substantial way the cost of that
+[59:01] energy or the electricity is high the
+[59:05] reliability is poor and the availability
+[59:08] and quality is also poor so
+[59:12] what the opposite of that is to say that
+[59:15] if you want to build industry and and or
+[59:18] come to the mining and mineral sector
+[59:21] later on if you want to do that you've
+[59:24] got to have a reliable electricity
+[59:26] Supply that's not just low cost and
+[59:29] reliable and robust it's also a perfect
+[59:33] Supply 24 by 7 by 365.
+[59:38] that's what you call a reliable grid and
+[59:41] Australia has got one of the largest
+[59:43] grids in the world
+[59:45] it's also got to be globally competitive
+[59:48] that if we're going to continue to
+[59:51] create more wealth in Australia you've
+[59:53] got to have our electricity Supply at
+[59:56] competitive Global prices we used to be
+[59:59] number three lowest cost in the oecd we
+[1:00:03] are now at the last or top most
+[1:00:05] expensive three
+[1:00:07] consider today
+[1:00:10] maybe we ought to really consider what's
+[1:00:13] been going on in in the Giants of Europe
+[1:00:17] and the problems that they are now
+[1:00:19] facing because they did not
+[1:00:21] continue to build as Australia did good
+[1:00:25] robust secure electricity Supply and
+[1:00:29] what Germany has done under Angela
+[1:00:32] Merkel who I used to love because she
+[1:00:34] was a chemical engineer
+[1:00:36] she Germany's now in a lot of trouble
+[1:00:39] with its industry and if it's not
+[1:00:41] careful it's going to lose that position
+[1:00:42] think about not driving a Mercedes but
+[1:00:45] more Toyotas but that's another story
+[1:00:47] we have to build our industry and it's
+[1:00:51] got to have low cost energy we can only
+[1:00:53] do this if we have the electricity I
+[1:00:56] described with no reliable electricity
+[1:00:59] there's no industry we can only do this
+[1:01:02] if we have
+[1:01:03] a change in attitude this is an urgent
+[1:01:07] problem we gotta we've got to get on
+[1:01:10] with it is important to note mining and
+[1:01:12] mineral sectors uh big uses of
+[1:01:15] electricity and energy Australia's
+[1:01:18] economy is and has been perhaps the best
+[1:01:21] or biggest contributor to wealth
+[1:01:23] generation
+[1:01:24] for quite a few years now
+[1:01:27] not just in its taxes but its employment
+[1:01:30] of people and the export of knowledge
+[1:01:32] the export of goods and so on
+[1:01:34] if we don't fix our power problem
+[1:01:40] and we want to see these industries
+[1:01:43] Thrive and survive and contribute as
+[1:01:45] they have done don't have crook power
+[1:01:49] lastly I'm just going to say that smrs
+[1:01:52] are the solution that perhaps we should
+[1:01:56] start preparing for and whether the
+[1:01:59] regulations or the laws that currently
+[1:02:01] prohibit them are still in in place
+[1:02:06] perhaps the airline industry is a great
+[1:02:09] example
+[1:02:10] for anyone and I think the csiro has
+[1:02:14] been a proponent of this we can't study
+[1:02:17] what is really happening with SMR or
+[1:02:21] nuclear of any guys because it's not
+[1:02:24] legal we can't do that well in actual
+[1:02:27] fact the law as I understand it right
+[1:02:29] now will allow us to study the
+[1:02:32] implementation of nuclear power or I'm
+[1:02:36] not advocating anything other than smrs
+[1:02:39] I might say have a think about the
+[1:02:41] airline industry when the 747 jumbo was
+[1:02:45] only on the drawing board that Boeing
+[1:02:49] globally the governments and air
+[1:02:52] industry people started building new
+[1:02:55] runways that were thicker and longer new
+[1:02:57] terminals that could handle more people
+[1:02:59] the same thing happened with the Airbus
+[1:03:02] A380
+[1:03:03] billions and billions of dollars were
+[1:03:05] committed when these things were on the
+[1:03:08] drawing board and untried I therefore
+[1:03:10] suggest that the csiros are approaching
+[1:03:13] less changed is a folly
+[1:03:17] I think Stephen Wilson
+[1:03:20] said something earlier about preparing I
+[1:03:23] fully endorsed what Stephen said thank
+[1:03:25] you
+[1:03:27] [Applause]
+[1:03:31] so following on on that I'm going to now
+[1:03:35] go through again to Robert Barr
+[1:03:39] um and uh Robert if you can uh talk to
+[1:03:43] us about what happens
+[1:03:45] in the aemo plan if the electrons
+[1:03:49] disappear out of the grid so this is yes
+[1:03:52] thank you well
+[1:03:54] um we've had we've already had some
+[1:03:56] cases of this sort of thing happening
+[1:03:58] when the market when the power system is
+[1:04:00] working well and the Market's working
+[1:04:01] well we get good prices and we had this
+[1:04:03] five six seven years ago 10 years ago
+[1:04:06] then we've had some interesting things
+[1:04:09] happen when things run out when the um
+[1:04:12] Renewables in South Australia become
+[1:04:14] very dominant we saw the business model
+[1:04:17] of the northern Power Station disappear
+[1:04:20] and all of a sudden the northern Power
+[1:04:23] Station had to shut down
+[1:04:25] and
+[1:04:26] what happened through South Australia
+[1:04:28] and it fled through into Victoria prices
+[1:04:30] go up so when things become unstable
+[1:04:32] prices go up what happened when
+[1:04:35] Hazelwood closed in Victoria it didn't
+[1:04:38] just affect prices in Victoria it spread
+[1:04:40] through to New South Wales and South
+[1:04:43] Australia and to a lesser extent
+[1:04:44] Tasmania so what happens when
+[1:04:47] when Liddell and Iran close they they're
+[1:04:50] on the chopping block next where their
+[1:04:53] business model is being destroyed by the
+[1:04:55] Renewables they can destroy the business
+[1:04:57] model but then when they when the
+[1:04:59] coal-fired plants go they can't replace
+[1:05:01] them
+[1:05:02] so what we what we end up happening is
+[1:05:05] uh prices will go high the market will
+[1:05:07] become unstable I emo then intervene
+[1:05:10] like they did earlier in the year and
+[1:05:12] have to set like a 300 300 dollars per
+[1:05:16] megawatt price and they just have to
+[1:05:19] control the market and it'll even get to
+[1:05:21] the point of our domestic solar and PV
+[1:05:24] where they have control they will need
+[1:05:26] to control the whole system just to keep
+[1:05:28] it going
+[1:05:29] cost becomes irrelevant and stability
+[1:05:32] can be lost I think we're in for a very
+[1:05:35] difficult future unless things change
+[1:05:37] and change quickly
+[1:05:39] thank you very much Robert
+[1:05:44] what I'm going to do now is take a
+[1:05:46] Segway
+[1:05:48] we have online uh Warren mundine who is
+[1:05:53] up in the Northern Territory
+[1:05:55] and he um you know has a deep and long
+[1:05:59] experience of the impact of decisions
+[1:06:03] that we take quickly on indigenous
+[1:06:05] relations and communities
+[1:06:07] both on and off the grid and so Warren
+[1:06:12] we welcome you we can see you on the
+[1:06:13] screen
+[1:06:15] and thank you for talking to us about
+[1:06:19] the impact on on on an indigenous
+[1:06:22] communities
+[1:06:24] and also perhaps reflect at the same
+[1:06:26] time on how that how that impact happens
+[1:06:31] Beyond The Grid as well at the moment
+[1:06:33] where people are not connected
+[1:06:36] yeah
+[1:06:38] thanks uh thanks for that introduction I
+[1:06:41] do I have to say I I was I wasn't going
+[1:06:44] to be talking about this I was talking
+[1:06:45] about something else but it's Jennifer
+[1:06:47] Priceless and she uh she had to pull out
+[1:06:50] so I just grabbed this in the last five
+[1:06:53] minutes uh
+[1:06:55] important well there's going to be some
+[1:06:58] really massive uh impacts of indigenous
+[1:07:02] relationships and communities because of
+[1:07:05] uh some of the policies and the oh and
+[1:07:08] what's going to be happening uh aimo uh
+[1:07:11] first of all it's been mentioned earlier
+[1:07:14] that uh you're gonna if you're gonna
+[1:07:17] have a solar energy and wind farms and
+[1:07:19] that you're going to have massive parts
+[1:07:22] of Northern Australia that are going to
+[1:07:25] be taken up by by these wind farms and
+[1:07:28] uh by these uh solar energy things uh
+[1:07:31] farms and you and then you're looking at
+[1:07:34] you're talking about the Sun the sunrise
+[1:07:36] um project in the north dirty at the
+[1:07:38] environment and that's a massive project
+[1:07:40] that's taking up a full large cattle
+[1:07:43] station up there and and it is there is
+[1:07:47] a lot of
+[1:07:48] um
+[1:07:49] arguments and discussion about that
+[1:07:51] project in fact I'm just up in the
+[1:07:53] Northern Territory now as you can tell
+[1:07:55] from my relaxing outfit that the um that
+[1:07:59] it's uh it is called it causing problems
+[1:08:02] uh they uh didn't realize the indigenous
+[1:08:06] Community up here didn't realize how
+[1:08:08] much of land was going to be uh covered
+[1:08:11] by these uh salt uh these uh solar
+[1:08:15] panels
+[1:08:15] uh and how much that was going to be
+[1:08:18] affecting their environment that they're
+[1:08:21] in and also their cultural heritage as
+[1:08:24] well that would be which will be covered
+[1:08:26] by this because it completely covers
+[1:08:28] this whole cattle station you know
+[1:08:30] something you know 15
+[1:08:32] 000 hectares of land uh and it's and
+[1:08:36] people are not very happy about this uh
+[1:08:39] situation uh so where does that where
+[1:08:42] does that lead for into the future and
+[1:08:44] about other projects that are going to
+[1:08:46] be going on and we heard the
+[1:08:47] conversation in regard to you know as
+[1:08:49] the size of Tasmania up here uh and but
+[1:08:54] that's go that's going to uh which cause
+[1:08:57] a lot of problems uh we are struggling
+[1:09:01] with a number of projects up here in
+[1:09:04] across Northern Australia and
+[1:09:07] and I can't see I can't see it really
+[1:09:10] being acceptable up here
+[1:09:12] where does that take us so that's that's
+[1:09:14] the biggest issue that we've got to uh
+[1:09:17] start talking about where does that take
+[1:09:19] us in regard to this uh renewable energy
+[1:09:22] that we're uh that the government's
+[1:09:24] pushing and that everyone's pushing at
+[1:09:27] this stage I'll be talking about the
+[1:09:29] smrs and nuclear's nuclear power and
+[1:09:32] other stuff in it later on in my my own
+[1:09:35] presentation but uh people up here are
+[1:09:39] in
+[1:09:40] really
+[1:09:41] angry situations in fact I'm meeting
+[1:09:45] with the northern land Council and some
+[1:09:46] of the traditional owners tomorrow about
+[1:09:48] this very issue about what these
+[1:09:51] policies are going to do to their
+[1:09:53] country
+[1:09:53] thank you very much uh Warren
+[1:10:00] so we've
+[1:10:01] we've we've talked to uh about what
+[1:10:04] happens if we run out of electrons one
+[1:10:07] of the surprising things when I did my
+[1:10:08] deep dive into the new aemo plan was to
+[1:10:11] find that we're going to have 15 gas
+[1:10:14] putting carbon dioxide into the
+[1:10:16] atmosphere in 2050.
+[1:10:21] um and what I would like to do is to ask
+[1:10:24] um uh James to to talk about that James
+[1:10:27] Flay
+[1:10:28] thanks Heidi
+[1:10:30] as you know I've spent most of my career
+[1:10:32] in the Upstream oil and gas industry
+[1:10:34] building LNG plants and subsea gas
+[1:10:39] Gathering facilities and so I think gas
+[1:10:41] is a wonderful fuel yeah
+[1:10:43] terrifically versatile provided you can
+[1:10:45] get it the right price
+[1:10:49] as Germany in the UK have recently
+[1:10:51] discovered you can't have solar and wind
+[1:10:53] without gas and we've seen that all over
+[1:10:56] the world where large amounts of solar
+[1:10:58] and wind have been deployed they rely on
+[1:11:00] the unique flexibility of gases of fuel
+[1:11:04] and in the Machinery that that burns gas
+[1:11:06] okay we've seen it in California as well
+[1:11:10] so why why gas why not just use storage
+[1:11:16] and then eliminate gas altogether
+[1:11:17] there's a few reasons firstly
+[1:11:20] the amount of storage that you need is
+[1:11:23] actually unknowable
+[1:11:25] we did a deep dive trying to find the
+[1:11:28] best
+[1:11:29] studies from reputable sort of
+[1:11:31] international bodies MIT
+[1:11:34] Princeton iea and others to find out
+[1:11:37] what's a good way of determining the
+[1:11:39] amount of batteries you need to get to
+[1:11:41] 100 solar and wind and no one has a
+[1:11:43] method okay so I will contend that the
+[1:11:46] amount of batteries you need is actually
+[1:11:47] unknowable so that's the first problem
+[1:11:48] that's why you need gases to back up
+[1:11:51] the second is
+[1:11:54] batteries are cripplingly cripplingly
+[1:11:56] expensive
+[1:11:58] wonderfully versatile that's true but
+[1:12:01] they're very expensive
+[1:12:02] for example
+[1:12:04] at least 60 percent of the cost of a
+[1:12:07] battery comes from the cost of the
+[1:12:09] underlying raw materials that go into it
+[1:12:13] those raw material prices are not going
+[1:12:15] down
+[1:12:16] in case anyone's been looking they are
+[1:12:18] going up so it's difficult to imagine
+[1:12:22] battery price is reducing by 60 by 2030.
+[1:12:25] one other thing I'll mention is I said
+[1:12:28] earlier that no other G20 nation is
+[1:12:30] seriously still pursuing a grid powered
+[1:12:33] nearly exclusively by
+[1:12:36] intermittent flows
+[1:12:37] now one reason for this is not just
+[1:12:40] the business in the Ukraine and and how
+[1:12:43] that's woken people up to energy
+[1:12:44] security
+[1:12:45] but they're starting to wake up that
+[1:12:47] pursuing a nearly 100 percent grid
+[1:12:51] requires an enormous amount of batteries
+[1:12:54] and everyone is going to be trying to
+[1:12:56] buy the same batteries from the same
+[1:12:58] Factories at the same time
+[1:13:01] they don't want to get into an
+[1:13:03] international bidding war
+[1:13:04] for scarce batteries and so they've
+[1:13:07] decided that they need a balanced mix
+[1:13:09] which includes some batteries also
+[1:13:11] includes some solar and wind
+[1:13:13] and creasingly we're seeing it means a
+[1:13:15] lot of nuclear
+[1:13:17] but what a waste of a precious resource
+[1:13:19] I've just had you know as a gas person
+[1:13:22] um it's the least valuable way to use
+[1:13:24] those precious molecules okay make
+[1:13:27] turning them into electricity is its
+[1:13:29] least valuable use
+[1:13:31] um there's lots of things we can do with
+[1:13:33] gas I mean we can give it to
+[1:13:35] manufacturers who use it as an
+[1:13:37] ingredient to make every type of
+[1:13:39] chemical valuable industrial chemical
+[1:13:41] that you can think of
+[1:13:42] it's in cosmetics it's in the base
+[1:13:45] ingredients for nearly all our
+[1:13:46] antibiotics
+[1:13:48] it's obviously fertilizer is a big one
+[1:13:50] and you know you look at what Qatar has
+[1:13:52] done with their huge gas reserves
+[1:13:55] they don't actually have that much crude
+[1:13:56] oil but they have managed to become
+[1:13:58] energy self-sufficient by building a gas
+[1:14:00] to liquid plant with shell and so they
+[1:14:02] make their own liquid fuels from gas
+[1:14:04] so 50 I don't think so
+[1:14:06] I think it's going to be far higher than
+[1:14:08] that and our missions of course won't
+[1:14:10] get where we want them to be if we're
+[1:14:13] burning that much gas I'll leave it at
+[1:14:15] that
+[1:14:16] thank you very much
+[1:14:18] um
+[1:14:18] the Australian energy Market operator
+[1:14:21] has this integrated plan which I think
+[1:14:24] is
+[1:14:25] uh as we're reflecting on it is somewhat
+[1:14:27] challenged
+[1:14:29] just to bring that part of our
+[1:14:31] discussion together I'm going to ask
+[1:14:33] Stephen Wilson
+[1:14:35] um to to bring it together by asking him
+[1:14:38] the question what will go wrong with the
+[1:14:41] aemo plan
+[1:14:43] that's a great question and actually it
+[1:14:47] it actually leads on quite well from
+[1:14:48] what James was just saying I just want
+[1:14:50] to reinforce James's comment that the
+[1:14:52] amount of storage is unknowable we are
+[1:14:57] constantly presented with this notion
+[1:15:00] that storage is a magic wand people wave
+[1:15:02] it around like a magic wand it's not I
+[1:15:05] gave a seminar to a room full of
+[1:15:07] economists a few months ago and I said
+[1:15:10] okay raise your hand if you've ever
+[1:15:12] built a storage model
+[1:15:14] okay
+[1:15:15] and I was the only person holding up my
+[1:15:17] hand I built the I built the
+[1:15:20] um bankable model for the Hungarian
+[1:15:22] underground gas storage after the first
+[1:15:24] Russia Ukraine gas Interruption when you
+[1:15:27] build a storage model an economic model
+[1:15:29] a technical and economic model like
+[1:15:30] James is alluding to you you very
+[1:15:33] quickly realize how complicated it is so
+[1:15:36] a lot of things can go wrong 80 with a
+[1:15:39] plan that's heavily relying on storage
+[1:15:42] the aimo integrated system plan it's
+[1:15:45] actually a presentation of a set of what
+[1:15:47] they call scenarios I'm going to say
+[1:15:50] they're not actually scenarios
+[1:15:53] uh there's various reasons they don't
+[1:15:55] qualify as the for the scenario label
+[1:15:57] they're just all different versions and
+[1:16:00] tweaks of basically the same thing
+[1:16:01] there's no structural difference between
+[1:16:03] them they're not truly examining uh
+[1:16:06] genuine Alternatives
+[1:16:08] um and so scenario a as I call it is a
+[1:16:12] for all all eggs in one basket you know
+[1:16:14] Renewables and storage
+[1:16:16] um and if that doesn't work as I expect
+[1:16:20] it won't what happens well what happens
+[1:16:23] is what can go wrong is we end up with a
+[1:16:26] crisis and we do emergency
+[1:16:28] refurbishments of old coal plants
+[1:16:30] welcome to Germany
+[1:16:33] in Germany they are literally this is
+[1:16:35] this is not just a cartoon in a
+[1:16:38] newspaper they are literally tearing
+[1:16:39] down wind turbines to get to the coal
+[1:16:42] seam underneath
+[1:16:43] I mean there's this comical stuff uh and
+[1:16:46] if that's not enough if we've already
+[1:16:48] dynamited the old coal plants which
+[1:16:50] which not even the Germans do then we
+[1:16:53] get to a sort of dash for diesel backups
+[1:16:55] A desperate dash for diesel
+[1:16:58] um early in my career I was an Energy
+[1:17:00] Efficiency consultant and one of the
+[1:17:02] things I did was train people in the
+[1:17:03] Philippines in rural electricity co-ops
+[1:17:06] how to complete their Energy Efficiency
+[1:17:08] and demand side management plan to
+[1:17:10] submit to the regulator one of the
+[1:17:11] things that was
+[1:17:13] um
+[1:17:14] on everyone's mind in the Philippines is
+[1:17:16] in in the 1990s the power system was so
+[1:17:19] unreliable
+[1:17:20] that uh two things happened so if you
+[1:17:23] were out in the countryside you had very
+[1:17:25] poor power quality we're talking before
+[1:17:26] about frequency voltage all over the
+[1:17:29] place constantly destroying uh your
+[1:17:31] equipment you know I have to go and buy
+[1:17:33] another fridge it's not good for for
+[1:17:36] low-income people obviously and then in
+[1:17:38] the city
+[1:17:40] um around Manila the the main Meralco
+[1:17:43] grid was so unreliable that the big
+[1:17:45] companies basically went to Caterpillar
+[1:17:47] diesel and bought diesel generators
+[1:17:50] so this this is the world you end up in
+[1:17:52] is that the the companies will either go
+[1:17:55] overseas and and uh take their business
+[1:17:57] elsewhere or they'll go to diesel
+[1:17:59] generators and the middle class will go
+[1:18:01] to their own generators so you get a
+[1:18:03] very very adverse outcome and so I call
+[1:18:05] those scenario C and scenario D and
+[1:18:08] that's why we need Plan B A balanced mix
+[1:18:12] that includes nuclear power
+[1:18:15] thank you very much uh Plan B
+[1:18:18] [Applause]
+[1:18:21] uh Tony uh Irwin you've spent a lot of
+[1:18:25] time looking at the grid and you've
+[1:18:27] thought a lot about uranium
+[1:18:30] uh what was happening
+[1:18:33] um last week in South Australia
+[1:18:35] uh oh was that is it this one for for
+[1:18:39] you Tony yes yep yep uh um uh what was
+[1:18:43] happening in South Australia and then
+[1:18:45] you can immediately follow that up with
+[1:18:47] your love of uranium
+[1:18:51] um
+[1:18:52] so earlier this month's 12th of November
+[1:18:55] you remember there was a big storm in in
+[1:18:58] South Australia
+[1:18:59] transmission tower failed and the
+[1:19:02] interconnected trips to Victoria so this
+[1:19:05] is not you know completely unexpected
+[1:19:07] event aim after plan for this for this
+[1:19:10] sort of event
+[1:19:12] but what happened then was Victoria was
+[1:19:15] okay
+[1:19:16] so Victoria is supported by coal so the
+[1:19:20] Victorian side was quite stable
+[1:19:23] but when you look at the South
+[1:19:24] Australian side it's a completely
+[1:19:26] different story
+[1:19:28] because at the time they'd got a lot of
+[1:19:30] wind but because of the storm the wind
+[1:19:33] was really variable
+[1:19:34] and when the wind gets too high the wind
+[1:19:37] turbines cut out so you've got this
+[1:19:39] effect where the wind amount of wind is
+[1:19:42] going up and down really rapidly
+[1:19:45] also because of the storm the solar was
+[1:19:47] up and down because it passes across you
+[1:19:50] know you get a big change in the Solar
+[1:19:52] so you're getting a very variable
+[1:19:56] um Supply in in South Australia the only
+[1:19:59] way it's survived was gas
+[1:20:01] so South Australia normally they have to
+[1:20:05] have an amount of gas on the system just
+[1:20:07] to keep it stable
+[1:20:09] they've got the big battery Etc but
+[1:20:11] really they need a lot more than that
+[1:20:14] and the very very dependent you know on
+[1:20:17] gas and there's
+[1:20:19] Stephen said you know you've got to keep
+[1:20:22] the frequency within limits
+[1:20:24] so Victoria frequency was normal
+[1:20:27] but if you look at the South Australian
+[1:20:30] frequency it was outside normal limits
+[1:20:34] for over two hours
+[1:20:36] now this is damage into equipment you
+[1:20:38] can't operate a system like this and
+[1:20:40] this could cause real problems for them
+[1:20:44] so this is the sort of event
+[1:20:47] that we get in now and if we go even
+[1:20:49] more variables if we hadn't have had the
+[1:20:53] gas in South Australia we'd have had
+[1:20:55] another blackout in in South Australia
+[1:20:57] as we did a few years ago
+[1:20:59] so Amy mentioned my love of uranium
+[1:21:05] so worldwide this this 437 power
+[1:21:09] reactors operating worldwide
+[1:21:12] all it takes in uranium supplies is 62
+[1:21:16] 000 tons of uranium ore that's what the
+[1:21:19] whole reactors worldwide
+[1:21:21] because it's a very dense energy source
+[1:21:25] if that was coal
+[1:21:27] it was Supply Bay's Ward for two days
+[1:21:30] so you can see the difference this is a
+[1:21:33] fuel pellet
+[1:21:34] it's about the size of a small
+[1:21:36] fingernail
+[1:21:37] and that's a ton of coal so this is a
+[1:21:40] really dense useful energy source that
+[1:21:44] two of these
+[1:21:46] is your whole supply for a year for your
+[1:21:48] for your house
+[1:21:50] and you know energy density is really
+[1:21:53] important because of sustainability
+[1:21:56] because it's such a dense energy source
+[1:21:59] you need far less materials so we we've
+[1:22:02] talked about the huge amounts of
+[1:22:04] materials you need for Renewables
+[1:22:07] Newton's far less more sustainable
+[1:22:11] and then you look at the land
+[1:22:13] requirements
+[1:22:15] a small nuclear power plant 18 hectares
+[1:22:18] the Del's 100 hectares
+[1:22:21] so it should fit on any coal-fired power
+[1:22:23] station site without a problem
+[1:22:26] you look at a big solar plant Darlington
+[1:22:29] Point thousand hectares
+[1:22:32] and that's only 250 megawatts Peak
+[1:22:35] so there's a huge difference in
+[1:22:38] materials huge difference in in land
+[1:22:41] so I recommend uranium as a good energy
+[1:22:45] source thank you Eddie thank you very
+[1:22:47] much Tony
+[1:22:48] [Applause]
+[1:22:53] so
+[1:22:55] we're now going to begin to talk about
+[1:22:56] an alternative plan
+[1:22:59] the plan that aimo has presented does
+[1:23:03] not pass the science test it doesn't
+[1:23:06] pass the engineering test and as we're
+[1:23:08] finding out it doesn't pass the consumer
+[1:23:11] test
+[1:23:12] uh and therefore this plan needs to be
+[1:23:15] challenged
+[1:23:16] and I think we need to understand just
+[1:23:18] how dangerous it is to take a plan that
+[1:23:21] is already failing and amplify its
+[1:23:24] sources of failure in order to try to
+[1:23:26] make it work
+[1:23:28] but we want to move now into the
+[1:23:30] alternative plan
+[1:23:31] um Stephen uh Wilson has said some words
+[1:23:35] about the expense of nuclear
+[1:23:38] and when you talk about building the
+[1:23:40] plants it does sound expensive could you
+[1:23:42] explain why the cost of building a
+[1:23:45] nuclear plant
+[1:23:46] uh and those published figures that seem
+[1:23:49] to be so high
+[1:23:51] um is a wrong idea when you're thinking
+[1:23:53] about nuclear in a grid in a country
+[1:23:55] like Australia
+[1:23:57] yeah thanks Adie I want everyone to
+[1:24:01] imagine that they're the responsible
+[1:24:03] minister
+[1:24:05] and that the young advisor comes in and
+[1:24:08] says we need to decarbonize our power
+[1:24:11] system the minister says yeah that's
+[1:24:12] right
+[1:24:13] and
+[1:24:16] our choices are
+[1:24:18] wind and solar
+[1:24:20] and nuclear power
+[1:24:22] because they have no emissions
+[1:24:24] and the minister says okay and how much
+[1:24:27] does the wind and solar cost and the
+[1:24:30] advisor says well we've got these
+[1:24:32] estimates from the engineers that the
+[1:24:34] levelized cost the average cost of wind
+[1:24:36] and solar is about fifty dollars a
+[1:24:39] megawatt hour I mean this is what does
+[1:24:40] that mean they're five cents a kilowatt
+[1:24:42] hour Minister oh okay
+[1:24:44] and what about the nuclear well the
+[1:24:47] first plant you know we've got this
+[1:24:48] report from the University of Queensland
+[1:24:50] says the first plant's probably going to
+[1:24:52] cost you probably need to pay a hundred
+[1:24:53] dollars a megawatt hour 10 cents a
+[1:24:55] kilowatt hour
+[1:24:58] how do we make the system as cheap as
+[1:25:00] possible
+[1:25:01] and the Natural Instinct of most people
+[1:25:04] is well we just build lots and lots and
+[1:25:06] lots of that 50 megawatt hour stuff that
+[1:25:09] five cents a kilowatt hour wind and
+[1:25:10] solar we just make the whole system wind
+[1:25:13] and solar and it'll be as cheap as
+[1:25:16] possible
+[1:25:18] and unfortunately
+[1:25:20] that's actually not the reality and
+[1:25:23] that's that's why I call this the power
+[1:25:24] cost Paradox and the fundamental reason
+[1:25:27] it's wrong is because those resources
+[1:25:30] can't match to the demand and and as as
+[1:25:33] we said earlier you've got to match the
+[1:25:35] demand exactly every second of every day
+[1:25:37] and it turns out that if you increase
+[1:25:40] the wind and solar towards as you get
+[1:25:43] closer and closer to 100 percent all the
+[1:25:46] other things you've got to do to keep
+[1:25:48] supply and demand in Balance become more
+[1:25:50] and more and more and more expensive
+[1:25:52] just be and you just end up with an
+[1:25:54] astronomically expensive system whereas
+[1:25:56] if you put in the right amount of
+[1:25:58] nuclear and by the way in the optimal
+[1:26:00] and we've seen this in our research in
+[1:26:02] separate separate research work from
+[1:26:04] this the optimal grid does have some
+[1:26:06] wind and solar in it maybe something
+[1:26:07] like 25 which is about what we've got
+[1:26:10] now
+[1:26:10] okay but the overall Optimum has a good
+[1:26:14] sensible amount of nuclear in the
+[1:26:17] foundation and that's how you get the
+[1:26:20] lowest cost
+[1:26:22] no missions or very low emissions power
+[1:26:24] grid
+[1:26:25] thank you very much
+[1:26:27] uh
+[1:26:29] [Applause]
+[1:26:31] right so it seems that we we we're
+[1:26:33] navigating towards an alternative plan
+[1:26:36] um so as I uh asked Robert Parker to get
+[1:26:39] ready to say a few words so Robert
+[1:26:41] Parker is going to talk about
+[1:26:43] a genuine alternative plan this is a
+[1:26:47] plan for Australia
+[1:26:49] to adopt small modular reactors for our
+[1:26:52] future okay
+[1:26:56] we've got an energy future in which
+[1:26:58] we're going to be decarbonizing our
+[1:27:00] economy that's that's our tends to be
+[1:27:03] our commitment but what does that mean
+[1:27:04] well we've heard today that about only
+[1:27:07] currently about a third of our emissions
+[1:27:09] actually come from the electric
+[1:27:11] electricity grid we've got sectors such
+[1:27:14] as manufacturing transport agriculture a
+[1:27:18] whole other bunch of sectors that are
+[1:27:19] contributing to carbon emissions
+[1:27:22] and so in this Brave New World of
+[1:27:24] emissions reductions the idea is to be
+[1:27:27] able to drive electricity into those
+[1:27:29] other sectors
+[1:27:31] and it's for that reason that uh amo in
+[1:27:35] their integrated system plans have come
+[1:27:37] up with these different step change and
+[1:27:39] Progressive change and a whole bunch of
+[1:27:42] numbers but basically as one moves
+[1:27:44] further out towards 2050 we see
+[1:27:48] incremental increases in the amount of
+[1:27:50] electricity that needs to be generated
+[1:27:52] and I will unfortunately hit you with a
+[1:27:55] few numbers just to give you some sense
+[1:27:58] currently in Australia we're generating
+[1:28:01] in the region of 200 terawatt hours per
+[1:28:05] year okay
+[1:28:07] but we're told that in 2050 with the
+[1:28:10] Advent of things like electric vehicles
+[1:28:12] and Industrial and electrifying a lot of
+[1:28:15] these processes like for example in the
+[1:28:18] cement plant that I live near in
+[1:28:19] beriment when we drive electricity into
+[1:28:21] these things we're going to have to
+[1:28:22] increase the amount of electricity and
+[1:28:24] we're going to get up to about
+[1:28:26] 516 terawatt hours
+[1:28:29] get that that's a 235 increase I mean
+[1:28:34] this is a massive increase if plausible
+[1:28:38] and the best we can try to do is try to
+[1:28:40] model these sorts of increases
+[1:28:43] so we put that into our energy model and
+[1:28:46] we looked at what sort of energy mix we
+[1:28:49] would have out in 2050 to try to meet
+[1:28:52] that and what we find that when we do
+[1:28:55] and I endorse Stephen's comments we came
+[1:28:58] up in our energy model with around about
+[1:29:00] uh 23 24 Renewables of course of that
+[1:29:05] about five percent was hydro and the
+[1:29:08] rest in our case was solar and we didn't
+[1:29:11] have any wind because wind's a problem
+[1:29:12] it's a home for gas so if you want to
+[1:29:14] get your emissions right down you don't
+[1:29:16] give gas a home in this future scenario
+[1:29:19] but we have
+[1:29:20] in all our modeling we end up with
+[1:29:23] around about 75 76 nuclear
+[1:29:27] what does that mean in terms of the grid
+[1:29:30] how big would this be
+[1:29:32] well 24 gigawatts currently
+[1:29:36] about 2030 would need about 24 gigawatts
+[1:29:39] out around 2050
+[1:29:41] under that kind of Aina Amo step change
+[1:29:44] demand we'd need 47 gigawatts okay
+[1:29:48] that's a number let's think about the
+[1:29:50] Dell or these big coal plants we're
+[1:29:53] talking about two in each case of those
+[1:29:55] so we're talking about a significant
+[1:29:58] increase in the amount of nuclear power
+[1:30:02] that one would require in in this
+[1:30:04] scenario
+[1:30:06] notwithstanding that when we look at the
+[1:30:08] cost that mums and dads would pay out of
+[1:30:11] the wall
+[1:30:12] we see that in the renewable scenario
+[1:30:14] they're going to pay 51 cents a kilowatt
+[1:30:17] hour how does that relate to a similar
+[1:30:20] country like Ontario province of Canada
+[1:30:23] well they're paying 18. okay so we're
+[1:30:27] more than double triple we found me bad
+[1:30:30] and they've got 60 percent Euchre and a
+[1:30:32] whole bunch of hydro so the writings on
+[1:30:35] the wall if we look at the nuclear
+[1:30:37] scenario in this new world well we'll be
+[1:30:40] down around 25 cents or about half just
+[1:30:43] under half of what a renewable scenario
+[1:30:46] would be and so I've given you some
+[1:30:49] sense of the kinds of numbers that would
+[1:30:52] apply to nuclear
+[1:30:55] now they are big numbers of capacity
+[1:30:59] this is not some little gentle scheme
+[1:31:02] there is a problem if you try to put one
+[1:31:06] or two gigawatts into the nem you just
+[1:31:09] try and put that in there what's that
+[1:31:10] going to do well unfortunately the
+[1:31:13] Renewables will get Priority Access and
+[1:31:16] so the capacity factor or the ability of
+[1:31:18] that nuclear pan to supply into the
+[1:31:19] market will be diminished and it's
+[1:31:22] costly high so you have to drive these
+[1:31:25] things up to the optimum energy mix
+[1:31:27] which is about three quarters of our
+[1:31:29] grid we've also got to think in terms of
+[1:31:33] the future
+[1:31:35] what types of nuclear plants we could
+[1:31:37] put we could look at now we've we've
+[1:31:40] been over to Canada we've looked at a
+[1:31:42] wonderful plant there that's been built
+[1:31:43] by Ontario power generation on Lake
+[1:31:46] Ontario it's a 300 megawatts small
+[1:31:48] modular actor lovely bit of kit
+[1:31:51] just over the Border in Wyoming we've
+[1:31:55] got Bill Gates Warren Buffett funding
+[1:31:58] with the U.S department of energy a
+[1:32:00] really Innovative fantastic plant called
+[1:32:03] natrium that's another sort of small
+[1:32:05] nuclear plant but of course that one has
+[1:32:07] also got the ability to expand out to
+[1:32:10] from 345 megawatts out to 600 or a
+[1:32:14] thousand so we've got to really think in
+[1:32:17] the future about the types of plants we
+[1:32:21] need to use but what we've more
+[1:32:24] importantly got to do is we've got to
+[1:32:25] get on and do the planning right now
+[1:32:28] because there are plants out out there
+[1:32:31] in the marketplace sitting there now
+[1:32:33] that we could integrate into our systems
+[1:32:35] and so we've got to
+[1:32:37] be really mindful of if we really need
+[1:32:40] figures like 24 to 40 45 gigawatts what
+[1:32:45] sort of plan what size of plant what mix
+[1:32:49] of plants would we need for this future
+[1:32:51] at present we're not doing that and the
+[1:32:54] time to start this planning was around
+[1:32:56] about 10 years ago but this is where
+[1:32:58] we've got to harness some smarts and I
+[1:33:01] would think one of the best places to
+[1:33:03] start would be to go over and talk to
+[1:33:06] Ontario how is it you've got electricity
+[1:33:08] at half our prices what is it you're
+[1:33:11] doing right and that we're doing wrong
+[1:33:13] the other good thing about the Canadians
+[1:33:15] is they've also like Australia you've
+[1:33:17] got a remote
+[1:33:18] mining industry and they're looking
+[1:33:21] right now at putting small or micro
+[1:33:24] modular reactors into their grid and
+[1:33:27] we're talking not into that good I'm
+[1:33:28] sorry stand alone on mining areas so
+[1:33:31] we're talking about
+[1:33:32] plants that could power a Crusher and
+[1:33:35] and a refining plant on a mining site so
+[1:33:39] we're talking about plants here of 5 15
+[1:33:43] megawatts really quite small truck
+[1:33:45] mounted ones and so the Canadians are
+[1:33:48] looking at building one of those their
+[1:33:50] chalk river River facility and that'll
+[1:33:53] either be a small what they call Pebble
+[1:33:56] bed type plant or the other one would be
+[1:33:59] a a small high temperature gas plant
+[1:34:02] that's a bit of Techo stuff but they are
+[1:34:05] really going down that route thank you
+[1:34:07] Eddie excellent thank you very much
+[1:34:10] foreign
+[1:34:12] so to the discussions I just want to
+[1:34:15] alert you that we're a little bit behind
+[1:34:16] time so highly refined statements please
+[1:34:20] and I'd like to go first back to David
+[1:34:23] uh kyland and ask him to describe the
+[1:34:27] economic benefits of smrs in the grid
+[1:34:31] thanks Adie clearly
+[1:34:33] and I've got an aluminum background two
+[1:34:37] things you need to use energy intensive
+[1:34:39] Industries you need reliability and you
+[1:34:41] need cost
+[1:34:43] um on the landscape ahead of us
+[1:34:46] um the only option I can see is smrs it
+[1:34:50] will deal with the cost it will deal
+[1:34:51] best with the cost whether that's
+[1:34:52] competitive it's up to Australia and
+[1:34:54] other areas perhaps but certainly we'll
+[1:34:55] deal with reliability you can't run
+[1:34:58] um you know very expensive and complex
+[1:35:01] systems relying on energy and having
+[1:35:03] blackouts at four o'clock in the
+[1:35:05] afternoon so having a simple answer is
+[1:35:07] that sort of energy David's mentioned
+[1:35:10] and we've lost so so much industry
+[1:35:12] what's here will go unless we can find a
+[1:35:15] source of reliable low-cost power foot
+[1:35:18] thank you very much
+[1:35:20] Peter Tyree talk to us about the
+[1:35:22] educational imperative
+[1:35:24] and how we might address the need for
+[1:35:28] that type of background and skills in
+[1:35:30] Australia you didn't say it so I'll be
+[1:35:33] quick
+[1:35:35] the Mainstay of a good Society is to
+[1:35:39] have acceptable quality of life and
+[1:35:41] health
+[1:35:43] quality of living
+[1:35:45] and you can't get that without having
+[1:35:48] education electricity Water and Sewer
+[1:35:50] they're the facts so
+[1:35:53] if we're going to embark on a course of
+[1:35:56] having smrs
+[1:35:58] we must have
+[1:36:01] education
+[1:36:03] the power and and potential sewer
+[1:36:08] we've got that's a separate issue we're
+[1:36:10] not concerned with today but the
+[1:36:11] electricity is
+[1:36:13] so
+[1:36:14] they go hand in hand
+[1:36:17] the University of New South Wales first
+[1:36:19] started a masters of nuclear engineering
+[1:36:21] course about eight years ago
+[1:36:23] and that has developed further and
+[1:36:26] further it's also embraced a an
+[1:36:30] agreement with ansto and it collaborates
+[1:36:34] with an Stowe it also collaborates in
+[1:36:36] with the University of New South Wales
+[1:36:39] Canberra
+[1:36:40] facilities which
+[1:36:43] shall I say the Defense Forces rely on
+[1:36:46] heavily as well and they also go hand in
+[1:36:50] hand the University of Wollongong has
+[1:36:53] Got Fabulous nuclear
+[1:36:56] capability particularly with safety and
+[1:37:01] Sydney university has also got
+[1:37:04] capability in there as well as the Anu
+[1:37:08] which dare I say would play a wonderful
+[1:37:13] part because they understand what
+[1:37:14] they're talking about in doing policy
+[1:37:17] leadership
+[1:37:18] if Australia was to do as we
+[1:37:24] we've been told we can buy Helen go down
+[1:37:28] a path quite easily so
+[1:37:32] the only other comment I might say in
+[1:37:34] there is that these days whether through
+[1:37:38] Etsy The Academy of technical sciences
+[1:37:40] and Engineering
+[1:37:41] Engineers Australia schools and others
+[1:37:45] there is such a focus on stem subjects
+[1:37:49] which gives me and I think all of you
+[1:37:52] should have a lot of expectations that
+[1:37:54] whether it's
+[1:37:56] um
+[1:37:57] it will be regardless of gender that
+[1:38:00] stem subjects will grow and grow and
+[1:38:03] grow therefore we're short of having the
+[1:38:07] capability of people that are educated
+[1:38:09] so
+[1:38:11] next point is what else can we do with
+[1:38:14] this education Australia led the world
+[1:38:16] in developing coal-fired power stations
+[1:38:19] we integrated that with our coal
+[1:38:21] industry and it's no surprise that the
+[1:38:24] Australian mining industry is probably
+[1:38:27] number one in the world I could be
+[1:38:30] cheeky and say the University of New
+[1:38:31] South Wales School of mining is number
+[1:38:34] one in the world the
+[1:38:37] power stations that were developed
+[1:38:39] particularly by the electricity
+[1:38:41] Commission of New South Wales to I'll
+[1:38:43] say sort of mention one because it was
+[1:38:45] black coal unlike what was in Victoria
+[1:38:48] where it was brown
+[1:38:50] they developed technologies that are
+[1:38:53] still today leading in the field
+[1:38:57] but Call's a No-No so why don't we
+[1:39:00] replicate exactly what we did in the
+[1:39:03] cold industry by using our educated
+[1:39:06] people from the best mining schools and
+[1:39:08] the best mining country in the world
+[1:39:13] to deploy that knowledge and capability
+[1:39:16] transfer it over into nuclear
+[1:39:18] engineering which also has got an extra
+[1:39:21] benefit of course as we go ahead because
+[1:39:24] under Arcus we must have that know how
+[1:39:28] that technology that capability in the
+[1:39:31] deployment of nuclear subs
+[1:39:33] and I just mentioned for the record I
+[1:39:37] could easily envisage because of that
+[1:39:40] nuclear sub capability if ever South
+[1:39:44] Australia has another major blackout
+[1:39:46] like it did many years ago you could
+[1:39:48] park these Subs in a port somewhere and
+[1:39:53] plug them in
+[1:39:55] just a little thing it's I'm not
+[1:39:57] far-fetched you can do it so
+[1:40:01] I think that it remains to be said that
+[1:40:04] the grids are too dependent I back up
+[1:40:08] exactly what was being said before by
+[1:40:11] Stephen again and we didn't even
+[1:40:14] collaborate on this but the grids are
+[1:40:17] too dependent on renewable and it cannot
+[1:40:20] be controlled safely is another aspect
+[1:40:22] the the latency in a system
+[1:40:26] I.E the time to control it
+[1:40:29] electricity the electrons are moving the
+[1:40:31] same speed as light
+[1:40:33] if you're going to have the fastest
+[1:40:35] optical fiber controls
+[1:40:38] guess what it's a dead heat you can't
+[1:40:40] control a grid using optical fiber or
+[1:40:44] light
+[1:40:45] to
+[1:40:46] run you can't run signals up to
+[1:40:51] the satellites because that's much
+[1:40:53] slower so if you're trying to run a grid
+[1:40:57] based on all renewable despite what
+[1:40:59] Stephen was also saying which is
+[1:41:01] prohibitive it's out of control you
+[1:41:04] cannot deploy maybe two three four five
+[1:41:08] million generators
+[1:41:10] solar or wind all over the country or
+[1:41:13] Western Subaru you cannot do that and
+[1:41:15] control it because they're
+[1:41:17] controlled by something that is too slow
+[1:41:20] therefore you've got chaos instability
+[1:41:22] massive blackouts so
+[1:41:25] I said
+[1:41:27] I would be quick that I think that the
+[1:41:32] um
+[1:41:33] last comment is to you parliamentarians
+[1:41:37] in the room
+[1:41:38] I love seeing
+[1:41:41] during covert experts who were
+[1:41:43] scientists and medical people being
+[1:41:46] listened to maybe for the first time
+[1:41:48] listen to The Experts I
+[1:41:51] State the obvious of what's before us
+[1:41:53] now to to you people
+[1:41:55] thank you very much
+[1:41:57] I'm going to go back to Warren
+[1:41:59] um Warren mundine
+[1:42:02] who has taught me so much and Warren
+[1:42:05] thank you for being available to us from
+[1:42:08] the Northern Territory
+[1:42:10] how do you've envisaged the indigenous
+[1:42:14] communities could participate in this
+[1:42:16] transition that we have been describing
+[1:42:18] for smrs in the Australian setting
+[1:42:21] we have great opportunities in Australia
+[1:42:24] to do some amazing amazing incredible
+[1:42:27] stuff and and I see working with smrs is
+[1:42:31] a big step forward if you look at if you
+[1:42:34] look at the the small footprint I spoke
+[1:42:38] earlier about you know the amount of
+[1:42:39] land of matter and environment we're
+[1:42:41] going to have to take up with with
+[1:42:43] renewable energies that and that is this
+[1:42:47] is only a small footprint it uh it has a
+[1:42:51] long life with it it also brings one of
+[1:42:54] the most important things if you're ever
+[1:42:56] going to have Economic Development it
+[1:42:58] brings power
+[1:42:59] and it brings uh and so if we look at a
+[1:43:02] law of an Australia and even Western New
+[1:43:03] South Wales and other places
+[1:43:05] having having this power source there
+[1:43:08] and and driving those economies forward
+[1:43:11] you'd be able to build Australia in the
+[1:43:14] north which we've been talking about for
+[1:43:17] about 200 years uh into a huge economic
+[1:43:21] outcome for not only for indigenous
+[1:43:24] people up here but also for uh you know
+[1:43:27] the Northern Territory in one of my
+[1:43:29] favorite things is getting the Northern
+[1:43:31] Territory of us poor Southerners tip in
+[1:43:33] regard to taxes and you could actually
+[1:43:36] get some really good things going uh you
+[1:43:40] also uh you know you you get the the uh
+[1:43:46] the power that they need uh you know to
+[1:43:49] start developing a large industry uh up
+[1:43:52] here and also getting it from that
+[1:43:54] getting jobs and business opportunities
+[1:43:57] and growth for for the groups of people
+[1:44:01] up here there's enormous amount of uh
+[1:44:04] opportunities we've seen that in the
+[1:44:05] mining industry despite what people may
+[1:44:08] say about the mining industry uh that
+[1:44:10] aboriginals don't like it well there's
+[1:44:12] actually thousands of aboriginals
+[1:44:14] working in the mining industry something
+[1:44:15] like six to seven thousand aboriginals
+[1:44:18] and uh and then there's several several
+[1:44:21] fouls and uh indigenous businesses
+[1:44:24] working out of those mining areas which
+[1:44:27] are worth several hundred million
+[1:44:29] dollars or more and so so adding this on
+[1:44:33] with uh getting the power source across
+[1:44:36] Northern Australia there was uh will be
+[1:44:38] a massive opportunities for indigenous
+[1:44:42] Workforce participation as well as
+[1:44:45] looking at how we can build a whole
+[1:44:48] number of uh very prosperous uh very
+[1:44:52] um uh townships and uh in in places so
+[1:44:56] look to me it's all uh good good good
+[1:45:00] outcomes and the economic enormous
+[1:45:04] economic uh opportunities that will make
+[1:45:07] a very powerful uh thing on the ground
+[1:45:10] because we know if you've got uh
+[1:45:13] economic Prosperity you've got a power
+[1:45:15] and that that's driving that you can
+[1:45:18] also have you know you have better
+[1:45:20] health you know better education you
+[1:45:22] have a whole wide range of of different
+[1:45:24] outcomes I've been writing about this
+[1:45:26] for years one of the great things that
+[1:45:28] we did to to start that step when I was
+[1:45:31] on the director of the Australian
+[1:45:33] uranium Association uh and was co-chair
+[1:45:36] of the indigenous committee was to
+[1:45:38] actually reach out to the natives title
+[1:45:41] rep bodies and in the Nave tile service
+[1:45:43] bodies land councils and we took them
+[1:45:46] into tours there's nothing better to do
+[1:45:49] that should actually show people the
+[1:45:51] industry and how it operates and they
+[1:45:52] and and in the course you've got a lot
+[1:45:55] of these uh you know anti-nuclear
+[1:45:57] lawyers and that have worked in his
+[1:45:59] organization but but taking them out
+[1:46:00] taking them to mine sites showing how
+[1:46:03] things operate uh what's the benefits
+[1:46:05] that come out of it uh we were able to
+[1:46:07] change views uh within those communities
+[1:46:10] and within those red bodies and that
+[1:46:14] about making things happen uh
+[1:46:17] look it's not not it's not rocket
+[1:46:20] science you know we can do these things
+[1:46:22] we can win people over and talk about it
+[1:46:25] this is why I'm glad this that this
+[1:46:27] event has gone ahead uh we need to you
+[1:46:30] know I gave a talk when I was in the
+[1:46:33] director of the AUA and we had our
+[1:46:36] annual conference in Perth and I said
+[1:46:38] put up your hands if you think the
+[1:46:40] industry is bad put up your hands if you
+[1:46:42] think it's not safe and etc etc etc and
+[1:46:46] no one put up their hand so I said you
+[1:46:48] know outside this room no one knows
+[1:46:50] about it we have to go out into the into
+[1:46:52] the into the community we have to talk
+[1:46:55] about these things in the community we
+[1:46:57] have to run campaigns on it uh and have
+[1:47:01] you know small um you know talk with
+[1:47:03] like the mineral Council in Australia
+[1:47:05] and other people have little uh you know
+[1:47:07] commercials and that that can be done we
+[1:47:09] can uh one of the jobs I'm doing up here
+[1:47:12] is working with the traditional owner
+[1:47:14] groups who are especially in the beta
+[1:47:16] lure net and don't don't believe that
+[1:47:18] don't support it up here the traditional
+[1:47:20] owners want the Beetle and gas fields to
+[1:47:22] go ahead because they see that the
+[1:47:26] future they see that within the next 20
+[1:47:28] years that their their children and
+[1:47:30] grandchildren are going to have a better
+[1:47:32] life than they are and they're able to
+[1:47:34] look after their cultural heritage and
+[1:47:36] look after their environment and make
+[1:47:38] sure things are happening for them uh so
+[1:47:41] so this is this is how I see the way
+[1:47:43] forward uh smrs are going to be a
+[1:47:47] fantastic addition to that which will
+[1:47:51] have these uh have these amazing
+[1:47:53] outcomes of people
+[1:47:54] thank you very much Warren
+[1:48:00] now as we are coming towards the wrap-up
+[1:48:03] we do need to have the law
+[1:48:05] and Helen if you could uh help us get a
+[1:48:10] sense of what the steps would be to move
+[1:48:12] Australia from nuclear bans to nuclear
+[1:48:15] capability in the future
+[1:48:19] really divided into two parts
+[1:48:21] I advise clients on the procurement
+[1:48:23] construction and financing of new
+[1:48:25] nuclear power plants and I advise
+[1:48:27] governments around the world on
+[1:48:29] developing the legal and Regulatory
+[1:48:31] infrastructure that is necessary for a
+[1:48:33] nuclear energy program
+[1:48:35] and I am reminded every day that nuclear
+[1:48:38] energy is not an overnight proposition
+[1:48:41] it does take time and there is a lot of
+[1:48:44] work that needs to be done across a lot
+[1:48:46] of different areas and it's not just
+[1:48:47] laws and regulations it's institutions
+[1:48:50] it's human resource capabilities and
+[1:48:53] development it's electricity Market
+[1:48:55] structures as we've heard about today
+[1:48:57] it's citing it's funding and financing
+[1:48:59] there's a lot of different areas that
+[1:49:01] need to be considered when a country is
+[1:49:04] considering whether to move ahead with
+[1:49:06] nuclear energy and then looking at how
+[1:49:08] to successfully Implement a nuclear
+[1:49:11] energy program
+[1:49:12] now I often get asked well how long does
+[1:49:14] it take
+[1:49:15] um and that's a difficult question to
+[1:49:17] answer would it take a country like
+[1:49:19] Australia maybe five years it takes no
+[1:49:22] it takes other countries a lot longer
+[1:49:23] maybe it would take us five years maybe
+[1:49:25] it would take us a few more years maybe
+[1:49:27] it would take us one less
+[1:49:29] um regardless it takes a number of years
+[1:49:32] to put a country including a country
+[1:49:35] like Australia in the position to have
+[1:49:37] the option to procure nuclear energy
+[1:49:40] technology
+[1:49:42] now the other important data point I
+[1:49:44] think is Robert was just talking about
+[1:49:46] smrs and the smrs that are today being
+[1:49:49] commercialized and the demonstration
+[1:49:51] unit should be online and running later
+[1:49:53] this decade and smrs should be available
+[1:49:55] for um for commercial commercialized and
+[1:49:58] available for for purchase by customers
+[1:50:01] um so that to me that's our window
+[1:50:04] that's the window of time in which we
+[1:50:06] need to get ready we need to get in the
+[1:50:08] game we need to get on the vendors order
+[1:50:10] books if we want to have nuclear energy
+[1:50:12] in our country
+[1:50:15] um now you might say as 80 said well how
+[1:50:18] do we go about it well the international
+[1:50:19] atomic energy agency has developed a
+[1:50:23] standard approach it's called the iaea
+[1:50:26] Milestones approach in the in the
+[1:50:28] development of a national infrastructure
+[1:50:29] for nuclear energy and countries
+[1:50:32] including 52 countries which are
+[1:50:34] currently considering nuclear energy or
+[1:50:37] actively implementing nuclear energy
+[1:50:38] programs these 52 countries use this
+[1:50:42] methodology it's a methodology or a
+[1:50:45] toolkit it starts from when a country
+[1:50:47] considers nuclear as an option and goes
+[1:50:50] all the way through to election
+[1:50:51] electrons on the grid it's a very
+[1:50:54] valuable toolkit it was utilized by the
+[1:50:56] UAE from start to electrons on their
+[1:50:59] grid very successfully
+[1:51:01] so I believe that if we are to want to
+[1:51:05] have the option to have nuclear energy
+[1:51:08] in Australia later this decade or in the
+[1:51:10] early 2030s we must start the work now
+[1:51:13] and we should use the iaea Milestones
+[1:51:16] approach to do this
+[1:51:23] well thank you very much everybody I'm
+[1:51:25] going to uh ask David Gillespie to come
+[1:51:28] up and draw the session to the close
+[1:51:30] it's been my privilege to guide you uh
+[1:51:33] we'll guide my colleagues through the
+[1:51:35] process I think that we've had the
+[1:51:38] brains Trust of Australian nuclear
+[1:51:40] capability you can see that we've
+[1:51:41] certainly got the brain power we just
+[1:51:43] need a legal environment in which the
+[1:51:45] brains can be applied to our future and
+[1:51:49] David you've stood behind us to put all
+[1:51:52] of this together I'm going to give the
+[1:51:53] last word to you
+[1:51:56] well thanks very much Eddie it's been um
+[1:51:59] fascinating hearing you all Identify
+[1:52:03] some glaring things like Dave Collins
+[1:52:05] 1.27 trillion dollars to reach 2050 but
+[1:52:08] then you have to repeat it every 20
+[1:52:10] years I mean how much treasure and gold
+[1:52:13] are we going to waste rather than
+[1:52:16] building something at half the cost that
+[1:52:18] will live for 80 years and be safe other
+[1:52:21] take homes is
+[1:52:23] we need to get cracking now
+[1:52:26] there's 52 Nations that are planning to
+[1:52:31] go nuclear remember when everyone wanted
+[1:52:34] rat tests
+[1:52:35] the things that we wouldn't need because
+[1:52:37] we're doing pcrs
+[1:52:39] okay well we are going to have a moment
+[1:52:42] in time unless we get cracking
+[1:52:45] where finally when we do have either
+[1:52:48] every industry that needs heaps of
+[1:52:51] energy clothes or brownouts or blackouts
+[1:52:54] or machines not work one of the two
+[1:52:56] someone say gee we need nuclear energy
+[1:52:59] and they'll ring up the energy minutes
+[1:53:00] and say go get us some energy and we'll
+[1:53:03] go to all the vendors and they'll say
+[1:53:04] okay we'll put you on the next bake and
+[1:53:07] see we can turn up in your country and
+[1:53:08] help you build it in about 20 years time
+[1:53:11] because that's what we found when we
+[1:53:13] went to North Carolina to see GE Hitachi
+[1:53:16] their book is filling rapidly and they
+[1:53:19] showed us I can't tell you what exactly
+[1:53:21] it is because I had to sign a
+[1:53:22] confidentiality but I can tell you
+[1:53:24] enough
+[1:53:25] everyone's interested in getting them
+[1:53:27] new scale
+[1:53:29] their order book is filling you know so
+[1:53:33] it's uh it's really fantastic that
+[1:53:35] everyone here has um
+[1:53:39] uh nailed their section tomorrow we've
+[1:53:42] got plenary sessions with much more
+[1:53:44] diagrammatic and deeper explanations
+[1:53:46] because a Picture Tells a thousand words
+[1:53:48] but we wanted
+[1:53:50] everyone to see the assembled brains
+[1:53:53] Trust of nuclear there are other people
+[1:53:55] too who would love to have been here but
+[1:53:58] it's been great to have you along I'd
+[1:54:00] like to thank the minerals Council for
+[1:54:03] those wonderful documents make sure
+[1:54:05] you've got a brown manila folder there's
+[1:54:07] lots of Christmas reading you will come
+[1:54:09] back in the New Year very nuclear up to
+[1:54:14] date and we've got a whole whole hope of
+[1:54:17] even more exciting things and again
+[1:54:20] thanks everyone it's been a wonderful
+[1:54:25] uh taste tester for all the nuclear info
+[1:54:28] info that you really need thanks
+[1:54:31] [Applause]

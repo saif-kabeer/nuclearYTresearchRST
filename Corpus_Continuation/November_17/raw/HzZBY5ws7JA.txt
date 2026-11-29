@@ -1,0 +1,1227 @@
+YouTube transcript
+Video ID: HzZBY5ws7JA
+Language: en
+Captions: auto-generated
+
+[0:00] We'd like to welcome everybody to this
+[0:03] next presentation in the community of
+[0:05] practice
+[0:07] webinars. The risk informed
+[0:09] performance-based principles and policy
+[0:12] committee RP3C we call it of ANS has
+[0:17] been putting on these events for the
+[0:19] past 5 years. Presentations and
+[0:22] recordings of the event are available to
+[0:24] the public at the ANS website under the
+[0:28] tab
+[0:30] RP3C. There are now almost 50 such
+[0:34] recordings available. The purpose of
+[0:37] these webinars is to offer practitioners
+[0:39] of concepts and methods related to
+[0:43] riskinformed and performance-based
+[0:46] approaches.
+[0:47] RIPB we call it a chance to share their
+[0:51] knowledge and
+[0:52] experience. I would expect that such
+[0:55] practice is used for implementing
+[0:57] nuclear technology and evaluating its
+[1:02] effectiveness. The purpose of RP3C is to
+[1:06] help modernize ANS
+[1:10] standards. The Nuclear Energy Innovation
+[1:13] and Modernization Act of
+[1:17] 2019 associated modernization with
+[1:20] application of RIPV
+[1:24] approaches. Congress reiterated and
+[1:27] reinforced this
+[1:29] idea to achieve effective regulation and
+[1:33] oversight in the Advance Act of 2024.
+[1:39] There is growing realization within the
+[1:42] nuclear community that conventional
+[1:44] prescriptive and deterministic
+[1:47] approaches are not going to support
+[1:50] increasing use of nuclear technology to
+[1:54] play its rightful role for the benefit
+[1:56] of
+[1:57] society. Socializing alternative
+[2:01] approaches could drive changes in
+[2:04] industry and regulatory practices.
+[2:09] ANS offers the coop files on its website
+[2:14] to serve as a knowledge repository of
+[2:17] the experience from a wide range of
+[2:19] practitioners in the field. We hope that
+[2:22] more people will use this knowledge base
+[2:26] to speed up needed changes in the
+[2:29] state-of-the-art as well as the state of
+[2:32] practice.
+[2:34] These events are generally scheduled on
+[2:37] the last Friday of a month. Today is an
+[2:40] exception and we will hear from Paul Amo
+[2:44] who will introduce himself with his
+[2:47] background and the presentation he is
+[2:51] about to make. Paul, welcome. Go ahead.
+[2:55] Okay. Well, hello everyone. Um, so, uh,
+[2:58] I'm Paul Amo. Yes, I have uh, uh, I'm
+[3:01] closing in on 50 years in the business.
+[3:03] I am a nuclear engineer uh started in
+[3:05] the risk world uh right after wash 1400
+[3:09] and uh so I'm going to talk a little bit
+[3:11] about this concept here and and uh just
+[3:15] to just to give a little bit of
+[3:16] background on it. this this has evolved
+[3:19] and has refined and and it really kind
+[3:23] of goes back to two papers uh that I
+[3:26] wrote in the early 90s for um for a
+[3:30] couple of conferences with my colleague
+[3:32] John Young when we were working on a
+[3:34] program DOE was planning to build an
+[3:36] MHTGR.
+[3:38] uh and that's where the concept came
+[3:40] from and it's just evolved over the
+[3:42] years and EPR's done various things on
+[3:44] it also and and it's just kind of really
+[3:47] gotten to the point now that that you
+[3:49] know it's really matured. Um I'll give a
+[3:52] quick introduction to Jensen use just to
+[3:54] say that you know we're at this global
+[3:57] uh firm we do a lot of risk type work
+[4:00] and we type it it's all all different
+[4:03] types of facilities essentially it it
+[4:05] can be any kind of facility and and risk
+[4:08] risk informed performancebased drives
+[4:09] our whole company. We use it for
+[4:12] non-nuclear energy facilities. We use it
+[4:14] for process facilities. We use it for
+[4:17] for health care facilities. we we
+[4:20] basically use it for all kinds of
+[4:21] different things and and as Prasad was
+[4:23] saying trying to find uh other and
+[4:25] better ways to achieve the intent of the
+[4:29] codes and standards uh rather than just
+[4:31] going and blindly meeting them. So we
+[4:34] want to you know uh be purposeful and
+[4:37] efficiently ensuring regulatory
+[4:39] compliance and risk reduction with
+[4:41] respect to safety, security and
+[4:43] operational resilience. So that's a
+[4:44] little bit about the company. You can
+[4:46] see some of the things we
+[4:48] do. So what's driving the there's a lot
+[4:53] of interest in this now in this whole
+[4:54] concept of risk informed
+[4:56] performance-based design. And who's
+[4:58] really driving it? What we've seen in
+[5:01] our discussions is it's really the
+[5:03] offtakers that that are driving this.
+[5:05] It's the Amazon and the Microsofts and
+[5:08] the Dows and those people. They're the
+[5:10] one that they're the ones that are
+[5:11] driving this because they need to have
+[5:13] energy supplies that to that are
+[5:16] reliable. Um, a lot of these uh data
+[5:19] centers want to be behind the meter. If
+[5:21] uh obviously if they have a issue with
+[5:24] availability or capacity factor, they
+[5:26] got to buy replacement power and it can
+[5:28] be very expensive. uh for DAO if this if
+[5:32] it goes down and they lose their steam
+[5:34] and they've got to generate steam and
+[5:35] fire up some some of their old uh o oil
+[5:38] fired plants or gas fired plants. Um you
+[5:41] know these this is very important to
+[5:43] them. They're not these these people are
+[5:45] not worried about safety. I don't mean
+[5:48] they don't care. They're just not
+[5:49] worried. We've we've sold that. They
+[5:52] they look at this and they go they are
+[5:54] convinced nuclear safe. They're
+[5:56] convinced it's it's low carbon. they're
+[5:58] convinced it's, you know, good bet good
+[6:00] for the environment. What they're not
+[6:02] convinced of yet is whether uh they can
+[6:06] get the kind of reliability they need if
+[6:08] they're going to invest in these as
+[6:10] their energy source. So, there needs to
+[6:12] be a balance that achieves that
+[6:14] optimizes both the safety goals and the
+[6:17] production goals. And a riskinformed
+[6:19] performance-based approach is really the
+[6:21] best way to do that.
+[6:23] And the principle behind it here these
+[6:26] one of these is from an EPRI document
+[6:28] one of these is from an NEI document
+[6:30] these two thing and and what have been
+[6:33] found and and you can see these are
+[6:35] relatively recent documents uh from n I
+[6:38] mean five six seven years ago and as you
+[6:41] can see what's happened over time is as
+[6:43] safety has improved risk has gone down
+[6:45] guess what capacity factors have gone up
+[6:48] so and and so you can see what what's
+[6:51] been determined in the NEI document this
+[6:53] nexus between safety and operational is
+[6:55] that a plant that operates better is
+[6:57] also safer and there's a direct
+[6:59] correlation between being safe and and
+[7:02] being uh good good in operation. So what
+[7:06] do you but what do you need to do if
+[7:07] you're going to use this particular
+[7:10] approach? So the first step is to
+[7:13] establish performance goals. Um, and so
+[7:16] the first type we're going to talk about
+[7:18] is quantitative performance goals. And
+[7:21] you need again to have a balance between
+[7:24] safety and and productivity. When you're
+[7:26] doing that, the starting point is to
+[7:30] establish that both uh for both at the
+[7:33] plant level. We have been using
+[7:34] traditionally core damage frequency and
+[7:36] large early release for lightwater
+[7:38] reactors. That's a typical safety one.
+[7:41] Uh when it comes to the more advanced
+[7:43] reactors, they'll be we're looking we're
+[7:44] looking at other things. And then
+[7:46] availability factor and capacity factor
+[7:48] are typical productivity performance
+[7:50] goals. And we want to provide this match
+[7:54] between the plant level goals and the
+[7:56] design process. And in order to do that,
+[7:58] we use two tools. One is P. Everybody,
+[8:01] I'm sure everyone on this uh call knows
+[8:04] about that. And the other one is
+[8:05] something called generation risk
+[8:07] assessment. And these are used to
+[8:09] allocate the goals at a lower level. We
+[8:12] basically at the function system and
+[8:14] component level and the level of the
+[8:16] goal will depend on the status of the
+[8:18] design process. And we'll get a little
+[8:20] bit more into that uh pretty
+[8:23] soon. The other thing is that not all
+[8:26] goals are quantitative. There really do
+[8:29] need to be qualitative and uh safety and
+[8:32] production goals. They have their place.
+[8:35] Um although they're
+[8:37] qualitative, they're still in in our
+[8:39] minds really they're still
+[8:41] probabilistic. The goals themselves are
+[8:43] risk informed. They're based on an
+[8:46] understanding of uh their value in risk
+[8:50] space, but there's something that
+[8:52] they're the things that necess that
+[8:54] really don't fit into this quantitative
+[8:57] modeling.
+[9:01] So qualitative uh performance goals,
+[9:04] they're related to um specific
+[9:08] functional operational features that
+[9:11] have proven over time because we've done
+[9:15] risk studies on them that they have they
+[9:18] have associated with them an acceptable
+[9:20] level of performance. In in order to use
+[9:23] a qualitative goal though, it has to be
+[9:25] clearly stated in in an unambiguous
+[9:28] manner. this is what you need to
+[9:30] achieve. Not necessarily how, but what
+[9:34] and they're related to all these
+[9:36] different aspects of the D design,
+[9:38] physical design, functional design, all
+[9:42] the administrative features and and you
+[9:44] have to be able to measure and verify
+[9:47] them by inspection, testing or analysis.
+[9:50] Uh and so some of them they really do in
+[9:53] fact they really do actually in fact uh
+[9:57] imply certain likelihoods of occurrence.
+[10:02] Um the single failure criteria right you
+[10:05] know that if you don't have a single
+[10:07] failure you are going to have a lower
+[10:09] likelihood of occurrence. Functional
+[10:12] diversity is lower than just having
+[10:15] redundancy.
+[10:16] um alternate operating modes, ways in
+[10:18] which you can compensate for um for a
+[10:22] functional deficiency in one area by
+[10:24] doing something else. Physical
+[10:26] separation,
+[10:28] uh equipment redundancy and and then
+[10:31] functional backup, a different way to
+[10:32] perform the same function. So the point
+[10:34] here really is that although these are
+[10:37] qualitative goals, they are known from
+[10:40] our experience to reduce the probability
+[10:43] of system and function failure. So we
+[10:45] don't want to ignore these. Again, this
+[10:47] is part of a risk informed process.
+[10:49] We're not just going to use numbers.
+[10:51] We're going to use other other aspects
+[10:56] also. So what's the process that we
+[10:59] would go through to in order to strike
+[11:02] that balance? You have to have a
+[11:04] wellthoughtout risk informed
+[11:06] performance-based design process. This
+[11:08] particular flowchart shows the concept
+[11:11] of how we approach this. And what I'm
+[11:15] going to do uh is I'm going to break
+[11:18] this down and we're going to kind of go
+[11:20] through the different pieces of this and
+[11:22] and see how this process
+[11:25] works. So to start off with, we're going
+[11:29] to design a plan to deterministic design
+[11:33] criteria. You know, it's not we don't
+[11:39] design to risk. We don't do a risk
+[11:42] assessment and design the plant. We have
+[11:43] to start with something. So we're going
+[11:45] to pick well-known, wellrespected,
+[11:49] wellused deterministic design criteria
+[11:52] and we're going to put together a
+[11:54] baseline plant
+[11:56] design to start
+[11:59] from. Once we have that design, we can
+[12:02] then look at it in a riskinformed
+[12:05] performance-based framework.
+[12:08] So the next piece here then is to say
+[12:11] okay I have a design and I have
+[12:13] quantitative goals for both safety and
+[12:17] for
+[12:18] production. And so we know from past
+[12:22] experience examples plants were designed
+[12:26] uh nuclear plants were designed very
+[12:28] strictly to deterministic um restrictive
+[12:31] criteria for many many years and we
+[12:34] started doing PAS really well we started
+[12:36] in the 70s but we started really doing
+[12:38] them in earnest in the '9s and we found
+[12:41] out that just meeting deterministic
+[12:44] design criteria didn't um necessarily
+[12:48] mean that you are going to achieve your
+[12:50] safety
+[12:51] goals. And we didn't really study very
+[12:54] much the reliability side of it. So the
+[12:58] first area here which I refer to on this
+[13:02] diagram as the inner loop is take the
+[13:06] design and ask the question, do I meet
+[13:10] both of my quantitative goals? Do I meet
+[13:12] the safety goal and the production goal?
+[13:16] And if the answer to that is no, then
+[13:19] I'm going to say, all right, what is it?
+[13:22] What is the P and GR telling me about
+[13:27] why that's the case? What are the
+[13:29] dominant contributors to the safety or
+[13:32] reliability deficiencies that are not
+[13:35] allowing us to meet our goals? And at
+[13:38] that point, then we're going to identify
+[13:40] design options to help us to meet those
+[13:44] goals. And I'm going to come back to
+[13:46] that part of the process a little bit
+[13:48] later. But before we do that, let's just
+[13:51] say, okay, we've now gone through this
+[13:53] iterative process. We have achieved our
+[13:57] goals. And the next question we're going
+[14:00] to ask is, but is it optimized?
+[14:06] This is when now once the base design
+[14:08] meets the safety and production goals,
+[14:10] the search for optim optimization begins
+[14:14] which is driving more trade studies and
+[14:18] I so I call this the outer loop of the
+[14:20] process. I can enter I can say I comply
+[14:23] with the quantitative goals but I'm
+[14:25] asking myself the question could I do
+[14:29] better? Could could are there ways I can
+[14:31] make this better? And then I'm going to
+[14:33] go and say what is why am I what am I
+[14:36] missing from an optimization
+[14:39] standpoint? And so I again identify
+[14:42] design options. And I'm going to then go
+[14:45] forward and start to do some of these
+[14:48] trade
+[14:49] studies. Let's look at that trade study
+[14:53] section there. Um, I'm going to, as I'm
+[14:57] going through the inner loop and the
+[14:58] outer loop, I'm going to look at options
+[15:00] for how I can improve the
+[15:03] plant. So, there's obviously going to be
+[15:06] very various ways. And regardless of
+[15:10] which loop you come from, you're going
+[15:11] to you're going to have various options.
+[15:14] So, they look at these in both the
+[15:16] quantitative and qualitative
+[15:19] uh space. uh because I don't want to
+[15:22] again I'm not working with just numbers
+[15:25] I can improve if I can improve things
+[15:27] and I am val you know and I am uh not
+[15:32] properly considering these other factors
+[15:34] and what are these other factors and you
+[15:36] can see I'm talking about down here what
+[15:38] are the other things that I consider
+[15:41] there's
+[15:42] cost okay that is not something I'm
+[15:44] putting in the P and the GR it's
+[15:46] something that comes into my decision
+[15:48] process what about environmental issues
+[15:51] I'm not necessaril I'm not quantifying
+[15:53] those things like water usage and um you
+[15:56] know and and air and and various things
+[15:59] like that. What about any social issues
+[16:02] that come into play and then another
+[16:06] piece is the con the compliance with
+[16:09] code standards and criteria. Now, if you
+[16:12] look at one of the things that's in
+[16:13] here, we do have it here. The question
+[16:16] we're going to ask is when I am looking
+[16:18] at this optimization of the design, am I
+[16:22] hitting my head against deterministic
+[16:24] design criteria that are driving me to
+[16:26] do something that maybe isn't
+[16:29] optimal? And this is where that uh thing
+[16:32] again the thing that Prasad mentioned
+[16:34] comes in. In some cases, and we've done
+[16:37] this across many industries um uh in in
+[16:42] like in fire protection and various
+[16:44] things, there's some cases where a case
+[16:47] can be made that a change or an
+[16:49] exception to a deterministic
+[16:52] criteria will achieve the same level of
+[16:55] safety and performance in an al by
+[16:58] alternate means. Okay. engineering
+[17:02] equivalency some people call it. Um
+[17:05] there's various different terminologies
+[17:07] and so one of the options that
+[17:10] exists is
+[17:13] to take an
+[17:16] exception in the case of things that
+[17:18] affect only production. That's obviously
+[17:21] something for the most part that that is
+[17:23] a corporate
+[17:24] decision. in things that are uh
+[17:28] exceptions or relief from a regulatory
+[17:32] requirement, you're going to need with
+[17:33] to work in the nuclear business with the
+[17:35] NRC. Uh other uh other other types of
+[17:38] industries recur refer to the U
+[17:41] authority having jurisdiction whatever
+[17:43] it may be that you're going to go in.
+[17:45] But that option should always exist. It
+[17:47] should always exist to say I can
+[17:50] demonstrate I have an alternate way to
+[17:52] meet the intent. I meet the what. I
+[17:56] don't need to use your
+[17:57] how. And so that's the the process
+[18:01] that's gone through. So a key part of
+[18:04] this again is the modeling. It's a P and
+[18:07] the GRA. You all know what a P
+[18:11] is. So what's a GRA? Okay. So this is
+[18:15] the process where you estimate
+[18:17] generation loss during plant operation.
+[18:20] And in that case, you're going to look
+[18:21] at the probability, magnitude, and
+[18:24] duration of plant trips or D rates due
+[18:29] to popular pop postulated equipment
+[18:31] failure. Um, the GRA
+[18:35] model models potential generation and e
+[18:38] economic impact. We usually use
+[18:40] something like megawatt hours per year.
+[18:43] Again in this part of it yes cost is an
+[18:46] issue other things are an issue but the
+[18:47] end that's the other considerations what
+[18:49] I'm talking about again design uh trade
+[18:52] studies so in this case we're trying to
+[18:56] look at it it's still frequency
+[18:58] consequence risk as the same as we do in
+[19:02] the
+[19:03] P it's a much more robust than the
+[19:06] simplistic qualitative approaches for
+[19:08] example single point vulnerability that
+[19:11] we use because it's more holistic In the
+[19:13] same way that P is more holistic than
+[19:16] single failure criterion, GR is more
+[19:19] holistic and it because you can address
+[19:22] redundancies in inter interdependencies,
+[19:24] dependencies,
+[19:26] uh diversity, etc. in the plant systems
+[19:28] and components and get an understanding
+[19:30] of of how they're helping you. Um, and
+[19:32] it provides quantitative estimates to
+[19:35] support the decision making. And just
+[19:38] like in P you get importance rankings
+[19:41] critical components in terms of
+[19:43] production risk. Um it's important in to
+[19:46] note here by the way that the fault and
+[19:48] of entries that you develop for the P
+[19:50] are also used in the GRA. Okay.
+[19:53] Additional modeling is required. We'll I
+[19:56] will discuss that later. But part of it
+[19:58] is you're going to use the P models. You
+[20:00] don't have to start from scratch and
+[20:01] build a GRA.
+[20:03] Um, and in fact, one way to consider, by
+[20:06] the way, is part of the GRA is
+[20:09] quantifying the okay sequences in a P
+[20:13] because they may be okay from a risk
+[20:15] perspective, but they're certainly in
+[20:16] many cases not okay for the continued
+[20:19] operation and resiliency of the plant.
+[20:21] It's a piece. It's not a not the biggest
+[20:23] piece, but it's a
+[20:25] piece. So, a typical flow diagram for
+[20:29] using it is here. The center part of it
+[20:32] is the is the GR itself. So um we're
+[20:36] going to look at the production
+[20:38] functions those things like uh the power
+[20:41] conversion system feed water condensate
+[20:44] etc. uh other systems that um are
+[20:47] required like off gas that are required
+[20:49] to function in order for the for the uh
+[20:51] plant to keep producing power and and
+[20:54] typically we'll do an an FMEA on that
+[20:57] and that information will feed into the
+[21:00] GR process itself. Then you're going to
+[21:03] have other input from your from from
+[21:07] various whatever sources there are of
+[21:09] planned unavailability, repair times,
+[21:12] failure rates, restore times, and what
+[21:15] are the consequences? What's the date
+[21:17] level? And you're going to build this
+[21:18] model. You have a trip date model and a
+[21:21] calculator for that. The availability
+[21:23] model. Uh you're going to look at this
+[21:25] from the standpoint of efficiency. And
+[21:27] then you're going to enter risk informed
+[21:29] asset management. And we'll talk about a
+[21:32] very important part of that coming up
+[21:34] right with the next slide and that is
+[21:37] Rammy reliability, availability,
+[21:40] maintainability, inspectability. It's an
+[21:43] integral element of the performance. In
+[21:47] that flowchart I showed you before,
+[21:49] there were inputs and outputs from Ramy
+[21:51] into the GR and P process. Uh because
+[21:55] you have to have a program in order to
+[21:59] to not just to be safe but to produce
+[22:02] power. An effective program for
+[22:04] liability, availability,
+[22:06] maintainability, inspectability. And
+[22:08] notice that these last two in particular
+[22:11] are very important in the design
+[22:13] process. Maintainability. How hard is it
+[22:15] to get into where I need to go to
+[22:17] maintain something? I have to design
+[22:19] that. Inspectability. How hard is it
+[22:22] going to be to inspect something? I have
+[22:24] to design that. So this process starts
+[22:27] very early in the in the uh design
+[22:30] process. It's an integrated tool. You're
+[22:33] you're focused on uh system structures
+[22:36] and components. I the big pictures P G.
+[22:39] It's going to give me importance
+[22:40] measures and then it's going to say okay
+[22:43] now what does that mean in terms of the
+[22:46] design of the systems and the
+[22:47] specifications for the equipment so that
+[22:50] I can set and monitor performance goals
+[22:52] throughout the plant life cycle. So the
+[22:55] interface here with P and GRA is to so
+[23:00] that you can set more aggressive goals
+[23:02] for equipment and redundant equipment
+[23:04] for those whose inability to perform the
+[23:07] function results in the increased safety
+[23:09] risk or reduced operational
+[23:11] capability. In production space it's the
+[23:14] same like we do in safety space. We want
+[23:17] to put the resources in the right place.
+[23:20] So the advanced reactor community
+[23:24] uh is challenged to asssure high
+[23:26] reliability economic performance right
+[23:28] out of the box and so it needs to be
+[23:32] designed in and the established systems
+[23:35] and component level goals need to be
+[23:37] achievable or the design needs to
+[23:39] change. So that's the other piece. The P
+[23:42] and GR can't say to the Ramy program
+[23:45] this is what you need to achieve. The
+[23:47] Ramy program has to be able to say back,
+[23:50] we can't get that kind of reliability
+[23:52] out of the way you've designed the
+[23:54] system. Change the design. So it it
+[23:58] works both
+[24:00] ways. There's three steps generally uh
+[24:05] in the RAM process. One is the
+[24:08] qualitative evaluation.
+[24:10] uh typically it's done using FMEA and
+[24:13] the answering the question what
+[24:15] component what are the possible
+[24:16] component failures and their effects now
+[24:19] there are other ways to do it you can do
+[24:21] singleoint vulnerability you can do
+[24:23] reliability block diagram I've used h
+[24:26] hasop I happen to like in many in some
+[24:28] cases that that's actually more
+[24:30] appropriate to use and you want to then
+[24:32] talk about now the outcome which is the
+[24:35] functional importance and propri uh
+[24:38] inspection monitoring and preventative
+[24:40] maintenance activities uh in that
+[24:42] qualitative space. Then there's the
+[24:45] quantitative space again and we're using
+[24:47] event and fall tree analysis and you
+[24:49] want to ask how does the failure of a
+[24:51] component affect the system and the
+[24:53] plant. So now we're taking it a little
+[24:55] bit higher level, making it more an
+[24:58] overall perspective so that you can get
+[25:01] estimates of the key met metrics for
+[25:03] safety. Again, interfacing and
+[25:07] production interfacing with these P and
+[25:09] GR models. These steps have been done
+[25:12] for a long time. These particular ramy
+[25:14] steps do go back, you know, to the 80s
+[25:16] and 90s. Uh what's
+[25:19] changed is this last piece, this
+[25:22] production analysis. And this is
+[25:24] actually what's turned this into a much
+[25:25] more powerful tool than it was before.
+[25:28] It's relatively new. And it leverages
+[25:31] computational advances in the methods
+[25:33] and architecture since uh the what was
+[25:37] done in steps one and two were developed
+[25:38] and applied. We can do this because we
+[25:41] got the computers and we got the codes
+[25:42] to do it. And it's a dynamic simulation
+[25:45] model to facilitate decisions not just
+[25:48] for safety but also business and
+[25:50] economics over the life of the plant.
+[25:53] And we at Jensen Jews we've applied this
+[25:55] to a broad range of process facilities
+[25:58] to support integrated asset management
+[26:01] as I said risk informed asset management
+[26:03] from cradle to grave. So that's that's
+[26:06] the new piece that is that in that in
+[26:09] the past half a decade or or a little
+[26:12] bit more has really made this this whole
+[26:15] process of risk informed
+[26:16] performance-based design uh more uh than
+[26:20] it used to be. Behind it is what we call
+[26:23] the state model. This is the simulation
+[26:25] model. It's a dynamic simulation model
+[26:28] and it provides analysis of plant
+[26:31] production over time. It includes
+[26:34] provisions for assist equipment failures
+[26:37] as well as planned maintenance. So it's
+[26:40] it evaluates that it looks at uh in a
+[26:44] production setting it accounts for the
+[26:45] time a system or process may be idle
+[26:49] meaning that it's waiting for items fed
+[26:51] from an earlier subprocess. That could
+[26:54] be uh
+[26:56] equipment could be it could be any one
+[26:58] of a number of things supplies etc. But
+[27:00] it's helping it's helping you to
+[27:02] understand what the potential for uh for
+[27:05] idle a system or process being idle
+[27:07] could could affect the plant
+[27:09] performance. It's a statistical model.
+[27:12] It samples from prescribed distributions
+[27:15] which may be based on data if available
+[27:18] or expert judgment. I didn't mention
+[27:20] expert judgment earlier. We understand
+[27:22] these advanced reactors don't
+[27:23] necessarily maybe they only have a data
+[27:26] for 80% of the type of equipment that's
+[27:29] in them like buses and and pumps and
+[27:32] things that is common we've had for a
+[27:35] long time but they also have some unique
+[27:37] impro uh um uh equipment. So you would
+[27:41] use an expert judgment process in the
+[27:43] design as you worked along and you'd
+[27:45] improve it as you worked along and it
+[27:48] outputs the estimates of production over
+[27:50] time with statistical uh c there the
+[27:54] detailed evaluations in support of
+[27:56] investment decisions when combined with
+[27:58] econometric models. Application of the
+[28:00] models in the early design phases will
+[28:03] support development of robust and
+[28:05] resilient designs that'll look at both e
+[28:07] economics and safety because at this
+[28:10] point in the process it's easy it's easy
+[28:14] and cheap to find the choke points and
+[28:16] design them away. It's when you get
+[28:18] further
+[28:19] along that retrofits are
+[28:24] expensive and go to 17. So it provides
+[28:28] uh essential information to support
+[28:31] decision-m including the classification
+[28:33] of the function functional importance of
+[28:35] the plants SSC's with respect to all of
+[28:39] these aspects. Uh you can identify and
+[28:42] pri prioritize actions that you can take
+[28:45] to improve plant performance areas where
+[28:48] design changes would provide substantial
+[28:51] benefits. uh maintenance you know
+[28:55] specifying your maintenance your
+[28:57] predictive uh preventive and
+[28:59] conditionbased maintenance in order to
+[29:01] achieve these goals for the SSC's
+[29:04] uh identification and evaluation of
+[29:07] alternatives to enhance the economics
+[29:09] minimize the
+[29:11] cost and the integrated monitoring
+[29:14] process to make sure that you are when
+[29:17] you don't stop doing this when you're
+[29:19] finished with the design and
+[29:20] construction you continue to carry this
+[29:22] through the life cycle of the plant and
+[29:24] you have so you have this framework to
+[29:27] look at
+[29:29] modifications to asset management to
+[29:31] plant maintenance etc throughout the the
+[29:33] cycle. So the the bottom line is it
+[29:36] provides information to decision makers
+[29:38] to support informed decisions that
+[29:40] consider all the various objectives of
+[29:43] all the various stakeholders. Next one
+[29:46] please
+[29:48] Pat. So um this is the process
+[29:53] flow that uh I'm not going to go into
+[29:56] this in detail but what what I wanted to
+[29:59] show you here is how it fits very nicely
+[30:02] in the risk informed performance-based
+[30:04] process. You you're seeing here those
+[30:07] little
+[30:08] blue
+[30:09] boxes that are the other side of the
+[30:12] interfaces that I showed in the earlier
+[30:14] design chart. I had inputs and outputs
+[30:16] on that process flowchart for uh Ramy
+[30:20] and here's where they go and come from.
+[30:23] Okay, as I'm as we're going through the
+[30:26] process. So one way to look at it is the
+[30:29] design process creates a wish list of
+[30:32] performance goals for the design to
+[30:34] achieve at the SSC level and the Ramy
+[30:38] process process determines what's
+[30:40] actually possible and feeds it back into
+[30:42] the design process.
+[30:46] We can go to the next
+[30:49] slide. So what are the design issues
+[30:53] addressed by the
+[30:55] process?
+[30:58] Um it's we've got the plant the various
+[31:02] activities and and that that you
+[31:04] conduct. What are you looking at? You're
+[31:05] going to design you're going to look at
+[31:06] the what is can how can physical
+[31:08] separation of systems help me? How can
+[31:12] functional capacity of equipment help
+[31:15] me? Um the basis and content of
+[31:19] operations and maintenance procedures.
+[31:21] What should be in them? How about the
+[31:24] testability of equipment or systems
+[31:31] processes? Um so let's see corrective
+[31:35] and preventive maintenance including
+[31:37] during operation test inspection
+[31:39] intervals. the allowed outage times for
+[31:41] failed equipment, not just safety
+[31:42] equipment, but again, you want to think
+[31:44] of it in terms of how long how long is
+[31:48] an allowable outage time for something
+[31:50] that I need for production. If, for
+[31:52] example, I have three feed water pumps,
+[31:55] I need two, I take one out for
+[31:58] maintenance. As long as I have it out
+[32:00] for maintenance, I've increased the risk
+[32:01] of a drate or uh, you know, from loss of
+[32:04] another one. So the question then
+[32:07] becomes what um how what what is
+[32:11] sensible for me to offer an allowed
+[32:13] outage time for a feed water pump.
+[32:14] That's an example. Uh various actions
+[32:17] you can take to mitigate equipment
+[32:18] failures. Um optional uh aids and
+[32:24] operation and maintenance
+[32:26] training. Okay. Pat, am I still here?
+[32:31] Yes, we're on slide 20. Yep. Okay. Let's
+[32:34] move to slide 20. Right. Okay.
+[32:39] So the overall approach then the basis
+[32:43] for design assessments and decisions of
+[32:45] the plant models. I said that I would
+[32:47] come back to this.
+[32:50] Um the keys to successful application is
+[32:53] that you need a structure that provides
+[32:55] useful output as the design evolves. So
+[32:59] you're going to integrate the modeling
+[33:01] activities into the design process to
+[33:03] keep pace with the design at the
+[33:05] decision points. Use the automated
+[33:08] computer tools PR ramy tools to allow
+[33:12] for e iteration and look at the
+[33:15] addressable parameters in the design
+[33:17] decision process. Am I updating it every
+[33:20] day? No. Am I updating it every six
+[33:22] months? No, not either. Okay. There has
+[33:25] to be a cadence and as you reach
+[33:29] certain things that you've added, you're
+[33:31] going to say, you know, I think this is
+[33:32] something we need to look at and we need
+[33:33] to understand if we're if we're headed
+[33:35] in the right
+[33:36] direction. So they and but it's
+[33:38] important that they only reflect what's
+[33:41] known at a given point in the design
+[33:43] process. So they'll start out being
+[33:45] simple and gain detail as the design
+[33:47] process continues. And the decision at
+[33:51] each point in the process will focus on
+[33:53] the aspects of the design that are most
+[33:55] difficult to change as the design
+[33:57] evolves. So early on you're going to
+[34:01] want to do things like footprints, uh,
+[34:03] building footprints, uh, barriers,
+[34:06] things like that that you know that if
+[34:08] you when you get to the 60% or 80%
+[34:10] design, you don't want to have to change
+[34:11] that and start moving stuff around.
+[34:14] So, so you do need to kind of figure out
+[34:17] what are the right decisions to make at
+[34:19] each point in the process based on what
+[34:21] I know and the model needs to include
+[34:23] all modes and
+[34:25] hazards. Um the next slide we talk a
+[34:28] little bit more about the model uh
+[34:31] scope. So all modes all hazards for the
+[34:34] PSA P the GRA model needs to address all
+[34:38] the ways in which capacity factor can be
+[34:40] lost. This is so this is the additional
+[34:43] modeling that I talked about earlier
+[34:44] where it comes into play. You can't use
+[34:47] initiating event frequencies. You need
+[34:49] to model the systems that lead to
+[34:50] initiating event. So you can design to
+[34:53] meet the production
+[34:54] goals. You need to have you need to look
+[34:57] at the planned outages and how can the
+[34:59] plant make these outages more efficient
+[35:02] through things like fuel handling,
+[35:04] equipment overhaul, maintainability,
+[35:06] right? When I talked about
+[35:07] maintainability of of major equipment,
+[35:10] you need to look at the unplanned
+[35:11] outages which effectively are the okay
+[35:14] sequences in the P. You have to model
+[35:16] all the normally operating systems
+[35:20] uh as shown here, right? Primary
+[35:22] cooling, secondary cooling, water
+[35:24] cleanup, anything anything whose failure
+[35:26] can lead can result in a shutdown or a
+[35:28] derate. And then the administrative
+[35:31] shutdowns which is that interface
+[35:32] between safety and production where a
+[35:35] regulation from the NRC says you know if
+[35:37] you get into this situation you need to
+[35:39] shut down or you need to you know and so
+[35:42] because we want to make remember that a
+[35:44] safe plant is an efficient and a
+[35:45] reliable
+[35:48] plant. So we'll go to the next
+[35:51] slide. The model will evolve through the
+[35:53] process. Now I've roughly listed the
+[35:57] design phase phases as as a concept.
+[36:01] Okay? But this isn't there's no really
+[36:05] bright line. You don't magically go from
+[36:09] conceptual to you know to from completed
+[36:13] conceptual design and then I go
+[36:15] completed preliminary design. Uh and and
+[36:17] I learn nothing in between. It just
+[36:19] doesn't work that way. And in fact,
+[36:21] different parts of the plant could be in
+[36:23] different phases at any given point in
+[36:24] time. Uh it may be, for example, that
+[36:28] the NS system is more advanced. That's
+[36:32] you're going to submit that to the NRC
+[36:33] soon, but maybe the system to provide
+[36:37] process steam, you're not quite as far
+[36:38] along. Maybe, maybe not. So, you need to
+[36:43] think about the decisions you can make
+[36:45] for different parts of the plant based
+[36:47] on where they are in the design. And
+[36:49] you're not making them all at one point
+[36:50] in the phase. I don't say, "All right,
+[36:53] you know, I'm going from conceptual to
+[36:54] preliminary design. I go I go take a
+[36:57] nap. I relax. When I get to preliminary
+[36:59] design, I make decisions." As I said,
+[37:02] you don't update it every day, but you
+[37:03] don't wait 6 months or 8 months or or
+[37:05] whatever. You're going to ask yourself
+[37:07] questions along the the line. So, this
+[37:10] is just a rough, you know, a con concept
+[37:14] laying out. that you start early and you
+[37:17] go through the entire
+[37:19] process. The next slide
+[37:23] um during each phase that you need the
+[37:27] risk team is going to need to define
+[37:31] uh what information is available and
+[37:34] should be provided by the design team.
+[37:35] They have to work together on this. They
+[37:37] have to talk about um um you know where
+[37:41] each part of the plant is in the design
+[37:43] process. How far advanced is it? What
+[37:46] kind of information can you give me? And
+[37:49] then based on the information, what
+[37:50] should be modeled? We've actually we
+[37:52] have thought this all out. There's a
+[37:53] much much longer presentation. There's
+[37:55] like a three or four hour seminar on
+[37:57] this and we talk
+[37:59] about what can be modeled, what level of
+[38:02] detail can you model at each phase in
+[38:05] the design. You don't want to get ahead
+[38:07] of the design. You want to stick to
+[38:09] what's known um and assume only what
+[38:13] fits into that known envelope. Uh how
+[38:16] should you consider human factors and
+[38:18] human actions and what types of
+[38:20] decisions can be supported given the
+[38:22] state of the design? So this is my
+[38:24] little line at the end that I that I
+[38:26] always end with. there's a there's a a
+[38:28] risk a tendency to want to get more out
+[38:32] of the P and the GRA more out of the
+[38:35] model uh than you really should then
+[38:38] you're you're stretching it out. You're
+[38:40] you're making assumptions that you have
+[38:42] no basis for. So So my favorite line,
+[38:45] don't torture the risk model until it
+[38:48] screams for mercy and gives you what you
+[38:50] want. and make sure you are doing what
+[38:53] makes sense based on your understanding
+[38:56] of where you are in the design process.
+[38:59] So, um that's that's pretty much it. I
+[39:02] I'm just about where I wanted to be. I
+[39:04] wanted to be about a quarter of uh so
+[39:07] I'm a little bit before that because I
+[39:09] wanted to leave plenty of time for Q&A.
+[39:12] But that uh that's where we are now.
+[39:15] Thanks, Paul. So, um, there was one
+[39:17] question in the chat, so I'll ask you
+[39:19] the more specific version of this and
+[39:23] then while we're waiting on, uh, it
+[39:25] looks like we've got another one. Um,
+[39:27] but I I did want to extend it past, uh,
+[39:29] for security. Um, so two, uh, just two
+[39:34] questions that are going to be related
+[39:35] to security here. So, the first one is a
+[39:37] bit more specific. How does the GRA
+[39:41] address cyber security?
+[39:45] Well, okay. I don't think it addresses
+[39:47] it any better than a P does. Okay. Um,
+[39:52] those are those those would come under
+[39:54] other considerations that you have to
+[39:56] look at because as you know in even in P
+[39:59] space, we don't model intentional
+[40:02] attacks on uh on the plant whether it be
+[40:06] physical or whatever. Uh that's just
+[40:08] something to put a
+[40:10] probability on a um on a bad actor is
+[40:16] something that I don't think anybody
+[40:18] feels comfortable doing. So this is this
+[40:20] this is more so that's got to be handled
+[40:22] in the more traditional way.
+[40:29] Okay. Thanks. Yeah. And I think that
+[40:30] actually I was going to ask just in
+[40:31] general um you know how much
+[40:34] augmentation or modification would you
+[40:36] anticipate uh in order to accommodate
+[40:39] the incorporation of like a more
+[40:42] performance-based approach to security?
+[40:44] Um, like I know that the NRC has some
+[40:47] new uh proposed alternative
+[40:49] performance-based physical security
+[40:51] requirements, but I think uh unless you
+[40:53] wanted to add anything, I do think that
+[40:55] kind of how you uh specifically I mean
+[40:58] how you answered it specific for cyber
+[41:00] security, I think that also just applies
+[41:02] in general to security. Is that right?
+[41:04] Yeah. And in fact um uh the uh ASME and
+[41:09] ANS uh joint committee on nuclear risk
+[41:12] management is actually has a has a
+[41:15] working group on um risk and on on
+[41:20] performancebased risk informed
+[41:22] performance-based security. Uh but but
+[41:25] again it's not quantitative and there's
+[41:28] and they're working on that and
+[41:30] hopefully in the not too distant future
+[41:32] there will be a um a document issued on
+[41:35] that but it's still it is still to a
+[41:40] large extent based on trying to risk
+[41:43] inform and performancebased the
+[41:45] vulnerability analysis that has
+[41:47] typically been done.
+[41:49] Okay, great. Yeah, thanks. No, that
+[41:51] sounds that sounds really interesting
+[41:53] and and useful work. Um, you've got
+[41:56] another question here from the chat in
+[41:58] addition to uh you know uh thank you for
+[42:02] the engaging discussion and uh comments
+[42:05] on on how great it is. Um so the
+[42:08] question here some new reactor
+[42:10] developers are considering failure modes
+[42:12] and effects analysis or FMEA as an
+[42:15] alternative to a probabilistic risk
+[42:17] assessment model. So if an FMEA is
+[42:20] performed to obtain risk insights, is P
+[42:25] necessary for the process that you've
+[42:27] described? So I guess uh specifically,
+[42:30] can the process work without P as long
+[42:33] as an an alternative tool? Uh for
+[42:36] example, an FMEA is effective in
+[42:38] obtaining the risk insights that are
+[42:40] desired. the the as you saw in a couple
+[42:43] of the slides I put the FMEA in our mind
+[42:46] is an input to the more uh comprehensive
+[42:49] probabilistic model that that it um it's
+[42:53] not capable of that holistic view. Um
+[42:58] it's informative but it's just one of
+[43:01] like a half a dozen different inputs
+[43:04] that you would use in a P and GR. I
+[43:06] don't think it is in in in any way a
+[43:10] substitute for that.
+[43:13] Okay, thanks. Um, got another question
+[43:15] here about the scope of the GR. Um, so
+[43:19] where does the GRA stop? Does it go all
+[43:22] the way to the thermal andor electrical
+[43:25] delivery? Does this include balance of
+[43:27] plant, non-safety equipment, pipelines,
+[43:30] etc.? Yep. Absolutely. everything up
+[43:33] until it gets to the up until it gets to
+[43:35] what it's serving. So, for example, uh
+[43:40] for electricity for a data center, it
+[43:42] would be up until the up until you
+[43:44] you're at the data center. So, it would
+[43:46] include that transmission
+[43:48] um you know that that whole thing and
+[43:50] then when it gets to the data center,
+[43:52] then it's like you have your power, you
+[43:54] figure out if you're reliable enough to
+[43:55] use it. Okay. Similarly in the case if
+[43:59] it was DAO uh for the steam it's like it
+[44:02] would take it all the way to the steam
+[44:04] is now at your plant. Okay it um it
+[44:09] would be then up to them to make sure to
+[44:11] to design their system to be reliable uh
+[44:15] once the steam is received.
+[44:19] Great. Thank you. Um another question
+[44:22] here about GRA uh in in specific it's
+[44:27] about uncertainty. So how does the
+[44:29] uncertainty propagate through the GRA
+[44:32] and how is it used to inform the final
+[44:34] results? Is this fairly similar to how
+[44:37] it's done for P or are there different
+[44:39] uh considerations here? It is. No, it is
+[44:42] it's done pretty much the same way. Um
+[44:45] and it goes into this decision process
+[44:48] as a consideration for um you know uh to
+[44:52] basically to help guide a decision. An
+[44:55] example being if I have two decisions
+[44:58] whose mean you know effect whose you
+[45:02] know are the same but one has a much
+[45:04] higher uncertainty than the other I
+[45:06] might say oh well I want to do the one
+[45:08] that has less uncertainty. The other
+[45:10] thing it might drive you to is trying to
+[45:12] reduce the uncertainty, right? What is
+[45:14] what is testing for, right? What is what
+[45:16] is testing, modeling, etc. So, I might
+[45:19] say, okay, um I'm going to I I need to
+[45:22] reduce the uncertainty. So, I'm going to
+[45:26] like chyros, I'm going to build a little
+[45:28] a little plant and and I'm going to, you
+[45:30] know, try to reduce the uncertainty in
+[45:31] some of the performance aspects. Same
+[45:33] thing with like what Einci is doing with
+[45:35] the NTR out in Dome. It's um you know
+[45:39] it's it's uh you know the uncertainty is
+[45:43] unacceptable. We cannot build this and
+[45:46] deliver it to someone with this
+[45:47] uncertainty. Therefore during the design
+[45:50] process we're going to do testing. We're
+[45:52] going to figure it out and then we will
+[45:54] design in accordance.
+[45:58] Great. Yeah. No. And so I think uh even
+[46:01] following up on that one um do you do
+[46:05] you have some some thoughts or some
+[46:07] comments on how much data would be
+[46:10] necessary to fill out a GRA relative to
+[46:14] the more traditional
+[46:16] P?
+[46:18] Um how much data?
+[46:23] Uh that's that's actually a kind of a
+[46:25] good it's going to depend on the design
+[46:27] a lot, isn't it? I mean, I I think about
+[46:28] it now is that some of these advanced
+[46:30] reactor plants, they're their NS's are
+[46:33] so simple and passive and everything
+[46:36] that perhaps the the balance of plant
+[46:38] will require more data.
+[46:41] um you know for I'd say for a lightwater
+[46:43] reactor it might it might be the same or
+[46:46] a little bit less for the rest of the
+[46:48] plant for the production because because
+[46:51] again some of the some of the things
+[46:53] you're going to put in your P like your
+[46:55] normal shutdown systems and and things
+[46:57] like that um are also production
+[46:59] related. So it's going to vary. That was
+[47:02] a very good question. I hadn't really
+[47:03] thought about it but but it's going to
+[47:05] vary depending on the design.
+[47:08] And speaking of uh varying applications,
+[47:12] uh we also have a a request here in the
+[47:14] chat for any other examples of
+[47:17] non-nuclear applications of this
+[47:19] methodology that you you might be able
+[47:21] to speak to. Yeah. Well, I mean, we yes,
+[47:24] we've done it for various process
+[47:26] facilities um like chemical process
+[47:28] facilities. Uh
+[47:31] um we've done it for um uh we've done it
+[47:35] in fire area quite a bit. We have done
+[47:39] some uh work we have done some defense
+[47:43] related work that I really can't talk
+[47:45] about but but for processes you know
+[47:47] basically to try and do the same thing
+[47:49] with regard to assuring that the defense
+[47:52] facilities achieve their uh what we'll
+[47:55] call production goals. So yeah and so
+[47:58] there's been we have so we have various
+[48:01] different applications that have been
+[48:03] done.
+[48:06] Great. So, uh, Steve, uh, Cron, I know
+[48:10] we got a couple different Steves. Uh,
+[48:11] those are the the questions that we've
+[48:13] got in the chat right now. I don't know
+[48:16] if we're gonna, um, wait on a few more
+[48:18] to come out, but I don't know if you had
+[48:20] any.
+[48:22] Prasad Prasad has his hand up. So, uh,
+[48:26] Prasad, go ahead, go ahead and ask your
+[48:28] question. Yeah. Right. Uh, thanks Paul.
+[48:31] Uh, great presentation. Uh based on your
+[48:36] uh working with uh people outside of the
+[48:40] nuclear
+[48:41] industry, do you use the term risk
+[48:45] informed
+[48:46] performancebased or if you do use it
+[48:50] based on your experience, do they
+[48:52] understand what that means?
+[48:55] Um to for some that's what we use. uh
+[48:59] for others um for for others exam in
+[49:04] some cases we just say Ramy okay we
+[49:08] we'll do all the other stuff but we call
+[49:09] it Ramy because they understand that
+[49:12] they understand that that concept uh in
+[49:14] some cases we do call it riskinformed
+[49:17] performance-based in some cases for some
+[49:20] uh technical communities we just say
+[49:23] performance-based because
+[49:25] uh re for various reasons risk informed
+[49:29] is uh uh uh problematic terminology.
+[49:37] So when you say performance-based uh uh
+[49:40] to such people, do they have a common
+[49:43] understanding of what that means? Yes.
+[49:48] Yes, we they do understand that they do
+[49:50] understand the concept that of of
+[49:56] um rel relief from prescriptive
+[49:58] requirements. Okay, they do understand
+[50:00] that what we're talking about is uh that
+[50:03] performance-based means it you you are
+[50:06] told what you need to achieve, not how
+[50:08] you need to achieve it. That's that's
+[50:11] how they understand it.
+[50:13] Well, that that's very good to know
+[50:15] actually because I I think a formal
+[50:18] definition of risk informed
+[50:21] performance-based would express that
+[50:23] exact contrast. you know that uh
+[50:26] deterministic
+[50:28] uh issues are mitigated by a
+[50:31] probabilistic approach but
+[50:35] prescription is mitigated only by what I
+[50:39] think of as a formal performance-based
+[50:43] approach. That's a good way to put it.
+[50:45] Yeah. Well, and uh one of the things
+[50:48] that I'm trying very hard to do is get
+[50:51] such a common understanding and I'm
+[50:54] trying to see uh how many people are
+[50:57] aware that the commission defined it
+[50:59] very formally 25 years ago in the SRM
+[51:05] toki
+[51:07] 98144 and uh you know it's been a a
+[51:12] little bit of a mystery to me why people
+[51:15] are not using something that was defined
+[51:18] at the commission level and therefore
+[51:21] you know the staff is in fact obliged to
+[51:25] uh you know use it uh if if somebody if
+[51:29] an applicant uh presents
+[51:32] uh a a safety case based on that
+[51:35] definition.
+[51:39] So Paul,
+[51:41] um, do the people who you work with who,
+[51:46] uh, understand performancebased as a way
+[51:50] to update requirements, um, have you
+[51:54] seen them formally define it?
+[51:58] Um, you mean like write it down a
+[52:01] definition? Uh, yes. I can't say that we
+[52:04] I can't say that I have.
+[52:06] um uh it may exist in in some of their
+[52:09] in it's more of an understanding I guess
+[52:12] is what it is and uh perform so
+[52:17] uh what the way does and again the way
+[52:20] we explain it is let's look at this
+[52:24] requirement and try to understand why it
+[52:28] was written what was it trying to
+[52:31] accomplish let's let's dig back be
+[52:35] before somebody said this is the best
+[52:37] way to do it and say and and dig back in
+[52:40] and and and figure out what's the
+[52:43] reason. Why is it why did we think this
+[52:46] was important and then walk forward from
+[52:49] there and say okay what other ways
+[52:51] alternative ways are there to achieve
+[52:54] that same intent.
+[52:57] Yeah, I like that. As
+[53:00] um if we could continue this
+[53:03] conversation offline and you could
+[53:05] mention uh maybe some of the industries
+[53:09] that
+[53:11] um are favorable to that approach. Maybe
+[53:14] we could do some research and look,
+[53:16] maybe we meaning myself, Brandon and the
+[53:19] committee could do some research on
+[53:21] their standards base and see if they in
+[53:24] fact have uh definitions that they work
+[53:27] to.
+[53:28] But e, excellent presentation, Paul. We
+[53:32] really appreciate it. Uh we're I enjoy
+[53:35] the melding of uh of safety and uh uh
+[53:41] availability production that this uh
+[53:44] that this entails and I think it's an
+[53:46] important insight uh for the group. So,
+[53:51] uh, if we don't have any more questions,
+[53:53] I guess we'll give people back three
+[53:56] minutes, uh, for their potential
+[53:58] weekends, although you guys on the West
+[54:00] Coast still have to work a little
+[54:02] longer. And and people are welcome to
+[54:04] reach out to me. Um, uh, Pat, do you
+[54:07] have my I think the last slide has my
+[54:09] contact information on it. Um, so you
+[54:13] can reach me through that email address
+[54:15] or that phone number or WhatsApp uh text
+[54:19] and um and also obviously I mean you can
+[54:24] also uh just send it to Pat. Everybody
+[54:26] has Pat's contact information and she'll
+[54:28] she can forward it to me.
+[54:31] All right, Paul, thank you very much. Uh
+[54:33] have a good weekend everybody. Great
+[54:35] attendance and we will see you in
+[54:37] several weeks. Okay, cool. Thank you.
+[54:41] Thank you, Paul.

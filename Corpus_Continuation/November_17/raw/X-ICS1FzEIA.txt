@@ -1,0 +1,602 @@
+YouTube transcript
+Video ID: X-ICS1FzEIA
+Language: en-GB
+Captions: authored or unspecified
+
+[0:04] Ladies and gentlemen, it's a real pleasure for me to be here tonight,
+[0:10] um, especially as a, a fellow of the Royal Society because you, you probably all know
+[0:13] that, uh, the very first meeting of the Royal Society was held following a meeting here
+[0:19] in 1660 when Christopher Renn, um, gave, uh, a Gresham College lecture. So, uh, he's with great
+[0:27] pleasure that, uh, I'm, I'm here tonight and, uh, to talk about the, uh, the role of nuclear power
+[0:33] in achieving, um, net zero. So, as well as quite a bit on the, uh, the nuclear part of the topic,
+[0:39] I'm also going to be concentrating very much on just how big a challenge we have in actually
+[0:44] trying to get to, uh, net zero, um, in terms of, uh, our, our carbon related, uh, um, uh, emissions
+[0:53] and other greenhouse gas emissions because the, the requirements to simultaneously grow
+[0:59] our energy supply dramatically globally, um, and still to decarbonize, it is an absolutely immense
+[1:06] challenge for us because, you know, fossil fuels still account for over 80% of, of global energy.
+[1:13] So that's energy, not electricity. And I'll be differentiating between the two at various, uh,
+[1:18] stages, uh, in the lecture. So we need to get on with achieving that massive decarbonization,
+[1:25] um, when we're actually constrained by other environmental issues, um, and the availability
+[1:31] of, uh, raw materials and the volatility of global politics, which, uh, crop up during the talk.
+[1:40] So, we live in a rapidly changing world. We've got unprecedented geopolitics,
+[1:46] and we are not in control necessarily of our energy security, our energy price,
+[1:53] or the material resources which affect, uh, both of those issues. Um, and that has loomed large
+[1:59] in many of our lives, uh, particularly since, uh, the war, um, between Russia, um, and, uh, Ukraine.
+[2:10] So, climate change has been on our radars for quite some time, um, manifested often, uh, with
+[2:18] extreme weather events from floods in Bedfordshire here in, uh, in England
+[2:25] through to California fires, uh, which, uh, made a great deal of news. And more recently
+[2:32] in the United States, um, heavy snows and, uh, tornadoes, tornadoes being more frequent
+[2:38] events in, in the states through to Austrian flood damage, um, of the sort of, of damage
+[2:46] that, uh, I saw in my locality in the northwest of England during storm. Desmond in a huge
+[2:52] pieces of mountainside washed down, um, devastating villages,
+[2:56] two floods in, uh, South Sudan. Uh, they would not necessarily be, be expected. So globally,
+[3:02] whether it be in Pakistan or Germany or Italy or elsewhere in the world, we're increasingly seeing
+[3:08] extreme weather events. Um, and not always, but sometimes related to, uh, climate change.
+[3:18] So why do we really care about whether energy is low carbon or not? Um, because
+[3:24] we are warming up the planet. And for many years now, uh, scientists of advisors
+[3:30] that, uh, greenhouse gas emissions are one of the causes. And as a first world country,
+[3:35] we have an obligation to, uh, set an example. But do we still care about
+[3:40] this when we're choosing between heating our homes and, uh, feeding our, our, our children?
+[3:49] So if we look at, uh, global emissions, uh, you'll see from the slide that, uh, that China
+[3:55] and the United States, uh, are by far and away the, uh, larger emitters, uh, closely followed
+[4:03] by Russia and, uh, and India. And, uh, we here in the UK in common with a number of
+[4:10] other countries, uh, contribute to about 1%, uh, to the overall global emissions. So it doesn't
+[4:18] matter that we only, uh, emit 1%. What matters is that we're a first world country. We've benefited
+[4:24] hugely from having the fossil fuel resources to bring our society up to the level that it
+[4:29] currently is. And we have an obligation now to do our best to try and, uh, mitigate for the future,
+[4:36] uh, the damage that, uh, that, that would otherwise cause. So if we look at, uh, worldwide
+[4:43] electricity mix, and, um, we look at the role of nuclear power within that, currently nuclear runs
+[4:51] it, uh, just under, uh, 10% of the, uh, global world electricity mix. So fossil fuels still
+[5:00] account for very much of the majority of, uh, the global electricity supply, renewables in the
+[5:07] form of wind. And, uh, solar particularly, even though there's been huge advances in recent years,
+[5:12] still contribute a relatively, uh, small part of the global, uh, electricity supply.
+[5:20] Now, in terms of nuclear efficient around the world, there are 438 plants currently running in,
+[5:29] uh, 32 countries. Um, and the global power that they generate is just under 10%. There are quite
+[5:37] a number of plants under construction globally, um, and many more, um, planned or at least being,
+[5:44] being talked about. And that's particularly. So, um, since the, uh, energy security issues posed
+[5:53] by the shortage of gas as a result of the, um, invasion, um, by Russia on, um, Ukraine.
+[6:01] So we'll come back to those figures because, uh, we're talking about, uh, only around 10%
+[6:06] at the moment. If we actually increase that to about 15%, um, which is, uh, is under discussion
+[6:13] in terms of nucleus contribution to low carbon energy, then we'd be talking about, um, uh, at
+[6:20] least doubling, uh, the amount of nuclear power plants that, uh, are there globally.
+[6:27] So if we take a, a slightly more detailed look, uh, United States has by far in away,
+[6:33] uh, just under a hundred of the number of, uh, of reactors that are, are running. Um, France too has
+[6:39] a, a significant, uh, portion of, of reactors that, uh, uh, just under 60 that, uh, that are
+[6:46] running. Uh, we ourselves, um, are, are quite small in the overall scheme of things. And some
+[6:54] countries that, uh, don't have any nuclear plants, uh, do benefit, uh, from it. Um, Italy, for
+[7:00] instance, gets around 10% of its electricity from, uh, the French, uh, nuclear fleet. And Denmark,
+[7:01] uh, actually gets around 10% of its electricity from the, uh, Swedish nuclear power stations. So
+[7:12] some countries only have a very small, uh, number. Some only have singleton numbers.
+[7:17] Um, others here at the top United States, France, China, Japan, Russia, Korea, India,
+[7:22] Canada, Ukraine, um, ourselves at the moment, um, Sweden, Belgium, uh, uh, have the, uh, largest
+[7:29] number. Germany, in fact, um, as of this week, uh, hasn't got any nuclear power plants running.
+[7:37] Um, so in terms of the low carbon contributors to, um, the, uh, electricity supply, we're
+[7:44] looking at, uh, nuclear power plants, uh, wind, biomass, uh, solar, um, marine in various forms.
+[7:52] I just happened to search shown turbines there. And, um, uh, wind, uh, turbines. Um, biomass
+[7:59] actually, um, is not that, uh, clean in terms of, uh, of carbon emissions, uh, as you'll
+[8:05] see in a minute. So if we look at the carbon contribution of the major sources of electricity,
+[8:12] um, if we take the figures from the international panel on climate change of 2014,
+[8:16] then nuclear and, uh, wind have the lowest, uh, grams of CO2 per kilowatt hour generated, uh,
+[8:23] with hydro and solar, relatively low biomass has very significantly more at 230 compared
+[8:30] with 12 or 11, um, in terms of the grams of CO2 emitted. So without carbon capture and
+[8:36] sequestration than biomass, actually, um, is still contributing to the, uh, uh, carbon contribution.
+[8:43] Gas and coal obviously have very much more at 490 and 820 grams of co2. Uh, more recent
+[8:52] estimates have actually been made by the United Nations Economic Commission for Europe, um, and
+[8:56] they're giving slightly better figures for, for nuclear, um, compared with wind
+[9:01] and, uh, and hydro. But basically, hydro, nuclear and wind are the, uh, lowest forms
+[9:06] of, uh, electricity generation in terms of carbon contribution. Sometimes, uh, people
+[9:14] don't realize that, uh, that, uh, nuclear energy, um, has, uh, benefits that are, um, additional to
+[9:21] those from a generation of electricity. And, uh, nuclear reactors are responsible for a
+[9:26] number of the essential isotopes, um, that are surgeons use to both diagnose
+[9:32] and, uh, treat, uh, conditions, uh, such as cancer. Idem one, one is used to treat thyroid
+[9:38] cancer, strum 89, bone and prostate cancer. And, uh, not on the slide, but, uh, an up and coming
+[9:44] isotope called Actinium 2 25 is also showing great promise for prostate cancer treatment.
+[9:50] Um, and they're used in PET scan diagnostics and in, uh, bone synography. So, uh, they're needed
+[9:58] on a, a daily basis. This is just an, an image showing, um, someone with prostate cancer that's
+[10:03] detected by the use of, um, meibum 99, which, uh, uh, um, decays to, uh, technium 99 m to enable the
+[10:12] image to, uh, to be seen. Um, and these are, are needed, uh, daily. Um, and so Meibum 99 is needed
+[10:20] to be imported for countries that don't have reactors, uh, that generate it, uh, every week.
+[10:25] Most of the world's, uh, meibum, um, at the moment comes from places like Australia, who doesn't have
+[10:31] any power plants, but has, um, a research reactor that generates, uh, this material.
+[10:37] Um, radioisotopes are also used to power some of our most extensive, um, space missions. Um,
+[10:43] radioactive power sources have, uh, uh, powered, uh, the, uh, curiosity Mars Rover for 10 years.
+[10:50] And Voyager, which is NASA's longest lived mission, actually has been up
+[10:54] there for, uh, 45 years, um, in space powered by radioactive power source.
+[11:00] So that's just an, an extra feature that happens, uh, to come from, uh, nuclear power.
+[11:06] Quite a lot of the talk that, uh, that follows now is, um, about the UK's specific position
+[11:11] with respect to nuclear energy, and its, uh, its role in the journey towards, uh, net zero. So in
+[11:19] terms of our existing power stations here in the uk, we, uh, generate, uh, generated last year and
+[11:26] still run at about 15% of the, um, electricity, uh, for the uk. Um, and, uh, what I'd like you to
+[11:34] note is the, uh, extensive, uh, reliance that we still have on, uh, gas on a yearly basis here in,
+[11:41] in the uk. Um, and that our, our main sources of renewables, wind, and solar and, uh, and hydro are
+[11:48] still relatively modest, uh, contributors in spite of the investments that, uh, that have been made.
+[11:56] So, gas is still a key player and a key pillar of the UK's energy mix, and it's
+[12:03] particularly important for, um, electricity generation, as well as its wider use, um, for,
+[12:09] for heating our homes and, um, maintaining some of our key industrial processes. And
+[12:15] it's likely to remain so well into the future, as you will see from some of the latest slides.
+[12:21] But it's beset with geopolitics. Now, way back, uh, we used to have very significant
+[12:28] quantities of, um, oil and gas from the North Sea, so we were self-sufficient. Uh, but from
+[12:34] the middle of the two thousands, uh, 2000, the decade between 2000, 2010,
+[12:39] we'd become net importers of both, um, oil and, uh, and gas. Um, at the moment, we only get about
+[12:46] 40% percent from our domestic, uh, fields. We import 31% from the European pipelines. Um, and
+[12:53] we import, um, 22% from, um, LNG tankers that come, uh, mainly from the, uh, the Middle East.
+[13:00] So we have huge demand for gas, and we're, we are net importers, which is why we're,
+[13:05] we are very beholden to, uh, geopolitical events that disrupt those supplies.
+[13:11] Uh, storage, uh, we're not too good on that either. Um, there's a lot of press
+[13:17] associated with, uh, why on earth don't we have better storage for the gas that, that we
+[13:23] need? Um, and these are just some of the, uh, the headlines back in 2021, even before the
+[13:28] Ukraine war. Uh, but this gives an indication as to why we were, uh, so, uh, vulnerable here in the
+[13:34] United Kingdom. We, uh, have much less gas storage capacity than most of the other European nations.
+[13:44] Um, you know, Italy, uh, significantly more than than us, um, Germany, not, uh, far
+[13:49] behind. And even countries like Austria and the Netherlands with much smaller populations than
+[13:53] us have significantly better, uh, gas storage to be available, um, as and when, uh, it's needed.
+[13:59] I mean, I'm not commenting particularly on it other, other than to state that that's, that's
+[14:04] the way it is. Now, uh, I'd recommend to you, um, I'm gonna recommend to you two apps that you might
+[14:10] use to, uh, look at where, um, our electricity comes from. It tells you what's generating it at
+[14:16] the time. This one is from an open source, um, uh, called electricity, um, maps.dot com. And if you,
+[14:25] you can download it onto your phone as an app or onto your, uh, your pc. And it
+[14:29] basically throws up a map of the world and the countries that, uh, supply the data, um, enable
+[14:34] the, uh, the app to colour, um, the, uh, the country that, uh, you're interested in. So,
+[14:40] green is low-carbon round, black is high carbon. Uh, back in October,
+[14:45] um, we were brownish. Germany was slightly browner. Um, and that was due to the fact
+[14:50] that we were burning 61% gas at that time, and Germany was burning 30% coal.
+[14:55] Um, France is mainly green, always because of the amount of nuclear power it has on
+[15:00] its grid. Um, and, uh, uh, Norway mainly green because of, uh, hydro Sweden has about 50 50 hydro
+[15:09] and, uh, nuclear to keep it pretty much green. Uh, Poland is nearly always black. Uh, well,
+[15:15] it's all, yeah, it's always black because, um, its main power source is, uh, is coal.
+[15:22] Um, but electricity demand varies widely during 24 hours and particularly during the winter.
+[15:28] Um, and, uh, that means that, uh, our ability to keep our lights on and our, our homes warm
+[15:35] heavily depends upon us having gas available. Uh, this was, uh, shot taken in, uh, in January
+[15:42] this year. Uh, nuclear runs, uh, all the time when the reactors are, are on,
+[15:47] as do the biomass sources. They normally only put coal extensively on the grid.
+[15:51] When we're really short of, uh, supply wind, as you can see, is, is variable.
+[15:56] If it's there, it will be taken. Um, if it's a low wind, then we just have to take more gas in the
+[16:03] winter. Um, even on a sunny day, there is, uh, is not very much solar, um, even though we have, uh,
+[16:10] quite a lot of investment made in, in solar, solar energy. So, I'd like you to, uh, just remember the
+[16:15] fact that we are our peak, uh, install capacity. Uh, uh, our, uh, peak, peak drawdown is around
+[16:22] about 40 gigawatts, cuz we're going to come onto to why is that important? Uh, because this,
+[16:28] this is the maximum amount of nuclear that can be generated. Um, and wind, as I've said, is variable
+[16:33] depending on how much there is. Uh, this is just another way to show it and why it's important. Um,
+[16:40] on the 29th of November, uh, this is another app that you could get from the National Grid.
+[16:46] It's called iso Nat Grid. Um, and it gives the, uh, great British Britain generation mix. On
+[16:52] the 29th of November, we were wholly and totally dependent on 66% gas, 13% nuclear, um, 3% wind.
+[17:01] It wasn't a very windy day yet. On the 10th of January, it was a very windy day. So in 51% wind,
+[17:08] again, 13% nuclear, um, and only 12%, uh, gas. But it means the gas stations have got to be there
+[17:15] and available to come on quickly in order to, uh, make sure that we, uh, we don't lose, uh, supply.
+[17:23] So it's, it's hard for, um, our planners, um, and our, um, grid to, uh, run, um, with a huge
+[17:33] amount of, uh, of wind on the, on the grid, and to also maintain the gas stations available to
+[17:39] run. And in some cases, keep the coal stations on hot standby four times of, uh, of low gas, even
+[17:46] in the summer. It's not always, um, possible to rely on a lot of wind and a lot of solar. August
+[17:52] last year happened not to be all that windy, um, and not all that sunny in the overall scheme of
+[17:58] things. So we were still heavily dependent on gas, which it wouldn't necessarily be expected.
+[18:05] But if we go back to energy and not just electricity, electricity
+[18:09] is really embedded in this part of the torque in the energy supply. If we are decarbonizing,
+[18:15] then we are going to decarbonize transport and decarbonize our residential homes,
+[18:22] um, heavily dependent upon, uh, oil, uh, federal and products heavily dependent upon
+[18:27] gas, um, as is, uh, our, our business. So if we are going to move to electricity for cars
+[18:35] and heat pumps, uh, for, for homes, then we are going to double at least the demand on
+[18:42] the grid. So that 40 gigawatts in install capacity has got to be, um, up towards
+[18:48] eight gigawatts in install capacity to maintain the, uh, power that, uh, that we actually need.
+[18:55] So it's going to be a big ask and a big challenge to, uh, to get there.
+[19:01] Now, cl committee on climate change in many of its reports has indicated that we, we
+[19:07] ought to be able to do it with the technology that is available, um, whether that be wind,
+[19:12] solar, uh, nuclear biomass with, uh, carbon capture and sequestration.
+[19:18] Um, but it, it, it relies on a concerted effort and action by all, because this is the power
+[19:23] bit at the moment, the 40 gigawatts, and you're going to try and decarbonize a chunk of industry
+[19:29] are homes and our transport sector. So it is a massive ask to try and
+[19:34] do that. And is it really possible? Or will the lights go out, um, as we try,
+[19:39] um, because there's huge engineering challenges, um, in order to get us to where we need to be.
+[19:45] Now, back in 2010, the Royal Academy of Engineering, uh, put together a report called
+[19:51] Generating the Future. Um, and it was to try and, uh, see what we needed to do at the time to
+[19:59] get a 80% reduction in our carbon, um, emissions, which is, is where we were targeting at the time.
+[20:06] And so it, uh, suspended, uh, judgment in terms of cost.
+[20:11] Uh, he just said, assume that the money will be available to do it. What is it physically possible
+[20:16] to build, to enable us to hit that target? And at the time, uh, it, uh, uh, it did the analysis and
+[20:23] engage with industry to do it. It was felt that we could build many more large onshore tech turbines.
+[20:29] We would need to build the equivalent of 38 London arrays, which are the big wind farms in the,
+[20:34] in the big wind farm in the Thames Gateway. We'd need a lot more in the way of solar vols. We'd
+[20:40] need wave machines that were a bit like PMI wave machines. We'd need tidal stream, uh, in terms of
+[20:46] turbines. We'd need a barrage, many more hydro schemes, and we would still need, um, either
+[20:53] nuclear or fossil with carbon capture and sequestration large plants. And we would
+[20:58] need to reduce demand in order to meet that. So it was a huge engineering and industrial challenge.
+[21:04] Oops, bit slow. There we are. Um,
+[21:08] so how, how have we done this column was the, indicated the amount that we thought it was
+[21:15] possible to, to build. Um, this column, which is a, a bit lower, uh, quite a bit lower for some of
+[21:22] the technologies, uh, is what the average amount actually produces. Um, and this says what we've
+[21:29] built so far. So we were aiming to build the best part of, um, of, of 60 plus gigawatts of
+[21:40] wind technology. And in fact, we've only got on the grid as we speak today around 25. So in the
+[21:47] intervening years, we, we, we are only crawling our way to what is required in terms of renewable
+[21:53] technology, and we haven't built any nuclear power stations or fossil plants with carbon
+[21:59] capture and sequestration. So we're a long way short of what we actually need to, uh, to build.
+[22:06] National Grid more recently has started to do some analysis of, you know, how can we start to
+[22:11] look at how we'll get there? And they've done some analysis that they called it a day in the life of
+[22:17] 2035. And this particular, um, diagram from, from their publication is about a day in the winter in
+[22:25] 2035. And it will show you that they're assuming that we will still have eight to 10 gigawatts of,
+[22:32] of nuclear, which is by no means, uh, certain, which I'll come onto in a minute. We will have
+[22:37] carbon capture and sequestration on fossil plants, which we haven't got, and we will, we will have
+[22:43] built by 2035, um, over 80 gigawatts worth of, uh, wind power. And we've currently only got 25.
+[22:52] So it is a huge ask. But the other thing to note from this is the amount of actual,
+[22:58] um, uh, energy that an electricity you get from your quite modest eight to 10 gigawatts
+[23:04] of nuclear, you are actually getting 220 gigawatt hours of, uh, of energy.
+[23:10] And, uh, in terms of your offshore wind, in spite of the large amount that you have built,
+[23:15] you're only getting roughly the same amount as you would with the, uh, the nuclear
+[23:20] station. And you will also see that grid are assuming we will be able to import via
+[23:25] interconnectors, uh, 400, uh, gigawatt hours, uh, which is by, by by no means, uh, certain,
+[23:32] because nations that are short of powerful, the domestic supply have a horrible habit of
+[23:38] making sure their, their own, um, population is properly served rather than, uh, fulfilling
+[23:45] contracts that may or may not be, uh, in place. So it's assuming, um, that if
+[23:51] there's low renewable outputs, if there's not much wind and there's not much solar,
+[23:54] then we're gonna rely heavily on carbon capture, um, and storage. Um, which again, uh, we have
+[24:01] done very little to, uh, to invest in as well as some base load nuclear power.
+[24:07] So it's a huge, huge challenge that we're trying to, uh, to, to meet.
+[24:12] So government, uh, various governments from the, uh, first decade of this, uh, century
+[24:19] have indicated that they are in, in favour of allowing new, new nuclear power stations
+[24:25] to be built in the uk, but they haven't necessarily followed that through with policy,
+[24:30] um, or, or action. We've had the 10 point plan for the green industrial rev revolution, which was
+[24:37] emphasizing much more on renewable technologies, uh, like wind and solar, but also mentioning, uh,
+[24:43] that new nuclear was important in the, uh, days of, uh, Boris Johnson. We subsequently had, as
+[24:50] well as the 10 point plan and energy white paper, and a British energy security strategy, um, last
+[24:57] year, which reemphasized the importance of nuclear energy in the UK's energy security landscape. So,
+[25:05] to be secure with our energy, nuclear was deemed to be necessary, and they required 24 gigawatts of
+[25:12] generating capacity, uh, by 2050 in order to help us get to where we need to be with, with net zero.
+[25:19] The expectation was also that the cost of nuclear energy would be significantly reduced from what
+[25:25] it, uh, what it is today, and that we would do that, um, with more novel designs and, uh, a
+[25:31] different sort of technology. So, nuclear energy as far as the, uh, the government of the day
+[25:37] in the UK is concerned, they would like it to continue to be, um, a major contribute, uh, to
+[25:43] the UK's low carbon electricity. But, but how long is that gonna be for?
+[25:47] Because most of our existing stations will be gone this decade. They will have retired.
+[25:53] Um, Hesham and Hartley Pool were due to retire in 2024. They've just been given two,
+[25:59] um, life extensions each, uh, but all of the, um, what's called advanced gas cold reactors,
+[26:05] which are the mainstay of, uh, our nuclear power in the uk and have been for many decades.
+[26:11] Uh, they will all retire by, um, 20, uh, the late 2020s, and only size will be of
+[26:17] the existing nuclear reactors will, uh, will exist. It's kind of a bit unfortunate with
+[26:23] hindsight that we chose this type of technology back in the sixties and seventies. They were the
+[26:28] mainstay of our nuclear power because they have shorter lives than, uh, the global standard,
+[26:34] which is, uh, a water cooled reactor, uh, like the one at, uh, at Sizewell be. Uh, these were
+[26:40] developed by the Americans and then exported globally. Um, and, uh, most of the, uh, the rest
+[26:45] of the world runs on, uh, on water called, uh, reactors. Um, we didn't, and, uh, uh, therefore,
+[26:52] we now need to build some new ones, uh, in order to, uh, maintain our supply of nuclear energy.
+[26:59] So, originally, um, we had ambitions for new build, uh, e df, uh,
+[27:04] the company which supplies, uh, quite a bit of electricity in the UK French company.
+[27:08] Um, we're going to deploy French technology, um, at Hinckley point in Somerset and, uh, at Sewell
+[27:15] Sea in Suffolk, uh, Westinghouse, the American company was going to deploy their latest designs
+[27:20] at Mo side in Cambria. And, uh, Hitachi were going to, uh, supply, uh, their designs at Wiler
+[27:27] on Sea. Uh, these two projects, uh, fell by the wayside, partly as a result of, uh, uh, government
+[27:35] interactions and, uh, and cost, uh, concerns. So the only one that is currently underway at
+[27:40] the moment is the, uh, epr the, uh, edf, uh, uh, built technology at, uh, at Hinckley point.
+[27:49] But what was the rest of the world doing? Well, even before the Ukraine,
+[27:55] the United States and France, United States had begun a major push for new nuclear power
+[28:01] stations to be built, um, in, uh, their respective countries and, uh, for the technology to be built,
+[28:10] um, to be developed in America and, uh, and in France. So they've made very, uh, serious
+[28:15] policy interventions, whether they be very large grants and loans to let get companies underway,
+[28:20] or, uh, whether it's just a commitment to build more. This is, uh, president Macro in
+[28:26] front of, uh, his, uh, his workforce outlining plans to have, uh, sorted out, uh, another six
+[28:33] or eight, uh, large reactors, um, on the French grid, um, and to start the journey before 2030. So
+[28:41] after the, um, Russian invasion of, uh, Ukraine, um, there's been very significant, uh, additional
+[28:48] steps taken elsewhere, um, in countries that already have nuclear power plant by extending the
+[28:53] lies or ordering new ones or new countries that didn't have power plants to, uh, to start with.
+[28:59] So, EDF is teamed with Italian partners on small modular reactor developments. This reactor,
+[29:05] which I, I'll say a bit more about, B W R X, 300 or 300 megawatt units developed
+[29:10] by ge. Hitachi has been selected for Estonia as their first power plant.
+[29:15] Contracts have been signed with Westinghouse for plants in Poland and the Czech Republic.
+[29:20] Czech Republic is also looking at, uh, small reactors. Cane Canada has ordered a new, uh, small
+[29:26] modular reactor and is working with Poland to deploy there. A pole has given record support
+[29:32] for Japanese reactor restarts, um, and citing permits requested, um, for slow back plants. Um,
+[29:41] French Ministerial Council has prepared for the new nuclear, uh, build. And past
+[29:46] that, um, uh, it's gone through the French equivalent of parliament. And, uh, the, uh,
+[29:52] parties in Spain have already indicated that they wish to see nuclear plants go forward,
+[29:56] and there's been changes to Swedish law to enable new nuclear power plants to, uh, to be built.
+[30:04] So why is it such a problem, and why does it seem to be a particular problem here? And it's
+[30:08] because of the, the vast amount of cash that you need, um, for, um, the power plants before
+[30:15] you actually get the electricity from it. So a huge amount of money, billions, you know,
+[30:20] and, uh, that's been quite a challenge here in the uk, particularly for the ones that, uh, that we've
+[30:26] chosen. But it's quite often that, well, it's down to the capital that you have to borrow and is
+[30:33] financing over the years of build before you get any of the, uh, the power out. Um, and it, it's,
+[30:39] that's what dominates the, uh, the cost of the power station. Uh, if you're borrowing at 9%,
+[30:46] um, then it costs very significantly more than if you're borrowing at government rates at, uh,
+[30:51] 2% Hinckley point. The finance was, uh, borrowed at 9% rather than, uh, than 2%.
+[30:56] Uh, but it's, it's not just that. It's, it's the reactors themselves. You'll see the reactors,
+[31:03] the actual nuclear bit is only about 15% of the total cost, the structure and the shielding, the
+[31:10] concrete and the rebar that go around all, all the reactor and everything that it hangs with is by
+[31:16] far and away the thing that, uh, that influences the cost of the, uh, the power plant and the time
+[31:21] that it takes to, to build. Um, and, and that's why it's proving to be so difficult, especially
+[31:28] here because Hinckley point of, uh, of all the reactors that, uh, that could have been chosen.
+[31:35] Um, in terms of design, the, uh, EPR is probably, uh, the most complex and difficult to build,
+[31:42] um, onsite of the available, uh, proven, uh, designs. It, this is the base mat for
+[31:48] the Hinckley Power Station. Before, um, all of the, uh, reinforcement was put around it,
+[31:53] to give you some idea of the concrete rebar and the base mat, it's a huge, enormous civil
+[31:58] engineering challenge to, uh, to build, uh, to build this particular design of, uh, of plant.
+[32:04] This is a, a more recent picture, um, with the, um, shielding all up around. It's a photograph
+[32:11] that, uh, that EDF released in terms of the construction site. Um, and, uh, this is the
+[32:18] pressure vessel that holds the actual, uh, fuel for the reactor being delivered, um, to
+[32:24] site, uh, at the end of February, uh, this year. So, uh, the pressure vessel will be
+[32:30] being installed into the shielding that was shown on the, uh, the earlier slide.
+[32:35] Big challenge, but just to give you an idea, um, some of the other large plants are not quite
+[32:41] such a big challenge. Westinghouse's AP one thou 1000 design was, uh, built at the vital site in,
+[32:48] in Georgia. These, uh, units four and three on that site. Um, and it, it's, uh, an easier plant
+[32:55] to construct because of the modularity that has been in, in, in, uh, the design of the plant. So
+[33:02] they're easier to build, but it also gives you an idea of the size of the, uh, the pressure
+[33:05] vessel. These are people here, and this is the thing that was on the barge going out to the
+[33:10] Hinckley point reactor. Um, so you could fit, uh, you could probably fit four pressure vessels in
+[33:16] this room, um, for near nuclear reactors, and each one would be generating over a thousand
+[33:21] megawatts of electricity. So the power density in a, a modern reactor, um, is, uh, incredible
+[33:28] really in terms of the space that it takes up, given the power that it actually generates.
+[33:34] So what next for us? Well, rolls Royce have been working significantly for a number of
+[33:40] years on, um, their small modular reactor. Now, by small, it's still
+[33:47] 450 to 480 megawatts, so it's not very small, uh, but it's smaller than reactors, like Hinckley
+[33:54] Point or the vital plants in the United States at over a thousand megawatts. But what they have
+[33:59] done is actually design a power station rather than just a, a nuclear reactor. It, it's been
+[34:06] relatively easy for a long time now to modularize the, uh, the nuclear reactor itself. It's how
+[34:11] do you modularize the rest of all the concrete shielding, um, and all the, the other things that
+[34:17] are needed to have a functioning power station. So they've built a, a fully functioning, uh, sorry,
+[34:22] they haven't built, they've designed a fully functioning, uh, power station with a great
+[34:27] deal of modularization, um, and factory build in, uh, all of the, uh, of the design elements.
+[34:33] So it means that you can test, um, uh, off offsite, you can build most of your modules,
+[34:39] um, offsite, um, and quality control 'em before shipping them for the, uh, final, uh, assembly,
+[34:46] um, onsite. Um, which is why it is so attractive. And has it, uh, received a lot of interest for,
+[34:54] um, the, uh, the, the design that they've, uh, come forward with it.
+[34:59] It means that you'll be able to maintain a, you know, a very high quality product and reduce
+[35:04] onsite disruption, cuz the, the bigger units have a great deal of onsite disruption while
+[35:10] you are actually, uh, building on onsite. Um, and, you know, the extent of of modularization
+[35:16] means that it will transform what would've been a very large, complex infrastructure
+[35:21] program into a factory build, commoditized, uh, product. So that's why it has the advantages
+[35:25] that it, it has and is likely to lead to a significantly less costly nuclear power plant.
+[35:33] So in terms of our ambitions for new build, what might we see now? Um, we, we are, we still may see
+[35:39] EDF deploying more French EPRs because, uh, the government has several times announced, uh, that,
+[35:44] uh, Sizewell will, uh, be a, uh, uh, a copy of the Hinckley point, uh, reactor. Um, Westinghouse
+[35:52] may well come back into the UK with, uh, AP 1000, which has, uh, not just experience in the United
+[35:58] States, but also in, uh, in China. We may see the General Electric, um, 300 megawatt unit,
+[36:05] that's this one here, and all the Rolls Royce small modular reactor, um, our own, uh, UK design.
+[36:14] Um, we might, but, um, probably, I don't know, maybe, maybe not. We'll see the other American
+[36:19] design, the new scale small modular reactor of the available light water reactors internationally,
+[36:25] the new scale designs had very significant support from the American government, and they're moving
+[36:29] to build their first one, um, on a site in, in Idaho. So these are, uh, the ad the water
+[36:35] reactors that are available today, um, are well proven in terms of design maturity or already
+[36:41] built and validated somewhere else globally. And that's important. It's really important
+[36:46] that you are not just building a PowerPoint design thing, that you're actually building
+[36:51] a unit that has very significant validation and verification and evidence that you can
+[36:56] build it safely. It will run safely, and that the regulators will be comfortable with it.
+[37:02] But what about the future? Uh, what, what might it hold for the longer
+[37:07] term? Because there's a lot of talk now about not just small modular reactors,
+[37:11] but, uh, advanced modular reactors. Um, and these generally are base, you know, there's not a lot
+[37:18] new in the nuclear world in terms of the base technology. Many of these concepts were conceived
+[37:24] back in the 1950s and and sixties. It's just that they've never been brought to commercial reality
+[37:31] globally, not just, uh, here in the uk. So there are a number that we might see, um, going forward
+[37:36] globally. This one in the center is receiving a significant amount of attention. It's called
+[37:42] a natrium. Um, and it's, uh, being, going to be built first in the United States by terror
+[37:47] power and General Electric. Um, and it's heavily supported by funds from Bill Gates. Um, so big,
+[37:55] a lot of private sector funding as well as, uh, US government, uh, funding.
+[38:00] And it's, uh, a 345 megawatt unit. Um, but it also has a gigawatt scale energy storage
+[38:07] system, um, associated with it. So it can store up to 500 megawatts, um, of possible electrical
+[38:16] outputs for five to six, uh, hours. So it has big advantage in that not only is it gonna generate
+[38:25] electricity, it will also store electricity, which will then be available, um, f uh, at a
+[38:31] later point or heat for industry to, uh, use. It's four times more fuel efficient than the
+[38:37] current light water reactors. Um, and it uses 80% less, um, what's called nuclear grade concrete.
+[38:44] So from a point of view economics, it may well prove to be, um, and economic, uh, possibility.
+[38:51] These are the two prism and arc. Uh, these are also outta the general
+[38:55] electric stable, um, and are based on technology that was, uh, developed back
+[39:00] in, uh, the 19, uh, sixties. Again, sodium called, uh, fast re reactors.
+[39:07] Um, Westinghouse are looking at a lead cooled fast reactor. Um, and they're also
+[39:12] developing, um, uh, a high temperature, what's called a micro reactor. This, these reactors
+[39:17] are only two to, uh, five megawatts in size, and they're mainly for off-grid applications, like
+[39:23] somewhere, uh, remote, uh, where it's difficult to supply grid power. So these are, um, big
+[39:29] companies investing heavily in, uh, non light water reactor systems that we may well see.
+[39:37] Other systems that, uh, may well come to pass are molten salt reactors. Um, a
+[39:43] company called Multex, uh, um, initially in the UK has been working on, uh, a
+[39:47] molten, uh, salt, uh, reactor, uh, which has the added advantage of not only producing electricity,
+[39:53] but it can also produce, uh, uh, heat, uh, because of the, uh, the molten salt, uh, that is used as
+[40:00] coolant, or we have high temperature reactors being developed by X energy. Um, and there was
+[40:07] a UK company, urenco, who was, that was developing a small, uh, micro, um, high temperature reactor,
+[40:14] but it's now been absorbed into a Canadian company, ultrasafe nuclear operation.
+[40:20] Um, it was pity because, uh, it was a very good technology, uh, designed and
+[40:24] developed here in the uk, but it's now been absorbed into, um, US and c for them to take
+[40:29] forward. Um, and they're engaged in, in Canada and looking at how to take that one forward.
+[40:34] So they're just, they're different. They're, uh, they have additionality as well as electricity
+[40:39] generation. Um, and they're modern versions of designs that were conceived. Many years
+[40:45] ago. UK had high temperature reactor back in the 1960s. It was at, uh, it was at Winfrey Endorsers,
+[40:51] and it was called Dragon, and it was one of the first reactors of that type, uh, built
+[40:55] globally. But the technology was never taken forward seriously at, uh, at the
+[40:59] time. And we're only now just seeing, uh, high temperature reactors come back into
+[41:04] favour because they will, uh, give heat as well as electricity as part of their, their outputs.
+[41:12] So what do we need to do? Well, it's, uh, a big question.
+[41:21] It's not rocket science either. It's, we need to use fewer bits. Um, we need to take less
+[41:26] time. We need to borrow the money cheaply, and we need to build more of the same type
+[41:33] so that you get the economies of con cons of scale and the economies of, of repetition. Um,
+[41:38] and in many countries, uh, the governments of the day set the energy policy and make it easy
+[41:45] for, uh, technology to move forward. And once upon a time, our government set energy policy,
+[41:50] and once upon a time we had a central electricity generating, um, uh, grid,
+[41:57] the cgb, um, that actually developed many types of, uh, of electricity generation, um, to keep
+[42:05] our lights on and invested for the future because energy was too important to national security and
+[42:10] security of energy supplies to just leave it to the international marketplace. But that's what we
+[42:15] are doing at the moment. We're leaving everything to the international marketplace, um, and hoping
+[42:21] that, uh, companies will come along and, uh, develop, uh, the technology in the UK and deploy
+[42:27] the technology in the uk. Meanwhile, the rest of the world is moving along and they're all
+[42:32] putting orders, um, into the system. And so if we're not careful, we're gonna be at the
+[42:37] back of the queue for supply chain. Um, and for companies willing to come and build in the uk.
+[42:45] I mean, things are moving along a little in that. Uh, we have now got green label backing,
+[42:52] um, for new nuclear technology. And this is similar to that, that's been granted
+[42:57] in the European Union where the EU was recently, um, given nuclear technology,
+[43:03] um, what's called, uh, transition. Uh, it's called a transition technology to allow countries
+[43:08] like France, and Poland to invest in nuclear power plant, um, and, uh, to, uh, you know,
+[43:14] help, um, the negativity in, in Germany. So countries that want to, can invest
+[43:19] in, uh, nuclear energy, but you don't have to. And it's, they've given it to transition status.
+[43:24] So here in the uk, um, for consultation, we've got green label backing. Canada already had that,
+[43:30] which is why Canada, Canada was able to get private sector investment easily
+[43:34] for deployments of the, uh, small modular reactor. The General Electric one in Canada
+[43:39] and great British nuclear has been set up, um, and was launched, um, at the, uh, time of the
+[43:46] budget on the 15th of March when Jeremy Hunt presented his statements in, um, parliament.
+[43:53] But does nuclear have a little bit of, uh, additional functionality in terms of can it
+[43:59] be coupled with hydrogen to give us a different energy vector that will help? And the advantages
+[44:04] that it has over the other renewable technology is the heat output, uh, because it gives stable
+[44:10] electricity, um, which allows electrolyzers to, um, uh, generate more efficiently, generate
+[44:17] hydrogen more efficiently, um, if there's heat as well. It's the only clean energy source that gives
+[44:22] low heat, uh, low carbon heat as a, a primary output. And heat can make the electro electrolysis
+[44:28] process, um, if more efficient and less cheaper. And the advanced reactors, which have high grade
+[44:34] heat, um, can actually give us thermochemical processes. Um, and that could be the most
+[44:40] efficient way to produce hydrogen. But there's none of these deployed, um, as yet globally or
+[44:45] here in the uk. And efficiency-wise, they'd be cost compare, comparative and competitive
+[44:50] with, um, carbon capture and se sequestration on fossil plant, but without the carbon emissions
+[44:56] that you still get from that. So, nuclear power, modern plants, uh, coupled with, uh, potential
+[45:02] electrolyzers for hydrogen generation. Uh, so in concept space, you could have,
+[45:08] um, uh, high temperature gas, coal reactor, both generating electricity, um, and producing hydrogen
+[45:14] and supplying hot gas to industry, um, or steam, hot steam to, uh, to industry. Um, it's, uh, a
+[45:23] possibility. Um, and it's being investigated in the United States down, um, by some of the
+[45:29] petrochemical companies that, uh, exist there, uh, as a means to, uh, enhance their processes.
+[45:37] Okay. But there are many, many designs on offer globally. Um, some are just PowerPoint
+[45:43] presentations. Uh, some have a, a, a lot, um, in the way of validation and verification. And
+[45:51] what we've got to do is be careful that, uh, we actually, uh, have the machines that are
+[45:55] validated and, uh, and verified with a lot of work on underpinning them. So what about fusion? I just
+[46:02] wanna say a few words about Fusion towards the end here, uh, because it's been, um, underdevelopment
+[46:08] for many years with huge, massive potential to be a, a really beneficial clean source of, of
+[46:15] energy. And here in the, the uk we've had the, uh, the jet program, uh, European program, uh, uh, at
+[46:22] the column laboratory in Oxfordshire for many years. And we are seeing investment now in the
+[46:27] next generation, um, step project, um, again, which is, uh, government funded, but we're also
+[46:33] seeing private sector companies like First Light Fusion, look at not just Tomac energy,
+[46:38] fusion energy, which is, uh, this sort, uh, but projectile and laser-based, uh, fusion energy
+[46:44] and making very significant steps forward with these, uh, with these technologies.
+[46:49] And last December, we saw the news of the major fusion breakthrough at the, um, Lawrence Livermore
+[46:55] National Labor Laboratory in the United States, um, the National Ignition Facility, uh, which, uh,
+[47:01] gained, uh, energy, um, and, uh, it, it, uh, it proved that, uh, the technology was, uh, was going
+[47:09] to, uh, to work. Uh, but there's a huge amount of engineering associated with delivery of that sort
+[47:15] of, of technology. And these are shots of the, uh, uh, Lawrence Livermore, uh, laboratory with views
+[47:22] into the target chamber. Uh, the beam lines on the top of the, uh, of the reactor vessel,
+[47:27] the vessel itself, technicians loading the, uh, the tiny, uh, targets, which are about,
+[47:33] as you know, slightly less than the size of of my thumb. So a huge amount of engineering.
+[47:37] And, uh, incidentally, they, they used the set of n on one of the, uh, star Trek, uh, um, films.
+[47:43] Uh, they used it as, uh, the step, uh, the, the, uh, basis for the warp core on the, uh, on the
+[47:49] enterprise, but both fusion advanced, uh, fusion systems and, uh, advanced nuclear
+[47:57] systems, uh, would do well to, uh, listen to the, uh, words of the, uh, very wise Admiral Admiral
+[48:04] Rickover, who was the man who was the basis of the American Submarine Program, which then translated
+[48:10] into the very successful reactor build program that the United States had. And he wrote a memo,
+[48:16] and in that memo, uh, which you can get the full copy of
+[48:19] it, um, on Google if you choose to get that, he basically said,
+[48:24] um, an academic reactor or a reactor plant, uh, almost always has the following characteristics.
+[48:29] It's simple, it's small, it's cheap, it's light. It can be built very effectively and quickly,
+[48:35] and it's very flexible. It's a omnibus reactor and very little developments required,
+[48:39] and it'll mostly use off the shelf components, but it's in the study stage, it hasn't been built.
+[48:45] And on the other hand, a practical reactor can be distinguished by the following characteristics.
+[48:50] It's being built now. It's behind schedule. It requires an enormous amount of development on
+[48:55] apparently trivial items. Corrosion in particular, is a problem. It's very expensive. It takes a
+[49:00] long time to build because of the engineering development programs. It's large, it's heavy,
+[49:05] and it's complicated. So the whose message is still hold good to this day? And those
+[49:11] making proposals for innovative concepts need to recognize the amount of work that has to go into
+[49:16] either an advanced vision system or a, a, a fusion system, because it all has to be underwritten by
+[49:22] decades of development and by the regulators who look after our safety, um, and operator
+[49:29] internationally. So what's the role for nuclear power in achieving net zero? Will the lights go
+[49:36] out without it? Well, I hope that you'll gather from, uh, the talk that I, I've given tonight.
+[49:42] First of all, achieving net zero is a massive engineering challenge, and we have a huge journey
+[49:49] still to go. And nuclear energy can and should play an important part along with the other
+[49:57] renewable sources of energy, uh, in helping us to, uh, to get to, to net zero. And if I take, um, the
+[50:05] words of the United Nations Economic Commission for Europe, which highlights, uh, nuclear energy's
+[50:10] green credentials, it's got the lowest lifecycle carbon, um, intensity of the
+[50:16] electricity generating technology today. It's got the lowest lifecycle land use of any electricity
+[50:23] generating technology, and it's got the lowest impact ecosystems of any, um, electricity
+[50:30] generating technology. So thank you very much for listening and, uh, I'm happy to take questions
+[50:36] Speaker 2:
+[50:41] Before we go online for any questions. I'd be interested
+[50:44] to take any questions from physical members of the audience. Uh, let's go over here. Yep.
+[50:50] Speaker 3: That was, uh, very nice. Thank you very much. Um,
+[50:57] which do you think is the way to go? Is it gonna be big nuclear actors or small nuclear actors?
+[51:03] Speaker 1: Uh, I think we'll actually
+[51:05] need a com combination of them both. Um, because I think the, uh, requirements for the amount that
+[51:12] we need is such that we, we need both technologies in order to get them, uh, built and to deliver the
+[51:18] 24 gigawatts that we need in time. And also for, uh, the enhanced global supply. Um, the small ones
+[51:25] give grid greater flexibility, so have benefits that way as well as, uh, with, uh, the other
+[51:30] benefits that they have. But I actually think we'll, we'll need to, we'll need to build both.
+[51:34] Speaker 4: Is there a problem regarding, um, waste
+[51:40] management of nuclear fuel? And also how does it compare in cost-wise with solar energy
+[51:48] Speaker 1: In, in terms of, uh, of solar, uh, energy?
+[51:53] Um, it, for the, uh, modern systems, uh, when you take all the processes, uh,
+[51:59] into accounts that are required, then there'll be comp parable with, um, wind technology,
+[52:05] which is actually cheaper than, uh, than solar technology in terms of the, uh, of the waste.
+[52:12] Um, it is true that, uh, countries that were early developers in nuclear power have what's
+[52:18] called a legacy waste from the early days of nuclear power. But, uh, once fuel is
+[52:22] removed from a reactor, then uh, there are, uh, robust processes for containing it and then, uh,
+[52:29] storing it prior to, uh, in placement in, uh, geological repository. So countries that didn't
+[52:35] have, um, an existing, uh, development program, countries like Sweden, Finland, um, are well along
+[52:41] the way to, um, having their fuel packaged and, uh, and geologically, uh, contained. Um, cuz the
+[52:49] amount of fuel that you use over the course of a reactor, the volume is not large here in the uk.
+[52:55] Um, if we build a, a new fleet of nuclear power stations, we will only add 10% to
+[53:00] the volume of the waste that we already need to, uh, manage and, uh, and consign.
+[53:03] Speaker 2:
+[53:06] Okay. I'm gonna take, uh, at least one question online, a special shout out to Andrew Patterson,
+[53:12] who has been particularly active in the q and a, uh,
+[53:15] by which I mean he's not only asking questions, he's also giving the answers. So, um, well,
+[53:20] Speaker 1: Can I ask you the
+[53:21] answers that he's given them, please?
+[53:22] Speaker 2: <laugh>? Um, I am going
+[53:23] to pick up one of his questions, but before I do that, I wanted to just pick up one by Jill. And,
+[53:28] um, she asks, is there enough uranium globally for all the proposed nuclear power plants?
+[53:34] Is it available from friendly nations? And how long will it last when we reach peak nuclear?
+[53:39] Speaker 1: Um, most of
+[53:41] the, uh, uranium that's, uh, available globally, um, is, uh, in Canada and, uh, Australia,
+[53:48] which are generally, um, viewed as countries that are, are favourable
+[53:54] from a geopolitical standpoint. Kazakhstan also has significant quantities of, uh, of uranium.
+[54:01] Um, she's quite right to ask that question because, uh, for, uh, a large expansion of, of
+[54:07] nuclear power. Then at some point we will need to re-look at recycling, uh, the uranium that comes
+[54:14] out of nuclear reactors. Uh, most of the uranium that sits in a nuclear reactor, um, is, is not
+[54:21] used up, um, and can be recycled and reused, uh, particularly in the next generation of reactors,
+[54:28] the fast reactors that I was talking about during the course of the, uh,
+[54:31] of the lecture. Um, so a resurgence in fast react technology will mean it's self-sustaining,
+[54:37] and therefore we won't be dependent upon supplies of, um, nuclear, uh, of, uh, uranium, uh, will,
+[54:44] will have hundreds of years of years worth of supply.
+[54:46] Speaker 2: And
+[54:48] I think, did you have a question, sir? Yeah, yeah.
+[54:51] Speaker 5:
+[54:52] Thank you for professor for a wonderful historic lecture. Um, I'd like to ask
+[54:57] you if you wouldn't mind, to expand a little bit on your comment about why Germany hasn't,
+[55:03] um, advanced its nuclear program, apart from the historical, uh, reasons.
+[55:08] Speaker 1: Uh, well,
+[55:09] the historical reasons still held good. Um, uh, Germany, uh, has, uh,
+[55:16] an interesting, uh, coalition from, uh, uh, green party in Germany, which historically has
+[55:22] been, um, not, uh, in favour of, of nuclear power. And, uh, post, uh, Fukushima, Germany decided to
+[55:30] shut down its, um, entire nuclear fleet. It kept the last three on as a result of, uh,
+[55:36] and, and they were perfectly good reactors that could have lasted another 10, 20, 30 years. But
+[55:41] politically a decision was taken in Germany to, uh, to close those down. So it's, uh, politics in
+[55:47] Germany. Um, German industry would not necessarily be in favour of that, but, uh, the politics in
+[55:53] Germany have dictated that, uh, they no longer have operating nuclear plants on, on their soil.
+[55:58] Speaker 2:
+[56:00] Somebody has asked online whether the, uh, your materials are available online.
+[56:04] I should just take this point to emphasize that if you are new to Gresham College,
+[56:09] everything is available online, on the website. So the slides, there's a thing called a transcript,
+[56:13] which isn't quite a transcript, but it's usually got very useful notes from the speaker. And the,
+[56:18] uh, recording is available, uh, usually via YouTube after, uh, a few days.
+[56:24] Um, I have a question here from Steven Roderick who's online. He says, what's the key component
+[56:28] of solar that gives it a carbon emission greater than that nuclear hydro and wind
+[56:34] Speaker 1: That I'm afraid, I don't know, <laugh>,
+[56:36] Speaker 2: It was a bit of a puzzle, wasn't it?
+[56:38] Speaker 1: It's, yeah,
+[56:39] it's just, it's, it's in the, it'll be in the, um, the, the chemical processes,
+[56:43] the manufacturing processes and the materials that are used to produce the, uh, the cells.
+[56:48] Speaker 2: Yep. It's the through life
+[56:49] Speaker 1: And it's
+[56:50] the, and it's the through life. It's the life cycle cost.
+[56:52] Speaker 2: Yep. And we could
+[56:54] probably take one more, uh, a physical question. This gentleman here. Yep. Uh,
+[56:58] Speaker 6: Hello? Hello, my name's Graham. I'm
+[57:01] a public affairs consultant in the energy space. Uh, the government, as you probably know, is set
+[57:06] a target of 25% of electricity coming from nuclear by 2050. With all those stations going offline by
+[57:14] 2030, do you think that's a realistic target? Or is 25% too unambitious? Could it be higher?
+[57:20] Speaker 1: Uh, it's not 25%, it's
+[57:23] actually 24 gigawatts. Um, which may be less than 25% by 20 20 50. Uh, it really depends on what the
+[57:32] final grid demand will be. Uh, yeah, it's usually ambitious. Um, but it's why if we go to, uh, a
+[57:39] combination of large reactors, um, like the AP 1000 or E E P R, um, and small module reactors,
+[57:47] then, uh, it is entirely possible to build that number by 2050. But we'll probably only see,
+[57:54] um, between eight and 10 gigawatts by 2035, which was the assumption in the national grids analysis.
+[58:02] But we need to start now. We need to get a wiggle on.
+[58:04] Speaker 2: So that leads me to perhaps our
+[58:07] final question, which is from Adrian Bull online, and he says, um, if we were going to follow the
+[58:12] example of another country in terms of how they've developed nuclear, what should our role model be?
+[58:18] Speaker 1: Um, well, I, I guess I, I
+[58:24] would use the model of the UK all those years ago in the early days of, of nuclear power. Ah,
+[58:30] Speaker 2: Old
+[58:31] Speaker 1: Uk, old uk, yes.
+[58:33] Um, where, um, we had a sensible balanced mix of technologies for our, our electricity. I mean,
+[58:39] if you were asking me to, uh, to pick, I would say, um, somewhere between 25 and and 30%.
+[58:49] Um, and the majority of the rest, um, renewable techno, other renewable technologies, wind,
+[58:55] solar, um, with some hopefully, uh, developed carbon capture and sequestration on, on fossil
+[59:02] to, uh, make up the balance. So that's a balanced energy policy is what we should have.
+[59:08] Speaker 2: So we've run our hour, ladies and gentlemen,
+[59:11] and the pressures of online mean that we need to stop. Um, I'm going to give the final word to the
+[59:16] great Andrew Patterson, who's been contributing so heavily online. And he says, note I am a
+[59:22] longtime fan of Dame Sue. She is top shelf all the way. Well, that's very nice way. I couldn't.

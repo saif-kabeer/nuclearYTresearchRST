@@ -1,0 +1,168 @@
+import csv
+import json
+import re
+import sys
+from collections import Counter
+from pathlib import Path
+from uuid import NAMESPACE_URL, uuid5
+from xml.etree import ElementTree as ET
+from zipfile import ZIP_DEFLATED, ZipFile
+
+builder_dir = Path(__file__).resolve().parent
+root = builder_dir.parent
+out = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else builder_dir
+is_continuation = out != builder_dir
+scope_file = out / 'review_scopes.json'
+review_scopes = json.loads(scope_file.read_text(encoding='utf-8')) if scope_file.exists() else {}
+namespace = 'urn:QDA-XML:project:1.0'
+ET.register_namespace('', namespace)
+ns = {'q': namespace}
+def tag(name):
+    return f'{{{namespace}}}{name}'
+def guid(key):
+    return str(uuid5(NAMESPACE_URL, 'rst-contextual-review:' + out.name + ':' + key))
+def read_csv(path):
+    with path.open(encoding='utf-8-sig', newline='') as handle:
+        return list(csv.DictReader(handle))
+def span_index(cues, stamp):
+    timestamp, _, ordinal = stamp.partition('#')
+    found = [i for i,c in enumerate(cues) if c[1] == timestamp]
+    if not ordinal and len(found) != 1:
+        raise ValueError(f'Ambiguous or missing time {stamp}: {len(found)} matches')
+    return found[int(ordinal or 1)-1]
+
+labels = {
+ 'CARB':'Low-carbon electricity','REL':'Reliability','WASTE':'Radioactive waste',
+ 'SAFE':'Safety and health','BIO':'Biodiversity and ecosystems','LAND':'Water and resource use',
+ 'ECON':'Economic viability','SEC':'Energy security and resilience','JUST':'Justice and intergenerational impacts',
+ 'EMP':'Empirical observations and experiments','MOD':'Models and scenarios','NUM':'Statistics and quantitative comparisons',
+ 'PUB':'Published studies and assessments','EXP':'Professional experience','UNC':'Uncertainty and limitations',
+ 'STD':'Standards of evidence and disciplinary boundaries','AUTH':'Authorization','RAT':'Rationalization',
+ 'MORAL':'Moral evaluation','MYTH':'Mythopoesis','SUST':'Sustainable','COND':'Conditional sustainability',
+ 'UNSUST':'Unsustainable','MIX':'Unclear or mixed',
+}
+entries = {}
+for line in (out/'decisions.psv').read_text(encoding='utf-8-sig').splitlines():
+    if not line.strip() or line.startswith('#'):
+        continue
+    rank, first, last, codes, rationale = line.split('|',4)
+    entries.setdefault(rank, []).append((first,last,codes.split(),rationale))
+rows = {r['shortlist_no']:r for r in read_csv(root/'corpus_status.csv')}
+
+project = ET.Element(tag('Project'), {'name':'Nuclear Sustainability Contextual Review', 'origin':'RST research continuation'})
+users = ET.SubElement(project,tag('Users'))
+user_guid = guid('reviewer')
+ET.SubElement(users,tag('User'),guid=user_guid,name='Contextual review ' + out.name)
+ledger = []
+sources = []
+bodies = {}
+selections = {}
+coverage = []
+cue_pattern = re.compile(r'^\[((?:\d+:)?\d+:\d+(?:\.\d+)?)\]\s?',re.M)
+with ZipFile(root/'Nuclear_Sustainability_New_Transcripts_Coded.qdpx') as baseline:
+    source_project = ET.fromstring(baseline.read('project.qde'))
+    book = source_project.find('q:CodeBook',ns)
+    project.append(book)
+    codes = {c.get('name'):c.get('guid') for c in book.findall('.//q:Code',ns)}
+    imported = {s.attrib['name']:s for s in source_project.findall('q:Sources/q:TextSource',ns)}
+    project_sources = ET.SubElement(project,tag('Sources'))
+    for rank, decisions in entries.items():
+        row = rows[rank]
+        old_source = imported[row['document_name']]
+        doc = ET.SubElement(project_sources, tag('TextSource'), dict(old_source.attrib))
+        doc.set('creatingUser', user_guid)
+        path = 'Sources/' + doc.attrib['plainTextPath'].removeprefix('internal://')
+        content = baseline.read(path).decode('utf-8')
+        bodies[path] = content
+        cues = list(cue_pattern.finditer(content))
+        assert len(cues)==int(row['cue_count'])
+        for first, last, codes_to_add, rationale in decisions:
+            try:
+                lower, upper = span_index(cues,first),span_index(cues,last)
+            except (ValueError,IndexError) as exc:
+                raise ValueError((rank,first,last)) from exc
+            assert lower <= upper and len(set(codes_to_add))==len(codes_to_add)
+            start = cues[lower].end()
+            before_next = cues[upper+1].start() if upper+1 < len(cues) else len(content)
+            segment = content[start:before_next].rstrip()
+            end = start + len(segment)
+            segment_guid = guid(f'{rank}:{first}:{last}')
+            assert segment_guid not in selections
+            selections[segment_guid] = segment
+            def offset(position):
+                return str(len(content[:position].encode('utf-16-le'))//2)
+            selection = ET.SubElement(doc,tag('PlainTextSelection'),guid=segment_guid,
+                creatingUser=user_guid,startPosition=offset(start),endPosition=offset(end))
+            for code in codes_to_add:
+                label=labels[code]
+                cg=codes[label]
+                coding=ET.SubElement(selection,tag('Coding'),guid=guid(f'{segment_guid}:{code}'),creatingUser=user_guid)
+                ET.SubElement(coding,tag('CodeRef'),targetGUID=cg)
+                ledger.append(dict(video_id=row['video_id'],shortlist_no=rank,document_name=row['document_name'],
+                    contributor_metadata=row['scientific_contributor'],attribution_status='Caption-based; audio and speaker-turn verification pending',
+                    first_cue=first,last_cue=last,code=label,code_guid=cg,selection_guid=segment_guid,
+                    source_url=row['video_url'],rationale=rationale,text=segment))
+        if is_continuation:
+            # MAXQDA drops some overlapping same-code selections on conversion.
+            ranges = {}
+            for selected in list(doc):
+                span = tuple(int(selected.attrib[key]) for key in ('startPosition','endPosition'))
+                for reference in selected.findall('q:Coding/q:CodeRef',ns):
+                    ranges.setdefault(reference.attrib['targetGUID'],[]).append(span)
+                doc.remove(selected)
+            grouped = {}
+            for code_guid, spans in ranges.items():
+                union = []
+                for start, end in sorted(spans):
+                    if union and start <= union[-1][1]:
+                        union[-1] = (union[-1][0], max(union[-1][1], end))
+                    else:
+                        union.append((start,end))
+                for span in union:
+                    grouped.setdefault(span,[]).append(code_guid)
+            plain = content.encode('utf-16-le')
+            for (start,end), related_codes in sorted(grouped.items()):
+                segment_guid = guid(f'{rank}:aligned:{start}:{end}')
+                selections[segment_guid] = plain[start*2:end*2].decode('utf-16-le')
+                selection = ET.SubElement(doc,tag('PlainTextSelection'),guid=segment_guid,
+                    creatingUser=user_guid,startPosition=str(start),endPosition=str(end))
+                for code_guid in related_codes:
+                    coding=ET.SubElement(selection,tag('Coding'),guid=guid(f'{segment_guid}:{code_guid}'),creatingUser=user_guid)
+                    ET.SubElement(coding,tag('CodeRef'),targetGUID=code_guid)
+        coverage.append(dict(shortlist_no=rank, video_id=row['video_id'], title=row['title'],
+             review_scope=review_scopes.get(rank, 'Selected sections' if rank in {'135','215'} else 'Full available captions'),
+             selected_passages=len(decisions), assignments=sum(len(d[2]) for d in decisions)))
+
+if not is_continuation:
+    coverage.append(dict(shortlist_no='147',video_id=rows['147']['video_id'],title=rows['147']['title'],
+    review_scope='Full available captions; referred-to quantity visible only on screen and the final claim is cut off',
+    selected_passages=0,assignments=0))
+
+def write_csv(name, data):
+    with (out/name).open('w', encoding='utf-8-sig',newline='') as handle:
+        writer=csv.DictWriter(handle,fieldnames=list(data[0]))
+        writer.writeheader()
+        writer.writerows(data)
+
+write_csv('Contextual_Assignments.csv',ledger)
+write_csv('Review_Coverage.csv',sorted(coverage,key=lambda r:int(r['shortlist_no'])))
+batch_suffix = out.name.removeprefix('Contextual_Review_') if is_continuation else ''
+path=out/(f'Contextual_Coding_Batch_{batch_suffix}.qdpx' if is_continuation else 'Contextual_Coding_Batch.qdpx')
+with ZipFile(path,'w',ZIP_DEFLATED) as archive:
+    archive.writestr('project.qde',ET.tostring(project,encoding='utf-8',xml_declaration=True))
+    for basename,body in bodies.items():
+        archive.writestr(basename,body)
+with ZipFile(path) as archive:
+    assert archive.testzip() is None
+    xml=ET.fromstring(archive.read('project.qde'))
+    docs=xml.findall('q:Sources/q:TextSource',ns)
+    assert len(docs)==len(entries)
+    archive_assignments = len(xml.findall('.//q:CodeRef',ns))
+    assert 0 < archive_assignments <= len(ledger)
+    for doc in docs:
+        plain=archive.read('Sources/'+doc.attrib['plainTextPath'].removeprefix('internal://')).decode('utf-8').encode('utf-16-le')
+        for selection in doc.findall('q:PlainTextSelection',ns):
+            a,b=(int(selection.attrib[key])*2 for key in ['startPosition','endPosition'])
+            assert plain[a:b].decode('utf-16-le')==selections[selection.attrib['guid']]
+print(json.dumps(dict(reviewed=len(coverage),coded=len(entries),passages=len({r['selection_guid'] for r in ledger}),native_expected=archive_assignments,
+    assignments=len(ledger),counts=Counter(r['code'] for r in ledger)),indent=2))

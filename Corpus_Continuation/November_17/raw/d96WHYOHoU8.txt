@@ -1,0 +1,80 @@
+YouTube transcript
+Video ID: d96WHYOHoU8
+Language: en-GB
+Captions: authored or unspecified
+
+[0:00] Nuclear power is a great idea, in principle. But one of the major obstacles to its acceptance is
+[0:06] that people are afraid of it. The idea of a runaway chain reaction that can’t be stopped
+[0:12] and that might contaminate hundreds of square kilometres for decades isn’t very comforting.
+[0:18] Today I have a very interesting development to report. It’s that
+[0:22] we now have several companies working on super-safe nuclear reactors that can’t
+[0:27] have runaway reactions. They are called “subcritical reactors”. Let’s have a look.
+[0:33] Nuclear fission reactions derive their energy from
+[0:36] the splitting of large atomic nuclei. But how does one split a nucleus? In
+[0:41] the stock footage I found this terrible animation. Yeah… it’s not how it works.
+[0:47] In fission reactors, as in atomic bombs, one splits atomic nuclei with neutrons. The neutron is
+[0:53] not repelled by the positive electric charges in the nucleus. It enters it easily. But then, once
+[0:59] there, it pushes all the other particles in the nucleus around and that destabilizes the nucleus.
+[1:05] It decays. Usually, it decays in two pretty large chunks that are new, smaller, atomic nuclei. The
+[1:11] important thing is though that for some nuclei, it decays into new nuclei, PLUS two or more neutrons.
+[1:18] And now you see the magic. You start with two neutrons, split one nucleus and get energy,
+[1:23] plus two new neutrons, which split two more nuclei from which you get energy plus 4 neutrons,
+[1:29] and then you get 8 neutrons and so on. This is the chain reaction.
+[1:33] This chain reaction can only happen if you have sufficiently many of the nuclei densely packed
+[1:38] together. This is what gives rise to the “critical mass”, that’s the threshold of material, like
+[1:44] plutonium, necessary to launch the chain reaction. The issue is that for a nuclear fission reactor,
+[1:50] you don’t want to explosively release all the energy. So you have to find a way to slow down the
+[1:55] reaction. Usually one does this with some sort of moderating material that slows down the neutrons.
+[2:02] Still you have the issue that anything that can fail will fail at some point,
+[2:07] and then you are back to the runaway reaction that can overheat and melt the reactor core.
+[2:13] Engineers have come up with various clever ways to deal with the problem. In molten salt reactors,
+[2:20] for example, if the temperature rises too much, that will trigger a dump of the molten salt
+[2:26] that will cool it. And this happens without any intervention. Then again, molten salt
+[2:31] is super highly corrosive and difficult to deal with, and that’s the major reason why,
+[2:35] despite all the talk about it, we still haven’t seen any commercial molten salt thorium reactors.
+[2:42] The new technology is now to just never reach the criticality threshold. You just
+[2:47] shoot at the reactor core with a neutron beam. Turn off the beam,
+[2:52] and the fission tapers out quickly. It makes runaway reactions impossible.
+[2:56] The most celebrated company working on this is the US startup Ampera. They want to build
+[3:02] a microreactor that could generate 15 to 30 Megawatt of power or so. They say it is a hybrid
+[3:08] fission-fusion machine with a “sealed 3D printed subcritical core that can operate for decades
+[3:14] and is never refueled”. The radioactive compound is thorium which then breeds uranium. They have
+[3:21] these fancy visuals for their microreactor which is supposed to be about 10 metres long and 2-3
+[3:28] metres wide and high. It would roughly fit onto a truck, that is the main selling point. Because
+[3:33] nothing reassures the public about nuclear power like “we can put it on the motorway”.
+[3:38] But wait, just what is the fusion part? I haven’t
+[3:41] found any explanation for this on the company pages. But I have a guess.
+[3:45] You see, the standard way to get neutrons is from a proton accelerator. You accelerate the protons,
+[3:51] slam them into a target and get a spray of neutrons. The problem
+[3:55] is that these proton accelerators are large. We are talking several
+[3:58] hundred metres in length. You don’t put these on the back of a truck.
+[4:03] Looking at the Ampera images,
+[4:05] it seems rather clear that their “fusion” part must be a compact neutron source.
+[4:11] The most efficient way to create neutrons from fusion is to use deuterium and tritium fusion,
+[4:18] that is kind of the standard fusion process that most fusion startups use. Problem is
+[4:23] that I don’t see how the yield of the fusion reaction will be remotely high enough for their
+[4:28] purposes. Unless they solve fusion first in which case, why use the fission part?
+[4:34] So, erm, personally I would not invest into this company.
+[4:38] There are other subcritical startups though, for example SubCritical Systems in Austin.
+[4:43] They say that they are using a proton accelerator for the neutrons and want to bring power online
+[4:49] by 2028. We’re probably talking about something in the range of 50 to 100 MegaWatts or so. Given
+[4:55] that the technology is known, 2028 seems rather ambitious, but not totally impossible. The company
+[5:01] Muon Inc is working on something similar. These reactors likely wouldn’t be used to power cities,
+[5:07] but you could use them to power a data centre or a factory complex or similar.
+[5:12] The subcritical reactors have another benefit which is that one can use them to burn
+[5:18] radioactive waste while creating energy from it. The Swiss company transmutex specializes in this.
+[5:25] Besides this, there are a few governmental projects, in Belgium, China, and Japan.
+[5:31] In summary, subcritical reactors could indeed make nuclear fission
+[5:36] power much safer. But I am skeptical that they will be either cheap or small.
+[5:42] Maybe the reactors can’t run away. Their investors certainly can…
+[5:48] I am very protective of my privacy, but it's become incredibly difficult
+[5:52] online when there are a dozen companies tracking you each time you open my website.
+[5:58] That's why I'm signed up to Incogni. Incogni is a service that keeps your personal data
+[6:04] out of the hands of data brokers. These are companies which collect data about you each
+[6:09] time you visit a website and when you fill in information. Then they sell this information
+[6:14] off. You can request that they remove your data. But this is incredibly time-consuming. Incogni
+[6:21] automates this process. It's very simple. you sign up and they'll contact the big sinners
+[6:27] request that your personal details be removed. They also now have a new custom removal feature
+[6:34] where you can submit specific websites if you use my code SABINE or the custom link in the
+[6:41] info below. You'll get 60% off of Incogni which isn't expensive in the first place.
+[6:48] That's an amazing deal. So go and check this out. Thanks for watching. See you tomorrow.

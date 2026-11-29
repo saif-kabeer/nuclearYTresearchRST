@@ -1,0 +1,1865 @@
+YouTube transcript
+Video ID: 87SqZvYQ8Vs
+Language: en-US
+Captions: authored or unspecified
+
+[0:10] Greetings all, and welcome to our Rick
+[0:12] session on the banishment of digital demons.
+[0:15] I'm Paul Rebstock and I proposed this
+[0:17] session to address an important element
+[0:20] in the assurance that digital technology
+[0:22] employed in nuclear applications will
+[0:24] indeed do what it's supposed to do.
+[0:26] Digital systems are radically different
+[0:29] from the legacy systems that they replace.
+[0:32] Everybody knows that they don't
+[0:33] just do the same job differently.
+[0:36] They have the ability to do radically
+[0:38] different jobs and to allow for and benefit.
+[0:40] From interactions among tasks that
+[0:43] are traditionally being considered
+[0:45] separate hardware failures still exist,
+[0:47] but they're no longer the major
+[0:50] source of problems.
+[0:51] Hazard analysis offer a way to assess
+[0:54] the behavior of systems to uncover
+[0:56] subtle behaviors and interactions
+[0:58] that can that can be significant in
+[1:01] digital systems but are less important
+[1:03] or even impossible in legacy systems.
+[1:05] Those are the demons,
+[1:07] a wily bunch of Imps bent on
+[1:09] causing chaos wherever they can.
+[1:12] Our panel of renowned experts
+[1:13] will explore the capabilities and
+[1:15] limitations of hazard analysis in
+[1:17] the assessment of digital technology
+[1:20] for use in nuclear applications.
+[1:21] Now I'll get out of the way and
+[1:24] let our experts dive in.
+[1:25] Stephanie Coffin,
+[1:26] our deputy director for the NRC
+[1:28] Office of Nuclear Regulatory Research.
+[1:30] We'll take it from here, Stephanie.
+[1:32] Alright, thank you Paul.
+[1:34] Can everybody?
+[1:34] I'll just do a sound check everybody.
+[1:36] Hear me,
+[1:36] OK?
+[1:37] Alright,
+[1:37] I had to laugh because we're a little late
+[1:40] to the session because we were dealing
+[1:42] with demons of our own on this side so very,
+[1:46] very apropos.
+[1:47] The name of the session
+[1:49] defeating digital demons.
+[1:51] So I want to first start off by
+[1:53] acknowledging and thanking our
+[1:55] panelists who are bringing a wealth of
+[1:58] experience to this session and our moderator,
+[2:00] Sushil Birla will provide a brief
+[2:03] bio for each of them as we enter
+[2:05] into the moderated sessions.
+[2:07] So you'll get to hear.
+[2:08] A little bit more about their backgrounds.
+[2:11] Now we're taking kind of a atypical
+[2:14] approach for the format of this session,
+[2:17] and so can you go to the next slide.
+[2:24] There you go and one more and so so we're
+[2:28] gonna discuss this session through a
+[2:30] series of three questions posed to our
+[2:33] panelists and moderated by Sushil Birla.
+[2:36] Dr Birla is a senior level advisor here
+[2:39] in the NRC, and our Office of Research,
+[2:41] so there's not formal presentations,
+[2:44] but a panelist is welcome to use visuals
+[2:47] to support, support his response,
+[2:49] and so you might see.
+[2:51] See some of that as part of the session.
+[2:53] So I want to give you a little preview
+[2:56] of the format will be using and
+[2:58] and so can you put one more time.
+[3:00] So what?
+[3:01] So she is going to do is present
+[3:03] and explain question one and direct
+[3:04] it to one of the panelists and then
+[3:07] he's going to invite responses
+[3:09] from all the other panelists.
+[3:11] And then from after hearing from our
+[3:15] panelists, we want to invite you the
+[3:16] audience to participate in.
+[3:17] So as you're listening to this question,
+[3:20] one in the panelists,
+[3:22] you're welcome to submit your your
+[3:24] cues and days.
+[3:24] On the panel on the right of your
+[3:28] screen and then and then at the end.
+[3:31] Well towards the end.
+[3:32] Then sushi will select and sequence
+[3:34] the questions that best fit the
+[3:37] flow and the and the purpose
+[3:38] of of of round one question.
+[3:40] One can you show that and so and so
+[3:43] and then following audience questions
+[3:45] you can go to the next one we want
+[3:48] to have a polling question and the
+[3:50] idea is just a yes no question.
+[3:52] It's related to round.
+[3:54] One,
+[3:54] and it's really to give feedback to
+[3:56] the panelists on how well they're
+[3:59] articulating their their their cases.
+[4:01] And so then we'll move on to round two.
+[4:04] You can do that,
+[4:05] and same sort of format sushi
+[4:07] will pose a question.
+[4:08] The panelists will address.
+[4:09] It will be an opportunity for audience Q&amp;amp;A.
+[4:12] And then we'll have another poll,
+[4:15] and then we'll move into
+[4:17] the final round round 3.
+[4:19] Same format question to the panelists.
+[4:22] Invite responses engage the audience
+[4:24] on some Q&amp;amp;A and then a final poll.
+[4:28] And then after that you can like
+[4:31] one more time will have a a
+[4:34] formal closure of the session.
+[4:36] Will be mindful of the time and
+[4:38] pay attention and if it if the
+[4:41] time permits we might be able to
+[4:43] do some additional questions at
+[4:45] the end of the at the session.
+[4:47] So I think with that I am going
+[4:50] to stop sharing and I'm going
+[4:52] to turn it back over to Sushil.
+[4:55] This session builds on the outcomes
+[4:58] of the series of international
+[4:59] workshops held in 2020 by researchers
+[5:03] from Halden in Norway.
+[5:05] That session was focused on understanding
+[5:07] the state of the art and the safety
+[5:09] assurance and digital safety systems.
+[5:10] One of the limitations identified
+[5:12] in those workshops was the ability
+[5:15] to evaluate the hazard analysis
+[5:17] of a digital safety system.
+[5:19] This session drills down to
+[5:21] understand those limitations through
+[5:22] a sequence of three questions.
+[5:24] This is a research oriented session.
+[5:28] Mind you, there is nothing,
+[5:31] no direct connection with
+[5:33] regulation regulatory practices.
+[5:36] We are here to learn about
+[5:37] the state of knowledge.
+[5:49] The questions are focused on a small
+[5:51] subset of the real world problems.
+[5:54] To make the research manageable
+[5:56] and to fit within the 90 minute
+[5:58] time limit of this session,
+[6:00] and I've lost already lost
+[6:02] 10 minutes out of that.
+[6:04] The context is set via this use case.
+[6:06] Digital upgrades of reactor protection
+[6:09] systems or operating reactors.
+[6:11] The reactive protection function.
+[6:14] Is a Boolean function.
+[6:15] Drop the control rods and
+[6:17] demanded combinatorial logic.
+[6:19] Computationally much simpler than safety
+[6:20] functions in the auto or aviation sectors.
+[6:23] The loss of concern is the loss of
+[6:25] the reactive protection function
+[6:26] than any condition that can lead
+[6:28] to that loss is the hazard,
+[6:29] the concern the causes are concerned
+[6:31] our systemic causes rather than
+[6:34] random hardware failures such as now
+[6:36] just go through this list quickly.
+[6:41] In any combination of relevant hazard
+[6:44] analysis methods is. Within the scope.
+[6:51] Within these confines,
+[6:53] take a look quick look at
+[6:55] this first question and I'll
+[6:57] revisit it later more slowly.
+[6:59] The terms design, diversity and
+[7:01] hazard analysis have different
+[7:03] meanings for different people.
+[7:05] We are going to limit the
+[7:07] excursion of these terms for the
+[7:09] limited scope of this session.
+[7:12] Design diversity for the purpose of this
+[7:15] session is described through this example.
+[7:17] Items he wanted 8/2 which maybe two
+[7:19] components or subsystems or systems
+[7:21] are performing the same function
+[7:23] and receiving the same inputs.
+[7:25] If both A1A2 are performing correctly,
+[7:28] their output should be the same.
+[7:29] A one in a two are successful diverse systems
+[7:32] if the same common cause does not degrade
+[7:35] the performance of both even and native.
+[7:37] For example, the same latent design defect
+[7:40] in both one and a two someone wanted
+[7:43] interaction between the item and it's.
+[7:45] Environment resulting from
+[7:47] unexpected signal pathways.
+[7:49] Unexpected propagation through
+[7:51] interconnections and want
+[7:53] degradation through shared resources,
+[7:56] shared memory, computing resources,
+[7:58] communication resources even does
+[8:00] not grade A2A2 does not degrade A1.
+[8:03] Independents are welcome to add
+[8:05] any other constraints to limit
+[8:07] the scope of their answers.
+[8:11] The Hazard analysis of interest
+[8:13] is shown using a reference model.
+[8:19] From IEEE standard 1012.
+[8:23] Requirements from the plant
+[8:25] level analysis drive.
+[8:26] The development and safety assurance
+[8:28] of a system in three activity streams.
+[8:30] The middle one and black is development,
+[8:33] the top one green is verification validation
+[8:35] and the bottom one red is safety.
+[8:38] Engineering hazard analysis may be performed
+[8:40] in any each of these activity streams.
+[8:43] Our focus is on the Hazard analysis
+[8:45] performed as a part of safety engineering.
+[8:47] The bottom red block.
+[8:50] Hazard analysis is performed at every
+[8:52] phase of the development process,
+[8:54] starting from the planning phase,
+[8:57] continuing to the concept phase,
+[8:59] analyzing the interactions between
+[9:00] the system and its environment there,
+[9:03] proceeding to the requirements phase,
+[9:04] then to the architecture phase,
+[9:06] and there may be many iterations in
+[9:08] these phases before clearing the
+[9:09] gate to advance to the next phase at
+[9:11] each phase has an analysis producer,
+[9:13] the safety constraints or requirements
+[9:15] for the next phase and also the
+[9:17] test cases for verification.
+[9:19] Detailed design.
+[9:20] Implementation testing first,
+[9:22] the system itself and then the system
+[9:25] integrated in its operating environment.
+[9:27] Now let us walk through question
+[9:29] one again to refresh your memory.
+[9:31] Can safety evaluation of a reactive
+[9:34] protection system based on state of the art.
+[9:36] Methods for Heather analysis be as
+[9:39] effective as the current practice
+[9:41] based on design diversity?
+[9:43] Please be brief. Bottom line, up front.
+[9:45] Ideally, yes, no answer to start with.
+[9:48] I'll introduce each panelist
+[9:49] when I invite this France.
+[9:52] And at this point I'm gonna share this
+[9:55] and invite the response from Matt Gibson.
+[9:58] Matt.
+[9:58] Get ready while I find your flight here.
+[10:03] What are you looking for?
+[10:05] Juicy out, it's like with which
+[10:07] I want to introduce you OK?
+[10:11] It's showing me only a few
+[10:13] windows that didn't fill me
+[10:15] the window I was looking for.
+[10:17] And now I'm there.
+[10:19] I can see all my windows.
+[10:22] And here you are.
+[10:26] Matt Gibson is the technical
+[10:28] executive at every 13 years there
+[10:31] leading the integrated Digital
+[10:33] Systems engineering Group portfolio
+[10:35] license control Systems engineer,
+[10:37] certified cyber security professional.
+[10:40] He's got more than 40 years
+[10:41] of broad digital alliance.
+[10:43] The systems experience,
+[10:44] including Hazard Analysis,
+[10:46] Fleet digital architect, role design,
+[10:49] implementation and support functions,
+[10:52] human factors engineering and cybersecurity.
+[10:55] Matt take it away.
+[11:00] Alright, thank you,
+[11:02] she'll appreciate you inviting
+[11:04] me to share our perspectives.
+[11:07] So for question one.
+[11:09] Oh, I don't want to disappoint you,
+[11:11] but I don't have a yes no answer for
+[11:14] that is the interesting question.
+[11:16] The answer based on our research is yes,
+[11:19] with some important clarifications.
+[11:21] You know the first one.
+[11:23] There's two clarifications,
+[11:24] only get two.
+[11:25] Your first one is, you know,
+[11:27] modern hazards and reliability
+[11:29] analysis combined with risk insights.
+[11:34] And use within a systems engineering process.
+[11:37] You can indeed demonstrate
+[11:39] a high safety assurance.
+[11:41] So these these structured messages
+[11:43] can reach a safety and security
+[11:45] and performance conclusion.
+[11:47] Create analytical evidence
+[11:49] to support that conclusion.
+[11:51] So they're sort of capable of doing that.
+[11:54] So our MP research on operational
+[11:58] experience data and on these analytical
+[12:01] methods and the combination of them.
+[12:04] Support this conclusion.
+[12:06] If we don't over several years.
+[12:08] So the goal of these methods
+[12:10] is not to eliminate diversity.
+[12:14] But rather to find the right combination
+[12:17] of design characteristics within
+[12:19] and external to the iron C function
+[12:22] that will deliver the needed safety,
+[12:26] security and functionality.
+[12:27] So it's a holistic thing.
+[12:30] Alright, this may include diversity at
+[12:33] one or more levels of the facility.
+[12:35] Design is indicated by
+[12:37] the analytical methods,
+[12:39] so you know visualize the decomposition,
+[12:41] be compensate decision stat.
+[12:43] Now where where you put diversity
+[12:45] and why you put it there.
+[12:46] In which part of the stack really makes
+[12:49] a difference on the effectiveness
+[12:51] and appropriateness of that.
+[12:53] The second clarification.
+[12:54] I want to get to.
+[12:57] Is they expect to use word comparable?
+[13:00] So the expectation of comparability
+[13:03] to the existing methods shouldn't
+[13:05] be the exact objective of looking
+[13:07] at these new methods,
+[13:09] because these new in in in messages
+[13:12] quite innovative in a lot of ways and
+[13:14] should be judged on their own merit.
+[13:16] 'cause they made EM and they may
+[13:19] be demonstrated to be superior to
+[13:21] the comp roaches in all aspects
+[13:23] of efficiency and safety.
+[13:25] So that's something we can't.
+[13:26] We can't assume what we do now
+[13:29] is is the gold standard.
+[13:31] Deterministic, you know diversity,
+[13:33] you know, saying hey, I'm going to be.
+[13:35] I'm gonna do these set things with this set.
+[13:38] Redundancy is not necessarily
+[13:40] a sound position.
+[13:41] You know,
+[13:42] we looked at a lot of research into that,
+[13:44] and there's.
+[13:45] The There there's not a lot of real good
+[13:49] experiments that support the validity.
+[13:52] You know that really is a good idea
+[13:54] in in all circumstances certain.
+[13:56] Certainly in a risk informed area, but not.
+[13:59] Not in all circumstances, alright,
+[14:01] So what you can do when you say it's
+[14:03] gotta be diverse a certain way and
+[14:05] it's gotta be redone in a certain
+[14:06] way is you now make that the design.
+[14:09] And you may divert.
+[14:12] Your systems engineering analysis
+[14:14] away from things that could result in.
+[14:17] Emergent behavior later on the
+[14:20] system running. So well.
+[14:24] I think that you know your modern hazards
+[14:26] in the lobby analysis provide a better
+[14:28] understanding of the safety function
+[14:30] and they can ensure safety and security.
+[14:34] In a more efficient and technically
+[14:36] sound manner. That's that's what I
+[14:38] would say about thank you, Matt.
+[14:40] Thank you. I'd like to ask Mark
+[14:44] for Nokia of General Motors,
+[14:46] so GM has a lot of experience with
+[14:49] safety critical systems and vehicles.
+[14:51] Any particular example that you can
+[14:53] share with us after I introduce you?
+[14:58] Mark is a GM technical fellow,
+[15:00] GM technical Technical Fellow is the
+[15:02] highest position in the technical
+[15:04] ladder in General Motors comparable
+[15:06] to the senior technical advisor
+[15:08] position in the federal government.
+[15:13] He's the principal system safety engineer
+[15:15] for all GM propulsion systems worldwide.
+[15:18] Over 20 awarded parents Masters
+[15:20] in Engineering Sciences from RPI,
+[15:23] Bachelors in Mechanical
+[15:24] engineering from Purdue.
+[15:25] Both excellent engineering schools.
+[15:27] Professional engineer in
+[15:28] the state of Michigan.
+[15:29] Expert Systems engineering professional.
+[15:32] Recognized by impulse.
+[15:34] He chaired the task force for SAGE 3187,
+[15:38] recommended practice for applying
+[15:41] system theoretic process analysis or
+[15:43] STP to automotive applications mark.
+[15:49] Hello. Good afternoon,
+[15:52] good evening, good morning.
+[15:54] Depending on where you might be.
+[15:56] And I'm mark for Nokia and I have a a
+[16:00] similar answer to what Matt expressed I.
+[16:04] I think it's a qualified yes for me.
+[16:06] There are caveats along the way as always,
+[16:10] but one thing that I can talk about
+[16:13] within the automotive industry is
+[16:15] sometimes the idea of diversity or
+[16:17] basically redundancy is not an option.
+[16:20] We have a lot of.
+[16:24] It's expensive to do things and it's
+[16:27] expensive to package and produce
+[16:30] and implement redundant systems.
+[16:32] In all of the safety critical.
+[16:36] Systems that we have to manage so one
+[16:39] of the examples I have is looking at.
+[16:42] A and I'll share my screen here.
+[16:47] Looking at. Uhm?
+[16:52] I'll make it. Big like that
+[16:56] and hopefully you can see.
+[16:58] This is a component of.
+[17:04] Electronic throttle control.
+[17:06] Device, So what happens is in the
+[17:09] the old days that I can remember you
+[17:12] used to have a pedal mechanical lever
+[17:14] hooked up to the throttle itself.
+[17:16] Do you press the pedal of mechanical linkage?
+[17:19] Would open the butterfly valve and you'd
+[17:21] go faster or slower depending on how it is.
+[17:24] And so we replaced that oh 25
+[17:28] years ago at General Motors,
+[17:30] maybe a little longer with.
+[17:32] A motor controlled system and you
+[17:34] can read the text down below.
+[17:36] I'm not going to read it for you, but.
+[17:38] It has a lot of advantages to do.
+[17:42] Over a mechanical linkage gives us
+[17:44] a lot more latitudes with a lot more
+[17:46] features that we can accommodate,
+[17:48] so in essence it's throttled by wire.
+[17:50] Now the issue is,
+[17:51] what do you do with the control
+[17:53] system that misbehaves?
+[17:55] So should I put a second throttle
+[17:58] body in there?
+[17:59] Should I put a second motor in?
+[18:00] Should I put a second throttle
+[18:03] position sensor?
+[18:04] You know,
+[18:04] in in our world,
+[18:05] every time we add something we also
+[18:07] add the risk that that will fail too,
+[18:09] and So what we do is we end up.
+[18:13] Get my mouse here.
+[18:16] We end up dealing with more of a watchdog
+[18:18] approach that you'll see in the center.
+[18:19] The CPU is going to do the processing.
+[18:22] The watchdog processor is an
+[18:25] independent parallel device that
+[18:26] will keep an eye on what the
+[18:29] central processor is doing as far
+[18:31] as its controls of the motor,
+[18:33] and therefore if we see something
+[18:36] misbehaving or unexpected,
+[18:37] the watchdog can actually pull the plug on
+[18:41] the CPU and return us to an idle condition.
+[18:44] And the very simple diagram
+[18:46] looks like this to go through,
+[18:49] so we have pedal sensors.
+[18:50] Something figures out what
+[18:52] the pedal is doing.
+[18:54] Something then says position the
+[18:56] throttle this way that's the request,
+[18:58] the throttle.
+[18:59] Execution goes out for command,
+[19:03] but then we look at basically
+[19:05] very simple things like.
+[19:06] The request was made and
+[19:08] the position was commanded.
+[19:10] How do those match up if they
+[19:11] agree within a certain tolerance?
+[19:13] Things are good, if not,
+[19:14] the watchdog will shut it down.
+[19:17] And we've done millions
+[19:19] of vehicles like this,
+[19:20] and so I think there's a fairly
+[19:23] strong case that you can actually
+[19:25] achieve the level of safety integrity
+[19:28] you need without necessarily
+[19:30] having to have redundant systems.
+[19:32] Just an example here.
+[19:34] So I'll turn it over to the next presenter.
+[19:44] And you're on mute susheel.
+[19:47] Thank you, Mark, you're welcome.
+[19:49] I'm going to request.
+[19:53] Captain Sham Mccoist so.
+[19:57] Captain mom quist.
+[19:58] Here's let me introduce you.
+[20:09] Captain Sham sham.
+[20:10] Almquist is a visiting instructor at
+[20:13] the Florida Institute of Technology
+[20:15] Masters degree in Human Factors.
+[20:17] Experienced, considered an expert in
+[20:20] aircraft accident investigations.
+[20:22] Active current pilot for Boeing
+[20:26] 7777 on international routes.
+[20:28] He's instructed in a variety of both
+[20:31] general aviation transport aircraft.
+[20:33] Numerous technical publications on
+[20:35] flight safety and Accident Investigation,
+[20:37] automation and human factors lead for
+[20:39] the commercial aviation safety teams.
+[20:41] Joint safety implementation team,
+[20:43] loss of Control,
+[20:44] Working Group and many such other
+[20:46] bodies that investigate safety
+[20:48] like the aircraft Safety state
+[20:50] Awareness Working group,
+[20:51] joint implementation measurement
+[20:53] and data analysis team.
+[20:55] He's a fellow of the Royal
+[20:58] Aeronautical Society.
+[20:59] Member of the Flight Safety
+[21:01] Foundation and yes,
+[21:02] a flight deck and handling quality
+[21:05] standards for transportation.
+[21:06] Transport.
+[21:07] Aircraft Committee sham.
+[21:11] Yes, I think you're still presenting there.
+[21:14] I don't have a slide for
+[21:16] this particular item, but.
+[21:18] The issue of the potential for common cause
+[21:23] failures even though you have diversity,
+[21:26] can be seen in examples as simple as
+[21:30] the Boeing Max experience that we had.
+[21:34] There's been several other aircraft
+[21:36] where the exact same thing was.
+[21:39] Implemented where the systems
+[21:41] were seemed to be diverse.
+[21:44] The problem turned out to be in
+[21:46] the requirements and those were
+[21:49] common throughout all the designs.
+[21:51] So even though you did have diversity.
+[21:54] In some of the designs,
+[21:55] in terms of redundancy.
+[21:58] They all lead to. A common. Uhm?
+[22:05] They they all lead to sorry though.
+[22:08] Lead to.
+[22:11] Common.
+[22:13] I guess you could say fault modes
+[22:16] that resulted in the accidents
+[22:19] and a large part of that was
+[22:21] that the human reaction to the.
+[22:26] To what they were saying and to the
+[22:29] complexity of the situation was not
+[22:31] fully accounted for in the standards,
+[22:35] and so we really ended up with some
+[22:37] accidents that could have been avoided.
+[22:40] Through a more robust hazard analysis method.
+[22:43] And diversity really had nothing
+[22:45] to do with it. They did,
+[22:47] it didn't change the outcome at all.
+[22:54] I can't hear you.
+[22:57] You're muted sucia.
+[23:01] Thank you sham. I'm gonna request.
+[23:05] But chart. Well. I'm going to ask for
+[23:10] your answer based on your experience
+[23:12] at trying to reduce you. OK.
+[23:21] Well, there's a masters in computer
+[23:24] science software engineering.
+[23:26] And he's an ICINC engineer at Nuscale.
+[23:30] There were two eight years there.
+[23:32] And he has built his Inc.
+[23:34] Engineering skill on the foundation of
+[23:36] three years as senior engineer performing
+[23:39] safety evaluation for regulators.
+[23:41] Five years as control systems engineer
+[23:44] at Idaho National Labs advanced mixed
+[23:47] waste facility four years as test engineer
+[23:50] at INL'S Advanced Mixed Waste facility.
+[23:52] Five years in the steel industry as I and
+[23:55] C engineer and 15 years in the Navy as
+[23:58] electronic technician reactor operator.
+[24:00] So Paul,
+[24:01] what's your answer on your experience?
+[24:04] Well, thank you Sushil.
+[24:06] In my experience I I believe it is
+[24:11] technically feasible that we can use the
+[24:16] advanced and Advanced Hazard analysis.
+[24:19] Methodology in order to.
+[24:23] Assist if not completely eliminate
+[24:26] the divine design diversity.
+[24:31] The the design of the new scale
+[24:34] power reactor is such that we have.
+[24:37] We have very limited space.
+[24:38] It is a small modular reactor,
+[24:41] a fraction of the size of the existing
+[24:44] reactors that and as as a result of that
+[24:48] we had to limit what instrumentation,
+[24:53] what control devices we had
+[24:57] and part of that we did.
+[25:00] We used STP.
+[25:02] To analyze our module protection system.
+[25:06] And with the intent that.
+[25:11] The the analysis we used,
+[25:15] we ignored all of the.
+[25:19] Assistance of redundancy of diverse
+[25:22] design of single failure analysis.
+[25:29] 2. Optimize.
+[25:30] Each channel of of our monitoring
+[25:34] and control functions and I believe
+[25:38] we are very successful in that
+[25:41] we we began our analysis during
+[25:44] the during the planning stages,
+[25:47] carried it through conceptual design.
+[25:50] Detailed design and development of of.
+[25:56] The of our design solutions and
+[25:59] we continue to use it even even
+[26:02] now as we're going through the
+[26:05] process of our standard design
+[26:09] approval submission and.
+[26:13] I've given presentations at
+[26:18] the conference at MIT.
+[26:24] Where I was able to provide a
+[26:28] little bit more data to support.
+[26:31] Support my claims.
+[26:34] I didn't I I do have to.
+[26:36] I do have to agree with Matt and and Mark.
+[26:41] It does have to be taken with
+[26:44] the with some precautions.
+[26:48] It's it's not a panacea,
+[26:52] it it's not going to, you know.
+[26:55] Immediately solve all all the problems,
+[26:58] but judicious application
+[27:01] of proper hazard analysis.
+[27:05] Can significantly reduce the they the they.
+[27:12] Resource requirements for diverse.
+[27:17] Design diversity.
+[27:21] Thank you Paul. I'm not going to
+[27:25] call upon Professor Ellen Warsing.
+[27:29] And let me search the slide to introduce you.
+[27:40] Professor Watson has over 30 years
+[27:43] of experience in safety critical
+[27:46] software intensive systems.
+[27:48] Including development certification.
+[27:52] Industry academia collaborative research.
+[27:55] In many applications sectors,
+[27:57] auto, medical, nuclear.
+[28:02] Particularly in Canada,
+[28:04] the Darlington Nuclear Power plant
+[28:07] where digital safety system sort
+[28:10] of pioneered almost 3 decades ago.
+[28:13] He's run 15 years of software consulting
+[28:17] business over 19 years as a professor
+[28:20] at McMaster University in Canada.
+[28:23] Where in the past he had been director
+[28:26] of the Macmaster Center for Software
+[28:29] Certification and director for the
+[28:31] Software Quality Research Lab.
+[28:34] He's the founder and the first director
+[28:37] of the Software Certification Consortium.
+[28:40] Ellen
+[28:44] oops. So thanks very much
+[28:47] just getting my screen.
+[28:51] So thanks Tertile and thank
+[28:53] you for the invitation.
+[28:55] So I listened with interest,
+[28:57] but I think I'd already guessed
+[28:59] what people were going to say.
+[29:03] So I'm not sure if you can see the slides,
+[29:06] so I need slides for one reason,
+[29:09] mainly to remind me what I was going to say.
+[29:13] So hopefully they'll also help
+[29:16] people look at what I'm saying.
+[29:18] So my straight on say is
+[29:21] little bit different.
+[29:22] I think I'm gonna be the only
+[29:25] one here that says no outright.
+[29:28] Because I didn't give myself the chance to
+[29:31] say sometimes yes and sometimes no 'cause
+[29:34] as soon as I get into that situation,
+[29:36] I really wanna say no.
+[29:38] And I don't have anything bad to say
+[29:42] about modern hazard analysis methods.
+[29:45] I think everything I've heard
+[29:47] from the panelists has been true.
+[29:49] They've been fantastic improvements
+[29:52] in what we can do in hazard analysis.
+[29:55] I just didn't see that that was
+[29:58] the solution to the problem,
+[30:00] even if I assume a perfect hazard analysis,
+[30:03] I think there is a role for
+[30:06] design diversity to play in.
+[30:08] Being able to assure a safe system
+[30:10] and a lot of my research is related
+[30:14] to safety assurance producing
+[30:16] assurance cases and trying to do that
+[30:19] without the design diversity in there
+[30:21] turns out to be quite difficult.
+[30:23] In fact, so far we haven't done it.
+[30:26] So to tell you where I'm coming from in
+[30:29] terms of assumptions and experience.
+[30:32] So when I do safety assurance,
+[30:35] or when anyone does it think it's
+[30:38] most effective and I I'm heard
+[30:40] from the panelists that they were
+[30:42] thinking the same thing.
+[30:43] It's done before and during
+[30:45] development of the system,
+[30:46] not after the development
+[30:48] you plan for it to be safe,
+[30:50] so you use the safety assurance to
+[30:53] sort of evaluate the development of
+[30:55] the system as well as the outcome.
+[30:58] And what we're interested in
+[31:00] is people process and product.
+[31:02] And showing that all hazards were
+[31:05] eliminated or adequately mitigated
+[31:07] is just not enough to show that
+[31:09] the system is safe.
+[31:10] One of the things that we found in
+[31:13] practice is you need to show that
+[31:16] the system delivers the behavior
+[31:18] that was expected.
+[31:19] If it doesn't deliver the behavior
+[31:21] that was expected,
+[31:22] then people find work arounds and
+[31:25] those work arounds quite often
+[31:26] disturb the safety that you've
+[31:28] carefully built into it.
+[31:30] So why do we want those design diversity?
+[31:33] And I think people have already mentioned it.
+[31:36] We avoid systemic failures or we hope
+[31:38] that we can avoid systemic failures
+[31:41] in constructing and implementing the safety.
+[31:44] So what I'd like to do is have a look at.
+[31:49] Something that was done on Darlington,
+[31:51] so she'll mention Darlington.
+[31:52] This is what we did.
+[31:54] We actually did have two diverse systems,
+[31:57] but related to.
+[32:01] What I think that someone said earlier.
+[32:04] I think it was shame this started at the very
+[32:10] top level of doing the development.
+[32:13] So right from the goal level requirements
+[32:16] and we started introducing diversity.
+[32:20] So in fact, why do we want to do this?
+[32:23] It turns out that we make mistakes
+[32:26] when there is complexity in the
+[32:29] systems and what we can do is try
+[32:31] and use diversity to have complexity
+[32:34] in different parts of the systems.
+[32:36] Now I don't have time to go into detail here,
+[32:39] but when we planned this we actually
+[32:42] had different complexity in different
+[32:45] parts of these systems and the
+[32:47] reasoning behind that is there was
+[32:50] less chance than of having systemic
+[32:52] errors that link both systems.
+[32:56] So why do we want design diversity?
+[32:59] So we have quite a lot of anecdotal evidence
+[33:02] and very little experimental evidence.
+[33:05] There's no way I can sit here and
+[33:07] say I can prove that it's necessary.
+[33:10] I also haven't managed to prove
+[33:12] it is not necessary.
+[33:14] So, in a nutshell,
+[33:16] my question is,
+[33:17] would it be irresponsible not to
+[33:19] use it when we don't have something
+[33:22] definitive in terms of an answer?
+[33:24] And I'll stop this issue.
+[33:29] Thank you, Ellen. Oops.
+[33:37] I'm going to request Doctor John Thomas next.
+[33:44] And let me introduce John.
+[33:50] He's the executive director at the MIT
+[33:53] Partnership for Systems approaches to
+[33:55] assist safety and security, and the
+[33:58] MIT Safety and Cybersecurity Research.
+[34:01] He's the Co director,
+[34:03] along with Professor Nancy Leveson
+[34:05] of the MIT Engineering Systems Lab.
+[34:08] And he has affiliations with other labs.
+[34:11] Very interdisciplinary person safety
+[34:13] and security, lab systems engineering,
+[34:16] software engineering, complex systems.
+[34:19] He has, again multidisciplinary
+[34:21] teaching interests.
+[34:22] Systems engineering,
+[34:23] which includes safety critical systems,
+[34:26] cyber physical systems,
+[34:27] automation and control systems,
+[34:30] requirements engineering and human
+[34:32] centered software engineering which
+[34:34] includes user interface design.
+[34:39] John is. Participated in research
+[34:44] with industry collaborative research
+[34:47] in many sectors, automotive aviation,
+[34:51] outer space, in nuclear.
+[34:55] And in some of these application sectors,
+[34:57] he's also contributed to the
+[34:59] development standards there, John.
+[35:04] Perfect thank you.
+[35:07] Well, my short answer is yes.
+[35:10] I think that we can use state of
+[35:14] the art hazard analysis methods to
+[35:17] provide a unique benefit that is not
+[35:21] provided by design diversity alone.
+[35:24] Now I I think I actually agreed with a lot
+[35:27] of the previous presenter who said no,
+[35:30] but I'm reading the question a
+[35:32] little differently when I say yes,
+[35:34] and when I listen to all the
+[35:36] other presenters say yes,
+[35:38] I did not hear an argument to eliminate
+[35:41] design diversity or things like redundancy.
+[35:44] I think that's you're going to be
+[35:46] hard pressed to find someone who
+[35:48] argues that we can eliminate across
+[35:50] the board design diversity and that
+[35:52] does not play a role in in safety and.
+[35:54] And what we need to achieve but.
+[35:57] There is a problem.
+[35:59] I also think there is sound evidence
+[36:02] that design diversity is not enough.
+[36:05] So it's not necessarily an either or pick.
+[36:08] Pick an apple or an orange.
+[36:10] I think there is a role for both.
+[36:13] Both of these. Let me share my screen.
+[36:20] But bottom line up front,
+[36:22] some state of the art hazard
+[36:24] analysis methods have been proven
+[36:26] to identify systemic methods,
+[36:28] and some are better than others.
+[36:31] We're talking about things
+[36:33] like engineering deficiencies,
+[36:34] human interactions that aren't
+[36:36] otherwise conceived and and identified
+[36:39] and addressed flawed requirements
+[36:41] that aren't otherwise detected and
+[36:44] prevented complex interactions
+[36:45] that aren't obvious to you.
+[36:48] This is a unique domain of state
+[36:50] of the art hazard analysis methods
+[36:53] and design diversity has not been
+[36:56] shown to solve this satisfactorily,
+[36:59] as I think all of the presenters
+[37:03] would agree 10 years of evaluations
+[37:06] and trials in the nuclear industry
+[37:08] have demonstrated benefit from
+[37:10] state of the art hazard analysis.
+[37:13] Methods for for these areas.
+[37:16] Now I'm using the word some here because.
+[37:18] I I don't want to be misunderstood.
+[37:20] There are a lot of hazard analysis methods.
+[37:22] Some are better than others.
+[37:23] Some have more evidence than others.
+[37:25] I'm not talking about,
+[37:25] all I can't make that blanket statement.
+[37:30] I'll throw in an example.
+[37:32] From the software.
+[37:34] Shut up software development
+[37:36] development on the space shuttle.
+[37:38] They actually used a similar approach.
+[37:41] What it was this 40 years ago to what's
+[37:43] being proposed today in nuclear they
+[37:45] were 40 years ahead of the game at NASA.
+[37:48] They used multiple redundant computers,
+[37:50] a backup flight system that is independent
+[37:53] from 4 redundant primary flight
+[37:55] systems with similar functionality's
+[37:57] to get US home if we need to.
+[37:58] So we've got five computers.
+[37:59] One of them is diverse from the other four.
+[38:01] We're talking with different software code,
+[38:02] different departments,
+[38:03] different programmers.
+[38:04] Different contractors in case
+[38:05] culture has something to do with
+[38:07] different development environments,
+[38:08] different configuration management
+[38:09] system across the board and the very
+[38:12] first launch had to be scrubbed because
+[38:14] the backup computer which is developed
+[38:16] by team A couldn't be synchronized with
+[38:18] the primary computer 'cause they had
+[38:20] different assumptions underlying and
+[38:21] different requirements and you kind of
+[38:23] figure out which one to believe in.
+[38:24] The whole thing had to be scrubbed.
+[38:25] So redundancy and diversity I
+[38:27] don't think is a silver bullet.
+[38:29] It does have a role to play,
+[38:31] but it has complexity and
+[38:33] complexity is almost there.
+[38:35] Root of the systems problem.
+[38:38] This is known as software diversity.
+[38:40] It's also known as N version programming,
+[38:42] and we have a very rich
+[38:44] scientific literature.
+[38:44] This started actually in the 70s,
+[38:47] and it's been studied very
+[38:48] hard in the 80s and 90s,
+[38:50] so we're talking about 30-40 fifty
+[38:51] year old idea and this I've got
+[38:54] quotes here from the scientific
+[38:55] studies started at the bottom.
+[38:57] The independence of assumption
+[38:58] of errors is fundamental to the
+[39:00] analysis of inversion programming.
+[39:01] Meaning software diversity does not hold.
+[39:04] Why doesn't it hold?
+[39:05] Because the independence is broken.
+[39:07] Even if you got separate teams,
+[39:08] separate requirements do
+[39:09] everything differently.
+[39:10] We're breaking the assumptions.
+[39:12] Independent teams still share these biases.
+[39:14] They share similar assumptions
+[39:15] that humans tend to make.
+[39:16] They share similar gaps in experiences.
+[39:19] The errors that we're seeing are not
+[39:21] uniformly and randomly distributed.
+[39:23] They tend to be clustered
+[39:25] around common edge cases,
+[39:26] common gaps in our experience of abnormal
+[39:29] behaviors that were not that familiar with,
+[39:31] leading to common faults.
+[39:33] Here's a nuclear example.
+[39:35] This is a real example.
+[39:36] I scrubbed the details so you can't read
+[39:38] this and figure out where this came from,
+[39:39] but this is an event that happened at
+[39:41] one of hundreds of events have happened
+[39:43] in the last 10 years in the nuclear industry.
+[39:46] We've got two different
+[39:47] supplier modules here,
+[39:48] highlighted in blue.
+[39:50] Different suppliers,
+[39:51] different requirements
+[39:52] that they each created.
+[39:54] It was seen as diverse according
+[39:55] to the reviewers at the time,
+[39:57] they were both reviewed,
+[39:58] both passed every check that we had
+[40:00] independent requirements and implementation.
+[40:02] It was tested and was put in
+[40:04] operation months later and this is
+[40:05] the nature of the problem, isn't it?
+[40:07] Months later we got Brandon interaction.
+[40:09] Nobody tested for,
+[40:10] nobody thought to check for,
+[40:12] and both suppliers made this
+[40:14] flaw made this mistake.
+[40:16] Both systems interacted in a brand new
+[40:18] way that was overlooked until it happened
+[40:20] in operation led to a significant event.
+[40:23] Notably, neither one of these failed,
+[40:26] so we're gonna go beyond the failure problem.
+[40:28] There was not a single failure,
+[40:30] and had they worked as intended by each
+[40:32] supplier and that was the problem.
+[40:34] The intention was wrong.
+[40:35] So the question is, can you stay or not?
+[40:37] Are they are hazardous methods reliably
+[40:40] and consistently identify these flaws
+[40:42] so STP is one of the methods I've been
+[40:44] tested on these cases over a dozen of
+[40:47] these cases from the nuclear industry
+[40:49] using nuclear teams of engineers
+[40:51] who learn the process applied it
+[40:53] compared to previous teams who had
+[40:55] applied other methods without the
+[40:56] state of the Art House analysis,
+[40:58] and the answer is yes,
+[41:00] the empirical evidence exists,
+[41:02] and the answer is yes,
+[41:04] these new methods are effective.
+[41:06] The old view is sort of.
+[41:08] You know these are random
+[41:09] problems that happen.
+[41:10] The world is full of only random problems,
+[41:13] and if as long as we have enough diversity,
+[41:16] we're we're good.
+[41:16] I mean, that is part of the problem,
+[41:19] but I strongly disagree that
+[41:20] that's the whole problem.
+[41:22] I think we've got very strong evidence
+[41:24] that shows it's not the whole problem.
+[41:26] The systems view is.
+[41:27] It's not all about components and
+[41:29] combinations of things randomly misbehaving.
+[41:31] It's about the interactions between them.
+[41:34] The common assumptions and how these
+[41:36] are going to have common causes.
+[41:39] Between diverse equipment,
+[41:40] new scale,
+[41:41] the talker on the call right now Paul
+[41:45] Bouchard did this in his company.
+[41:47] This is data from his organization
+[41:49] that he's presented the new Hazard
+[41:51] analysis methods had some overlap in
+[41:53] green with the kind of things that
+[41:55] we catch with a diverse approach.
+[41:57] But we have brand new contributions to
+[42:00] hazards and loss scenarios that are
+[42:04] not identifiable with in preventable,
+[42:06] not preventable.
+[42:07] That's what these numbers are.
+[42:09] For the preventions that were
+[42:11] missing without a state of the art
+[42:13] Hazard analysis method like STP,
+[42:15] this was submitted to the NRC by the way,
+[42:17] as a part of the safety assessment,
+[42:19] and it was approved.
+[42:21] Breyer did this evaluation of
+[42:22] what the bottom line here is.
+[42:24] 44% of the results from Hazard analysis
+[42:26] overlap with what they could identify
+[42:29] today with traditional techniques,
+[42:31] but 19% were identified
+[42:33] earlier with Hazard analysis,
+[42:36] which is very important and
+[42:39] 37% were identified only with
+[42:41] state of the Hazard analysis.
+[42:42] Methods are overlooked with
+[42:44] this assumption that diversity
+[42:46] is going to solve a problem.
+[42:48] Nobody caught it anywhere,
+[42:50] and until these events start to happen.
+[42:52] There are safety standards that are
+[42:55] accepted worldwide based on this
+[42:57] concept of using state of the art
+[43:00] hazard analysis to complement the
+[43:02] traditional redundancy and diversity
+[43:05] approach, and it's necessary.
+[43:06] This is a picture from the standard
+[43:09] ISO 21448 which shows this common
+[43:12] engineering concept of unknown unknowns.
+[43:14] It shows that we need hazard
+[43:16] analysis to shift or minimize
+[43:18] the amount of unknown unknowns.
+[43:20] That's the unique domain of
+[43:22] these hazard analysis methods.
+[43:24] You don't get that by throwing diversity at.
+[43:27] The problem with that, I'll end thank you.
+[43:31] John, yes, there's a question.
+[43:36] And I'm gonna read this too for
+[43:39] everyone benefiting benefit.
+[43:42] Diversity I'm reading the
+[43:44] question verbatim diversity is.
+[43:48] Is the measure? To address all the
+[43:51] things that you cannot think of.
+[43:54] To say that you do not need diversity
+[43:57] means that you think there's
+[43:59] nothing you did not think of.
+[44:02] But since all systems and how they're used,
+[44:06] evolve or change overtime,
+[44:09] is this not an impossible assertion?
+[44:13] John, can you?
+[44:15] I'm parsing the question,
+[44:17] what is the impossible assertion?
+[44:21] Well the question the the
+[44:24] gentleman who personally sent the
+[44:27] question has a view of diversity.
+[44:30] And that view is that it's the
+[44:32] measured uses the word measure.
+[44:33] Maybe not intended,
+[44:34] but diversity is the measure to address
+[44:37] all the things that you cannot think of.
+[44:41] To say that you do not need diversity
+[44:44] means that you think there is
+[44:46] nothing that you did not think of.
+[44:48] But since all systems and how they
+[44:51] are used evolve or change overtime,
+[44:54] is this not an impossible assertion?
+[44:57] So the claim assertion is that
+[45:00] that we do not need diversity.
+[45:04] I, I think nobody is saying that we we can't,
+[45:08] that diversity is is irrelevant.
+[45:11] Diversity is. It that that we don't want,
+[45:16] for example, you know diverse
+[45:20] components in in providing a function.
+[45:24] I, I think every industry has diversity,
+[45:29] but every industry outside nuclear recognizes
+[45:32] that diversity is only part of the problem.
+[45:36] We do not have perfect measures of diversity,
+[45:40] which is part of the problem.
+[45:41] We have a history of believing that these
+[45:44] components are diverse and then we have
+[45:46] an event and discover we were wrong.
+[45:48] They're not diverse.
+[45:49] We there was something in common that
+[45:52] nobody knew about and the solution.
+[45:54] In other industries has been hazard analysis.
+[46:00] It's the solution to complement
+[46:01] diversity in it and you get you
+[46:03] can think of it as thank you. John.
+[46:05] You made the main point that you
+[46:08] aren't advocating total elimination.
+[46:10] I see that Matt would like to say something.
+[46:14] May I please go ahead?
+[46:17] Yes.
+[46:19] Good discussion,
+[46:20] I do want to come back around to that
+[46:24] hazard analysis and the use of it
+[46:27] and diversity need a context, right?
+[46:29] So it when we're discussing hazard analysis,
+[46:33] we run the risk of discussing
+[46:35] it way too narrowly.
+[46:37] Alright, that's kind of maybe what
+[46:39] we're hearing here because.
+[46:42] You you really have to use these
+[46:46] habit analysis message in context.
+[46:49] Because along with the risk
+[46:51] analysis and reliability analysis,
+[46:53] we want overall engineering process.
+[46:55] That's the only way you can use it.
+[46:57] Hazardous analysis is diagnostic,
+[46:59] it finds problems with your design.
+[47:02] You didn't have to take that
+[47:04] insight and change your design.
+[47:06] If your design requires diversity
+[47:08] to be adequately reliable,
+[47:10] then so be it.
+[47:11] But it can be at different levels
+[47:13] of the systems that you can have
+[47:15] a a mechanical thing over here
+[47:17] that's not related to your system.
+[47:19] It provides the necessary reliability
+[47:21] total system reliability to
+[47:23] achieve its mission objective.
+[47:25] Under all circumstances,
+[47:27] we've got to get to a holistic
+[47:29] engineering view, not a very narrow.
+[47:31] You know, like this is this,
+[47:33] and you know, I,
+[47:34] I just I just want us to think
+[47:36] about that a little more broadly.
+[47:38] Thank you, thank you Matt.
+[47:41] So there were a few other questions from
+[47:44] the audience, but they fall into these
+[47:48] topic of the subsequent questions, so I'm
+[47:52] going to defer answering those bringing
+[47:54] up those questions from the audience.
+[47:58] I'd like to now conclude the
+[48:01] discussion on question one. Stephanie.
+[48:03] Over to you for the first bowl.
+[48:07] OK, so I think we're gonna Spencer.
+[48:11] You'll show the pole in the the
+[48:14] audience should see the the pole.
+[48:21] OK. And can you give us a sense for
+[48:26] and so we're asking the audience
+[48:28] to shield the same similar question
+[48:30] we asked the panel members and
+[48:32] and so looks like 6040 split.
+[48:37] Spencer, can you tell if the?
+[48:40] A rate of return is is is
+[48:43] that is slowing down.
+[48:53] OK, so let's let's close the poll.
+[48:56] And Sushil you'll use that information
+[48:59] as you move into round two,
+[49:02] and that has his hand raised.
+[49:05] It just does something to everybody.
+[49:07] Keep in mind when you're showing your slides,
+[49:09] there's about a 3 to 8 second delay
+[49:12] between that and when the people see it.
+[49:15] I'm getting Texas while we're
+[49:16] doing this and people saying I'm
+[49:18] not seeing this slide right.
+[49:20] So if we just bear that in mind when
+[49:22] we're talking from our slides is maybe
+[49:24] put the slide up a little bit or
+[49:27] figure something out about that delay,
+[49:29] because sometimes we're talking way
+[49:30] past your slides where people see him.
+[49:32] I think so. Anyway, thank you.
+[49:36] Good point alright.
+[49:37] Sushil you ready for round two
+[49:39] so can you give me the score?
+[49:41] I don't have that screen it looks
+[49:44] like oh it's changing it's going
+[49:47] 5050 now getting close to 5050.
+[49:55] We we did it end up.
+[49:58] It looks like 54% yes and 46% no.
+[50:07] Yeah, I don't know how real time
+[50:10] it is because the yeses don't
+[50:12] seem to be changing at all, so.
+[50:15] Sometimes it's good to close the poll
+[50:18] and then put the results up. Yes.
+[50:23] Sushil may be ready to for round two.
+[50:26] Yes, so apparently a good
+[50:31] part of our audience is.
+[50:35] Not as convinced as some
+[50:38] of our panelists are,
+[50:41] and we'd like to now.
+[50:45] Give give some more evidence to the
+[50:48] audience through this second question
+[50:51] and see if we can sway some minds.
+[50:58] The sufficient scientific evidence
+[51:00] exists to support the assertion that
+[51:02] the Hazard analysis can be evaluated
+[51:05] independently with consistency for
+[51:07] correctness and degree of completeness
+[51:09] needed to avoid design diversity.
+[51:12] For example, do independent verification
+[51:14] and validation methods exist so from
+[51:17] the audience during the discussion
+[51:19] on the first question, this was.
+[51:22] One of the questions that
+[51:24] came from the audience,
+[51:25] how do you perform an independent
+[51:28] envy of to ascertain the adequacy
+[51:31] of the quality of her analysis?
+[51:35] So. I'm going to.
+[51:42] Request Paul if he has anything to add here.
+[51:49] Wildwood chart. Yes, yes I do Sushil.
+[51:55] Kind of expanding on something that that
+[51:59] that Doctor Thomas presented like to share
+[52:04] the the context of the information from
+[52:09] newscale that that he showed when we.
+[52:13] When we performed our our analysis.
+[52:17] In STP, if you're not familiar, you you.
+[52:21] Analyze the functions of a system
+[52:24] rather than the components of a system,
+[52:28] and you look at you know what are the
+[52:31] various ways that a specific function can
+[52:35] can not perform what it's supposed to.
+[52:39] This this screen shows an example of
+[52:43] one of our safety constraints which was
+[52:48] developed from the analysis and what we
+[52:51] did was we built a a cross reference
+[52:55] that compared our the results of our
+[52:59] analysis with our existing requirements.
+[53:02] These particular ones were were early
+[53:06] on was the functional requirements.
+[53:10] Uh, essentially conceptual phase
+[53:13] and what we looked at.
+[53:15] We looked at the the different requirements,
+[53:18] whether or not they contributed to
+[53:21] satisfying the safety constraint
+[53:23] and then any any evaluation that
+[53:27] that was necessary to clarify.
+[53:30] That that contribution.
+[53:32] And the numbers we ended up with.
+[53:37] And this is.
+[53:40] Doctor Thomas should portion of this.
+[53:44] When we did our functional specifications,
+[53:49] we had a very relatively low number
+[53:53] of relationships between the safety
+[53:57] constraints and our existing requirements.
+[54:01] Very few that had more than 10 relationships,
+[54:05] more so with with five or less in
+[54:11] there was 8082 safety constraints.
+[54:14] That were identified that we showed no
+[54:19] relationships to any of our requirements.
+[54:22] We took the results of that
+[54:25] and rolled it into the the next
+[54:28] phase of design the the the.
+[54:31] The detailed design phase for our
+[54:34] protection system and when we.
+[54:39] Re performed the the the Cross reference
+[54:43] we we had a significantly larger
+[54:47] number of of relationships in total.
+[54:51] Many more with with multiple
+[54:55] greater than 10 relationships.
+[54:58] We were down to 20 safety constraints
+[55:03] that had no direct relationships.
+[55:06] And and again,
+[55:08] the the number 75 for five or less.
+[55:13] That's primarily because.
+[55:15] We improved that those numbers two to 10.
+[55:21] When we get to the divine
+[55:24] design solution phase again,
+[55:26] a dramatic increase in the
+[55:28] number of total relationships.
+[55:34] The the the one number that stood out
+[55:38] for for many people was the fact that
+[55:41] we still had 15 safety constraints
+[55:44] that had no direct relationships.
+[55:48] When we analyze those 15.
+[55:52] When we when we were performing the analysis,
+[55:55] we look not only at the
+[55:58] interrelationship between the the
+[56:00] various components within the system,
+[56:03] but we also looked at the interactions
+[56:07] with the operators and obviously we.
+[56:11] We're not at the point where
+[56:14] we can engineer operators,
+[56:16] and so those those 15 safety constraints.
+[56:23] Ended up being administrative in
+[56:26] nature and they were incorporated.
+[56:29] They've been incorporated into
+[56:31] our technical specifications,
+[56:34] operation procedures,
+[56:35] abnormal operation procedures and
+[56:39] so at least in in our experience.
+[56:45] We found a very clear.
+[56:50] Very clear evidence that.
+[56:53] It can be.
+[56:57] Shown in in real numbers what the the
+[57:02] impact of the Hazard analysis is.
+[57:06] So that's that's good.
+[57:08] The experiential data pool the
+[57:10] question really is if there
+[57:13] is a third party evaluator.
+[57:16] Or assessor or certifier.
+[57:20] They're mature, VNB methods for
+[57:25] that third party to evaluate.
+[57:29] And organisations Heather analysis
+[57:31] of a digital safety system.
+[57:33] I'd like to ask any other
+[57:35] panelists who might have.
+[57:37] The thing to contribute
+[57:40] to answer that question.
+[57:43] I I believe I can address
+[57:46] that one as well susheel.
+[57:48] We have within new scale we have
+[57:52] an independent verification design
+[57:55] group and they have been there.
+[57:59] They're in the process now of
+[58:02] performing their own hazard
+[58:04] analysis of the React Protection
+[58:07] Module protection system and.
+[58:12] I have yet to see the results of it.
+[58:14] I I have not been involved in it at all.
+[58:18] Which you know as as very,
+[58:21] very interested party is rather frustrating.
+[58:25] But I understand that the
+[58:28] need for independence.
+[58:30] And I I I feel that you know,
+[58:34] this could either you know a an
+[58:37] organization like this could either be
+[58:40] within an organization within General Motors,
+[58:43] which then Boeing or whoever,
+[58:46] or it could be an independent
+[58:49] third party organization.
+[58:50] And I I believe they would.
+[58:53] You know they would see similar results.
+[58:56] So your key idea is that they would perform
+[58:59] their own independent healthcare analysis.
+[59:01] Yes, that's correct.
+[59:02] OK, thank you Ellen.
+[59:04] You had your hand up and then you lowered it.
+[59:07] Well, it's not exactly on that topic,
+[59:10] it's just related to the discussion
+[59:12] before in terms of hold your horses.
+[59:15] On that we'll, we'll get to the other,
+[59:17] I just want to make it.
+[59:18] I don't mean question one.
+[59:20] I mean, what was Paul was saying before that?
+[59:23] OK, so related to the question
+[59:26] that you asked now?
+[59:28] Uhm?
+[59:29] I personally don't have any problem
+[59:32] with the experiments that are
+[59:35] going on in terms of showing how
+[59:38] effective STP is for instance.
+[59:40] I think it's great.
+[59:42] Going back to what John said earlier.
+[59:46] I thought that the question
+[59:48] really was whether we needed both
+[59:52] diversity and good hazard analysis.
+[59:55] And if you look at this.
+[59:58] Uhm?
+[59:59] One of the the great things that I,
+[1:00:02] I think that I like about STPA is
+[1:00:06] that it shows me feature interactions
+[1:00:09] which includes the environment.
+[1:00:11] So Paul was talking about the operator.
+[1:00:14] So what we've had is we've had good
+[1:00:17] analysis for feature operations
+[1:00:18] where the the at least interactions
+[1:00:21] where the feature interactions are
+[1:00:24] in the system that we're building.
+[1:00:26] These are feature interactions
+[1:00:28] outside the system we're building,
+[1:00:30] and that's what causes a whole
+[1:00:32] lot of our problems.
+[1:00:33] So the fact that STP and maybe
+[1:00:36] other hazard analysis I don't know,
+[1:00:38] but but the fact that we can do
+[1:00:41] things with that is a step in a
+[1:00:44] huge step in the right direction.
+[1:00:47] But if I interpret your question
+[1:00:51] slightly differently in terms of
+[1:00:54] is there experimental evidence?
+[1:00:56] That just using STP a means I
+[1:00:59] don't need diversity.
+[1:01:00] I don't think there is any.
+[1:01:04] So I know that everyone like John
+[1:01:07] says that that wasn't the question
+[1:01:09] that was the question you proposed.
+[1:01:13] Yeah, that's fair enough.
+[1:01:15] So here's the situation.
+[1:01:19] You folks were so interesting.
+[1:01:22] And had so much to offer that
+[1:01:25] we went way beyond our time
+[1:01:27] budget for all three questions,
+[1:01:29] so I'm going to drop the third
+[1:01:32] question and the third pole.
+[1:01:34] But there was an audience question that came
+[1:01:36] in that pertained to the third question.
+[1:01:39] And that was directed to Paul,
+[1:01:42] but I'm going to ask all of you
+[1:01:46] to think about that question.
+[1:01:49] That that came from the audience.
+[1:01:50] And that's about expertise.
+[1:01:54] What kind of expertise do you need
+[1:01:56] to get this kind of quality so upon
+[1:01:59] which chart showed some data and
+[1:02:01] some results that were impressive?
+[1:02:03] But is that expertise replicate able?
+[1:02:09] So. Who wants to take on that question?
+[1:02:17] Or I can start go ahead. Nat.
+[1:02:23] Your eyebrows for flicking.
+[1:02:25] I see John Welsh volunteers.
+[1:02:31] Let's go with him first. OK good.
+[1:02:34] Alright, so in answer to the.
+[1:02:39] Question. It absolutely does require
+[1:02:44] training and also facilitation,
+[1:02:46] particularly the first few times
+[1:02:49] until people get used to it I find.
+[1:02:53] Working with various organizations
+[1:02:55] and also students that I've been
+[1:02:59] working with that they'll it.
+[1:03:02] Depending on their background,
+[1:03:05] they have to be pulled back.
+[1:03:09] You know ontrak multiple
+[1:03:11] times during this discussion,
+[1:03:13] but after a while people start to
+[1:03:16] get it just takes a bit of time.
+[1:03:18] And of course.
+[1:03:19] We're able to get really,
+[1:03:22] really good results,
+[1:03:23] and I know that John Thomas,
+[1:03:26] you know, can talk to that more.
+[1:03:28] But even with people that don't
+[1:03:29] have subject matter expertise,
+[1:03:31] it's really amazing.
+[1:03:32] But of course,
+[1:03:33] subject matter expertise gains quite a bit.
+[1:03:36] I mean, there's no way to escape that,
+[1:03:38] but it's really.
+[1:03:41] You know what one of the things that
+[1:03:43] we're working on at Florida Tech is
+[1:03:46] creating a certificate program in these.
+[1:03:48] In these topics I know that was
+[1:03:49] something you wanted me to talk,
+[1:03:50] but I can.
+[1:03:51] I can hold off on that and let some
+[1:03:53] other people speak to this first.
+[1:03:58] You're muted. You made it.
+[1:04:03] Fashil hearing muted muted.
+[1:04:08] The shield.
+[1:04:11] Sushil your beauty.
+[1:04:14] We can't hear you sushi the mat.
+[1:04:17] I want to come back to you. OK, I'll be.
+[1:04:19] I'll be doing that I wanna add to what
+[1:04:22] Shim said OK we have to be careful
+[1:04:24] about the Maytag repairman problem.
+[1:04:27] OK so this is an
+[1:04:29] organizational problem right?
+[1:04:30] So you get people trained on STPA and
+[1:04:32] the other parts that go with that
+[1:04:33] 'cause they need to be engineers.
+[1:04:35] They need to be reliability analysis.
+[1:04:37] They need all that right?
+[1:04:38] Well if they don't do it regularly
+[1:04:41] they will atrophy so you get so.
+[1:04:43] So it's not something.
+[1:04:44] Like an organization wants to adopt
+[1:04:46] STP can't go out and say, well,
+[1:04:48] I'm gonna do STP on this project.
+[1:04:49] They're not gonna do it for two years.
+[1:04:51] They have to create a center of excellence
+[1:04:54] that doesn't regularly in order.
+[1:04:55] It's like playing baseball.
+[1:04:56] We all know the rules,
+[1:04:57] but we quit playing for two years golf.
+[1:05:00] My favorite, you know,
+[1:05:01] I can go way up and down in
+[1:05:03] that if I don't play red.
+[1:05:05] It's the same thing.
+[1:05:05] So I just want to add that to the,
+[1:05:07] you know,
+[1:05:08] the things we have to consider when
+[1:05:09] we adopted advanced techniques.
+[1:05:14] Thank you, Mayor John.
+[1:05:16] You wanted to. Say something.
+[1:05:18] Yeah, I do two questions.
+[1:05:21] Two and three are related in my mind.
+[1:05:23] Question two is about
+[1:05:24] evaluating the analysis.
+[1:05:25] Can we evaluate analysis
+[1:05:27] consistently in question?
+[1:05:28] Three is, do we know what
+[1:05:29] effects quality of the analysis?
+[1:05:31] So they're both really connected in my
+[1:05:33] mind and I want to address them together.
+[1:05:35] And as we discussed,
+[1:05:37] I'm getting a new appreciation
+[1:05:38] for the concepts here and
+[1:05:41] especially appreciate Alan
+[1:05:42] clarification that just was very,
+[1:05:44] very helpful.
+[1:05:47] So I think we've got a sort of consensus
+[1:05:49] that diversity enhancement analysis
+[1:05:52] offer contribute unique insights.
+[1:05:54] We need both. We can't get rid of them.
+[1:05:55] We can't eliminate
+[1:05:56] diversity across the board,
+[1:05:58] but we also know we can't have diversity.
+[1:06:02] Maybe on everything I know in aircraft
+[1:06:04] there are certain things with
+[1:06:05] physically you can't have diversity.
+[1:06:07] You don't want two actuators moving in
+[1:06:09] the same surface of an airplane wing,
+[1:06:11] 'cause that's that's just
+[1:06:13] a recipe for trouble.
+[1:06:14] So we forced to have one.
+[1:06:17] Jack screw in certain places
+[1:06:18] and other things like that.
+[1:06:19] So here's the question that that we're posed.
+[1:06:22] It says needed to avoid design diversity.
+[1:06:26] So looking at this slide with this example,
+[1:06:28] we know in hindsight their strategy
+[1:06:31] to use design diversity alone.
+[1:06:33] If you go to two different
+[1:06:35] suppliers didn't help the problem.
+[1:06:37] Both suppliers made the same assumption.
+[1:06:38] Nobody caught it,
+[1:06:39] everyone believed it was diverse at the time.
+[1:06:41] Which is more important than a hindsight
+[1:06:44] saying, yeah, but it wasn't really diverse.
+[1:06:45] That doesn't matter if they have no
+[1:06:47] way to figure that out at the time.
+[1:06:49] So on one hand,
+[1:06:50] before this problem caused an event,
+[1:06:53] what do we do?
+[1:06:55] Do we throw diversity at it
+[1:06:57] using the current approach?
+[1:06:59] Or do we throw hazard analysis at this?
+[1:07:02] I think the best answer is let's do both.
+[1:07:05] Let's take that off the table and then
+[1:07:07] we get to the heart of these questions.
+[1:07:09] You can't do both.
+[1:07:10] You got to choose one.
+[1:07:12] Do we throw out design diversity?
+[1:07:14] The traditional technique
+[1:07:15] for decades at this problem?
+[1:07:17] Or do we use hazard analysis?
+[1:07:18] Well, in this case we have one.
+[1:07:20] We have both halves of
+[1:07:22] the experiment conducted.
+[1:07:23] Actually, we have it factual answer for
+[1:07:25] this case and for dozens of others as well.
+[1:07:27] But let's just talk about this one.
+[1:07:29] The factual answer is.
+[1:07:31] They threw design diversity at it.
+[1:07:34] Right, they threw that approach.
+[1:07:37] They strive for design design diversity.
+[1:07:39] They evaluated design diversity.
+[1:07:41] They gave it a green light and
+[1:07:43] it didn't work.
+[1:07:44] They also took a set of blind
+[1:07:47] engineers and said,
+[1:07:49] let's evaluate the logic.
+[1:07:51] The functionality of this thing,
+[1:07:53] which by the way shared
+[1:07:54] among both of these is that.
+[1:07:55] Let's just evaluate the functionality
+[1:07:57] with shared functionality,
+[1:07:58] right? You could implement that
+[1:08:00] functionality in one module or in
+[1:08:01] two or three or whatever he said.
+[1:08:03] Let's get the functionality right using STP.
+[1:08:05] A hazard analysis using state has analysis
+[1:08:08] and what they showed is teams using to get.
+[1:08:13] One definition of the functionality right?
+[1:08:17] Were able to eliminate this problem
+[1:08:20] using hazard analysis alone.
+[1:08:22] And so if the team,
+[1:08:24] let's suppose the team had had
+[1:08:26] this choice on the table.
+[1:08:28] To put two diverse modules,
+[1:08:30] sort of blind or in the dark,
+[1:08:32] just give it to two suppliers and
+[1:08:34] hope there's no common assumptions.
+[1:08:36] Or we're the choice to give
+[1:08:38] them hazard analysis to do a
+[1:08:41] directed target analysis of flawed
+[1:08:43] assumptions that you
+[1:08:44] would make whether we're talking
+[1:08:46] one module or two or whatever,
+[1:08:49] and what we found is.
+[1:08:51] Hazard analysis found all the
+[1:08:54] problems that were encountered.
+[1:08:57] All the problems were caught with hazard
+[1:08:59] assets they could have, in hindsight,
+[1:09:01] gotten it right the first time.
+[1:09:05] Maybe without even get
+[1:09:07] paying for a supplier too,
+[1:09:08] because they had the definition of all the
+[1:09:11] logic and functionality and supplier one
+[1:09:13] that was necessary to get the job done.
+[1:09:16] So I think there is an argument.
+[1:09:19] That that this was tested.
+[1:09:22] The Hazard analysis was tested blind,
+[1:09:24] it caught the floss,
+[1:09:26] diversity was tested in
+[1:09:27] the natural experiment,
+[1:09:28] 'cause they did it for real and
+[1:09:30] it didn't catch the problem.
+[1:09:31] So I think the answer is a resounding
+[1:09:33] yes and this is just one case that
+[1:09:35] now part of this problem is how
+[1:09:37] do you review those assessments?
+[1:09:39] Someone does claims it's done.
+[1:09:41] How do you know they did it right?
+[1:09:44] Well, that's been tested as well.
+[1:09:47] It's part of these blind trials that have
+[1:09:49] been done across multiple nuclear utilities.
+[1:09:52] Multiple applications
+[1:09:53] you can see on the left.
+[1:09:55] I didn't.
+[1:09:55] Flaws that were identified.
+[1:09:57] What happened is all teams consistently.
+[1:10:01] Identified the exact I NC errors.
+[1:10:05] The exact common cause,
+[1:10:07] errors and failures that were
+[1:10:09] missed with diversity approach.
+[1:10:11] Sort of behind diversity approach.
+[1:10:13] The unmitigated human errors or
+[1:10:15] crime spots across the board.
+[1:10:17] And we're talking multiple
+[1:10:19] teams independent of each other.
+[1:10:22] Different geographic locations,
+[1:10:24] different backgrounds.
+[1:10:25] PRA experts participated,
+[1:10:26] although they weren't using PRA.
+[1:10:28] They just thought that way
+[1:10:30] digital I and C engineers.
+[1:10:31] Participate and other folks and
+[1:10:33] and every one of these was able
+[1:10:36] to show that they can reliably
+[1:10:38] use these methods to catch the
+[1:10:40] problems at doesn't mean perfection.
+[1:10:42] When I read this question,
+[1:10:44] I don't read this question saying do
+[1:10:46] we have scientific proof of perfection?
+[1:10:48] We don't have that for any method,
+[1:10:50] including how we evaluate diversity.
+[1:10:53] But relatively speaking,
+[1:10:55] relative to other methods,
+[1:10:57] does sufficient scientific evidence exist
+[1:11:00] to support the assertion that the quality.
+[1:11:03] Of the hazard analysis and the
+[1:11:05] conditions that affect it are known
+[1:11:08] to get useful consistent results.
+[1:11:10] Yes, that we can say yes.
+[1:11:12] Does it pass the bar of providing these
+[1:11:17] consistent results that are understood
+[1:11:20] well enough to provide quality,
+[1:11:22] yes.
+[1:11:23] Yeah, thank you, John.
+[1:11:25] There's another question from the audience.
+[1:11:28] Is qualitative hazard analysis sufficient
+[1:11:31] enough for the decision makings in
+[1:11:35] designing diversity and redundancy?
+[1:11:37] Will a quantitative approach like
+[1:11:41] reliability and consequence analysis,
+[1:11:43] be useful to support the decision making?
+[1:11:47] It would like to take that on the decision I.
+[1:11:50] I would say it depends a lot on the decision.
+[1:11:53] There are some decisions where a
+[1:11:56] probabilistic assessment is uniquely
+[1:11:58] positioned to give you a good answer.
+[1:12:01] But not all decisions found
+[1:12:04] a lot of decisions.
+[1:12:06] Don't get any answer from
+[1:12:08] a probabilistic approach,
+[1:12:09] or to get exactly the wrong answer,
+[1:12:11] and we have evidence we have
+[1:12:13] tons of OE in this industry.
+[1:12:16] They have shown that.
+[1:12:20] Mark, you had your hand up.
+[1:12:23] Yes, thanks I I just wanted to
+[1:12:25] comment on a couple things real quick.
+[1:12:28] One of the things that we found and
+[1:12:31] we use STP, a within General Motors,
+[1:12:34] especially for human machine.
+[1:12:37] Interactions and interaction is
+[1:12:40] the operative word, not interfaces,
+[1:12:43] but interactions and something that
+[1:12:45] I believe Paul said that you need to
+[1:12:49] analyze the functions and not the component.
+[1:12:52] Within GM we have a gigantic history of.
+[1:12:56] Dfma as as the way to demonstrate
+[1:13:00] adequate design integrity,
+[1:13:02] but those are all very failure based
+[1:13:06] approach and what happens is we
+[1:13:08] tend to focus on the components,
+[1:13:10] do those DM's and then we come
+[1:13:12] around and put all those parts on
+[1:13:14] a table and wonder why they don't
+[1:13:16] fit as a system or if they do fit,
+[1:13:18] why all of a sudden new behaviors,
+[1:13:21] emergent behaviors appear and
+[1:13:23] so this idea of having.
+[1:13:26] The analysis technique, like TPA.
+[1:13:34] You want to call it newer state of
+[1:13:36] the art approach isn't is an excellent
+[1:13:38] complement to that, you know,
+[1:13:40] we have some inertia within our culture that
+[1:13:43] if if I had the biggest lever in the world,
+[1:13:45] I could never get rid of Dmas
+[1:13:47] within General Motors and.
+[1:13:48] And that's really not my objective.
+[1:13:50] My objective is to supplement those
+[1:13:53] existing well known techniques with
+[1:13:56] newer techniques that can address a system,
+[1:14:00] a system level approach to
+[1:14:02] things early in the process.
+[1:14:04] When there are still a lot
+[1:14:07] of unknowns and so thank you.
+[1:14:09] Thank you, mark.
+[1:14:10] Thank you.
+[1:14:11] We are coming close to the end
+[1:14:14] of our allotted time,
+[1:14:15] so I want to read one more
+[1:14:17] question from the audience.
+[1:14:18] It is really a very similar to
+[1:14:21] a previously asked question,
+[1:14:22] but I want to honor the person
+[1:14:25] who asked the question.
+[1:14:26] By sending it to you again
+[1:14:30] just to make you aware how.
+[1:14:33] Significant this question is to our audience.
+[1:14:36] What evidence would suffice to
+[1:14:39] claim to satisfy the claim that
+[1:14:41] the people performing the hazard
+[1:14:44] analysis possess the right skills to
+[1:14:46] produce correct and complete results?
+[1:14:49] Chen
+[1:14:55] I think that the again we come back
+[1:14:58] to the need for training and center
+[1:15:01] isation I did want to mention just very
+[1:15:04] quickly that the use of the hazard
+[1:15:07] analysis method will at times point
+[1:15:10] you in the direction of redundancy.
+[1:15:12] In fact, that's part of what we're doing
+[1:15:14] when we're using it for aircraft design.
+[1:15:16] It's not like we're missing that it has.
+[1:15:18] Our analysis is actually highlighting
+[1:15:20] where we need to do that,
+[1:15:22] but also showing us where we don't need to.
+[1:15:25] But in terms of the system or the training,
+[1:15:29] it really is necessary.
+[1:15:33] You know we are in the process.
+[1:15:35] We've been hung up due to COVID of working
+[1:15:38] on a certificate program at the Florida
+[1:15:41] Institute of Technology or Florida Tech.
+[1:15:45] Uhm? Which is it? Again,
+[1:15:48] we've run into some administrative hurdles,
+[1:15:51] but some of the plans certificate
+[1:15:54] programs would include system
+[1:15:56] safety engineering staff,
+[1:15:58] the overview of theoretical version casts
+[1:16:01] or causal analysis using system theory,
+[1:16:04] S DPA and safety management system.
+[1:16:08] Approach and I'm not sure to
+[1:16:11] what extent the nuclear industry
+[1:16:13] uses safety management systems,
+[1:16:16] but there is a lot that can be done
+[1:16:19] with that as well as cyber security,
+[1:16:22] so it's something that might be
+[1:16:25] possibly a way forward for some of
+[1:16:27] the people where they aren't able
+[1:16:29] to enroll in a current you know,
+[1:16:31] masters or doctoral program.
+[1:16:34] Thank you Sam.
+[1:16:35] That is,
+[1:16:36] that is the kind of information
+[1:16:38] that question was looking for.
+[1:16:40] So that concludes the discussion
+[1:16:42] on question two.
+[1:16:44] You have actually answered Question
+[1:16:46] 3 as a part of this discussion jam.
+[1:16:49] So Stephanie over to you for the second pole.
+[1:16:54] OK, do we have time for a second poll?
+[1:16:56] If you can roll that out.
+[1:17:07] In the interest of time,
+[1:17:08] are we able to discuss while
+[1:17:10] folks are filling out the poll?
+[1:17:16] I think we just have a couple
+[1:17:18] minutes left so I just I.
+[1:17:19] I'd like to just focus on.
+[1:17:21] I'm not seeing any results.
+[1:17:24] I don't know if others can see,
+[1:17:25] but it just. There we go.
+[1:17:28] So to to remind folks,
+[1:17:30] can the requisite quality of
+[1:17:33] hazard analysis be evaluated
+[1:17:34] independently with consistency?
+[1:17:36] So positive response.
+[1:17:37] So you have been compelling,
+[1:17:40] and your your discussions today.
+[1:17:44] I do see it moving back and forth,
+[1:17:47] but I think I think we're pretty.
+[1:17:52] Pretty close. I don't.
+[1:17:55] I don't see any positive.
+[1:17:57] I don't see any. Yes is fluctuating,
+[1:17:59] so it's an interesting phenomenon.
+[1:18:03] Maybe, maybe markets the people who
+[1:18:05] believe it jump right in there and then.
+[1:18:08] It's the ones who are on the fence that
+[1:18:11] are are are calling in so so thanks thanks.
+[1:18:14] Thanks very much for participating in
+[1:18:16] the poll. Sushil, you need to give me
+[1:18:20] a sense for time if we need to move
+[1:18:23] on we should proceed to conclude.
+[1:18:24] Now I think so. I think so.
+[1:18:27] Mauricio, are you able to show that?
+[1:18:30] That slide. I'll stop sharing my screen.
+[1:18:34] What what's up?
+[1:18:35] There is the exact evidence that's
+[1:18:37] required by John applications.
+[1:18:48] Alright so so thank you everybody for
+[1:18:51] you know Mauricio Gutierrez and Sucio
+[1:18:54] and Paul Red stock for putting together
+[1:18:58] the session and I want to thank our
+[1:19:00] panelists in particular. Go ahead.
+[1:19:04] Mark Vinaccia and Schunnemunk West for
+[1:19:06] bringing us your knowledge from experience
+[1:19:09] is outside the nuclear application sector.
+[1:19:11] We have much to learn from you.
+[1:19:14] Doctor John Thomas and Professor Alan
+[1:19:17] West sing for bringing us knowledge from
+[1:19:20] your research across diverse application
+[1:19:23] sectors and Matt Gibson and Paul Buchart.
+[1:19:25] Thank you so much for being here and sharing
+[1:19:29] your knowledge in the nuclear field.
+[1:19:32] And of course our rec Technical Support
+[1:19:35] staff in the conference organizers
+[1:19:38] for making this session happen.
+[1:19:40] Thank you audience for your questions
+[1:19:44] and for participating in the polls.
+[1:19:47] And if you have any more insights that
+[1:19:49] you want to share with us, please,
+[1:19:51] there's a email there for Paul Red stock.
+[1:19:55] And with that I shall declare
+[1:19:57] the session closed.
+[1:19:58] Thank you all again for a great session.

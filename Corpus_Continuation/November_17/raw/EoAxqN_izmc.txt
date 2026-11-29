@@ -1,0 +1,1251 @@
+YouTube transcript
+Video ID: EoAxqN_izmc
+Language: en
+Captions: auto-generated
+
+[0:00] uh
+[0:01] um I'd like to welcome everybody to
+[0:03] another one of these communities of
+[0:05] practice seminars
+[0:07] um I am a member of the risk informed
+[0:10] performance-based principles and
+[0:11] policies committee uh the purpose of
+[0:14] rp3c is to help modernize ANS standards
+[0:18] and modernization has come to mean that
+[0:21] risk informed and performance-based
+[0:22] methods are employed to overcome the
+[0:25] difficulties that we all know about
+[0:26] purely deterministic and prescriptive
+[0:29] methods
+[0:30] we've been calling these methods our PD
+[0:32] approaches and this has received special
+[0:34] significance due to the enactment of the
+[0:37] nuclear energy Innovation and
+[0:39] modernization act
+[0:41] there's a lot of guidance available for
+[0:43] ibe approaches but most people have not
+[0:45] had reason to become familiar with this
+[0:47] guidance because conventional approach
+[0:48] is to dominate most things that we do
+[0:50] including standards development
+[0:52] I apologize for the background noise um
+[0:55] right now ANS can be considered a
+[0:56] Knowledge Center for RIPD information
+[0:59] and rp3cs initiated these communities of
+[1:02] practice webinars to enable
+[1:04] practitioners of these approaches to
+[1:05] share their knowledge and experience
+[1:08] today I'm very pleased to have Dennis
+[1:10] henneke of General Electric Hitachi to
+[1:13] present on risk-informed deterministic
+[1:16] safety analysis for the bwrx 300. Dennis
+[1:19] has been working in the area of pra and
+[1:21] safety assessment for 41 years including
+[1:24] 17 years at geh he's overseeing the
+[1:27] gehpra and safety analysis work for both
+[1:29] the bwx 300 and natrium plants and is
+[1:33] the ANS chair for jcrm
+[1:35] please welcome Dennis the floor is yours
+[1:41] thanks Ken
+[1:43] I see names on their old friends at
+[1:47] least no happier so that's uh
+[1:50] um and like Pat said if you have a short
+[1:52] question verification or whatever this
+[1:56] is production so
+[1:58] jump in during the call at any time
+[2:03] and then um
+[2:04] but if you have learned longer questions
+[2:06] we'll uh we'll wait till the end
+[2:09] um I'm the kind of senior person for GE
+[2:12] Hitachi for both bwrx 300 and natrium I
+[2:18] am on the the side on the tail on the
+[2:21] technical side of uh GH
+[2:24] um and uh we have a lot of people a
+[2:27] number of them on this call I think we
+[2:28] have
+[2:30] G that's called
+[2:33] um I I'm gonna be presenting their work
+[2:37] I'm sure all of them will be very proud
+[2:39] to talk up and uh and present their work
+[2:42] because about the X300
+[2:46] um so let me let me go through uh a
+[2:49] little bit uh just on the X300 first and
+[2:52] then get into the risk informed approach
+[2:55] talk a little bit about the iaea
+[2:56] approach some of you have maybe heard
+[2:58] heard me talk about this in other venues
+[3:00] and then talk about the safety strategy
+[3:04] that we're utilizing for both the
+[3:07] Darlington site in Canada for the X300
+[3:10] as well as the TVA site in in the US
+[3:13] with some uh some adjustments to meet
+[3:17] the U.S requirements
+[3:19] uh so the bwrx 300 is first and foremost
+[3:22] a Boiling Water Reactor so those who
+[3:25] aren't familiar with the boiler Water
+[3:27] Reactor
+[3:28] um it's a lower pressure reactor than a
+[3:31] pressurized water reactor because the
+[3:33] the seam that's produced in the reactor
+[3:36] vessel here goes directly to the term
+[3:39] generated new selectric power
+[3:46] a much simpler design than a pressurized
+[3:50] water reactor
+[3:52] and there's pluses and minuses I was a
+[3:54] pwr
+[3:56] a pra engineer for some 24 years as well
+[3:59] just did some startup work for Palo
+[4:01] Verde and Sharon Harris
+[4:03] so I see plus and minus in both the
+[4:06] simpler design does help us in the area
+[4:08] of SM and advanced reactors and you'll
+[4:11] see here in a little bit why that
+[4:13] I'd of course you have a radio
+[4:17] slightly radar same carbon generator so
+[4:20] you do have to Shield that and you have
+[4:23] to worry about that during maintenance
+[4:25] activities but otherwise the simple
+[4:27] design does allow us to go
+[4:31] a plant that is
+[4:34] um risk and simpler than Advanced uh pwr
+[4:41] buttons as far as historical uh from a
+[4:46] GE standpoint we actually have two two
+[4:50] different routes to get where we are
+[4:52] today
+[4:53] you'll see the very first reactor that
+[4:55] was licensed in the US's valcinos
+[4:59] that license number one in the U.S uh
+[5:03] for plants that was a natural
+[5:05] circulation plant
+[5:08] and uh built several reactors that
+[5:11] continue to be natural circulation
+[5:13] plants Humboldt Bay and I'm sure Mr
+[5:16] abundance
+[5:17] some historical reasons why Humboldt Bay
+[5:19] was probably not successful built
+[5:23] probably in the wrong location your
+[5:25] seismic activity but there were other
+[5:27] issues with it with that plan and then
+[5:29] DOTA Warren over the Netherlands
+[5:32] plants that continue to be natural syrup
+[5:34] but as we try to increase power
+[5:37] um the designers felt that Force
+[5:40] circulation was uh need we went to the
+[5:44] bwr1234 all the way through the advanced
+[5:47] Boiling Water Reactor which has still
+[5:49] forced circulation but in reactor and
+[5:52] Turtle pumps
+[5:55] eventually coming back to our design for
+[5:57] the esbwr which
+[6:00] um was fed from the simplify boiling one
+[6:02] reactor uh espwr we got back to Natural
+[6:07] circulation
+[6:09] 100 and if you count that uh there
+[6:12] there's a terms of
+[6:16] reactors and that's the X and the X-ray
+[6:18] attention on a reactor
+[6:23] um so
+[6:24] for a long time felt like natural Circle
+[6:27] was the way to go and it's especially
+[6:29] true for a smaller reactor
+[6:31] um but we have we went from to the
+[6:35] operating Fleet they have a circulation
+[6:37] with external
+[6:41] as far as the bwrx 300 it is
+[6:45] uh has some first of a kind uh
+[6:49] attributes
+[6:51] um but one of the things you'll see on
+[6:53] the next couple slides is we are trying
+[6:55] to use proven technology is an existing
+[6:57] fuel
+[6:59] in existing internals existing control
+[7:01] rods existing technology in almost
+[7:03] everything we do
+[7:06] um
+[7:07] with a few exceptions will will go into
+[7:10] if you were to uh try for example to
+[7:13] develop a uh an advanced reactor where
+[7:17] you had a new type of fuel and you had
+[7:19] to go through licensing for that fuel
+[7:20] that does add years to your license and
+[7:23] so we're using the same fuel as existing
+[7:25] Fleet that does help us
+[7:28] on the other hand we're using innovation
+[7:31] of where it makes sense from a both a
+[7:34] risk standpoint and a cost standpoint uh
+[7:37] and I'll talk to you about a little bit
+[7:39] about a few of those although the design
+[7:42] of the containment and this and the
+[7:44] steel uh composite structure I'm not
+[7:46] going to get into
+[7:48] um mainly the the thing about the X300
+[7:51] is it's
+[7:52] simplified over previous designs even
+[7:55] over the espwr and this results in about
+[7:59] a total
+[8:02] about 20 percent of a typical
+[8:05] Boiling Water Reactor
+[8:08] and less we're called Safety foot
+[8:12] smaller amount of components we have to
+[8:14] compare uh
+[8:16] to protect from say a seismic standpoint
+[8:19] or high winds
+[8:20] and so less less Capital costs less
+[8:24] operating costs overall
+[8:27] um this is a layout of the bwrx 300 with
+[8:32] most of the major components shown
+[8:37] the reactor here is most in order to
+[8:43] um
+[8:44] naturalization as well as reduce
+[8:48] over moisture carryover into a turbine
+[8:50] generator to help
+[8:53] minimize the amount of radioactive steam
+[8:55] that might go into the terminal
+[8:58] um
+[9:00] everything else here with regard to the
+[9:02] control rod drive system or injection
+[9:04] everything else here is similar to
+[9:07] previous plants
+[9:08] one the keys
+[9:12] is
+[9:14] the isolation credentials uh and we'll
+[9:18] get into that here in
+[9:19] um so the isolation down uh there then
+[9:22] we'll get into that here in a minute but
+[9:24] if you can make for a passive
+[9:26] standpoints passive cooling system if
+[9:28] you can make that isolation condenser
+[9:30] very reliable which we have that's a key
+[9:33] to the overall safety of the plant
+[9:36] change the design of the isolation
+[9:39] I'll get into that into it in a minute
+[9:42] um but other than that this is a
+[9:46] Amplified version including the
+[9:48] secondary tie of uh a Boiling Water
+[9:51] Reactor the other thing is because it's
+[9:54] a 300 megawatt plant and relatively
+[9:56] small uh we're able to build a much
+[9:58] smaller containment
+[10:00] and if you'll notice this is a first in
+[10:03] a long time that we have a Boiling Water
+[10:05] Reactor it does not have a suppression
+[10:07] pool and
+[10:08] what we're the reason for that I'll get
+[10:12] i'll get into them in a minute but that
+[10:14] mainly is that the isolation condenser
+[10:17] not only supports Decay heat removal but
+[10:20] it also supports uh pressure control in
+[10:22] the primary so we don't have a need uh
+[10:27] to open relief valves or pores down to a
+[10:31] suppression pool in Oregon
+[10:33] a design basis event or even Beyond
+[10:36] design base
+[10:38] so no suppression pool reduces overall
+[10:41] containment size
+[10:42] it does add the need which you'll see up
+[10:45] here in the upper left side uh the need
+[10:48] for a containment containment event
+[10:50] sorry it's coming up through here so we
+[10:53] do have a containment event uh or
+[10:55] containment over pressure
+[10:57] protection is uh that's needed for the
+[11:00] design
+[11:02] part of the reactor design is that's
+[11:07] important are these uh isolation valves
+[11:10] now normally in pre-designed isolation
+[11:13] valves or containment isolation they
+[11:15] were on the containment boundary we've
+[11:17] moved them in all cases next to the
+[11:20] vessel so there really is very little
+[11:23] room between the the first valve and the
+[11:26] vessel itself and we're able to do is
+[11:29] move a large medium local events
+[11:34] address the design base of space
+[11:37] but once the valve goes and can isolate
+[11:40] then pretty much most Locas
+[11:43] are
+[11:45] stopped from
+[11:46] impacting the safety functions and so
+[11:50] that helps us in overall safety
+[11:54] um so these integral valves ones one
+[11:56] beside each other they're still still
+[11:58] being designed hey they do help us we
+[12:00] isolate the the primary entirely and
+[12:03] you'll see over on the right here now
+[12:05] this is one of the installation
+[12:08] uh that open up and then
+[12:12] for a large
+[12:14] and you can operate
+[12:16] these
+[12:17] without any operator action uh in the
+[12:21] case of a isolation
+[12:23] you'll also notice two valves here on
+[12:27] the return line those are normally
+[12:30] closed
+[12:32] um this is the reliability Improvement
+[12:33] we have over the
+[12:35] [Music]
+[12:37] um and those the valves uh one as the
+[12:40] safely valve was a non-safe to relay
+[12:42] valve either of them opening they both
+[12:44] feel safe
+[12:46] will result in isolation condenser uh
+[12:49] being opened
+[12:52] um so we were able to take what was the
+[12:55] pinch point for the reliability for
+[12:57] isolation answers which a lot of you
+[12:59] have heard me talk about software common
+[13:00] cause
+[13:01] driven by software common cause and
+[13:04] digitalinc which was about a tender
+[13:06] minus four failure rate and now we're
+[13:08] able to reduce that down to Something in
+[13:10] the order of 10 and minus seven uh
+[13:12] failure rate for isolation of Dentures
+[13:14] so we have a much more reliable passive
+[13:16] system here with the current isolation
+[13:20] condenser system
+[13:22] uh The Vessel itself I think I mentioned
+[13:25] most of this is all proven technology
+[13:27] the same fuel G and F2 fuel same steam
+[13:30] separated reviews before same steam
+[13:32] dryer a similar reactor vessel although
+[13:36] a little bit longer and skinnier than
+[13:38] our previous designs for the abwr and
+[13:41] esp-wrs.com very similar to the kkm site
+[13:46] um and so on so they're we're not trying
+[13:49] to design this with anything new if
+[13:53] basically inside the vessel
+[13:55] uh the isolation condenser is although
+[13:58] we've used isolation and enters another
+[14:00] plants such as DOTA War we had it in the
+[14:02] esp-wr
+[14:04] the operating sleep
+[14:08] had isolation condensers in the bwr1 but
+[14:12] not not since then
+[14:15] the and here's a simplified diagram of
+[14:19] that isolation condenser system
+[14:22] um
+[14:24] I think I've covered all of this here
+[14:29] um
+[14:30] here's a little more complicated diagram
+[14:32] you can see the isolation condensers are
+[14:34] actually two sets of heat exchangers or
+[14:37] two heat exchanges per per train three
+[14:39] trains each each 100 percent uh for a
+[14:44] typical reactor trip
+[14:46] um a 33 megawatts thermal can be removed
+[14:50] from the reactor
+[14:52] and then you can see here the return
+[14:54] valves the two valves uh two elves here
+[14:57] so all we have to do is open one of the
+[14:59] three trains in order to get cooling for
+[15:03] a typical if first event uh anticipated
+[15:07] Transit went out of ram then we'll have
+[15:09] to open up
+[15:11] um multiple uh isolation advancers
+[15:14] and again I think I missed it on one of
+[15:18] the previous slide
+[15:19] that this here
+[15:21] if you can answer not only provides the
+[15:24] safety function for removing heat or
+[15:28] heat removal it also is our primary
+[15:30] pressure control
+[15:31] with the longer vessel very large steam
+[15:34] space
+[15:35] kind of
+[15:37] occurs isolation condenser opens those
+[15:41] need to
+[15:42] or the design pressure of vessel there
+[15:46] is a non-safety related pressure relief
+[15:49] system that's there as a defense
+[15:52] in-depth measure the pressure control is
+[15:56] from the isolation condenser system
+[16:01] um and here's just a
+[16:03] the actual uh isolation we tested for
+[16:07] ESPN VR so we have gone through
+[16:09] prototype testing of these
+[16:11] there is some additional testing because
+[16:15] we have added to the design that was not
+[16:19] on the ESP DVR catalytic recombiners
+[16:22] we're going to bottle up primary and
+[16:25] we're going to
+[16:26] um any sort of renaline for creation of
+[16:30] non-contestable gases of hydrogen and
+[16:32] oxygen
+[16:34] in
+[16:35] isolation condensers and so we're adding
+[16:38] those in and we're going to have to do
+[16:40] some
+[16:41] function of that that is part of the
+[16:44] part of design that is one of the
+[16:46] design the old esbwr actually had a
+[16:49] event off the top of the isolation
+[16:51] condensers
+[16:53] non-condensable gas
+[16:56] um in order to last for seven days we
+[16:58] need to bottle out the isolation
+[17:00] credentials and just hold everything
+[17:02] within the primary
+[17:05] okay let's go through the iaea
+[17:07] requirements but just before I get into
+[17:10] the safety strategy
+[17:13] many of you who've heard me talk before
+[17:16] in this area have talked about this
+[17:18] stock uh iea SSR 21.
+[17:22] uh you see on the right side of the
+[17:25] diagram here this is a
+[17:28] a listing or uh the the IE oftentimes
+[17:33] presents as far as their requirements if
+[17:36] you're going to meet the IE requirements
+[17:38] you'll go to these events there are send
+[17:42] these documents and you're uh if you're
+[17:45] going to meet those particular documents
+[17:47] you uh need to meet all the shell
+[17:49] statements that are in those documents
+[17:53] um so you see the general safety
+[17:55] requirements here
+[17:56] first of the general safety requirements
+[18:00] documents and then there are specific
+[18:02] safety requirements in a series of
+[18:05] documents including the one that drives
+[18:08] the safety case evaluation of design
+[18:10] which is SSR 2-1 safety nuclear plant
+[18:13] power plants InDesign
+[18:15] now
+[18:17] SSR 2-1 has a series of requirements and
+[18:20] they are a series of shell statements it
+[18:22] was sometimes explanatory material
+[18:24] underneath
+[18:25] requirements one are the major uh the
+[18:28] higher level requirements for management
+[18:30] of safety and design that requirements
+[18:32] four to twelve are the principal
+[18:34] technical requirements uh which includes
+[18:37] the fundamental safety function
+[18:38] development that's required with four
+[18:41] defensive depth and safety assessment
+[18:43] requirement 10. and then from there
+[18:45] requirements 13 through 42 provide the
+[18:49] general plant design requirements
+[18:52] including a requirement to develop a
+[18:54] list of postulated initiative events to
+[18:57] require 16 analysis of design bases
+[19:00] accidents the analysis of design
+[19:04] extension conditions
+[19:06] requirement to perform safety
+[19:08] classification and then the evaluation
+[19:12] in the verification of reliable event
+[19:16] items important to safety
+[19:18] and all of those requirements are part
+[19:20] of the safety case all of course there's
+[19:22] all you have to meet all the
+[19:24] requirements if you're going to be
+[19:25] necessary 2-1
+[19:27] but all of those requirement uh or have
+[19:31] shell statements and I put one example
+[19:33] here which is one of the more important
+[19:35] aspects of a risk informed uh safety
+[19:40] strategy or to determine safety analysis
+[19:43] and that's the development of postulated
+[19:45] machine events and in there in
+[19:48] requirement 16 it just says possibly in
+[19:50] a shame about shall be identified a base
+[19:53] of engineering judgment and a
+[19:55] combination of deterministic assessment
+[19:57] and probabilisticex assessment
+[20:01] justification with extent of use of DSA
+[20:05] and PSA shall be provided
+[20:08] that show the foreseeable events have
+[20:11] been considered
+[20:13] now so there there is a shadow statement
+[20:16] in there the shell statement says you
+[20:17] have to use PSA in fact the it's SSR 2-1
+[20:21] says for plant and design Advanced plant
+[20:24] design you need to perform you shall
+[20:27] perform a PSA
+[20:29] the extent of use of that in developing
+[20:32] your postulate Edition events for
+[20:34] updating your deterministic safety
+[20:35] analysis the performance of safety
+[20:39] classification and so on is left to
+[20:42] justification in other words you you can
+[20:45] go you know very much risk informed or
+[20:48] you can do the PSA more of what we've
+[20:51] referred to as a confirmation basis
+[20:53] later on or you can be somewhere in
+[20:56] between and I would say for GE Itachi we
+[21:00] are somewhere in between we are using
+[21:01] the PSA aggressively
+[21:03] but in the end the safety assessment uh
+[21:09] is highly deterministic in the end
+[21:12] and we we inform the determined success
+[21:15] analysis using the PSA results similar
+[21:18] to the safety classifications are based
+[21:21] on deterministic and somewhat
+[21:23] conservative classification
+[21:27] so if you'd like to understand
+[21:31] um a non-us
+[21:32] safety case or safety basis or safety
+[21:36] analysis
+[21:37] feel free to open up ss2-1 it's not it's
+[21:40] not that big a document and you can read
+[21:43] the various sections and understand uh
+[21:45] what's being asked
+[21:47] and of course the Canadians have their
+[21:49] own
+[21:50] uh work set of requirements that bring
+[21:52] in SS2 r2-1 which are the reg docs so
+[21:57] they add to that the requirements the
+[22:00] shaft statements their own set of uh
+[22:03] recommendations and sets of requirements
+[22:05] including child statements
+[22:07] but that's that's the basic uh
+[22:09] evaluation
+[22:12] so
+[22:14] you can see if you read SSR 2-1 that the
+[22:18] risk informed safety analysis that they
+[22:20] require in the series of shell
+[22:22] statements has a number of things that
+[22:24] you can do establish the safety
+[22:27] requirements uh ensure they're met
+[22:29] through the lifetime of the plant
+[22:30] establish the possibly in this event
+[22:32] initiating events evaluation of
+[22:36] the design extension connections as well
+[22:38] as the
+[22:39] DSA safety classification
+[22:43] ensure that the design is balanced
+[22:46] um if that's an interesting one which we
+[22:49] could talk about separately if anybody
+[22:51] wants to talk about that one
+[22:53] um Additionally the PSA can be used uh
+[22:57] in the evaluation of practical
+[22:58] elimination for possible Indonesia
+[23:00] events if you want to put together an
+[23:01] argument for that so that it doesn't
+[23:04] have to be a part of your safety case
+[23:06] uh whether you have sufficient defense
+[23:08] and depth and whether the layers of
+[23:11] Defense defensive depth are sufficiently
+[23:14] independent
+[23:15] uh SSR 2-1 does not require layers of
+[23:19] Defense to be
+[23:21] and fully independent they they use the
+[23:24] word independent as practicable uh and
+[23:27] you have you can justify that and PSA
+[23:29] can use for for that so
+[23:33] in that the PSA there are part of these
+[23:36] that include the shell statements like
+[23:37] the Posse initiative event that says you
+[23:40] shall use a PSA to support these
+[23:42] definitely and one two three and five
+[23:44] are uh shell statements requiring the
+[23:48] PSA
+[23:49] safety classification uh item four does
+[23:54] not require you to use PSA uh it says
+[23:57] you can use it when appropriate so it
+[24:00] allows you assembly when ssrg1 allows
+[24:03] you somebody wait in what you will use a
+[24:06] PSA for and what you want
+[24:10] so let's get into how we implemented
+[24:12] this at uh geotachi
+[24:17] um first first and foremost uh we have a
+[24:20] full scope almost all hazards PSA some
+[24:23] of it at this point design is a
+[24:26] simplified uh whereas other other parts
+[24:29] of the analysis are pretty
+[24:31] um pretty complex we have a seismic PSA
+[24:34] and of course seismic uh heard me say it
+[24:37] before seismic wins for advanced plants
+[24:40] it is it is a higher risk of of any of
+[24:43] the hazards
+[24:45] um and it is an important aspect of our
+[24:47] risk and form design
+[24:49] but we since we have the PSA we've had
+[24:52] it for
+[24:53] from the beginning of developing the
+[24:56] X300
+[24:57] we have used it to form the design
+[25:01] and that's part of the first requirement
+[25:03] is established design and ensure the
+[25:06] design is is maintained and safe
+[25:08] throughout the lifetime of the plant
+[25:11] um and I've just listed a few of the
+[25:13] items here I know Nathan to cats on the
+[25:15] line he's been somewhat embedded with
+[25:18] our design team has worked very well
+[25:19] with them to make sure uh we
+[25:23] help help answer questions with regard
+[25:27] to risk it is not a risk-based design as
+[25:30] a risk informed design so we we work the
+[25:32] design team to help them lower risk when
+[25:35] it when it makes sense
+[25:37] um and then try to weigh the options
+[25:40] with regard to cost and risk uh when
+[25:43] there may be a trade-off involved
+[25:46] um but the key ones I would say the
+[25:48] filter filter containment event was
+[25:50] important the need for additional
+[25:53] non-safety related rpb depressurization
+[25:56] mechanism was important abortation
+[26:00] we have a non-safety or well we're
+[26:02] proposing a non-safety related abortion
+[26:05] mechanism the Boron Edition
+[26:08] um just in case there's a rod binding
+[26:11] for all control rods we have multiple
+[26:14] ways to drive the rods in but if that
+[26:16] doesn't work Boron Edition can be used
+[26:20] for that uh very low risk scenario
+[26:25] [Music]
+[26:25] um
+[26:27] we have evaluated Flex it's not as
+[26:30] important as you can imagine for an
+[26:32] advanced plant but we have evaluated the
+[26:35] use of it and what functions that can
+[26:37] provide
+[26:39] um we have a fire PSA we can we're
+[26:42] revving that now we've looked at some
+[26:44] spatial separation including separation
+[26:48] of non-safety related cables
+[26:52] um uh and then one of the bigger items
+[26:53] here at the bottom left seismic
+[26:55] capability or capacity uh for the I
+[27:00] always say there's five uh five primary
+[27:03] component groups uh with simplified
+[27:06] reactor like the X300 what are the
+[27:09] capacity of those component groups
+[27:11] what's what capacity of the isolation
+[27:13] condenser do we need of the isolation
+[27:15] valves for the vessel The Vessel itself
+[27:18] internals and containment
+[27:22] uh what capacity is needed in order to
+[27:24] bring the rest down uh so that we have a
+[27:26] balanced risk profile uh so seismic
+[27:29] isn't isn't uh 99 of the risk or we're
+[27:34] not getting close to the uh good safety
+[27:37] goals for the plant
+[27:41] with regard to SSR 2-1
+[27:45] um you'll see in there a reference to an
+[27:48] another iea document uh that describes
+[27:53] the five levels of defense and depth and
+[27:55] this is similar to what's described in
+[27:58] the Nei 1804 for the lysine
+[28:00] modernization process
+[28:03] we have implemented a formal uh
+[28:06] evaluation for defense and depth uh with
+[28:09] five layers not all five layers are
+[28:11] required for all postulated initiated
+[28:14] events but there are certain uh rules
+[28:18] and uh that we Implement uh for for
+[28:21] example if you have uh anticipated
+[28:24] operational event uh or an AOL
+[28:29] um you should have a defense line 2
+[28:31] system that prevents the operation or
+[28:34] defense line 3 system which is your
+[28:35] safety related system
+[28:38] um it's not a shell statement it should
+[28:41] and and we try to implement it in that
+[28:44] regard if you have a lower uh
+[28:49] probability or frequency event that may
+[28:52] be say on the DBA range there is not a
+[28:55] requirement to have a defensible two
+[28:57] system uh we would we'll utilize one if
+[29:00] it's there uh but you have to have a
+[29:02] defense line three function or say it's
+[29:05] really a function now if you evaluate
+[29:08] the safety analysis what you're doing is
+[29:10] analyzing these postures events
+[29:14] um
+[29:15] with uh the plant response under defense
+[29:18] line one which are the things that try
+[29:20] to keep your operational uh things that
+[29:22] try to keep you uh
+[29:24] from having an of evidence by itself
+[29:29] but then that actuates fence line three
+[29:32] systems and you still have to meet your
+[29:33] performance criteria
+[29:35] utilizing defense line three systems so
+[29:37] that deterministic analysis still is a
+[29:39] requirement
+[29:41] even under LP uh and iea misconformed
+[29:45] approach
+[29:47] from there if the fence line 3 fails it
+[29:50] goes into What's called the design
+[29:51] extension condition
+[29:54] and then depending on where you end up
+[29:56] uh you would have a defense on four a or
+[29:59] 4B depending on whether you have a
+[30:02] potential fuel damage or severe accident
+[30:05] event and then finally defense line five
+[30:08] is your emergency planning or Flex
+[30:12] systems and so on
+[30:14] so we have a very formal listing for
+[30:17] each possibly Edition event
+[30:20] um and that evaluation that we utilize
+[30:23] for all that goes into what we call the
+[30:26] fault list or fault evaluation
+[30:31] this is
+[30:32] believe it or not the simplified version
+[30:34] of our of fault evaluation or safety
+[30:38] strategy that implements what I what
+[30:40] I've described
+[30:42] and what you have are
+[30:45] the hazard evaluations unfortunately
+[30:48] under iea terms something would be an
+[30:51] internal event like a Loca would be a
+[30:55] still called a hazard or loss of feed
+[30:58] water event that's still called a hazard
+[31:00] all these Hazard events go through
+[31:03] an evaluate to terminus evaluation and a
+[31:06] probabilistic evaluation in order to
+[31:08] develop uh input to uh the fault list or
+[31:14] the partially initiating that
+[31:16] development
+[31:17] now Tasha Edition events are not just
+[31:20] those simple events like a loss of sight
+[31:22] power loss of feed water event they also
+[31:25] include
+[31:27] um because other events such as human
+[31:30] induced events uh all the hazard events
+[31:33] and combinations of Hazard events and as
+[31:36] well as complex sequence of events such
+[31:39] as loss of offsite power followed by
+[31:42] failure of all your diesels station
+[31:44] blackout right so that station blackout
+[31:47] event or a Loca with failure of software
+[31:50] software common cause these complex
+[31:53] sequences we we have those in the PSA of
+[31:56] course but those end up being evaluated
+[31:59] and added to the postulated initiate
+[32:01] event as complex event sequences
+[32:04] we also have severe accidents that come
+[32:07] out of the level two PSA that are Beyond
+[32:11] zybase which are design Accenture
+[32:13] position that also go into that
+[32:14] evaluation
+[32:16] so the fault list itself
+[32:19] is
+[32:21] a long a very long list of potential uh
+[32:25] events that can occur either in AOL
+[32:30] space design-based space or the enzyme
+[32:32] basis region uh all the way to severe
+[32:35] action space that need to be analyzed
+[32:38] within your safety case
+[32:41] and you can see now the although the PSA
+[32:44] is shown off to the right
+[32:46] uh these the determinous and
+[32:49] probabilistic Analysis have to work hand
+[32:52] in hand and in fact uh they need to
+[32:54] match in these events the frequency
+[32:57] evaluation uh the list itself they need
+[33:02] to to match fully
+[33:05] I remember in my previous job at Duke
+[33:09] power I did a comparison of the PSA uh
+[33:14] initiative Atlas versus what was in the
+[33:17] chapter 15 of the safety analysis uh and
+[33:20] I see some some Old Duke folks here and
+[33:23] and it turns out that the list was about
+[33:26] 80 percent overlapped uh but there were
+[33:30] things in chapter 15 of the safety
+[33:32] analysis that was not in that we're not
+[33:34] in the PSA or the pra and there were a
+[33:37] number of things in the pra who were not
+[33:40] in the safety analysis well we can't we
+[33:42] can't have that
+[33:45] um they have to if it's in the PSA and
+[33:47] we show it to be especially on the
+[33:49] design basis region or above we have to
+[33:52] have an undefault list and it has to go
+[33:54] into the safety analysis
+[33:56] in the end what you have is not a
+[33:59] typical chapter 15 analysis
+[34:01] it's not a list of 20 events or 25
+[34:04] events anymore this slot list is for
+[34:07] hundreds of events now we
+[34:09] we can simplify that down into the
+[34:11] pushing initiative and groups but it's
+[34:13] still quite a large list in comparison
+[34:16] to what we've had in the past so it's
+[34:19] quite it's quite complicated
+[34:22] um luckily with a a simple uh
+[34:28] Advanced reactor like this
+[34:30] the response to many of the events are
+[34:32] very similar so what is defense line
+[34:35] three for one event is often defense
+[34:38] line three four
+[34:40] three quarters of the events that occur
+[34:43] so we have a very similar response to to
+[34:47] many of the events and we just have to
+[34:49] make sure that those defense line three
+[34:51] systems can are capable to withstand the
+[34:57] passagements that we discuss such as
+[35:00] high winds events or flooding events or
+[35:04] whatever they happen to have happen to
+[35:06] be our seismic events
+[35:08] uh in the end all of that that fault
+[35:11] list uh the PSA and all that that that
+[35:14] feeds into the deterministic analysis
+[35:16] safety analysis which I won't go into
+[35:19] um which includes not just a single
+[35:22] chapter 15 type analysis but a series of
+[35:26] safety analysis that is performed
+[35:29] so like I said that's the simplified
+[35:31] version
+[35:32] um it's actually a little bit more
+[35:34] complicated than that but
+[35:36] um just remember that the PSA and pasta
+[35:39] initiative list its input to the DSA
+[35:43] um they have they have to match
+[35:45] uh and that's one of the keys to to this
+[35:47] overall analysis
+[35:51] now
+[35:52] I created this uh diagram and I'll show
+[35:57] you in the next diagram the next page a
+[35:59] comparison between the IE approach and
+[36:01] LNP but
+[36:03] um
+[36:05] when I looked at the when you look at
+[36:07] the lysine modernization project process
+[36:10] LLP process
+[36:12] the
+[36:13] the major three steps that we always
+[36:16] have to go through are these licensing
+[36:18] based event evaluation or lists which
+[36:21] we're calling Under iea postulate
+[36:22] entertainment list then you go to safety
+[36:25] classification then you do a defense
+[36:27] in-depth evaluation of course you saw
+[36:28] that there were there's a lot more to it
+[36:30] than that but when you look at it there
+[36:33] under iaea
+[36:36] everything comes in it has to be
+[36:39] justified deterministically
+[36:42] but on the other hand
+[36:45] the the PSA
+[36:48] uh under iea approach has to confirm the
+[36:52] the pie list the license based event
+[36:55] list and it has to confirmed defense
+[36:57] in-depth advocacy
+[36:59] and it and you saw earlier my earlier
+[37:01] slide that it can be used to inform
+[37:04] safety classification
+[37:06] you can be more aggressive on a risk
+[37:09] informed standpoint and use PSA to
+[37:12] adjust your safety classification
+[37:15] um so you can turn that that middle
+[37:18] arrow on the left here from the pra
+[37:22] into confirmation or adjustment or
+[37:26] whatever you want but the base
+[37:27] requirements are to inform the safety
+[37:30] classification look for outliers did I
+[37:32] miss anything
+[37:34] um
+[37:35] but under the iaea approach you can and
+[37:38] you probably will be somewhat
+[37:40] conservative on your SSE classification
+[37:45] um so that's the three major steps we
+[37:48] look at and obviously there are other
+[37:49] steps but that's kind of one way or way
+[37:53] to look at that
+[37:54] if you compare that with the way we're
+[37:57] doing say the nature implant under LMP
+[38:00] and other plants going through the
+[38:01] lysine modernization
+[38:04] the pra or PSA is used as the basis for
+[38:10] uh the license based events SSC
+[38:15] classification defense depth
+[38:17] with the caveat that the PSA develops
+[38:21] all the inputs the deterministic
+[38:24] analysis still must agree with
+[38:27] uh the SSE classification so that you
+[38:31] still have those Zion based events or
+[38:32] not zion-based accents that you have to
+[38:34] analyze and you have to show that the
+[38:37] plant remains within the uh within the
+[38:41] safety function requirements uh and the
+[38:45] parameters are below what you're you
+[38:47] need them to be
+[38:49] in the safety now so you still need to
+[38:51] confirm that but
+[38:52] um still comes from the pra and the
+[38:55] other thing under l p is you have
+[38:58] integrated a decision-making panel it's
+[39:00] my last bullet here on the bottom that
+[39:04] is used to review these categorizations
+[39:08] and agree or confirm that they believe
+[39:12] that those to be uh reasonable so if the
+[39:16] if the pra performs something gives a
+[39:19] safety classification for a component
+[39:21] and then the the integrated decision
+[39:24] making panel reviews The Assumption of
+[39:26] the pra the scope the pra and says wait
+[39:29] a minute we think you're you're missing
+[39:31] something here
+[39:32] they can actually classify something
+[39:34] higher
+[39:35] um or require additional defense and
+[39:37] dabs or add a possibly initial event for
+[39:39] example so the idpp
+[39:42] is what makes this a risk informed
+[39:44] process it's not everything is depending
+[39:46] fully on the proa
+[39:48] but you can see the steps
+[39:52] you know there's more steps than this
+[39:54] again but the steps are somewhat similar
+[39:56] but the Ia approach the basis is fully
+[40:02] you know determined to say about a
+[40:03] confirmation uh from the pra and the
+[40:07] data LMP approach the basis is the pra
+[40:09] with confirmation from the deterministic
+[40:12] side
+[40:14] um so once I started thinking about that
+[40:16] yeah they look a little different but in
+[40:18] the in the end
+[40:20] uh 95 what we do under l p
+[40:24] is similar uh under the risk-informed IE
+[40:28] approach
+[40:29] um and I would say that you get very
+[40:33] similar results with the single
+[40:35] exception I think I've already mentioned
+[40:36] is you probably get
+[40:39] somewhat conservative SOC classification
+[40:42] with the iaea approach over what you'll
+[40:45] get under LMP
+[40:51] um
+[40:51] so I finished in in time for for
+[40:54] questions but you know I think you've
+[40:56] seen what we want to present here we're
+[40:59] excited about the X300 I think we have a
+[41:01] lot of our my team members here that
+[41:03] have uh done all this work and are
+[41:06] continued to working on this we're all
+[41:08] excited about the x-300 and building an
+[41:12] actual real plant in at the Burlington
+[41:14] site in Canada
+[41:16] uh it is a smaller version of the sbwr
+[41:19] but it's it's simplified but it's lower
+[41:23] risk and uh more more cost effective we
+[41:27] believe uh and hopefully the when we
+[41:30] build one and build the end of a Kind
+[41:32] that'll that'll prove out pretty well
+[41:35] the key to design three train isolation
+[41:38] condenser with two uh return valves uh
+[41:42] normally closed that fail open
+[41:45] um that all you have to do is open those
+[41:46] isolation connector Works uh that also
+[41:50] not only provide cooling but provide
+[41:53] pressure control
+[41:55] um that said since we're building up I
+[41:57] didn't mention one of the reasons we're
+[41:59] using eye approach we're building most
+[42:01] of our units outside the US and the IE
+[42:03] approach it's going to be something
+[42:05] that's accepted around the world so
+[42:08] we're looking at plants beyond you know
+[42:10] the U.S plant will be the hopefully the
+[42:13] second Plant built in uh in Tennessee at
+[42:16] the TVA site uh beyond that we're
+[42:18] looking at Poland and the UK and other
+[42:21] other European countries so this IE
+[42:25] approach uh show that allow us to take
+[42:28] this and take the safety case to the uh
+[42:31] those countries and apply it throughout
+[42:34] and lastly many of you know you know I
+[42:38] mean chair in this chair of jcnrm we are
+[42:42] we continue to be uh pra4 we we have all
+[42:46] modes all Hazard Pras for everything we
+[42:48] do and we're pretty comfortable on that
+[42:51] and we're pretty excited about that so
+[42:54] um but that really helps us in
+[42:55] implementing a risk-informed approach
+[42:58] um for our design
+[43:02] uh that is my presentation and I'm happy
+[43:05] to take questions this is Sunil my old
+[43:08] friend Sunil is on
+[43:12] yeah thank you I wrote down two
+[43:14] questions oh by the way I'm Sunil Virat
+[43:17] Kohli I'm the senior level advisor in
+[43:19] pra uh for operating reactors but I do
+[43:23] uh
+[43:24] um watch and learn about what's
+[43:26] happening in the advanced like or
+[43:27] reactors so let me read uh for the
+[43:30] audience the two questions I wrote uh
+[43:32] the first one is I was asking Dennis
+[43:35] whether he could uh speak to uh at a
+[43:39] high level the the uh the scope and the
+[43:42] quality requirements that you would need
+[43:45] during the design phase to support the
+[43:49] kind of work that you just described
+[43:51] Dennis uh and and I'm assuming it's less
+[43:54] than what you would need further down
+[43:56] can you um talk about that and and
+[44:00] Enlighten us
+[44:02] and I'll tell you the second question
+[44:04] then I can you can answer both uh
+[44:08] are you talking to scope are you talking
+[44:10] about hazards are you talking about
+[44:12] level one level two both
+[44:15] yeah so yeah so the Ia does
+[44:19] in performing the PSA it's all modes all
+[44:22] hazards okay what you need at CP stage
+[44:24] is up to the country
+[44:26] so for for Canada
+[44:28] uh I think it's very similar to the US
+[44:31] they're not requiring all modes all
+[44:33] hazards uh we are performing it but and
+[44:36] we're doing level two and currently the
+[44:38] iea has no level three guidance there
+[44:41] they've just kicked off a project
+[44:42] starting next year for level three uh
+[44:45] but they do not require level three so
+[44:47] it is level level two not not Lurch
+[44:50] level two okay
+[44:52] okay I I think you kind of answered my
+[44:55] second question because it seems like
+[44:57] you know you mentioned the you know with
+[45:00] those two fabulous Graphics how the two
+[45:04] Frameworks compare but I believe for the
+[45:07] iaea you only requires a level two
+[45:10] whereas for the LMP you require level
+[45:13] three am I have I understood it
+[45:15] correctly
+[45:16] yeah LMP
+[45:18] um
+[45:19] a full implementation LMP doesn't
+[45:22] require a full level three it requires
+[45:24] dose
+[45:26] um dose evaluations for offside doses
+[45:28] not you know you don't have to the
+[45:30] economic release and others so it's it's
+[45:33] a level two plus almost a full level
+[45:36] three three so yeah that is a bigger
+[45:39] difference because the metrics that you
+[45:40] use for acceptability for LMP are
+[45:44] definitely those off-site dose thank you
+[45:49] Matt we do have some comments that kind
+[45:53] of were in the chat before the hand
+[45:55] raising so I'm not sure if you want to
+[45:57] address those first or if the hand
+[46:00] raises are quick ones
+[46:03] um for instance like Steve nisovitz
+[46:05] comment has been in there for a while
+[46:08] um I can read that if you would like
+[46:11] uh it got answered actually okay um
+[46:14] Nathan answered it pretty well so I
+[46:16] don't think you need to go through it
+[46:18] okay so if you don't know Nathan the cat
+[46:21] I I've been taking credit for his work
+[46:23] for the last two years so he's really
+[46:24] the brains behind all this all this good
+[46:27] looks he's the he's
+[46:30] oh shots
+[46:35] go ahead Matt
+[46:38] thanks Dennis and great talk uh I was
+[46:42] curious kind of building off the last
+[46:43] question uh what is g view as the rate
+[46:47] limiting step for submittal of a
+[46:49] construction permit at this point is uh
+[46:52] are you
+[46:53] uh still think there's more design work
+[46:55] to be done uh with the X300 is it uh
+[46:59] still trying to round out some hazards
+[47:02] on the pra uh deterministic safe
+[47:06] analysis what's kind of the long pull in
+[47:08] the tent As you move towards the
+[47:11] construction permits middle
+[47:14] um so we we submitted a construction
+[47:17] permit uh for although it's a different
+[47:20] name under in Canada last year so we're
+[47:24] already there
+[47:27] um and we continue to work work on the
+[47:29] design there there are items we have to
+[47:32] complete
+[47:33] probably prior prior to approval of the
+[47:36] construction permit but
+[47:38] um for the primary a reaction system and
+[47:42] the primary functions
+[47:44] um
+[47:45] what's not designed or requirements
+[47:48] so for example as a
+[47:50] vessel isolation valves are pretty
+[47:53] critical to the overall design the exact
+[47:56] design of those valves is not fully
+[47:59] Complete because we haven't gotten a
+[48:00] vendor uh to fulfill the requirements of
+[48:04] that yet to
+[48:05] show us the exact design on those so
+[48:07] there's still design work continuing but
+[48:09] we believe there's enough there in
+[48:11] requirement space that we can submit a
+[48:14] CP application at this stage
+[48:16] so
+[48:17] you know people say 30 30 or so 40
+[48:21] complete and design but as far as the
+[48:24] safety related components
+[48:26] um
+[48:27] I don't know what the number is I don't
+[48:29] know Nathan you guessed 75 percent of my
+[48:31] my far off on that one
+[48:34] I was typing a uh a response to a chat
+[48:38] so I I failed to hear the question how
+[48:41] how far do you think I'm safety-related
+[48:43] components were completed
+[48:45] like for the TVA CPA when we submit that
+[48:49] how far on the safety related components
+[48:51] will be will be complete in design
+[48:54] oh uh yeah yeah yeah I think that's yeah
+[48:59] so it's not fully it's not fully
+[49:02] completed
+[49:03] that makes sense man
+[49:06] uh
+[49:08] I'm not sure there's a chat one my
+[49:10] determines good days the fail ssc's
+[49:13] failed the most tenderball way
+[49:17] um
+[49:19] I don't know it's not exactly accurate
+[49:22] in the way we do it
+[49:23] well it depends also if your DBA space
+[49:25] or not
+[49:28] [Music]
+[49:28] um
+[49:34] no Nathan's already typed and answered
+[49:36] that so okay yeah that's what I was
+[49:38] trying to type in an answer
+[49:40] okay I think we're back to the hands
+[49:43] Fred go ahead
+[49:48] hey Dennis thanks for the presentation
+[49:50] great presentation thanks um I'm
+[49:53] interested in you know in using this
+[49:55] like I guess it's risk informed
+[49:57] deterministic safety analysis approach
+[50:00] um do you have flexibility in this
+[50:03] approach to sort of risk and form
+[50:06] like design not just safety like sfc
+[50:08] classifications but
+[50:10] um design criteria like acceptance
+[50:12] criteria limited States this sort of
+[50:15] thing I can take into seismic design
+[50:17] here so you know you might have a
+[50:19] reactor building that is safety related
+[50:22] but
+[50:24] um you know if if it's credited safety
+[50:26] function doesn't require it to remain
+[50:28] elastic
+[50:29] that maybe you could relax the crate the
+[50:32] limit State criteria to allow some
+[50:34] cracking and elastic Behavior does does
+[50:37] your does this method that you outlined
+[50:39] allow that sort of flexibility
+[50:42] so if you saw the iea slide there's a
+[50:45] series of requirements that
+[50:48] um probably not uh under the Ia approach
+[50:52] you could not use risk to to get away
+[50:54] from those are really the higher level
+[50:56] functions and requirements if you go
+[50:58] down to what you're talking about uh
+[51:00] that sort of thing
+[51:01] That's Country specific right so it
+[51:03] depends on how flexible the country is
+[51:06] uh Canada
+[51:08] uh falls into kind of the middle of the
+[51:11] road bring me a rock you know provide me
+[51:14] justification and if it makes sense will
+[51:17] will allow sub for some risk and form
+[51:20] changes to the basic set of requirements
+[51:23] um so depends it depends on the country
+[51:26] and the flexibility if you were to go
+[51:28] take that to Finland probably not so
+[51:30] much right so it depends on depends on
+[51:32] the country most countries are
+[51:34] reasonably flexible
+[51:36] thank you thanks appreciate it looks
+[51:40] like uh Bob bunditz put his hand down
+[51:42] I'm not sure if that was intentional
+[51:44] yeah yeah uh Fred Grant has asked my
+[51:47] question
+[51:51] no um well we have a couple more minutes
+[51:53] any other questions
+[51:56] well Pat can you hear me very well
+[52:02] Dennis thanks for the presentation and
+[52:06] uh thanks for everybody to carrying
+[52:08] forward and at this program while I'm
+[52:11] away in India but I just wanted to point
+[52:15] out Dennis that uh the connection
+[52:18] between the risk informed and the
+[52:21] performance-based approaches that where
+[52:24] all this design requirements in the bwr
+[52:29] GE vwr design uh focuses on reliability
+[52:35] in your safety case you can construct
+[52:39] the same safety case using margins
+[52:43] margins to acceptable levels of
+[52:46] performance of the various functions
+[52:49] systems and components and get to the
+[52:53] same place and to me it seems like the
+[52:57] decision making would be far simpler if
+[53:01] you use margins instead of reliability
+[53:05] as the parameter of decision making
+[53:09] choice
+[53:13] um yeah interesting interesting concept
+[53:16] but I I would say that the way that the
+[53:19] eye is establish it
+[53:21] performance criteria our there there are
+[53:25] performance criteria in the lower level
+[53:28] requirements area such as reliability
+[53:31] goals and so on is in one of my earlier
+[53:33] slides I said you know the period has to
+[53:35] be used to establish what the
+[53:37] reliability goals are for you for
+[53:39] components and then you get into
+[53:40] performance base similar there's
+[53:42] performance criteria Under Fire
+[53:44] Protection and other sets of
+[53:46] requirements
+[53:47] but in the overall safety strategy the
+[53:50] approach you mentioned is not one that
+[53:53] would be justified under the current iea
+[53:57] SSR 2-1
+[54:00] so
+[54:01] one could do it that way but the SSR 2-1
+[54:05] is not structured that way
+[54:07] so it wouldn't it wouldn't be successful
+[54:09] in the licensing approach
+[54:12] again wouldn't that be a country
+[54:15] specific because in the U.S we do
+[54:19] recognize the validity of the
+[54:21] performance-based approach and margins
+[54:24] uh would be completely acceptable uh
+[54:28] given the commission directions uh to
+[54:31] the staff on risk informed and
+[54:34] performance-based applications
+[54:39] if you're applying necessary to this one
+[54:41] it would not be country specific notes
+[54:43] you would meet those
+[54:45] and this margins approach let's say
+[54:47] seismic margins and so on
+[54:50] whether you would call that risk and
+[54:51] form though where you call that
+[54:52] performance basic it's a matter of
+[54:54] semantics because they risk informed and
+[54:57] performance base have a lot of overlap
+[54:58] between each each of them so those of us
+[55:02] who are risk assessment injuries we call
+[55:03] that uh even the margins assessment for
+[55:05] seismic a risk of risk-informed approach
+[55:09] but again a matter of semantics I think
+[55:11] okay thank you Dennis thanks a lot for
+[55:14] everything yeah okay well um we have one
+[55:17] more minute and uh
+[55:20] I don't think we have any more comments
+[55:23] uh Kent did have to log off they wanted
+[55:26] to make sure that I thanked Dennis on
+[55:29] behalf of him and rp3c for this
+[55:32] presentation
+[55:34] um looks as if we are ready to close
+[55:37] this so I also want to thank you and
+[55:40] this presentation will be up on rp3c's
+[55:44] community of practice website possibly
+[55:47] later today if not later today tomorrow
+[55:49] thank you all very much have a great
+[55:52] weekend bye

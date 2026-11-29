@@ -1,0 +1,863 @@
+YouTube transcript
+Video ID: LfaXegkH8gE
+Language: en
+Captions: auto-generated
+
+[0:00] [Music]
+[0:05] Welcome to Nuclecast, the official
+[0:07] podcast of the ANA Deterrence Center.
+[0:10] Our host is Dr. Adam Laer, co-founder
+[0:12] and vice president for research at the
+[0:14] National Institute for Deterrent
+[0:16] Studies. The NA Deterrence Center is a
+[0:19] 501c3 organization ensuring a broader
+[0:22] understanding of the nation's strategic
+[0:24] nuclear deterrent and its ongoing
+[0:26] modernization.
+[0:28] Thank you for listening and welcome to
+[0:30] the show. The views of the host and the
+[0:32] guests are their own.
+[0:36] Welcome back to another great episode of
+[0:38] Nuclearcast. Of course, I'm your host,
+[0:40] as almost always, Adam Lauther, and
+[0:43] today I'm joined by Jim Petroski, the
+[0:45] president of the National Institute for
+[0:46] Deterrent Studies. And Jim, I had asked
+[0:50] you to come on Nuclecast because you
+[0:52] are, you know, one of uh the nation's
+[0:56] top, you know, hardened electronics and
+[1:00] radiation experts. And, you know, you're
+[1:03] an engineering a a engineer engineer and
+[1:07] well, you're an engineer, but you know,
+[1:09] engineering physics is your your
+[1:11] specialty. and you work in hard
+[1:13] electronics and you've got a background
+[1:15] in, you know, nuclear physics and and
+[1:18] one of the big things that is, you know,
+[1:21] becoming increasingly important as we
+[1:24] think about uh the Russians, the
+[1:26] Chinese, uh the North Koreans, and we've
+[1:29] talked, we've seen some some articles
+[1:32] and studies come out
+[1:34] recently about the use potential use of
+[1:37] uh EMP detonation over the United States
+[1:40] and what would that do to our
+[1:42] electronics and what would that do to
+[1:45] our electrical system and of course to
+[1:47] American life. And who better than one
+[1:49] of the nation's leading experts on that
+[1:52] very topic to have on to talk about this
+[1:56] idea of building resilient energy
+[1:59] infrastructure and you know what does
+[2:01] that look like? Can we do it? Are EMPs
+[2:04] you know sort of the problem that we
+[2:07] think they will where they're going to
+[2:08] you know send us back into the stone
+[2:09] age? And I thought, you know, this is a
+[2:12] big topic. It's an important one. It's
+[2:14] one we haven't talked about a ton. And I
+[2:17] thought, you know, let's bring one of
+[2:18] the guys who, you know, has been
+[2:20] spending, you know, 20, 30 years on that
+[2:22] topic to to talk about it. So, let's
+[2:25] talk about
+[2:26] resilient energy and infrastructure. Can
+[2:30] what are we talking about here? What is
+[2:32] this sort of this concept mean? And why
+[2:34] does it matter to you know an audience
+[2:37] of nucleic which you know everybody's
+[2:40] mostly in the the nuclear enterprise and
+[2:43] so why do we care about this? Yeah. Well
+[2:46] thank you Adam for the introduction. uh
+[2:48] you know the first the first piece is
+[2:51] why you know we talk about nuclear and
+[2:53] that I'm going back to sort of resilient
+[2:55] energy like what's the what's the
+[2:57] connection but you start to see the
+[3:00] connection even in what's going on with
+[3:02] the the concept of tariffs you know
+[3:04] people don't realize that the United
+[3:06] States has you know couple power grids
+[3:10] and those couple power grids first of
+[3:12] all are lucrative lucrative targets to
+[3:15] our adversaries you have three power
+[3:17] grids take out anyone. In fact, in the
+[3:18] past, we've had one go down and the
+[3:20] other two go down because they're so
+[3:22] interconnected. They're designed around
+[3:24] a basically a 1950s, 1960s electrical
+[3:28] grid that worked for the time, worked
+[3:31] for the industries we had available. And
+[3:34] um and so
+[3:35] decoupling energy in the country from
+[3:39] deterrence against adversaries that seek
+[3:42] to overtake your country uh is
+[3:45] impossible. energy is a major part of
+[3:48] this and so um so so I thought maybe I'd
+[3:52] start somewhere where your audience may
+[3:54] not know and that is in Europe and you
+[3:56] think well why you start with Europe
+[3:58] well Europe recently and past actually
+[4:01] decade has rebuilt its energy grid to be
+[4:05] more resilient now they did it for other
+[4:07] reasons and there there spin-off reasons
+[4:09] uh why this would happen but uh but bear
+[4:12] with me Adam they what they've done is
+[4:15] they've built a resilient energy system
+[4:17] because they have different countries
+[4:18] with different requirements interacting
+[4:20] with trading energy and sharing energy
+[4:23] among the uh the European countries. And
+[4:25] so they had to build something that was
+[4:27] robust and capable of being shared. Now
+[4:30] they the way they've done that is sort
+[4:32] of interesting. They effectively rebuilt
+[4:36] their energy system so it could take on
+[4:39] power, drop off power, they could share,
+[4:43] they could transfer. If someone went
+[4:45] down, they had another mean to do that.
+[4:47] And it made them more resilient. In
+[4:49] fact, the European energy grid is the
+[4:52] strongest is is the most robust, the
+[4:55] most modernized energy grid in the
+[4:58] world. And they can take on wind power,
+[5:01] solar power, add and subtract. And if if
+[5:06] there were ever a nuclear war in Russia
+[5:09] or over Russia or over Europe that would
+[5:12] launch an EMP, they can segment out
+[5:16] countries from power grid so they can
+[5:18] continue to function. So you don't lose
+[5:20] everything, you lose some things. And
+[5:23] so, you know, I've talked in other
+[5:25] podcasts about the whack-a-ole theory,
+[5:27] but the whack-a-ole theory is give so
+[5:29] many targets that you're never going to
+[5:30] get them all. And so therefore, you
+[5:32] deter your
+[5:33] adversary. And um and the Europeans have
+[5:36] done this well. In fact, their their
+[5:38] energy grid plan, sorry, I just get
+[5:41] excited about this stuff because energy
+[5:42] energy management sounds boring, but
+[5:44] it's it's not. But what they've done is
+[5:46] they've built a long-term grid uh that
+[5:49] allows renewables to be added and
+[5:50] subtracted. They have they've de
+[5:52] developed a faster permitting process so
+[5:54] they can get things on board quicker.
+[5:56] and they've actually uh divided their
+[5:59] grid into many different supply chains.
+[6:02] So they're not singularly dependent. So
+[6:05] when you talk about energy from a
+[6:08] resilience standpoint in Europe, they've
+[6:10] sort of set the tone. So that's that's
+[6:13] my opening salvo. Go ahead, Adam. Yeah,
+[6:15] I mean that's you know it's certainly
+[6:17] you know my dad was a power systems
+[6:20] engineer for his whole career. So, you
+[6:22] know, and as he's designed grids and
+[6:25] worked on them, you know, it's been
+[6:27] something but I've sort of paid
+[6:29] attention to, but it was never my focus
+[6:32] area. And but, you know, Texas having
+[6:36] its own grid and then the western
+[6:37] electric grid, that's, you know, he was
+[6:40] set on the board that ran the the
+[6:42] western electric grid and and then, you
+[6:44] know, what we've seen in the east and
+[6:46] we've seen brownouts in California.
+[6:48] We've seen them in, you know, in the
+[6:50] Northeast and then we saw, you know,
+[6:51] what snow could do to the Texas grid
+[6:54] whenever, you know, solar panels were
+[6:56] covered in snow and ice and when the the
+[6:59] wind turbines were, you know, frozen
+[7:01] over and couldn't produce solar and you
+[7:04] had these massive, you know, power
+[7:06] outages. But as we think
+[7:08] about how do we prevent this? How do we
+[7:11] make it more resilient? Particularly
+[7:13] like we said to you know EMP
+[7:16] detonations what is the solution to it?
+[7:18] H how do we actually do this? So, so
+[7:23] interestingly again this why it fits
+[7:25] very well with nuclearcast is not just
+[7:28] an EMP solution but in many of the
+[7:31] aspects of the power the grid resiliency
+[7:35] uh affect us in modernizing and as I
+[7:37] said adding and subtracting power re
+[7:40] removing what I call large juicy targets
+[7:44] uh you know if you put everything in one
+[7:45] basket then you only have one target to
+[7:47] go after and certainly in a nuclear war
+[7:49] that becomes your target. And so there
+[7:51] are many things that are going to build
+[7:53] resiliency against the things you talked
+[7:55] about. Texas ICE into the Texas power
+[7:58] grid. My favorite experience was moving
+[8:00] to California uh in
+[8:03] 1994 five I think it was and they had a
+[8:06] severe coronal mass ejection which by
+[8:09] the way if our audience hasn't ever read
+[8:11] about it uh read about the Carrington
+[8:13] event that happened in 1800s that people
+[8:16] weren't so reliant on electricity yet
+[8:18] telegraph lines etc caught fire
+[8:21] telegraphs that were unplugged started
+[8:23] running again uh they got so much
+[8:25] current driven into them. These are
+[8:27] things that happen naturally. It's not
+[8:29] just a nuclear war. The natural things
+[8:31] that you've talked about in 199 again
+[8:34] four or five, they had a a colonel mass
+[8:37] ejection. It kicked the power off that
+[8:39] was being supplied by Canada to New York
+[8:41] and that killed the eastern
+[8:43] interconnect. The eastern interconnect
+[8:45] went down. The western interconnect
+[8:47] could not respond. So, it went down and
+[8:49] of course uh I was in the western
+[8:51] interconnect in California. We lost
+[8:53] power for several hours. Um so that
+[8:57] vulnerability exists and when you lose
+[8:59] electrical power um the military can
+[9:02] sustain for a while but you are
+[9:04] vulnerable as a country for the many of
+[9:06] the emergency etc systems we have. So
+[9:09] you ask about a solution. I you know I'm
+[9:12] a nuclear engineer or uh play one on TV.
+[9:14] Now I'm I'm a nuclear engineer and I
+[9:17] look at the the nuclear power industry
+[9:19] and it's largely untapped in the US. And
+[9:22] when we first built our first nuclear
+[9:25] power stations, one of the things with
+[9:26] them is they're extremely expensive to
+[9:28] build because you put all the investment
+[9:30] in in the infrastructure up front.
+[9:32] Actually, the fuel is so cheap at one
+[9:35] time. They figured you just build them.
+[9:37] Once you paid for that, the fuel is
+[9:39] almost free. Uh almost free. It was cost
+[9:43] they're called too uh too uh uh too
+[9:46] cheap to meter. They wouldn't even come
+[9:47] out and meter your house because it was
+[9:49] more expensive to come out and read the
+[9:51] meter than just give it to you for free.
+[9:53] Okay, with nuclear power. That's that
+[9:55] was a concept in the 60s. Um but we
+[9:57] built these large plants, but large
+[10:00] plants of course are um excuse me um
+[10:03] these large plants are uh diff are again
+[10:08] big juicy targets and they run for long
+[10:11] periods of time. So, um, that's good
+[10:14] from a sustainability standpoint, but
+[10:17] we're looking now at saying, well, what
+[10:19] if what if we built what are called
+[10:21] small modular reactors? You build them
+[10:24] modularly, one, so they're easy to
+[10:27] replace, and they're small, so they work
+[10:30] for a small city, and they're maybe for
+[10:32] a regional area. And then you don't need
+[10:34] these large transfer stations. And you
+[10:37] may, you know, since you worked with
+[10:38] your father on power management, we have
+[10:40] giant giant power transmission stations
+[10:43] that if one of them were to fail in an
+[10:46] EMP or chronal mass ejection or a
+[10:48] weather event or whatever it may be or a
+[10:50] terrorist, one of those goes down, it
+[10:52] takes it takes years to build them. So
+[10:55] if you don't have a replacement on hand,
+[10:56] you got to build one and you have wait
+[10:58] three years and then installing it takes
+[11:01] a long time. But if you want smaller
+[11:03] reactors that can be a small footprint,
+[11:06] can be a small area in a region and
+[11:08] generate power, you can break the power
+[11:10] grid up like the Europeans have and have
+[11:12] smaller uh uh more resilient energy uh
+[11:17] demands uh being met. So that's the fir
+[11:21] my first step. And I I really like the
+[11:23] the concept of distributing our power
+[11:26] because we're not in the 1950s anymore.
+[11:28] And we're also dynamic. You think about,
+[11:31] you know, AI now. They're building
+[11:33] massive computer centers that will use
+[11:35] more power than some small towns. And
+[11:37] they need their own power source. Where
+[11:39] are they going to get that? We're going
+[11:40] to do it with coal. We're going to build
+[11:42] oil. You know, it's taking a large
+[11:44] footprint of solar. I mean, you take up
+[11:46] half a county just to power a small, you
+[11:48] know, a building full of computers. So,
+[11:51] well, so for small modular reactors,
+[11:54] yep. you know, we're we're most of the
+[11:58] nuclear generation we have in this
+[11:59] country, you know, it's first gen. Sure.
+[12:02] It's, you know, it's been around since,
+[12:03] you know, the 60s and 70s. These
+[12:06] reactors have been around at least 50
+[12:08] years. They're they're, you know,
+[12:10] generally as old as our nuclear weapons,
+[12:12] right? And so we're now in like third
+[12:15] and fourth gen reactor designs. And you
+[12:19] know, for anybody who's interested, go
+[12:21] up to Idaho National Labs and, you know,
+[12:24] take the public tour and talk to their
+[12:27] folks and they can talk walk you through
+[12:29] sort of where we are and where we
+[12:31] started. And you can still go tour I and
+[12:34] a few years ago I was on vacation and
+[12:36] toured the original nuclear reactor. It
+[12:38] was great. What what a great experience.
+[12:40] Uh but so talk me through what where
+[12:45] have we come from and where are we now
+[12:48] when you say you know like nuclear
+[12:50] generators and neighborhoods and things
+[12:52] like that you know people think of
+[12:55] Fukushima or you know they think of the
+[12:57] nuclear power plants in the Ukraine and
+[13:00] you know there's you know we've seen the
+[13:02] TV shows on I'm forgetting what uh
+[13:06] Chernobyl yeah but what there's a
+[13:08] there's a miniseries on Chernobyl that's
+[13:11] on Peacock or Paramount or one of those
+[13:14] but uh you know so so walk us through
+[13:17] what does that technology look like
+[13:18] today? Yeah, so a lot of the US nuclear
+[13:22] reactors were built on pressurized water
+[13:25] or boiling water reactors. Um and the
+[13:28] inherent the they're they were
+[13:30] inherently safe in that if you lost
+[13:32] water in these large nuclear reactors
+[13:35] the reaction shuts down. So, uh, unlike
+[13:39] a a gas fire, you start lighting it,
+[13:41] it's going to burn till the fuel burns.
+[13:43] Whereas in a in a water reactor, when it
+[13:47] loses the water, it shuts itself down.
+[13:49] Now, the problem with that generation,
+[13:53] and that's generation one and two kinds
+[13:55] of reactors. The the problem with that
+[13:57] is what you saw at Three-M Island, you
+[13:59] still have water under pressure, and you
+[14:01] have what's called latent heat. you
+[14:03] know, if you turn something off, you
+[14:05] take the water away, it still continues
+[14:06] to heat up until it's done, you know,
+[14:08] liberating all of its energy and it
+[14:10] begins to cool down convectively. So,
+[14:12] the early gener the early reactors, that
+[14:15] was the that was the safety issue. You
+[14:17] have water under pressure and you heat
+[14:18] it up, it becomes more pressure and
+[14:20] eventually that water that pressure has
+[14:22] to go somewhere. And in the case of
+[14:24] Three-Mile Island, they had to do
+[14:26] what's, you know, it burped, if you
+[14:28] will. it it released uh some steam and
+[14:31] that's how they got rid of that pressure
+[14:32] until it cooled down. Um other reactors
+[14:35] like uh like you heard about Chernobyl,
+[14:38] they were actually designed with the
+[14:40] they were designed with flaws in them
+[14:43] that uh the RBMK reactor if you brought
+[14:46] it down to a certain power level and
+[14:48] then brought it back up it went out of
+[14:50] control. And that's exactly what
+[14:51] happened. In fact, few people know that
+[14:53] the Chernobyl reactors, the engineers
+[14:56] and scientists who I love, uh, said, "Do
+[14:58] not do this." And then, of course, they
+[15:00] did it. And they found out exactly what
+[15:02] happened in Chernobyl. They had a a a
+[15:04] reactor on fire. And in the Fukushima
+[15:07] incident, again, the biggest problem
+[15:09] with Fukushima is they lost power. They
+[15:13] couldn't cool the reactors. And
+[15:14] therefore you got high pressure and once
+[15:17] again latent heat, high pressure, lack
+[15:19] of pumping because you have lack of
+[15:21] energy. Uh you have a problem with that.
+[15:23] The the Gen 4 the newer generation
+[15:25] reactors which we have not built and
+[15:27] there are some built actually the
+[15:28] Russians built one on a barge I believe
+[15:30] uh was commissioned just like eight or
+[15:33] nine years ago. Um these Gen 4 and Gen 5
+[15:37] reactors are small. So you think you're
+[15:40] controlling a lot less energy. you have
+[15:42] a lot less fewer reactive components.
+[15:46] You have a lower radioactive inventory
+[15:48] in the reactor and the temp high
+[15:51] temperature gas reactors uh they don't
+[15:54] have the pressure. So you've gotten rid
+[15:56] of most of the safety problems and and
+[15:58] they're inherently safe. So if you lose
+[16:00] if you lose control of them, they just
+[16:02] shut down convectively. They literally
+[16:04] just keep giving off their heat. And in
+[16:06] fact these smaller reactors they the
+[16:09] heat generation can be sort of used for
+[16:12] generation of things like hydrogen. You
+[16:14] could separate water oxygen and hydrogen
+[16:17] in them and build a hydrogen
+[16:18] transportation economy. Imagine the
+[16:20] United States being that way. We
+[16:22] generate electricity with our small
+[16:25] generators in a city and then we
+[16:27] separate hydrogen and oxygen. You take
+[16:29] the hydrogen, put it in your car and
+[16:30] drive around and that's almost free
+[16:32] because it's it's waste heat off the
+[16:34] reactor. I mean, these things can happen
+[16:36] if we're willing to step forward. The
+[16:39] other piece about the new the the small
+[16:41] reactors is they take less time to
+[16:44] build. So, a normal reactor right now,
+[16:46] especially with all safety and
+[16:47] everything else, takes eight or nine
+[16:49] years to get on the ground just to get
+[16:50] it, you know, off the footprint. The
+[16:53] modular reactors are being uh designed
+[16:57] by the engineers to be built quickly to
+[17:00] be put on the ground to be used. I mean,
+[17:02] you used to you used to work for an
+[17:04] organization that had these little small
+[17:06] modular reactors uh that they pushing
+[17:09] submarines around uh in the in the
+[17:11] ocean, right? And so that's just a small
+[17:14] modular reactor and um you know very
+[17:17] very inherently safe. Uh we've never had
+[17:20] you know nuclear explosions with our
+[17:22] submarines etc. And in fact some of them
+[17:24] are so proliferation designed that they
+[17:27] literally design them so you don't
+[17:29] refuel them. run them for 20 25 years
+[17:31] and then they're done and then they're
+[17:33] still contained and self-contained and
+[17:35] you put them somewhere and they over
+[17:37] time the radioactivity dies off and you
+[17:39] have you know you're done with them.
+[17:41] Very much throwaway. Can you imagine
+[17:42] powering a city for 30 years with
+[17:44] something and having the
+[17:46] throwaway a a self-contained module
+[17:50] smaller than your room? Think of what a
+[17:52] city gets rid of in just uh coal waste
+[17:55] in terms of size. you know, literally 60
+[17:58] 70 uh uh uh uh train containers filled
+[18:02] with coal almost every day fueling it
+[18:04] versus 20 years and a small module you
+[18:07] get rid of. So you're very good that
+[18:09] way. But so that's that's for the
+[18:11] reactor community. But I I I want to go
+[18:13] back and saying if you modularize and
+[18:15] get smaller, you get a smaller
+[18:16] footprint, you distribute the energy,
+[18:19] you design the electrical power grid to
+[18:21] do that. So, if you do have an EMP or
+[18:24] whatever, um, or a a colonel mass
+[18:27] ejection or some terrorist or anything
+[18:29] else, you still have distributed power.
+[18:31] So, you're going to take out, let's just
+[18:33] use 50 states. If every state had their
+[18:35] own modular reactor and its own power
+[18:37] grid and they were interconnected and
+[18:39] you took out a a big state, I don't
+[18:41] know, Alaska, you took out Alaska or or
+[18:43] Texas or something, you know, Kansas
+[18:45] where you are in the middle of the
+[18:47] country, the rest of the country still
+[18:48] continues to function. that becomes a
+[18:51] deterrent to the adversaries trying to
+[18:53] take out a component of this. Now, um
+[18:57] the resilient uh power grid also then
+[18:59] can be designed to be, you know,
+[19:01] resilient against the uh the the effects
+[19:04] of EMP by overcharging because the
+[19:06] reactor itself is not connected to the
+[19:09] power systems themselves. It's connected
+[19:11] to the generators. So, again, smaller
+[19:13] generators, easier to replace, keep a
+[19:16] couple on hand. transfer stations. Keep
+[19:18] us a couple small ones on hand. Build
+[19:20] them in the US instead of overseas
+[19:22] because they take specialized materials.
+[19:24] And voila, we have a replacement system
+[19:26] in hand on deck ready to go. Why even
+[19:30] mess with the US? Go somewhere else
+[19:32] where it's a lot easier to play with.
+[19:33] That's sort of my proposition I make. So
+[19:36] what what then is the you know we we
+[19:40] sort of have come to realize at least
+[19:43] you know some have that uh you know wind
+[19:46] and solar is not the panacea uh that
+[19:49] that you know folks may have thought
+[19:52] initially. It can't produce in adverse
+[19:55] weather, right? This is what the state
+[19:56] of Texas learned and you can't predict
+[19:58] the weather. Uh, you know, it takes up
+[20:01] lots of space, right? If you go to Cape
+[20:04] Cod, right? This is a, you know, this is
+[20:06] a big nimi issue for Cape Cod. They
+[20:08] don't want, you know, wind farms off of
+[20:10] their coast because they don't want to
+[20:11] look at them.
+[20:13] Um, and you know, solar big solar fields
+[20:16] are, you know, they have their
+[20:18] downsides,
+[20:19] uh, for, you know, native life and stuff
+[20:22] because you put them out in the middle
+[20:23] of nowhere. But if you're going to build
+[20:25] small modular reactors, it sort of seems
+[20:28] like a reasonable thing to do. Uh, you
+[20:31] know, they're they're clean, they're
+[20:33] safe, they're, you know, there this is
+[20:36] reliable. Yeah. Gen 4 versus Gen One. So
+[20:40] you've sort of addressed the safety
+[20:42] issues from, you know, it's like saying,
+[20:44] well, I don't want nuclear because, you
+[20:46] know, an Edsil isn't as safe as, you
+[20:48] know, you know, a modern, you know,
+[20:51] expedition with, you know, side airbags
+[20:53] and and cameras and all that. You know,
+[20:56] it's just not the same. They're just not
+[20:57] the same thing. And so what then is the
+[21:00] big problem with producing, you know,
+[21:04] nuclear power here in the US? The French
+[21:07] do it. They're relying on nuclear. Why
+[21:09] why have we not done more to build
+[21:12] nuclear power? Well, that's the, you
+[21:14] know, the sort of 800 lb gorilla in the
+[21:17] room, right? Because industry is ready
+[21:19] to roll. You know, like many many
+[21:21] things, industry could probably get
+[21:23] started on putting reactors on the
+[21:24] ground, you know, in a year or two.
+[21:27] Seriously, they're ready to go. They
+[21:29] need to produce the fuel. They need to
+[21:31] they've got the modular designs. So,
+[21:33] it's not an industrial issue. It's more
+[21:36] a political issue. And again, the small
+[21:38] modular reactors do leave themselves to
+[21:41] that because it's going to take you
+[21:42] eight years and you're going to invest
+[21:44] all the money to build a reactor up
+[21:46] front. Let's think eight years. What
+[21:48] happens what about an eightyear cycle?
+[21:51] Well, we change leadership uh about
+[21:54] every four years. And of course in
+[21:55] Congress, what about every three years?
+[21:57] So even if you were able to get the
+[22:00] political will to do it, that political
+[22:02] will is going to go away in a couple
+[22:04] years. And so now you've got to you're
+[22:07] going to change hands. And who's going
+[22:08] to invest in something that's going to
+[22:10] take that long? And you put all the
+[22:12] money up front, billions of dollars,
+[22:14] only to find out like what happened in
+[22:16] in New York back in the 70s where they
+[22:19] put the plant on the ground and then it
+[22:21] was shuttered uh just because there
+[22:24] wasn't political will to open it. And so
+[22:26] investors lose their money. So that's a
+[22:29] problem. And so the so that's that's one
+[22:32] big hurdle. The other hurdle and uh
+[22:34] again it it's has a very close parallel
+[22:37] to nuclear weapons is that we have a
+[22:40] society who has not been uh given an
+[22:44] opportunity to understand what it is
+[22:47] that nuclear energy does, how it
+[22:50] functions. Uh we we work on emotion
+[22:53] instead of logic or understanding. Now
+[22:56] you know you know it it will change as
+[23:00] we move forward. It has to because we
+[23:02] have we have not much of a choice. We're
+[23:04] getting to where France was where, you
+[23:06] know, they said no coal, no oil, no
+[23:08] choice. And they moved forward and they
+[23:09] had a political will to do it. They also
+[23:12] prepared their citizenry by teaching
+[23:14] them what is it? Not, you know, there
+[23:17] there's conflict, don't get me wrong,
+[23:19] but if you understand something, you
+[23:21] have a logical argument about something
+[23:23] versus uh having someone uh say, "Well,
+[23:27] I don't like nuclear because," and this
+[23:28] a quote I had from someone uh that was a
+[23:31] friend of mine said, "Well, they're
+[23:32] blowing up all over the place." So, what
+[23:34] do you mean nuclear reactors are blowing
+[23:36] up all over the place? I Their view was
+[23:39] that we're always in this state of
+[23:41] nuclear damage from something. I mean
+[23:44] just completely off off the rails. We've
+[23:47] got to educate and that's part of what
+[23:49] you know we do at NIDS. I know Anwall
+[23:51] does something similar. We do that same
+[23:53] problem for nuclear weapons. What are
+[23:54] they used for? Why do we have them etc.
+[23:56] Nuclear reactors the same thing. But I
+[23:58] think the country's begun to realize
+[24:00] that and especially you know going back
+[24:02] to solar and wind. I think people are
+[24:04] starting to see that solar and wind have
+[24:06] a place but they're not the panacea.
+[24:08] They're not going to give it to us. And
+[24:11] I I I want to clear something here while
+[24:13] we're talking while mentioning solar
+[24:15] wind where small modular reactors play
+[24:17] an interesting role. So in the past for
+[24:21] nuclear energy, we used them for
+[24:22] baseline power. So you you look at the
+[24:25] energy you're going to use for an area
+[24:27] and you say what's the 90% level that I
+[24:30] need always. And you built nuclear
+[24:32] reactors for those because reactors are
+[24:34] best designed and best used. You bring
+[24:36] them up to power and you leave them
+[24:38] alone until you have to refuel them
+[24:40] about 3 years later. By the way, three
+[24:41] years later. So build a power and
+[24:43] sometimes even longer with with new fuel
+[24:45] management. So imagine you don't you're
+[24:48] not moving fuel around. So all the
+[24:49] dangers of moving fuel, all the dangers
+[24:51] of transportation, all the stuff, taking
+[24:54] it apart, putting it back together that
+[24:56] you have with gas and coal plants,
+[24:58] you're feeding them fuel every day.
+[24:59] You're not reliant on that fuel for 3
+[25:02] years. So your adversaries can't like
+[25:05] play with the economy like okay you know
+[25:07] mess with my fuel this year I'll get it
+[25:09] fixed up next year you know in terms of
+[25:11] costs. Okay now small modular reactors
+[25:15] if we have many of them they will be uh
+[25:18] because they're smaller they are more
+[25:19] dynamic. So they can take up the
+[25:21] increase in reduction and and reduction
+[25:23] in fuel or uh energy needs. So, if solar
+[25:27] is attached to your power grid and it's
+[25:29] generating well today on a day like here
+[25:31] in Ohio where it's sunny, then they can
+[25:33] bring the power down and let the solar
+[25:35] take over. And if you have a dynamic
+[25:37] power grid, tomorrow is cloudy and cold
+[25:41] and everyone turns their heat on. They
+[25:43] just crank the nuclear back up. You
+[25:44] don't have to play the baseline power
+[25:46] game. So the modern nuclear power
+[25:49] distribution system is extremely
+[25:51] efficient and extremely mobile and fits
+[25:54] into doesn't go against all these
+[25:57] renewable energies that you know there's
+[26:00] there's good use for them in places
+[26:01] where they make sense and there's not
+[26:04] good use for them when they're forced on
+[26:05] us in other places. So that's where I
+[26:08] see the future. But again, it's public
+[26:11] and politics. That's what needs to
+[26:13] change. And we do that by informing
+[26:15] people like we're doing in this podcast.
+[26:18] And we need a a a a community of people
+[26:23] that are willing to go out there and
+[26:25] talk to the naysayers and talk to them
+[26:27] intelligently about what's happening.
+[26:33] This episode of Nuclecast is brought to
+[26:35] you by the Ana Deterrence Center, whose
+[26:38] mission is to educate Americans about
+[26:40] the nuclear enterprise and strategic
+[26:44] [Music]
+[26:50] deterrence. Now, it's that time in the
+[26:52] in Nuclecast where we like to bring out
+[26:54] Bob the Genie. So, as I rub my magic
+[26:56] lamp, Bob grants you three wishes
+[26:59] related to the topics we've discussed
+[27:02] today. So, with that said, Jim, what is
+[27:06] your first wish? Well, it's pretty much
+[27:10] easy to figure out since uh I just sort
+[27:12] of answered your question in the end
+[27:15] here. My my first interest is of course
+[27:18] I it is always about the the public
+[27:22] because you know we we live in a we we
+[27:25] live in a a democratic republic so we uh
+[27:29] people matter um but they have to know
+[27:32] what's happening and I think we've lost
+[27:34] that in many industrial areas we let
+[27:36] someone else think about it but I think
+[27:39] everyone needs to be in the know and
+[27:41] understand what's happening because they
+[27:42] find the value in it so my first wish is
+[27:45] that we have some national level, state
+[27:49] level, local level way of introducing uh
+[27:52] nuclear energy to our citizenry so they
+[27:55] understand it and can make smart
+[27:58] informed decisions. That's number one.
+[28:00] Okay. Then that'll take that'll take
+[28:02] some Tik Tok videos, maybe some YouTube
+[28:05] shorts. Yeah. Yeah. And and we'll we'll
+[28:07] we'll have all of the kiddos, you know,
+[28:10] because the French did this. The French
+[28:11] took, you know, elementary age kids to
+[28:15] nuclear power plants and walked them
+[28:17] through it and to taught them what it
+[28:19] was all about. And then for the kids,
+[28:21] they're like, "Oh yeah, this is normal
+[28:22] stuff. This is how we have air
+[28:24] conditioning and how we have electricity
+[28:27] and how we watch TV and you know, so
+[28:30] therefore they had a naturally positive
+[28:32] view of nuclear energy.
+[28:34] Tik Tok videos will do that." And for
+[28:37] those listeners to this show that are in
+[28:39] government, remember those kiddos that
+[28:41] you're talking about in second, third,
+[28:42] and fourth grade, you know, many years
+[28:44] later were voters. So, um, and they
+[28:47] understood the issue. I mean, they they
+[28:49] became comfortable with it. And you're
+[28:51] exactly right, Adam. Um, so my second
+[28:54] wish then would go to the other side
+[28:56] that we would we would find the
+[28:58] political will based upon our national
+[29:01] strategy for deterrence. um but also our
+[29:04] national strategy for our country to be
+[29:07] able to build a strong economy and build
+[29:10] it around energy because energy is the
+[29:12] future. I mean we've all saw seen
+[29:13] MadMax. We know that's the that's the
+[29:15] answer of the future. Um it's all going
+[29:18] to be about energy and so energy is the
+[29:21] future and nuclear is the future for us.
+[29:23] And so I would hope that our politicians
+[29:26] become as schooled as we hope our
+[29:29] citizenry would be and have the
+[29:31] political
+[29:33] uh wherewithal to say this is important
+[29:36] and help the citizens understand that.
+[29:38] So that's number two for me. Okay. And
+[29:41] then number three
+[29:43] number three. Okay. My number three is
+[29:46] pretty pretty good. I would I would hope
+[29:48] by the by time I reach 70, which is
+[29:51] eight years from now, that I would see
+[29:54] those modular reactors moving into
+[29:56] place. I think that's a very doable
+[30:00] uh thing for the United States because
+[30:02] then I know my grandchildren have a
+[30:04] strong energy and a strong national
+[30:06] security future because that future is
+[30:10] not going to go well if we keep
+[30:12] depending on Canada for energy. really
+[30:16] we're going to be depending on what
+[30:17] shipping fuel from Russia like the
+[30:20] Europeans do for energy. It's not going
+[30:23] to work in their future. I want it to be
+[30:25] better than mine. And so I think this
+[30:27] concept of small module reactors and
+[30:30] distributed uh resilient uh power grid
+[30:34] is really really important. It's
+[30:36] probably one of our top security issues.
+[30:39] Whether it's EMP, whether it's another
+[30:41] Carrington event, whether it's a
+[30:43] sabotage, it doesn't matter. This solves
+[30:46] all of those problems and builds our our
+[30:48] economy the way we want to have it. And
+[30:50] I hope my grandkids could see that.
+[30:53] Yeah. I'm mostly interested in uh you
+[30:55] know, I want to build an off-grid house,
+[30:57] maybe an Earth ship. I'm looking for the
+[31:00] right land for that. But what wouldn't
+[31:02] it be great if by the time I finally
+[31:04] built my off-grid home, we had, you
+[31:06] know, like in the what was that movie?
+[31:08] uh the Martian uh with where they where
+[31:11] he had his own, you know, little nuclear
+[31:13] reactor that he used to power his little
+[31:16] Martian outpost. So, I could really use
+[31:18] a little nuclear reactor to power my
+[31:21] off-grid house. That would just be
+[31:23] that'd be about perfect for me. So, I
+[31:26] I'm looking forward to that day. That's
+[31:27] going to be that's going to be the day I
+[31:29] really find things to be uh awesome. So,
+[31:33] for the audience that doesn't that gets
+[31:36] the video, I'm sticking in front of my
+[31:38] camera now. I know it's a little goofy
+[31:39] here. This is a National uh the National
+[31:42] Geographic magazine. The top article,
+[31:46] you and the obedient Adam. There's an
+[31:48] entire article here, not Adam Lawler.
+[31:51] He's not obedient at all, but you and
+[31:53] the you and the obedient Adam. And
+[31:55] there's an article here about nuclear
+[31:58] that nuclear power modules for homes
+[32:01] that was envisioned and the technology
+[32:03] was there. Uh what was the year? This
+[32:05] was uh 1958. In 1958, we had the
+[32:10] technology to build small thermal
+[32:12] reactors inside your house that would
+[32:14] basically be thermal radioothermal
+[32:16] generators, and they would give you
+[32:18] enough energy in your house from an RTG
+[32:21] to power your house, and you would have
+[32:23] to replace the fuel approximately every
+[32:26] 40 years. That would be great. That
+[32:29] would that's what I need. Yeah. All
+[32:31] right. Well, Jim, thanks for joining us
+[32:33] on Nuclecast. Great discussion. Uh
+[32:35] hopefully the listeners found it
+[32:36] interesting. You know, it's a topic we
+[32:38] don't talk about a lot. So hopefully now
+[32:40] they're thinking about, you know, I I
+[32:42] care about the Russians, the Chinese.
+[32:44] I'm a little worried about EMPs, but now
+[32:46] I'm thinking about resilient energy
+[32:49] infrastructure and how do we make that
+[32:50] happen and how do we keep trucking or
+[32:54] you know, better yet than just keep
+[32:55] trucking if they do if you know we face
+[32:57] an EMP attack. Let's deter it from the
+[33:00] beginning because they know it won't
+[33:01] achieve the objectives. That would be
+[33:03] even better. That's deterrence.
+[33:06] All right. Well, thanks Jim and thanks
+[33:08] to you, the listeners for joining us on
+[33:10] this episode of Nuclecast. And we'll see
+[33:12] you next
+[33:14] time. An interesting discussion. You
+[33:16] know, uh I've we've had a two or three
+[33:19] episodes on Nuclecast where we talked
+[33:21] about nuclear energy as opposed to
+[33:24] weapons. We've talked about the
+[33:26] production of
+[33:28] uh you know uh uranium enrichment. We've
+[33:31] had we've had some interesting
+[33:32] discussions and this just sort of adds
+[33:34] to that.
+[33:36] discussion that we've had periodically
+[33:39] and it's one you know the idea of how do
+[33:42] we keep our country as a modern first
+[33:45] world country after you know an EMP
+[33:47] attack is is one that a lot of us worry
+[33:49] about and so having Jim come and say hey
+[33:52] we can prevent that from the first place
+[33:54] in the first place by taking these steps
+[33:57] that that was a a great discussion uh
+[33:59] hopefully you enjoyed it as well
+[34:03] this has been a production of the NY
+[34:04] deterren center, a 501c3 that seeks to
+[34:08] educate key decision makers,
+[34:10] stakeholders, and the public to ensure a
+[34:12] broader understanding of the nation's
+[34:14] strategic nuclear deterrent. Our
+[34:16] executive producer is Kimberly
+[34:18] Jarington, and this episode has been
+[34:20] engineered and mixed by David Crumple.
+[34:22] Help us grow our followers by sharing it
+[34:24] and follow the show on LinkedIn,
+[34:27] Facebook, and Twitter at Nuclecast.
+[34:31] [Music]

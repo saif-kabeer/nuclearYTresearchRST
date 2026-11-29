@@ -1,0 +1,1686 @@
+YouTube transcript
+Video ID: s1_3e6kXXJE
+Language: en
+Captions: auto-generated
+
+[0:00] Somehow between 1962 and 1976,
+[0:04] the US nuclear power industry basically
+[0:07] doubled its capacity approximately every
+[0:10] 2 years. And basically the entire
+[0:14] nuclear power fleet was either built or
+[0:16] under construction between that period
+[0:19] of time. And that remains the world's
+[0:22] largest nuclear power fleet even today
+[0:24] in 2026. One of the things that is
+[0:26] really interesting is before basically
+[0:28] some of the AI boom, that period of
+[0:33] sustained growth was probably one of the
+[0:36] fastest, if not the fastest sustained
+[0:39] growth for a major US industry in the
+[0:42] history of the United States.
+[0:47] >> A warm welcome back to Decca Pole.
+[0:49] Today I'm joined by returning guest
+[0:51] James Khollinstine, the one and only.
+[0:53] And we have an exciting discussion for
+[0:56] folks today um on a topic that I think
+[0:59] is really kind of foundational to a lot
+[1:01] of narratives within nuclear energy. Um
+[1:03] and that is this idea that, you know,
+[1:06] there was a golden age in which nuclear
+[1:08] was
+[1:09] not too cheap to meter, but it was
+[1:10] cheaper than coal.
+[1:12] Um and these are ideas that I've I've
+[1:13] seen certainly in the writings of Jack
+[1:15] Devanney, but echoed by Brett Kugelmass,
+[1:18] by folks like Alex Epstein. And it
+[1:21] reflects a very fascinating era, the
+[1:23] turnkey era. And um I thought I would uh
+[1:27] I have James back on and and probe his
+[1:29] uh deep historical encyclopedic mind to
+[1:31] to get a better understanding of this
+[1:32] because, you know, a lot of that
+[1:34] discourse is around hey, we should just
+[1:35] get back to building maybe the plants
+[1:38] that we built then, these simple Gen 2
+[1:39] plants.
+[1:41] Um
+[1:41] but when I hear that hey, the AP1000 is
+[1:43] 80% less safety related piping, 85% less
+[1:46] control cable, 50% less valves, it seems
+[1:49] okay, we finally standardize on a
+[1:50] reactor, why can't it get cheaper than
+[1:52] coal now? Not that we build coal
+[1:53] anymore. So anyway, James, I'm going to
+[1:55] hand it over to you, but that that's
+[1:56] sort of the framing for for my curiosity
+[1:59] around this episode.
+[2:00] >> Well, so first of all, I mean, you know,
+[2:01] the latter point, we should probably
+[2:02] build standardized, you know, generation
+[2:05] 3 or generation 3 plus reactors anyway.
+[2:08] Um but I think
+[2:11] the the the the more interesting
+[2:12] question is what you started with, which
+[2:14] was were these early plants? So, plants
+[2:19] like, you know, I I've heard for
+[2:20] example, Brett Kugelmass talk about
+[2:22] Point Beach 1 and 2 as this idea of why
+[2:25] we should just be building these
+[2:26] two-loop pressurized water reactors,
+[2:29] which were built for very, very cheap,
+[2:31] or plants like Oyster Creek or Dresden
+[2:34] or Monticello, that were all, you know,
+[2:36] historically thought of as extremely
+[2:39] cheap nuclear power plants. And they
+[2:41] were extremely nuclear cheap nuclear
+[2:43] power plants to the utility, but they
+[2:46] weren't actually cheap to build
+[2:48] necessarily, or at least they weren't as
+[2:49] cheap as the price implies. And that's
+[2:53] because, um you know, part of the issue
+[2:55] that was occurring is as, you know, the
+[2:58] in Atomic Energy Commission had really
+[3:01] in the 1950s built out the power reactor
+[3:03] demonstration program, the PRDP, which
+[3:06] was really designed to jump-start the
+[3:10] uh US nuclear industry. And it actually
+[3:12] didn't really work, right? One of the
+[3:15] more interesting parts of of of the PRDP
+[3:19] is that although we built, you know,
+[3:21] three waves of power plants in that PRDP
+[3:25] program, right? Uh totaling some, you
+[3:29] know, more than a dozen different
+[3:31] reactors, of not just light water
+[3:33] reactors at all, right? We had Fermi 1
+[3:36] as a sodium fast reactor, we had Peach
+[3:38] Bottom as a helium-cooled
+[3:39] high-temperature gas reactor. We even
+[3:42] had a pressurized heavy water reactor in
+[3:44] American Can-Do, like the Carolina
+[3:47] Virginias tube reactors. We had Piqua,
+[3:50] which was an organic moderated reactor
+[3:52] out in Ohio. We had Hallam, which is a
+[3:55] sodium-cooled graphite moderated
+[3:57] reactor, all built, all commissioned
+[4:00] with a lot of AEC development. We didn't
+[4:03] really see
+[4:05] actually a huge amount of the US utility
+[4:07] industry starting to build nuclear power
+[4:10] um even after the PRDP was over in 1963.
+[4:15] >> And is that because oil's cheap, coal's
+[4:16] cheap, or the technology just hasn't
+[4:19] been panning out?
+[4:20] >> Well, I mean, I think it's a combination
+[4:22] of the fact that fossil fuels are
+[4:25] relatively cheap.
+[4:27] But I think the real challenge was that
+[4:29] the utility industry
+[4:31] was not particularly convinced that they
+[4:34] could build a nuclear power plant at
+[4:37] parity with a coal power plant,
+[4:39] primarily coal at that time. And you
+[4:41] know, that's the sort of irony of people
+[4:43] like Devaney who are saying that in
+[4:46] fact, you know, we were building plants
+[4:48] at parity with coal, and the opposite is
+[4:51] actually true, right? The The nuclear
+[4:53] power industry, which was very
+[4:55] embryonic, very nascent at this time,
+[4:57] really was not yet able to demonstrate
+[5:00] that it could be competitive with coal
+[5:02] power plants. Um and that was primarily
+[5:06] because when the power plant company
+[5:08] when the utilities were building power
+[5:10] plants as they built power plants in
+[5:12] those days, which was primarily the
+[5:15] utility being the developer. What that
+[5:17] means is that the utility itself would
+[5:20] maybe hire a utility consultant, right?
+[5:23] Um but they were generally constructing
+[5:25] these power plants and designing these
+[5:27] power plants, and that was their
+[5:28] preferred method of doing that
+[5:31] throughout the '60s and '70s. And when
+[5:34] they were trying to internally price
+[5:36] these plants, they did not find that the
+[5:39] nuclear plants were particularly cost
+[5:42] competitive in the commercial offerings
+[5:45] than what they could get with a fossil
+[5:47] fuel power plant uh in that time pi- in
+[5:49] that time period, which is really the
+[5:51] late 50s early 60s.
+[5:53] >> So just to to clarify, we're talking
+[5:54] right now about the power reactor
+[5:55] demonstration program, utility led AEC
+[5:58] saying here we're going to give you some
+[5:59] fuel, we'll give you some technical
+[6:01] advice, maybe give you some financing,
+[6:02] but the utilities are stepping forward
+[6:04] and saying, "Hey, we've got enough like
+[6:06] in-house engineering capacity,
+[6:08] enough interest and maybe enough cash
+[6:09] lying around or a big enough late base
+[6:11] that we're going to experiment with this
+[6:12] technology which may or may not be
+[6:14] promising or revolutionary. So we'll try
+[6:16] a whole bunch of things and see what
+[6:17] sticks to the wall." And as you
+[6:18] mentioned, all these exotic reactors as
+[6:20] well as small, and I think that's
+[6:22] important to emphasize like 50 MW PWRs
+[6:24] and BWRs. And none of it really sticks
+[6:27] to the wall economically speaking. Is
+[6:28] that a fair summary?
+[6:30] >> Yeah, so I mean I think there's there
+[6:32] so, you know, I would
+[6:35] I I don't think it was clear to anyone
+[6:38] in the 1950s and 1960s that pressurized
+[6:41] water reactors and boiling water
+[6:43] reactors were going to dominate the the
+[6:47] space like they dominate that they
+[6:50] turned out to be dominating. I mean,
+[6:52] remember PWRs, although they had the
+[6:54] nuclear navy, right, really dominating
+[6:58] because of Rickover. I mean, there was
+[6:59] also of course the Seawolf, the first
+[7:01] Seawolf submarine which was a sodium
+[7:03] cooled submarine that Rickover hated,
+[7:06] but there even in the naval situation it
+[7:08] wasn't clear that PWRs were going to
+[7:10] dominate, although there was a lot of
+[7:12] emphasis from from Rickover, from the
+[7:14] Nautilus onwards, and from, you know,
+[7:16] STP 1 and and and
+[7:19] you know, S1W, right, that that PWRs
+[7:22] were going to dominate. But certainly in
+[7:23] the commercial power reactor space, it
+[7:25] wasn't very clear at all that light
+[7:28] water reactors were going to dominate.
+[7:30] You know, the first real a large amount
+[7:32] of power generation that happened at
+[7:34] every country including the United
+[7:36] States, but Russia and the United
+[7:38] Kingdom and France, they were all
+[7:40] non-light water reactors, right, whether
+[7:42] that's EBR-1, whether that's um the
+[7:46] react the 5 MW reactor, which was
+[7:48] basically a prototypical RBMK, like a
+[7:50] small version of the RBMK
+[7:53] out in Obninsk in in Russia, or Calder
+[7:56] Hall, obviously, in the United Kingdom,
+[7:59] which is a you know, a um a gas-cooled
+[8:02] graphite-moderated reactor. LWRs were
+[8:04] not the the necessarily the dominant
+[8:08] choice that if you were looking at the
+[8:11] 1954-1955
+[8:13] you would have guessed, right? And
+[8:15] that's really demonstrated, as I said,
+[8:17] in the PRDP, right, the power reactor
+[8:19] demonstration program that the AEC sort
+[8:22] of put together to really fund uh with
+[8:25] the utilities, but generally fund the
+[8:27] nuclear side of the project, and then
+[8:31] you would basically have the
+[8:32] conventional balance of plant being
+[8:34] built by the utility, and sort of
+[8:37] demonstrated for a defined demo period,
+[8:41] right? Those plants, I mean, the first
+[8:43] couple reactors, right, as I said, in
+[8:44] the first round one, right, that was
+[8:47] Yankee Rowe, which was a PWR out in
+[8:50] Massachusetts. You had Dresden, which
+[8:52] was really a BWR, but then you had
+[8:54] Hallam, which was a sodium-cooled
+[8:56] graphite reactor in Nebraska, and Fermi
+[8:58] 1 out in Michigan, which was, of course,
+[9:01] a a breeder reactor, sodium-cooled
+[9:03] breeder reactor, fast reactor. And as
+[9:05] you noted, all in in that first round of
+[9:10] uh PRDP, the largest reactor was Dresden
+[9:13] at 197 MW electrical. These were all
+[9:16] small reactors, right? And in fact, it
+[9:19] wouldn't be until the last bit of round
+[9:22] three of PRDP where San Onofre unit
+[9:25] number one is being built by
+[9:27] Westinghouse, the first Westinghouse
+[9:28] three loop, and then Connecticut Yankee,
+[9:31] which is the sort of half-size
+[9:33] Westinghouse four loop, right, the sort
+[9:35] of predecessor of Zion before it goes to
+[9:37] full power density, right? That we get
+[9:39] to that high power
+[9:42] amount at output. So, that's those are
+[9:44] like 430 to 500 MW reactors electrical.
+[9:48] And that was really dominated by what
+[9:50] was becoming very, very clear that, you
+[9:52] know, the economics
+[9:54] in in the the economies of scale really
+[9:57] were clear. Uh even though we had tried
+[9:59] building a lot of non-light water
+[10:01] reactors
+[10:02] that were very, very small. Peach Bottom
+[10:05] 1 being the canonical example, right?
+[10:07] That was 40 MW electrical, roughly
+[10:10] speaking,
+[10:12] high temperature gas reactor. And, you
+[10:14] know, it even though it came online in
+[10:16] 1966,
+[10:17] PECO, the Philadelphia Electric Company,
+[10:20] did not even want to continue operating
+[10:23] that uh past 1974. And, in fact, at that
+[10:26] exact site built Peach Bottom 2 and
+[10:28] Peach Bottom 3, which were big, you
+[10:32] know, 1,000 MW plus boiling water
+[10:34] reactors roughly at an order of
+[10:36] magnitude lower cost per kilowatt
+[10:39] compared to what Peach Bottom Unit
+[10:41] Number 1 cost.
+[10:42] >> Okay, so we've moved through this phase.
+[10:45] Obviously, things started kind of more
+[10:46] on the naval front. Then, we had the
+[10:47] power reactor demonstration program. And
+[10:50] then, we hit 1961.
+[10:52] Um what happens? Is there a surge in
+[10:54] orders, James?
+[10:55] >> Yeah. So, I think what what what begins
+[10:58] happening is is that General Electric
+[11:01] and Westinghouse
+[11:03] recognize that they want to you know,
+[11:07] let's just be clear. In 1960,
+[11:10] there's about 200 MW electrical of
+[11:13] nuclear power plants operating in the
+[11:14] US.
+[11:15] >> That's it. Wow.
+[11:16] >> Right. There's very, very small amount
+[11:19] of nuclear going on in the US in terms
+[11:21] of installed capacity.
+[11:23] Right? What happens actually is
+[11:25] something that I think we forget about
+[11:28] in the US
+[11:30] nuclear power industry today. That
+[11:33] somehow between 1962 and 1976,
+[11:38] the US nuclear power industry basically
+[11:41] doubled its capacity
+[11:44] approximately every 2 years between '62
+[11:47] and '76. And basically the entire
+[11:50] nuclear power fleet was either built or
+[11:53] under construction between that period
+[11:56] of time between '62 and 1976. And that
+[11:58] is still remains the world's largest
+[12:01] nuclear power fleet even today in 2026.
+[12:04] And almost all of that construction
+[12:06] activity, almost all that ordering
+[12:08] activity happens between '62 and '76.
+[12:11] And
+[12:12] one of the things that is really
+[12:13] interesting is before basically some of
+[12:16] the AI boom and some of the
+[12:19] uh software and Silicon Valley booms
+[12:21] happened,
+[12:22] that period of in of sustained growth
+[12:27] was probably one of the fastest, if not
+[12:30] the fastest sustained growth for a major
+[12:34] US industry in the history of the United
+[12:36] States. Right? That was a massive amount
+[12:39] of power and industrial capacity that
+[12:42] was built in a really short period of
+[12:44] time, right? That is approximately 14
+[12:47] years between '62 and '76.
+[12:49] >> [snorts]
+[12:49] >> And the question is is what actually set
+[12:52] off that chain reaction, forgive the
+[12:54] pun, right? To basically allow us to
+[12:58] basically build the world's largest
+[13:01] nuclear power fleet in 14 years.
+[13:04] >> Or start at least construction of that
+[13:05] power power fleet.
+[13:06] >> And it was really actually an industrial
+[13:09] policy decision
+[13:11] that was taken by Westinghouse and by GE
+[13:15] to basically say, "We are going to build
+[13:18] plants in a way that had never been
+[13:20] built before in the US utility industry
+[13:22] really at all." Which was what we call
+[13:24] turnkey power plants where the end
+[13:27] nuclear steam supply system vendor
+[13:29] >> [snorts]
+[13:29] >> Westinghouse and General Electric were
+[13:31] going to not only build it as an EPC as
+[13:33] a firm fixed price project, but
+[13:35] literally build it as a plant that got
+[13:38] turned over to the contracted utility at
+[13:42] commercial operation or at construction
+[13:44] completion for a guaranteed price no
+[13:47] matter what it cost.
+[13:49] And there was a deliberate choice within
+[13:51] both at Schenectady and Pittsburgh at
+[13:53] this time of Westinghouse and GE to
+[13:55] basically make take very very large
+[13:58] losses on those plants to basically set
+[14:03] off a massive amount of ordering
+[14:07] that would happen uh in the US nuclear
+[14:09] power in the US utilities of beginning
+[14:12] to build and and uh construct new power
+[14:16] nuclear power plants like they
+[14:17] constructed other power plants.
+[14:18] >> So, describe the GE and the Westinghouse
+[14:20] of you know 1962 for me because this
+[14:23] seems like an extraordinary thing to
+[14:24] take on this amount of risk when I think
+[14:26] about contemporary
+[14:28] uh probably more Westinghouse than GE
+[14:29] now that Westinghouse is basically just
+[14:31] you know Paramount Plus and a
+[14:32] entertainment company, but what are we
+[14:34] talking about um in the early 1960s that
+[14:36] these companies could enter into this
+[14:38] industry where there's a you know fairly
+[14:40] big fat tail risk uh in terms of you
+[14:42] know construction risk and things like
+[14:43] that and say hey we're going to eat it
+[14:44] so that we can uh potentially grow a
+[14:46] lucrative piece of business for
+[14:47] ourselves in the next 20 years.
+[14:48] >> General Electric and Westinghouse of
+[14:51] that era were some of the strongest
+[14:53] corporations not only in the world not
+[14:56] only in the United States, but in the
+[14:57] world, right?
+[14:58] >> They were the Magnificent Seven.
+[14:59] >> Yeah, sure. I mean
+[15:01] Westinghouse, you know, I mean we forget
+[15:04] that both Westinghouse and General
+[15:05] Electric as you know General Electric is
+[15:07] Thomas Edison's sort of company and
+[15:09] Westinghouse of course is George
+[15:10] Westinghouse's company and these
+[15:12] companies were the pioneers of actually
+[15:16] the electrification of the United
+[15:17] States, right? General Electric almost
+[15:19] famously sort of with Thomas Edison try
+[15:23] to basically build the power plant
+[15:25] equipment for the direct current sort of
+[15:28] original central stations of Pearl
+[15:30] Street in the 1880s and 1890s and with
+[15:33] George Westinghouse really pushing very
+[15:35] very hard for alternating current and
+[15:37] the step up and step down transmission
+[15:39] allowing long-distance
+[15:41] power transmission. But by the time that
+[15:44] Westinghouse was in say 1960,
+[15:48] these were two of the leading companies
+[15:50] that not only were producing the
+[15:52] equipment that was going into
+[15:53] conventional and hydroelectric power
+[15:55] plants, but in almost all the
+[15:57] transmission infrastructure in the
+[15:58] United States was basically being
+[16:00] manufactured by these companies. And
+[16:02] rather uniquely in some ways, a huge
+[16:05] amount of the
+[16:07] like the appliances that were consuming
+[16:10] electricity both in residences and
+[16:12] houses were and in businesses were also
+[16:15] being manufactured by GE and
+[16:17] Westinghouse. Right? GE and Westinghouse
+[16:19] were all manufacturing huge amounts of
+[16:21] just washers and dryers and electric
+[16:23] stoves in addition to a huge amount of
+[16:26] the steam turbines and generators and
+[16:29] pumps that were being used in power
+[16:31] plants. A huge amount of the switch gear
+[16:33] and transmission infrastructure was
+[16:35] being made by GE. Right? There's a huge
+[16:38] division that was going on in financing
+[16:40] the power plants that both Westinghouse
+[16:42] and General Electric were very involved
+[16:44] with. So, they were basically riding a
+[16:46] massive electrification wave in the case
+[16:50] of of GE and Westinghouse and a huge
+[16:53] amount of just other heavy industrial
+[16:55] sort of manufacturing that was going on
+[16:57] in the United States. Both of these
+[16:58] companies were at this point
+[17:01] Westinghouse tried and quickly got out
+[17:03] of, but General Electric would become a
+[17:05] dominant force in gas turbine
+[17:07] manufacturer for jet engines, right? For
+[17:10] the aerospace and for defense
+[17:12] applications. These also were companies
+[17:14] both who were heavily involved in the
+[17:16] military industrial complex,
+[17:18] um whether that was in being massive
+[17:21] military, you know, contracting parties
+[17:23] in the nuclear navy, uh or whether that
+[17:26] was operating the Atomic Energy
+[17:28] Commission's national laboratories and
+[17:31] nuclear weapons productions facilities
+[17:33] as well, right? Westinghouse was
+[17:36] operating Hanford, right? General
+[17:39] Electric was operating the various
+[17:41] different, you know, facilities to make
+[17:43] the components of the nuclear weapons.
+[17:44] In addition, of course, to operating
+[17:46] Knolls Atomic Power Lab, as West as GE,
+[17:50] Bettis as Westinghouse to basically
+[17:52] manufacture the different reactor
+[17:54] systems for the nuclear navy at this
+[17:57] time. So, these were um huge industrial
+[18:01] company companies of of scale that is
+[18:04] hard to imagine the United States uh
+[18:07] today having, right? Um you know,
+[18:10] Westinghouse was a, you know, also these
+[18:13] companies were hugely involved in
+[18:15] broadcasting,
+[18:17] right? Um as well, right? Um the both GE
+[18:21] and Westinghouse had relationships
+[18:22] there. Light bulbs. I mean, we could go
+[18:25] on and on and list, but these were the
+[18:27] real first American industrial
+[18:29] conglomerates. And they were they were
+[18:31] really huge. And in addition to the
+[18:33] locomotive industry, of course, which is
+[18:35] how Westinghouse started, right?
+[18:36] Primarily. But GE got very involved in
+[18:38] as well in in creating locomotives and
+[18:41] in the railroad industry, as well.
+[18:42] >> Right. So, at this point, um nuclear is
+[18:46] a a couple of percentage of of that
+[18:49] overall Yeah, and all and the operations
+[18:51] >> industry at that point was almost all
+[18:53] defense related, right? You know, it was
+[18:55] all on both weapons, you know, weapons
+[18:57] production, right? You know, of the
+[18:58] Atomic Energy Commission sort of various
+[19:00] facilities, right? Um or and making
+[19:04] components for the weapons. Um and
+[19:06] remember, we were building at this point
+[19:08] a massive amount of nuclear weapons,
+[19:10] right? This was not a trivial industrial
+[19:12] activity in the United States
+[19:14] Uh um partially because there was a
+[19:17] perception of the missile gap which was
+[19:19] a very big part of the 1960
+[19:23] actual election with John F. Kennedy and
+[19:25] Richard Nixon sort of with JFK to be
+[19:28] honest lying that there was a missile
+[19:30] gap between the US and the Soviet Union
+[19:32] at this time
+[19:34] that had arose which turned out to be
+[19:36] completely false but I think that what
+[19:38] had did happen at this is the arise of
+[19:40] intercontinental ballistic missiles
+[19:43] ICBMs meant that the strategy of the
+[19:46] United States and of the Soviet Union
+[19:48] was to dramatically overbuild their
+[19:50] nuclear weapon stockpile in the idea
+[19:53] that in the first strike scenario or in
+[19:55] a major strategic exchange a large
+[19:57] amount of the nuclear arsenal would be
+[20:00] destroyed in first strikes or depressed
+[20:03] trajectory strikes in the case of
+[20:05] submarine-launched ballistic missiles
+[20:07] which meant that there was just a
+[20:07] massive demand for nuclear bombs coupled
+[20:10] with hydrogen bombs were relatively new
+[20:12] technology but it was only in the early
+[20:14] 50s that both the USSR and the US had
+[20:16] tested them. So there was a huge complex
+[20:19] that was manufacturing them and then you
+[20:21] add the nuclear navy on top of this and
+[20:24] that was really where the nuclear
+[20:26] industry was focused. It was not focused
+[20:29] on civilian nuclear power.
+[20:30] >> I mean so as we head into this turnkey
+[20:33] era where these companies both
+[20:35] offer these fixed price turnkey
+[20:38] contracts
+[20:39] they end up losing billions. I think in
+[20:42] inflation-adjusted dollars 12 billion
+[20:44] over 10 plants or something like that.
+[20:46] >> So I think that we we we need to set
+[20:49] before we go into sort of what what's
+[20:51] happening. I think you know both GE and
+[20:53] Westinghouse had made some very
+[20:56] interesting technology choices at that
+[20:58] point right? The first PRDP reactors
+[21:01] right really were Yankee Rowe and were
+[21:04] Dresden out in Illinois right? And
+[21:07] Yankee Rowe was sort of the prototypical
+[21:10] post shipping port pressurized water
+[21:11] reactor.
+[21:13] And Dresden was really the first large
+[21:16] BWR that was going to be out of the
+[21:19] BORAX and Vallecitos experiments were
+[21:21] going to basically be the you know these
+[21:24] sorts of ideas of let's actually turn
+[21:26] them over to Commonwealth Edison in the
+[21:28] case of Dresden, have Sargent and Lundy
+[21:30] design this plant, and let's let's
+[21:33] figure out sort of how these operate as
+[21:36] power reactors. But what is and and GE
+[21:39] had sort of committed to the BWR pathway
+[21:41] at this point. Uh and there's there's
+[21:43] some interesting, you know, decisions
+[21:45] actually going on there. But and and
+[21:47] Westinghouse, especially given its Navy
+[21:50] and sort of Bettis Atomic Power
+[21:52] Laboratory and Shippingport heritage,
+[21:54] really is trying to figure out how to
+[21:56] make the PWR commercial. But that wasn't
+[21:59] really, you know, there were a lot of
+[22:00] other players in here as well. I mean
+[22:03] General Atomics was really trying to
+[22:06] basically make the helium cooled high
+[22:08] temperature gas reactor, you know, the
+[22:10] prismatic fueled HTGR really take off as
+[22:13] a commercial opportunity. And Babcock &
+[22:16] Wilcox and Combustion Engineering at
+[22:18] this point, which would later also play
+[22:20] a major role in US pressurized water
+[22:22] reactor development, were not actually
+[22:24] at this point set up as nuclear steam
+[22:26] supply system vendors. They were
+[22:28] actually suppliers to GE and
+[22:30] Westinghouse primarily on the reactor
+[22:33] pressure vessels, right? Only those two
+[22:35] companies in Indiana in the case of B&W
+[22:38] and in Chattanooga, Tennessee in the
+[22:40] case of Combustion Engineering had the
+[22:41] heavy forging capabilities to
+[22:44] manufacture the RPVs for both
+[22:46] Westinghouse and GE. A capability that
+[22:47] not not no that neither of those
+[22:49] companies would ever build internally
+[22:51] actually themselves. So that's really
+[22:53] the state of play, but it is not very
+[22:55] clear as AEC policy is making clear that
+[22:58] the LWRs were going to dominate at all
+[23:00] the civilian power industry.
+[23:02] But Westinghouse and GE did have very
+[23:04] well, you know, a huge amount of
+[23:06] connection to the US utility industry
+[23:09] because they were a major supplier for
+[23:10] the fossil fuel power plants. And what
+[23:13] they were trying to figure out is really
+[23:15] how do we jump-start the civilian
+[23:17] nuclear industry. And the key point that
+[23:20] they understood
+[23:23] is that they had to demonstrate that
+[23:26] they could actually turn over a power
+[23:28] plant at a comparable cost to a coal
+[23:31] power plant.
+[23:32] >> Okay.
+[23:33] >> And that was the the thing that they
+[23:35] believed would be the catalyst to
+[23:38] unlocking a massive amount of order flow
+[23:41] from the utilities to build power plants
+[23:43] in the conventional way that they would.
+[23:47] >> Independent analysis only works if it's
+[23:50] independently funded. If Decomission
+[23:52] Couple provides you with energy literacy
+[23:53] on demand, please consider supporting
+[23:55] it. Become a paid subscriber on Substack
+[23:58] or make a tax-deductible donation on our
+[23:59] website decouple.media.
+[24:02] Join the community. Keep the lights on,
+[24:04] preferably nuclear. Now, back to the
+[24:06] show.
+[24:08] And let's talk about why that feels
+[24:11] possible or felt possible at the time.
+[24:13] Just in terms of, you know, when I think
+[24:15] about a coal plant and I think about all
+[24:16] the infrastructure, having visited a
+[24:17] few, whether it's mine mouth but more
+[24:20] with, you know,
+[24:21] 100 car trains arriving and dumping
+[24:23] their coal,
+[24:25] you know, needing to be, I guess, on a
+[24:27] rail line,
+[24:29] sighting restrictions, but all the
+[24:31] complexity that goes into crushing coal,
+[24:32] pulverizing it, burning it, dealing with
+[24:34] the fly ash, dealing
+[24:36] with with
+[24:37] all the complexity there. I think
+[24:38] looking at nuclear, there's sort of this
+[24:40] visceral reaction of, you know, you just
+[24:41] have such a small amount of uranium. As
+[24:43] long as you have cooling water, you can
+[24:44] build these things, you know, much more
+[24:46] freely where you want to. And in some
+[24:48] way, it sort of feels like they they
+[24:50] should be able to be cheaper, that
+[24:51] there's there's less complex and maybe
+[24:53] it's just because I'm not an engineer,
+[24:54] not looking under the hood. But, what
+[24:56] was the what was the thinking in that
+[24:57] moment?
+[24:58] Um was this just a sort of deceptive
+[25:00] ploy to convince the utilities to give
+[25:02] them false price information or was
+[25:04] there a genuine thought like, "Hey,
+[25:05] we're going to get there. We're going to
+[25:06] get to, you know, power cheaper." Not
+[25:07] too cheap to meter, but cheaper than
+[25:09] coal.
+[25:09] >> I think the problem that actually really
+[25:11] happened at this point
+[25:13] was that
+[25:15] um it if I'm
+[25:17] uh
+[25:18] you know, the the challenge actually was
+[25:21] that
+[25:23] the nuclear plants Although that
+[25:25] actually all makes a lot of sense and
+[25:27] and the the added advantage for certain
+[25:29] regions like New England in particular
+[25:32] and New York State was that, you know,
+[25:35] there is not very large coal resources
+[25:38] in these areas. There are other
+[25:40] obviously other areas in the country
+[25:42] that don't have coal resources as well.
+[25:44] And so the idea really was gas really
+[25:46] wasn't a major player. Oil was, right?
+[25:49] There's a huge amount of oil, you know,
+[25:51] was more than 20% in the early of 1960s
+[25:54] electric power
+[25:55] >> generation was was actually oil fired,
+[25:57] right? But there was an idea that
+[25:58] nuclear for the advantages that you just
+[26:00] raised, it really has almost no fuel
+[26:02] transportation costs, right? It can
+[26:04] really be built close to a load center.
+[26:06] It also there was rising concern at this
+[26:10] point about coal air pollution, right?
+[26:13] That was really causing a lot of smog
+[26:16] and a huge amount of respiratory
+[26:18] challenges in
+[26:20] US cities, especially when we coupled
+[26:24] that with automobiles.
+[26:25] >> And so that was another attractiveness
+[26:29] of nuclear power. The problem is is that
+[26:32] even with the AEC subsidies that were
+[26:35] part of the power reactor demonstration
+[26:37] project these plants like Connecticut
+[26:40] Yankee, SONGS one, right? They were not
+[26:44] competitive with coal power plants,
+[26:48] period.
+[26:48] >> But because they were small, that was
+[26:50] the thinking, yeah?
+[26:51] >> Well, not necessarily actually that they
+[26:52] were small, right? Um even that was why
+[26:54] they were trying to get bigger and
+[26:56] bigger, right? But they were still not
+[26:59] uh being able to break even. And the
+[27:02] utilities just refused to actually order
+[27:07] the plants cuz they just could not
+[27:09] figure out even with an AEC subsidy how
+[27:12] to make these economical. And then we
+[27:13] had in the mixture in the midst of this
+[27:16] the early operational record of some of
+[27:18] these non-light water reactors was very,
+[27:21] very poor.
+[27:22] >> Yeah.
+[27:22] >> Right? So um Fermi 1 being the famous
+[27:24] example where it was so poor in
+[27:26] operation that um
+[27:29] you know, basically the uh you know,
+[27:31] they built an oil boiler to utilize the
+[27:33] turbine just cuz the reactor was also
+[27:35] offline so much. Same thing with uh
+[27:37] plants like Hallam, which were built
+[27:39] from the day one as having a coal boiler
+[27:42] and a nuclear boiler sharing a turbine
+[27:44] with the expectation that the
+[27:46] operational experience is going to be
+[27:48] poor and therefore we would turn over to
+[27:50] the coal boiler. But you know, what was
+[27:52] I think a really um damning sort of a
+[27:55] moment in a lot of these uh PRDP demo
+[27:58] programs is that after the demonstration
+[28:01] program was over, almost none of them
+[28:03] were continued to be operated. Right?
+[28:06] Even Peach Bottom 1, which had a
+[28:07] relatively okay operational record, was
+[28:10] just so much less economical compared to
+[28:14] Peach Bottom 2 and 3 that were being
+[28:15] built at the same site from both an
+[28:17] operational and capital cost perspective
+[28:19] that it just shut down in 1974 even
+[28:21] after, you know, a couple of years of
+[28:23] operation.
+[28:24] >> So, Peach Bottom 1 is the the gas
+[28:26] reactor or is the small uh light water
+[28:28] reactor?
+[28:29] >> Yeah, so Peach Bottom 1 is a high
+[28:30] temperature gas reactor built by uh
+[28:33] General Atomics.
+[28:34] >> General Atomics, yeah.
+[28:34] >> And then Peach Bottom 2 and Peach Bottom
+[28:36] 3 are very large, 1,000 MW plus BWR 4
+[28:40] Mark 1s that are still in operation
+[28:41] today. And just the capital cost even in
+[28:45] those and unlike there was no subsidies
+[28:47] involved in building Peach Bottom 2 and
+[28:49] 3, right? Those were roughly an order of
+[28:52] magnitude cheaper per kilowatt
+[28:55] electrical than the 70 you know, than
+[28:57] the 48 megawatt sort of high temperature
+[29:00] gas reactor by so and try so fueled HTGR
+[29:04] that was at at at at Peach Bottom 1,
+[29:07] right? And that's actually why um
+[29:09] General Atomics just a side note here,
+[29:12] right? To really you know, figure out
+[29:13] this economies of scale they actually
+[29:15] abandoned Peach Bottom and they built uh
+[29:18] Fort St. Vrain as the scaled up version
+[29:21] of this at 330 megawatts electrical and
+[29:23] it was built even though Fort St. Vrain
+[29:25] was a first-of-a-kind reactor, it was
+[29:27] built roughly threefold cheaper per
+[29:30] kilowatt electrical than Peach Bottom.
+[29:33] And that was really just by basically
+[29:34] scaling up from 48 megawatts to 330
+[29:37] megawatts electrical. So, the the
+[29:38] economies of scale were very apparent
+[29:40] here, but what was clear to GE and
+[29:43] Westinghouse is is that if they were
+[29:45] going to get the utility order book to
+[29:47] open, they had to demonstrate that
+[29:50] actually they could uh really do this.
+[29:52] And that really changed the sort of
+[29:55] history of the US nuclear power industry
+[29:57] changes in December 1963
+[30:00] when General Electric basically at you
+[30:04] know, begins the order for what at that
+[30:06] time would be the largest nuclear power
+[30:08] plant ever to be constructed at Oyster
+[30:11] Creek in New Jersey.
+[30:13] And they basically order they basically
+[30:15] they deliver it to Jersey Central Power
+[30:18] as the turnkey project at a fixed price
+[30:23] in 1963 dollars
+[30:25] of $132 a kilowatt. And for that site,
+[30:29] that was going to be cheaper than what a
+[30:31] coal-fired plant was going to cost.
+[30:35] And that was a transformation in the US
+[30:38] utility industry because it least
+[30:40] ostensibly demonstrated that a nuclear
+[30:44] power plant on economic reasons alone,
+[30:46] and that's what Jersey Central Power
+[30:48] said it was, that they were building
+[30:51] Oyster Creek not as a nuclear power
+[30:53] plant, not cuz it was cool, not cuz of
+[30:55] US AEC policy,
+[30:57] but because it simply beat a coal power
+[31:00] plant on economics alone.
+[31:02] And then we see a rapid succession of
+[31:06] orders in the boiling water reactor
+[31:07] profile. First Dresden 2 and 3, which
+[31:10] are still operating, get ordered.
+[31:12] Millstone Unit Number 1, which is a
+[31:13] boiling water reactor. Quad Cities 1 and
+[31:16] 2 out in Illinois. And then of course
+[31:18] Monticello out in
+[31:21] uh in Minnesota get quickly built in a
+[31:23] rapid succession after that.
+[31:26] Westinghouse, not to cede the entire
+[31:28] market, basically rapidly responds by
+[31:32] saying, "We're going to build Ginna in
+[31:34] upstate New York, HB Robinson down in
+[31:38] the Carolinas, Point Beach 1 and 2 in
+[31:40] the Midwest, and Connecticut Yankee in
+[31:42] Connecticut also on a firm fixed price
+[31:45] basis to demonstrate that these power
+[31:48] plants can basically compete
+[31:51] on a firm fixed price basis. But they
+[31:53] were done
+[31:54] compared on an economic basis compared
+[31:57] to a coal power plant or an oil-fired
+[31:59] power plant."
+[32:01] And then the eight the EPCs, with
+[32:04] Bechtel being actually in the lead, also
+[32:06] starts getting in this game with Bechtel
+[32:08] basically starting to offer totally firm
+[32:10] fixed price wrapped up contracts to
+[32:13] build nuclear power plants. For example,
+[32:14] at Turkey Point 3 and 4 down in Florida,
+[32:17] right, to basically say, "Okay, we're
+[32:18] going to actually get into this game as
+[32:20] well to basically
+[32:22] um show that nuclear power plants um
+[32:26] can uh compete economically." And what I
+[32:28] will say about this is is that we'll
+[32:31] we'll go into that this is an extremely
+[32:34] risky move by all three companies,
+[32:36] Bechtel, Westinghouse, and General
+[32:38] Electric,
+[32:39] but it actually paved the way for the
+[32:43] domination of those three firms for the
+[32:45] US nuclear power industry. General
+[32:47] Electric and Westinghouse would become
+[32:50] the first and second largest nuclear
+[32:52] steam supply system vendor, and to this
+[32:54] day
+[32:55] by far the largest nuclear fuel vendors
+[32:58] in the United States, even in 2026.
+[33:01] And Bechtel would become by far the
+[33:04] dominant engineering, procurement, and
+[33:06] construction company for the utilities
+[33:07] to actually build nuclear power plants.
+[33:09] But it should be very, very clear that
+[33:12] this
+[33:13] approach
+[33:14] came at a pretty stark cost for those
+[33:18] companies. And that those companies
+[33:20] would not continue and proceed down this
+[33:23] pathway
+[33:24] um
+[33:25] uh ever really again. Uh and that
+[33:29] that experience, I think, still has very
+[33:32] significant implications for where the
+[33:34] nuclear power industry is today.
+[33:35] >> What were the losses? What did they eat?
+[33:37] And were the books open to the
+[33:38] utilities? Did they understand uh that
+[33:41] this was sort of false price
+[33:42] information? Because, as you mentioned,
+[33:44] after this point, the nuclear sector
+[33:46] grows 40% year on year for another
+[33:49] 12, 14 years.
+[33:50] >> So, no. It was never really made clear.
+[33:54] It was made clear to the stockholders
+[33:55] that pretty large losses were occurring.
+[33:59] Um uh in these these sectors, but
+[34:03] generally the Atomic Energy Commission
+[34:05] itself made estimates. And the estimates
+[34:07] were pretty stark. In most of the cases,
+[34:11] the price paid to buy the utility
+[34:17] was less than the losses in total than
+[34:20] General Electric. So, just give me an
+[34:21] example, in 1960s dollars, Oyster Creek
+[34:25] cost $90 million. Uh that's what the
+[34:29] what Jersey Central Power paid.
+[34:32] It estimated GE cost $170 million to
+[34:34] build it.
+[34:36] >> Whoa.
+[34:36] >> Right? Uh and that's not even uh you
+[34:38] know a pretty bad you know a bad example
+[34:40] Quad Cities.
+[34:42] Generally basically uh Commonwealth
+[34:44] Edison paid $200 million for the plant.
+[34:47] It likely cost GE $448 million to build
+[34:51] it.
+[34:52] Right? On the Westinghouse side, Point
+[34:54] Beach, right? The losses the just the
+[34:57] losses were larger than the total cost.
+[35:00] So, you know, Point Beach was paid for
+[35:02] about $145 million.
+[35:04] It likely cost Westinghouse $329 million
+[35:07] to build. So, they're losing $184
+[35:10] million
+[35:11] in losses there. So, in the end these
+[35:13] plants are twice as expensive as coal.
+[35:15] >> Sure.
+[35:16] >> Yeah.
+[35:16] >> Okay.
+[35:17] >> Even in the 1960s, even before under
+[35:20] AEC, before
+[35:22] NEPA is happening, before
+[35:25] uh like Jim Busso letter is happening,
+[35:27] before
+[35:28] >> cheap.
+[35:28] >> What? Coal is cheap? And um
+[35:31] nuclear you know, from a regulatory
+[35:32] perspective is really quite cheap. San
+[35:35] Onofre, just to give you an idea of how
+[35:37] how like uh you know,
+[35:40] bad the regulatory situation was at this
+[35:42] point, you know, when San Onofre was
+[35:43] originally built, unit number one,
+[35:46] they later calculated that if there was
+[35:47] actually a nuclear accident uh inside
+[35:50] what was the containment of that time,
+[35:52] that the containment just wasn't
+[35:54] adequately shielded to basically prevent
+[35:57] a uh workers from basically getting a
+[36:00] very very high radiation dose that could
+[36:02] cause acute radiological uh impacts,
+[36:05] right? And that was allowed to operate
+[36:08] even with that. And they and Southern
+[36:09] California Edison later had to build a
+[36:12] basically a a building called a sphere
+[36:14] enclosure building that just provided no
+[36:16] actual steam or mass containment, but
+[36:19] just actually prevented as a way of
+[36:20] providing shielding
+[36:22] uh in the to the operators in the event
+[36:24] that a a nuclear accident occurred in
+[36:27] and was contained by the containment
+[36:28] building. So, there was really a much
+[36:30] lighter regulatory touch. But, these
+[36:33] plants were very, very expensive to
+[36:35] build. Now, there was learning that was
+[36:38] going on here, but it was really, I
+[36:40] think, a lot of this that was motivating
+[36:42] both GE and Westinghouse at this time to
+[36:44] get much, much larger. Right. What we're
+[36:46] seeing here is that the economies of
+[36:48] scale really are profound, and we really
+[36:50] are building through this with even on
+[36:52] the Westinghouse side, we have Ginna as
+[36:55] a Westinghouse two-loop, we have Point
+[36:57] Beach as a two-loop, and then we have
+[36:59] Robinson as a three-loop, and then
+[37:01] Connecticut Yankee comes in as a last
+[37:04] turnkey plant
+[37:05] where that Westinghouse is building as a
+[37:07] half-power four-loop.
+[37:09] >> So, we're going from like the 600 MW
+[37:11] level to the 1,000 or
+[37:12] >> So, almost all of these plants were in
+[37:15] the couple hundred MW range, like 500 to
+[37:17] 600 million. Yeah.
+[37:18] >> Okay.
+[37:19] >> MW, but it's really actually after this
+[37:22] experience that the utility that the
+[37:23] NSSS vendors turn around and say, you
+[37:25] know, you really want to build big here,
+[37:27] right? And that was why that was one of
+[37:29] the major drivers here of actually
+[37:31] getting the economies of scales up. And
+[37:33] we saw that obviously on the light water
+[37:35] reactor and the non-light water reactor
+[37:36] side, too, with Peach Bottom to Fort St.
+[37:39] Vrain, for example, right? With
+[37:41] you know, really trying to actually
+[37:43] scale up the the non-LWRs up as well.
+[37:46] >> And I mean, there's probably lots of
+[37:47] reasons, and I don't want to get caught
+[37:48] up in high temperature gas reactors, but
+[37:50] that scale up really didn't work
+[37:52] by and large in terms of the capacity
+[37:54] factor at Fort St. Vrain. I'm not sure
+[37:55] if it was just a matter of scale, but
+[37:57] >> But, it did really reduce the capital
+[38:00] cost dramatically. I mean, people don't
+[38:02] recognize that that Peach Bottom was a
+[38:05] very, very expensive power plant, right?
+[38:07] It was about threefold more expensive
+[38:09] per kilowatt than what Fort St. Vrain
+[38:12] was, right? Fort St. Vrain built very
+[38:14] well, right? Sargent & Lundy designed
+[38:15] it, Bechtel constructed it, and it was a
+[38:18] pretty, you know, it was pretty
+[38:20] promising economics, and we did see
+[38:22] actually a lot of orders come actually
+[38:26] through General Atomics to build gas
+[38:28] react high temperature gas reactors in
+[38:30] the United States. The poor performance
+[38:32] of Fort St. Vrain ultimately did doom it
+[38:35] and the inability of General Atomics and
+[38:38] the Public Service of Colorado to be
+[38:39] able to actually, you know, mitigate
+[38:41] those operational challenges up through
+[38:44] the eight late eighties, right? Really
+[38:45] doomed that technology in the United
+[38:47] States.
+[38:48] >> Okay, so we're we'll dodge more
+[38:49] discussion of high temperature gas
+[38:50] reactors. Um so we're we're scaling up
+[38:53] here, um but reaching a reality where GE
+[38:57] and Westinghouse are saying, "Okay, uh
+[38:58] this was fun.
+[38:59] Um maybe we've convinced some utilities
+[39:02] uh that they should order some more
+[39:03] plants from us based on information
+[39:05] that's not entirely true." You're
+[39:07] mentioning that the books weren't
+[39:08] weren't entirely open here. If If you
+[39:10] were If you were a motivated utility,
+[39:11] you'd think you'd really be looking at
+[39:12] this um before placing orders. But from
+[39:15] what I understand is all the utilities
+[39:17] weren't actually interested in more
+[39:18] fixed price contracts.
+[39:20] >> Well, so it it it's a little bit more
+[39:22] complicated than that actually. So, like
+[39:24] you have like AEP at this time, American
+[39:26] Electric Power, which would literally
+[39:28] build build DC Cook unit one and unit
+[39:30] two, but one of the largest
+[39:31] investor-owned utilities in the United
+[39:32] States,
+[39:33] basically say, you know, and the CEO at
+[39:36] the time, Philip Sporn, you know,
+[39:38] basically was saying in 1962,
+[39:41] he basically claimed that a nuclear
+[39:43] plant from their analysis was always
+[39:45] going to be a coming at cost 50% to 100%
+[39:48] higher than coal. And then what happened
+[39:51] is when Oyster Creek the Oyster Creek
+[39:54] announcement comes out in December of
+[39:56] '62, right? Um everyone was kind of
+[39:59] shocked at this and uh some of the
+[40:00] utilities literally suggest, "Hey, these
+[40:06] look like loss leaders in some ways."
+[40:08] AEP being the primary one and say and
+[40:11] maybe presciently predicting that in the
+[40:14] future the reactors would become more
+[40:15] expensive, right? But to your point,
+[40:20] by the time that the turnkey era
+[40:23] was one causing very large losses in the
+[40:27] US nuclear power in these in
+[40:29] Westinghouse and AEC, right? Um
+[40:32] there was also though the general
+[40:36] um
+[40:36] uh idea that actually nuclear power was
+[40:39] becoming a mature enough technology at
+[40:42] that time that um basically we could
+[40:46] start building the nuclear power plant
+[40:48] like a conventional coal or oil-fired
+[40:51] power plant would be built. And so you
+[40:53] have even, you know, in the in January
+[40:56] '66, right, the main electricity, you
+[41:00] know, publication, Electrical World,
+[41:02] right, like sort of the industry rag, if
+[41:03] you will, basically coming out and in
+[41:05] editorial against further turnkey
+[41:08] position, saying that utilities should
+[41:10] basically be given back the reins of
+[41:12] control of it and that we it's time to
+[41:15] basically take away the single
+[41:16] responsibility of of nuclear power plant
+[41:19] construction and return to the the the
+[41:22] sort of
+[41:23] uh role of the utility as the integrator
+[41:26] constructor and then have the design of
+[41:28] their choice being built for their
+[41:29] fleet.
+[41:31] And um
+[41:32] there was many many utilities who
+[41:35] actually were were advocating the exact
+[41:37] same thing, right? Um that and they
+[41:40] actually believed at that point that the
+[41:43] utilities would be able to build the
+[41:45] plant for cheaper.
+[41:47] That that essentially what they that
+[41:49] turnkey and particularly this was um
+[41:53] some of the first non-turnkey plants
+[41:55] like Palisades that were being built,
+[41:58] right? The the idea was is that
+[42:01] likely GE and Westinghouse were going to
+[42:04] be padding the numbers for contingency
+[42:07] basis. And if you had a large rate base
+[42:11] that could basically be building the
+[42:13] plant a time and material, well, we
+[42:15] don't need to necessarily have that
+[42:17] contingency there. We can actually just
+[42:19] utilize the rate base essentially to
+[42:20] absorb the cost the power plant. We can
+[42:22] build the power plant in a at a lower
+[42:25] cost. And the point was is that they had
+[42:27] these these demonstrations classic Ghana
+[42:29] and Oyster Creek that pay we could build
+[42:31] it competitively to do this.
+[42:33] The utilities, let's start ordering the
+[42:35] plants. And let's start actually not and
+[42:38] having the utility absorb the financial
+[42:40] risk.
+[42:40] And not necessarily pay for the
+[42:42] contingency if the contingency wasn't
+[42:43] needed to be there.
+[42:45] >> So, ordering boom is occurring because
+[42:47] utilities are saying, "Hey, the
+[42:48] technology's ready, the supply chain is
+[42:50] sort of ramped up. Um we're really
+[42:51] confident. We're banging out a lot of
+[42:53] coal plants. We've built, you know, a
+[42:54] ton of other infrastructure.
+[42:56] Um this is a mature technology. There's
+[42:58] a little bit of price uncertainty, but
+[43:00] there's I guess a ton of optimism right
+[43:01] now. Also, is coal starting to get
+[43:02] expensive at this point or some of the
+[43:04] environmental regulations coming in, the
+[43:05] labor act, that kind of stuff?
+[43:07] >> We're in the post-war electricity boom.
+[43:08] There's a huge amount of power demand
+[43:10] growing. There's a general understanding
+[43:13] that there's going to be some sort of
+[43:15] and it turned out to be not right, but
+[43:17] you know, the idea of the Hubbard peak
+[43:19] is becoming more and more
+[43:21] prescient. The idea that we're going to
+[43:22] be running out of power
+[43:25] out of fossil fuel sources is becoming
+[43:27] much more um uh
+[43:31] uh
+[43:32] you know, uh a major worry about
+[43:34] utilities. And there's this idea that
+[43:37] the compounding load growth that we're
+[43:39] seeing is just going to be continuously
+[43:41] um
+[43:42] you know, continuing over and over and
+[43:44] over again.
+[43:44] >> Right. Extrapolation uh
+[43:47] ex- there's a whole extrapolation bias
+[43:49] that we seem so prone to.
+[43:51] >> Yeah. And that's exactly right. You
+[43:53] know, it's just like if you're if you're
+[43:54] continuously building power plants and
+[43:56] you also have geologist basically saying
+[43:59] at this time, "Hey, we are likely going
+[44:02] to be running out of of fossil fuels."
+[44:06] >> But but Hubbard's for oil. Like were
+[44:08] saying we're going to run out of coal?
+[44:09] >> So, there was a general idea, not that
+[44:11] we're going to run out of coal, but that
+[44:13] that coal prices were going to basically
+[44:16] increase dramatically. And there was
+[44:19] actually increases of coal prices in the
+[44:21] mid-1960s
+[44:23] that were making nuclear power, you
+[44:25] know, that make it seem more attractive,
+[44:28] right? And then, you know, you also did
+[44:32] but coal was still really, really cheap
+[44:33] at that point. Um
+[44:35] >> Yeah.
+[44:35] >> It was more of the idea of, "Hey, if we
+[44:37] can actually be competitive with nuclear
+[44:39] power, right? You know, nominal coal
+[44:41] prices, right? Um are going to, you
+[44:46] know, basically um you know, there's a
+[44:49] there's a reason to basically diversify
+[44:51] away from coal." And although in the
+[44:52] '60s, you know, coal was pretty stable,
+[44:56] you know, between 1966,
+[45:00] right? To 1972,
+[45:03] coal prices nearly double, right? You
+[45:05] know, they go from about four bucks a
+[45:07] four four bucks and 50 cents a a short
+[45:09] ton to around $7 or by '72, about $8 a
+[45:15] a pound a short ton. So, there really
+[45:17] was this idea that they could see, "Hey,
+[45:19] coal prices are increasing and nuclear
+[45:22] seems like a relatively stable fuel
+[45:23] source, especially when the AEC was
+[45:25] basically giving that fuel to some
+[45:26] extent semi-subsidized by the United
+[45:28] States Enrichment Company and and to
+[45:30] incentivize the US uranium enrichment
+[45:33] industry." So, what what happens is is
+[45:36] with these massive losses occurring, you
+[45:38] know, in basically summer of '66,
+[45:41] General Electric announces they're no
+[45:42] longer building nuclear power plants
+[45:44] turnkey. And although Westinghouse
+[45:46] doesn't announce it publicly,
+[45:49] basically
+[45:50] Westinghouse also stops building
+[45:52] turnkey. And the thing that's really,
+[45:54] really interesting, that's pretty
+[45:56] amazing to imagine, is is that this was
+[45:59] applauded generally in the electric
+[46:02] power industry. And the editorial in the
+[46:04] July 4th, 1966 Electrical World,
+[46:08] you know, in response to the GE decision
+[46:12] to basically abandon turnkey is like a
+[46:15] plot like applause
+[46:17] that is is
+[46:19] is incredible to read today. It says
+[46:21] like this step by General Electric is
+[46:23] probably the most single most important
+[46:26] single action that could have been to
+[46:28] taken to steer the utility industry back
+[46:31] towards the traditional way of building
+[46:33] power plants and restore the time-tested
+[46:36] relationships among utilities,
+[46:38] engineering contractors, and equipment
+[46:40] suppliers. It is gratifying that many
+[46:43] key officials and industry leaders in
+[46:45] various segments have expressed general
+[46:47] approval of the trend away from turnkey
+[46:50] for nuclear power plants.
+[46:53] We believe that the return to the
+[46:55] traditional relationships will result in
+[46:57] a more rapid improvement in the
+[46:58] technology conventional nuclear power
+[47:00] plant, strengthened by the development
+[47:02] of utility nuclear engineering staff,
+[47:04] increased and healthier competition
+[47:07] among suppliers of nuclear equipment,
+[47:09] and lower costs in nuclear generating
+[47:11] capacity. So, the turnkey era set up the
+[47:16] chain reaction up and actually at the
+[47:18] end of it they thought the end of the
+[47:20] turnkey era was going to drive costs
+[47:22] down. And in fact, we would later find
+[47:25] out that that did not really happen. But
+[47:27] a huge part of what that turnkey era was
+[47:31] was Westinghouse and GE basically
+[47:33] setting that market up by taking massive
+[47:36] losses.
+[47:37] >> Right. And inflation-adjusted, I believe
+[47:39] it's about 12 billion
+[47:40] um in losses they took over over 10 or
+[47:42] 12 plants.
+[47:43] >> Yeah, so they in 1960s dollars, right,
+[47:46] basically took a billion dollars in
+[47:48] losses combined and that's around more
+[47:50] than 10 billion dollars in that short
+[47:53] period of time just to basically build
+[47:56] the turnkey plants. Now, General
+[47:58] Electric and Westinghouse made that
+[47:59] many, many times over in their ability
+[48:02] to dominate the US nuclear steam steam
+[48:04] supply system market and the US nuclear
+[48:06] fuel market. So, it was a really good
+[48:08] long-term investment, but it was a very
+[48:10] expensive investment on both of those
+[48:12] companies' terms.
+[48:14] But, I think what it did really get
+[48:16] the utilities comfortable with was the
+[48:19] idea that we could actually order
+[48:20] nuclear power plants and build it
+[48:22] conventionally. We we actually had
+[48:24] situations where nuclear power was not
+[48:26] an economic peer with coal and oil at
+[48:30] that time.
+[48:31] >> And so, what's what's what happens next?
+[48:33] Um utilities uh start doing this and and
+[48:36] uh can you also explain
+[48:37] some of the incentivization here because
+[48:39] from what I understand we're in this
+[48:40] class cost-plus era, prudent costs can
+[48:42] be passed along to ratepayers. So, in
+[48:44] terms of the enthusiasm to move off of
+[48:47] uh fixed-price turnkey contracts, um
+[48:49] there's a potential sort of nefarious
+[48:51] game at play here with with the
+[48:53] utilities in terms of like, "Oh, what's
+[48:55] the risk? We just get to rate base it."
+[48:57] >> Well, so I think that is a huge part of
+[49:00] what happened in the just general
+[49:02] nuclear power plant build-out in in in
+[49:05] general, right? The problem in some ways
+[49:09] in the regulated utility industry and
+[49:12] the advan- and the advantage of this
+[49:14] cannot be overstated as well, cannot be
+[49:15] understated as well. The ability to
+[49:17] basically the way that classically a a
+[49:20] new power plant would be built in a
+[49:22] regulated utility would be essentially
+[49:24] that the capital cost of that plant
+[49:26] would be passed on to the ratepayers
+[49:28] with a guaranteed percentage of profit,
+[49:31] right? For the utility. Now, it
+[49:32] encouraged the utility to go through the
+[49:34] heartache and headache of build- of
+[49:36] doing large-scale capital investment.
+[49:38] They'll recover a profit on that. And
+[49:40] so, the other sort of idea here was that
+[49:44] a utility, even if there was some amount
+[49:47] of contingency or cost overrun, as long
+[49:51] as that cost overrun was prudent and was
+[49:53] deemed to not be due to mismanagement,
+[49:56] you the utility company itself would not
+[49:58] necessarily bear that loss. The rate
+[50:00] payer would in fact the utility company
+[50:02] in some cases and in many cases would
+[50:04] profit on that call that cost overrun
+[50:07] incentive. Now, they were subject to
+[50:09] very strict regulation by the Public
+[50:11] Service Commission. So, it wasn't like
+[50:12] they could just blow up the cost
+[50:14] completely and just make profit out of
+[50:16] that. But, there was a real sort of idea
+[50:19] here that hey the US utilities have been
+[50:21] building power plants after power plants
+[50:23] keeping up with this massive amount of
+[50:26] power demand that was going on. They
+[50:28] really thought they were competent to
+[50:30] oversee this and there was a certainty
+[50:33] that hey, we're building coal power
+[50:34] plants that much, you know, that
+[50:36] so much. We're building oil power plants
+[50:38] that much. If in fact we do have a
+[50:40] situation where for some unforeseen,
+[50:43] you know, reason there's higher costs,
+[50:45] we'll be able to recover it out of the
+[50:47] rate base and even profit off of it.
+[50:49] Right? And that really gave a lot of
+[50:53] confidence in the US utility industry
+[50:55] that that nuclear kind of in a weird way
+[50:59] presented a very very good opportunity
+[51:02] because the guaranteed rate of return is
+[51:05] on capital expenditures, not necessarily
+[51:07] on fuel cost or operating expenses. You
+[51:10] know, those capital those profits that
+[51:13] that the Public Utility Commissions
+[51:14] allow are generally much smaller if
+[51:18] if if zero, right?
+[51:20] But, you were allowed to profit on
+[51:22] capital cost and a nuclear power plant
+[51:24] is a very capital intensive project and
+[51:28] a very very low operating cost expenses.
+[51:31] So, from the utilities own profit and
+[51:33] loss perspective, a nuclear power plant
+[51:35] became very very attractive. And indeed,
+[51:37] it was in that chain reaction that
+[51:40] really after 1966, we see our explosive
+[51:44] growth in the number of orders of
+[51:45] nuclear power plants, where utilities
+[51:48] all across the nation begin ordering
+[51:50] dozens and dozens of nuclear power
+[51:52] plants really after the turnkey era is
+[51:54] over and after those first turnkey
+[51:56] plants turn on.
+[51:57] >> So, is there a utility that that is able
+[52:00] to match or beat
+[52:02] what what Westinghouse and GE did? Were
+[52:04] they able to prove that thesis correct
+[52:05] in any way, shape, or form? Was there an
+[52:07] outlier, perhaps?
+[52:08] >> I mean, if you look at at at some of
+[52:12] these,
+[52:13] you know, there were certain plants
+[52:15] being built for extraordinarily
+[52:17] cheap cheaply, right? That were
+[52:20] happening right in the
+[52:22] the finishing construction in the early
+[52:26] '70s. And I think the ironic one
+[52:29] probably of all is probably Peach Bottom
+[52:32] 2 and 3 being built by PECO, right? By
+[52:35] Philadelphia Electric Company, right?
+[52:37] That plant, as I said, right? You know,
+[52:39] was basically built at a pretty
+[52:42] extraordinary cost of about $395
+[52:47] in 1982
+[52:49] dollars per kilowatt electric.
+[52:51] Palisades,
+[52:53] right, comes in at 393. So, at
+[52:56] Palisades, you know, they said, you
+[52:58] know, Consumers Energy said, "We're
+[53:00] going to be able to build this power
+[53:01] plant really, really cheaply." And they
+[53:04] were right, right? They really could
+[53:06] actually build these plants pretty
+[53:07] cheaply. Browns Ferry 2 and 3
+[53:10] come online, these massive large boiling
+[53:14] water reactors of 1,000 MW plus
+[53:17] at pretty cheap cost, right?
+[53:19] >> So, not as not as cheap as coal, but
+[53:20] again, you don't have the ongoing fuel
+[53:22] cost of coal and all of the
+[53:23] infrastructure cost. So
+[53:24] >> So, in fact, those plants at that
+[53:27] massive scale
+[53:30] are very competitive with coal at that
+[53:32] point, right?
+[53:33] >> Okay.
+[53:34] And are we are we talking just the
+[53:35] capital cost or sort of like the
+[53:36] overnight cost?
+[53:37] >> construction cost, right? They are
+[53:39] coming, you know, in line with coal.
+[53:42] they're highly competitive with coal. Um
+[53:44] the
+[53:44] >> Wow.
+[53:45] >> the And so we really did see that
+[53:47] actually happen, right?
+[53:48] >> couldn't we just keep doing that, James?
+[53:51] What happened?
+[53:51] >> So I think the general thing that's
+[53:53] occurring in this time is is that by the
+[53:55] by the early '70s, right? We we have a
+[53:58] couple major regulatory changes, right?
+[54:00] We do have the um Calvert Cliffs versus
+[54:04] uh Calvert Cliffs Coordinating Committee
+[54:06] versus AEC. So you got to comply with
+[54:09] the National Environmental Policy Act of
+[54:11] '69. That starts really driving up the
+[54:13] cost of the plants in terms of
+[54:15] environmental compliance, cooling
+[54:16] towers, etc.
+[54:18] You do have I mean it is just in uh in
+[54:21] It is true that you start seeing the
+[54:22] regulatory cost uh of by the AEC at this
+[54:26] point becomes quite significant. Things
+[54:28] like the GE Busco letter come out,
+[54:31] right? Basically saying that, you know,
+[54:32] pipe whip and dynamic effects of
+[54:35] high-energy line breaks need to be taken
+[54:37] into account.
+[54:39] You have a couple of pretty large
+[54:40] accidents or near misses that occur. You
+[54:43] have the Browns Ferry fire in 1975
+[54:47] happens. You have the Browns Ferry
+[54:49] Anticipated Transient Without Scram
+[54:51] where the Browns Ferry plant can't get
+[54:53] shut down, right? Requires five attempts
+[54:56] to actually scram the reactor. So there
+[54:58] is a huge amount of regulatory cost that
+[55:00] is starting to happen and you actually
+[55:02] see that in the plant start getting
+[55:04] retrofitted, right? To actually comply
+[55:06] to these costs, you know, things like
+[55:07] pipe hangers need to happen, right? You
+[55:09] know, uh pipe supports to prevent, you
+[55:11] know, pipe whip and dynamic effects,
+[55:13] things like retrofitting like standby
+[55:15] liquid control systems, right? Fire
+[55:17] segregation to avoid the consequences of
+[55:20] things like brown the Browns Ferry fire.
+[55:23] That is a big problem, but the probably
+[55:24] the biggest driver is that we just start
+[55:26] seeing massive increases in the cost of
+[55:29] building any sort of power plant, right?
+[55:31] Between 1966 and 1974 on average a the
+[55:34] cost of a coal power plant doubles on an
+[55:36] inflation-adjusted basis. A nuclear
+[55:38] plant by the way increases by about on
+[55:40] average about fivefold in that time.
+[55:42] So, like, you know, there is definitely
+[55:44] this unique nuclear specific components,
+[55:47] but just in general, the cost of
+[55:49] building these nuclear power plants
+[55:52] dramatically increases and the
+[55:54] cost of power plants in general is
+[55:57] increasing. And because nuclear power
+[55:59] plants are so capital intensive, that
+[56:02] those cost increases really are starting
+[56:03] to impact the nuclear plant a lot.
+[56:06] Right? And so, there is a lot of plants
+[56:08] that are being built in the exact same
+[56:09] time as, you know, Peach Bottom
+[56:12] um that, you know, really do start
+[56:15] actually really getting, you know,
+[56:18] blowing up in cost a lot as well. Um so,
+[56:21] it's not it's not a really clear answer
+[56:24] as to what exactly occurs. But, the main
+[56:27] thing that's generally happening here is
+[56:29] that load growth is generally decline or
+[56:31] is starting to really slow down.
+[56:34] And that load growth slowing down means
+[56:37] that the pie that is that that you could
+[56:40] possibly amortize these cost of these
+[56:42] nuclear power plants gets really really
+[56:44] reduced as well. Couple of the fact that
+[56:46] in many cases they don't need the power
+[56:48] plants anymore to actually meet the
+[56:50] load. So, we start seeing huge numbers
+[56:52] of cancellations occurring in the in the
+[56:54] late '70s and early '80s.
+[56:57] >> I feel like it's going to be too much to
+[56:58] jump into, you know, all of the details
+[57:00] again of of we probably covered this I
+[57:02] think in previous episodes in terms of
+[57:03] sort of what goes wrong at this point
+[57:05] from the perspective of utilities using
+[57:09] some of the regulation stuff as an
+[57:11] excuse to claim prudent cost for things
+[57:13] that probably weren't prudent or make up
+[57:14] for imprudent cost
+[57:16] in terms of
+[57:18] you know, just the size of equipment
+[57:20] scaling up to a you know, gigawatt scale
+[57:22] turbine and generator.
+[57:24] Those are are limited in terms of supply
+[57:26] chain. So, there's a number of factors
+[57:27] here that sort of increase
+[57:29] >> I mean, the Peach Bottom is a gigawatt
+[57:32] scale power plant, right?
+[57:34] And and you know, it's I it's right now
+[57:36] it's at 1400 it's uprated to 1400
+[57:39] megawatts a unit, right? You know, Peach
+[57:42] Bottom is not a tiny nuclear power plant
+[57:45] and if anything it's it's sort of I
+[57:47] think maybe a a you know, 1400 megawatts
+[57:50] gross I think it was like 1300 megawatts
+[57:52] net, but like you know, the the what the
+[57:54] turbine is making right is is is a is
+[57:57] you know, up there with some of the
+[57:58] largest nuclear power plants ever made.
+[58:00] I think what that Peach Bottom
+[58:02] experience really was demonstrating and
+[58:05] plants like Browns Ferry were in this
+[58:08] time really trying to make was making
+[58:10] the argument for, you know, you go big
+[58:12] here, right? You really are trying to
+[58:15] basically build a large nuclear power
+[58:18] plant to really sort of try to get in in
+[58:22] multiple packs, right? You know, to
+[58:24] basically try to get the cost down a lot
+[58:28] per unit kilowatt.
+[58:29] >> So, I think we've done a good job
+[58:31] covering this this turnkey era and I
+[58:32] think in again in other episodes we sort
+[58:34] of talked about what what comes next.
+[58:37] How is this relevant to to this moment?
+[58:39] Because, you know, at the moment nuclear
+[58:41] emerges, coal is cheap, utilities are
+[58:44] hesitant to to move forward. In some
+[58:46] cases that sounds a little bit similar
+[58:47] to the moment that we're in right now.
+[58:48] We've got really cheap natural gas,
+[58:50] utilities have been burned obviously at
+[58:52] Vogal and Summer. No one's putting up
+[58:54] their hands.
+[58:55] Is there anything we can learn from this
+[58:56] turnkey era? Obviously Westinghouse and
+[58:58] GE are not about to put their hands up
+[58:59] and say hey we're going to eat all risk
+[59:01] because we want to, you know, reignite a
+[59:02] nuclear renaissance.
+[59:03] >> I mean, Westinghouse to their credit I
+[59:05] think in in the Vogal situation did try
+[59:07] to do that and ultimately when when
+[59:10] bankrupt a little bit trying to try to
+[59:12] do that with with Shaw. And then the
+[59:14] same thing I think really did occur to
+[59:16] some extent with
+[59:17] Areva on the EPRs EPR all, right? You
+[59:20] know,
+[59:22] you know, really attempting to
+[59:23] basically, you know, say we're going to
+[59:25] be building this firm fixed price
+[59:27] And you know, that was great for the
+[59:29] finished rate payer. I don't think Areva
+[59:31] does not exist anymore.
+[59:33] But I think the the irony in some ways
+[59:37] here is we're in this moment again,
+[59:39] right? Where we can set off a chain
+[59:43] reaction to some extent in new nuclear
+[59:45] power plant builds.
+[59:47] And we are in a a weirder situation and
+[59:50] I would argue a much better situation
+[59:52] than we were in the 1960s.
+[59:55] Because we actually have gone through
+[59:57] the first of a kind reactors now.
+[1:00:00] Those are built and operating and we
+[1:00:01] know how to build them and design them.
+[1:00:03] The problem is is that those first
+[1:00:05] builds were as to be anticipated pretty
+[1:00:07] expensive and pretty troublesome.
+[1:00:10] And I think the the if we're going to
+[1:00:12] basically
+[1:00:14] figure out how to do this again, we're
+[1:00:16] going to have to basically create
+[1:00:18] another turnkey era. How exactly do we
+[1:00:21] figure out a way to give a utility or an
+[1:00:23] off-taker or a financing mechanism a
+[1:00:26] guaranteed firm fixed price with a
+[1:00:28] balance sheet that actually can
+[1:00:30] guarantee that and is willing to absorb
+[1:00:32] absorb the risk and ultimately not be
+[1:00:35] incentivized to take, you know, to drive
+[1:00:37] that cost up and be able to basically
+[1:00:40] demonstrate that proper development can
+[1:00:42] allow these plants to be actually built
+[1:00:44] on time and on budget.
+[1:00:46] >> So who who who who shoulders the risk?
+[1:00:48] Is that the It It sounds like it's got
+[1:00:49] to be government or it's got to be the
+[1:00:51] Japanese government on behalf of the US
+[1:00:52] government.
+[1:00:53] >> It's got to be either It's going to be
+[1:00:54] some sort of person with a balance sheet
+[1:00:56] that's large enough and has the
+[1:00:57] incentives really to be able to
+[1:01:02] essentially not allow the power the
+[1:01:05] prices to go
+[1:01:07] over budget and monetize that and have
+[1:01:10] some sort of upside, right? For the next
+[1:01:13] five or 10 units that they are going to
+[1:01:15] basically be monetized from. I I'm not
+[1:01:18] going to give you what I think the
+[1:01:19] solution is, but I think that that's
+[1:01:21] a pretty a a a nice question to sort of
+[1:01:24] end this hour-long episode on. But, I
+[1:01:26] think that is the real challenge that we
+[1:01:28] have today. Right? And I think the the
+[1:01:30] the But, the other And let's steel-man
+[1:01:33] my argument. The other argument is this
+[1:01:35] is actually just an indictment of large
+[1:01:37] light-water reactors, period. The right
+[1:01:39] way to figure this out is going to
+[1:01:41] basically be building these smaller,
+[1:01:44] you know, advanced reactors that can be
+[1:01:46] built at a much lower quantum of capital
+[1:01:49] and don't require can actually be born
+[1:01:52] by a turnkey era for the sort of
+[1:01:55] microreactor vendors to be able to do
+[1:01:57] this. And let's sort of start that
+[1:01:58] revolution.
+[1:02:00] Um but, the problem there is the irony
+[1:02:03] is is actually that's where we started
+[1:02:04] in the first turnkey era and we
+[1:02:05] abandoned that approach because it just
+[1:02:07] so did not work. And maybe the the the
+[1:02:11] the challenge that exists today is to
+[1:02:13] see does it
+[1:02:15] in fact
+[1:02:16] What will what will what will what will
+[1:02:18] history sort of
+[1:02:20] uh tell us is the sort of outcome today?
+[1:02:22] >> [laughter]
+[1:02:23] >> Well, let's let's leave it there, my
+[1:02:24] friend.
+[1:02:25] Today's episode was made possible
+[1:02:27] through a generous donation from the
+[1:02:28] Xerces Society Foundation and from
+[1:02:30] listeners like you making pledges on our
+[1:02:32] Substack. If you'd like to join the
+[1:02:34] tribe, please do head over to our
+[1:02:35] Substack, smash that pledge button, or
+[1:02:38] if you would like a tax-deductible
+[1:02:39] receipt, you can hit the donate button
+[1:02:41] and make a contribution through our
+[1:02:43] fiscal sponsor.
+[1:02:44] We genuinely appreciate your support. It
+[1:02:46] is only through your generosity that
+[1:02:47] we're able to continue to offer energy
+[1:02:50] literacy on demand.

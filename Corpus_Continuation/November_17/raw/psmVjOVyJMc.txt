@@ -1,0 +1,1735 @@
+YouTube transcript
+Video ID: psmVjOVyJMc
+Language: en
+Captions: auto-generated
+
+[0:00] Even in a situation where the operator
+[0:02] shut down the emergency core cooling
+[0:04] system, we melt 60% of the core, we
+[0:07] detonate hydrogen within the containment
+[0:10] building, we get so much radiation that
+[0:12] literally it's reading 800 REM inside
+[0:15] the containment building, that system
+[0:18] prevented
+[0:19] any meaningful or any public health
+[0:23] consequences to either the general
+[0:25] public or to the operators of the plant.
+[0:28] Which in my mind is why one of the
+[0:29] reasons why Three
+[0:31] one of the greatest arguments you have
+[0:34] for nuclear safety.
+[0:36] Welcome back to decouple.
+[0:39] Today I'm pleased to be rejoined by
+[0:42] returning guest James Krolstein and we
+[0:45] have a very special episode building off
+[0:47] of the news of Constellation and
+[0:50] Microsoft signing a long-term PPA for
+[0:53] the restart of unit one
+[0:55] at Three Mile Island. We thought why
+[0:57] don't we talk a little bit about that
+[0:59] other unit there, unit two. James I've
+[1:02] I've heard you refer to this in the past
+[1:04] as a I think I don't want to misquote
+[1:06] you a really cool accident.
+[1:09] I'm really looking forward to a chat
+[1:10] here and and discussing
+[1:12] what happened
+[1:13] and really understanding the aftermath
+[1:16] and implications. So
+[1:18] without further ado
+[1:20] James welcome back.
+[1:21] Thank you so much Chris for having me. I
+[1:23] think you know Three Mile Island
+[1:26] in so many ways for better and
+[1:29] definitely for worse you know marks a
+[1:31] sort of
+[1:32] beginning and an end of an era
+[1:36] especially in US nuclear but maybe in
+[1:38] western you know sort of non-Russian
+[1:40] non-Chinese nuclear as well. It really
+[1:43] fundamentally transformed the way that
+[1:47] nuclear power plants are regulated, are
+[1:50] constructed and are operated in the
+[1:53] United States. And although I think we
+[1:55] talk a lot about the downside of what
+[1:58] happened at TMI. I mean let's let's just
+[2:00] be frank right? TMI although as we'll
+[2:02] see a very severe accident in terms of
+[2:04] what happened you know no one was
+[2:07] harmed. The amount of radiation that was
+[2:10] released was less than what a nuclear
+[2:13] power plant is allowed to expose the
+[2:15] public to just through regular
+[2:16] operations every year as part of NRC
+[2:19] codes and really demonstrated I think
+[2:22] was a vindication in many ways of the
+[2:24] defense-in-depth face safety philosophy
+[2:27] that does exist in the US nuclear
+[2:28] industry.
+[2:29] On the flip side it really did transform
+[2:33] the way that we regulated, constructed
+[2:36] and thought about nuclear safety
+[2:38] primarily because this sort of accident
+[2:41] sequence as we'll talk about was never
+[2:43] supposed to happen and was not
+[2:45] particularly the root cause of it which
+[2:48] I think is arguably with human machine
+[2:50] interface and the way that training
+[2:53] happened was not something that pre
+[2:55] prior to this the nuclear industry had
+[2:58] spent that much time really evaluating.
+[3:01] So I think you know one of the things
+[3:04] that on the upside although this is you
+[3:06] know and it's true really drove up the
+[3:09] cost of construction of some nuclear
+[3:12] power plants that were under
+[3:13] construction when TMI happened. The flip
+[3:16] side about this is that the regulatory
+[3:19] changes coupled with the change of the
+[3:21] industry culture allowed us to really
+[3:24] get nuclear power plants to be highly
+[3:26] highly reliable sources of base load
+[3:29] generation. We don't talk about it that
+[3:31] much but prior to Three Mile Island
+[3:33] nuclear power plants in the United
+[3:35] States were operating at about 55%
+[3:37] capacity factor. So around what in
+[3:40] offshore wind sort of good offshore wind
+[3:44] sort of
+[3:45] a turbine would generate at. And the
+[3:49] industry response coupled with the
+[3:50] creation of new organizations like the
+[3:52] Institute of Nuclear Power Operations
+[3:54] coupled with some regulatory changes and
+[3:57] research that was sort of started by the
+[3:59] NRC and the Department of Energy really
+[4:02] allowed us to begin this really rapid
+[4:05] climb right after the accident. It
+[4:07] almost looks like a cliff in terms of
+[4:09] capacity factors to get where we are
+[4:11] today at 90 or 91 or 92% or 93% capacity
+[4:16] factor fleet wide. And what's so
+[4:17] interesting about this is that every
+[4:19] single plant that is driving that with
+[4:22] the exception of Vogal 3 and 4 was
+[4:25] started construction before Three Mile
+[4:27] Island happened in April of 1979.
+[4:30] But I don't think we talk a lot about
+[4:32] what actually happened at the accident
+[4:34] and why that's kind of a really good way
+[4:37] to think about nuclear power plants
+[4:39] about how pressurized water reactors
+[4:40] work and also to really think
+[4:44] dynamically from an engineering
+[4:46] perspective of how all these systems
+[4:48] integrate together and how the humans
+[4:50] who are actually operating the power
+[4:52] plant think about the operations and
+[4:54] make choices during the operation of an
+[4:57] abnormal operational occurrence. So I
+[5:00] think
+[5:01] that's a really good way to start is to
+[5:02] sort of dive in to what actually
+[5:04] happened at TMI.
+[5:06] Yeah I'm I'm looking forward to how
+[5:08] you're going to break it all down. I I
+[5:09] watched I think SciFile has a has a
+[5:11] great YouTube video. Of course Jesse
+[5:13] Freeston of Decouple Studios made a
+[5:14] reaction video to Three Mile Island
+[5:17] Meltdown on Netflix special.
+[5:20] But yeah I mean you can take it into
+[5:22] a lot of detail engineering detail. Chat
+[5:24] GPT finally really you know brought it
+[5:26] into focus for me and clarified it but
+[5:28] I'm looking looking forward to hearing
+[5:29] the the Krolstein explanation so
+[5:32] Yeah so I'm actually going to use
+[5:33] untraditionally visual aids here I think
+[5:37] to think about what happened at TMI. I
+[5:39] only have a couple of graphics but I
+[5:41] think the most important thing to start
+[5:43] is a basic schematic
+[5:46] or a representation graphically of what
+[5:49] the Three Mile Island pressurized water
+[5:51] reactor looks like and how it works. So
+[5:54] Three Mile Island is one is a Babcock &
+[5:57] Wilcox pressurized water reactor and
+[5:59] this is actually the rarest type of PWR
+[6:02] in in the US fleet. and
+[6:06] it's it's has two steam generators and
+[6:09] it has a unique type of steam generator
+[6:10] called a once-through steam generator
+[6:12] which we'll talk about in a second. But
+[6:14] just to get ourselves a little bit
+[6:16] acclimated the way a PWR whether it's
+[6:18] Babcock & Wilcox or Westinghouse or
+[6:20] Framatome works is that you have two
+[6:23] different sets of water right? You have
+[6:25] one set of water which is what's called
+[6:27] the reactor coolant system right? That
+[6:30] is under a very very high pressure. So
+[6:32] much high pressure that even though
+[6:33] we're at hundreds of degrees Celsius
+[6:36] right around 320 degrees Celsius that
+[6:38] water never boils. And the way that we
+[6:41] make steam which of course is necessary
+[6:43] to turn the turbine to make power is we
+[6:46] run that water through a heat exchanger
+[6:49] called a steam generator.
+[6:51] And what that steam generator consists
+[6:53] of is thousands of tubes that sit in a
+[6:56] bath of less pressurized water which we
+[6:59] call the secondary water. So what
+[7:01] happens is the water goes through the
+[7:03] reactor core, heats up, is still liquid,
+[7:07] that liquid water
+[7:09] goes through the top of the steam
+[7:10] generator in the case of a Babcock &
+[7:12] Wilcox plant and goes all the way down.
+[7:15] This is why it's called a once-through
+[7:16] steam generator. It just goes one time
+[7:18] through. It doesn't have that U-bend
+[7:20] that the other steam generators in
+[7:22] pressurized water reactors have. And in
+[7:24] those pipes that have that reactor
+[7:26] coolant are sitting in this bath of what
+[7:28] we call feed water. And that feed water
+[7:30] is at a lower pressure that heat
+[7:32] transfers through the walls of the steam
+[7:35] generator tubes and boils that feed
+[7:38] water making steam. And once again these
+[7:40] water never mix right? That primary
+[7:43] water or reactor coolant water never
+[7:45] touches ideally that secondary water
+[7:48] that actually turns into steam. So that
+[7:50] steam then goes into the turbine expands
+[7:53] in the turbine which spins the turbine
+[7:56] make goes to the generator turns the
+[7:58] transformer and that steam gets
+[8:00] condensed by water and then that water
+[8:02] that condensate that comes out of the
+[8:04] condenser gets pumped back to the steam
+[8:07] generator to be boiled again to be
+[8:09] turned into steam. On the reactor
+[8:11] coolant side that water is dropping
+[8:14] temperature as it boils water and that
+[8:16] cooler liquid reactor coolant gets spun
+[8:19] by the reactor coolant pump gets pumped
+[8:21] through again the reactor core gets
+[8:24] heated up again and goes to the top of
+[8:26] the steam generator to make that boil to
+[8:28] boil that water. So that's a nice little
+[8:31] circuit that we have going here right?
+[8:34] And the key thing to understand is that
+[8:36] we have to keep the reactor coolant
+[8:38] moving right by the reactor coolant pump
+[8:41] and critically we got to keep water
+[8:44] moving into the steam generator through
+[8:46] that feed water pump right? Because if
+[8:48] you don't if you cut off that feed water
+[8:51] that steam generator level is going to
+[8:53] drop and eventually dry out. So that's
+[8:55] really where we sort of start on the
+[8:57] basics of where PWR are. And I want to
+[9:00] flag one component of this system that
+[9:03] is going to be really really important
+[9:05] for what happened at Three Mile Island.
+[9:07] And it's this device called a
+[9:09] pressurizer. And what a pressurizer is
+[9:11] is remember how I told that this thing
+[9:13] is at ideally 2195
+[9:16] pounds per square inch. Right? What the
+[9:18] pressurizer is is a system is a big tank
+[9:22] at the bottom of the tank and this is
+[9:23] what it looks like at Three Mile Island.
+[9:25] At the bottom of the tank it has heaters
+[9:28] right? And there's a big steam bubble at
+[9:30] the top of that. That's the only place
+[9:32] ideally in that system where we have
+[9:35] steam in the primary on the primary
+[9:37] system. And this steam bubble acts as
+[9:40] like a piston. Basically water is
+[9:43] incompressible which means that when we
+[9:45] change the volume of water you can have
+[9:48] dramatic increases in the pressure of
+[9:51] the system. What this steam bubble does
+[9:53] is it allows us to basically control the
+[9:56] pressure of the reactor coolant system.
+[9:59] And how do we do that? If we want to
+[10:00] increase the pressure, we basically make
+[10:03] the steam bubble bigger. If we want to
+[10:05] decrease the pressure, we put the sprays
+[10:08] on and literally condense that and make
+[10:10] that bubble smaller.
+[10:12] And when there's any sort of change in
+[10:14] reactor coolant pressure, this bubble
+[10:17] acts as a shock absorber. It basically
+[10:20] makes sure that the reactor coolant
+[10:22] system doesn't go through wild
+[10:24] perturbations or wild sort of swings in
+[10:26] pressure, which would happen if the
+[10:28] system was so-called solid with none of
+[10:30] the steam bubble. And there's a really
+[10:32] important reason that I'm talking about
+[10:34] that. It will come very apparent. The
+[10:36] operators in a Babcock & Wilcox PWR,
+[10:38] especially, are trained to never let the
+[10:41] steam bubble go away. They always want
+[10:43] to maintain that steam bubble there. And
+[10:46] if they
+[10:47] which is preventing the system from
+[10:48] going what's called solid, which means
+[10:50] that there's no steam bubble. So, does
+[10:51] that make sense sort of from the basics
+[10:53] of how this thing works? Yeah, I think I
+[10:55] think we're all pretty oriented now.
+[10:57] Okay, great. So, what happens at Three
+[10:59] Mile Island? So, it's 4:00 a.m.
+[11:01] Literally, it's 4:00
+[11:03] 00 and 38 seconds on the clock. So,
+[11:07] what's the first thing that happens? So,
+[11:08] operators are doing some work on a
+[11:11] high-pressure air system that is used to
+[11:14] control the valves in the plant. And as
+[11:17] a result of that, this valve right here,
+[11:19] that's in between the condensate pump
+[11:21] and the feedwater pump, accidentally is
+[11:24] closed, slamming shut the source of
+[11:27] water that the condensate pump needs for
+[11:30] the feedwater pump. That means that the
+[11:32] feedwater pump shuts down. And when the
+[11:34] feedwater pump shuts down, the turbine
+[11:37] shuts down. So, all of the sudden, that
+[11:39] turbine, which is absorbing a huge
+[11:41] amount of the heat
+[11:42] that's actually being converted into
+[11:44] electricity that the reactor coolant
+[11:45] system is providing, right, suddenly
+[11:48] goes away. So, the reactor coolant
+[11:50] system starts heating up. And not only
+[11:53] does that turbine trip, but there's no
+[11:55] more feedwater being fed into the steam
+[11:58] generators that that replaces the water
+[12:01] that is being boiled and turned into
+[12:03] steam. So, all of the sudden, the steam
+[12:05] generator level starts dropping and the
+[12:08] temperature of the reactor coolant
+[12:10] system starts getting higher and higher.
+[12:13] And as a result of that increased
+[12:15] pressure and increased temperature, the
+[12:16] pressure in the system goes up and up
+[12:19] and up. So, within the first 2 seconds,
+[12:22] to give you an idea of how quickly this
+[12:25] thing works, right, within the first
+[12:27] first, literally, 2 seconds after that
+[12:30] condensate pump shuts down and the
+[12:32] feedwater pump shuts down, the this
+[12:35] valve on the top of the pressurizer is
+[12:38] signaled to open by the plant's
+[12:40] automatic logic controls. Right, it
+[12:42] basically says the pressure is too high
+[12:45] and we need to basically let off some of
+[12:47] that pressure and basically open what's
+[12:49] called a pilot-operated relief valve,
+[12:51] which is right up here, and let some of
+[12:53] that steam off to lower the pressure.
+[12:56] What would happen if you if it didn't
+[12:57] open or if you didn't release the
+[12:58] pressure?
+[12:58] So, that's a great question. So,
+[13:00] actually on this, there is the
+[13:02] pressure-operated relief valves, then
+[13:04] there are what are called the safety
+[13:05] relief valves, which are our SRVs, which
+[13:08] are our spring-loaded valves, or the
+[13:11] safeties, you'll hear hear them called,
+[13:13] the SRVs. And they basically just open
+[13:16] literally when the mechanical force of
+[13:18] the reactor coolant system gets larger
+[13:21] than the pressure be than the force of
+[13:23] the springs holding them down. And the
+[13:25] the reason why we don't generally like
+[13:27] to have those
+[13:28] operate is because the safeties, often
+[13:32] when you lower the pressure, they don't
+[13:33] seat properly, right? So, you know, you
+[13:36] don't generally want to have the
+[13:37] safeties, you know, relieve in any
+[13:38] situation, but even if they did, it's a
+[13:41] really bad situation cuz you'll have to
+[13:43] generally send someone into containment
+[13:45] to reseat those safety valves if they
+[13:47] get open. But the idea here is is that
+[13:48] the system is designed and with multiple
+[13:51] different redundancies to prevent an
+[13:54] overpressurization
+[13:56] that could actually pressurize members
+[13:58] of parts components of the reactor
+[13:59] coolant system so they burst. We don't
+[14:01] want to ever burst them. So, you have
+[14:03] multiple redundant systems that prevent
+[14:05] that overpressurization. The idea here
+[14:07] is that this is a sort of
+[14:09] a system that the electronic analog
+[14:11] logic opened up cuz the RCS pressure was
+[14:14] too high.
+[14:15] So, you can see those relief valves are
+[14:17] redundant systems over here and they
+[14:18] just vent directly, I believe, into
+[14:20] containment.
+[14:21] So, what happens is at 2 seconds, that
+[14:24] valve opens up. But that valve, or what
+[14:27] we call an electromagnetic
+[14:28] electrohydromatic
+[14:30] relief valve or pilot-operated relief
+[14:32] valve,
+[14:34] is relieving pressure, but the reactor
+[14:36] is still on. The reactor hasn't scrammed
+[14:38] yet.
+[14:39] In the original pre-Three Mile Island
+[14:41] configuration, the accident, the reactor
+[14:43] did not automatically shut down on a
+[14:45] turbine or feedwater pump trip. So,
+[14:48] what's going on here is that that
+[14:50] pressure that pilot-operated relief
+[14:52] valve, which is relieving some pressure
+[14:54] from the system, is not doing it well
+[14:56] enough. So, we relieve we reach the
+[14:59] scram set point at 8 seconds. In 8
+[15:02] seconds into the accident, the the
+[15:04] reactor automatically shuts itself down
+[15:07] by inserting all those control rods into
+[15:10] the core. And right now, this is a
+[15:12] totally normal response to a transient.
+[15:16] Feedwater transients, turbine trips, and
+[15:18] so on are things that are called in
+[15:20] nuclear engineering anticipated
+[15:22] operational occurrences or AOs, which is
+[15:25] a really complicated way of saying that
+[15:27] these are things that we expect during
+[15:29] the plant life to happen and the plant
+[15:32] should be really well designed to be
+[15:34] able to deal with that situation. And
+[15:37] so, right now, although this is
+[15:39] obviously an abnormal situation, it's
+[15:41] not anything remarkable. Turbines trip,
+[15:44] feedwater pump shut down. This is
+[15:46] something that the system is designed to
+[15:48] be able to do and not even be considered
+[15:50] a major accident. So, there's nothing
+[15:52] here right now that's really that
+[15:54] abnormal.
+[15:56] But what happens is is a couple seconds
+[15:59] later,
+[16:00] the reactor coolant system pressure
+[16:02] stops starts dropping is the reactor
+[16:05] shut down, so we're no longer
+[16:08] emitting that heat. The reactor coolant
+[16:10] starts cooling down and shrinking, which
+[16:13] is actually reducing the pressure even
+[16:15] more. So, the logic in the system
+[16:19] basically says that pilot-operated
+[16:21] relief valve should shut down, should
+[16:24] close.
+[16:25] And that's a solenoid-activated
+[16:28] valve. And the the the
+[16:31] logic works perfectly well. That PRV
+[16:35] shuts down perfectly. And or or the it's
+[16:39] de-energized. The problem is there's
+[16:40] literally a mechanical fault in that
+[16:43] valve. That valve gets jammed open due
+[16:47] to a
+[16:48] an error, essentially a
+[16:50] fault actually in the design of this
+[16:52] valve. And the critical thing to
+[16:54] understand, and this is the beginning
+[16:56] where we start departing from a regular
+[16:59] sort of anticipated occurrence into an
+[17:01] accident, is that the light in the
+[17:03] control room that indicates what what
+[17:06] the position of this valve is does not
+[17:08] indicate the actual position, but rather
+[17:11] whether that solenoid is energized or
+[17:13] not. The solenoid is de-energized, so
+[17:16] the light goes out in the containment,
+[17:18] but that valve is stuck open. So, we're
+[17:20] only seconds in to this transient.
+[17:23] So, I want to pause there. Just just
+[17:25] quickly, and it's it's not even
+[17:27] important, but what does solenoid mean?
+[17:29] Oh, a solenoid is basically it's a coil
+[17:33] of wire that basically creates a
+[17:35] magnetic field and then that can
+[17:36] actually literally make a piece of metal
+[17:38] move through it. When that magnetic
+[17:40] field's on, gets stuck open or or when
+[17:43] the solenoid's de-energized, it can fall
+[17:44] through. Right? So, it's like a little
+[17:46] electromagnet that literally moves
+[17:48] something up or down.
+[17:50] So, I mean, so far this is great. It's
+[17:53] it's a a lot of detail, but not too
+[17:55] much.
+[17:56] Um, but yeah, what's what's shocking
+[17:57] again is just the rapidity under which
+[17:59] this is all happening. Um, and you know,
+[18:01] we're going to get into, I think, this
+[18:03] being a, you know, real human factors
+[18:05] element, but so far this is just kind of
+[18:06] the logic of the plant
+[18:08] responding and you kind of need that
+[18:10] that logic there to do it because a
+[18:11] human being just can't can't respond
+[18:13] quickly enough to
+[18:14] Right. I mean, I think what what people
+[18:16] don't understand is that in a large
+[18:19] pressurized water reactor, one of
+[18:21] because we're not boiling any of the
+[18:23] water there, and we're making just so
+[18:25] much heat in the reactor core. The
+[18:28] reactor core is literally one of the
+[18:30] densest energy places, you know, in
+[18:33] almost anywhere in, you know, I don't
+[18:35] want to say the galaxy, but it's in the
+[18:37] solar system in some ways. It's it's
+[18:40] shocking to realize that the core of a
+[18:42] pressurized water reactor, right, has
+[18:44] about a power density that's about
+[18:46] 300,000 times higher than the center of
+[18:49] the sun. Um, and in order to keep this
+[18:52] thing running and cool and stable,
+[18:56] right, when the reactor's at full power,
+[18:59] these reactor coolant pumps are moving
+[19:01] 15 tons of water per second through the
+[19:05] core. And what's amazing is that we have
+[19:07] gotten these machines to do that amazing
+[19:10] amount of work so reliably that often we
+[19:13] can go without ever stopping at 24/7,
+[19:17] 365 days a year, that pump never trips
+[19:21] and it's just continuously moving that
+[19:23] massive amount of water through the core
+[19:25] every second. But it also means that
+[19:28] when we have an abnormal situation, if
+[19:30] we don't shut down that reactor, things
+[19:33] can operate can evolve very, very
+[19:36] quickly, which is why there is, as you
+[19:38] noted, a quadruply redundant system
+[19:41] called the reactor protection system or
+[19:43] RPS that is constantly monitoring a huge
+[19:47] number of parameters to see if anything,
+[19:49] you know, gets out of whack. And if that
+[19:52] sort of is detected, it can shut down
+[19:54] that nuclear fission reaction in about 2
+[19:56] seconds.
+[19:58] So, it it really is an extraordinarily
+[20:00] powerful system that has amazing safety
+[20:04] features that are designed to keep the
+[20:06] system safe and stable, and it works.
+[20:10] So, now we're 8 seconds into this
+[20:12] accident. The the control rods have
+[20:15] fully inserted into the core, and that
+[20:17] nuclear fission reaction is no longer
+[20:20] happening. In other words, the reactor
+[20:21] is what we call subcritical. But, that's
+[20:24] not the end of the story, because any
+[20:26] nuclear reactor, when you shut it down,
+[20:29] even though the fission power goes to
+[20:32] zero, that is the effective amount of
+[20:35] power that's being generated by prompt
+[20:37] fission reactions or delayed fission
+[20:39] reactions, what we still do have is what
+[20:42] we call decay heat load. So, what's
+[20:45] going on is is that there are
+[20:46] radioisotopes that have been generated
+[20:49] as part of the nuclear fission reaction
+[20:51] in the reactor core that are still
+[20:53] generating a large amount of heat. So,
+[20:56] we dropped from around, in this case, a
+[20:58] reactor that's a small slightly less
+[21:00] than 3,000 MW thermal, right, down to
+[21:04] about 6% of that power. So, we go from
+[21:06] 100% of that 3,000 MW
+[21:09] uh thermal, right, to approximately
+[21:12] slightly less than 300 MW thermal,
+[21:15] right, to about 6% of that. Actually, in
+[21:17] reality, around 200 MW thermal. And that
+[21:19] is not from fission anymore. That is
+[21:21] what we have from decay heat. And that's
+[21:23] why we still need to cool the reactor
+[21:26] core, right, even when the reactor is
+[21:29] scrammed or shut down, because that heat
+[21:31] is alone enough to melt those fuel rods.
+[21:35] And why it's really essential that we
+[21:36] keep the system being able to keep that
+[21:40] that core covered and cooled.
+[21:43] Yeah, and is there any other phenomenon
+[21:44] like that in terms of an object that
+[21:46] produces decay heat that human beings
+[21:48] handle? Like, I'm thinking I don't know,
+[21:49] like a big piece of molten steel or
+[21:51] something. And and I'm trying to get a
+[21:52] sense of what like 200 MW thermal means
+[21:54] in terms of Well, so so, I guess the
+[21:55] difference with like a molten steel,
+[21:57] that's what we call latent heat or just
+[22:00] the heat
+[22:01] you know, the heat of it being at a
+[22:02] certain temperature. This is not the
+[22:04] same thing. It's not like
+[22:07] it's it's the fuel is really hot, and we
+[22:09] got to cool it down. It's that the fuel
+[22:11] is literally just generating heat. It is
+[22:13] generating power that is new that is
+[22:16] just coming from the various decay
+[22:18] reactions that are occurring in the
+[22:20] reactor core. And this is what every
+[22:22] meltdown Uh well, I mean, I don't really
+[22:25] consider Chernobyl a meltdown, although
+[22:27] meltdown did happen at that. But, like,
+[22:28] if you think about Fukushima Daiichi,
+[22:30] the the reactor was scrammed. It was
+[22:32] shut down. So was Three Mile Island. The
+[22:35] reactor was in a scrammed configuration
+[22:38] that we and that's where we actually
+[22:40] started damaging and melting the fuel.
+[22:42] And let me just be clear, even with the
+[22:44] reactor fully shut down, if we don't
+[22:46] keep uh you know, the core covered, the
+[22:50] core will melt and will melt fully.
+[22:53] But, we have a problem now, right? And
+[22:55] that problem is that these val- this
+[22:59] valve is open. It's stuck open, um
+[23:03] leaking reactor coolant. And what this
+[23:05] is called is, if anyone knows nuclear
+[23:07] engineering, this is a classical
+[23:09] loss-of-coolant accident or LOCA.
+[23:13] And and this is what we call a small
+[23:14] break LOCA. It's a small amount of
+[23:17] of fluid that is leaking out, but
+[23:19] continuously leaking out. And it's not
+[23:21] enough to rapidly depressurize the
+[23:23] reactor coolant system, although reactor
+[23:25] coolant is the the pressure is dropping.
+[23:28] There's another incident that occurs
+[23:31] here as well. Remember how I told you
+[23:34] that this main feedwater system shut
+[23:36] down and was no longer getting new
+[23:38] feedwater into the steam generator?
+[23:41] We have in the system a whole 'nother
+[23:44] set of triply redundant sort of systems
+[23:47] in a plant like Three Mile Island called
+[23:49] the auxiliary feedwater system, which is
+[23:51] right down here. And that system is
+[23:53] designed for exactly this sort of
+[23:56] incident that it just occurred. When we
+[23:58] lose the main feedwater, the auxiliary
+[24:01] feedwater system automatically starts.
+[24:05] And the idea here is is that this
+[24:06] continuously pumps water into the steam
+[24:09] generator, such that even with this
+[24:11] reactor coolant pump shut down, natural
+[24:14] circulation through the reactor coolant
+[24:16] system is enough to take away all of
+[24:18] that decay heat and keep the reactor
+[24:20] coolant system the reactor core covered
+[24:23] and the reactor coolant slowly cooling
+[24:25] down, right? The RCS slowly cooling
+[24:27] down. So, that auxiliary feedwater pump,
+[24:30] as designed, automatically spun up right
+[24:34] as that main feedwater system shut down.
+[24:37] But, here's the problem. There there
+[24:40] were a block valve here that had been
+[24:42] shut a couple days earlier for
+[24:45] maintenance activities. And even though
+[24:47] it was against plant procedure, those
+[24:49] block valves remained shut.
+[24:52] And it turns out that in the control in
+[24:54] the control room, even though there were
+[24:56] lights that were that were indicated
+[24:59] that these block valves were closed,
+[25:01] those block valves indicator lights were
+[25:04] literally covered by tags, like paper
+[25:08] tags, that were indicating that that a
+[25:10] certain system was under maintenance.
+[25:12] So, the operators, when glancing at
+[25:14] this, couldn't easily detect that those
+[25:17] block valves were shut.
+[25:20] So, all of a sudden, we have a situation
+[25:21] where we have a stuck pilot-operated
+[25:24] relief valve leaking reactor coolant
+[25:27] from the reactor coolant system, and we
+[25:29] have no feedwater
+[25:32] going into the steam generator. So, the
+[25:34] level in the steam generator starts
+[25:37] dropping, dropping, dropping, and it
+[25:39] eventually the steam generator is
+[25:40] completely dry out.
+[25:44] So, we are now at the point where we've
+[25:46] gone from a normal sort of response to
+[25:49] something that is assumed to occur to
+[25:51] the system not responding as it was
+[25:54] designed, right? We have a stuck valve,
+[25:56] and we have no feedwater going in to the
+[26:01] auxil- to the steam generators. And the
+[26:02] steam generator is drying out. And that
+[26:04] auxiliary feedwater pump, is that the
+[26:05] same thing as the emergency core cooling
+[26:07] system?
+[26:08] No. No. It is not. So, the emergency
+[26:10] core cooling system, which we're about
+[26:11] to get to, is not
+[26:14] the auxiliary feedwater system. The
+[26:16] emergency core cooling system, which
+[26:17] consists of two trains and two trains
+[26:21] of high-pressure injection or HPI, in
+[26:23] this case, sometimes it's called HIPSI
+[26:26] or HPSI, high-pressure safety injection,
+[26:29] and LIPSI, which is low-pressure safety
+[26:31] injection, directly inject water into
+[26:35] the reactor coolant system. So, into
+[26:37] that primary system. The auxiliary
+[26:39] feedwater system is directing water into
+[26:43] the secondary system on the other side
+[26:45] of the steam generators.
+[26:47] Right? So,
+[26:49] they are two very distinct systems, and
+[26:51] we're about to get into where where
+[26:53] those
+[26:54] where that distinction comes becomes
+[26:56] critical. So, okay. So, let's just pull
+[26:58] back now. We have stuck valve. The
+[27:01] auxiliary feedwater pumps are running
+[27:03] and spinning, but their water is all
+[27:05] literally being blocked by this block
+[27:07] valve that is closed. The steam
+[27:08] generators have dried out, but this
+[27:10] luckily what's go- well, actually, not
+[27:12] luckily, but what's going on right now
+[27:14] is the the the excess heat being
+[27:17] generated is literally actually being
+[27:18] transferred. The reactor coolant's
+[27:20] boiling in the pressurizer, and that
+[27:23] steam is leaking into a drain tank in
+[27:25] the containment building that's rapidly
+[27:27] filling up. And what this stuck valve
+[27:29] means is that the reactor coolant system
+[27:32] pressure is dropping, as to be expected.
+[27:34] It's like a pressure cooker. When you
+[27:36] open that valve up on your pressure
+[27:38] cooker,
+[27:39] the steam goes out, and the pressure
+[27:41] inside the pressure cooker is dropping
+[27:43] and dropping and dropping. And this is
+[27:45] where that emergency core cooling system
+[27:47] comes into play. The emergency core
+[27:49] cooling system, like all their emergency
+[27:52] systems in a nuclear power plant, are
+[27:54] controlled by a system called the
+[28:01] that is also doing is monitoring a bunch
+[28:03] of parameters even as the reactor shut
+[28:05] down to see if we have a leak or a LOCA
+[28:08] situation. And because that pressure in
+[28:11] the reactor coolant system is rapidly
+[28:13] dropping, the emergency core cooling
+[28:15] system automatically turns on and begins
+[28:18] flooding and basically injecting water
+[28:21] back into the reactor coolant system,
+[28:23] more than making up for the amount of
+[28:26] water that's leaking out of that stuck
+[28:28] valve.
+[28:29] And had the accident just stopped there,
+[28:32] even if the operators, which they
+[28:33] eventually did a couple minutes later,
+[28:34] realized that that block valve was
+[28:36] closed and there was no feedwater
+[28:38] happening, even if they never were able
+[28:40] to basically detect that this this stuck
+[28:43] this this safety valve was open, that
+[28:46] HIPSI actuation that happened
+[28:48] automatically would have prevented
+[28:50] anything you know, this would have been
+[28:51] still an incident, but the core would
+[28:53] have been never uncovered. There would
+[28:55] never would have been a meltdown at
+[28:56] Three Mile Island. And in fact, even if
+[28:58] one of the emergency core cooling
+[28:59] systems was broken or didn't respond,
+[29:02] the other backup emergency core cooling
+[29:04] system was more than sufficient to
+[29:07] basically maintain inventory in the RCS
+[29:10] even with this valve being stuck open.
+[29:13] So, right now, we're now into a
+[29:15] definitely ab-
+[29:17] abnormal situation. In inside the
+[29:20] control room, alarms start going off
+[29:22] indicating that the plant safety systems
+[29:25] are saying, "Hey, there's likely a leak
+[29:28] in the reactor coolant system. The water
+[29:30] the pressure is way too low, and I
+[29:33] automatically am injecting more water
+[29:36] into the reactor coolant system to
+[29:38] maintain level." And how far in are we
+[29:39] at this point? We're in
+[29:42] Let's see, actually. I can go exactly
+[29:44] here. So, we are in
+[29:48] about like I would say about 15 minutes
+[29:51] in at this point.
+[29:53] Right? So,
+[29:55] at this point we're only about 50 or
+[29:56] even actually a little bit less than
+[29:58] that. I we're probably a couple maybe
+[29:59] two we're 2 minutes in, I'm sorry. 2
+[30:01] minutes 30 seconds in. Right? We're 2
+[30:02] minutes 30 seconds into the where the
+[30:04] high pressure injection begins injecting
+[30:07] into the reactor core. So so so far So
+[30:08] far everything's basically on autopilot
+[30:10] right now. There's not been any real
+[30:11] human actions.
+[30:13] I mean so they're they're definitely the
+[30:15] control rod control room at this point
+[30:17] is
+[30:18] is being very it's is very very crazy.
+[30:20] There's a huge number of alarms going
+[30:23] off, way more than the operators had
+[30:25] ever seen before because the system is
+[30:28] having multiple different faults uh
+[30:31] happen simultaneously. And that is this
+[30:33] valve is stuck open, but there's no
+[30:34] direct indication that that valve is
+[30:37] open. The auxiliary feed water system is
+[30:40] blocked. The reactor coolant system is
+[30:42] pressure is dropping. Um and so there's
+[30:45] a huge number of alarms and we're in
+[30:47] just a regular scram situation where
+[30:49] there's hundreds of alarms that just
+[30:50] happen naturally, but nothing at this
+[30:53] point um the the plant's automatic
+[30:55] safety system actuation have more than
+[30:58] compensated for both the aux the feed
+[31:00] water pump trip, the stuck valve, and
+[31:03] the auxiliary feed water pump trip that
+[31:05] occurred. So even the auxiliary feed
+[31:07] water valve block valve's being closed.
+[31:09] So even though we are in like quad
+[31:11] triple or quadruple failure depending on
+[31:14] how you you think about this sort of
+[31:16] situation, the plant's automatic safety
+[31:18] systems are still more than able to um
+[31:21] keep the plant in a safe configuration
+[31:24] and have activated automatically to do
+[31:26] so.
+[31:27] That's that's some extraordinary
+[31:28] engineering and and design, I got to
+[31:30] say.
+[31:31] Right. Now, here's where things really
+[31:34] where the accident really takes the the
+[31:37] um
+[31:37] the turn to the the worse. Okay.
+[31:41] So, the first thing that the operators
+[31:42] recognize about 8 minutes in is that
+[31:44] these block valves are closed.
+[31:47] And that is a very very sort of
+[31:50] disturbing revelation to recognize that
+[31:53] the reactor coolant system itself had
+[31:55] never that the steam generators boiled
+[31:57] dry. That the aux feed water pump that
+[31:59] they thought had been running and they
+[32:01] had been running basically had turned on
+[32:05] but were blocked by a valve. And the
+[32:07] operators one of the operators recalled
+[32:09] that he almost ripped open the sort of
+[32:12] the switch on the control panel to open
+[32:15] that block valve to let the water go
+[32:17] back into the steam generator.
+[32:19] Now, that occurs and that distracts the
+[32:21] operators from having situational
+[32:23] awareness of what's actually going on.
+[32:26] Even though that auxiliary feed water
+[32:29] being closed by those block valves is a
+[32:31] very serious situation, it is in fact
+[32:33] not the most serious situation that the
+[32:36] reactor is in right now, which is this
+[32:38] stuck valve that is constantly leaking
+[32:41] reactor coolant into the containment
+[32:43] building.
+[32:44] And even more than that, the the safety
+[32:48] injection systems, the emergency core
+[32:49] cooling systems have spun up. That
+[32:52] further disorients the operators.
+[32:54] They're looking at they have a failure
+[32:55] of the auxiliary feed water system. For
+[32:57] some reason the emergency core cooling
+[32:59] system is is
+[33:01] is turning on. They're starting to get
+[33:03] alarms that this drain tank is filling
+[33:05] up and that radiation levels are rising
+[33:07] the increasing in the containment
+[33:09] building all a couple minutes into this
+[33:12] accident.
+[33:13] And then something else starts happening
+[33:15] that is very very strange.
+[33:18] Which is that although react and this is
+[33:19] actually from the actual plant,
+[33:22] right? Although the reactor coolant
+[33:24] system pressure, which is this line over
+[33:26] here, drop dropped a lot,
+[33:29] the level in the pressurizer is surging.
+[33:33] So the water level in that pressurizer
+[33:35] and the pressurizer's one at the highest
+[33:37] point in the reactor coolant system is
+[33:40] the main way that they they measure the
+[33:42] level of water in the reactor coolant
+[33:45] system.
+[33:47] So, what does this mean?
+[33:49] They don't have a way to directly
+[33:51] measure the amount of water that's say
+[33:52] in the reactor pressure vessel because
+[33:55] that's always assumed to be full of
+[33:57] water. So what they do instead, the
+[33:59] operators look to this pressurizer level
+[34:02] to maintain to figure out how much
+[34:04] water's in the system. And that makes a
+[34:06] lot of sense. That pressurizer is at the
+[34:08] top of the reactor coolant system. So
+[34:10] like any other system, if the water in
+[34:12] the system is dropping, that water level
+[34:15] should drop with it. So they use this
+[34:17] pressurizer level
+[34:19] as a way of a surrogate measure of how
+[34:23] full or how empty the reactor coolant
+[34:26] system is. But here's the problem.
+[34:29] Remember how I said that pilot operated
+[34:32] relief valve, which is on the top of the
+[34:34] pressurizer, is stuck open?
+[34:37] And that means that there's a low
+[34:39] pressure point at the top of the
+[34:40] pressurizer.
+[34:41] That means that the water in the
+[34:43] pressurizer is boiling and is boiling
+[34:47] really really rapidly and violently and
+[34:50] making steam.
+[34:52] And like if you've ever boiled a pot of
+[34:54] water on the stove, you notice when the
+[34:56] water is not boiling it's at a pretty
+[34:58] low level. But once you've got those big
+[35:00] steam bubbles that are coming off the
+[35:03] bottom of the pan, the water level rises
+[35:07] in the pot. And the same thing is
+[35:09] happening in the pressurizer. Even
+[35:11] though we're actually losing inventory
+[35:14] in the reactor coolant system, the
+[35:16] pressurizer level, which is the way the
+[35:18] operators are trained to look at how if
+[35:21] the system is overfilled or underfilled,
+[35:23] is registering on the meters very very
+[35:26] high. In fact, way higher than they
+[35:29] would normally have during normal
+[35:31] operations. So so like tens of inches
+[35:34] higher, like feet higher than is
+[35:37] normally expected. And remember how I
+[35:39] said one of the things that they are
+[35:40] trained to do is never let go of that
+[35:43] steam bubble on the top of the
+[35:45] pressurizer. That's called going the
+[35:47] system solid, letting the system solid.
+[35:49] So like anyone else, they say, "Huh,
+[35:52] the level is really really high and I
+[35:54] have an I have two emergency core
+[35:56] cooling system pumps dumping hundreds of
+[35:59] gallons per minute of new fresh water
+[36:02] into the reactor coolant system."
+[36:04] So what do they do? They shut down the
+[36:07] emergency core cooling system.
+[36:09] Thinking that there's too much water in
+[36:12] the reactor coolant system rather than
+[36:14] too little.
+[36:16] And this is where we really begin the
+[36:19] the pathway towards a meltdown.
+[36:23] So I just want to pause there. At this
+[36:25] point, everything that has happened in
+[36:28] the system response, even though we had
+[36:31] a feed water pump, you know, trip, a
+[36:33] condensate pump trip, even though the
+[36:35] block valves of the auxiliary feed water
+[36:37] system that automatically spun were
+[36:39] shut, even though we had the stuck valve
+[36:42] open, the plant had automatically
+[36:44] responded at this point in a way that
+[36:46] would keep it into a safe configuration.
+[36:50] And as you noted, this is immense and
+[36:52] engineering. These safety systems and
+[36:54] these automatic
+[36:56] actuation systems are kind of designed
+[36:58] brilliantly that even in this sort of
+[37:01] and none of these are computerized,
+[37:02] right? These are all analog systems
+[37:04] using relays and bi-stables
+[37:07] to actuate had brought the system into a
+[37:09] safe configuration. If you talk to some
+[37:11] of the Babcock & Wilcox engineers who
+[37:14] have thought about this is that they
+[37:16] they will say, "We thought of every sort
+[37:19] of externality, every sort of
+[37:20] transient." In fact, there's even other
+[37:22] things that the plant did automatically
+[37:25] to prepare for an accident um that
+[37:27] didn't actually, you know, weren't
+[37:29] necessary. Like for example, when the
+[37:30] emergency core cooling system spun up,
+[37:32] the emergency diesel generators
+[37:34] automatically kicked in saying, "Hey,
+[37:36] the the plant's in an abnormal
+[37:38] configuration. Maybe there's a storm or
+[37:40] an earthquake. Let's get our emergency
+[37:42] diesels automatically turned on to
+[37:44] prepare for a loss of power." Um which
+[37:46] never happened here, but it just gives
+[37:47] you an idea of the level of engineering
+[37:50] rigor that went into designing and
+[37:53] engineering these safety systems to
+[37:55] automatically put the plant into a
+[37:56] stable configuration. The one thing they
+[37:59] hadn't anticipated was that the
+[38:01] operators would shut down that emergency
+[38:04] core cooling system.
+[38:07] Enter enter the human factors.
+[38:09] Um so
+[38:09] Enter the human factors. So let's go
+[38:11] back to imagine yourself
+[38:14] in the containment in the control room
+[38:16] of this power plant. It's 4:15
+[38:19] in the morning.
+[38:21] Right? You have just had a reactor
+[38:23] scram, an auxiliary a a feed water pump
+[38:27] trip, a condensate pump trip, a
+[38:30] situation where the auxiliary feed water
+[38:32] pumps were supposed to spin up, they did
+[38:34] spin up, but unbeknownst to you for
+[38:36] minutes, you let the steam generators
+[38:38] boil dry. You have a situation where the
+[38:40] reactor coolant system pressure is
+[38:42] dropping and it's dropping fast enough
+[38:45] that the automatic safety systems think
+[38:47] there's a loss of coolant accident going
+[38:49] on. Simultaneously,
+[38:51] the level in the pressurizer is really
+[38:54] really high, which seems totally
+[38:56] contradictory.
+[38:58] Um that something a situation they had
+[38:59] never trained for. And the number of
+[39:02] alarms at this point have so overwhelmed
+[39:05] the one plant computer or really two
+[39:07] plant computers that exist that the
+[39:09] computer at this point is running 30 to
+[39:12] 45 minutes behind cuz it just cannot
+[39:14] keep up with printing out all of the
+[39:17] alarms that are occurring simultaneously
+[39:19] in the plant.
+[39:21] And then furthermore, a couple minutes
+[39:23] later, this this burst valve on the
+[39:26] drain tank burst open
+[39:29] and water starts pointing piling up in
+[39:31] the bottom of the containment building
+[39:33] that gets pumped into an auxiliary
+[39:36] building and begins signaling radiation
+[39:38] alarms throughout the plant. That
+[39:40] there's essentially water that's going
+[39:42] outside of the containment causing
+[39:43] radiation alarms. So, you have a just
+[39:47] avalanche of information being presented
+[39:51] to the control room operators in a
+[39:53] situation that not only had they never
+[39:55] trained for, literally the simulator.
+[39:58] Now, at this point before Three Mile
+[40:00] Island, not every plant had a simulator,
+[40:02] but Babcock & Wilcox, the designer of
+[40:05] this reactor this nuclear steam supply
+[40:06] system, had a simulator at their
+[40:10] headquarters in Lynchburg, Virginia,
+[40:11] which the operators had trained upon for
+[40:13] a couple of weeks. It was literally not
+[40:17] capable of simulating this situation.
+[40:20] And that situation is a situation where
+[40:22] reactor coolant pressure is dropping and
+[40:25] pressurizer level is surging.
+[40:28] Which leads the plant the plant
+[40:30] operators to make the fatal mistake of
+[40:33] shutting down the emergency core cooling
+[40:34] system. But to their credit, that was
+[40:37] what they were trained to do. They were
+[40:39] trained to to to use the pressurizer
+[40:42] level as a surrogate for the amount of
+[40:46] water in the reactor coolant system, and
+[40:49] furthermore to never let that steam
+[40:51] bubble go away.
+[40:53] And so they thought they were
+[40:54] overfilling the reactor coolant system.
+[40:57] Okay.
+[40:59] So here we are. Now we are in a loss of
+[41:02] coolant accident a small break loss loss
+[41:04] of coolant accident and we have no
+[41:07] amount of uh of of injection going into
+[41:11] the the reactor coolant system. In fact,
+[41:14] the operators have at this point turned
+[41:16] on the letdown system pumping even more
+[41:19] water out of the reactor coolant system
+[41:22] than the break in the in the pressurizer
+[41:25] valve allows.
+[41:28] And the reactor cooling pumps, which are
+[41:30] now are still spinning and maintaining
+[41:33] water uh maintaining flow across the
+[41:35] core, all of the sudden start vibrating
+[41:39] violently. Because what's occurring here
+[41:42] is is now this this the the reactor
+[41:44] coolant system, which is always supposed
+[41:46] to be solid liquid water except for the
+[41:48] pressurizer, is now depressurizing so
+[41:51] rapidly that there's boiling going on in
+[41:55] the RCS, which is causing these massive
+[41:58] bubbles of steam to accumulate in these
+[42:01] massive pumps that are the size of
+[42:02] 18-wheeler trucks. All of the sudden,
+[42:05] which are spinning with 9 MW of power
+[42:07] each, um literally start vibrating
+[42:11] violently as rather than liquid water
+[42:13] going through the impellers,
+[42:15] bubbles of steam start vibrating that
+[42:18] impeller and threaten to tear the the
+[42:20] the sort of RCS apart. So the operators
+[42:23] automatically shut down the reactor
+[42:25] coolant pumps, hopefully relying on
+[42:28] natural circulation to keep water moving
+[42:31] through the reactor coolant system.
+[42:34] The problem is is is that it will take 2
+[42:37] hours and 30 minutes to before the
+[42:40] operators recognize
+[42:43] that the that this valve is stuck open.
+[42:45] Now, there is in fact a block valve that
+[42:48] is right downstream from that
+[42:50] pilot-operated relief valve that if they
+[42:52] just simply close that, that stuck valve
+[42:54] will be blocked completely. But because
+[42:57] they do not recognize that that valve is
+[42:59] open, because the light in the control
+[43:02] rod control room is indicating that it
+[43:04] is closed, they don't actuate that for
+[43:08] hours. And as a result, the reactor
+[43:11] coolant system gets totally uh loses a
+[43:15] huge amount of inventory, and the
+[43:17] reactor core becomes uncovered and
+[43:20] begins a meltdown.
+[43:23] Now, what occurs eventually is, and
+[43:26] we're about 2 hours and 30 minutes into
+[43:28] this, is we actually have melted around
+[43:31] 60% of the core, have generated a
+[43:34] massive amount of hydrogen,
+[43:37] um as so much hydrogen that a couple
+[43:39] hours later there will be a massive
+[43:41] detonation of hydrogen actually in the
+[43:44] containment building, which the
+[43:45] containment building will will take and
+[43:47] actually no one will notice until a
+[43:49] couple days later, but it pressurizes
+[43:51] the entire system. We we melt down about
+[43:54] 60% of the core, and it turns out that
+[43:57] once the operators recognize that they
+[44:01] can shut those block valves, restart the
+[44:03] high pressure injection into the reactor
+[44:06] core, they can terminate the meltdown
+[44:08] sequence and prevent the a severe even
+[44:11] more severe accident from occurring.
+[44:14] That was that was one of my questions, I
+[44:15] guess. Like how could it have gone
+[44:17] worse? And I guess if they didn't turn
+[44:18] on the emergency core cooling system and
+[44:20] and block that
+[44:21] pilot-operated relief valve,
+[44:24] then this you get into a full meltdown
+[44:26] and then you'd what have like corium
+[44:27] that would melt through the reactor
+[44:28] pressure vessel and go all the way to
+[44:30] China, right?
+[44:30] corium that actually believe it or not,
+[44:33] I mean we can show some pictures of
+[44:34] this. We have some corium that actually
+[44:36] literally collects at the bottom of the
+[44:38] RPV, and literally the RPV gets sort of
+[44:41] melted away a little bit, but it never
+[44:43] actually breaches the RPV. Right? So we
+[44:46] melt 60% of the core, but we terminate
+[44:48] it in time to prevent a full core
+[44:51] meltdown that actually breaches the RPV.
+[44:54] And and and furthermore actually
+[44:56] ironically the operators at various
+[44:59] times, even as they were recovering from
+[45:00] the accident, recognizing what's going
+[45:02] on in this situation, actually open that
+[45:06] pressure relief valve a couple of times
+[45:08] in order to actually have an alternative
+[45:10] way of cooling the reactor coolant
+[45:12] system. Um basically by bleeding by
+[45:15] feeding and bleeding it's called
+[45:16] basically by essentially letting off
+[45:18] steam out of the reactor coolant system
+[45:20] they can take away heat and they can
+[45:22] compensate for that loss cooling uh that
+[45:25] loss cooling water through the high
+[45:26] pressure injection system.
+[45:28] Um which is because they can't actually
+[45:30] run until until the system is refilled
+[45:33] up. They can't run these reactor coolant
+[45:35] pumps because there's way too much steam
+[45:37] and water in the system. So so when we
+[45:39] talk about the human factors element
+[45:41] here, um like I've got reference points
+[45:43] in medicine in aviation, the Tenerife
+[45:46] accident famously I think over 500
+[45:48] people killed when two jumbo jets
+[45:50] collided with each other during takeoff.
+[45:52] Um a lot of that had to do with
+[45:54] hierarchical communication, you know,
+[45:56] the captain overriding the co-pilot and
+[45:58] the flight engineer
+[45:59] being impatient. This sounds like a bit
+[46:01] of a different situation in terms of
+[46:03] just being completely overwhelmed with I
+[46:05] think over 100 systems or 100 alarms
+[46:07] happening Oh, much more than 100 alarms.
+[46:09] I I was You had 300 alarms in the first
+[46:11] 45 seconds, right?
+[46:12] Yeah. I I I was actually touring the
+[46:14] Bruce Nuclear Station. We went to the
+[46:16] control room and it was actually with a
+[46:17] bunch of labor and and some of the kind
+[46:19] of representatives of the left-wing
+[46:21] parties here in Canada.
+[46:22] And they thought it would be a great
+[46:23] idea to simulate not an accident, but I
+[46:26] think actually was a LOCA and their
+[46:27] response to it. And I mean I think a lot
+[46:30] of things have been updated since TMI,
+[46:31] but it was still for me as an advocate
+[46:33] kind of terrifying. Like the little red
+[46:34] phones were ringing, sheets of paper
+[46:36] were flying off of the printer
+[46:37] accumulating on the floor, there were
+[46:38] lots of lights going. Of course the
+[46:40] operators are cool as a cucumber and you
+[46:41] know, the system basically dealt with it
+[46:43] with minimal intervention, but you know,
+[46:45] it was it was pretty amazing just to
+[46:47] kind of go to the theater and and watch
+[46:49] something pretty wild go down.
+[46:51] You know, as you say actually the
+[46:52] operators this wasn't a hierarchical
+[46:54] situation where you know, you know,
+[46:55] there were three people in the control
+[46:57] rod control room initially, and by you
+[46:59] know, 40 minutes in there were 45 people
+[47:02] in the control room
+[47:03] trying to figure out what was going on
+[47:05] in this situation. I think there's a
+[47:07] couple of things that are happening. The
+[47:09] first is this is what we call uh the
+[47:12] non-PC version of this is man-machine
+[47:14] interface. Now it's called human-machine
+[47:16] interface,
+[47:17] um which is something that actually the
+[47:19] nuclear industry after TMI led and led a
+[47:22] lot of actual um
+[47:24] innovation that just didn't just
+[47:25] translate to the nuclear industry, but
+[47:27] also to aviation and to medicine.
+[47:30] Um which is how does a very complicated
+[47:33] system like a
+[47:35] um a control room
+[47:38] of a nuclear power plant, how does it
+[47:40] prioritize and present data to the
+[47:44] operators that are operating that
+[47:45] system? And the first uh most obvious
+[47:49] sort of failure here was the that light
+[47:51] bulb in the um
+[47:55] that represented whether that relief
+[47:57] valve was shut. And it's really really
+[47:59] easily easy in an alarm situation, even
+[48:02] if they were trained to know that light
+[48:05] didn't recognize didn't actually
+[48:06] recognize the state of the valve,
+[48:09] whether it's open or closed, but rather
+[48:11] what the valve had been commanded to do.
+[48:13] If you're doing 100 things trying to
+[48:15] respond to 100 different alarms, and the
+[48:18] operators even said this, they checked.
+[48:20] They looked at the light on the control
+[48:22] panel, and that valve was shut.
+[48:25] Um even though that's not what the light
+[48:27] was actually telling them. It was
+[48:29] telling them that it had been commanded
+[48:31] to shut. And there was actually a way
+[48:33] and a procedure, believe it or not, to
+[48:36] look at whether or not there that valve
+[48:40] was actually shut, which is to look at
+[48:41] the temperature of this line that the
+[48:45] pipe that basically comes off of that
+[48:47] valve. That temperature gauge was
+[48:49] literally behind the main control room
+[48:52] panel and had a other situation that
+[48:56] often that temperature was very very
+[48:58] high regularly cuz that valve would
+[49:00] sometimes leak, and that leak was
+[49:02] allowed to happen cuz they thought it
+[49:04] wasn't a big safety issue. And they also
+[49:06] didn't recognize that they said, "Oh,
+[49:08] the valve lifted and it closed, so that
+[49:10] that pipe is going to be open." So you
+[49:12] can imagine the confusion of the
+[49:14] operators. The operators can't obviously
+[49:16] go into containment, go up to the
+[49:18] pressurizer doghouse, and look at the
+[49:21] valve. So they're looking at these
+[49:22] surrogate indicators, and they and all
+[49:25] the surrogate indicators are telling
+[49:27] them it's shut, and then they have to
+[49:29] make the mental leap sort of to not
+[49:32] trust their instruments and to recognize
+[49:35] that in fact that valve is open, that's
+[49:37] a pretty big leap of logic to be making
+[49:41] when all these other alarms and all
+[49:43] these other abnormal situations are
+[49:45] happening in the in the
+[49:48] in in the plant. And just to give you an
+[49:50] idea of one of the things that that was
+[49:52] happening that distracted the operators
+[49:55] for like minutes in this accident is as
+[49:58] the reactor water level was dropping and
+[50:00] dropping and dropping even as the
+[50:01] pressurizer level was still high and
+[50:03] high. It actually uncovered the core.
+[50:06] One of the things that happened is the
+[50:07] neutron sort of detectors in the core
+[50:11] started recognizing that the neutron
+[50:14] flux was increasing.
+[50:16] And this led the operators to believe
+[50:17] that they may have actually brought the
+[50:19] reactor critical again. And that wasn't
+[50:21] actually at all what was happening. What
+[50:23] was happening instead is that water,
+[50:26] light water as you know from your
+[50:27] CANDUs, shields neutrons, absorbs
+[50:30] neutrons. And as the core became
+[50:33] uncovered and the fuel was uncovered,
+[50:36] the neutron flux increased which was
+[50:38] detected in the detectors in the control
+[50:41] room and they thought they were
+[50:43] returning to criticality cuz they
+[50:44] thought the reactor core was covered
+[50:46] because the pressurizer level was high
+[50:48] even as the entire the reactor core was
+[50:50] melting and they totally misdiagnosed
+[50:53] the situation. And when they actually
+[50:55] thought
+[50:56] that the reactor coolant system that
+[51:00] that actually the core was becoming
+[51:01] uncovered, they asked their plant
+[51:03] computer what the temperature of the
+[51:05] fuel was and rather than actually
+[51:08] printing out anything, it just printed
+[51:10] out question marks over and over again
+[51:14] because the system had only been
+[51:16] designed to basically operate when the
+[51:18] fuel was at 700° Fahrenheit and below.
+[51:22] And when it was above 700° Fahrenheit,
+[51:24] the computer system assumed that the
+[51:27] thermocouples were malfunctioning. So
+[51:29] rather than actually printing out what
+[51:31] the temperature was, it just printed out
+[51:33] a series of question marks which I can
+[51:34] show you.
+[51:36] And so literally you had to have
+[51:37] operators go down to the cable spreading
+[51:40] room and take a voltmeter and manually
+[51:43] measure what those thermocouples were
+[51:45] actually registering because the
+[51:47] computer couldn't actually display that
+[51:49] information. So we have a couple of
+[51:51] major
+[51:52] issues that are going on in the way in
+[51:54] which the human operators
+[51:57] are interacting with a huge amount of
+[51:59] data that's being presented to the
+[52:02] operators. One is is that that light
+[52:04] doesn't actually show the valve open or
+[52:06] closed, it shows the what the safety
+[52:08] systems commanded it to do.
+[52:10] We have two we have no direct way of
+[52:12] measuring the actual level of reactor
+[52:15] coolant in the system. We're just
+[52:17] measuring pressurizer level.
+[52:20] And three, other indicators that are
+[52:22] safety critical often malfunctioned in
+[52:26] the actual in the way when they are
+[52:27] actually displaying information that was
+[52:30] way out of the normal expected sort of
+[52:33] response of the plant system.
+[52:35] All of this coupled with the training of
+[52:38] the operators to never let the system go
+[52:41] solid and with training on a simulator
+[52:44] that literally could never actually
+[52:46] replicate this exact sort of situation
+[52:49] led the operators to make an error that
+[52:52] in in hindsight is easy to see but
+[52:56] looking at it from that point is
+[52:57] entirely understandable.
+[52:59] Something that seemed a bit unforgivable
+[53:01] to me in in doing some background
+[53:03] research was that
+[53:05] this pressure release valve had
+[53:07] malfunctioned 11 times previously. I'm
+[53:09] not sure if that was just in Babcock &
+[53:11] Wilcox reactors or or more broadly. They
+[53:14] had an incident at the Davis-Besse
+[53:16] very similar
+[53:18] I guess
+[53:18] 97 8 or 7, yeah. You know, a memo was
+[53:21] sent out that you know if the reactor
+[53:22] had been at full power, this could have
+[53:23] resulted in a in a meltdown.
+[53:25] And I guess that's a big change that
+[53:26] happens after TMI is the industry says,
+[53:29] "Okay, we've we've got to you know, we
+[53:31] we can't be Soviet here. We have to
+[53:32] share information."
+[53:34] Cuz an injury to one is an injury to all
+[53:35] and it's just it's just incredible the
+[53:37] kind of speed with which
+[53:38] you know, this this reactor has a
+[53:40] partial melt and writes off I don't know
+[53:43] how many billions of dollars it cost to
+[53:44] construct that plant but you know, not
+[53:46] consequential from a public
+[53:48] we now know the value of that asset,
+[53:50] right? I mean if Three Mile Island unit
+[53:51] number two, I mean maybe it would be the
+[53:53] deal with Microsoft would be double the
+[53:55] size of what it is today, right? You
+[53:58] know, I I think that's exactly right. I
+[54:00] think the regulatory culture and safety
+[54:02] culture of the industry was two things.
+[54:05] The first was as you noted that
+[54:07] electromatic hydro uh pilot operated
+[54:10] relief valve that we're talking about,
+[54:12] the PORV, had failed multiple times. It
+[54:15] was manufactured by a company called
+[54:16] Dresser Industries.
+[54:18] And the there wasn't at that time a way
+[54:22] for the operators to communicate
+[54:25] a sort of scenario like that amongst
+[54:29] each other, right? The NRC
+[54:32] steps in and really ensures that not
+[54:34] only after Three Mile Island that any
+[54:37] sort of accident scenario
+[54:40] not only is it communicated to all
+[54:41] licensees but also that the components
+[54:44] and serial numbers and manufacturers of
+[54:47] the components that are manufactured
+[54:48] that occur
+[54:50] are distributed as well as a much larger
+[54:52] safety culture, right? It's not a very
+[54:55] good safety culture to have a
+[54:58] a valve that has a known design flaw
+[55:01] that allows it to get stuck open on the
+[55:04] reactor coolant system happen multiple
+[55:06] times and never address it, never fix it
+[55:09] either. And as you noted in the
+[55:11] Davis-Besse accident, the operators were
+[55:13] able to figure out it fast enough that
+[55:16] they were actually you know, didn't get
+[55:18] the situation the system into such a
+[55:20] dangerous transient
+[55:22] configuration but that is not what
+[55:25] happened with the Three Mile Island
+[55:26] operators.
+[55:28] Now what's incredibly important to
+[55:30] recognize here is is that inside the
+[55:33] containment building at this point once
+[55:35] the core melt has occurred, the
+[55:37] radiation level inside that containment
+[55:40] building is extraordinarily high.
+[55:42] The detector of radiation on the
+[55:45] top of the dome of the containment
+[55:47] building read 800 rem an hour.
+[55:52] So to give you a
+[55:54] forget about LNT or anything else that
+[55:57] you're talking about. If you walked into
+[55:59] that containment
+[56:00] for 30 minutes, you would have within
+[56:03] you would have a 50% of chance of dying
+[56:06] within 2 weeks.
+[56:07] The amount of radiation that was
+[56:09] released inside containment was
+[56:11] extremely extremely significant. Because
+[56:15] we failed fuel,
+[56:18] we melted all that fuel and we also had
+[56:21] different paths for that failed fuel to
+[56:24] travel into the containment atmosphere.
+[56:27] We also did have until they isolated
+[56:30] these systems, we did have a path for
+[56:32] the radiation to get outside of the
+[56:37] of the containment building but that was
+[56:39] very very minor. The actual ultimate
+[56:42] amount of radiation that was maximally
+[56:44] exposed to anyone offsite the plant that
+[56:47] could have hypothetically been done is
+[56:49] about 80 millirem which is just to give
+[56:52] you an equivalent, that's 8% of what you
+[56:54] would get if you just got a CT scan and
+[56:56] almost no one got that dose. And even
+[56:59] the most conservative linear no
+[57:01] threshold hypothesis models predict that
+[57:04] less than 1%
+[57:06] would have died whether it's in the
+[57:08] operators or in the uh general
+[57:12] general public. So we have a situation
+[57:14] in which the defense-in-depth philosophy
+[57:18] that you see that characterized the
+[57:20] generation two and generation three
+[57:23] light water reactor built out ultimately
+[57:25] works. So even in a system where we have
+[57:28] a stuck valve, even in a in a situation
+[57:30] where we have a stuck valve and
+[57:31] auxiliary feed water pump block valve
+[57:33] situation break, even in a situation
+[57:35] where the operator shut down the
+[57:38] emergency core cooling system, we melt
+[57:40] 60% of the core, we detonate hydrogen
+[57:43] within the containment building, we get
+[57:45] so much radiation that literally it's
+[57:48] reading 800 rem inside the containment
+[57:50] building, that system prevented
+[57:54] any meaningful or any public health
+[57:57] consequences to either the general
+[58:00] public or to the operators of the plant.
+[58:02] Which in my mind is why one of the
+[58:04] reasons why Three Mile Island is one of
+[58:06] the greatest
+[58:07] sort of arguments you have for nuclear
+[58:10] safety and for a real vindication of
+[58:14] this sort of onion-like approach of
+[58:16] defense-in-depth that nuclear engineers
+[58:19] really pioneered starting in the late
+[58:21] 50s when the nuclear industry began
+[58:24] deploying nuclear power plants in the
+[58:26] civilian
+[58:28] realm. Now what I want to say is the
+[58:30] public response to this was really
+[58:33] really
+[58:34] quite interesting. I'm just curious you
+[58:36] mentioned the defense-in-depth
+[58:37] philosophy in Gen 2 plants. Were there
+[58:39] any civilian nuclear reactors built
+[58:43] with no defense-in-depth without an
+[58:44] emergency core cooling system or an
+[58:45] auxiliary feed water system or like what
+[58:47] Oh yeah. So we forget that So there's
+[58:51] two examples, yes, plenty.
+[58:54] So there's there's a couple of examples
+[58:56] like Indian Point unit number one, not
+[58:58] unit two and three that just recently
+[59:00] got shut down by the idiotic
+[59:01] anti-nuclear activists but unit number
+[59:03] one which was a small
+[59:06] kind of actually experimental 200 and
+[59:08] some odd megawatt electrical plant was
+[59:10] actually shut down by the Atomic Energy
+[59:12] Commission in 1974
+[59:15] because it did not have an adequate
+[59:17] emergency core cooling system.
+[59:19] And this is often a lot of nuclear
+[59:21] advocates talk about these changes that
+[59:23] the AEC mandated but actually it turns
+[59:26] out that these sorts of safety changes
+[59:28] in some cases were necessary because if
+[59:31] you you had not had these sort of
+[59:32] emergency core cooling systems for
+[59:33] example, an accident like Three Mile
+[59:35] Island might not have been as easily
+[59:37] terminated. But there's another example
+[59:39] that people don't ever talk about
+[59:41] bizarrely, which is San Onofre unit
+[59:43] number one. Not unit number two and unit
+[59:46] number three which were shut down in
+[59:47] 2011, but unit number one which is one
+[59:49] of the prototypical Westinghouse three
+[59:51] loops.
+[59:52] And
+[59:53] this wasn't an emergency core cooling
+[59:55] system issue. This was actually a
+[59:56] radiation shielding issue. So remember
+[59:59] how I talked about how that the the
+[1:00:01] containment building basically shielded
+[1:00:04] the operators from this 800 rem in hour
+[1:00:07] of death rays that essentially were
+[1:00:09] emanating inside the control room inside
+[1:00:11] the containment, which would have harmed
+[1:00:13] any operators or people who were around
+[1:00:16] it if there wasn't that feet of concrete
+[1:00:19] that was preventing that shine from
+[1:00:21] getting out. In San Onofre, the original
+[1:00:24] sort of containment building wasn't a
+[1:00:26] classical shield building, but rather a
+[1:00:28] sort of vapor suppression sphere. That
+[1:00:31] was just a a steel sphere that was a lot
+[1:00:33] designed to, you know, take the pressure
+[1:00:35] loads associated with a broken pipe.
+[1:00:38] But it turned out when the AEC
+[1:00:40] reanalyzed these issues in 1968, '69,
+[1:00:43] and '70, they recognized that had we had
+[1:00:45] exactly the sort of accident we had at
+[1:00:47] Three Mile Island where we had a massive
+[1:00:51] sort of amount of source term that was
+[1:00:53] outside of its normal place in the
+[1:00:56] reactor coolant system, that the shine,
+[1:00:59] that is the gamma rays that were
+[1:01:01] emanating out of it, could actually pose
+[1:01:03] a major like like threat to any
+[1:01:07] operators that were nearby that sphere.
+[1:01:10] So as a result, they mandated through
+[1:01:12] the backfit rule something called the
+[1:01:14] sphere enclosure building. So they
+[1:01:16] literally built a massive 3-ft to 6-ft
+[1:01:21] concrete shell around that sphere to
+[1:01:24] basically prevent in the event of an
+[1:01:26] accident like TMI where we had so much
+[1:01:29] gamma shine that that the operators
+[1:01:31] would still be able to, you know, go
+[1:01:33] into the auxiliary systems and get close
+[1:01:35] to it without getting a deadly dose of
+[1:01:37] shine. What's amazing about this is that
+[1:01:40] AEC regulators and the industry itself,
+[1:01:43] even before an accident like TMI, really
+[1:01:46] recognized these, you know, various sort
+[1:01:49] of safety challenges that could occur
+[1:01:51] and proactively responded to them even
+[1:01:55] before an accident like this happened.
+[1:01:57] And I think it's really important that,
+[1:01:59] you know, Wash 1400, the Rasmussen
+[1:02:01] study, right? Was a fourth There was I
+[1:02:04] mean, before I go into this study, let
+[1:02:05] me just make it a little more human. I
+[1:02:07] think there was a Titanic, a little bit
+[1:02:09] of a Titanic mentality in the industry
+[1:02:11] at this time. If you think about where
+[1:02:14] you are from a Babcock & Wilcox
+[1:02:16] engineer, you say we have safety system
+[1:02:18] after safety system, containment
+[1:02:20] buildings, we have auxiliary feed water
+[1:02:22] systems, we have triple redundancy in
+[1:02:24] the auxiliary feed water system, we have
+[1:02:26] two system two redundant systems in the
+[1:02:28] high pressure safety injection system
+[1:02:30] completely separated from each other. We
+[1:02:32] have even a whole set of low pressure
+[1:02:34] safety injection systems that can do a
+[1:02:35] larger break. We have containment
+[1:02:38] sprays. We have um we have the ability
+[1:02:41] to cool the reactor through natural
+[1:02:42] circulation. There was this idea that
+[1:02:45] there was so many safety systems that
+[1:02:47] they really never
+[1:02:49] accepted the idea to some extent that
+[1:02:54] there really could be serious core
+[1:02:56] damage and a serious meltdown scenario.
+[1:02:59] And as you talk to people in the
+[1:03:01] industry who were going through this, it
+[1:03:03] wasn't until 1983 and 1984
+[1:03:06] when they actually opened up the TMI
+[1:03:09] reactor pressure vessel
+[1:03:10] and actually put a camera down through a
+[1:03:13] borescope and looked through the core.
+[1:03:15] And there's there's actually videotapes
+[1:03:17] of people watching them lower this
+[1:03:20] camera down and you hear the gasps as
+[1:03:24] they're going below the point of the
+[1:03:26] core top plate and they see nothing.
+[1:03:29] And they recognized that they had melted
+[1:03:31] a huge amount of the core. There was a a
+[1:03:34] almost Titanic like mentality that this
+[1:03:36] couldn't actually really happen.
+[1:03:39] But it did. And I think it it says on
+[1:03:42] one hand an immense credit to the
+[1:03:45] engineering acumen of of the nuclear
+[1:03:48] engineers of this generation that they
+[1:03:50] had been proactively working to
+[1:03:52] anticipate safety challenges and build
+[1:03:55] systems that were deeply redundant even
+[1:03:57] for human error. Um and I think that's
+[1:04:00] an an immense credit to the industry.
+[1:04:01] But I think I want to flip back and say,
+[1:04:04] you know, I think there's a sort of an
+[1:04:05] end maybe on this note, there's a little
+[1:04:08] bit of that mentality that's coming back
+[1:04:10] I think right now in the US or around
+[1:04:13] the world where I think some people
+[1:04:14] argue like, you know, the safety impacts
+[1:04:17] of a LWR meltdown, you know, can never
+[1:04:20] really be significant to the public. I
+[1:04:22] don't think that's true. I think that
+[1:04:25] just like I think the the the analogy
+[1:04:27] with air travel is great. It No one
+[1:04:29] would argue that, you know, when you're
+[1:04:31] traveling at 35,000 ft in the air at 550
+[1:04:34] mph, that that's not a dangerous sort of
+[1:04:37] intrinsically activity. Of course it is.
+[1:04:40] But we have systems that make it safer
+[1:04:41] than driving on the road. Right? And the
+[1:04:43] same thing I think applies to nuclear,
+[1:04:45] right? You know, this is an activity
+[1:04:47] that has the potential to have safety
+[1:04:51] threats and challenges to the public to
+[1:04:53] public health, but we have
+[1:04:56] you know, engineered marvelous systems
+[1:04:58] both on the human training side, which
+[1:05:00] we'll get to the next episode, the
+[1:05:02] engineered safety features
+[1:05:05] uh and a culture of safety that has made
+[1:05:07] this the safest form of generation even
+[1:05:11] such that at Three Mile Island, you you
+[1:05:13] didn't harm a single person or injure a
+[1:05:16] single person.
+[1:05:19] Interesting. And and we're now moving
+[1:05:20] into or we have moved into a generation
+[1:05:22] of reactors where a lot of those systems
+[1:05:24] have been simplified and made passive um
+[1:05:27] to save money, not necessarily make them
+[1:05:29] more safe as you've said. Just to to
+[1:05:31] give you an example on the AP1000, not
+[1:05:33] not to you know, to to
+[1:05:35] uh the pressurizer is now large enough
+[1:05:37] that there are no pilot operated relief
+[1:05:39] valves at all. Right? That even in a
+[1:05:41] serious feed water transient, the system
+[1:05:44] is able to have enough volume in the
+[1:05:46] pressurizer such that you don't need
+[1:05:47] PORVs at all. So we just completely
+[1:05:49] eliminated this sort of accident
+[1:05:51] sequence from occurring. Cool. Any any
+[1:05:52] other details like that cuz I think
+[1:05:54] that's really neat.
+[1:05:55] Uh I mean, there's plenty. I I uh
+[1:05:58] uh
+[1:05:59] Sure. I mean, there's hundred
+[1:06:01] Fair enough. I mean, we should really
+[1:06:02] talk about what the response was. So
+[1:06:04] like the development of SPDS, right? Of
+[1:06:06] safety parameter display systems to
+[1:06:08] prevent this exact sort of operator
+[1:06:10] disorientation, to have a single screen
+[1:06:12] even in 1981 that would display on one
+[1:06:15] screen every single safety critical
+[1:06:17] parameter simultaneously so the
+[1:06:18] operators could look at it. But we'll
+[1:06:19] get into that in the next episode. I
+[1:06:21] think that's really good. Okay, James.
+[1:06:22] Thanks again for coming on. Bye for now.

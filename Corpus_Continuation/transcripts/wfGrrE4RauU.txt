@@ -1,0 +1,2389 @@
+okay
+uh so good afternoon ladies and
+gentlemen thanks again for tuning in to
+another risk institute online session uh
+today we're especially fortunate to have
+with us dr mark bankhead a friend of the
+institute and expert in mathematical
+models of chemical behavior and is
+working at the national nuclear
+laboratory to speak just a little bit
+about digital twins in nuclear
+so the presentation will be around 45
+minutes
+with around 20 to 30 minutes of q a
+please could you make sure that your
+mics are muted
+and leave any questions in the chat i'll
+actually raise your hand once the
+session's over and i'll select them on
+behalf of dr bankhead
+um
+so he'll be talked to us today about
+digital transformation digital twin
+technology in particular an exciting
+topic within the nuclear industry
+um digital twins are the potential to
+address many of the challenges that
+impact on nuclear nuclear is cost
+effectiveness including siloed working
+lots of fidelity of information during
+handover and a digitally aware culture
+that embraces the benefits of digital
+and drives changes across business
+practices so in this talk today
+we'll explore some of the motivations
+behind digital transformation
+look at some of the challenges and
+solutions we have delivered that they
+have delivered under the b ah b e i s
+funded nuclear innovation program
+project faith um and he'll share some of
+the successes and appreciations of the
+the gaps in the sector
+so
+dr mark bankhead is a scientist over 19
+years of experience working in the
+nuclear industry his work involves
+development of complex mathematical
+models as i said um he's a technical
+lead with the experience of leading
+several multidisciplinary research
+projects
+ranging from modeling the behavior atoms
+through to understanding the impact of
+chemistry on process behavior
+and since 2006 he's led several projects
+developing the scientific computing for
+the national nuclear laboratory
+and this has led them to play an active
+er in digital an active role in digital
+for nuclear industry association and the
+uk's nuclear innovation program
+so without further ado um if you'd like
+to share your slides mark and we can
+begin
+yeah sure
+i was also going to comment as well
+hopefully everyone can hear me okay i
+was also going to comment i don't move
+very much these days because the
+photograph i've used on
+uh the the picture there is almost
+identical to this what you see now
+apparently
+um
+so just give me a second to find no
+problem my the sharing button which has
+disappeared
+um
+what am i doing
+no problem at all um
+it's normally on the on the bottom here
+um oh yeah
+share screen with the green button
+screen that's it found it sorry okay
+here we go
+good afternoon everybody let's just
+click on
+the present presenter view
+everyone i've got that
+uh if you'd like to switch over the
+displays i think you're showing the the
+second view
+it says in the top left there use
+uh yeah there you go
+this fella
+perfect we can see it awesome
+thanks everyone for joining us when i'm
+starting my banker further from the
+national depot laboratory
+um
+i'll
+skip on
+many of you are probably aware of the
+national national legal laboratory but
+i'll give you a brief bit of an overview
+anyway so um nnl is the uk's national
+league laboratory we operate on an
+autonomous commercial basis
+we're fully owned by the uk government
+we have three rules which have been
+given to us by government
+one is to act as uk technical advisor
+number two is to act as a commercial
+business where we deliver r d solutions
+to a range of customers both in
+government and also within the nuclear
+industry in the uk and beyond as well
+and then the third
+of our mission system to take what we
+call national strategic technical work
+which is largely aimed at you know
+things like um maintaining skills and
+capability for the uk
+um undertaking
+critical uh r d projects out they needed
+to support the uk's infrastructure and
+that's underpinned by nuclear energy
+uh
+to deliver this we up create a number of
+world-leading facilities
+uh including a sort of active um
+cells for working with radioactive
+materials through to
+computation which is probably more my
+area of extra expertise and then of
+course of course we do world-class
+science because everyone does that don't
+we
+so
+today i'm going to talk about digital
+and digitally nucleus specifically
+so
+why digitally nuclear
+well
+number one we've got some hard targets
+to go at so
+we think that innovative nuclear power
+technology is needed to meet the
+government's commitment to have achieved
+net zero in terms of carbon emissions by
+2050.
+you know there's definitely a role for
+nuclear there how big or how small of it
+is needs to be established but we've
+seen for the first time in generations
+new plants under construction with
+edf
+one is already under construction the
+second is well that's also under
+construction now actually um large
+nuclear plants we have other reactor
+technologies in the pipeline as well
+from small modular reactors to advanced
+modular reactors
+to meet those uh
+opportunities for nuclear
+the nuclear sector deal was drawn up
+between the uk government and the
+nuclear industry and there we set out a
+couple of objectives which are really
+important for digital nuts and these are
+by 2030 we wanted to deliver we were
+committed to delivering a cost savings
+of 30
+on new builds for nuclear plants
+and overall achieve a 20
+cost reduction in forecast
+decommissioning activities for cleaning
+up the legacy uh nuclear um plants and
+wastes that have existed from the
+previous generation of nuclear plant
+that the uk's operators
+we also want to create a more
+competitive supply chain
+and and
+grow that by 2030 so it's worth 2
+billion pounds to the uk
+economy
+through international contract wins
+and if we're going to be those targets
+the nuclear industry to be blunt needs
+to do things a lot better than it has
+done in the past
+here is some challenges that it faces
+number one siloed working
+often you hear nuclear people talk talk
+about silent working solid working was
+actually created as a positive thing
+back in the day it was a means of
+controlling information by clearly
+identifying where the information owners
+were within a business
+but today that's a problem because
+through various things such as
+retirements people moving on in the
+business
+business change
+the old networks of information sharing
+have long since
+disappeared or browned down so they
+don't really work effectively anymore so
+what we're left with is this situation
+where we have pieces of information
+which are fragmented across
+organizations particularly where we've
+got larger organizations but also um
+not only within the organizations such
+as
+limited or nda but outside of them as
+well because many of the um the old
+parts of the uk nuclear industry are now
+owned by for example large american
+corporations for example and those guys
+hold on to critical pieces of
+information so the nuclear industry in
+the uk has become very very fragmented
+as a result of that and information is
+very fermented as well
+another challenge that we face and this
+isn't actually just a nuclear problem
+but because we've got so much to do it's
+something that's really important for us
+and that's
+loss of fidelity during handover of
+information
+what that results is is project
+slippages and cost overruns and i'm
+actually going to talk a bit about that
+in my talk today and give an example
+of basically how simple mistaking a
+project can actually result in a big
+cost overrun
+put it bluntly the nuclear industry's
+got a lot to do it needs to do better
+than everybody else at avoiding these
+issues if we're going to achieve that 30
+cost savings on these bills and 20 cost
+savings and recommissioning
+the third point which links back to the
+discussion i made on the first point is
+collaborative working
+because the nuclear industry in the uk
+is now very fragmented
+we're not going to see a large corporate
+entity where everyone's merged together
+is one big happy family anymore because
+that would just be too complicated and
+expensive to create
+so what we'll end up with is a need to
+collaborate across organizations
+and we need to do that we need to
+share data in a secure way
+and that that will help us also address
+the issues around salad working
+okay
+so now i'm going to talk a bit about
+what is digital so um
+i gave this presentation the institute
+of physics a few weeks ago um a couple
+of months ago actually now and i've sort
+of cut down a little bit about this but
+i thought i'd leave some of this
+discussion in there around
+basically what's digital what i think
+digital is about and i've told down a
+little bit about a few of the rants i
+have about the i.t sector in particular
+on this one but we can always revisit
+that in the q a session later on
+so
+what's digital about well digital is
+about going from the bottom to the top
+so we have data and we want to make
+decisions based on that data
+and
+quite simply to do that we need to use
+digital technology so
+this informed decisions only come from
+knowledge
+knowledge comes from certainty
+which you know we're all scientists and
+mathematicians here so we know that we
+can't actually
+get a certainty directly
+we can however
+calculate uncertainty by using computer
+models
+simulation is the tools that we have
+available well established many decades
+this
+this requires digital capability
+and then the digital capability is the
+bridge to the actual underpinning data
+and
+what drives
+the informed decision is the acquisition
+of data and we can think about it as as
+across the life cycle of an asset and
+across the different scales that
+representative for the asset for that
+asset we can acquire different types of
+data so for example from construction we
+can we can get information on the design
+of the building from you know today
+we're capturing something like building
+information modeling but in the past we
+had physically often paper-based
+drawings
+and and other sorts of information
+information on
+specific unit operations within the
+facility such as the core of a nuclear
+reactor or the evaporator and the
+reprocessing plant
+breaking it down again we can look at
+for example the
+materials that
+uh form that component in the reactor or
+whatever another from the nuclear plant
+and we can acquire various different
+data on that such as the temperature
+profile stress and strain etc
+and then we can do go down level further
+which is
+more the mechanistic understanding of
+those materials so fundamental property
+data physical property data about
+materials that formal assets these are
+the sources of data that's available to
+us to to support our informed decisions
+what we want to create in nuclear is a
+digital ecosystem or common modeling
+environment and we visit common modeling
+environment later on on that where we
+can actually represent
+in a digital way
+all of the
+components of the assets and all of the
+information that forms within it
+and actually use the digital ecosystem
+to explore various different aspects of
+that that design for example how the
+various different unit operations link
+up to whatever the overall performance
+or systems engineering of the asset
+might be one example
+how the material properties and material
+degradation of say a fuel in a reactor
+impacts on the performance of the
+reactor the lifetime of the fuel the
+burn up that can be achieved there's
+numerous examples of that and what we
+want to be able to do
+is to do this all digitally now
+today we can we can do that
+but only individually
+so at the moment we have all the
+different bits we have models of plants
+we have models of unit operations we've
+got models of components in the reactor
+we've got models of sub components in
+the reactor
+what we don't have is the ability for
+those individual models to talk to each
+other so a lot of the information that's
+passed between the different models to
+give informed decisions actually takes
+place from a model to a human to a human
+to a model
+and that process is extremely
+inefficient
+and it results in a loss of fidelity of
+information when you make that step
+and what we're trying to create is is is
+through digital twins and digital common
+modeling environments is that digital
+ecosystem allows that to happen with a
+degree of automation to reduce the
+amount of information that goes over the
+hand over step
+so what's the need
+you can drive it down from the top
+so from the top down you've got
+increased value lower costs that's the
+nuclear sector deal objectives we want
+better optimized systems who want
+increased certainty and better assurance
+over the operation of our facilities
+what we need from digital is high
+fidelity simulation numerical
+quantification and uncertainty and
+together that will make decision makers
+better informed
+so this is a bit where so to go a little
+bit off
+piece in terms of
+so what is digital transformation
+well
+digital transformation for me means
+doing things differently it doesn't
+necessarily doesn't mean simply
+enhancing what we already have and we'll
+give a couple of examples of this
+because in this world that we live in we
+talk about digital transformation and i
+hear a lot in the nuclear industry about
+what we're doing today we're doing a
+video stream over zoom
+which is a conference
+and
+one of the messages i've heard is that
+video conferencing has transformed the
+way we're operating in a in a
+post-covered world is that true
+well
+actually really nothing significantly
+has changed about for example the way we
+run meetings it's meant that we have to
+travel a little bit less which has might
+have had some personal benefits to us as
+individuals but in many ways actually
+doing meetings over zoom actually
+degrades the um the experience that you
+have in the meeting because you lose a
+lot of the um sort of um one-on-one
+interactions that can occur outside the
+meeting as a speaker i find it a very
+unrewarding experience to often come to
+conferences and give give talks because
+i don't get to meet anybody when i do it
+i just get to talk to people or rather
+talk at the screen and so i don't think
+that's actually transformational i think
+it's i think it's it's been a positive
+thing it's allowed businesses to operate
+you and you encode it but there's a lot
+more needs to be done with digital
+technology before
+electronic technology like this will
+actually replace the experience of
+meetings particularly collaboration
+i don't think that's transformation
+there's also a risk and you see this a
+lot
+the iit sector notorious for this is we
+miss adopt digitalization simply to
+become buzzword compliant so you hear
+that the term digital twins valued about
+now in software companies from the large
+organizations such as microsoft through
+to siemens
+you know to siemens a digital twin
+there's something actually trying to
+trade back the term digit between to
+microsoft it's just a
+a language a programming language and
+they said this is microsoft digital
+twins there's there's all different
+types of um
+[Music]
+technological solutions being basically
+built around the buzzwords of digital
+twins common modeling environments bim
+etc
+and there's a risk that you know will
+will simply
+adopt the wrong solutions simply because
+um
+we believe the hype
+so to speak so if microsoft sell a
+digital twin solution there's a risk the
+nuclear investor could adopt that
+solution thinking this is going to be
+great this is going to do everything
+that we want
+and in reality it isn't actually got the
+capability to do what we want and we'll
+be disappointed
+perfect example of that is big data
+um so we saw this many years ago a lot
+of tech companies were pushing big data
+solutions and what big data actually
+meant as a term originally was
+that we're able to make decisions so
+they're not limited by our ability to
+acquire and process data
+there's absolutely no way that the
+technology we have on earth today can do
+that for any business really to be to be
+blunt it's not achievable we've got
+technologies that can you know internet
+of things technologies that can do some
+things and we can get some information
+from it they'll make an improvement on
+the business
+but by no means are all decisions in the
+you know decisions going to be not
+limited by our ability to process
+information so we have to be wary of
+this when we adopted some technologies
+and not expected to come in and solve
+every problem straightaway
+okay so where do we go next with digital
+so
+these are my three challenges again
+solid working lots of fidelity 300 of
+information and collaborative working
+so
+to
+look at salad working what we probably
+would like to do is to develop some case
+studies where we can demonstrate the
+value and innovation of sharing data and
+that would help to demonstrate where we
+can use digital technologies to start to
+address this
+lots of fidelity during handling of
+information
+what we really want is some test
+projects where we can um you know
+perhaps doing a simple r d project which
+involves uh one for intelligent clients
+and subcontractors we're exchanging data
+between different parties and we can see
+how digital would fit into that sort of
+world
+collaborative working again what we need
+is a multi
+partner collaborative r d program that
+involves data information sharing
+if we have all these things together we
+can start to bring digital into those
+projects and actually um start
+demonstrating where we can start these
+digital technologies to address those
+objectives so that's exactly what we did
+so
+we came up with project faith which
+stands for fuel assemblies incorporating
+thermal hydraulics so this was a project
+that's um
+just recently come to an end it was a
+5.1 million pound project funded by
+bayes under the advanced manufacturing
+materials program part of 40 million
+they allocated
+to this in the last conference of
+spending a review around
+um
+there was four projects in the phase
+that we were faith was in and there was
+five projects under phase 2b
+that was also funded as well
+uh it formally completed in
+september 21
+um well is due to forming completing
+september 2021 that was extended a
+little bit by coverage
+and the impact on deliverables
+so faith was a partnership of uh it's
+actually camellaide and and l jacobs
+first nash university liverpool involved
+any mrc and
+some smes as well
+what it was about was
+effectively
+building test rigs for
+thermal hydraulics experimental science
+and there was three
+um sort of main
+drivers and benefits that we're hoping
+to get out of this project number one
+was to demonstrate and this is the major
+motivator for project vapors to
+demonstrate offsite modular manufacturer
+so there we had camel lead as a partner
+they were bringing their experience from
+shipbuilding the idea was to design test
+rigs for um
+looking at the floor within
+a sodium cooled
+fast reactor
+test assembly
+the plan was to build eventually two
+rigs we got the point of building one of
+them designing the second the first one
+used water as a working fluid and the
+second one was to use sodium which
+hopefully we'll get to do in some time
+in the future
+and there it was about technology
+transferring up skilling skills for
+nuclear transfer transferring nuclear
+skills into camel layout so they can
+bring their shipbuilding experience into
+nuclear
+part was the thermo hydraulic science
+itself so we recognized particularly
+within the national nuclear laboratory
+that where almost all of the
+experience that we would have had back
+in the
+days when nuclear was really big in the
+uk and not present in the uh national
+legal laboratory and not great in the
+supply chain either so this was a great
+opportunity to start to use this this
+project to rebuild some of those skills
+that involved for example we did a
+master's project with bruno mark at
+university of liverpool to train one of
+our staff in in
+in
+thermal hydraulics and nuclear
+engineering
+we got to work with
+industry on
+on
+advanced modular vector designs and
+share information on thermodrug science
+we're also spilling off that into their
+phd projects now
+and then the third part of it was
+digital
+and
+what we wanted to do with digital was to
+start to develop digital tools to see
+well how could we get this all to fit
+together how could we go from
+um
+the simple rig which is the water rig to
+the sodium rig as quickly and as cheaply
+as possible and using digital technology
+to remove some of the
+bottlenecks and issues that could arise
+during that project
+and demonstrate digital twins across the
+life cycle of the assets as part of that
+so just a bit of a summary of the
+project faith motivations so nuclear
+expertise that involved um nnl working
+with canada led and ge hitachi
+camellard brought in the shipbuilding
+and modular manufacturing approach
+we wanted to deliver that cost-effective
+solution off-site manufacturing modular
+methodology and digital technology
+that's our key thing is again
+so
+i mean the the main thing is that you
+know but for our modular manufacturers
+it was so it's easy to claim how to do
+and that's what we wanted to try to
+demonstrate with this project and how we
+can reuse apply digital to learn
+and to deliver more effectively um
+one of the benefits of doing this on
+project faith is it's a small project
+the rigs are very simple yeah the aims
+are very simple
+so we can try to demonstrate a whole
+aspect of different technologies digital
+technologies and
+other technologies in project faith and
+what that gives us is the ability to
+have that steep learning curve so we can
+actually what we want to do is actually
+you know give us a real challenge so we
+learn quickly on a small scale so we can
+then scale that up to a much bigger
+scale in the future so that was the idea
+going from the the simple test rig of
+the water loop into the more complex and
+from operational safety perspective rig
+which we working with liquid sodium
+okay
+so looking at
+faith as a whole or this would apply to
+any project actually not just a nuclear
+project we you look at the various
+different stages that that project has
+broken down into and then we're going to
+use this model as basically a basis for
+understanding where we start to fit in
+digital technologies against it so
+what we do starting from
+left
+to right to right we do design
+construction operation maintenance and
+decommissioning to do this effectively
+however what we need to do is plan from
+right to left which is we plan for
+decommissioning we have an assured
+outcome in mind of decommissioning plan
+we want to
+understand the maintenance
+operational aspects of the asset so we
+can reduce the operational cost and
+get confidence from an operational point
+of view want to make sure that the the
+asset does what it's intended to do to
+maximize the return on investment and
+ensure the operation is safe in this
+operation
+from construction we want to avoid
+rework we want to exploit the supply
+chain and we again want to reduce the
+costs by up to 30 percent again using
+those objectives initially and from a
+design point of view we want to have an
+optimal solution and we understand the
+safety issues on
+and that's very important is that from a
+from a client point of view we want to
+drive this from right to left
+and that's one of this is the model that
+we've used to start to develop the
+digital technologies upon and to start
+to address these kind of bigger
+questions in nuclear
+so the ultimate goal that we set
+ourselves was to move to what we call a
+common modeling environment which is an
+extension of a concept and used in
+building information modeling which
+become a common data environment
+basically the big difference between
+them is that you can also model and
+predict performance of the asset rule
+within the single environment and the
+problem we want to solve is this is this
+picture on the left on the left hand
+side shows basically how information a
+simple simplified description of how
+information passes today so basically in
+a project you've got various different
+roles
+everything
+all information is transmitted between
+individuals by basically binary
+interactions so a scientist sends
+information to a client who then has to
+interpret what the scientist is talking
+about basically
+the scientist sends a specification to
+the supplier who builds their instrument
+that they need to do their work etc the
+project manager tries to talk to
+everybody to try to understand what's
+going on
+the process is
+you know despite all the organizational
+structures you put into businesses the
+purposes of information sharing can be
+extremely chaotic and that's this is
+true across so many different businesses
+what we want from a common modeling
+environment is to create
+a centralized
+asset of digital information that
+everybody interacts with so when a
+scientist sends a specification to a
+client
+what happens is the scientist interacts
+with the common modeling environment and
+the client interacts with the common
+modeling environment to get the
+information that they need to design the
+experiment that the scientist wants to
+do their work
+that eliminates some of the bottlenecks
+and issues that can occur in the
+transfer of information
+and of course the people and the project
+manager can interact with the system now
+and can see everything that's going on
+and present it to them in a dashboard or
+here himalayan dashboard which gives
+them the vision of what the project's
+doing so that's what we wanted to get to
+and this is what we started to
+develop in terms of proof of concepts
+and also prototypes of the various
+different technologies
+so
+against those five areas i'll just give
+you a
+a flavor of what we were developing so
+in the design phase we started to look
+at um using the pdf design nothing new
+there but we started to use virtual
+reality in a slightly more intelligent
+way during the design process
+for example we
+we started to use vr and
+remote streaming of 3d models during the
+hazup uh process within nuclear design
+so that basically um
+allowed us to example to walk around the
+rigs in a digital world to look for
+things like um
+physical hazards that could occur when
+you operate in the rig and one of the
+things we um we spotted in this is where
+i'll get into it a bit but later we
+actually achieved some cost savings
+results for it
+during the construction phase we employ
+techniques such as live streaming and
+use the internet of things technologies
+i'll give you some examples of this and
+later slides as well during up for the
+operational side of things we built a
+proof of concept of a digital twin
+which brought together the cfd models
+that used in the design of the rig and
+also dashboards and front ends and
+system models showing other big
+operators
+from a maintenance perspective we
+started to develop a proof of concept of
+what a common data environment would be
+for this rig
+and that
+an information store where we bring all
+the information the data from the assets
+all the quality plans
+all of the output information into one
+digital asset which will then basically
+mirror the actual real rigging operation
+and then the ultimate goal was to bring
+all of those things together into this
+current modeling environment and
+demonstrate that but that's further down
+the line and we haven't got any examples
+of that in this this project yet
+so i'll just give you some quick
+snippets of the
+um
+[Music]
+the projects and the advantages we got
+out of it um so in vr we're working with
+university of liverpool virtual
+engineering center
+they supported us during the hassops and
+and during june covert
+we were able to use the uh 3d model
+during the hazops which meant that you
+know gave us much richer experience
+because we had to do everything over
+microsoft teams as opposed to face to
+face like you would do traditionally
+with paper drawings and pinned on the
+walls
+we we used vr to identify issues with
+the design for example the rig is about
+about four meters tall there's a
+platform at the top which is accessed by
+a ladder and has a safety door which is
+supposed to close behind it well it was
+only through using the vr we noticed the
+door being attached the wrong way so
+actually if you an operator went to the
+top of the rig they couldn't close the
+door behind them so we're able to
+reverse it
+now that was actually quite interesting
+because
+uh colleagues shared with us that um a
+similar issue actually occurred on a rig
+that was built
+on an active plant fairly recently they
+installed the safety door the wrong way
+that had to be remedied which meant
+putting scaffolding up in an active area
+which took weeks
+and cost
+quite a lot of money basically so you
+can show already that you start to use
+digital technologies to actually correct
+issues that could cost you problems and
+delay your projects
+for digital twin i mentioned this very
+briefly give you a bit more details here
+so we worked with again university
+liverpool and also jacobs here we use a
+lot of the technology that was developed
+under another bayes innovation program
+called uh nvec which stands for nuclear
+virtual engineering capability and what
+we did there we took the cfd model that
+was developed by nnl as part of the
+design we developed a system model in
+simulink singling with
+vec and we developed that into a digital
+twin so we have a dashboard which
+represents all the different sensors
+that occur when actual physical rig and
+reality that's all underpinned by the
+actual models and then we have pressure
+and mass exchange in between the models
+of this this technical demonstration
+and that was
+what was um
+probably the main uh outcome of that was
+just how easy that was because
+very little of this had to be created
+from scratch because we already the
+complex bit was the cfd model which we
+had to create anyway as part of the
+design process so we already had the
+main digital asset that we needed for
+this all we needed to do was create a
+simple system model of the rig which is
+very easy to create in matlab and the
+dashboard we're using all standard
+components and using some technology we
+got from other projects as well so this
+this this activity was completed in just
+a few weeks of work so but the
+advantages of it are basically that we
+have a digital asset that connects all
+of the other digital assets together to
+create a digital twin very simple very
+potentially very effective in the future
+next bit on the common data environment
+we looked at
+basically broadening the scope of what
+we've been doing under the nuclear
+virtual engineering program to actually
+look at all of the potential digital
+assets that could be gathered during the
+from
+projects such as project faith so we
+looked at things like what we do to
+store cad files design parameters
+functional specs material specifications
+safety data sheets etc all of the qa
+documentation the risk registers the
+product quality plans the stage gate
+reviews everything that you
+um
+would generate in a project we looked at
+seeing what would be the data
+architecture to actually link all this
+this together and we mapped out uh
+within that a set of um
+models where we would have
+data and parameters for key
+pieces of information which would then
+be shared across multiple other digital
+assets of documents or spreadsheets
+the ability to link that to sensor data
+from the rig from our operational
+parameters
+and
+from a project's perspective to be able
+to replicate this in a process of digi
+of change control representing the
+change control you were doing a project
+for example
+by creating checkpoints in branches so
+for example when we went through design
+iteration we were able to create a new
+checkpoint or branch to a design and
+from the point of view of managing the
+project then we'll be able to see how
+things progress
+so what we did was we basically built a
+proof of concept of how all this would
+work uh within the project and actually
+then implementing it for
+uh future rigs would be very
+straightforward things thing to do
+because we understand the issues now and
+what's needed to make that work that's
+the step towards this common data
+environment which is a step towards a
+common modeling environment which is the
+ultimate goal
+finally what we've got
+we did some work with
+an sme
+which was basically around internet of
+things and sensor technologies
+um the um what we did was we deployed a
+number of sensors on the rig to
+monitor it it's during transport during
+commissioning and also post commission
+during operation so we installed devices
+such as uh power voltage and current uh
+sensors on some of the power assets
+temperature and humidity sensors
+gps trackers so for example we we
+followed the shipment of the rig from um
+camel ed's manufacturing facilities up
+to another's working facility
+measuring the vibrations the rig
+went under during the the road shipment
+um
+we had strain gauges and other
+technology on there as well the whole
+idea with this was to make sure that
+from a modular construction point of
+view we would commissions the rig the
+camel led we shipped it to workington
+and we all we had to do them was what we
+call setting to work so we had to
+assemble it so
+unlike traditional nuclear projects
+where we build things in situ
+setting to work in a nuclear facility
+took about three or four days
+which
+the feedback we had from our facilities
+people was that apparently they were up
+and loud and how quickly we could
+actually put a nuclear
+something into a nuclear facility
+basically because that's traditionally
+that would have taken months of work on
+sites to actually do
+and so that again this was very
+successful um going forward this is
+another source of information and data
+which we'll be able to use as part of
+digital twin as well so it wasn't just a
+technology that could be used during um
+doing
+commissioning and transportation it's
+something that could be used to monitor
+the performance of assets going forward
+to see if there's any degradation in
+materials or performance of any of the
+asset which then would affect
+performance
+so that was quite successful as well
+so
+let's kind of summing up then
+well what have you learned from project
+faith well
+we we set out with some grand goals of
+seeing how we could use digital
+technology to address some of the big
+questions around
+the industry strategy around uh saving
+money reducing costs
+etc better
+addressing some of the issues in terms
+of salaried information handover
+information etc
+what we've ended up demonstrating here
+is
+a number of pieces of a puzzle but we
+don't have a complete picture yet so
+we've sort of got internet of things but
+we can sort of see how that could link
+to digital twin we've not quite
+connected them up just yet within faith
+but we can certainly see how we can do
+it
+digital twin and data management we
+understand how those two pieces would
+fit together
+we sort of have vr floating around we're
+not quite sure how that aligns with the
+others probably less clear how that
+integrates into digital training data
+management but we probably can figure it
+out from an acid asset management point
+of view we've done some work around
+what actually was required in terms of
+data data acquisition data management
+but at the moment we don't really
+understand yet hand connected into
+digital twin
+so we don't really understand the
+process yet and we don't really
+understand the broad map what we've got
+is some bits that sort of link together
+when somebody's sort of not quite
+linking together at the moment
+so
+if we think forward to what the future
+is we need to come up with what that
+roadmap is and the overall objective is
+around going from
+if if if we to go from rig 1 which is
+the water rig to re-two which is the
+sodium ring the challenges there from a
+conventional safety perspective are
+significantly uh higher
+uh to operate with liquid sodium than it
+would be to operate with water so what
+we really would want to have in place is
+a common data environment to help us do
+the design of that rig and a common
+modeling environment that would help us
+through the operation of that asset
+and what we want to be able to do is in
+the next phases of the project is
+understand how we can link all those
+things together so we don't have an
+answer to that yet but what i can talk
+about is a bit of the motivation for
+wanting to do that and the lessons
+learned from
+doing things conventionally in project
+faith
+so the first one was
+one of the things we noticed during the
+project
+was that the schedule shift due to
+communication issues and we had a
+situation which developed which uh our
+guys
+i don't know were basically coming up
+with their design concerts for the rig
+we would have a meeting with camellard
+who were designing the rig
+we would agree some changes to the
+design
+we would then go away write a technical
+memo
+that would go through qa we'd issue it
+to camo led and then they would go away
+and
+update the line accordingly
+well what we found was that our guys
+were giving the feedback this is great
+we're making lots of progress
+and we're getting towards the design
+everything is going great from a camera
+lens perspective we were saying these
+meetings are terrible we're not making
+any progress we're known here against
+the design we just seem to be going
+backwards and forwards
+so
+what happened was is that the actual
+process of actually getting that
+designed agreed probably took about
+twice as long as we programmed for
+we couldn't see at any point that we
+were making progress it just it was
+going a lot slower than what we would
+like it to have done
+and what that
+now if we'd actually had that common
+modeling environment a common data
+environment so instead of actually going
+away and doing rc cfd calculations and
+isolation and then writing them up and
+producing technical memos which went to
+the
+people who were doing the design if they
+were actually able to pick it up
+straight from the environment i would
+have sped up that process considerably
+it would have reduced the length of the
+that phase of the project by saying by
+probably 50 percent
+which given the fact that project faith
+had a project burn rate of around
+quarter of a million to 300 000 probably
+a bit more
+pounds a month
+is a significant cost saving if the
+project was fully mobilized in that
+phase
+the second one which is probably even
+better i must be one of the only
+technical leads who was actually who was
+actually happy when we made a mistake
+because
+i was happy because it gave me some data
+which underpin the need for the digital
+program
+and that was we actually ordered the
+wrong test section
+so we went through this design iteration
+as we described previously we had three
+different designs we agreed on design
+three
+what happened was the lead engineer
+issued design two to the manufacturer
+they went away and manufactured that
+asset we spotted the mistake that
+mistake was corrected and we had to
+order the asset again
+now in project faith
+that cost maybe a few tens of thousands
+of pounds to order the test section
+again they caused a bit of embarrassment
+but that was about it
+now
+if that had happened in a real project
+however and in project fifth what we did
+was we just immobilized everybody we ran
+the project down and we incurred very
+little extra cost as a result if i
+hadn't done a real project you probably
+couldn't have done that you probably
+would have had to get all your staff
+mobilized they were sat around waiting
+all the months
+that that would have taken for the test
+section to come
+in total that's delayed probably cost us
+about eight months in our schedule
+not just because of the order and the
+test section had to be done again but of
+course everything else going on with
+this global pandemic et cetera and we
+had brexit going on so one time we had
+the the bits of the rig stuck in um
+customs we've had people stuck in
+different places in europe and able to
+come over to do insulation testing work
+all those circumstantial things but if
+we'd actually done it right the first
+time we wouldn't have had those problems
+so
+we'll accept the end of delay so eight
+months it's
+quarter of a million pounds
+a month
+so basically would have increased the
+cost of the project by probably 50
+so now you can see
+[Music]
+what the benefits of digital would be so
+if we were working off a common modeling
+platform there wouldn't have been any
+question of sending the wrong destroying
+to the manufacturer because it would be
+obvious which drawing was the latest one
+because it would be the only one that
+was approved under the common uh
+modeling environment
+if you have have this within uh larger
+projects of course the cost
+impact of this could be even greater and
+we've heard from for example from edf
+energy where
+a not a dissimilar issue in some ways
+from a project's point of view
+effectively cost them around 10 billion
+euros on a major project because they
+simply couldn't slow down the project
+while they waited to correct the mistake
+that was made from a supply chain and
+because the communication between the
+supply chain and the edf engineers were
+so poor because they had no common way
+of working together
+so you can
+you can see therefore that there is a
+real driver within nuclear to get these
+digital technologies working because we
+can make real savings on these projects
+and that's the drive that we have now
+for stitching all of those different
+pieces of the puzzle together
+so here we go is the messages
+we want to avoid delays we want to avoid
+we work that's the benefits from a
+common data environment
+we realize a digital strategy we can
+improve client engagement and we can
+maximize that return on investment
+getting rid of all these costs overalls
+that occur on these projects
+so
+summing up
+what have we learned
+solid working we've learned that we can
+introduce innovation very quickly within
+an r d project so that learning can be
+applied more rapidly to more challenging
+projects so now we know clearly what
+around the robot needs to be to go from
+big one water rip to wick to the sodium
+rig
+we've given some simple real world
+problems that allow us to quantify the
+impacts of loss of fidelity of handover
+in the nice sandpit project like project
+faith where nobody got hurt no one was
+impacted by any particular cost savings
+because it was just
+almost a throwaway project and in that
+respect
+but now we can see what the real
+benefits are for real projects that we
+have in the future
+and collaborative working it's it's
+shown us the benefits of using digital
+technology such as vr it's shown what
+the future of common modeling
+environments would bring in terms of
+collaboration as well to kind of
+collaborate and to introduce new ideas
+that would make projects better in the
+future
+so finally just to sum up
+just like to acknowledge all the
+different organizations that contributed
+to this work so we've got ge atachi over
+the industrial leads and national
+variety of camera led with the overall
+age project faith
+creation ash who worked very closely
+with nnl on the thermal hydraulics part
+of the program nuclear only mrc who
+would dealt with the manufacturing of
+the test section working directly with
+camel led jacobs who led up on the uh
+digital uh ecosystem design the virtual
+engineering center who led off from
+universal local led off on the digital
+twin also the vr aspects eleven i who
+were the um
+uh sme who did all the brilliant work on
+the insert of things technology like we
+demonstrated
+project faith and then finally um
+somebody management solutions and
+mr phillip is guy who was the
+intelligent client of digital on this
+project who really assisted in terms of
+setting up that roadmap in the digital
+vision
+and
+thank you for your attention and i think
+we'll have a queueing session now
+yeah thank you very much uh dr bankhead
+really fascinating talk and kind of a
+lot of food for thought as well
+um one question that came to my mind um
+is how pioneering the work is and how
+the
+kind of models digital twins can be
+applied to so many different sectors but
+obviously there's a lot to learn from
+the nuclear sector because they're kind
+of spearheading
+um digital twins and in the world really
+um
+what how do you strategize and
+prioritize which data that you're
+actually gonna kind of model and collect
+because obviously there's so many
+different data points you can choose
+from and i guess a big part of digital
+twins is really kind of honing in on the
+most important factors
+how do you approach that i'm curious
+well
+at the moment there's probably no
+systematic way to do that um
+i i think that's one of the major
+challenges that we have at the moment i
+mean
+the best sort of
+advice we have is sort of almost like a
+rule of thumb which is to say well look
+at the
+rule of law of diminishing returns
+basically and say well we can acquire
+everything um but does that bring us any
+benefits
+um
+that's quite at the moment i don't think
+there's a systematic
+method for strategizing that
+i don't think that's a problem today
+though because because the digital
+technology isn't quite there yet
+generally speaking that
+prevents us from doing something
+before the
+the issue of the data becomes an issue
+that's not always the case in nuclear
+because of course everyone in nuclear
+would like to measure everything inside
+the nuclear reactor core during
+operation but you can measure virtually
+not brutal is laughing you can measure
+virtually nothing because it's just sort
+of out of this environment so nucleus
+possibly unique in with a lot of
+industries in that respect but at the
+same time though
+even on nuclear plant there's so much
+you could gather from the up the system
+the axillary systems around it that you
+don't do because you wouldn't have the
+computing power to do anything with
+anyway so
+you've still got that limitation there
+and i think uh i'll a lot of these
+strategies the strategies need to be
+developed but
+it's probably gonna be a while before
+that becomes a problem i think
+okay thank you that's a really thorough
+answer um
+so i know adolphus has his hand raised
+would you like to
+meet yourself and ask your question at
+office
+thanks so much francis um good afternoon
+professor bank hit so thank you so much
+for your insightful discussion and i
+really like um you know you bring out
+the challenges of started working lots
+of fidelity during the hanover
+information as well as collaborative
+working i really enjoy how you actually
+raise these challenges and you know
+talk about the solutions to solve each
+and every one of them
+and um so essentially what i wanted to
+ask is um like i understand when dealing
+with nuclear-based data
+there's always an issue with security
+because some of these data might be
+sensitive
+and uh i see or i perhaps might have
+missed this but i don't think this is
+your security was actually um talked
+about or at least talked about much in
+this presentation
+so um i assume that you probably uh like
+i might have missed out the link
+somewhere when we discussed the solution
+on how did we actually um like you know
+sort of like get past this uh issue of
+the red tape known as security clearance
+when you especially want to work
+international when do international
+collaboration between countries like how
+would the people pass it
+well
+nuclear is probably the one one of the
+most collaborative industries worldwide
+in existence
+in terms of fundamental basic data for
+decades going back to the 50s we've been
+sharing fundamental information
+worldwide even with countries we would
+say would be our enemies such as iran
+china et cetera
+because it's from a site of benefit you
+know
+you don't want somebody to build a
+nuclear reactor that goes was a core
+meltdown because you found some critical
+parameter which would have helped them
+avoid it so yes there's that side of
+things i mean
+the security argument is an interesting
+one
+a lot of the issues in nuclear are not
+because it's
+it we can't share the information
+because it's
+it's it's secure
+it's more that we haven't got the
+technology to do it
+and that can often be a result of just
+of lack of investment
+not necessarily
+of um
+some technological barrier
+okay
+so
+but part of that reason why there's lack
+of investment is because that no one's
+really demonstrated why you should do it
+right
+and
+only through
+bringing out this digital roadmap and
+the benefits of sharing with you
+actually demonstrators i mean for
+example we have had collaborative
+platforms people to share data with
+universities various different
+iterations of it as long as i worked in
+the nuclear industry pretty much
+which is nearly 20 years
+they've all been
+absolutely terrible
+in
+the way they worked
+that's not necessarily because
+maybe the technology wasn't very good at
+all but there was always been a
+willingness to be able to share
+information
+and and it means you know security
+clearance we've got processes to do that
+that's not a problem we can do these
+things it's just the willingness to do
+them and we must invest in the
+technology to do it
+uh
+that's it that's the biggest barrier
+uh
+two big blocking statements in nuclear
+it's unsafe and it's insecure
+you want to stop anything for any reason
+you say one or the other even if the
+neither is true or either is true brutal
+is laughing
+right
+no actually i agree with you because i
+see these two words being commonly used
+you know whenever we excuse the common
+excuses either like it's not safe or
+it's not it's not secure so these are
+the two like big words that always come
+out when we
+no we don't get what we want for our
+research and all that
+yeah i agree with you on that point
+and uh yeah but anyway thank you so much
+for your insight professor bankhead so
+um this leaves time for my other
+colleagues to ask your questions thank
+you so much once again for your time
+thank you yeah
+thank you dolphus uh i think this is
+hand raised as well uh would you like to
+argue yourself
+yeah uh thank you
+i'm denis lizkevich so um
+i would like thank you mark first of all
+for the for the really interesting uh
+insight into the faith project i was a
+bit updated by my colleagues on what is
+going on but it was really interesting
+to
+uh listen from your side the full
+overview and the challenges you've uh
+faced during the projects and the
+successes of success what went good and
+what went wrong and so on that's really
+interesting my question is about the
+common modeling environment you
+mentioned do you think
+you we need to develop uh the common
+modeling environment uh
+the special one or the existing uh
+modeling environment on the basis of the
+high level
+and uh rti
+which is used by the vc in particular is
+good enough
+thank you
+um
+that's interesting one i mean the the
+work that vec did with jacobs and others
+on that uh platform was i mean it's a
+proof it's not the only way of doing it
+shall we say uh and the rather
+off-the-shelf technologies that would do
+the same what i would say is um
+we need to use off-the-shelf
+technologies
+what they are
+is probably irrelevant and that's
+another important part of
+digital digital transformation it's more
+important that whatever we do
+is open
+so that you can connect with somebody
+else's
+common
+modeling environment where we need to
+the way one thing that doesn't work is
+everybody adopting the same platform
+because they won't
+they never will and they never have
+um we've seen this so many times in in
+in other
+parts of industry i mean you actually
+look back into the 80s when we were
+building the thought facility
+they weren't very far away in terms of
+their thinking from a common modeling
+environment
+they just didn't have the technology to
+create it and they couldn't work out why
+they wanted it as well i've seen
+proposals from 1990s for what basically
+would be a copper modeling environment
+that
+you just have to make sure that every
+technology you you um put in is open
+enough that can be connected to somebody
+else's
+choice of whatever technology they think
+is the best solution to the problem
+so i don't think we need to adopt one
+technology or over another we just need
+to make sure whatever one we use is this
+collab could potentially compatible with
+anybody else's whether you use microsoft
+or
+i don't know siemens whatever if you you
+want to do a big deal with siemens go
+ahead
+fill your boots so to speak but you know
+don't expect everybody else to do it
+yeah thank you
+thank you big question um
+[Music]
+do you have a question sebastian yeah
+who
+we haven't seen sorry sebastian yeah uh
+hi mark as you know um i'm writing um a
+journal article about project faith
+where
+all of us sort of the group that are
+involved in this project will be authors
+and i've seen lots of interesting points
+in this presentation specifically the
+link between the drd project and project
+phase
+and uh i would like to know it basically
+you could send me this presentation so
+that i can improve
+the introduction
+uh
+for this journal article since uh
+some points are not so clear on to where
+does this project fit in
+in total
+and uh of course uh
+we will i'll be showing uh you know once
+i send it to you and at some point i'll
+be showing you the different results
+that both i and venkat
+uh have been obtaining both for rig one
+and for rig two where obviously uh
+you'll see that
+as
+you mentioned before that the main
+changes the main challenges uh between
+rig one and rig two are basically uh
+shifting into into sodium plus applying
+heating
+um
+[Music]
+so yeah um could you send it to me later
+yeah i'll send it to you i also send you
+a summary sebastian no problem
+yeah there is a um some information on
+our website there's not as much as we
+intended to do we will be sorting that
+out in the next few weeks actually but
+there is a video which also gives a good
+overview of the uh and and some text on
+and out's website to project faith which
+is quite good from an overview
+perspective
+well to be honest compared to
+sent to you previously i mean uh you
+know at the beginning of the project we
+were always we were all kind of tackling
+um the friction factors
+uh within project faith um but obviously
+there are other things that we'd be i
+think you know i invented
+you know
+um features like the velocity profiles
+which you know uh are affected by the
+wires and obviously the temperature
+profiles in the case of rig two
+and uh hopefully uh you know once all
+the data is properly compared
+uh i think you know we'll be ready to
+publish the journal article
+okay that's good to hear
+thank you hey sebastian do you have any
+more questions from the audience
+no
+going once
+going twice
+uh bruno
+[Music]
+yeah that's very good
+yeah how do we go ahead with it that's
+the question for me
+how do we press into the next into the
+next level into the next project how do
+we make more out of it it was a good
+first step
+well
+that's an interesting one what do you
+mean
+where do we get the funding from
+we've laid the groundwork here um i
+think that there needs to be um
+[Music]
+a bit of a drive now um from within the
+nuclear industry to
+adopt digital more i see a lot of
+willingness
+from within
+various companies like sl i've got you
+know pretty good digital strategy now i
+don't really know i don't think they
+really know how to make the next step
+they've got some ideas but
+they've not been very
+tentative about them
+um we just need to get on with it really
+we need to make sure that this is this
+is a centerpiece for all the projects
+that we do
+um
+[Music]
+so i mean
+yeah it's
+it's so important this
+if we are going to successfully deliver
+new
+bmr technology smr technology we have to
+get this right otherwise we'll just
+overspend by
+50 60 whatever 200 percent
+again
+which we can't nucleus you can't cope
+with
+other industries just absorb the cost is
+one of the things that i learned by
+talking to the construction industry
+uh council around bim and this they told
+me that
+you know 80 to 90 percent of
+construction projects don't have a
+budget
+because the private sector most cases
+don't care
+they just have a vision they want a
+building
+and they want it to look beautiful and
+they wanted to accommodate so many
+people and it costs whatever it costs
+basically it was actually a brilliant
+quote
+from the chief financial officer of
+apple and someone asked about the apple
+campus being
+100 over budget he says i don't
+recognize that figure because it's
+because there was never a budget in the
+first place
+so it can't have been 100 over budget
+it just whatever it cost
+he was paying
+they would pay for that's all i care
+about that's the majority of
+construction projects you've had any
+work done into your house you know
+that's true
+you have an aspiration that's not a
+budget whatever the builder
+tells you is costs you only really know
+at the end and that's true
+nuclear can't cope with that
+because absolutely not it's and i'm
+shocked about this since i have seen
+seen for example numbers for for the for
+the refurbishment of the central siemens
+building
+and i spoke with the company who has
+delivered the logistics on it and they
+said at the end they were ten percent
+under budget and they were at the time
+so it is possible but uh the point is um
+that's that's very often forgotten that
+when you go to this prestigious projects
+then it has to look good nobody looks if
+the nuclear power plant looks good and
+nobody looks at the end is the
+electricity produced nuclear or by wind
+or by from
+the question is it has gone out of the
+socket
+but people are not
+paying for a certain product since you
+you cannot be you cannot be proud of
+this product and that is i think uh
+a really important thing for nuclear why
+we have to go these newborns
+why we have to optimize since
+uh to sell the apple phone since it's a
+cool upper phone and everybody can put
+it on the desk or can put it on the
+counter when you're at the when you're
+at the bar is something different than
+delivering electricity and at the end
+whether or not nuclear it doesn't matter
+behind its electric electricity from the
+socket what is what is accounted for
+yeah absolutely
+i know we haven't got much time there
+francis i wonder if i can ask a question
+now and just so everyone wants to
+volunteer is that from a risk
+institute perspective
+what do you guys see is the big the big
+opportunities and challenges around
+digital twins
+anyone would like to
+stick a hand up and
+i feel like there's quite a few people
+in the digital twins working group here
+so
+i mean either nick or maybe enrique or
+ander might be well suited to chip in
+here
+maybe i can
+single out nick
+yeah um
+i was going to ask a question and then
+um
+somebody else sort of you suck the
+question
+um
+which is so
+yes francis
+has singled me out because my phd is
+um
+sort of funded by
+a digital twin project although i've
+migrated myself away from doing anything
+remotely sensible um which we say
+but i think the the thing that that's
+come out of it
+is this
+um this that
+is the
+and i'm trying to think of the exact
+phrase you use but sort of common sort
+of a modeling platform and
+common data platform that the right um i
+can see nodding so i'll go with it um
+though those sorts of our ideas
+um
+is actually that's
+that's all the that you have for a
+digital twin um
+beyond the buzzword
+um
+essentially
+that's all all these people are talking
+about
+is ways of
+viewing data
+and then
+um
+sort of
+sort of modeling decisions
+um
+that's from my perspective what what
+what they're talking about
+um ander is the other one that could
+um chip in i guess rick has got his hand
+up yeah enrique's got his hand up as
+well so maybe he's uh had some time to
+think on it
+yeah um
+[Music]
+i i see
+i see many challenges especially i see
+one that is often
+overlooked and it's um
+related to the integration of the
+different
+softwares because
+when you when you have when you build
+this digi twin you rely on
+on different software that model
+different aspects of the
+of the system
+so for example you you have
+um something that deals with the
+uh
+with thermo hydraulics and then you have
+something
+that deals with the
+nuclear reactions
+um and so on and so on and the problem
+is how do you how do you create
+something that integrates all this
+different this multiphysics
+um together and it doesn't break with
+time because eventually the software
+will
+update and then you will have
+integration issues
+and also you will have people who have
+been working on the coding
+are leaving and there's some kind of
+loss of
+of knowledge as well
+and the people coming
+they don't really know how the previous
+people were working
+and
+so it's this problem of
+i'm not talking about the physics i'm
+talking about the coding the software
+um
+trading and i think that's also that's
+the
+probably the main
+i think it's probably the main problem
+honestly
+um
+[Music]
+yeah yeah sure have you thought about
+that
+um well i'm i'm kind of conscious that
+um
+it's good to be saying this in
+university
+digital skills aren't very good
+best way of describing it really to be
+honest we don't train people
+anywhere near enough in digital skills
+from schools through to university
+it's hard you know we find it very
+difficult to recruit computer
+programmers
+because they're surprisingly there
+aren't very many of them out there we
+can't compete salary wise with
+a lot of the bigger plays as well of
+course so it makes it even more
+difficult but digital skills is very
+important particularly for scientists
+and
+i don't think it's anywhere near good
+enough
+i agree with you completely i think
+that's probably one of the biggest the
+biggest bear and
+one of the biggest barriers on this
+yeah um
+so people
+that know physics often don't know about
+coding and people who know coding often
+don't know about physics so yeah yeah
+now there are some advantages of that
+however because probably the worst thing
+and this this very much happens in
+nuclear is that when they are the same
+person and they are the only person
+that's a nightmare when you literally
+have your physicist on your and your
+program is the same person and nobody
+else knows what they're doing from the
+physics point of view or the other
+or the or the um
+the programming point of view that
+happens all the time
+we've had a number of projects with
+customers where we've had to come in and
+almost rescue them from that situation
+where somebody who knew everything is
+retiring
+and they literally would have ended up
+with nothing
+if we
+hadn't come in helped her in several
+people to take over their role it
+happens all the time
+um
+it's
+it's
+it's it's a big risk so we have to try
+and find a way of separating those rules
+i think but you're right then that
+creates a problem in itself it's like
+how does the scientist know how to talk
+to the computer programmer and vice
+versa lots of issues gonna have to have
+come out of that one so
+yeah
+not easy
+yeah definitely um i just so we have a
+couple more minutes i'd like to wrap up
+by asking a final question
+which is i think you mentioned one
+mistake during the the project that you
+made but i'm wondering whether there's
+any other failures or kind of lessons
+learned from project faith
+and if you could do things again what
+would you have done differently
+um
+it's a tough one because everything's
+been so skewed by the covet situation
+unfortunately that's really been the
+problem i wish i wish we did the project
+either two years later about two years
+earlier
+sure but but even with clovid
+incorporated into it how would you have
+done things differently with kobe being
+in the mix because i think that's quite
+fascinating in itself you know we might
+have similar disasters in
+the future
+i think
+the thing around the common data
+environment something could have been
+created up front
+which wouldn't have been a very good
+common data environment but if we could
+have created something up front just
+even if it was just a document sharing
+platform
+we tried but unfortunately this is one
+of the lessons as well
+various different organizational it's
+got in the way so we just couldn't find
+a common platform that everyone could
+work with
+if it done the projects again
+even if that all we had was a document
+sharing repository i would have had this
+and that would have solved so many you
+know that the problems with the make
+wouldn't wouldn't have happened
+basically
+it
+probably wouldn't have happened
+um couldn't have guaranteed it without
+some
+uh document control but
+i think that's that's one thing i hope
+we would do and um that would be the
+very first thing we would do in project
+two
+okay as a minimum we need that sharing
+platform
+okay thank you very much um i know that
+nick's actually said just said that he
+had something very intelligent to say so
+oh you must say one more question i must
+say it you must see it so your um
+conversation with enrique
+sort of prompted my memory to a talk
+um that i heard
+sort of right before we went into
+lockdown last february um in which there
+was a guy that was talking he works for
+a company and i can't remember the name
+of the company on the top of my head but
+they make components for aircraft
+and what he said his worry about digital
+twins was
+is that
+this
+this technology moves on
+and whereas
+um they say that they they still have
+aircraft that they helped to build in
+the 1980s
+and that aircraft was produced for 20
+years and therefore there are still
+models flying and every now and again
+they get to
+okay we need to see the original
+drawings of the landing gear
+and that is fine when it was built in
+the 80s because
+there is a printed out version
+of it there is a
+a blueprint that's been hand drawn
+whereas the stuff in the 90s was
+designed by computer and they've been
+very much
+a struggle to find it because it's been
+digitally stored and the
+files being corrupted or whatever's
+happen
+and b that actually the software doesn't
+exist anymore um
+and so
+and so have you thought about
+that problem in the sense of that i know
+nuke is a very similar thing if you
+build a reactor
+and you expect it to last for
+30 years and then it's extended an
+extended lifespan again
+and so
+in what sense are you imagining this
+stuff as
+this software is still going to be able
+to work in
+40 years time
+um and a sense of is that you would say
+with enrique the guy the people that
+have wrote it have long since retired or
+moved on or just simply forgotten
+about oh i online
+174
+there's this little bodge because it was
+the only thing that i could get to work
+and it's just stopped it being buggy
+um how
+do you envisage dealing with with those
+sorts of issues
+well in a way we've kind of solved some
+of those problems because of the way
+we've been working previously so one of
+the ways i mean joshua works with
+the same team as myself as well as aware
+of this we we work on a lot of process
+models of plants and how we did it was
+we we store all of the critical
+parameters and equations
+and write the models in such a way that
+they were translatable so we can take a
+model from the 80s and translate into a
+piece of software
+from now
+basically and we do do this from time to
+time where we kind of revisit legacy
+models and that's the only way to do it
+you need to make sure you store the
+information in multiple places so you
+can if necessary you can recreate your
+cad i mean the cam people have struggled
+for this with years converting cad
+geometries is an absolute nightmare you
+can't do it basically
+um
+so you you have to store the actual
+parameters separately so you can
+actually recreate it and you know there
+may be other technologies you could use
+you could use things like 3d scanning
+for example to recreate your drawings
+but there's
+there's no way around
+this unfortunately and
+you may make
+choices on software with good intentions
+but only to find that the company
+exactly goes out to bust or just moves
+on and you just can't use the same
+software anymore and then you basically
+have to recreate it again and
+that's the only way now i'm afraid
+to do this and
+maybe in the future there'll be better
+technologies to help us to do this
+i don't know um
+you know i'm sure our guys
+colleagues in
+some of our facilities in cumbria have
+got quite used to supporting some rather
+old computer systems
+um
+because they're basically baked into the
+control system of the plant
+and you just can't remove them without
+basically rewriting the entire safety
+case of the plant
+so
+you know you've got it you've got to
+deal with that and
+go deal with the data and
+as as as best you can basically but i
+think that's the only that's the only
+way to make sure you've got
+enough information to recreate it again
+that's that's that's it
+you have to comment on this your name
+not sure that you have access to
+information for example the 80s i
+remember when i came to nnl
+uh i was asked about the fuel assembly
+test fuel assembly which was in one of
+the nl premises which was delivered by
+by siemens at this time and i tried to
+use all my contacts into siemens and i
+think i got exactly the right person to
+search for and he was really really
+frustrated he was one of the of the top
+guys and he said
+you can't believe that
+obviously you have delivered me the data
+which should have made me easy
+to identify
+the data on the system but i can't find
+it it is simply impossible even even in
+nuclear this happens you can't avoid it
+no matter if it's on paper it would have
+been on paper or if it's digital you
+have to live with this and you have to
+find bug fixes or you have to make a
+decision at this time we made the
+decision okay let's throw a hole into we
+have done our best
+to acquire as much information as
+possible
+we know if somebody would try 10 years
+later the chance will definitely not get
+better so he so then you have to make a
+decision that his job as an engineer
+make a decision on a on a uncomplete
+data set that is what you have to do
+that's that's very often when you're
+management you don't have all the data
+to make a perfect decision you have to
+stand it you have to minimize the risk
+you have to try your best and at the end
+you make a decision that's hard that's
+hard for version of life but that is
+what you have to do
+okay great all we can do
+yeah is
+i'm going to say i'm just i don't know
+closing up so thank thanks for listening
+and everything uh
+if anyone wants to reach out to discuss
+digital twins or digital or anything
+else just please get in touch with
+myself and josh were very happy to hear
+about the sort of work you're doing it's
+um the liverpool as i say
+and an ideal world would have come down
+and would have been able to have a chat
+about this other coffee bottles but as i
+said you know these these the zoom
+systems look pretty rubbish really are
+they so
+a long way to go
+so um we could it would be great to have
+a catch up
+with you guys to hear about what you're
+doing and how your research can can help
+and any ideas you might have in future
+you know there's tons of stuff i did
+think of something else actually we
+would love to do i'd love to get
+a psychologist working on the next
+project
+[Music]
+um because
+understanding how people interact with
+data i think is going to be more
+important
+than anything
+and it's very easy to we draw
+organizational charts around having
+digital systems
+putting into practice i suspect it's
+going to be a lot harder
+yeah most definitely um if you'd like i
+can share your email in the in the chat
+mark and anyone that has any questions
+they can they can follow up with you
+yeah of course
+um okay so thank you very much everyone
+for attending thanks
+to what enrique mentioned before
+um uh if you must sebastian we're about
+to finish but
+go ahead
+well it's just that you know um a
+coupling software environment is already
+being you know developed or you know
+it's currently being developed at the
+university of liverpool but for lwrs so
+in reality the difference between
+lwrs and sfrs in this case would just be
+changing the material properties and the
+correlations that are being used to
+model different phenomena
+um
+it is inevitable that in you know in the
+end all of the codes will be coupled
+because as you mentioned the some codes
+that deal with the neutronics and hence
+the nuclear reactions and others that
+deal with the heat and mass transfer and
+hence the thermal hydraulics but
+it is impossible to generate a thermal
+hydraulics distribution
+without
+an input a power distribution which
+in an experiment of course would come
+from let's say probably heater rods but
+in real life in a real sfr it will come
+from the actual fuel pins uh the actual
+neutronics codes
+and
+as well
+the thermal hydraulics distributions
+will have an impact on the neutral
+reactions through the feedback so in the
+end uh
+the coupling will always take place and
+in reality
+shifting from one type of reactor to the
+other is just changing correlations and
+the models is but the the principles of
+coupling
+are very similar also there are other
+types of codes being involved such as
+risk and uncertainty codes uh as well as
+fuel performance which deal with the
+fuel integrity for example of the fuel
+so
+in the end it's a problem that is
+is currently being tackled but it's just
+being tackled for a different problem
+but
+in the end extra extrapolating you know
+conclusions from one
+specific you know from a certain
+specific work to other
+another problem is i
+don't think it will be such a challenge
+in the end well i don't necessarily
+agree because what you've described
+there is
+there's a few things coupled together
+it'd be quite a different thing to
+couple a few hundred or a few thousand
+things together and that's where we're
+heading so it will get more complicated
+and then also many of the different
+types of information that we coupled
+together are not so easy represented in
+correlations as well
+so that's another thing we'd have to
+think about so it depends on how you see
+the skill and the problem
+sebastian i think it could you know it's
+it will be a big
+big problem when you do it at scale
+very nice when you can do it between two
+codes
+let's see someone nobody's really done
+it for three
+never mind
+yeah so there you go
+okay thank you
+let's uh respect our speakers time and
+uh wrap up um so thank you very much dr
+mark bankhead i'm sure i speak on behalf
+of everyone it's really fascinating talk
+and engage in discussion so
+hopefully we can have you in liverpool
+in person
+sometime soon
+um and thank you to all attendees for
+their great questions and for coming
+along there maybe it's really trying to
+stay away yeah
+we'll see hopefully sooner
+all right
+all right thank you everybody
+thank you everyone
