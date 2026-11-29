@@ -1,0 +1,2337 @@
+YouTube transcript
+Video ID: 9kznq6zOw8M
+Language: en-US
+Captions: authored or unspecified
+
+[0:12] Good afternoon everybody.
+[0:14] Welcome to the NRCS Rick Technical session
+[0:16] on making effective decisions and using
+[0:19] defense in depth safety margins and risk.
+[0:21] This session is a joint effort
+[0:23] by the NRC Office of Nuclear
+[0:25] Regulatory Research and the Office
+[0:27] of Nuclear Reactor Regulation.
+[0:29] Before I start,
+[0:30] I just want to acknowledge and support
+[0:32] our friends in the Ukraine and their
+[0:34] valiant efforts to defend their country.
+[0:36] We want you to know that we stand
+[0:37] with you in this time of challenge.
+[0:41] Next slide, please.
+[0:47] Just wanted to go over the agenda quickly.
+[0:49] I'm going to start with a quick introductions
+[0:51] and then our panel Members will present
+[0:53] and discuss the effective application
+[0:55] of risk informed decision making.
+[0:57] They're going to talk about some
+[0:59] practical examples, best practices,
+[1:00] and lessons learned, successes,
+[1:02] challenges and other considerations,
+[1:04] and how risk has helped us
+[1:07] keep our focus on safety.
+[1:09] This morning, Chairman Hanson
+[1:10] touched on the importance of risk in
+[1:12] decisions and a wide range of views.
+[1:14] This session will facilitate
+[1:15] understanding of what drives risk and
+[1:18] the differences of perspectives on risk.
+[1:20] For example,
+[1:21] we'll cover misconceptions about
+[1:22] the role of verse considerations
+[1:23] and defense and depth and how we
+[1:26] integrate the use of risk informed
+[1:28] decision making with deterministic
+[1:29] reviews for effective decision making.
+[1:31] These are historically some of
+[1:33] the most challenging issues,
+[1:35] and today you're lucky because you
+[1:37] have the experts here to assist
+[1:39] with untangling the in's and outs
+[1:40] of first informed decision making.
+[1:42] Additionally,
+[1:43] the NRC and our external stakeholders
+[1:45] will highlight both the positive
+[1:48] benefits and potential pitfalls of
+[1:50] using risk informed decision making.
+[1:52] And it will provide you a great
+[1:54] opportunity to engage with the
+[1:55] panelists who are experts in this
+[1:57] very important area on the issues
+[1:59] during the panel discussion.
+[2:00] We have about an hour and a half for
+[2:02] our discussion and we plan to spend
+[2:03] about half of that time in discussion.
+[2:05] So we ask that you hold your
+[2:07] questions until all the speakers have
+[2:10] finished with their presentations.
+[2:12] Just a few acknowledgments before we start,
+[2:14] I want to thank everyone for their
+[2:16] preparation and participation
+[2:17] in this session.
+[2:18] In particular,
+[2:19] I want to thank the session speakers
+[2:21] for agreeing to participate in
+[2:22] the session and for their effort
+[2:24] taken to prepare for the session.
+[2:26] And a special thanks to Lundy Presley
+[2:28] and Matt Humberside of the NRC for
+[2:30] their work in coordinating the session.
+[2:32] And of course our AB staff that's making
+[2:33] sure that everything goes very smoothly.
+[2:35] Thank you.
+[2:38] A quick overview and I think this
+[2:40] has already been said before,
+[2:41] but the journey to become a more
+[2:43] modern risk inform regulator is a
+[2:44] really important one and it will help
+[2:46] us to more effectively accomplish
+[2:48] our mission to protect people and the
+[2:50] environment by helping us focus on safety,
+[2:52] significant aspects of our work.
+[2:55] This is an important topic as risk
+[2:57] informed decision making is at the
+[2:59] heart of sound regulatory practices
+[3:01] and for the NRC it's a critical part
+[3:04] of our regulatory transformation.
+[3:05] The importance of this topic, I think,
+[3:07] is reflected in the number of people
+[3:08] who registered for this session.
+[3:10] At last count,
+[3:10] I think it was over 800.
+[3:12] That's quite impressive.
+[3:13] I just want to start by introducing
+[3:16] our panelists first.
+[3:17] We're going to hear from Doug True.
+[3:19] He's the Nuclear Energy Institute
+[3:21] chief nuclear officer and senior
+[3:23] vice president of generation
+[3:24] and suppliers at the NEI.
+[3:26] He has more than 40 years of nuclear
+[3:28] industry experience in nuclear
+[3:30] safety and Prior to joining NEI,
+[3:32] he contributed to many of the major
+[3:34] milestones in risk informed regulation,
+[3:36] and he was responsible for one of
+[3:38] the largest specialty engineering
+[3:39] organizations in the nuclear industry,
+[3:41] including being president of the largest
+[3:44] nuclear PRA firm in the world. Secondly,
+[3:47] we're going to hear from Maine, Yahweh.
+[3:49] He's a senior probabilistic safety
+[3:51] assessment technical specialist with
+[3:53] the Canadian Nuclear Safety Commission.
+[3:56] Mr. Galloway has a Masters
+[3:57] in nuclear engineering.
+[3:58] He specialized in probabilistic risk
+[4:00] assessment and he joined the Canadian
+[4:03] Nuclear Safety Commission in 2008.
+[4:05] Internationally,
+[4:06] Mr Galloway contributed to the
+[4:08] development of IEA safety report series,
+[4:11] and he's a member of the
+[4:12] NEA working Group on risk.
+[4:14] He specifically participated in
+[4:16] the IEA and WG risk projects on
+[4:19] multi unit and site level PSA.
+[4:21] Mr Galloway took part in the
+[4:24] international seismic probabilistic
+[4:26] seismic assessment peer reviews.
+[4:28] Our third presenter will be marked Faggart.
+[4:30] He serves as a deputy director
+[4:32] of the Division of Risk Analysis
+[4:34] here at the NRC in the Office
+[4:36] of Nuclear Reactor Research. Mr.
+[4:38] Taggart joined the NRC in 1989,
+[4:41] and in 2009 he was selected for the
+[4:43] senior executive service serving in the
+[4:45] Office of Federal and State Materials
+[4:47] and Environmental Management Office
+[4:50] and also in the Office of Nuclear
+[4:51] Security and Incident Response,
+[4:53] and most recently in the Office
+[4:55] of Research as a Director of the
+[4:57] Division of Risk Analysis.
+[4:58] Our last presenter will be Mike
+[5:00] Francovich and he is the director of
+[5:02] the Division of Risk Assessment and
+[5:03] the Office of Nuclear Reactor Regulation.
+[5:06] He has over 30 years of nuclear experience.
+[5:09] Mr Frankovich,
+[5:09] as a member of the senior executive service,
+[5:11] and he previously served as deputy and
+[5:14] Acting director of the Fukushima lessons,
+[5:16] learned a vision enhancing defenses
+[5:18] against extreme natural events.
+[5:20] He currently leads the Division
+[5:22] of Risk Assessment,
+[5:23] which conducts probabilistic risk
+[5:25] analysis and establishes regulatory
+[5:27] standards for risk informed nuclear
+[5:29] reactor licensing oversight,
+[5:31] accident consequence analysis,
+[5:32] health physics and Fire
+[5:34] Protection engineering.
+[5:36] And without further ado,
+[5:37] I'm going to turn the panel session
+[5:39] over to our first presenter, Mr.
+[5:40] Doug,
+[5:41] true.
+[5:44] Thanks, Andrea, I'm glad to be here
+[5:46] today and thanks for inviting me.
+[5:48] Look forward to the discussion today.
+[5:50] I titled my presentation today Risk
+[5:53] informed decision making greater
+[5:55] than the sum of its parts because
+[5:57] I really believe that that's true.
+[5:59] In fact, I think it was over 25 years
+[6:01] ago I wrote a paper that talked about
+[6:03] how when you use PRA information,
+[6:05] it's important to consider defense
+[6:07] and depth and safety margins.
+[6:10] And the performance of equipment
+[6:12] in those considerations.
+[6:13] And that was few years even before I
+[6:16] got 1174, was invented in the term,
+[6:18] risk informed was was coined.
+[6:21] So this is a subject that's
+[6:23] near and dear to my heart.
+[6:24] And and I really believe that there
+[6:26] are some misconceptions and some
+[6:29] misunderstandings about about this side.
+[6:31] I'm going to try and talk her way through.
+[6:34] And I want to start with a
+[6:36] discussion on safety versus risk.
+[6:37] A lot of times we think of
+[6:39] those as being different things.
+[6:41] I actually believe.
+[6:43] They are intimately related,
+[6:44] so let's go to the next slide.
+[6:48] So as we all know, our regulations
+[6:50] are the current plans are based on
+[6:52] deterministic requirements and provide
+[6:54] that foundation for ensuring the
+[6:56] safety of our nuclear power plants.
+[6:59] Risk analysis gives us a tool that
+[7:01] allows us to assess the risks
+[7:03] that remain when the regulations
+[7:05] are met and that risk is never 0.
+[7:10] The risk analysis not only gives
+[7:12] us a chance to estimate those
+[7:13] residual risks or a level of safety,
+[7:16] quantitative level of safety.
+[7:17] But it also lets us understand
+[7:19] what contributes to them,
+[7:21] and through that we can understand
+[7:24] also changes in requirements,
+[7:26] either additional requirements
+[7:27] or relaxations or requirements
+[7:29] and how they impact that risk.
+[7:31] That residual risk.
+[7:32] And in the case of the STP
+[7:36] process under the ROPS.
+[7:38] What non compliance is look like and
+[7:41] what the significance of those are?
+[7:43] This means that really what we do
+[7:45] in the safety side is tide directly
+[7:48] to what we measure on the risk,
+[7:50] and I want to turn the next
+[7:52] slide to an example of that.
+[7:56] So we think about the relation
+[7:58] between risk and safety.
+[7:59] You can have different levels of
+[8:01] safety requirements across the bottom,
+[8:03] those graph and different levels
+[8:04] of risk on the left axis.
+[8:06] Here we're looking at redundancy.
+[8:08] You can have no safety system
+[8:09] then very high risk one or two or
+[8:12] three or four or safety systems
+[8:13] and have a lower and lower risk.
+[8:15] You can add a whole bunch of safety systems,
+[8:18] but they will always be a residual
+[8:20] risk and what we're trying to do,
+[8:22] and understanding what that
+[8:23] residual risk looks like,
+[8:25] it's to understand what contributes to it.
+[8:27] How in this case redundancy applies,
+[8:30] but it works in all kinds
+[8:32] of different directions,
+[8:33] not just in the sense of redundancy.
+[8:34] You could talk about how much safety
+[8:38] margin we need in our containment,
+[8:40] how much shielding you need
+[8:43] for for radiation safety.
+[8:45] It's understanding that residual
+[8:47] that's left after we've decided
+[8:48] what level of deterministic
+[8:50] requirement we're going to have.
+[8:54] The benefit of that understanding
+[8:56] of what contributes allows us to
+[8:59] make risk informed decisions.
+[9:00] Let's go to the next slide.
+[9:05] And that understanding allows
+[9:06] us to actually improve safety.
+[9:09] It gives us the ability to focus on
+[9:11] what's truly safety significant allows
+[9:14] us to allocate resources in the manner
+[9:16] that most effectively improves safety,
+[9:18] so we can focus on the things that
+[9:21] are the biggest contributors to risk.
+[9:23] And maybe minimize the amount of effort
+[9:25] we put on things that are less important
+[9:28] to make sure we're staying focused on
+[9:30] those things that are most important.
+[9:32] Risk informing also incentivizes licensees
+[9:34] to focus on what's important to safety.
+[9:37] If they understand what's
+[9:38] important to safety,
+[9:39] they know where they are in the
+[9:41] risk with the regulator of having
+[9:44] a significant safety issue.
+[9:46] As I said,
+[9:46] we can also allows us to know where
+[9:48] we can spend less time on things.
+[9:50] Of less importance overall,
+[9:52] we've seen across the last 25 or
+[9:55] 30 years at this focus on safety
+[9:58] significance risk allows us to
+[10:00] do actually stimulates a net
+[10:02] improvement in safety.
+[10:03] What you focus on actually improves
+[10:05] and therefore risk goes down.
+[10:07] You've seen me and others at any.
+[10:08] I present that curve of CDF versus time
+[10:11] that shows how we've driven risk down.
+[10:14] At that curve happens to
+[10:16] apply just internal events,
+[10:17] but the same thing is true
+[10:19] of external events.
+[10:19] All the work we did in NFPA to five greatly
+[10:22] reduced the fire risk of those plants.
+[10:24] Other enhancements we've made in plants
+[10:27] reduce other contributors to risk.
+[10:30] But what's important we do this
+[10:32] is that we're using PRA as a tool.
+[10:34] Is that we understand its limitations
+[10:37] as much as I'm appear a practitioner
+[10:39] and I've been one for now 40 odd years.
+[10:42] It's a tool that can only be
+[10:44] used within its limitations.
+[10:46] And it has to be used appropriately.
+[10:49] It's neither omnipotent or omniscient.
+[10:52] It doesn't always come out with an answer
+[10:54] that can be trusted as a just flat number.
+[10:57] You got to understand what
+[10:58] it contributes to it.
+[11:00] But when I say that about PRA,
+[11:02] you can the same thing applies
+[11:04] to germanistik approaches.
+[11:05] There's nothing perfect about a
+[11:07] deterministic approach either.
+[11:08] It has its own limitations that
+[11:10] we've learned over the years,
+[11:11] which is one of the reasons why
+[11:13] we brought risk into our decision
+[11:16] making process.
+[11:17] So let's move the next slide and
+[11:18] talk about that.
+[11:23] Red Guy wants him for outline.
+[11:25] The risk informed decision making
+[11:27] process that's shown here on the
+[11:29] right hand side of this. Graphic.
+[11:33] The PRA results are one inputs of that
+[11:35] process and there are product of a model
+[11:38] that certainly contains uncertainties.
+[11:39] Uncertainties exist whether you're
+[11:41] using a deterministic approach where
+[11:43] you're using a probabilistic approach.
+[11:45] It's just the PRA allows
+[11:47] us to quantify though,
+[11:49] and as those and illuminate them
+[11:51] in a way that is very difficult
+[11:53] to do if you're dealing with
+[11:55] strictly a deterministic basis.
+[11:57] The brilliance of regular 1174
+[11:59] was it outlined in integrated
+[12:01] decision making process.
+[12:03] The process said use puree as one
+[12:05] piece but also asked us to consider
+[12:07] the vents and depth and safety margins
+[12:10] in that decision making process.
+[12:12] And it's important that they
+[12:13] use the term integrated.
+[12:15] It's not that PRA is a gate,
+[12:17] that defense in depth is a gate and
+[12:20] safety margins is a gate that you
+[12:22] have to pass through each of those.
+[12:23] They need to be considered in
+[12:25] an integrated manner where
+[12:26] you understand what the risk.
+[12:28] Analysis is telling you what the defense
+[12:31] and depth considerations are telling
+[12:33] you and understand how those fit together.
+[12:36] Sometimes PRA isn't very
+[12:38] good at modeling things.
+[12:39] Sometimes it's quite good at it and
+[12:41] that should be taken into account.
+[12:43] And that goes to the point of uncertainties.
+[12:47] And what's important about using
+[12:49] PRA and decision making process
+[12:51] is understanding the uncertainties
+[12:53] that are important to that decision.
+[12:55] Typically when we're looking
+[12:57] at a particular use of puree,
+[12:59] we're looking at one particular slice.
+[13:01] Whether it's a piece of equipment
+[13:03] that had failed and had a performance
+[13:06] deficiency associated with it,
+[13:07] or it's a change,
+[13:09] and I think we'll specification or
+[13:11] some other plant configuration change.
+[13:14] We need to understand what the
+[13:16] role that change makes in the
+[13:18] overall risk profile and which
+[13:20] uncertainties contribute to that.
+[13:22] If we do that,
+[13:23] then we can understand how that
+[13:25] plays into the defense in depth,
+[13:27] safety and safety margins considerations.
+[13:30] And a good example of this is when we were
+[13:32] looking at what to do after Fukushima.
+[13:34] We could have gone after that with a
+[13:36] strictly numerical approach and tried
+[13:38] to divide some method to say once
+[13:40] again we get below 10 - X or good,
+[13:42] but instead we said there's a
+[13:44] lot of uncertainty here.
+[13:46] These Black Swan events,
+[13:47] like happened at Fukushima,
+[13:49] or rare it's better for us to think about
+[13:52] this in a defense in-depth posture,
+[13:54] and then we ended up this way
+[13:55] how we ended up with Flex.
+[13:57] So PRA hazards roll.
+[13:59] And certain things it's very good.
+[14:02] In other cases we need to think about
+[14:04] what the uncertainties are and put
+[14:06] more emphasis on other pieces of this.
+[14:09] Decision making process.
+[14:11] And I just at the bottom there
+[14:13] took a quote right directly out of
+[14:15] regular 1174 that talks about how
+[14:17] important it is to take all these
+[14:20] pieces together in an integrated
+[14:22] manner so that we understand the
+[14:24] relationships between the risks,
+[14:26] safety margins of instant depth.
+[14:28] How we can monitor that performance
+[14:30] and what we're talking about
+[14:31] in terms of the regulations.
+[14:33] I'll finish up with one last
+[14:35] slide and next one the next one.
+[14:37] I talked about this and in some examples so.
+[14:40] For regulatory perspective,
+[14:42] we've had some fairly significant decisions,
+[14:44] views the risk insights to
+[14:46] drive that that was ruled for.
+[14:49] Sure, I was driven by our
+[14:51] understanding of that was events
+[14:53] back at the time it was promulgated.
+[14:55] A station blackout rule where we
+[14:57] actually identified sort of a hole in
+[15:00] the whole defense in depth process,
+[15:01] where we realize that possible
+[15:04] side power events were more likely
+[15:06] than we needed more than just a
+[15:08] unlimited amount of redundancy.
+[15:10] We actually need and ability to cope,
+[15:12] and in some cases we needed an
+[15:14] alternate AC power supply in order
+[15:16] to be able to mitigate those risks.
+[15:18] That in five wouldn't have come about.
+[15:20] From a strictly deterministic understanding,
+[15:23] came about because we understood the
+[15:25] likelihoods and the consequences,
+[15:26] and we understood that defense in depth.
+[15:28] We had.
+[15:29] Another good example is in the Fukushima
+[15:31] period where we installed through
+[15:33] accent events in the water addition to
+[15:36] be a Bureau mark ones and mark twos.
+[15:38] In that process we looked at
+[15:40] a lot of different options.
+[15:41] But we learned that without the
+[15:43] water addition having a severe
+[15:44] accident meant wasn't going to help
+[15:46] us much because the containment
+[15:47] was ultimately going to fail,
+[15:49] and that then pathway that we
+[15:50] thought was going to give us benefit
+[15:52] would actually be compromised.
+[15:54] And that understanding came about
+[15:56] by understanding the nature of the
+[15:58] events that occur in the Syriacs
+[15:59] and regime and understanding how to
+[16:01] mitigate those and the uncertainties
+[16:03] associated with them.
+[16:06] And lastly,
+[16:06] I won't go through all these in detail,
+[16:08] but utilities have made and license fees
+[16:10] have made a lot of voluntary changes.
+[16:13] I can't count the number of
+[16:14] plants who found things that were
+[16:17] compliant with the regulations.
+[16:18] But from a risk perspective,
+[16:20] we're driving risk results
+[16:21] and they made enhancements to
+[16:23] their plan to address those.
+[16:25] A good example is Fire Protection piping.
+[16:28] That and number of plants were
+[16:30] found at a flooding risk.
+[16:31] From that piping couldn't leave the
+[16:34] impacts on the AC and DC power.
+[16:36] Plan for uncomfortable that they made
+[16:39] changes to or mitigate that flooding
+[16:41] risk and reduce their overall risk
+[16:43] profile because of that plants have
+[16:45] installed non safety equipment to perform.
+[16:48] Functions are important with lots
+[16:50] of procedural changes to user
+[16:52] systems in different ways and fed
+[16:55] back the insights from their piores
+[16:57] into training so that these human
+[16:59] actions or or in a context that
+[17:01] fits with that residual risk.
+[17:03] So we make sure we're training our operators
+[17:05] on the actions that are really going to
+[17:07] be necessary in order to address on the most.
+[17:09] Most important things.
+[17:11] So as you can tell,
+[17:13] I'm very bullish on the
+[17:15] risk informed concept.
+[17:16] I think if we do it well,
+[17:17] we can really enhance and get a better
+[17:20] value out of our regulations by getting
+[17:22] the best out of the risk, insights,
+[17:25] defense and depth and safety margin
+[17:28] understandings that we already have that.
+[17:31] Andrea Andrea, I'll turn it back to you.
+[17:35] Thanks Doug, you gave us some really
+[17:37] good insights based on your experience,
+[17:39] so I know I appreciate that.
+[17:40] I'm sure the audience did too.
+[17:42] I think it's time for our
+[17:44] first polling question,
+[17:44] so that's kind of exciting.
+[17:46] So these are going to be a couple
+[17:49] questions about your your the
+[17:51] audiences experience in using
+[17:53] risk informed decision making and
+[17:55] how extensively you've used it
+[17:57] and has it benefited your work.
+[17:59] So we're going to ask these
+[18:00] questions and we're going to save
+[18:02] the answers to the polling questions
+[18:04] to the end of the panel session.
+[18:05] Uhm, so you can wait in anticipation
+[18:08] for those and then just to note in
+[18:10] order to access the polling questions
+[18:12] you can go to the right of your
+[18:14] screen and toggle from the Q&amp;amp;A, UM,
+[18:16] space into the polling questions
+[18:18] so that you can answer those.
+[18:51] OK, I can't see the polling questions.
+[18:53] Can anybody else on the panel see them?
+[18:57] Now OK, so I think what we'll do is
+[18:59] maybe move on to our next speaker and
+[19:01] maybe we'll catch up with the polling
+[19:04] questions after the second speaker.
+[19:06] So our second speaker will
+[19:08] be main ya'll Yo Lewis,
+[19:10] and he's going to be talking to us about
+[19:12] risk informed decision making in Canada.
+[19:14] So I'm going to turn it over to Shane.
+[19:17] Thank you very much, Mrs.
+[19:19] Chair. Thank you for having
+[19:20] me in this technical session,
+[19:22] so my presentation is about the
+[19:25] risk informed decision making in
+[19:27] Canada if we go next slide, please.
+[19:34] Yeah, so this is the
+[19:35] outline of my presentation.
+[19:37] First I will discuss the ridm
+[19:40] within the regulatory framework.
+[19:42] I will describe the key
+[19:44] principles of the RIDM.
+[19:45] I'll provide a brief history
+[19:48] of our Redmine Canada.
+[19:50] I will discuss shortly the step
+[19:53] procedure for risk evaluation
+[19:55] and estimation and evaluation.
+[19:57] I will talk also about the
+[19:59] PSA used to support the RIDM.
+[20:02] I will then elaborate on the
+[20:04] Sienna Series handbook tool that
+[20:07] we have developed the at the CNSC.
+[20:09] I'll talk about the emergency
+[20:12] mitigating equipment consideration
+[20:13] known as flex in the US.
+[20:15] Next I will discuss the benefits
+[20:18] and pitfalls of PSA using our IDM,
+[20:20] and then I'll finish with a short
+[20:22] summary of my presentation next.
+[20:24] Next slide, please.
+[20:29] So the for the regular for the lady,
+[20:33] me, the regulatory framework.
+[20:35] Here are some highlights.
+[20:37] We have a regulatory document
+[20:39] Reg Doc three point 5.3 which
+[20:42] is a regulatory fundamentals.
+[20:44] This regulatory document describes
+[20:46] the risk informed approach to
+[20:48] licensing and compliance activities.
+[20:50] It emphasizes the that the focus
+[20:53] is on issues of higher risk.
+[20:55] There is also an internal or
+[20:58] IDM procedure at the CNSC.
+[21:00] That further elaborates on situations
+[21:02] where staff can apply your risk in
+[21:05] from that approach for regulatory
+[21:07] requirements and guidance and
+[21:08] for regulatory decisions as well.
+[21:10] This CNSERIDM approach emphasizes that
+[21:13] PSA can be used to complement the
+[21:16] DSA and other RIDM key principles.
+[21:19] We do consideration of uncertainties.
+[21:22] We can go to the next slide, please.
+[21:30] This slide shows the overall
+[21:32] approach of risk risk.
+[21:34] Inform the risk informed decision making,
+[21:36] which integrates insights from the
+[21:38] deterministic safety analysis.
+[21:40] The PSA operating experience,
+[21:43] and mandatory requirements.
+[21:45] The chart if you just click on the next,
+[21:48] it will show the chart that describes
+[21:51] the different elements of the ridm.
+[21:54] The type of decisions and the
+[21:56] candidates for IDM in Canada is
+[21:59] the same as in other countries and
+[22:02] the regular and the regulatory
+[22:05] bodies here I just named a few of
+[22:07] them and these include for example,
+[22:08] the design citing licensing periodic
+[22:11] safety reviews and life extension
+[22:14] projects and decommissioning.
+[22:17] Next
+[22:20] yeah, this is the chart I was talking about.
+[22:23] I was referring to showing the
+[22:25] different elements that goes within
+[22:27] the IDM and same was presented by the
+[22:29] by our first presenter Dr Doctor.
+[22:31] Next slide please.
+[22:36] So here I'm showing the IDM key
+[22:39] principles as introduced in in
+[22:42] the chart from the previous slide.
+[22:44] The key principles include first the
+[22:47] demonstration that relevant legislation
+[22:49] and requirements are ermant are met.
+[22:52] The defense in depth is maintained
+[22:54] as the second key principle,
+[22:57] and this generally.
+[22:59] This principle is is assessed
+[23:01] without invoking the PSA,
+[23:03] but we know that the PSA can offer
+[23:05] some insights like the cut sets can
+[23:08] inform by revealing how many failures
+[23:10] may occur before we can get the
+[23:12] core damage frequency or larger is
+[23:15] frequency the third key element or
+[23:17] the key principle is about the safety
+[23:19] margin should be maintained, and.
+[23:21] There are also instances where the
+[23:23] PSC can be used to show that the
+[23:27] safety margins are maintained.
+[23:29] The 4th principle is acceptable risk impact,
+[23:32] and here PSC can provide the
+[23:36] calculation of incremental risk
+[23:38] such as the Delta CDF and delta.
+[23:41] And the last principle is the
+[23:44] to monitor the performance.
+[23:46] However, the challenge that we
+[23:47] face with these key principles,
+[23:49] I think,
+[23:49] is just to find that is there.
+[23:52] Is there any balanced way for
+[23:54] the consideration of these key
+[23:56] principles already?
+[23:57] Is there any weighting factors that we
+[24:00] we can use to consider the five elements?
+[24:03] Next slide,
+[24:04] please.
+[24:09] So in this slide, I'll talk about
+[24:13] the provide a brief history Friday.
+[24:15] I'm in Canada.
+[24:16] So traditionally decision-making is
+[24:19] heavily relied on, defense in depth,
+[24:21] and expert judgment in the past,
+[24:23] but the last decades we show
+[24:26] increasing use of PSA in Canada.
+[24:29] Use of PSC in our idea and this is
+[24:32] mainly because back in 2005 we issued
+[24:35] that the CNSC 2 regulatory documents,
+[24:37] one on PSA and the other one
+[24:39] is only reliability program
+[24:41] for nuclear power plants. And.
+[24:45] Like in parallel the the staff
+[24:47] were developing a procedure,
+[24:49] a radiant procedure based on CSS
+[24:52] standard which is called risk management.
+[24:55] In 2018,
+[24:56] the CNSC issued this regulatory
+[24:59] documentary Reg Doc three point 5.3
+[25:02] and in 2019 about three years ago
+[25:04] she had the CSS standards issued, the
+[25:10] CSA 290.19, which is called Idea for Emps,
+[25:13] building on stuff procedures
+[25:15] and right now there is currently
+[25:18] a CSA is conducting a survey
+[25:20] on the use of this standard,
+[25:22] to which extent it helped the
+[25:24] industry and the regulators.
+[25:25] Applying this standard next.
+[25:30] I think I covered all this but yeah.
+[25:35] I I think I covered all
+[25:37] these bullets next next.
+[25:38] Next next. Next, yeah, so.
+[25:43] Now on this slide they I'm I'm showing.
+[25:48] Can you just press the next please?
+[25:52] Next
+[25:55] so. Yeah. And next thing or another time.
+[26:01] OK, perfect so in this slide start
+[26:03] we I'm I'm I'm I'm showing the
+[26:06] start procedure for risk evaluation.
+[26:08] This is based on a on the wrist or
+[26:13] risk tolerability scale for determining
+[26:16] the risk significance levels,
+[26:18] it's it's always almost I should say
+[26:22] deterministic and risk evaluation
+[26:23] is based on using matrices.
+[26:25] As you can see in the second chart we
+[26:29] chose the consequence Unlikelihood's.
+[26:32] And we defined the list.
+[26:34] Significance levels differ dependent on
+[26:37] the likelihood of the consequences of each.
+[26:41] So this procedure,
+[26:43] which was based on risk tolerability,
+[26:46] was successfully used in the past
+[26:48] for the reclassification of what we
+[26:51] call Contra generic safety issues
+[26:53] and I'm providing just in the blue
+[26:56] box some examples like we for the
+[26:58] reclassification of generic issue
+[27:00] of pressure tube failure coincident
+[27:02] with the moderator hit sync failure,
+[27:05] which we call local llama loss
+[27:07] of contacts and loss of moderator
+[27:09] safety improvements for steam line
+[27:11] breaks in multi unit.
+[27:13] Let me clap power plants and
+[27:15] their large local reclassification
+[27:17] for certain brake sizes,
+[27:19] two to beyond design basis
+[27:21] accident next step please.
+[27:29] So in this slide we have a
+[27:32] PSA used to support the grid.
+[27:35] As a direct use of the PSA and the PSA
+[27:37] results that we get from the licensees,
+[27:39] CNSC staff have developed what
+[27:41] we call the risk handbook tool,
+[27:43] which is a web based application and
+[27:46] this tool, the PSA under liability
+[27:48] program results and insights are used
+[27:51] to risk inform the licensing and
+[27:53] compliance verification activities.
+[27:55] Other PSA used to support our IDM
+[27:58] include risk management for outage,
+[28:00] planning for online maintenance.
+[28:01] For example the what we call
+[28:04] risk monitor or Risk Watch.
+[28:06] We use it also for life extension
+[28:09] project PSD can help identify safety
+[28:12] improvement opportunities if plant
+[28:14] needs to go through the life extension.
+[28:17] We also use it for some G severe
+[28:19] accessing the management guidelines,
+[28:21] development,
+[28:21] emergency preparedness drills and exercises.
+[28:25] Because all the prognostic and diagnostic
+[28:28] analysis are done using the PSA and
+[28:30] scenarios derived from the Level 2 PSA.
+[28:33] Next slide, please.
+[28:38] So in this slide I'm going to
+[28:40] develop a little bit further
+[28:42] on the CNN Series handbook.
+[28:44] First, the purpose of this handbook is to
+[28:47] support the regulatory compliance program,
+[28:50] focusing primarily on applications
+[28:52] for inspections, supporting which
+[28:54] means that we this is mainly
+[28:57] developed to support site inspectors.
+[29:00] This tool is used for.
+[29:03] To optimize the inspection planning
+[29:05] and improve efficiency, for example,
+[29:08] we get request for inspections of.
+[29:13] Let's say inspections for electrical,
+[29:15] mechanical, or whatever says
+[29:17] my qualification inspections.
+[29:19] Then we use the PSA insights and results
+[29:23] to provide focused set of equipment
+[29:26] or human actions or specific hazard
+[29:30] information for for the for the,
+[29:33] for the inspection purposes.
+[29:34] We do also use the PSD to evaluate
+[29:37] inspection results and for example,
+[29:40] the site inspector may have a sense.
+[29:42] Of the risk increment incremental risk.
+[29:44] If a piece of equipment is
+[29:46] taken out of service,
+[29:48] it also helps in the determination of safety,
+[29:50] significance of operational events.
+[29:52] If some event happened to
+[29:54] have some sort of idea,
+[29:55] what is the incremental core damage
+[29:58] frequency or larger is frequency.
+[30:00] Next slide please.
+[30:07] This slide is about the emergency
+[30:09] mitigating equipment credits in the
+[30:11] PSA emergency mitigating equipment.
+[30:13] Once again, is known as the flags in the US.
+[30:18] Amber Jesse. In mitigating equipment,
+[30:21] functions that we have is the first
+[30:23] to prevent a severe accident.
+[30:26] 2nd Objective is to repower instrumentation
+[30:29] and monitoring critical safety parameters.
+[30:32] The third objective is to prevent
+[30:35] the severe cord cord damage.
+[30:38] The 4th one is the investor
+[30:40] retention of collapsed core and
+[30:42] the 5th objective is to repower
+[30:44] containment supporting functions next.
+[30:50] Next, so if we can see in the in
+[30:52] the in the graph that I showed here,
+[30:54] the third the the three first objectives
+[30:57] that are applicable to level one
+[30:59] PSA and the two last objectives
+[31:01] that are applicable to level 2 PSA.
+[31:03] Next slide, please.
+[31:09] So the prerequisites for
+[31:10] me credits in the PSA.
+[31:12] Of course, as the any everything
+[31:13] that you created in the PSA.
+[31:15] There should be a clear guidance to
+[31:18] deploy emergency mitigating equipment
+[31:20] and decisions are also made within
+[31:22] the main control room or secondary
+[31:25] control room by authorized staff.
+[31:27] Because when the operation shifts
+[31:29] to the emergency operating center,
+[31:31] probably the to deal with the human actions
+[31:34] is more cumbersome in this situation.
+[31:38] The challenges that we face with crediting
+[31:40] the EMS in the PSA is that the first
+[31:43] one is the use of PSA models with or
+[31:47] without me for different applications.
+[31:49] Let's see if we want to call to
+[31:51] compare against safety goals.
+[31:52] Do we consider the the the
+[31:55] improvements from EMS yes or no?
+[31:59] The second question,
+[32:00] which is also discussed now at
+[32:01] the CNS here with the industry,
+[32:03] is the identification of classifications
+[32:06] of systems important to safety.
+[32:08] So if we take into Kyosho,
+[32:10] we consider emergency mitigating
+[32:12] improvement as systems important to
+[32:14] safety with all liability program
+[32:16] that should be applied to it,
+[32:18] yes or no.
+[32:20] Yeah,
+[32:20] this is we have also the issue of
+[32:23] yummy credits in multi unit PSA
+[32:25] sequential enemies or the flex
+[32:27] equipment for different units
+[32:29] going into accidents and visual.
+[32:32] So the challenge of surveillance
+[32:34] requirements for me because
+[32:35] this most of the time they are
+[32:38] just industry grade equipment.
+[32:40] Next slide please.
+[32:45] In this slide, I will discuss
+[32:47] the benefits and pitfalls of PSA.
+[32:49] I think a doctor Doctor has
+[32:53] provided very insightful.
+[32:55] About the benefits of PSA.
+[32:58] The benefits as we know that PSA can
+[33:00] provide the rigorous and the reproducible
+[33:02] assessment of incremental risk.
+[33:04] Delta CDF Delta RF compared to
+[33:07] risk significance levels which are
+[33:10] based on on subjective judgment.
+[33:12] Let's say we think that consequences
+[33:14] are high, and they're likely it is low.
+[33:16] PSA will provide the very the very.
+[33:21] A very good quantitative assessment
+[33:24] of the the incremental risk.
+[33:26] I'm just giving an example here,
+[33:28] for example, in an hour of operating
+[33:31] policies and procedures,
+[33:32] which is the same as textbooks
+[33:34] in in the US we have in the
+[33:37] traditional deterministic approach.
+[33:38] If the system redundancy is reduced,
+[33:40] the repairs shall be made promptly or
+[33:43] other actions taken to ensure that they
+[33:45] could system reliability and capability.
+[33:47] So if we want to interpret this this
+[33:50] requirement, what do we mean by?
+[33:52] Promptly, is it mean?
+[33:53] Does it mean minutes, hours,
+[33:55] days?
+[33:56] So whereas the PSA we can calculate
+[33:58] what's the if we have a time at
+[34:00] risk or the completion time,
+[34:02] we can calculate exactly what's
+[34:04] the incremental risk and compare
+[34:07] it to the guidelines, the pitfall,
+[34:09] the pitfalls of the PSA is most of the PSA.
+[34:12] Sometimes we there is a lack of cause
+[34:15] and effect relationship in some cases.
+[34:18] For example if emergency core
+[34:20] cooling a Volvo.
+[34:22] He's passing this is not modelled in the PSA.
+[34:26] If we want to change the methodology
+[34:28] for trips at points determination,
+[34:30] PSA may not be a useful tool
+[34:33] for piping inspections.
+[34:35] You need to do some work on
+[34:38] PSA to to help you use the PSA.
+[34:41] There is also the issue of uncertainties
+[34:43] in the PSA in the PSA and we always
+[34:46] caution about the over reliance on
+[34:48] PSA to address all safety concerns,
+[34:50] PSA is not the solution for every
+[34:52] every issue that we may have.
+[34:54] Next slide please.
+[34:59] This is the summary.
+[35:01] The summary of my presentation?
+[35:04] Uh, I think. In summary,
+[35:06] I would say like guidance is needed
+[35:08] on how to assess impacts on defense
+[35:10] in depth and safety margins as
+[35:12] well as on benefit cost analysis
+[35:14] if we don't have clear guidance
+[35:16] on how to assess or how Pfc can
+[35:19] can help assess the impacts on
+[35:21] defense in depth and safety margins,
+[35:23] we may not have a clear and
+[35:26] reproducible scheme for our idea,
+[35:28] and I think we all understand that
+[35:30] PC is a valuable tool to complement
+[35:32] the deterministic and export judge.
+[35:34] Women in in the RADM process.
+[35:38] Uncertainties of course,
+[35:40] should be accounted for for,
+[35:42] especially when the PSA results are
+[35:44] close to the acceptance guidelines.
+[35:46] And I believe that the development
+[35:48] of our idea and guidance will
+[35:51] allow transparent and reproducible
+[35:53] process for regulatory decisions.
+[35:55] Next so this is.
+[35:58] This is the end of my presentation.
+[36:01] Thank you for your attention.
+[36:06] Thank you Shane. OK, I think now we
+[36:08] are gonna go to polling questions so
+[36:10] we're gonna do we have a total of
+[36:12] four questions and we're gonna do the
+[36:14] first two now to kind of catch up.
+[36:17] So the first question is about
+[36:19] your experiences and using risk
+[36:21] informed decision making.
+[36:22] How much have you used it and.
+[36:25] How has it benefited your work?
+[36:27] So I'd really like to hear from you and
+[36:29] then maybe during the discussion at the
+[36:31] end we can get some feedback on this.
+[36:34] So oh, there's the results already.
+[36:35] Have you used risk informed decision making
+[36:37] as part of an official technical process?
+[36:40] The vast majority of you have and just a few,
+[36:46] 13% have not,
+[36:47] so it'd be interesting to hear experiences
+[36:50] for those of you who have how you,
+[36:53] how you got to the point of using those.
+[36:55] Risk informed decision making tools that
+[36:57] you talked about and if you have it,
+[36:59] maybe we'll hear a little bit
+[37:01] in the discussion session about
+[37:03] why some folks have not used it.
+[37:06] So that that's kind of an
+[37:07] interesting result there,
+[37:08] and I see it's fluctuating a little bit.
+[37:12] We can go on to polling question two,
+[37:16] so polling question two is going to
+[37:18] have to do with how risk informed
+[37:21] decision making has benefited your work,
+[37:24] and I think we we've already heard that
+[37:26] there are differences of opinions on the
+[37:28] benefit of risk informed decision making.
+[37:30] So be interesting to see the results here.
+[37:43] OK, so we're still fluctuating a little bit,
+[37:46] but it looks like most of the
+[37:48] folks in the audience have the
+[37:51] opinion that risk informed decision
+[37:53] making has benefited their work.
+[37:55] And again, smaller percentage says it hasn't.
+[37:59] So it be interesting to hear as part
+[38:02] of the discussion at the end where
+[38:05] perhaps it has significantly benefited.
+[38:07] Our work, and if it hasn't, why not?
+[38:11] Or maybe there are certain areas
+[38:13] where it's not as beneficial so that
+[38:15] that could be an interesting result.
+[38:19] We're gonna move on now to two
+[38:21] of the second polling questions,
+[38:23] so there's an A&amp;amp;B aspect to those as well.
+[38:27] The next two questions have to do
+[38:29] with your opinion about how both
+[38:32] the industry and the NRC or other
+[38:35] regulatory agencies are using
+[38:37] risk informed decision making.
+[38:40] 2A. Here is a question about.
+[38:44] Whether industry has doing enough with
+[38:46] regard to risk informed decision making.
+[39:01] Hi, the results are.
+[39:03] And fluctuating just a
+[39:04] little bit at this point.
+[39:06] So it looks like the majority opinion
+[39:09] here is that there's more to do.
+[39:11] On risk informed decision making,
+[39:12] which really isn't surprising,
+[39:14] 'cause I think we've already
+[39:16] heard it's a complex topic.
+[39:18] And there's about 20% of you think
+[39:21] that industry has done just amount
+[39:24] just the right amount there.
+[39:26] OK, and then the last polling question
+[39:28] for now is going to have to do with
+[39:31] how regulators like the NRC used
+[39:33] risk informed decision making and
+[39:34] whether there's been enough there.
+[39:50] So, uh, kind of interesting.
+[39:51] The same result here for regulatory
+[39:53] agencies as we saw for the industry.
+[39:55] The vast consensus seems to be that there's
+[39:58] more to do and just to me personally,
+[40:00] that's not surprising.
+[40:01] I think we've made great progress,
+[40:04] but you know, given some of the
+[40:06] uncertainties and challenges that
+[40:07] both Doug and may just talked about,
+[40:09] it's not really surprising
+[40:11] to hear there's more to do.
+[40:13] OK, so that's interesting and maybe
+[40:14] we can build off all the answers
+[40:16] to some of those questions as we
+[40:18] move along in the presentations.
+[40:20] But at this point we're going to go to
+[40:22] our next speaker who is Mark Taggart,
+[40:25] who is going to be talking about
+[40:27] the safety marker study mark.
+[40:30] Yeah, good afternoon.
+[40:30] You know she has a long history of
+[40:33] incorporating this insights into a scission,
+[40:35] making some of that you're going
+[40:38] to hear about from Mike and his
+[40:40] in the following presentation.
+[40:42] How the focus of my presentation is
+[40:44] looking at the potential impacts
+[40:46] of safety from the use of this
+[40:48] risk informed decision making.
+[40:50] I plan to go with some insights from
+[40:52] a fairly comprehensive assessment
+[40:54] conducted by the university staff.
+[40:56] Recently to look at safety trends
+[40:59] within the US nuclear industry.
+[41:01] The staff looked at the broad range of
+[41:04] measures and markets to see if safety
+[41:07] was trending in a positive direction.
+[41:10] Negative direction remaining
+[41:12] steady or indeterminate.
+[41:14] Keep in mind that this was a
+[41:16] trending assessment and that the
+[41:18] focus was in looking for trends.
+[41:19] There was no attempt to make a comparison
+[41:22] against a particular performance metric.
+[41:24] The staff also made no attempt to
+[41:28] ascertain orinfor compliance or non
+[41:30] compliance with our regulations.
+[41:32] Net slot.
+[41:38] You know C maintains numerous safety
+[41:41] activities and programs to monitor,
+[41:43] assess and reinforce safety.
+[41:45] For the staff assessment, as noted,
+[41:47] the staff look that they brought
+[41:49] range of these activities to get
+[41:52] a comprehensive safety picture of
+[41:54] US commercial nuclear power plants
+[41:56] over the last 20 to 30 years.
+[41:59] A time period that included issuance
+[42:01] of the Commission's probabilistic.
+[42:04] Probabilistic assessment Policy
+[42:06] statement issued in the 1990s.
+[42:09] Some of the measures in activities be
+[42:12] viewed include looking at the the numbers
+[42:14] scrams the number of license event reports,
+[42:17] inspection findings,
+[42:19] performance indicators,
+[42:20] risk measures.
+[42:22] And insights from studies such as
+[42:24] the state of the state of the art,
+[42:26] consequent analysis of soccer.
+[42:28] Just to name a few.
+[42:31] The staff assessment focused only
+[42:32] on safe safety and did not look
+[42:35] at other possible trends such
+[42:37] as economics or electric output.
+[42:39] Net slot.
+[42:45] A key consideration in the stamps
+[42:47] assessment is that there are
+[42:49] several aspects of trends that
+[42:50] can affect the overall conclusion.
+[42:52] One clear example is the
+[42:54] time frame you consider.
+[42:56] Some performance measures might show
+[42:58] improvements over the last 30 years,
+[43:00] but may not show an improvement if
+[43:03] you only looked at a 20 year period.
+[43:05] Another consideration is the advancements
+[43:07] in our technical and modeling capabilities.
+[43:11] For some performance measures,
+[43:12] improvements might be a result of
+[43:14] high advancement in these areas and
+[43:16] not a natural safety improvement.
+[43:18] Considerations such as these required care
+[43:21] and making a definitive conclusion on
+[43:24] the trending direction of some activities.
+[43:26] Accordingly,
+[43:27] for a number of activities that the
+[43:30] conclusions were was indeterminate
+[43:31] even when the staff could see a trend.
+[43:34] Whenever the safety measures
+[43:36] measuring performance came down to
+[43:38] a collective engineering judgment.
+[43:41] Net slot.
+[43:46] One of the considerations discussed
+[43:47] in the last slide is the time period
+[43:50] chosen impacts the overall conclusions.
+[43:52] Looking at the period between 1988 to 2000,
+[43:56] the staff saw several performance measures
+[43:58] that clearly show safety improvements.
+[44:02] This period saw many changes in
+[44:03] the US nuclear industry, including
+[44:05] implementing the station blackout rule,
+[44:08] the maintenance rule and individual
+[44:11] plant examination program. Next slot.
+[44:18] This slide highlights an example of
+[44:20] a performance measure that showed
+[44:22] clear safety improvements during
+[44:24] the 1988 to 2000 time period.
+[44:27] If you look at the chart on the left,
+[44:28] it shows scrams,
+[44:30] while critical per unit overtime.
+[44:33] Which shows a clear positive
+[44:35] trend over this time period.
+[44:37] Please note that the reduction in
+[44:38] the number of scrams overtime is
+[44:40] viewed as positive in this context.
+[44:44] The chart on the right reflects
+[44:46] the difficulty and that's it.
+[44:47] Any safety improvements,
+[44:48] even when the data clearly indicate that
+[44:51] things are moving in the right direction?
+[44:53] It shows significant
+[44:55] events per unit overtime.
+[44:57] Which also shows a clear
+[45:00] positive trend over this period.
+[45:02] Again, the reduction in the number of
+[45:05] events overtime is viewed as positive.
+[45:07] Even with the apparent positive trend,
+[45:09] the staff couldn't definitively
+[45:11] determine that this was reflective
+[45:13] of safety improvements because of
+[45:16] the agency changed this reportability
+[45:18] guidance during a period which
+[45:20] could have affected the trend.
+[45:23] However, taken together,
+[45:24] the two graphs helped support an
+[45:26] overall conclusion that nuclear plant
+[45:28] safety improved during this period.
+[45:31] For both of these performance measures,
+[45:33] the positive trend after 2000
+[45:35] is not as clear. That's a lot.
+[45:42] And stated when looking at
+[45:43] the last 20 year time period,
+[45:45] the performance measures do not show
+[45:47] the same level of safety improvements.
+[45:50] There's still a trend in the right direction,
+[45:52] but we do not see the same
+[45:54] level as seen during the 90s.
+[45:57] There are several possible reasons for this.
+[45:59] One is the safety improvements from the 90s.
+[46:03] May have made further safety
+[46:05] impacts less obvious.
+[46:06] That is the law of diminishing returns.
+[46:10] This last 20 year period does include
+[46:12] several changes that have a positive
+[46:15] safety impact on the industry,
+[46:16] including the Viet oversight program,
+[46:19] the B5, B security compensatory
+[46:22] measures requirements.
+[46:23] Use of flats and design enhancements such as
+[46:27] the reactor coolant pump shut down seals.
+[46:30] Therefore,
+[46:30] another possible reason that we
+[46:32] see less improvements in the in
+[46:34] the last 20 year time period is
+[46:36] that safety significant changes.
+[46:38] May not be fully realized.
+[46:41] Net slot.
+[46:46] Now, several different ways to look
+[46:47] at all the performance measures.
+[46:49] These are 6 categories of
+[46:51] performance measures used by staff.
+[46:54] As you can see from the different
+[46:57] category activities somewhat more easier
+[46:59] to ascertain a quantitative trend.
+[47:05] Net slot.
+[47:11] Overall, the staff looked at roughly
+[47:14] 50 performance measures at least
+[47:16] roughly 50 performance measures
+[47:18] 8 clearly show a positive trend.
+[47:20] Let's look at each of these.
+[47:23] The number of scams has dropped
+[47:26] to historically low levels.
+[47:27] The total number of screens and screens
+[47:30] per unit showed 20 year decreasing trends,
+[47:32] while the number of plant plants with zero
+[47:36] screens show a positive 20 year trend.
+[47:39] The number we act inspections have
+[47:41] been trending steadily downward.
+[47:42] When looking at two different time periods.
+[47:45] The occurrence rate of all precursors
+[47:48] exhibits a statistically significant decrease
+[47:50] in trend for the 2002 1020 time period.
+[47:56] The collective radiation bills per unit
+[47:58] shows a 20 year decrease in trend.
+[48:01] The number greater than green finally
+[48:03] showed decreasing trend since 2014.
+[48:08] A micro level fleet average internal
+[48:11] event called damage frequency or CDF,
+[48:13] based upon agencies risk models,
+[48:16] is trending downward.
+[48:20] Installation of the reactor coolant pump,
+[48:22] seals and Westinghouse PWR nuclear power
+[48:25] plants has resulted in any reduction in
+[48:28] both CDF and large early release alert.
+[48:31] In our risk models.
+[48:34] Lastly, there is a highly statistically
+[48:37] significant decrease in trend
+[48:39] in the overall in the frequency
+[48:42] of overall loss off-site power.
+[48:44] Only one performance measure,
+[48:46] surely clearly negative trend,
+[48:48] which is loss of offsite power recovery time.
+[48:51] This marker showed a statistically
+[48:53] significant increase in trend.
+[48:58] It's a lot.
+[49:02] Other roughly 40,
+[49:04] some remaining measures looked at by
+[49:06] staff and now were viewed as positive.
+[49:09] But the assessment was more qualitative.
+[49:13] In the interest of time,
+[49:14] I won't go over the nine
+[49:16] which are listed on the slot.
+[49:19] The remaining 30 plus
+[49:21] measures were either steady.
+[49:23] A staff could not say definitively one
+[49:26] way or the other the training direction.
+[49:29] An example where staff could not
+[49:31] make a determination was the
+[49:32] number of licensed event reports,
+[49:34] even though it showed a positive trend.
+[49:36] As I previously noted.
+[49:37] There were a number of the 30 plus
+[49:40] performance measures like this at
+[49:42] the staff included as indeterminate.
+[49:47] Net slot.
+[49:51] Several points noted by the staff in
+[49:54] the assessment were that there is a
+[49:56] reduction in risk over the 3030 year
+[49:58] time period as measured by calculated
+[50:01] average core damage frequency.
+[50:03] However, they noted this only considers the
+[50:06] contribution of risk from internal events.
+[50:08] Let's turn to events has its could in some
+[50:11] cases significantly add to plant Vista.
+[50:14] Staff also noted a reduction
+[50:17] in performance issues.
+[50:18] Based upon the stamps assessment,
+[50:20] there's some margin between
+[50:22] calculated risk and NRC safety goals.
+[50:25] However, it is important to note that
+[50:27] both uncertainty and that's going
+[50:28] to hazards need to be considered in
+[50:30] determining the amount of the module.
+[50:34] Net slot.
+[50:38] In conclusion, based on the performance
+[50:41] measures looked at by the staff.
+[50:43] The use of this insights in the
+[50:46] decision making at the agency is
+[50:48] having an overall positive impact
+[50:49] on the safety of the industry.
+[50:52] Notwithstanding the need for
+[50:53] consideration of the influence of
+[50:55] external hazards in our assessment
+[50:58] and accounting for uncertainties,
+[51:00] there has been clear safety improvements.
+[51:03] The performance measures show a
+[51:05] more prominent trend in the 1990s,
+[51:08] with a more gradual trend after 2000.
+[51:13] Net slot. This concludes,
+[51:16] this concludes my presentation.
+[51:18] I will save questions for the end.
+[51:19] Alright, I'll turn it back to you, Andrea.
+[51:25] Thank you mark.
+[51:25] I just wanna put a plug in for
+[51:27] everybody to get their questions in.
+[51:29] We have one more speaker to go but
+[51:31] so you have a little bit of time.
+[51:33] But if you have questions,
+[51:34] go ahead and submit those and we'll
+[51:36] cover those during the discussion period.
+[51:39] Now we're going to go to
+[51:40] our third polling question,
+[51:41] which also has two subparts.
+[51:44] And these questions have to do with
+[51:47] your opinion on the state of industry
+[51:50] safety nuclear safety today versus
+[51:52] 10 years ago and the role of PRA.
+[51:54] So first question in your opinion.
+[51:57] Is the nuclear industry safer
+[51:58] than it was ten years ago?
+[52:14] Kyle's looks like there's less
+[52:16] fluctuation now and the numbers,
+[52:18] but the vast majority of you feel
+[52:20] like the nuclear industry is
+[52:22] safer than it was ten years ago.
+[52:25] And then there's a small percentage
+[52:28] of folks who are either in
+[52:30] the no or depends category.
+[52:32] OK, and then three be pulling.
+[52:35] Question 3B is about the role of PRA with
+[52:40] regard to industry safety in weather.
+[52:43] PRA has played a role.
+[52:44] So in your opinion,
+[52:45] has the use of PRA and risk
+[52:47] informed decision making made
+[52:48] the nuclear industry safer
+[52:50] today than it was ten years ago.
+[52:59] OK, those results look like they've
+[53:02] kind of stopped fluctuating.
+[53:04] So looks like these results follow
+[53:06] closely the the question right before
+[53:08] this on the state of nuclear safety,
+[53:10] and that the vast majority of you
+[53:12] feel that PR, a risk informed decision
+[53:15] making has contributed to safety.
+[53:17] And then there's a smaller percentage
+[53:21] who either answered no or maybe.
+[53:24] OK, so that that was interesting,
+[53:26] we're going to move on to our
+[53:29] last speaker Mike Frankovich,
+[53:31] and he's going to talk about safety
+[53:33] improvements using risk insights.
+[53:34] So on D and Mike. Thank you, Andrea.
+[53:37] If we can have my first slide, please.
+[53:49] Next slide.
+[53:55] Alright, I'll try to get us
+[53:55] back on track a little bit.
+[53:56] We're a little running a little
+[53:58] bit behind schedule here,
+[53:59] So what I'm going to cover in my
+[54:02] discussion is to give some context a
+[54:04] little bit of historical background
+[54:06] of issues or policies that are
+[54:08] active today and still affecting and
+[54:10] shaping the way we do our business.
+[54:12] I also want to give you a few tangible,
+[54:15] more contemporary examples of where
+[54:17] advancements and risk assessment
+[54:19] and other engineering analysis
+[54:21] is actually helped.
+[54:23] Enable us to make better decisions.
+[54:25] Some additional work going on,
+[54:27] in particular with weather events,
+[54:31] heav events and also a new reactors,
+[54:34] but more so when I'm talking about
+[54:36] is how it's shaping our work
+[54:38] in the operating reactor side,
+[54:39] in particular licensing and then
+[54:41] a shameless plug here for an
+[54:44] agency initiative that I have.
+[54:46] I'm very strong proponent of,
+[54:47] and that is the Bearest smart framework.
+[54:50] It's an initiative that is looking to
+[54:52] try to unify and provide more uniform.
+[54:55] Application of risk concepts
+[54:57] in all of our work,
+[54:59] not just the technical work,
+[55:01] but some of the more the corporate
+[55:02] support work and using the risk triplet.
+[55:04] And looking at the rewards that may
+[55:06] come out of doing various projects,
+[55:08] just not the downsides of them.
+[55:10] So if we can go to the next slide.
+[55:15] OK. Meeting the challenge will be
+[55:19] coming on a modern risk or more
+[55:20] modern risk inform regulator.
+[55:22] We could spend a lot of
+[55:23] time on that topic alone.
+[55:24] The journey is continuing a couple
+[55:26] of insights I wanna share with you.
+[55:28] Is that the technology in terms of risk
+[55:30] assessment does continue to mature.
+[55:32] Risk are dynamic.
+[55:33] We do have to have effective risk
+[55:36] management by maintaining our vigilance
+[55:39] and assessment of operating experience.
+[55:41] The technology and insights do
+[55:44] compliment their traditional defense
+[55:45] and depth framework that we have.
+[55:47] Worked used for many many decades to
+[55:50] achieve an acceptable level of residual risk.
+[55:53] Not zero risk,
+[55:54] but residual risk,
+[55:55] and this journey does continue.
+[55:58] So if we can go to the next slide.
+[56:02] Now I mentioned the Bearest Smart
+[56:04] framework and a couple other things
+[56:06] that are going on in the agency.
+[56:07] Really what we've seen is a great
+[56:10] push here in the last few years to
+[56:12] try to come up with a more uniform
+[56:15] application of guidance that crosscuts
+[56:18] different offices and business lines.
+[56:21] Really looking at the risk proposition,
+[56:23] not just the negative side of what
+[56:26] are the risks of certain decisions,
+[56:28] and not just all of the plants themselves,
+[56:31] but. Also different projects,
+[56:33] but what are the rewards?
+[56:34] What are the gains that we may get go
+[56:37] gain by pursuing certain activities
+[56:39] and in the agency and trying to do
+[56:42] it in a way that shows that we are
+[56:44] getting a good return on our investment?
+[56:47] And if we are applying these
+[56:49] approaches in particular,
+[56:50] the Beerest smart framework,
+[56:51] it should enable us to become more
+[56:54] agile and adaptive when we look
+[56:56] at a different projects within an
+[56:58] office or across offices in the NRC.
+[57:00] So I'm going to give you a flavor.
+[57:01] A few of those things that are going on that.
+[57:03] That might provide more insight of
+[57:06] what's going on inside the NRC.
+[57:08] We can go to next slide.
+[57:13] Now Mark mentioned that I would talk
+[57:14] about some of the major policies that are
+[57:17] affecting our thinking in the agency.
+[57:18] My point of this slide is not to go into
+[57:21] a deep dive of these particular policies,
+[57:24] but to to share with you that
+[57:26] they are active. They are alive,
+[57:28] they do shape the way our work is going
+[57:31] on today and periodically we need need to
+[57:33] go back and refresh our memories as to
+[57:35] why we have these policies in particular.
+[57:38] Starting in the 80s with the
+[57:40] severe accident policy statement on
+[57:42] how we treat severe accidents.
+[57:43] Also some anchoring guidance and
+[57:45] expectations out of the severe out of
+[57:48] the safety goal policy statement in
+[57:50] terms of the qualitative safety goals
+[57:52] as well as the QA chose and then moving
+[57:55] forward in time to the PRA Policy
+[57:57] statement where there's one particular
+[57:59] aspect I want to highlight out of that
+[58:02] policy statement that's still alive and well.
+[58:04] And that is we should be using PRA technology
+[58:07] to the extent increase in all regulatory
+[58:11] matters as supported by the state of the art.
+[58:14] And it goes on to say the compliment,
+[58:16] that of defense and depth philosophy
+[58:18] that we use in the agency.
+[58:20] And my next few examples are going to
+[58:22] illustrate a little bit more how the
+[58:25] state of the art or what we would say today.
+[58:28] State of the practice has
+[58:30] actually advanced quite a bit.
+[58:32] And then lastly,
+[58:33] I want to note a very important
+[58:35] Commission decision that was made in
+[58:38] 1999 based on a Commission paper,
+[58:40] a White Paper set up in 1998,
+[58:42] and that is an overarching.
+[58:44] Framework for how we are to use risk
+[58:47] inform performance based regulation
+[58:49] not just in operating reactors.
+[58:51] If you take a close look at the
+[58:53] paper and the SRM,
+[58:54] it actually speaks to our work in the
+[58:57] materials area as well as the fuel
+[59:00] facilities area that paper is alive
+[59:02] and well and is germane to a topic.
+[59:05] I'll talk you hear about when I get
+[59:07] toward the end of my discussion.
+[59:09] Next slide.
+[59:18] If you can advance it to
+[59:19] the next slide, please.
+[59:32] OK, my screen is frozen so.
+[59:37] I don't know if you are seeing a.
+[59:42] The next slide, but if not I
+[59:44] will try to use my local copy.
+[59:53] OK, it looks like we have a little bit of
+[59:56] technical problem going on at the moment.
+[59:58] That all the slides are are frozen,
+[1:00:00] so I'm just gonna speak to what
+[1:00:02] would be on the next slide that
+[1:00:04] you would be seeing and that is the
+[1:00:06] integrated decision making principles
+[1:00:07] that Doug spoke of and that that
+[1:00:10] there are five key principles.
+[1:00:12] Not really intending to go into
+[1:00:14] depth of each of those principles
+[1:00:16] of defense and depth and safety
+[1:00:19] margins and performance monitoring.
+[1:00:21] I will highlight that the the
+[1:00:24] objective also is that the risk
+[1:00:26] changes and and for facilities should
+[1:00:28] be small and within the safety goals.
+[1:00:30] But really, it to me it's something
+[1:00:33] more important about how we go about
+[1:00:36] making these integrated decisions.
+[1:00:38] You can take each one of those decision
+[1:00:41] making principles and do them in isolation,
+[1:00:45] and that's been a real challenge in
+[1:00:47] the agency to to try to break down
+[1:00:49] some of the silos and you do more
+[1:00:51] integrating through what we call
+[1:00:53] integrated review teams where you start
+[1:00:55] a project with the principles in mind,
+[1:00:58] not trying to bring them together.
+[1:01:00] Throw a long review process and seeing
+[1:01:03] how they all fit and that they really are
+[1:01:06] not mutually exclusive each other to me.
+[1:01:09] In the integrated decision making process
+[1:01:12] really is a a place for critical thinking.
+[1:01:15] What's going on in each one of those decision
+[1:01:18] making boxes in terms of defense and depth,
+[1:01:20] the plants are not static, they have changed.
+[1:01:23] Many capital improvements have been made.
+[1:01:25] Where are the margins both in physical
+[1:01:28] margins and analytical margins?
+[1:01:30] So it's important.
+[1:01:31] That we have a culture that drives
+[1:01:34] for having those conversations,
+[1:01:36] and I apologize for whatever the
+[1:01:39] technical difficulties are, but we're not.
+[1:01:41] I'm not able to see the slides either.
+[1:01:43] I'm on my end so I I will
+[1:01:46] be speaking verbally.
+[1:01:48] Hope you all can still hear me.
+[1:01:50] I will just speak to describing
+[1:01:53] my for sake of time.
+[1:01:55] There's another process, so here we go.
+[1:01:57] Thank you very much.
+[1:01:59] Looks like the technical
+[1:02:00] problem has been resolved.
+[1:02:02] If we could go to the next slide.
+[1:02:05] And these integrated decision
+[1:02:07] making principles at a red God 1174.
+[1:02:10] We're on Rev 3 by the way, even though
+[1:02:13] this red guy came out in the 1990s,
+[1:02:16] we do use it to influence and help guide
+[1:02:21] a number of other processes we have,
+[1:02:23] and one of those processes are
+[1:02:24] going to talk to us about LIC 504.
+[1:02:26] That is, an agency or and or our process.
+[1:02:30] If you recall the Davis Bessie event
+[1:02:32] from 2002, we're actually, I believe,
+[1:02:34] close to the 20th anniversary.
+[1:02:37] Important lessons learned.
+[1:02:38] You need to have a process for not
+[1:02:40] only making integrated decisions,
+[1:02:42] but also documenting the basis
+[1:02:44] for your decisions.
+[1:02:45] So we had a number of corrective
+[1:02:47] actions in the agency we took
+[1:02:48] to create such guidance.
+[1:02:50] This particular guidance is used
+[1:02:52] very much in the agency today.
+[1:02:55] It's a mature process.
+[1:02:57] We're currently on
+[1:02:58] revision 5 in the latest revision.
+[1:03:01] We did add other considerations.
+[1:03:03] For example, if if there are
+[1:03:05] actions that are warranted would.
+[1:03:07] What would be some of the risk offsets?
+[1:03:09] For example, any additional
+[1:03:12] exposure to radiation workers?
+[1:03:14] Those should be active considerations
+[1:03:16] and what we are looking at in terms
+[1:03:19] of options and also we included
+[1:03:21] a section on risk decision or
+[1:03:23] rather decision making biases.
+[1:03:25] There are some areas where you can
+[1:03:27] get into groupthink, for example,
+[1:03:28] and we need to be conscious about
+[1:03:30] those when you're in that decision
+[1:03:32] making box or curve that you're
+[1:03:34] not susceptible to those biases,
+[1:03:36] or you try to minimize them.
+[1:03:38] It is a two step process where we
+[1:03:40] look at immediate safety issues first
+[1:03:42] if we need to take prompt regulatory
+[1:03:45] action and then if if not we'll
+[1:03:47] look at the longer term actions in
+[1:03:50] in a second step process and we are
+[1:03:54] using the BEAREST smart framework
+[1:03:55] which is in a new Reg that came out.
+[1:03:57] New Reg KM16I encourage you all to read it.
+[1:04:00] It's a very easy read.
+[1:04:02] Again it it's not unique to PRA but
+[1:04:04] it's promoting more of the risk triplet
+[1:04:07] across the work that we do in the agency.
+[1:04:09] Can you go to next slide?
+[1:04:17] Alright, the first example I want to give is
+[1:04:20] back in August 10th of 2020 we had a derecho
+[1:04:24] event that hit the Duane Arnold plant.
+[1:04:26] Very powerful line of wind storm that came
+[1:04:30] through the plant and the plant performed
+[1:04:34] as expected and so did the operator.
+[1:04:36] So is a very good news but we did
+[1:04:39] identify a few unexpected conditions that
+[1:04:42] happen even though there was loss of us.
+[1:04:45] I power which is not unexpected.
+[1:04:47] There was an issue of potential
+[1:04:49] combined event and that the
+[1:04:52] essential service water system did
+[1:04:54] have some degradation from debris.
+[1:04:56] It was on the on the river that
+[1:04:58] came into the intake system,
+[1:04:59] so we did use the like 504 process.
+[1:05:02] A few important takeaways came out
+[1:05:04] of that and looking at similarly
+[1:05:07] situated plants and those similarly
+[1:05:09] situated plants had done some upgrades.
+[1:05:12] For example alternate cooling
+[1:05:14] for diesel generators if they're
+[1:05:16] dependent on essential service water
+[1:05:18] they have alternate means.
+[1:05:19] We also found now with greater capability
+[1:05:22] to quantify the benefits of flex,
+[1:05:24] that that is actually quite a difference
+[1:05:27] maker in terms of risk impact.
+[1:05:29] Depending on the nature of the plant and
+[1:05:32] its location and its site specific hazards,
+[1:05:35] it is quite influential on the risk
+[1:05:37] results and we applied the best
+[1:05:39] be risk smart framework and the
+[1:05:41] big take away there was,
+[1:05:42] even though we recommended a generic
+[1:05:45] communication in terms of information notice,
+[1:05:48] we also used the T and the teaching
+[1:05:51] elements to get the word out and conduct a
+[1:05:53] a web and R and a a multi organizational
+[1:05:57] panel to discuss the insights.
+[1:05:59] That came out of this study of various
+[1:06:02] sites that we did take a look at that
+[1:06:05] that have some susceptibility to deratio.
+[1:06:07] We did also find that the
+[1:06:10] risks were not trivial,
+[1:06:12] but nor were they in a matter of
+[1:06:14] a level where we needed to do some
+[1:06:16] type of mandatory backfit analysis
+[1:06:18] so they were they did have import
+[1:06:20] and we thought it's important to
+[1:06:22] share that information with industry
+[1:06:24] and the rest of the NRC.
+[1:06:25] We do have significant turnover if a turnover
+[1:06:29] in the industry as well as in the NRC.
+[1:06:33] So it's the T can also be
+[1:06:35] viewed as knowledge transfer.
+[1:06:36] We could go to the next example.
+[1:06:41] Doug had mentioned a number of capital
+[1:06:43] improvements that plants have made,
+[1:06:45] in particular for NFP 805 implementation
+[1:06:48] with alternate seal injection,
+[1:06:50] backup diesel generators.
+[1:06:52] And and so forth.
+[1:06:53] One of the hazards the plants
+[1:06:55] did do additional measures for is
+[1:06:58] to provide additional protection
+[1:06:59] for high energy arcing faults.
+[1:07:01] We more recently have come to
+[1:07:03] discover there's a little bit
+[1:07:05] more aluminum in these electrical
+[1:07:07] components than originally envisioned
+[1:07:08] in that aluminum might be a little
+[1:07:10] bit more reactive than copper,
+[1:07:12] and So what does that actually mean?
+[1:07:14] If the hazards are slightly
+[1:07:16] different in terms of risk,
+[1:07:18] so we're currently undergoing
+[1:07:20] a lick 5 or 4 evaluation.
+[1:07:22] And in that first step,
+[1:07:23] which we did complete,
+[1:07:24] we used more of a defense
+[1:07:26] in depth qualitative risk.
+[1:07:27] Think of thought with the
+[1:07:29] defense and depth in mind.
+[1:07:31] Looking at the plants already
+[1:07:33] have a level protection for heave,
+[1:07:35] but they also have protection from
+[1:07:38] post 911 measures for dealing
+[1:07:40] with large fires and explosions.
+[1:07:42] So these are other qualitative considerations
+[1:07:45] we need to bring into our decisions.
+[1:07:47] The work is ongoing and there's a
+[1:07:50] massive effort actually been going
+[1:07:52] on between the inner city and deprey
+[1:07:54] for years to build more consensus
+[1:07:56] models to to help bring in the more
+[1:07:59] advanced fire modeling capability as
+[1:08:01] well as the advances in the PRA technology.
+[1:08:04] And then my last example,
+[1:08:06] if we can go to that.
+[1:08:08] Slide is on new reactors.
+[1:08:11] I will not go through all
+[1:08:13] this on new scale specific.
+[1:08:14] You can read that at your leisure.
+[1:08:17] We had a very important take away in
+[1:08:20] a Commission direction which had to
+[1:08:22] do with the single failure criterion
+[1:08:24] and the the treatment and use of
+[1:08:26] risk in those kinds of decisions.
+[1:08:28] But more importantly,
+[1:08:29] there was a insight or direction
+[1:08:32] from the Commission as a gentle
+[1:08:34] reminder that we are to apply
+[1:08:37] risk informed principles.
+[1:08:38] In our decisions and it actually
+[1:08:41] looped right back to the 1990s.
+[1:08:43] Policies that I mentioned
+[1:08:45] that are still active.
+[1:08:47] So we were kindly reminded as a staff
+[1:08:49] you need to continue to be applying
+[1:08:52] these principles in your work and
+[1:08:54] and so that's what we're doing.
+[1:08:56] We're continuing on that journey.
+[1:08:58] And if we can go to my last slide,
+[1:09:00] I'll wrap it up.
+[1:09:02] Couple takeaways, I want to leave
+[1:09:04] you with a couple of thoughts and we
+[1:09:07] continue to to support risk informed
+[1:09:09] decision making through our programs.
+[1:09:11] Risk is permeating a lot of our work.
+[1:09:14] It's touches a lot of areas in the agency.
+[1:09:17] We are also using a in a manner
+[1:09:20] that still complements defense
+[1:09:21] and depth and safety margins,
+[1:09:24] and we're also including consideration
+[1:09:26] for enterprise risk management,
+[1:09:27] which is a federal government wide
+[1:09:29] requirement and how we manage
+[1:09:31] our projects and activities.
+[1:09:33] We do also take that into
+[1:09:35] consideration as well,
+[1:09:36] and we're also leveraging this newbie
+[1:09:39] risk smart framework with PRA technology
+[1:09:41] and also looking at other business
+[1:09:44] lines to see how we can help out.
+[1:09:46] And with that I will turn it back to Andrea.
+[1:09:51] Great Mike, that was a really great summary.
+[1:09:53] The history of risk informed
+[1:09:54] decision making at the NRC and some
+[1:09:56] other things we have going on.
+[1:09:58] So thanks for that.
+[1:09:59] So I'm running a little bit short
+[1:10:01] on time so we're gonna quickly go to
+[1:10:03] the 4th polling question 4A and 4B,
+[1:10:07] and then we're going to jump right
+[1:10:08] into question so we have plenty of
+[1:10:10] time for the discussion section SO4,
+[1:10:13] AMB have to do with the use of PRA and
+[1:10:16] risk form decision making in our work.
+[1:10:19] And the first question is.
+[1:10:22] PRA and Rhythm Create a work efficiencies
+[1:10:24] and aid in correctly focusing priorities.
+[1:10:27] True or false.
+[1:10:37] So that looks pretty steady.
+[1:10:38] It looks like the vast majority of you
+[1:10:41] feel that PRA and risk informed decision
+[1:10:43] making do create work efficiencies
+[1:10:45] and help us to focus our priority.
+[1:10:49] Would be really interesting to
+[1:10:50] hear from some of the folks who
+[1:10:52] are saying maybe independence.
+[1:10:54] I would be interested to hear about that.
+[1:10:56] Maybe we can get to that during the Q&amp;amp;A.
+[1:10:59] OK and 4B.
+[1:11:04] For me is puree and risk informed
+[1:11:06] decision making create efficiency benefits
+[1:11:08] when interacting with regulators?
+[1:11:24] So it looks like we're eating out
+[1:11:27] there a majority of you say sometimes
+[1:11:29] would be interesting to hear.
+[1:11:31] One knows sometimes are what the
+[1:11:34] considerations are and whether hearing
+[1:11:37] risk form decision making create efficiency
+[1:11:39] when interacting with your regulator.
+[1:11:42] So that's interesting.
+[1:11:43] And then there's a smaller
+[1:11:45] percentage of people,
+[1:11:45] say always in a very small percentage,
+[1:11:47] saying never.
+[1:11:48] OK, so with that I think we're going
+[1:11:52] to go right into the discussion section
+[1:11:55] of the panel session and we have a
+[1:11:58] little over 15 minutes left and so
+[1:12:02] the first question I have is actually
+[1:12:05] for I heard it was Doctor True.
+[1:12:08] So first question for Doctor
+[1:12:10] True no doctor here, no doctor.
+[1:12:12] OK, I thought somebody called you
+[1:12:14] doctor earlier so just thought lane was
+[1:12:15] just being very nice. Oh OK great OK.
+[1:12:18] So first question for Doug.
+[1:12:21] In recent years there has been
+[1:12:23] an impression that PRA and risk
+[1:12:25] informed decision making are
+[1:12:26] too complicated and costly.
+[1:12:28] Do you believe the benefits of risk
+[1:12:30] informed decision making have been
+[1:12:31] exhausted in the current framework,
+[1:12:33] and if So what needs to be fixed?
+[1:12:35] And while I start with Doug,
+[1:12:37] I'd also invite other piano.
+[1:12:38] Members to jump in after Doug finishes,
+[1:12:41] thanks.
+[1:12:43] Thanks Andrea,
+[1:12:43] I got a number of thoughts on
+[1:12:45] this and I think it actually ties
+[1:12:47] somewhat back to some of the answers
+[1:12:49] to the questions we were asking.
+[1:12:51] So I think people generally felt like
+[1:12:53] there was more that could be done,
+[1:12:55] and I think that's certainly I think,
+[1:12:57] certain personally believe
+[1:12:59] that's certainly true.
+[1:13:00] But I think also the last question.
+[1:13:02] I think it was that talked
+[1:13:04] about efficiencies.
+[1:13:05] Sometimes we do get kind of bogged down
+[1:13:07] and I have a few thoughts about that.
+[1:13:10] I think part of this is we're on a
+[1:13:12] journey here as university tries to
+[1:13:14] become a more modern risk informed regulator.
+[1:13:17] And as Mike pointed out,
+[1:13:19] there's a lot of work going on to
+[1:13:21] try and bring people up to the
+[1:13:23] same understanding of what risk
+[1:13:24] informing really means.
+[1:13:26] This is true on the industry side
+[1:13:27] as well as in our city.
+[1:13:28] It's not unique to the NRC.
+[1:13:31] This industry was founded on sort of
+[1:13:34] deterministic approaches to things,
+[1:13:35] but bringing risk into this is a
+[1:13:37] foreign concept to a lot of people
+[1:13:39] that have never been exposed to it,
+[1:13:40] so I think there's more work to be done.
+[1:13:44] Educated people don't understand
+[1:13:46] what risk is and what it isn't
+[1:13:49] understand what its limitations are
+[1:13:51] and what its effective uses are,
+[1:13:54] and that's something that that
+[1:13:56] we all need to undertake.
+[1:13:58] I do think secondly on this subject
+[1:14:00] that there's been a tendency,
+[1:14:02] sometimes a focus way too much
+[1:14:04] on the numbers.
+[1:14:05] We get all bogged down on decision
+[1:14:08] thresholds and and and I think that
+[1:14:12] it's really should be more about how
+[1:14:14] we understand the plant from the PRA
+[1:14:17] perspective numbers are important,
+[1:14:19] but there are uncertainties in the numbers,
+[1:14:21] so getting too bogged down in
+[1:14:23] the numbers is not
+[1:14:24] not helpful and can often stretch
+[1:14:26] things out unnecessarily.
+[1:14:29] And 3rd, you know they're doing on some of
+[1:14:32] these applications that are more ambitious.
+[1:14:34] For example, which confirmed
+[1:14:37] Commission times require a more.
+[1:14:39] Extensive and expansive DRA because
+[1:14:41] you're asking a more difficult,
+[1:14:44] broad question,
+[1:14:44] and that makes it a little bit more costly,
+[1:14:48] and I think that's been a challenge too,
+[1:14:50] but we still we still continue to
+[1:14:53] see places where we think there's
+[1:14:55] opportunity for more risk inform thinking
+[1:14:57] more in the midst of a discussion
+[1:15:00] about a tornado impacts on cast
+[1:15:02] loadings that we think as low safety,
+[1:15:04] significance and merits
+[1:15:07] being dispositioned that way.
+[1:15:09] We we also have,
+[1:15:11] you know other issues going on in the
+[1:15:15] industry where the we've successfully
+[1:15:17] used the low safety significance
+[1:15:19] process to disposition things.
+[1:15:21] So I think there's more opportunity.
+[1:15:25] And I think education that we
+[1:15:26] go along way to help us move
+[1:15:28] in moving forward on that.
+[1:15:32] Just invite any of the other panelists
+[1:15:34] to weigh in on that question.
+[1:15:38] I, I would say I'd agree. I agree
+[1:15:40] with dog completely in his assessment.
+[1:15:42] I would add that I think you see a little
+[1:15:45] bit of a lagging effect going on because
+[1:15:48] the there's an ongoing shift to move to.
+[1:15:52] The more advanced risk management programs.
+[1:15:55] When I'm Speaking of more specifically,
+[1:15:58] it started with the surveillance
+[1:16:00] frequency control program.
+[1:16:02] We also have 5069 and the risk
+[1:16:05] categorization of ESX and then the.
+[1:16:08] Chris confirmed completion times for the
+[1:16:11] surveillance frequency control program.
+[1:16:13] I think we are right now at almost 100% of
+[1:16:17] the plants have been authorized to use that
+[1:16:19] program which started with the first plan.
+[1:16:22] I think I believe it was
+[1:16:23] Limerick in 2008 as a pilot,
+[1:16:25] but we are making significant progress in
+[1:16:29] improving the 5069 applications that are
+[1:16:32] coming in where I think we're well over 20
+[1:16:35] now as well as the completion time program.
+[1:16:38] And. As those reviews go on,
+[1:16:41] eventually they get authorized
+[1:16:42] and they'll get implemented.
+[1:16:43] But it it's this and it's in a staggered way.
+[1:16:47] And so when they get authorized
+[1:16:49] and we see more broad use of them,
+[1:16:51] I think you're gonna feel.
+[1:16:53] More of the work that's going on now that
+[1:16:56] doesn't maybe resonate or feel like we're
+[1:16:58] doing enough in the way of risk informing,
+[1:17:01] but there is a lot more room that can
+[1:17:03] be done in a lot of other domains.
+[1:17:06] One of them that we're actually trying
+[1:17:08] to do a little bit is in in the space of
+[1:17:11] treatment of the alternate source term.
+[1:17:13] Can we use some graded approaches
+[1:17:15] and thinking in that space?
+[1:17:17] Since we've collected a lot
+[1:17:18] of engineering experience,
+[1:17:19] in particular from seismic and Seismic Pra's,
+[1:17:23] that's just one small area.
+[1:17:25] But there's a lot of other domains where
+[1:17:28] I think we can actually do much more.
+[1:17:31] And then there's the whole area
+[1:17:32] of the new and advanced reactors,
+[1:17:34] which is a whole other topic area.
+[1:17:39] Hey, I'm gonna move on
+[1:17:42] to the second question.
+[1:17:43] The second question was for Shane,
+[1:17:45] but again by other panelists
+[1:17:47] to jump in on this one.
+[1:17:49] First of all, a question is a statement.
+[1:17:51] Great presentation change.
+[1:17:52] So thanks, thank you and then the question.
+[1:17:55] In your experience,
+[1:17:56] what is the fundamental difference
+[1:17:58] between defense and depth and safety
+[1:18:00] margins in traditional engineering
+[1:18:02] and risk informed processes?
+[1:18:04] Is it the same or is it
+[1:18:06] balanced in a different way?
+[1:18:08] Thank you very much.
+[1:18:09] I think this is a very good question.
+[1:18:12] I think we all know that defense in
+[1:18:14] depth and safety margins are part of
+[1:18:17] the traditional deterministic approach
+[1:18:19] and these are fundamental concepts.
+[1:18:21] But is this how this is balanced in our idea?
+[1:18:24] Once again,
+[1:18:25] this is a very tricky questions and say no,
+[1:18:28] a straightforward answer to that.
+[1:18:31] I think it's a very difficult like
+[1:18:34] to say as in one of my slides.
+[1:18:36] I say there's no weighing
+[1:18:38] factors to manage the different
+[1:18:39] key principles of the RIDM.
+[1:18:43] But once again,
+[1:18:44] how this how this is balanced in our
+[1:18:47] idea and they didn't defense in depth.
+[1:18:50] It is something that decision
+[1:18:52] makers makers need to consider.
+[1:18:55] It's not always easy to say,
+[1:18:56] for example,
+[1:18:57] to which extent or how much safety margins.
+[1:19:00] Erosion is acceptable.
+[1:19:03] These are not easy questions.
+[1:19:05] I think we go with different cases on
+[1:19:08] a case by case basis and they needs to
+[1:19:12] have all the specialists from safety,
+[1:19:15] deterministic safety PSA engineering,
+[1:19:17] judgment and other other specialists
+[1:19:19] to have to to have a good picture
+[1:19:23] for educate decision makers.
+[1:19:24] So I leave it to other panels if they
+[1:19:26] have any other thoughts to provide.
+[1:19:38] OK, if not, we're going to
+[1:19:41] move on to the third question.
+[1:19:44] The third question was for Mark,
+[1:19:48] but again others can jump in.
+[1:19:50] How did the trends that you describe Mark
+[1:19:52] compare with the overall consideration
+[1:19:54] of defense and depth and safety margin?
+[1:19:56] Even if some trends go up,
+[1:19:58] his defense and up and safety
+[1:20:01] margin being impacted. Well.
+[1:20:04] So, so during the during the training
+[1:20:07] assessment we we didn't consider
+[1:20:09] the defense in depth and safety
+[1:20:12] safety Mark Martin safety margin.
+[1:20:16] I think one of the things I started
+[1:20:18] when I started the presentation.
+[1:20:20] I mean I I made a comparison to
+[1:20:23] risk informed decision making,
+[1:20:25] primarily because the defense
+[1:20:26] in depth and safety margins are
+[1:20:28] kind of like fundamental.
+[1:20:30] They're always there,
+[1:20:31] and so the changes that we've
+[1:20:33] enacted over the years have been
+[1:20:35] primarily in instituting risk,
+[1:20:37] informed decision making so,
+[1:20:40] so I don't think the trends.
+[1:20:42] I don't think that if I'm
+[1:20:43] understanding the question correctly,
+[1:20:44] I don't think the training
+[1:20:46] assessment that we looked at.
+[1:20:47] I don't think it had any consideration
+[1:20:50] in terms of safety margin and
+[1:20:52] defense in depth because those
+[1:20:53] those are kind of like baseline.
+[1:20:55] They're always there.
+[1:20:56] Obviously,
+[1:20:57] if something if if some of the trends
+[1:21:00] going the wrong direction it's going to
+[1:21:02] impact the the amount of margin we have,
+[1:21:05] you know,
+[1:21:06] but but we didn't.
+[1:21:07] We didn't fundamentally look at that,
+[1:21:09] with the exception that looking at risk,
+[1:21:11] we did a comparison looking at the
+[1:21:13] the amount of margin in terms of the
+[1:21:16] risk numbers that we're looking at.
+[1:21:18] Now obviously,
+[1:21:19] as if it at that risk number is that.
+[1:21:22] Goes up then you you will see
+[1:21:24] an impact on the safety safety
+[1:21:25] margin if I'm if I'm gonna send
+[1:21:28] a quick question correctly.
+[1:21:34] Just ask if any other planners have
+[1:21:36] anything else to add. Yeah I do.
+[1:21:38] I just add that I think Mark and your
+[1:21:41] presentation you talked about how the
+[1:21:43] V 5B and flex were were considered.
+[1:21:46] Those are new levels of defense and depth
+[1:21:49] that we didn't have back ten years ago.
+[1:21:52] 20 years ago. And our reflection of
+[1:21:55] actually increases in in defense in depth.
+[1:21:58] And safety margin is a little
+[1:22:00] bit harder to measure. You know.
+[1:22:03] Well done for rake and often do that,
+[1:22:04] but sometimes hasn't even
+[1:22:06] has difficulty doing that.
+[1:22:08] As well, but I think we haven't seen
+[1:22:11] significant reductions in defense in
+[1:22:13] depth in in the applications we've done,
+[1:22:16] so I think it is increased net or
+[1:22:19] or where we were 10 or 20 years ago.
+[1:22:22] My my take.
+[1:22:29] And anything else on that question.
+[1:22:34] If not, we're going to move
+[1:22:36] on to the 4th question Mike.
+[1:22:38] This one was for you,
+[1:22:38] but I really think it applies.
+[1:22:40] I think any of the panelists may
+[1:22:41] have reflections on this one,
+[1:22:42] so I'll start with you and then
+[1:22:44] just let everybody else on the
+[1:22:46] ad so the the 4th question is
+[1:22:48] it is true that risk informed
+[1:22:50] decision making has expanded.
+[1:22:52] However, in recent years it seems
+[1:22:54] that either NRC or industry have
+[1:22:56] cooled off in this expansion on areas
+[1:22:58] like physical security and others.
+[1:23:00] Do you think there's a slowdown due to
+[1:23:02] a blockage that needs to be overcome?
+[1:23:04] Or is the low hanging fruit?
+[1:23:05] No longer available.
+[1:23:09] That's a, that's a very interesting question.
+[1:23:11] I think the. I would say there's still
+[1:23:16] active work going on in deploying,
+[1:23:19] reviewing and deploying,
+[1:23:20] approving the programs that are
+[1:23:21] coming in that I mentioned already,
+[1:23:23] the three advanced risk management programs,
+[1:23:26] and so it may not look like
+[1:23:29] there's a lot of work going on.
+[1:23:32] But I would say there's
+[1:23:33] a lot of production work,
+[1:23:35] and when you look at what's probably
+[1:23:37] taking the oxygen out of the room on
+[1:23:40] a lot of the operating reactors work,
+[1:23:42] it's that of the work of the
+[1:23:45] advanced reactors and the
+[1:23:47] licensing modernization project,
+[1:23:48] which is really strong.
+[1:23:52] More PRA technology dependent framework.
+[1:23:55] There's been some shift in that area,
+[1:23:57] but on the operating fleet you
+[1:23:59] see more of the production.
+[1:24:00] We have had inner actions quite
+[1:24:02] a bit with the owners groups
+[1:24:04] in particular in a few projects
+[1:24:07] that are striking some interest.
+[1:24:09] One of them is in particular.
+[1:24:11] Is there a possibility of looking
+[1:24:14] at how a licensing monetization
+[1:24:16] project framework could be applied
+[1:24:19] to the operating reactors?
+[1:24:21] The LMP.
+[1:24:22] To operating reactors and leveraging some
+[1:24:25] of the insights that are coming out of our
+[1:24:28] Level 3 PRA project which is ongoing work,
+[1:24:30] there is some interest there.
+[1:24:32] How that might shape a level review
+[1:24:35] and work in Chapter 15 space.
+[1:24:39] That's still sort of in its
+[1:24:41] infancy as a as a new concept.
+[1:24:43] We do have other work going on,
+[1:24:45] for example, the risk informed
+[1:24:48] process for evaluations ripe.
+[1:24:51] We do have the first submittal in
+[1:24:53] House that's being actively worked on.
+[1:24:55] Right now, you know,
+[1:24:57] I think when you just start
+[1:24:59] a program like that,
+[1:25:00] you see where it goes,
+[1:25:02] but it's that too is sort of at
+[1:25:04] the at the beginning phases,
+[1:25:05] so there's still a zeal.
+[1:25:07] I definitely see a zeal there.
+[1:25:09] And if I listen to my colleagues
+[1:25:11] over in the security arena,
+[1:25:13] they have some on some recent work in
+[1:25:15] terms of offsite response capability,
+[1:25:18] leveraging flex and risk insights.
+[1:25:20] There's still work there,
+[1:25:22] but I would say it may not garner
+[1:25:25] the visibility that it once had.
+[1:25:27] I mean,
+[1:25:27] our attentions have moved on not
+[1:25:30] judging this one way or another,
+[1:25:32] I just observe these kind of dynamics
+[1:25:34] in the shift and a lot of work
+[1:25:37] with with the advanced new reactor
+[1:25:39] designs that maybe just appears that.
+[1:25:41] Things aren't as active in the wrist side,
+[1:25:43] but I think they're in my
+[1:25:44] perspective they're very active.
+[1:25:49] Other perspectives on that one,
+[1:25:51] and I think this will
+[1:25:52] probably be our last question,
+[1:25:54] so if others have perspectives on,
+[1:25:56] I just like to add one thing in terms of the
+[1:25:59] the the the insights about the security.
+[1:26:02] So I think the the the the comment
+[1:26:03] about the low hanging fruits.
+[1:26:05] It's probably a good good good analogy.
+[1:26:07] If you if you in order to quantify the
+[1:26:09] risk for security at I do think it's,
+[1:26:11] but it's a bit more challenging because
+[1:26:13] trying to quantify the initiating event,
+[1:26:16] it's it's. It's, you know, it's difficult,
+[1:26:17] and so I think the idea that.
+[1:26:19] Maybe it's it's more difficult to
+[1:26:22] to to look at risk from security.
+[1:26:24] From that perspective you know,
+[1:26:26] and so that that's probably a good point.
+[1:26:29] So I would. I would agree with that.
+[1:26:31] I would agree with the question that the
+[1:26:33] the question of that whatever reason so.
+[1:26:41] Their perspectives on that last question.
+[1:26:44] Yeah, I'll I'll jump in.
+[1:26:46] Yeah, I largely agree with Mike.
+[1:26:48] There is opportunity.
+[1:26:50] There's still more lot
+[1:26:51] more activities going on.
+[1:26:53] I think that the implementation of
+[1:26:55] the very low safety significance is
+[1:26:57] your resolution processed and the
+[1:26:59] right process to try and help us
+[1:27:02] dispense with issues of low safety
+[1:27:04] significance quickly and allow our
+[1:27:06] resources to be put back on the things
+[1:27:09] that are more significant are are
+[1:27:11] really important and and still in
+[1:27:14] the early stages of implementation.
+[1:27:17] And there are a number of utilities
+[1:27:20] that are continuing to actively pursue.
+[1:27:22] Some of the more ambitious applications
+[1:27:25] like 5069 and the risk informed
+[1:27:27] completion times and we'll see those.
+[1:27:30] Coming over the coming years
+[1:27:32] on the physical security side,
+[1:27:33] I I agree in principle with
+[1:27:35] Mark that it's very difficult,
+[1:27:37] and I mean I think beyond the state of the.
+[1:27:41] Of the art to quantify safety
+[1:27:45] or security risks.
+[1:27:47] And but that doesn't mean we
+[1:27:49] can't use risk insights.
+[1:27:50] And in a lot of the things we've learned,
+[1:27:53] on the risk informed completion or the
+[1:27:56] risk informed activities to inform our.
+[1:28:00] Security practices,
+[1:28:01] and I think we've started that
+[1:28:04] with looking at off that response.
+[1:28:07] We've started it with looking at
+[1:28:10] other dimensions of the security
+[1:28:11] response that I think can be made
+[1:28:14] more realistic with a complete
+[1:28:15] understanding of the overall plant
+[1:28:17] and its and its capabilities.
+[1:28:19] So I think there's some places to
+[1:28:21] get some benefit there and then,
+[1:28:23] even outside of the reactors,
+[1:28:25] I think there's that risk.
+[1:28:26] Informed thinking can be beneficial
+[1:28:28] on one last thing,
+[1:28:29] we're starting a new initiative on.
+[1:28:32] Using risk insights,
+[1:28:33] not necessarily puree but risk insights
+[1:28:37] in the aging management programs to
+[1:28:39] focus on the things that are safety,
+[1:28:41] significance and put less focus
+[1:28:43] on those that are less safety
+[1:28:45] significant than the overall aging
+[1:28:47] management program and working
+[1:28:49] with NRC on that and expect to
+[1:28:52] see significant benefits there in
+[1:28:54] the in the long term operations.
+[1:28:59] OK, I'm gonna move into some closing remarks.
+[1:29:03] I have only one minute left.
+[1:29:06] Just want to take the opportunity
+[1:29:08] to thank everybody who
+[1:29:09] supported today's panel session.
+[1:29:11] Really appreciate all the panelists.
+[1:29:13] Time I appreciate those of you who
+[1:29:15] are in the audience and participated
+[1:29:17] in the discussion is rich.
+[1:29:19] The questions were great,
+[1:29:21] so thank you for that.
+[1:29:23] Just some some highlights that I
+[1:29:25] picked up from the presentations
+[1:29:26] and some common themes I.
+[1:29:28] I think we got out of today's session.
+[1:29:31] That risk is is graded as upgraded concept.
+[1:29:33] It's multifaceted and that can bring
+[1:29:38] challenges and I think we heard that risk.
+[1:29:40] Informed decision making does
+[1:29:41] allow us to focus on the issues
+[1:29:43] that are most important to safety.
+[1:29:45] I heard today about a lot of tools that we
+[1:29:48] can use to help us make these decisions.
+[1:29:50] Dog talked about PRA shemane.
+[1:29:52] Talk about.
+[1:29:53] Processes and procedures and Mike
+[1:29:55] talk about integrated decision making.
+[1:29:57] To me,
+[1:29:58] those are all tools that we can
+[1:30:00] use to help us make risk informed
+[1:30:02] decisions and use the tools that
+[1:30:04] we have in the best way possible.
+[1:30:07] I heard from your response to the
+[1:30:08] polling questions in the discussion
+[1:30:10] that we have made progress,
+[1:30:11] but there's more to do.
+[1:30:13] And how can we move forward to address
+[1:30:16] those issues where there's still challenges?
+[1:30:19] You know,
+[1:30:20] I think building understanding
+[1:30:21] through through discussions and
+[1:30:23] understanding different perspectives,
+[1:30:24] I heard about issuing guidance to help
+[1:30:27] folks understand how to make those
+[1:30:29] decisions in areas that are challenging,
+[1:30:31] like defense and depth.
+[1:30:34] And I think we heard that overall
+[1:30:36] plant safety has improved and
+[1:30:38] PRA inverse informed decision
+[1:30:40] making have been a part of that.
+[1:30:41] But however there are still
+[1:30:43] uncertainties that exist.
+[1:30:44] We need to kind of step back
+[1:30:46] and look at the big picture.
+[1:30:48] So in closing if you can bring
+[1:30:50] up the contacts lie to you did.
+[1:30:52] Thank you very much.
+[1:30:53] There were a few audience and questions
+[1:30:56] so the contact information for our
+[1:30:59] session coordinators is up on the slide.
+[1:31:02] So any unanswered questions will
+[1:31:03] be sent to these coordinators.
+[1:31:05] I encourage you to follow up
+[1:31:07] with them to get the answers to
+[1:31:09] any questions that you have that
+[1:31:10] were not answered today.
+[1:31:12] And with that I'm going to close
+[1:31:13] this session and tell you to have a
+[1:31:15] wonderful evening and we'll see you tomorrow.

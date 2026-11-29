@@ -1,0 +1,883 @@
+YouTube transcript
+Video ID: klzVc1BDzsE
+Language: en
+Captions: auto-generated
+
+[0:00] Australia's electricity demand could
+[0:01] nearly double by 2050. A large part
+[0:04] because of data centers. Our social
+[0:06] media feeds, chat bots, and Google
+[0:08] searches rely on them, and data centers
+[0:10] require a reliable source of energy.
+[0:12] That's why tech companies around the
+[0:13] world are investing in nuclear power to
+[0:15] meet the energy challenge. Recently,
+[0:17] Microsoft announced it's restarting a
+[0:19] reactor at 3M Island. Google is spending
+[0:22] around 21 billion Australian dollars in
+[0:25] nuclearpowered Finland. and Meta
+[0:27] announced a nuclear deal for potentially
+[0:29] over 20 small modular reactors.
+[0:31] Meanwhile, nuclear power is banned in
+[0:33] Australia, preventing it from helping us
+[0:35] meet our AI energy challenge. Today, I'm
+[0:38] talking to Dr. Sarah Lley, an energy
+[0:40] analyst who runs RPG Insights, who
+[0:42] studied nuclear physics and the former
+[0:44] head of energy supply for Camber data
+[0:46] centers about why other countries are
+[0:48] choosing to power their data centers
+[0:50] with nuclear power and the opportunity
+[0:52] that exists in Australia. My name is
+[0:54] Will Shackle and I'm the founder of
+[0:55] Nuclear for Australia. I hope you enjoy
+[0:57] this conversation. Well Sarah, thank you
+[1:00] for joining me today. You've almost got
+[1:02] the perfect background for this
+[1:04] discussion having studied in nuclear and
+[1:06] worked in the energy system space as
+[1:09] well as the data center industry. Can
+[1:11] you just give our viewers a bit of a
+[1:13] background of your experience? So my um
+[1:18] experience in energy it really actually
+[1:20] starts in really early on in the uranium
+[1:23] sector um following um studying physics.
+[1:27] I went into that sector for a while and
+[1:30] um uh following that uh I worked in the
+[1:33] electricity sector um basically since
+[1:36] 2015
+[1:38] um and worked for a number of different
+[1:40] retailers and energy companies um with
+[1:44] renewable energy assets and other types
+[1:46] of assets and uh yeah managing their
+[1:49] energy portfolios.
+[1:50] >> What actually is a data center? Why are
+[1:53] we all talking about them now? It's not
+[1:55] that long ago that um companies used to
+[1:58] have all of their data and all of their
+[2:00] processes going on in usually what would
+[2:02] be a server room, which is a a room
+[2:05] where the computers sort of sat. Um it
+[2:07] might be a bit noisy and humming and
+[2:09] whatever. Um and this over time um
+[2:13] became a bit unruly because uh you
+[2:15] really need to keep your data secure. Um
+[2:18] you you really need uh 100% uptime for a
+[2:21] lot of processes etc. And so um uh not
+[2:25] that long ago really in the scheme of
+[2:27] things uh dedicated facilities started
+[2:30] to be built for that purpose. And so a
+[2:32] lot of corporates would move their
+[2:34] computing um into these dedicated
+[2:37] facilities um so that there's uh
+[2:41] extremely reliable electricity supply,
+[2:44] cooling, etc. security.
+[2:47] And so that's how it sort of started and
+[2:50] u that was the cloud-based computing and
+[2:53] so almost everything we do if we're
+[2:55] doing something on our phone or
+[2:57] interacting with a bank or any kind of
+[2:59] government organization
+[3:01] uh almost all well basically always
+[3:03] processes are going to be going on
+[3:04] inside these data centers.
+[3:07] uh more recently with the the last
+[3:10] couple of years what's happened is um
+[3:13] that there's been really rapid
+[3:16] developments you would say in computing
+[3:18] power and computing speed uh and this is
+[3:22] this has meant that um there's this
+[3:24] whole set of other things that we can do
+[3:26] now with u compute uh which is commonly
+[3:30] known as AI artificial intelligence but
+[3:32] basically uh what it represents is this
+[3:36] powerful ability to compute rapidly. Uh
+[3:39] we would know this from sort of uh
+[3:43] Microsoft copilot or chat GBT or these
+[3:46] kinds of large language models and how
+[3:49] quickly they respond. That's due to this
+[3:51] rapid compute and of course this this
+[3:54] because there is so much compute going
+[3:56] on um this needs larger data centers
+[4:00] using more energy etc. I I guess there's
+[4:03] a lot of uh topics that come to mind
+[4:05] when people think of data centers, but
+[4:08] one of the big ones is becoming energy.
+[4:11] How do data centers actually use energy
+[4:14] and why are they using so much of it?
+[4:16] Data centers like uh almost all other
+[4:19] energy loads are connected to the grid
+[4:21] connected to the power system and
+[4:25] you know earlier on when we were using
+[4:27] these cloud-based sort of computing
+[4:29] predominantly they were sort of
+[4:31] typically sort of tens of megawatt uh
+[4:34] and now that we're moving into this new
+[4:36] phase of AI the data centers are getting
+[4:38] much larger really hundreds of megawatt
+[4:41] facilities and they're still uh thus far
+[4:45] connecting to the grid, which is a
+[4:47] sensible option. There's there's um a
+[4:51] significant amount of reliability that
+[4:53] just comes from being connected to a
+[4:54] power system, a large power system, uh
+[4:58] like Australia's national electricity
+[5:00] market. And so um the even the the wave
+[5:04] that we're seeing now of the larger data
+[5:06] centers, they're connecting into the
+[5:07] grid, but they will also typically have
+[5:10] um on-site backup just in case the grid
+[5:14] has um issues if there's um a blackout
+[5:17] or a brownout uh that they've got their
+[5:20] own supply that they can switch to so
+[5:22] that they can provide that reliability
+[5:24] for uh the their customers. And when
+[5:27] we're talking, you know, in the hundreds
+[5:29] of megawatts or even in the thousands
+[5:32] becoming a gigawatt, can you put into
+[5:34] perspective just how much energy are we
+[5:36] talking about? I mean the the largest of
+[5:40] the facilities that are sort of being
+[5:42] proposed and approved now in Australia
+[5:44] are up to um so there's one I'm thinking
+[5:47] of in particular that's 500 megawatt in
+[5:50] Western Sydney and that is um if you
+[5:54] think about a um a coal fire power plant
+[5:57] you might have for example 2 gawatt so
+[5:59] you might have four times as much as
+[6:01] that in one place but even within that
+[6:04] coal plant the individual units might be
+[6:06] around that size. So, we're talking
+[6:09] about a really large generator um
+[6:12] equivalent
+[6:13] um uh when we're talking about a 500
+[6:16] megawatt data center. These are like a
+[6:18] small city.
+[6:19] >> In addition to uh the huge energy
+[6:21] demands of data centers is actually uh
+[6:24] the unique energy requirements of data
+[6:27] centers. How do they compare to other
+[6:30] energy users?
+[6:31] >> So, a key difference is in the um
+[6:34] consumption profile. So usually with say
+[6:39] for example a home or residential load
+[6:41] what you'll see is this this very
+[6:42] typical pattern that it follows each day
+[6:45] which is the behavior of humans which is
+[6:47] that we wake up we use a bit more
+[6:49] electricity when we're doing things in
+[6:50] the morning. Um maybe we've got solar
+[6:53] panels and our consumption in terms of
+[6:56] grid facing consumption drops off or
+[6:58] disappears. Uh and then often the sun
+[7:01] goes down people are doing lots of
+[7:02] things again and so you see it go up. So
+[7:04] you've got this kind of pattern that you
+[7:07] see. It varies with the weather but it
+[7:10] is um but is always sort of a pattern.
+[7:12] Uh whereas with data centers to think
+[7:16] about the way they consume you really
+[7:18] under need to understand the cost stack
+[7:21] in terms of what's what is um the
+[7:25] investment going into a data center and
+[7:27] how are they making money basically from
+[7:30] that investment. Now there's actually a
+[7:33] huge amount of investment that goes into
+[7:36] building a data center itself uh like
+[7:38] the physical um building if you like and
+[7:41] all the infrastructure which is really
+[7:43] quite high-tech because it's got a it's
+[7:45] it needs to be able to do sophisticated
+[7:48] sort of cooling and also provide this
+[7:50] reliability of electricity. So there's a
+[7:53] lot of uh a lot that goes into that and
+[7:55] that's of the order of sort of billions
+[7:57] of dollars for a a large data center.
+[8:00] But then even more than that is the
+[8:03] investment that goes into in terms of
+[8:06] say for example AI computing the chips.
+[8:09] [laughter]
+[8:09] These are extremely uh valuable. You
+[8:12] might have heard of Nvidia chips. Um
+[8:14] they're powerful processing units but
+[8:16] they cost a lot of money. And so when
+[8:20] you're investing all of this in in the
+[8:22] building, in the infrastructure and the
+[8:24] potentially you're doing an energy
+[8:26] investment as well, hopefully you are um
+[8:28] and the chips. So you're doing all this
+[8:30] investment. You don't want to sit there
+[8:33] idle or um not being used efficiently.
+[8:37] Really what you would like is um to to
+[8:40] return get a return on investment is you
+[8:42] want to be uh using those um
+[8:45] continuously. And actually that is
+[8:47] exactly what you see when you're um
+[8:51] running data centers. When you're
+[8:52] looking at data center loads, you see
+[8:54] that they will typically run flat. It's
+[8:56] we call it base load. Just that's the
+[8:58] type of electricity it's called. Um
+[9:01] there's little small amount of change if
+[9:03] it's a really really hot day. But
+[9:05] actually in the scheme of things, it's
+[9:07] even then still pretty flat because most
+[9:10] of the task is actually the the the
+[9:14] computers themselves are would otherwise
+[9:16] get hot if you didn't cool them down. So
+[9:19] um even the external world is not so
+[9:21] much of a effect. It's more the effect
+[9:23] of the computers themselves.
+[9:25] >> Sarah, what are the real world
+[9:26] consequences of data center energy
+[9:28] demand not being met?
+[9:31] >> Yeah. So there's two major implications
+[9:33] I think and one is um obviously
+[9:37] disruptions. So for all the services
+[9:40] that we enjoy now um uh so much of it
+[9:45] involves uh data basically um being um
+[9:50] computed and being live. Uh so
+[9:52] everything like from from banking from
+[9:56] imagine if you didn't know where all the
+[9:58] planes were in the sky around Sydney
+[10:00] airport. um or you know you can imagine
+[10:02] lots and lots of areas where actually
+[10:04] we're we're doing things in computers
+[10:06] now. we're not um we're not uh kind of
+[10:11] um so mechanical as we used to be. And
+[10:14] so things like banking, things like um
+[10:18] uh databases like Centerlink or Defense
+[10:20] Department or those sorts of things uh
+[10:23] require that reliability for continuity
+[10:27] um and uh not having disruptions.
+[10:30] But then there's there's also if you're
+[10:33] doing things in AI and you are you are
+[10:37] um
+[10:39] computing something there's a cost
+[10:41] associated with that um and if the
+[10:45] process is disrupted typically
+[10:48] um with these types of processes which
+[10:51] involves basically using what's really
+[10:53] like a big brain a data center that is
+[10:57] um computing in one location if it's
+[11:00] disrupt disrupted. If that brain is
+[11:01] disrupted, it has to start that thought
+[11:04] process again.
+[11:06] So, um there's a there's a cost
+[11:08] associated with um loss of reliability
+[11:11] for that kind of data center.
+[11:13] >> Australia seems to really be shaping up
+[11:15] to be a major destination for data
+[11:18] center investment. It seems like one of
+[11:20] our politicians is in the US every
+[11:23] second week now uh with new deals being
+[11:25] announced. Why does Australia look like
+[11:27] it's going to have this data center
+[11:30] investment?
+[11:31] >> So I would say there's a few things that
+[11:33] that are very attractive about Australia
+[11:36] particularly for um those investors
+[11:39] which are largely from the US and one is
+[11:42] that um we are a jurisdiction where
+[11:45] there's a lot of trust there's a lot of
+[11:47] common values um there is very low
+[11:50] sovereign risk. So, in terms of, you
+[11:54] know, if you're putting something that's
+[11:55] really important to you and you're
+[11:57] choosing a country, Australia is a good
+[11:59] pick, um, from the point of view of the
+[12:01] US. Um, historically, we've always been
+[12:03] a good pick and it's not the first time
+[12:05] they've, uh, chosen us as a a place to
+[12:09] host things. So, that's one element. The
+[12:13] other part of it is that if you look
+[12:15] around at the possibilities around the
+[12:17] world, um, you know, we we're quite
+[12:20] sometimes we're quite hard on ourselves
+[12:22] in terms of our energy policies and all
+[12:24] that sort of thing and the kind of the
+[12:26] culture wars and all the things that
+[12:28] have gone on. But so far we've actually
+[12:31] had a um relatively reliable and very
+[12:35] robust grid. So we actually have a
+[12:38] history of um high reliability which
+[12:41] other countries don't all have. Some of
+[12:43] our neighbors in Southeast Asia don't
+[12:46] have that history of high reliability
+[12:49] um and processes and all the rest of it
+[12:51] that we do. Um and then I suppose the
+[12:55] other the other part of it is that
+[12:57] inherently now there's a lot of rhetoric
+[13:00] around oh Australia's sunny and windy
+[13:03] and that sort of thing. That's not
+[13:04] really true when you compare it to the
+[13:06] US. We're kind of on a par. Like Texas
+[13:09] is just as sunny and windy as anywhere
+[13:11] in Australia. So there's not really
+[13:14] that's a bit of a myth that we're a
+[13:16] superpower in terms of renewable energy.
+[13:19] But we do have, you know, pretty good
+[13:20] solar. And um more relevantly I think
+[13:25] from the perspective of reliability we
+[13:28] have more uranium uh and access to the
+[13:31] possibility of nuclear power in the
+[13:34] future. So there's all these energy
+[13:36] strengths that Australia has inherently.
+[13:40] Admittedly, some of them are dormant, as
+[13:43] you're well aware, and we haven't um for
+[13:45] example yet overturn the ban on nuclear,
+[13:48] but you can see that if we did in the
+[13:50] long term for that sector, this is a
+[13:53] perfect destination because we're not
+[13:55] going to run out of energy. And one of
+[13:58] um the specific news stories that's
+[14:00] emerged recently, the ABC reported
+[14:04] earlier this year that Enthropic alone
+[14:06] in the long term was having discussions
+[14:08] with the government of up to 20 gaw
+[14:12] compute in Australia. To my
+[14:15] understanding that would be around half
+[14:16] of Australia's grid at full utilization.
+[14:20] These are really significant deals.
+[14:22] >> Yes. So, I think when I look at this, I
+[14:26] think it's important not to see it as
+[14:28] getting 20 gaws of load all on day one
+[14:31] because that's not I'm sorry, Anthropy,
+[14:34] but we can't do that. We don't have it.
+[14:37] Um, but to think about it as in how they
+[14:40] would probably think about it is that
+[14:41] you um build this up over time. And this
+[14:44] is a long-term proposition because AI is
+[14:48] not something that's going to go away.
+[14:50] It's it's something that's going to get
+[14:52] bigger. And we all we already know that
+[14:54] there's a there's a huge question over
+[14:57] how quickly it'll grow. But it's not
+[14:59] really a question at all that this is
+[15:01] going to grow. So if you're thinking
+[15:03] strategically and long-term,
+[15:06] then this is worth considering. How
+[15:09] would we possibly meet 20 GW of extra
+[15:13] 247 demand? Because again, they're not
+[15:17] going to be investing in all these um
+[15:20] buildings and all this infrastructure
+[15:23] and with all these chips, you know,
+[15:25] however many tens of billions of dollars
+[15:27] of it's probably more of um hundreds of
+[15:30] billions of dollars of of kit that
+[15:33] they're looking at investing in. You're
+[15:35] not going to uh do all that if you if if
+[15:38] the energy is not there. You've got to
+[15:39] you've got to do both. um they don't
+[15:42] want stranded assets [laughter] and
+[15:44] there's no interest in in them sort of
+[15:46] crashing our grid. They're going to want
+[15:48] it to be supplied.
+[15:49] >> What's the current state of play with
+[15:51] Australia's energy transition as we
+[15:53] confront this next frontier with data
+[15:56] centers?
+[15:56] >> Yeah, sure. Well, I think when we first
+[15:59] started adding in solar and wind into
+[16:01] the system, it actually went quite well
+[16:04] in Australia because we had this really
+[16:06] robust electricity system already there
+[16:09] existing that could back up the wind and
+[16:11] solar and does back up the wind and
+[16:13] solar when it's not sunny and windy. So,
+[16:16] uh, initially when you're first adding
+[16:18] in some wind and solar, it actually uh
+[16:21] isn't too hard to do. there was a fair
+[16:23] bit of subsidy involved but um it got to
+[16:27] a point where it was sort of got to a
+[16:29] point where in theory it could have been
+[16:30] added without subsidy.
+[16:32] However, as we've moved through this
+[16:35] process,
+[16:36] um because these intermittent sources
+[16:40] tend to generate at the same time, like
+[16:43] uh you know, when the sun comes up, all
+[16:45] of the solar farms and all of the
+[16:47] rooftop solar all wants to generate all
+[16:50] at the same time. And there's not really
+[16:52] that much demand there for it. Like,
+[16:55] it's already well and truly being
+[16:56] accommodated. And then you start to go
+[16:59] into really a situation of over supply.
+[17:02] over supply. You think, well, that
+[17:04] doesn't matter for reliability, but what
+[17:06] it matters for is it matters for
+[17:08] investment because um when you have a
+[17:11] situation of over supply, even if it's
+[17:13] only in certain times of the day, when
+[17:15] it's sunny or when it's windy,
+[17:18] uh it drives down the spot prices for
+[17:21] those types of generation. But that
+[17:23] means the next person who comes along
+[17:25] who was thinking about building a solar
+[17:27] farm is now going to think twice because
+[17:29] they're not going to be earning much
+[17:30] money in the spot market and they're
+[17:33] going to struggle to find somebody to
+[17:35] buy an offtake for that because the
+[17:38] prices in the solar hours have
+[17:39] collapsed. There's too much generation
+[17:42] at that time. So then what we've seen
+[17:45] with the market in Australia is that
+[17:49] over time it has become more and more
+[17:52] difficult for developers, investors,
+[17:56] basically boardrooms around the country
+[17:59] to make that decision of final
+[18:01] investment decision to commit to
+[18:03] building these types of assets. And so
+[18:05] we've really seen this whole process
+[18:08] pretty almost grind to a halt in some
+[18:11] areas. and get to the point where the
+[18:14] government's really trying to assist as
+[18:16] much as they can. They've introduced the
+[18:19] capacity investment scheme. Um there's
+[18:21] other schemes, statebased schemes, um
+[18:24] government underwriting, all of this
+[18:26] kind of thing. And even that even those
+[18:29] schemes are struggling because there's
+[18:32] now a pretty hefty a pretty big gap
+[18:36] between uh the value of of the energy
+[18:39] that these assets will produce in the
+[18:41] market and the cost of them. There's a
+[18:44] there's this big gap there that needs to
+[18:46] be bridged.
+[18:48] So what that means is that over the last
+[18:51] sort of 10 years or so, we've seen that
+[18:54] that um yes, we've brought in wind and
+[18:57] solar, but really we haven't been
+[18:59] bringing in anything to back it up. Uh
+[19:02] only really what we've been doing is
+[19:04] closing the things that back it up. So
+[19:06] closing the dispatchable generation.
+[19:09] And because this is um obviously a
+[19:13] serious problem, uh there's been efforts
+[19:16] to to do something to do to to underrite
+[19:19] batteries cuz at least batteries are
+[19:21] sort of notionally going to produce at
+[19:24] the right time, but batteries go flat
+[19:27] and and you can only charge the
+[19:29] batteries if there's uh generation to
+[19:32] charge them off. So you're again you're
+[19:33] relying on the weather there. Hence the
+[19:36] situation now is really we've got this
+[19:39] market design um and we've got this sort
+[19:43] of setup that used to work when we
+[19:45] everything was dispatchable and
+[19:48] everything was competing on the same
+[19:49] sort of footing. Um and we've got now a
+[19:53] situation where that design doesn't
+[19:54] work. So our market really isn't
+[19:56] incentivizing new generation of any
+[19:59] type.
+[20:00] And meanwhile,
+[20:02] uh, the coal assets and gas assets, the
+[20:06] original sort of dispatchable system
+[20:08] that was there is getting older and does
+[20:11] need not only replacing, but it needs to
+[20:13] be grown uh for these data centers. Um,
+[20:17] so that's the situation we're in now
+[20:19] where we really need to um make
+[20:22] significant changes in the the way that
+[20:25] we decide what to build. So, one of the
+[20:29] major concerns that people have about
+[20:30] data centers is what impact they'll have
+[20:34] on their power prices. How can that
+[20:37] question be addressed?
+[20:39] >> I think this is really about supply
+[20:42] demand balance. Um, so but it's not just
+[20:46] supply demand balance like any old time
+[20:49] of the year. It's supply demand balance
+[20:52] in real time. So while the government
+[20:55] has said, "Oh yes, if you add
+[20:59] um
+[21:00] 100% renewables by volume, then you can,
+[21:04] you know, add a data center, they're
+[21:06] sort of push that." It doesn't really
+[21:09] work that way because if you add a like
+[21:11] for like of volume of say wind farms and
+[21:14] data centers, what you will end up with
+[21:17] is that when it's windy, you've got way
+[21:20] more than you need. And then when it's
+[21:22] calm, you don't have any. So it isn't um
+[21:26] even if the volumes match, it isn't a
+[21:28] realtime match. And so if you were to do
+[21:31] that, that would actually drive up the
+[21:32] price of electricity. The reason being
+[21:35] is that the supply of electricity when
+[21:37] it's not windy hasn't been addressed. So
+[21:40] you've added this load, but you haven't
+[21:43] addressed that problem of those gaps
+[21:45] when it's not windy, the wind lulls,
+[21:47] etc.
+[21:48] So it depends on how you um meet the
+[21:51] requirement. But if you add generation
+[21:54] that matches the load profile of the
+[21:57] data center you're adding then in most
+[22:00] cases I think what you'd actually see is
+[22:01] actually prices will drop because the
+[22:05] again the the um the grid is being
+[22:08] better better utilized than it currently
+[22:10] is because at the moment a lot of our
+[22:13] usage is is um very shaped. It's very
+[22:17] intermittent. It's very fluctuating.
+[22:19] Whereas a data center will use
+[22:21] continuously. So it will get you better
+[22:23] utilization rates from the system.
+[22:26] >> And I think it's then really interesting
+[22:28] to say look at what some other countries
+[22:30] are doing when facing their energy
+[22:32] challenges with this rising demand
+[22:34] that's coming from AI. Can you Sarah
+[22:37] just describe the nuclear renaissance
+[22:39] we're seeing particularly from tech
+[22:41] companies as they choose nuclear as part
+[22:44] of the energy mix to meet uh demand from
+[22:46] data centers? Yeah, I think the US has
+[22:49] sort of um tried the same thing as
+[22:51] Australia in in some respects in that
+[22:56] um they could see a pathway to quickly
+[23:00] adding some wind and solar into the
+[23:02] system and thereby, you know, displacing
+[23:05] some of the fossil fuel burning. And
+[23:07] they did that and we've done that and
+[23:09] we've managed to reduce some of the
+[23:10] fossil fuel burning, you know, over a
+[23:13] relatively short time frame uh with
+[23:15] solar and wind.
+[23:17] uh especially rooftop solar by the way
+[23:19] has done a lot of heavy lifting but as
+[23:22] mentioned before this is a process that
+[23:25] it's not a linear process. You can't
+[23:27] keep doing the same thing and expect the
+[23:30] same uh result that you would it would
+[23:32] continue to work just because of the
+[23:34] nature of demand versus supply.
+[23:38] So, you know, both the US and Australia
+[23:41] have gotten to this point where we've
+[23:43] realized hopefully people are realizing
+[23:46] that with wind and solar, we can uh
+[23:48] intermittently decarbonize to an extent,
+[23:52] but it has limitations. And if you want
+[23:55] to do deep decarbonization, 24/7
+[23:58] decarbonization,
+[24:00] um, and also have a reliable energy
+[24:02] system, that's when you need uh actually
+[24:06] a source of generation, which you know,
+[24:08] if you're if you're lucky and you've got
+[24:10] hydro, you can use hydro, but in
+[24:12] Australia, we don't, and much of the US,
+[24:15] they don't as well. So what you see
+[24:17] there is the US is very much picking up
+[24:19] on nuclear now and investing heavily in
+[24:22] nuclear including particularly the tech
+[24:24] sector where you've seen all the big
+[24:27] tech companies um with data center plans
+[24:30] they're all basically signing contracts
+[24:33] for nuclear to be built um and even some
+[24:37] in some cases
+[24:39] historically retired nuclear to be
+[24:41] brought back online. And what are the
+[24:43] attributes of nuclear power that makes
+[24:46] it well suited to data center energy
+[24:49] demand?
+[24:50] >> You know, if you look through the the
+[24:53] commitments and the historical sort of
+[24:56] actions taken by the tech sector, there
+[24:59] is and has been this um genuine seeking
+[25:03] to um to find clean energy sources. uh
+[25:08] they've they've actually invested a lot
+[25:10] in wind and solar um over the years uh
+[25:14] and and I think you know with nuclear
+[25:17] they're keen on that. They're also uh
+[25:19] just broadly a very pro-uclear sector
+[25:22] like they're not um they're not
+[25:24] technophobic in any way. They're the
+[25:26] tech sector [laughter]
+[25:27] so they're okay with u this this area of
+[25:30] technology. They like it. Um and in
+[25:34] terms of their actual energy needs, it's
+[25:37] very well suited because um they're
+[25:41] talking about building and they are
+[25:43] building loads uh that that are base
+[25:45] load. So their base load uh requirement
+[25:49] for electricity and nuclear of course is
+[25:53] able to provide a base load supply. It
+[25:55] can be 24/7 365.
+[25:58] And so, you know, this is like um a
+[26:02] perfect match. It's like we used to have
+[26:03] we would build a smelter and a coal
+[26:05] plant and in the in the old days that
+[26:07] was like you're on, you're on,
+[26:09] everybody's on. It's it's fine. We're
+[26:11] we've got a contract between us. Similar
+[26:13] sort of thing with um tech sector and
+[26:15] nuclear. Now, it's like the same type of
+[26:19] load profile and it's also clean. So
+[26:23] that's the you know important to them
+[26:26] and important to their customers I
+[26:28] should add as well.
+[26:30] >> Sarah at the moment the government is
+[26:31] suggesting that uh data center companies
+[26:34] are going to have to provide their own
+[26:35] energy and that they have a strong
+[26:37] preference for that to be renewable
+[26:39] energy. What challenges do you think
+[26:41] will emerge if this current approach is
+[26:45] taken and nuclear power isn't included
+[26:47] as an option in Australia for data
+[26:50] centers? It's quite concerning um that
+[26:54] the government are sort of um I think
+[26:58] very much wanting to uh hit targets that
+[27:02] they've set or or not even hit them but
+[27:03] just move vaguely towards them.
+[27:06] [clears throat] And so things initiative
+[27:08] like like this of being extremely
+[27:10] prescriptive
+[27:11] around what a particular energy consumer
+[27:15] must contract from the market. uh this
+[27:19] is I think really trying to push a
+[27:22] particular
+[27:23] uh
+[27:25] outcome um because the market itself was
+[27:29] not going to deliver that outcome. So
+[27:31] this is a way of trying to force it. Um
+[27:34] however
+[27:36] I don't think that it's
+[27:39] I don't think it's a solution to for the
+[27:42] industry for the data center sector or
+[27:44] for particularly their clients their
+[27:46] customers. It's not really a solution um
+[27:49] that will um protect I well I should say
+[27:55] protect really the interests of of other
+[27:57] consumers because as mentioned if you
+[28:01] don't provide uh electricity that's 24/7
+[28:06] um to match with a 24/7 load you're
+[28:08] probably going to see prices go up. And
+[28:11] so pushing for uh this sector to to do
+[28:15] exactly this is like pushing them to
+[28:18] become very unpopular.
+[28:20] Uh so they're already got enough enough
+[28:23] concerns there as they are cuz there's a
+[28:25] broader you know fears of AI and and
+[28:27] there are some local um issues as well
+[28:30] with some of the sighting of of data
+[28:32] centers. They have to be really careful
+[28:33] where they site them. So if you put all
+[28:36] that together, you know, adding this
+[28:37] extra layer of forcing them to contract
+[28:40] only really with intermittent supplies,
+[28:44] um I see it as like it's probably going
+[28:47] to be have a negative impact on the
+[28:49] sector and reduce opportunity for
+[28:52] Australia in this sector. Um keeping in
+[28:56] mind a lot of the data center companies
+[28:58] in Australia and the big ones, they're
+[29:00] actually Australianowned, fully
+[29:02] Australian employees, etc. So it is an
+[29:05] Australian industry uh and there's
+[29:07] potential for more of it to become you
+[29:10] know other parts of the supply chain to
+[29:12] become uh local as well. So yeah I don't
+[29:16] think this is a sensible path. I
+[29:20] understand why they're doing it cuz
+[29:21] they're trying to force a certain
+[29:23] outcome but I don't think it is a good
+[29:25] path for the energy system which needs
+[29:29] 24/7 power. And look, I I think we both
+[29:32] agree that decarbonization in Australia
+[29:34] is incredibly important, but you know,
+[29:36] if you believe in that, then surely you
+[29:39] would allow nuclear power as an option
+[29:41] as well to power data centers. It makes
+[29:43] absolutely no sense to me. But I guess,
+[29:46] you know, the next question then becomes
+[29:48] Sarah, we're seeing obviously a lot of
+[29:50] the data center companies not only
+[29:52] talking about nuclear, but investing now
+[29:54] in the tens of billions of dollars into
+[29:56] it overseas, but we're not seeing that
+[29:58] in Australia. An obvious reason is
+[30:01] because nuclear power is prohibited
+[30:04] federally but also at the state level.
+[30:06] What what do you think you know is there
+[30:08] anything beyond that that is also
+[30:10] preventing data center companies from
+[30:13] being more active and vocal uh in the
+[30:16] nuclear advocacy space here.
+[30:19] I think for the tech sector when they
+[30:21] look at Australia I think it's for them
+[30:23] it's a matter of timing like they look
+[30:25] at us and I mean oh I I hate to say this
+[30:30] but we've been described as a basket
+[30:32] case
+[30:33] and
+[30:35] obviously [clears throat]
+[30:36] you know not in not in public not
+[30:39] outwardly but just like what are these
+[30:41] guys doing kind of thing and it's a
+[30:45] matter of it's seen as a matter of time
+[30:47] before eventually oh yeah they're going
+[30:49] to work it out that they really need
+[30:51] firm power. You know, they can't keep
+[30:52] just building wind and solar and
+[30:54] batteries and expect the grid to keep
+[30:57] working and expect to, you know, service
+[30:59] these large loads. Uh so you know in
+[31:04] terms of uh tech sector companies from
+[31:08] the US being open about the possibility
+[31:10] of Australia adding nuclear um or
+[31:14] lifting the ban on nuclear. Um I think
+[31:17] they're probably uh deliberate, you
+[31:20] know, they're being diplomatic because
+[31:23] the current sort of narrative really
+[31:26] among um government and even some of the
+[31:29] state governments is uh you know it's
+[31:33] very it's kind of like
+[31:36] it's pregnant but it's not it's just not
+[31:39] there yet. it's not um yeah people
+[31:42] aren't uh openly kind of coming coming
+[31:46] out and um showing their cards. Uh this
+[31:49] is also true by the way in the energy
+[31:50] sector. There's a there's a lot of
+[31:52] senior people within the energy sector
+[31:55] that I've come across in my time which
+[31:59] behind close you know in in um Chattam
+[32:02] House rules they're very supportive yet
+[32:05] they'd love to build a nuclear power
+[32:06] plant um but when it comes to what are
+[32:09] they allowed to say to the media and
+[32:11] what are they going what are they going
+[32:12] to sort of outwardly project they're
+[32:13] going to be diplomatic and say all the
+[32:16] right things and just wait until people
+[32:19] work it out and it's like it's it's
+[32:22] frustrating I'm sure for you but
+[32:24] [laughter]
+[32:24] this is this is how it rolls at the
+[32:27] moment and
+[32:28] >> I think that's why it's so important
+[32:29] that we continue to you know break away
+[32:32] at the nuclear taboo that you know
+[32:34] people can start talking up about it I
+[32:36] think credit is owed to Craig Scroggy
+[32:39] the boss of next DC a very well-known
+[32:42] data center company in Australia he is
+[32:44] always been outspoken about this and uh
+[32:47] about the need for nuclear in Australia
+[32:49] do you think that nuclear can be
+[32:52] deployed in time to meet Australia's
+[32:55] electricity demand particularly now that
+[32:57] there's developments with micro reactors
+[33:00] which have just achieved criticality and
+[33:02] demonstrated vision in the US already
+[33:05] and then small modular reactors which
+[33:07] are being deployed uh by the end of the
+[33:10] decade and into the early 2030s. Yeah,
+[33:14] this is a really interesting one because
+[33:16] I think actually really it's the it's a
+[33:20] um a line of the anti-uclear movement
+[33:23] that's been around for many decades
+[33:25] where that where even you know there's
+[33:26] there's uh 20 years ago you got people
+[33:29] saying you know nuclear takes too long
+[33:31] we can't do nuclear this is 20 years ago
+[33:34] um or more probably 30 40 years ago even
+[33:37] it's a common thing that that gets said
+[33:39] as a way of of trying to trying to stop
+[33:41] it trying to say uh no to it. Um it's a
+[33:46] blocker. But the thing about it is if
+[33:48] you actually look at the electricity
+[33:50] system and you look at the history of
+[33:52] how does it evolve, what happens is or
+[33:54] what should happen is that we're
+[33:56] continuously building new things and
+[33:59] we're continuously retiring old things.
+[34:02] So for example,
+[34:04] most of the wind farms actually easily
+[34:07] most of the wind farms if not all of
+[34:09] them that we have now
+[34:12] uh will be retired by 2050. So we will
+[34:15] have had to have built new things. Same
+[34:17] with the solar farms. They'll all be
+[34:19] retired. The ones that we've built so
+[34:21] far I'm talking about. And likewise you
+[34:24] know the coal plants that we built a
+[34:26] long time ago like your lawn that's at
+[34:29] some point going to need to retire. We
+[34:31] might not be able to retire it in 2028.
+[34:33] This is a Victorian one. Um but at some
+[34:36] point we will. And uh that's true of all
+[34:39] of those units. To say you're not going
+[34:43] to build something because it's not
+[34:46] finished in 2030 or in 2035 or whatever
+[34:50] your date is. If you're worried about a
+[34:52] certain date,
+[34:54] that's crazy because it's a power
+[34:57] system. It's big. there's a continuous
+[35:00] process of change and so it is going to
+[35:04] slot into that process of change. You
+[35:07] know, we didn't unfortunately
+[35:10] um say no, we're not going to build
+[35:12] Snowy 2.0 because it takes too long.
+[35:15] Arguably, you know, it t it's taking
+[35:17] longer than a nuclear power plant and
+[35:19] obviously it's not a firm 24/7 source.
+[35:22] It's a it's a storage device. Um
+[35:26] however, and it's a very expensive one.
+[35:28] However, this process of continuous
+[35:30] change means that at any point if we
+[35:34] lift the ban and start building
+[35:36] reactors, there's going to be a purpose
+[35:38] for them uh when they're completed. And
+[35:42] you know, there's not a cut off when the
+[35:44] grid ends and we don't need electricity
+[35:46] anymore,
+[35:48] especially not now with all these data
+[35:49] centers.
+[35:50] >> And that's sort of a nice way to finish
+[35:52] off the discussion. And uh if anyone
+[35:55] would like to learn more about uh the
+[35:57] data center issue and how nuclear could
+[36:00] be really good solution providing the
+[36:02] energy required for them, I'd really
+[36:04] encourage you to read the submissions uh
+[36:06] Sarah helped us write into the uh
+[36:09] artificial intelligence uh inquiry and
+[36:12] as well as the separate data center and
+[36:14] artificial intelligence inquiry uh in
+[36:16] the federal Australian parliament.
+[36:18] Sarah, I believe you'd be available and
+[36:21] uh if you were invited, be happy to
+[36:24] present evidence uh to either of those
+[36:26] current inquiries. And thank you so much
+[36:28] for all of your time, Sarah. Like I said
+[36:30] at the start, you're probably the best
+[36:32] person to speak to about the opportunity
+[36:35] nuclear can pro provide to help meet the
+[36:38] energy demands of data centers in
+[36:40] Australia. But just more broadly as
+[36:41] well, talking about what's going on in
+[36:43] our energy system. I think uh you're
+[36:45] really good at articulating some of
+[36:47] these really complex it's a obviously
+[36:50] very complex system um but I think
+[36:52] everyone would agree after listening to
+[36:54] this conversation that uh they you know
+[36:56] will come out of it having understood a
+[36:58] lot more so I'm really appreciative for
+[37:00] that and uh all of the work that you've
+[37:02] done uh advocating for nuclear power
+[37:05] particularly in some of those small
+[37:06] rooms uh breaking the nuclear taboo so
+[37:09] again Sarah thank you so much for your
+[37:11] time and everything you've done
+[37:13] >> thanks for the chat will.
+[37:14] >> If you enjoyed that conversation, please
+[37:16] subscribe to our channel and head to
+[37:17] nuclear forustralia.com to take action
+[37:20] and learn

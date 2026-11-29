@@ -1,0 +1,1372 @@
+YouTube transcript
+Video ID: 5IJ--pPkCt8
+Language: en
+Captions: auto-generated
+
+[0:02] Fishing back from grateful and loving
+[0:03] and kind God. We are reading you loud
+[0:05] and clear.
+[0:07] >> [music]
+[0:13] [music]
+[0:21] >> Hello, welcome to Seaviews and I'm
+[0:24] joined by Adam Parnell from Church, my
+[0:26] co-host. Hello Adam, how are you?
+[0:29] Hello Julia and I was just about to say
+[0:31] that's an excellent podcast voice you
+[0:33] just put on there. You like it? Yeah,
+[0:35] yeah.
+[0:35] >> Today Adam and I are really excited
+[0:37] because we're going to talk about
+[0:39] something very interesting and very
+[0:41] different. So we have Martin King, the
+[0:44] nuclear systems manager, and Paul
+[0:47] Roberts, who's senior engineer at Naval
+[0:49] Solutions. And we're going to be talking
+[0:52] about nuclear fuels in maritime. So
+[0:56] welcome
+[0:57] Martin and welcome Paul. Thank you.
+[1:00] Thank you Julia and Adam. Thanks for
+[1:02] having us. Yeah, no, this is going to be
+[1:04] a really interesting conversation
+[1:06] because
+[1:06] >> [snorts]
+[1:07] >> actually, you know, when you think about
+[1:08] it, nuclear propulsion on a ship just
+[1:10] sounds so far out there, but actually
+[1:12] it's it's a thing, right? So
+[1:14] and I don't think many people know about
+[1:15] it. So I'm super interested in this one.
+[1:18] Before we do, should we do the who I am
+[1:20] and where did you come from type bit for
+[1:22] for both of you so our listeners and
+[1:24] viewers know
+[1:25] who they're listening to. My name is
+[1:27] Martin King
+[1:29] and I'm a nuclear systems manager at
+[1:31] Naval Solutions.
+[1:33] We're a relatively small company.
+[1:36] A startup.
+[1:37] And I've been with the company for about
+[1:40] probably slightly less than a year,
+[1:42] approximately.
+[1:44] I've spent my entire career pretty much
+[1:47] in the nuclear submarine sector. So
+[1:50] going way back when after university I
+[1:52] joined the Ministry of Defense
+[1:54] and did a stint there within various
+[1:59] submarine platform teams.
+[2:01] >> [gasps]
+[2:01] >> And then I ended up going to
+[2:05] a couple of consultancies.
+[2:07] One of them being Atkins, probably would
+[2:10] have heard of, and I was seconded into
+[2:13] Rolls-Royce doing
+[2:14] primary components design, primary
+[2:16] component onto the reactor, that is.
+[2:19] And after about 6 years I joined a
+[2:22] company called Jacobs, which later
+[2:24] became Momentum,
+[2:26] and again doing lots of nuclear
+[2:28] submarine related
+[2:30] jobs such as refit of submarines
+[2:32] and safety case support
+[2:35] and various design activities, etc. And
+[2:39] and then I did
+[2:40] a little bit on the weapons program
+[2:42] with Cavendish before joining this
+[2:44] company. So
+[2:46] I have had a very varied and broad
+[2:49] career, but at the same time it seems to
+[2:51] be in one area, i.e. submarine area. So
+[2:54] hope- hopefully that'll give a bit more
+[2:55] context as as we talk more about this.
+[2:58] Yeah, Paul from Manchester.
+[3:01] I've been at Naval Solutions now just
+[3:02] over a year.
+[3:04] I joined there straight after leaving
+[3:06] the Navy. I was in the military since I
+[3:08] was 16. 23 years
+[3:11] on within the submarine service.
+[3:13] Served on a Trident Vanguard Vanguard
+[3:15] class submarines and now I'm taking that
+[3:17] experience that I've utilized within the
+[3:19] the services and using it in the
+[3:21] civilian sector.
+[3:22] Um
+[3:23] Ultimately putting to my experiences and
+[3:26] giving guidance and consulting to other
+[3:28] companies. And yeah, I've done a lot of
+[3:31] work with safety cases within the last
+[3:32] year as well. So
+[3:34] yeah, I've learned so much about the
+[3:35] civilian sector, but ultimately my
+[3:37] skills are being utilized to help with
+[3:39] what I know when I was in the forces.
+[3:41] Fascinating background. So this is this
+[3:43] should be really interesting then. Yeah.
+[3:44] >> Okay. Um
+[3:46] I'm going to start with a really nerdy
+[3:47] question. You know, what areas nuclear
+[3:49] propulsion? What is it we're actually
+[3:50] talking about and how does it apply to
+[3:51] shipping? For somebody who doesn't know
+[3:53] nuclear propulsion whatsoever, a nuclear
+[3:55] reactor on a high scale is just a heat
+[3:58] heat source.
+[3:59] And that is used to heat water, which is
+[4:02] then converted into steam. That steam is
+[4:04] then pushed throughout whichever
+[4:06] compartment you need to and then used
+[4:07] with either main turbines as a
+[4:09] propulsion method or it's used in um
+[4:12] generators to generate electricity.
+[4:14] It's obviously a
+[4:17] quite a complex system, but on a high
+[4:20] scale that's exactly what it is. It's
+[4:21] just a big heat source. Martin, what are
+[4:23] your thoughts?
+[4:25] Well, as Paul said, yes, it's
+[4:28] effectively a giant kettle.
+[4:31] If you try and imagine what a propulsion
+[4:34] power propulsion train might look like
+[4:36] in a conventional ship, it's you've got
+[4:38] the boilers.
+[4:40] They [snorts] generate the steam, they
+[4:41] drive the machinery and generate
+[4:43] electricity, etc. So
+[4:44] the only difference per se is the fact
+[4:47] that the the boilers we actually refer
+[4:49] to a steam generators. So subtle
+[4:51] terminology difference.
+[4:53] As Paul says, the the water or coolant
+[4:57] or whatever it may be, cuz there's
+[4:58] different flavors of that, circulates
+[5:01] through a circuit within said steam
+[5:04] generators, in which case the heat is
+[5:06] taken away.
+[5:07] And then the coolant flows back to the
+[5:09] reactor and it just goes round and round
+[5:11] in a loop. I do appreciate that's a very
+[5:14] simplistic explanation, but in broad
+[5:18] terms that's what it is. That's all it
+[5:20] is.
+[5:21] The the only the only
+[5:23] well, well not the only, but one of the
+[5:25] complexities
+[5:26] that comes with that is
+[5:29] there are many, many different flavors
+[5:31] of reactor, so to speak. So
+[5:33] we often talk about PWRs and that's
+[5:35] very, very well known, especially in the
+[5:37] submarine service, of course.
+[5:39] But there are lots of other flavors. So
+[5:41] there's you can have coolant, which is
+[5:43] not necessarily water. You can have
+[5:45] lead,
+[5:46] molten lead, of course. You can have
+[5:48] molten salt.
+[5:50] There's there's different
+[5:52] types of water, be heavy water, light
+[5:55] water.
+[5:56] You can have gas. So the heat transfer
+[5:59] medium is one of the key characteristics
+[6:01] of the various flavors of reactor.
+[6:04] So I'm sure I'm sure you've probably
+[6:06] heard or your listeners would have heard
+[6:08] various terms banded around such as
+[6:10] PWRs, pressurized water,
+[6:12] lead lead cooled,
+[6:14] molten salt, molten metal.
+[6:16] So every time that's mentioned that's
+[6:18] effectively referring to the heat
+[6:20] transfer
+[6:21] medium.
+[6:23] Well, that's really interesting cuz when
+[6:24] you started off talking about water and
+[6:25] steam,
+[6:26] I thought air in it.
+[6:28] I'm I'm old enough to just my first ship
+[6:31] was steam powered. And I'm thinking what
+[6:34] we're going back we're going back 40, 50
+[6:36] years, but with just with a nuclear
+[6:38] power source instead of coal.
+[6:40] But then you went into I didn't even
+[6:41] know you could melt salt. That sounds
+[6:43] like
+[6:44] it's got to be incredibly hot, I guess.
+[6:45] Oh yes, it is.
+[6:47] Yeah, extremely hot. I mean that type of
+[6:50] reactor has so many different benefits
+[6:52] and this benefits to all and the various
+[6:54] different flavors. If you think about
+[6:57] across the spectrum, so PWRs, if if we
+[7:00] just talk through them one by one, if
+[7:02] you want to pick up on any interesting
+[7:04] points. So PWRs
+[7:06] are very well known, very proven
+[7:09] technology, been used in the military
+[7:10] for
+[7:11] well, it must be 60, 70 years now, so
+[7:15] Paul, shout up if I'm wrong.
+[7:17] A long time since the
+[7:18] '60s.
+[7:20] Um
+[7:21] however,
+[7:22] they are pressurized and they need to be
+[7:24] pressurized because they do need to
+[7:27] carry some some heat and obviously can't
+[7:30] be kept at 100 Celsius. You need much
+[7:32] greater heat than that. So you have to
+[7:33] be pressurized to prevent boiling.
+[7:36] And then
+[7:37] once you solve that problem, then you've
+[7:38] got the issue of containment.
+[7:40] So you need all these thick pressure
+[7:42] vessels
+[7:44] and you need
+[7:46] a reasonable
+[7:47] extensive containment because of the the
+[7:49] the objective is of course to keep all
+[7:51] the nasty stuff in. What you certainly
+[7:53] don't want is is is a breach and have
+[7:55] radioactive material escape.
+[7:58] So
+[7:59] it's all very well and good, but then
+[8:00] you start thinking about all these
+[8:02] downstream effects.
+[8:04] And also with pressurized water you
+[8:06] need, well, you don't need, the ones
+[8:08] that are used in military are relatively
+[8:11] high or very highly enriched fuel.
+[8:15] So you've got a high proportion of
+[8:18] uranium.
+[8:20] Enriched uranium. And of course that's
+[8:23] not good on a civilian
+[8:26] vessel for non-proliferation purposes.
+[8:29] So you can't have that.
+[8:31] And if you did
+[8:33] after that, which is fine, then all of a
+[8:34] sudden you've got to to have a
+[8:36] reasonable core life. You've got a very
+[8:37] large
+[8:39] reactor and then that's no good either.
+[8:42] So
+[8:43] PWRs great, but they are
+[8:46] um
+[8:47] somewhat limited for civilian
+[8:49] applications.
+[8:50] Whereas
+[8:51] if you think about things like molten
+[8:52] salt, now these are the Gen 4
+[8:54] technologies. These are
+[8:56] coming online.
+[8:58] So these operate at low pressure.
+[9:00] They have a really, really long fuel
+[9:04] cycle, so they're very, very efficient.
+[9:06] By which I mean that the fuel lasts a
+[9:08] long time. They they burns up slowly.
+[9:11] Because of that because of the type of
+[9:13] fuel that they use as well. So I'm not
+[9:14] sure if you've
+[9:15] ever heard of TRISO.
+[9:17] I forget what it stands for, but it's
+[9:19] it's tiny little particles. It's tri-
+[9:21] tri-structural isotropic, that's it.
+[9:23] Tiny, tiny little
+[9:26] particulates almost or kernels
+[9:29] of fuel.
+[9:30] And they are extremely difficult to
+[9:33] destroy effectively or melt. So these
+[9:36] type of reactors are intrinsically safe.
+[9:38] Even if you did have an overheat or
+[9:41] start
+[9:42] to get towards conditions which would
+[9:44] typically
+[9:46] point towards a meltdown, you're not
+[9:47] going to melt these TRISO fuel kernels.
+[9:50] >> [sighs and gasps]
+[9:50] >> So very, very robust in that respect.
+[9:53] And then you've got But the downside of
+[9:56] that, of course,
+[9:57] of of of the molten salt is you've got
+[10:00] the way that they work some of them they
+[10:02] have the fuel actually dissolved in the
+[10:04] coolant.
+[10:05] Which is no good again for safeguarding
+[10:07] issues and proliferation.
+[10:09] And the salt the type of salt that's
+[10:11] actually used
+[10:12] means that corrosion control can be
+[10:13] complicated as well. So
+[10:16] molten salt salt really really good but
+[10:19] they have some downsides. Gas cooled as
+[10:21] well. So
+[10:22] again these are these are really good
+[10:23] for fission product retention
+[10:26] they keep the nasty stuff in cuz they
+[10:28] can use trizo fuel.
+[10:30] But again they are pressurized.
+[10:34] Not quite to the same extent but it
+[10:36] means that they have the same issues.
+[10:38] Yeah so
+[10:39] cuz the gas the gas is the coolant
+[10:42] instead of what like PWR 2 is heavily
+[10:44] reliant on the main ensuring that
+[10:46] coolant is in with the right
+[10:47] specification so it needs a lot of
+[10:49] chemistry regime.
+[10:50] Over different various temperature
+[10:52] ranges.
+[10:53] With a gas cooled reactor you don't have
+[10:54] that problem.
+[10:56] >> [clears throat]
+[10:56] >> Corrosion etc.
+[10:58] Okay so what I'm hearing is
+[11:00] Yes so what I'm hearing is there's
+[11:01] different to use your your your word
+[11:03] Martin different flavors reactor.
+[11:06] Which with their own advantages and
+[11:07] disadvantages.
+[11:09] When it comes to maritime
+[11:11] what ones are under contention? Are they
+[11:13] all potential potential solution or are
+[11:15] there only one or two of those that are
+[11:17] a type of a good solution? So
+[11:19] there's the technology selection itself
+[11:22] and it's just like any other engineer
+[11:24] system you have to to weigh up the pros
+[11:25] and cons.
+[11:27] But in doing so you have to take into
+[11:28] account safety and security.
+[11:31] Mhm. And you have to take into account
+[11:33] how these things are going to be
+[11:35] regulated and then there's a whole load
+[11:37] of stuff that
+[11:38] that branches off that as well like
+[11:39] insurance.
+[11:41] All that that kind of thing insurance
+[11:43] insurance is a big one and how these
+[11:45] things actually operate. So
+[11:46] >> [gasps]
+[11:47] >> um
+[11:48] to say whether there's a frontrunner in
+[11:50] contention I would say
+[11:53] it's it's I'd be very disingenuous if I
+[11:55] were to say there's one particular which
+[11:57] really stood out but I would say
+[11:59] um PWRs are almost certainly not
+[12:02] appropriate
+[12:03] largely due to the reasons I outlined
+[12:05] with respect to non-proliferation.
+[12:08] Um if you want to have a reasonably
+[12:10] power dense reactor Mhm. then you need
+[12:13] to have
+[12:15] relatively highly enriched uranium which
+[12:17] is going to be an absolute no-no. Um it
+[12:21] would be respect to
+[12:22] non-proliferation agreements.
+[12:25] With the other ones so molten salt that
+[12:29] one probably has an edge
+[12:32] over the molten lead but all these new
+[12:34] technologies which are coming online
+[12:36] it's almost like a box of chocolates.
+[12:38] There's so many so many you could choose
+[12:39] from now and there's so many
+[12:42] competing ideas
+[12:45] and they've all got the kind of stuff
+[12:46] that we
+[12:47] we really look for so we've got the
+[12:48] passive safety and the intrinsic safety.
+[12:51] Um so
+[12:53] the operator can effectively walk away.
+[12:56] Um
+[12:57] and they they they have
+[12:58] relatively modest levels of enrichment
+[13:00] so you don't have to worry about the
+[13:02] um safeguarding aspects.
+[13:05] Uh
+[13:06] so
+[13:07] the technologically I think we're fairly
+[13:10] fairly uh
+[13:13] well placed collectively I would say.
+[13:15] But if you're asking me personally I'd
+[13:16] say molten salt might have the edge.
+[13:19] But
+[13:19] >> [snorts]
+[13:19] >> like I said it would be disingenuous if
+[13:21] I were to try and suggest a frontrunner.
+[13:24] I mean it's interesting what is this
+[13:27] applications for commercial maritime
+[13:32] does that mean that it would be a
+[13:33] completely different system to what the
+[13:36] military
+[13:37] have been using? It wouldn't go with a
+[13:39] PWR 2.
+[13:40] It's costly takes a lot of maintenance a
+[13:43] lot of training through life safety.
+[13:46] Where I think the ultimate solution here
+[13:48] like whichever reactor you choose is
+[13:51] something that's easily to adapt to
+[13:53] different types of vessels throughout
+[13:54] the world. It could be on an oil tanker
+[13:56] it could be on a
+[13:57] a merchant ship it could be on a a super
+[13:59] yacht something that's small powerful
+[14:02] safe and doesn't need a lot of
+[14:04] maintenance and that is what I think
+[14:05] ultimately they are trying to get to
+[14:07] that point where they can just bring
+[14:08] something like a micro reactor on the
+[14:10] back of a lorry
+[14:11] put it on a ship and then it just
+[14:14] the next the challenge is like obviously
+[14:16] integrating it with the systems on these
+[14:18] ships or you build it to spec with a
+[14:22] whole new design and regime of what you
+[14:24] want to achieve but
+[14:25] ultimately the challenge is
+[14:27] like basically connecting this reactor
+[14:30] to the systems that are on the vessels
+[14:32] and how it will work together cuz
+[14:34] might be used for different things.
+[14:36] You know it might one you might just
+[14:38] have one just for the power source of
+[14:39] the vessel. You might have one for the
+[14:40] propulsion we we just don't know yet.
+[14:43] But
+[14:44] there's so many diverse different
+[14:46] thoughts out there on how they're going
+[14:47] to do this.
+[14:49] We just want to get to the point now
+[14:51] where we actually put put something on
+[14:53] paper and say this is how it's done.
+[14:54] This is what you need to do it and
+[14:56] basically
+[14:57] be the forefront in saying in saying
+[15:00] this can be achieved cuz a lot of stuff
+[15:02] there's a lot of timid people out there
+[15:03] isn't there Martin who just don't want
+[15:05] to commit to it.
+[15:07] Yeah absolutely and I I think just to
+[15:09] expand on
+[15:10] Paul one of Paul's points is I think
+[15:14] looking at all the various technologies
+[15:15] that are out there or emerging
+[15:18] I think standardization is going to be a
+[15:20] big part of this.
+[15:22] So
+[15:23] um
+[15:24] if we think about some of the
+[15:26] frontrunners
+[15:28] I won't name any specifically but if you
+[15:30] think there are there it is it is
+[15:32] available
+[15:33] online but think about some of these
+[15:34] frontrunners if they're developing
+[15:36] maritime reactors
+[15:38] they're probably going to find
+[15:39] themselves in a good marketplace for
+[15:41] when the time comes and it will come
+[15:43] believe me I I think
+[15:45] with the
+[15:47] various imperative to reduce greenhouse
+[15:49] gas emissions within the next 25 years
+[15:53] this this will most certainly play part
+[15:54] of that mix.
+[15:56] I think whoever
+[15:58] can have something which is scalable
+[16:00] readily deployable standardized modular
+[16:05] there's a whole host of various
+[16:06] buzzwords but
+[16:08] will will have a good foothold in the
+[16:10] market I'm sure of that.
+[16:11] >> Interesting. So um
+[16:14] you've you've both between you raised
+[16:16] actually quite a few points. I'll just
+[16:17] pick on one to start with. You mentioned
+[16:18] micro reactor Paul. Paint a picture for
+[16:21] us cuz the only
+[16:22] the only image in my head of a nuclear
+[16:24] reactor is is is a civilian one which is
+[16:26] normally a massive thing. Yeah huge huge
+[16:28] obviously clearly
+[16:30] not going to fit on a vessel even
+[16:32] something as large as a sort of super
+[16:34] super tanker.
+[16:36] Literally there are designs throughout
+[16:37] the world now where the nuclear things
+[16:39] can be put on the back of a lorry and
+[16:40] transported to site. That small. And and
+[16:43] if it's like PWR 2 on submarines and
+[16:46] the American fleet you could really
+[16:48] class them as micro because they are no
+[16:50] bigger than a a
+[16:52] a wheelie bin you know when you the APV
+[16:54] body itself. No yeah there there's
+[16:56] there's small in size. It's just I think
+[16:59] that I think people have
+[17:01] they don't really tap into this do they
+[17:03] they don't they see like TV shows and
+[17:06] they see
+[17:07] things that have gone wrong with nuclear
+[17:08] plants and they see big vast plants and
+[17:11] it's like anything technology has
+[17:12] advanced so much in the last 20 years
+[17:14] that these things now are literally you
+[17:16] could potentially put them on the back
+[17:18] of a lorry transport them to site
+[17:21] and refill or change there's there's a
+[17:22] couple of micros in the the US at the
+[17:24] minute where one does fit on the back of
+[17:26] a lorry and one comes in a few
+[17:27] components and then they can build Oh
+[17:29] that's interesting. So what there's
+[17:31] obviously some real uses in the military
+[17:34] because as I understand obviously you
+[17:36] can get a huge amount of power and
+[17:37] you've got the the stealth endurance
+[17:40] element where you can be
+[17:42] down operating for for months and
+[17:45] months.
+[17:46] What just for I'm not a nuclear
+[17:48] physicist but what would be the benefits
+[17:51] for
+[17:52] maritime sort of commercially then in
+[17:55] using nuclear? Is it just the
+[17:57] decarbonization
+[17:58] or
+[17:59] is it something else?
+[18:02] Come on are you ready?
+[18:04] Yeah yeah I I yeah I think there's
+[18:06] there's a there's a couple of things if
+[18:07] if um
+[18:09] Paul might want to interject and that's
+[18:11] fine. There's there's again I like to do
+[18:12] things in threes so I've mentioned the
+[18:14] decarbonization already and I think that
+[18:17] is that's going to be an imperative.
+[18:21] So with all nuclear technologies
+[18:23] um they are zero greenhouse gas
+[18:25] emissions at the point of use. Now
+[18:28] I do recognize there are
+[18:30] some subtleties with that when you think
+[18:33] about
+[18:34] all the front end emissions so to speak
+[18:36] so you've got the mining and
+[18:37] construction mining for fuel and all and
+[18:40] and processing and the construction of
+[18:42] these things themselves. I do recognize
+[18:44] there is some front loading there but if
+[18:46] you take across the it has been well
+[18:48] proven and well documented if you take
+[18:50] it across the entire life cycle
+[18:53] of a reactor
+[18:55] then they are
+[18:57] lower carbon alternatives.
+[19:00] And then then
+[19:02] other other fuels for example so
+[19:04] thinking about LNG or biofuels or
+[19:06] synthetic fuels. And again the same
+[19:08] applies for them I think they're they're
+[19:10] very good I'm I'm not I'm not throwing
+[19:12] stones at all.
+[19:13] It's just that
+[19:15] those those things like hydrogen ammonia
+[19:19] they're not necessarily as power dense
+[19:22] and they don't have the the the the
+[19:25] scalability factor
+[19:28] not as not as energy dense
+[19:30] and they're not necessarily lower
+[19:31] emission either again cuz you've got to
+[19:32] synthesize these things. So I think the
+[19:34] decarbonization is and this is good this
+[19:37] is going to be all statutory of course
+[19:38] so I think that is an absolute
+[19:40] imperative.
+[19:41] And the the the second
+[19:44] kind of bit is the well Paul just
+[19:46] mentioned the economics and the
+[19:47] endurance. So
+[19:49] from um
+[19:51] an endurance point of view, these things
+[19:54] just keep going. They You don't need to
+[19:58] slow steam. Um you don't need to You And
+[20:01] they just Like I said, they just keep
+[20:02] They just keep on going. So, you can go
+[20:03] backwards and forwards, backwards and
+[20:04] forwards, um
+[20:05] full whack.
+[20:07] Um uh and in very remote locations, cuz
+[20:10] of course you don't have to refuel um
+[20:12] bunkering, should I say.
+[20:13] >> [snorts]
+[20:14] >> Uh and that opens up new markets
+[20:16] potentially.
+[20:17] So,
+[20:18] think about cruise destinations
+[20:19] potentially. Um that could be something
+[20:22] something brand new. Uh or if it's if
+[20:24] it's uh some kind of cargo vessel, you
+[20:27] can go back like I said, go backwards
+[20:28] and forwards all day long uh
+[20:30] high speed. Uh and it makes
+[20:33] absolutely no difference whatsoever, cuz
+[20:34] you don't have to be
+[20:36] um concerned about are we going to make
+[20:38] it? Uh are we going to be able to carry
+[20:40] enough cargo without the
+[20:42] the usual recourse to making ships ever
+[20:44] ever larger, ever bigger. Um so,
+[20:47] it provides operational uh flexibility
+[20:50] as well.
+[20:51] So, uh
+[20:52] So, what's the Oh, yeah, so I was
+[20:54] >> always You're in threes. You definitely
+[20:56] like your threes, Martin. Yes, I did
+[20:58] [laughter] say
+[20:59] Yeah, I was going to have to do things
+[21:00] in threes. And then we've got the
+[21:02] uh
+[21:04] the the the technology base, of course.
+[21:05] So,
+[21:06] there's a lot of well, a huge amount of
+[21:09] learning from the military.
+[21:11] It's really important to recognize that
+[21:12] everything that's coming online,
+[21:15] whilst the technology is new and I the
+[21:17] principles are absolute It This is This
+[21:20] has all been done before.
+[21:22] So, it We're sure we could talk about
+[21:25] some of the lessons learned from uh the
+[21:27] military sector.
+[21:29] Uh but
+[21:30] you can't just pick up a
+[21:32] military actor and put it on a
+[21:34] commercial vessel. You know, you can't
+[21:35] do that. But, the principles are the
+[21:36] same. The design principles um the the
+[21:39] principles of operation are largely the
+[21:41] same. Um notwithstanding some of the
+[21:44] walk away and passive safety that some
+[21:46] of the new benefits.
+[21:47] And then
+[21:48] if you think about the regulatory
+[21:51] environment, which is obviously going to
+[21:52] catch up, it will come with time.
+[21:54] Uh
+[21:55] that is that is starting to be looked at
+[21:57] um by the IMO.
+[21:59] So, it will it will get there
+[22:02] eventually.
+[22:03] Um
+[22:04] And I think it's really being driven
+[22:06] from that
+[22:07] um
+[22:08] greenhouse gas reduction imperative.
+[22:11] So, that'll be my kind of take on it at
+[22:13] the moment.
+[22:14] But, what about the economic imperative?
+[22:16] I mean,
+[22:17] I So, for this for me,
+[22:20] if if it was my business model and I was
+[22:21] doing it and I I've said this to Martin
+[22:23] before, I think of it's like
+[22:26] um planes and Boeing engines. Like, the
+[22:29] plane companies
+[22:31] hire the engines, the technology, the
+[22:33] maintenance procedures,
+[22:35] you know,
+[22:36] uh from from Rolls-Royce.
+[22:38] And I And I foresee that's happening
+[22:40] with the maritime sector as well. People
+[22:42] build these and they basically loan them
+[22:44] out to the companies. I don't know how
+[22:45] much, but I don't I don't foresee that
+[22:47] they'll buy them and keep them and
+[22:49] replace them. I think it will be more of
+[22:51] like the the the the the company owns
+[22:52] the technology because because
+[22:54] ultimately you wouldn't be able
+[22:58] to train and maintain train the
+[23:00] personnel to maintain these on site at
+[23:02] all times. You'd probably go to ports
+[23:04] and then the crews from the company the
+[23:06] the design engineers from the companies
+[23:08] would come and maintain them. And you
+[23:09] just need operators on board who are
+[23:11] equipped to conduct that evolution.
+[23:15] I I I
+[23:16] can only foresee that being the best
+[23:17] thing because if you buy it, then you
+[23:19] take all the risk on if owning it and
+[23:22] maintaining it as well. And And like the
+[23:24] companies will have to train their own
+[23:26] people through
+[23:27] which which doesn't exist out of the
+[23:29] defense sector
+[23:31] or large companies such, you know, um
+[23:34] as Rolls-Royce, etc. to train these
+[23:36] people and be independent run their own
+[23:38] ships. I just can't see envisage that
+[23:40] happening.
+[23:41] Yeah, and I can see like with the
+[23:42] Rolls-Royce model where they
+[23:45] the aircraft company their lines release
+[23:48] the engines, but Rolls-Royce monitor all
+[23:52] the engines that are flying at any time
+[23:54] and they've got all that information.
+[23:56] They do all the engineering, all the
+[23:58] fixing. They've got all that expertise.
+[24:02] And that would work across, say, rather
+[24:05] than just your own shipping fleet, it
+[24:07] would be across all the
+[24:09] nuclear engines that you actually had
+[24:11] out there. So, it does I can see why
+[24:13] that would make a lot of sense.
+[24:15] >> I I don't know the commercial aspects
+[24:17] aspects of purchasing it from
+[24:19] Rolls-Royce, but I do know that
+[24:20] Rolls-Royce are on site at all times to
+[24:22] provide support
+[24:24] to maintain these. And they're in over
+[24:26] here as well for the assurance of the
+[24:28] planet it's alongside and at sea.
+[24:30] I feel like I should put on my best BBC
+[24:32] voice and say that
+[24:34] other models are available. Just you
+[24:36] know, just speaking freely. Like, if you
+[24:38] design something which
+[24:40] you know, like we have to be honest that
+[24:42] potentially if it wasn't maintained
+[24:44] correctly through life and an accident
+[24:46] happened, you don't want that with like
+[24:48] falling back to your company, do you?
+[24:50] I doubt I doubt anyone would
+[24:53] give it the assurance
+[24:55] to give it a 25-year lifespan on a ship
+[24:57] without being maintained unless it was
+[24:59] an incredible piece of equipment.
+[25:02] Well, that's actually a good point you
+[25:04] raised. I mean, what what is the
+[25:05] lifespan It It all change. It depends
+[25:07] how much fuel's in it. It ultimately
+[25:09] depends how much fuel's in it.
+[25:11] And the enrichment, yeah? Oh. I mean,
+[25:14] enrichments as well. So, I
+[25:16] You know, you know how I was talking
+[25:17] earlier about um
+[25:19] various levels of enrichments. It's all
+[25:21] a bit of a trade-off. So, the the core
+[25:24] life
+[25:25] >> [snorts]
+[25:25] >> um is very much dependent on the fuel,
+[25:27] the level of enrichment,
+[25:29] uh and if you have relatively low
+[25:31] enrichment, then you might want to make
+[25:32] your reactor quite literally bigger,
+[25:34] physically larger.
+[25:36] Um so, it's it's There's lots of
+[25:37] different balances um to be struck.
+[25:40] I mean, to take maritime as industry as
+[25:42] it is, you know,
+[25:44] and and a vessel that's over about 15,
+[25:46] 18 years old is considered, you know,
+[25:48] old. Um even though they've probably got
+[25:51] in terms of physical engineering, you
+[25:53] know, and and whole thickness, etc.,
+[25:55] they've probably got many, many years
+[25:56] left. Um so, I'm talking potentially
+[25:58] about you as you using using Rolls'
+[26:01] higher model. You hire it for the for
+[26:03] the life of that vessel. It comes out,
+[26:05] gets refurbished, and puts back into
+[26:06] another one. Are we talking Are we So,
+[26:08] are we talking about something that gets
+[26:09] repeated over and over again? Or do
+[26:11] these things only last themselves 20, 25
+[26:13] years or or
+[26:15] I know that's how long a piece of
+[26:16] string, but I mean, just just to sort of
+[26:19] Yeah, I would say that that
+[26:23] treating it
+[26:25] I'm not saying it will never happen, but
+[26:26] I think treating it as a or as like a
+[26:29] battery is probably not the right
+[26:30] analogy. Um I think
+[26:33] uh
+[26:33] from what I could tell from the
+[26:34] technologies now, they would almost
+[26:36] certainly have to be fully
+[26:38] decommissioned.
+[26:39] Um
+[26:40] However, again, it's an interesting
+[26:42] idea. I mean, to be honest with you,
+[26:43] Adam, I haven't given it a lot of
+[26:44] thought. Uh I I I I I would have to
+[26:47] probably
+[26:49] reach out to the vendors to find out
+[26:50] more about that, cuz in truth, I don't
+[26:52] really know. But, um certainly from what
+[26:54] I can see, I would suggest that they
+[26:55] have to be fully decommissioned, which
+[26:57] of course brings up the um
+[26:59] aspect of
+[27:01] having the necessary infrastructure to
+[27:03] do so.
+[27:05] Um you can't just do this any old where.
+[27:07] Um
+[27:08] at any old port. So, uh
+[27:11] Yeah, it's it's an it's an interesting
+[27:13] one that truthfully I don't know. But,
+[27:15] um if if it were to be possible, and it
+[27:18] might well be something that um vendors
+[27:19] look at, then it would certainly ease
+[27:22] the burden in terms of infrastructure.
+[27:24] That That's for sure. And And that
+[27:26] brings a I guess its own challenge if
+[27:27] not every country
+[27:29] has that infrastructure, nor potentially
+[27:32] even just some countries have uh that
+[27:35] that nuclear engineering
+[27:37] >> [laughter]
+[27:37] >> That's the answer. No, clearly. And I
+[27:40] And that's where I probably think like
+[27:41] again like the business model of renting
+[27:43] out the reactors to ships probably that
+[27:45] the ships will get rented out to
+[27:46] countries as well from
+[27:48] It It It It It'll be a chain of events,
+[27:49] I I think, that start from the design
+[27:52] engineers and then the operators will
+[27:53] lend
+[27:55] lease their fleets out to other flag
+[27:57] state. Well, that I mean, that model
+[28:01] for me answers many questions, because I
+[28:03] was going to bombard you with like,
+[28:04] okay, what do you do about training? How
+[28:06] do you make sure people are current? How
+[28:07] do you do your
+[28:08] If you just bought a nuclear plant
+[28:10] yourself, then you'd have to do it.
+[28:12] But, only from what I know within the
+[28:14] the services, but
+[28:16] that model that I've envisioned, I
+[28:18] I can only see that being the only
+[28:20] logical thing to do. Hm. That makes
+[28:22] sense. And I guess the commercial
+[28:25] one of the commercial sweeteners is that
+[28:27] as as as Martin alluded to, you know,
+[28:28] you're not spending time doing
+[28:30] bunkering. And if you add up all the
+[28:31] hours here and hours there throughout of
+[28:33] the life of the vessel, that's quite a
+[28:35] lot of sailing time that you
+[28:36] >> Well, I think one another challenge that
+[28:37] we've got coming
+[28:38] that will be is the safety case aspect
+[28:40] of it.
+[28:42] Because the reactor's going to which
+[28:44] Let's say the power source. Let's say
+[28:45] the black box. Whatever goes on the ship
+[28:47] will have its own safety case. The ship
+[28:49] will have its own safety case. The port
+[28:50] that it goes to will have its own safety
+[28:52] case.
+[28:53] >> Yeah. And these all need to I um
+[28:55] talk to each other and work with each
+[28:57] other. Hm.
+[28:58] Um So, yeah, that that definitely will
+[29:00] be a challenge because I think like I
+[29:02] say Hm. You're going to have
+[29:04] many, many, many, many variants of ships
+[29:07] that take these in the future. In 20, 30
+[29:09] years' time, I think
+[29:11] this the the whole scene will be
+[29:12] completely different.
+[29:14] So, you're talking Yeah, and you're you
+[29:15] mentioned earlier even down to small as
+[29:17] I say small in a in a relative sense,
+[29:20] down to Suez yachts. So, we're talking
+[29:21] You are talking relatively small
+[29:23] vessels. We're not just talking about
+[29:24] the huge container ships or tankers
+[29:26] only.
+[29:26] Well, they have the room. Um
+[29:29] So, these things are going to
+[29:30] potentially be
+[29:31] going all around the world. Uh what are
+[29:34] the We've talked about lots of
+[29:35] challenges. Let's talk about the other
+[29:37] side, the risks. The obvious one clearly
+[29:39] being radiation or
+[29:42] any if if if something untoward to was
+[29:44] to happen to the vessel, grounding,
+[29:46] capsize, sinking, whatever.
+[29:48] >> Fire. Um what would you do with the
+[29:49] fire? Yeah,
+[29:50] all the usual things. What are the
+[29:52] implications would that be?
+[29:53] >> Well, that's one of the stipulations of
+[29:54] Gen 4 reactors, which is predominantly
+[29:57] the reactors that are going in these
+[29:58] vessels, that they have to intrinsic
+[30:00] safeguards that one of these
+[30:01] eventualities did happen, they can
+[30:04] basically shut themselves down, melt the
+[30:06] fuel instantly, and cool itself and make
+[30:08] it dormant within seconds.
+[30:10] But we don't we we don't have that
+[30:12] within PWR 2. Oh, wow.
+[30:14] >> We don't have that in Korea.
+[30:16] Yeah.
+[30:18] A Fukushima type event then where, you
+[30:19] know, thing Yeah. covered in water,
+[30:22] something untoward happens, and it and
+[30:23] it Is it like Is it like an ice ice ice
+[30:25] like a I can't remember what it's
+[30:26] called, man. Like a plug or something,
+[30:27] isn't it?
+[30:28] Yeah,
+[30:30] it's
+[30:31] molten salts have a um
+[30:34] I know if you ice put a a plug
+[30:36] effectively. Um I've solidified
+[30:38] material. And [snorts] if you get to the
+[30:40] conditions where you have an accident
+[30:41] condition where you leading to a uh
+[30:44] heading towards the say a a meltdown,
+[30:46] then that plug will melt and drain the
+[30:49] fuel away uh into dump tanks.
+[30:52] So, that's quite a um
+[30:54] good feature of the MSRs, for example.
+[30:57] So, it just takes takes the the fuel
+[30:59] away. Um I think some of the the
+[31:01] accident scenarios that you mentioned
+[31:03] like
+[31:04] sinking, for example. I mean, that's
+[31:06] whichever way you look at that, that's
+[31:08] pretty bad. Um
+[31:10] I
+[31:12] I don't know what happened cuz of some
+[31:13] some some reasons of uh some nuclear
+[31:15] submarines were sunk in the past. I
+[31:17] don't know what the environmental
+[31:19] implications were.
+[31:21] Um probably
+[31:23] I'll be honest, they're probably not
+[31:24] great. Um probably not also probably not
+[31:27] as bad as as people
+[31:31] Um
+[31:32] So, yeah, I think I think
+[31:34] you know, collisions and groundings and
+[31:36] we've got a lot of um uh these are
+[31:38] maritime specific hazards, but we again
+[31:40] we can learn from that from
+[31:42] the the the military sector. So, we do
+[31:44] have robust robust designs against shock
+[31:46] and do have robust um
+[31:48] reinforced areas against collisions and
+[31:50] groundings.
+[31:51] Um sinking, in the event of a sinking,
+[31:54] low probability that is, that there's no
+[31:57] You can't really [snorts] pull any
+[31:58] punches with that. It would It would be
+[31:59] pretty bad.
+[32:01] And and and this, of course, leads on to
+[32:03] the issue with insurance, who would
+[32:05] actually accept uh liability for that.
+[32:09] Uh and regrettably, right now, there is
+[32:12] there is no international framework.
+[32:16] Although um
+[32:17] intuitively, it seems our our operator
+[32:20] uh is is liable here. Uh I think this is
+[32:23] probably one of the reasons, from a
+[32:25] commercial standpoint more than anything
+[32:27] else, that these things aren't picking
+[32:29] up right now. I think insurance is is a
+[32:32] big one.
+[32:33] >> [snorts]
+[32:33] >> Um who actually accepts the liability.
+[32:36] Cuz at the moment, it's not entirely
+[32:37] clear at all. Um I'm imagining what
+[32:39] we're talking about. If you're talking
+[32:41] P&I clubs, you're talking about pooled
+[32:43] you know, you're going over the
+[32:44] threshold for the pooled Oh, well Oh,
+[32:46] yeah. Oh, yeah.
+[32:47] Uh yeah, I mean, you but then that
+[32:49] happens if you have, you know, an Exxon
+[32:51] Valdez type thing where you've got a
+[32:53] huge oil slick, which can, you know, in
+[32:55] the wrong area can cost hundreds of
+[32:57] millions, if not billions. Um but you
+[33:01] hope that these are one-off events,
+[33:02] right? Um okay, so one of the things as
+[33:04] well, I guess, and we've you've alluded
+[33:06] to it, both of you, is is I guess
+[33:08] perception. Um a little you know, the
+[33:10] the take-up. I can understand the
+[33:11] hesitancy because we've sent there being
+[33:14] international um standards and use
+[33:18] cases. And as as as Paul said earlier
+[33:20] about the
+[33:21] the integration of all the different use
+[33:23] cases and the safety cases
+[33:25] from port through to
+[33:27] and all stages in between.
+[33:29] Um there are a lot of physical hurdles
+[33:31] to overcome, and but also perception
+[33:33] hurdles, I guess.
+[33:35] Yeah. Yeah. Yeah, definitely. I I I was
+[33:37] going to say so.
+[33:39] Um
+[33:40] This is This is what I think is
+[33:42] sometimes termed a social license.
+[33:45] So,
+[33:46] uh
+[33:48] you can effectively
+[33:50] you can have legislation
+[33:52] um for safety
+[33:54] uh liability.
+[33:57] You can have all the regulation, you can
+[33:59] have all the evidence to prove that you
+[34:01] satisfied said safety legislation.
+[34:05] But when it actually comes to how people
+[34:07] feel about it, it's a real hearts and
+[34:09] minds thing. So,
+[34:10] um it sounds great in principle, but
+[34:13] some people might not necessarily feel
+[34:15] happy, let's be honest, feel happy if
+[34:18] they've got a multi-megawatt reactor
+[34:20] if they if they've got the nice
+[34:21] apartment by the sea uh at a port, and
+[34:23] they've got 500 m away uh like I said,
+[34:26] multi-megawatt reactor um in in a busy
+[34:28] city center. So, it's
+[34:31] yeah, I I do think over the years the
+[34:34] perception of nuclear is becoming more
+[34:37] favorable,
+[34:39] but it it doesn't take much um
+[34:44] to undo that or have a negative um
+[34:47] effect. So,
+[34:48] I I've got to bear in mind that it would
+[34:50] probably be only maybe a one
+[34:53] Um I'm trying to think of the right
+[34:55] phrasing here. So,
+[34:56] if it when this becomes more mainstream,
+[34:58] nuclear shipping that is,
+[35:01] it would not take many, if if not
+[35:03] [snorts] only one, accident to pretty
+[35:06] much end it, I think. So,
+[35:08] that is how robust um I think that
+[35:12] social license needs to be. It needs to
+[35:14] be
+[35:15] 100% near as dammit
+[35:19] cast iron
+[35:20] level of trust.
+[35:22] It really does. Um otherwise, it will it
+[35:24] will quite possibly um
+[35:26] end it before it's begun.
+[35:27] Yeah, we might be in a much better
+[35:29] position now given what's happening with
+[35:32] um fossil fuels and you know,
+[35:36] I suppose that's another point about the
+[35:38] waste element because that's been in
+[35:40] public perception, that's been one of
+[35:42] the issues in terms of the spent waste,
+[35:45] which has been quite a problem, but I I
+[35:48] understand that that has improved with
+[35:50] with modern technology. So,
+[35:52] you talk about decommissioning. There is
+[35:55] there is talks at the minute like
+[35:58] these will not be built without a
+[35:59] full-on decommissioning program like
+[36:02] assured within the country or residence
+[36:04] that they're getting built in.
+[36:05] Um there there are multiple
+[36:07] conversations going on now with like the
+[36:10] the big wigs within this sector,
+[36:12] but there are many options, and to nail
+[36:14] one down on I couldn't give you one
+[36:16] right now, but it's definitely is in
+[36:17] discussion, and it will not go forward
+[36:19] until it's clarified in the way what
+[36:21] what the intent is with that. Do you
+[36:22] know any more on that, mine?
+[36:24] No, no. Although I do agree, I don't
+[36:26] think uh I was talking about lessons
+[36:28] learned from the naval program. Um I
+[36:32] I think I think uh certainly within the
+[36:34] UK, I think we accept that things could
+[36:36] have been better, uh and the
+[36:39] decommissioning of submarines is far
+[36:41] later than
+[36:43] would have ideally been uh envisaged.
+[36:46] But um it is finally starting to gain
+[36:49] gain some traction, slowly but surely.
+[36:51] Um
+[36:52] Again, for any kind of scale on the
+[36:54] commercial front, peop- we we can't
+[36:56] afford to do that. We can't afford to do
+[36:58] that. So, I think Paul's absolutely
+[36:59] right there. This this this has to be
+[37:01] looked at throughout the entire life
+[37:03] cycle. We can't start um
+[37:06] pumping these things out and then having
+[37:08] absolutely no idea about how they're
+[37:09] going to be decommissioned,
+[37:11] um and just going back to the point um
+[37:14] mentioned earlier, um I think I think
+[37:15] Adam raised it with respect to
+[37:17] infrastructure.
+[37:19] Where's the waste going to go?
+[37:21] Um how's that going to be controlled and
+[37:22] regulated? And And again, it'll probably
+[37:24] have to be a nuclear state.
+[37:26] Um And all the And all the
+[37:28] administration that goes with that.
+[37:30] So, it's um Yeah. But
+[37:32] ultimately, the only way I know what
+[37:34] they will do is they'll have a pool and
+[37:35] more concrete them. It's
+[37:37] still uranium at the end of the day.
+[37:39] We've got processes that throughout the
+[37:41] world that deal with that at the minute.
+[37:42] We know what to do with it. We just
+[37:44] we need sites where to put it.
+[37:48] Yeah. Okay. I mean, looking at the
+[37:50] future then,
+[37:51] and you touched on this a bit, what what
+[37:54] do you both see as the future or what
+[37:57] needs to happen or what do you hope for
+[37:59] the future for this uh
+[38:01] >> [snorts]
+[38:01] >> small modular
+[38:02] in maritime?
+[38:04] Um what what what I hope is that people
+[38:06] start committing now and putting the
+[38:08] financials forward to actually doing
+[38:10] this on paper because
+[38:12] for the last few years, a lot of people
+[38:14] have just been talking about it and
+[38:15] envisaging it, but it really does need
+[38:17] that that person, that that company,
+[38:18] that government, country to take that
+[38:21] step and build it and deliver it. You
+[38:23] know, there there are
+[38:25] there are nuclear floating vessels
+[38:28] in
+[38:29] within the world at the minute, but from
+[38:31] what I envisage within the next 20 to 30
+[38:33] years, where you literally have oil
+[38:35] tankers, merchant vessels,
+[38:37] yachts, all
+[38:38] all all
+[38:39] all forms of
+[38:41] ships to have small micro mini reactors
+[38:45] within them, and
+[38:46] and they all speak harmoniously across
+[38:49] each other, and it's
+[38:50] it's
+[38:51] it's not a complicated um
+[38:54] science or future. We just need to nail
+[38:57] it down and just be consistent across
+[38:59] the globe in what we're doing. And we we
+[39:01] do need we we can't we can't do this
+[39:04] country by country. It does have to be a
+[39:06] worldwide thing, and everyone needs to
+[39:07] be on board because ultimately, they
+[39:09] will be sailing to ports. Um so, yeah,
+[39:11] it's it's a global change. Yes. Yeah.
+[39:14] Absolutely. It's a global change that
+[39:17] needs to be done. A change in mentality
+[39:19] to actually take the steps forward and
+[39:21] commit to doing it because something has
+[39:23] to change soon.
+[39:24] Yeah. But the good news is, Julia, um I
+[39:27] am aware that the ship um
+[39:30] design committee
+[39:32] recently, I think it was probably not
+[39:33] that long ago, January time,
+[39:35] um was discussed at the IMO ship design
+[39:37] committee. Sorry, just just to clear,
+[39:39] was um discussing this very very
+[39:41] recently. So,
+[39:43] just picking up on Paul's point about
+[39:44] regulatory harmonization,
+[39:47] it it is happening. It is happening.
+[39:49] It's going to take a long time, but it
+[39:51] is happening, which is really really
+[39:53] promising. So, I think there's two
+[39:55] strands really, isn't there? There's the
+[39:57] the technological strand.
+[39:59] So, about selecting the right technology
+[40:02] and looking at a test case perhaps or
+[40:04] the right ship type
+[40:06] and the right operational profile.
+[40:08] And then parallel to that, there's the
+[40:10] regulation and standards development
+[40:12] which the IMO are
+[40:13] looking at now. Also, the IAEA
+[40:18] there's got to be a bridge between them.
+[40:20] Obviously, the the IAEA are the
+[40:22] international nuclear
+[40:26] regulators effectively.
+[40:27] >> [gasps]
+[40:27] >> So, they are started to work together to
+[40:31] develop that global standard. And I
+[40:33] think once these two things are working
+[40:35] in parallel, it's just that inertia more
+[40:37] than anything else. It just takes time
+[40:38] to get these things going.
+[40:40] But,
+[40:41] the technology's there. Technologically,
+[40:42] we're definitely
+[40:44] really right on the cusp now, I would
+[40:45] say.
+[40:46] On the horizon.
+[40:47] >> One of the things I did when I was
+[40:48] researching this was used the nuclear
+[40:51] energy maritime organization NIMO, which
+[40:54] I'd never heard of, but it's a it's a
+[40:55] cracking acronym. Um has
+[40:58] um I think IMO or states and former
+[41:01] states at the IMO now. So, there were
+[41:03] obviously rumors afoot and it sounds
+[41:04] like the IMO are tackling this
+[41:07] um as a live issue. And it's one of
+[41:08] these things that's a It's not a
+[41:10] tomorrow problem, is it? It's It's being
+[41:12] looked at today. Yeah, absolutely.
+[41:14] Yeah, absolutely.
+[41:16] I really want to ask Paul um from the
+[41:18] lived experience of being on a vessel
+[41:21] that's powered by nuclear. Um
+[41:24] if you had your choice, is it would you
+[41:27] like to serve on a ship with a big,
+[41:29] noisy, vibrating kind of
+[41:32] diesel propulsion engine or you know,
+[41:35] have you actually seen the the benefits
+[41:38] of being on a nuclear powered vessel,
+[41:40] which I imagine is what quieter and less
+[41:43] smelly? Ultimately, from my lived
+[41:44] experience, I've only ever served on
+[41:46] nuclear submarines. So, I could but I I
+[41:49] can obviously
+[41:50] imagine what it's like to work on a loud
+[41:52] diesel submarine surface in every few
+[41:55] few weeks to charge the batteries, etc.
+[41:58] But, yeah, there's the upsides and the
+[42:00] downsides of it. Like operating at sea
+[42:01] is quiet, you know, it maintains itself.
+[42:04] You don't do any maintenance on it. It
+[42:06] It works perfectly. You would very very
+[42:09] rarely have any defects on it. It's the
+[42:11] It's the burden when you come alongside
+[42:13] and the amount of maintenance that needs
+[42:15] to be done on it and the time it takes.
+[42:17] You can't just You can't just go down
+[42:19] the RC and start working on it. There's,
+[42:21] you know, there's there's in like
+[42:22] special procedures. You need like
+[42:25] nuclear safety inspectors to come down
+[42:27] and work with you. You need quality
+[42:29] assurance after it. The the paperwork
+[42:31] trail is quite substantial for
+[42:32] everything that you do, which is is is
+[42:34] rightly so. It's
+[42:36] you know, it's a nuclear reactor and
+[42:37] these are special materials and but
+[42:41] Yeah, that that's the only thing like
+[42:43] the the maintenance on it is a lot a lot
+[42:45] more harder and challenging.
+[42:47] Um
+[42:48] But, right right so, rightly so. Yeah.
+[42:51] Yeah. But, the technology
+[42:54] Yeah, but then the technology which
+[42:56] would move on to the next
+[42:57] >> Yeah, yeah, exactly. Um Yeah, like I
+[42:59] envisage a perfect thing would be like I
+[43:01] know I keep saying it, but like a small
+[43:03] reactor that's
+[43:04] put on the ship and it's easy
+[43:06] connectable to the ship's systems. It's,
+[43:09] you know, it's quite a cross-ship thing
+[43:11] and you don't have all these
+[43:13] challenges [snorts]
+[43:14] with maintaining the secondary systems
+[43:16] that you do with
+[43:18] submarines because ultimately, it's all
+[43:20] interconnected together. You know, like
+[43:22] whoever builds the reactor maintains and
+[43:24] operates that part of it when it comes
+[43:26] alongside and then the ship's crew just
+[43:27] operate and maintain all the secondary
+[43:29] systems as they would in any other ship
+[43:31] without without the additional skills
+[43:33] and
+[43:34] um methods needed to maintain nuclear
+[43:37] equipment.
+[43:38] >> [clears throat]
+[43:39] >> That's been so interesting.
+[43:41] >> [laughter]
+[43:42] >> We're all learning. We're all learning
+[43:43] and some really interesting things
+[43:45] coming in the future. An- Anything else
+[43:47] you wanted to ask Adam while we've got
+[43:49] our guys here?
+[43:51] Do you know what? No. I mean, well, yes
+[43:54] and no, but actually, as I sort of an
+[43:57] introduction to the topic, guys, that
+[43:58] was amazing.
+[43:59] That's that's really
+[44:01] and I'm blown away by the fact that
+[44:03] we're talking lorry born as opposed to,
+[44:05] you know,
+[44:06] a high-rise block
+[44:08] block of flats type size things that
+[44:10] that which is my only frame of
+[44:12] reference. Yeah, it's amazing. If If you
+[44:14] If you had a
+[44:16] a crystal ball,
+[44:17] when do you think this is going to
+[44:19] be seen in anger at sea? 10 years? 15
+[44:22] years? What sort of
+[44:23] I'm I'll go first on this one. So,
+[44:27] >> [clears throat]
+[44:27] >> I As I mentioned earlier, there's
+[44:29] there's there's definitely an
+[44:30] imperative.
+[44:31] But,
+[44:32] um
+[44:33] technologically, like I said, I think
+[44:35] we're there or very close.
+[44:37] From a regulatory perspective and
+[44:39] assurance, I think it's that little bit
+[44:41] further away. So, my personal, I stress
+[44:45] personal, prediction will be about 5 to
+[44:47] 10 years.
+[44:48] Um
+[44:50] So, that yeah. Which is still pretty
+[44:52] quick.
+[44:52] >> Which is still reasonably quick, but I I
+[44:54] think certainly over the next couple of
+[44:56] years, I think the urgency and the pace
+[44:59] will pick up.
+[45:00] So, it'll be interesting to see. I don't
+[45:02] know. Nobody's got a crystal ball.
+[45:04] And we don't have all the answers,
+[45:05] unfortunately, but we will see.
+[45:08] If we're still do I hope we're still
+[45:09] doing Sea Views, we'll definitely come
+[45:11] back to this in a couple of years and
+[45:13] see what's moving on. It's really
+[45:15] interesting. So much for sharing your
+[45:18] expertise, Martin and Paul.
+[45:20] >> Thank you for having us. That's been
+[45:22] quite mind-blowing.
+[45:23] We will leave the bridge now.
+[45:27] And thank you so much for your time.
+[45:30] Yeah, thank you very much. Thank you.
+[45:32] Thank you.
+[45:39] >> [music]

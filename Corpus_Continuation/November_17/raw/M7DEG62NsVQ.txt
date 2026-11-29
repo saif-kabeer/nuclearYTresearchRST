@@ -1,0 +1,1300 @@
+YouTube transcript
+Video ID: M7DEG62NsVQ
+Language: en
+Captions: auto-generated
+
+[0:00] hello everybody welcome back to our csac
+[0:03] uh weekly research seminar it's a real
+[0:06] pleasure to welcome
+[0:08] uh this week at dr lindsay crawl
+[0:11] who will be talking about nuclear waste
+[0:13] a critical analysis of small modular
+[0:15] reactors
+[0:16] dr crawl is a postdoctoral fellow at
+[0:18] csac this year funded by
+[0:20] the macarthur foundation um she has a
+[0:23] phd in
+[0:24] geochemistry from the university of
+[0:26] stockholm
+[0:27] and has been working on issues related
+[0:28] to
+[0:30] geological repository development
+[0:33] and the back end of the nuclear fuel
+[0:36] cycle
+[0:37] for quite a few years and she's here to
+[0:39] talk to us about some of our research
+[0:40] dr crawl let's take it away hey
+[0:44] hello thanks for the introduction harold
+[0:47] today
+[0:47] june 4th 2020 i will characterize the
+[0:50] implications that small modular reactors
+[0:53] will have for the generation and
+[0:55] management of commercial nuclear waste
+[0:58] since the mid-2000s small modular
+[1:01] reactors
+[1:02] or reactors with electric capacities
+[1:04] less than one-third that
+[1:06] of a standard commercial reactor have
+[1:08] been heralded as the future of nuclear
+[1:11] energy in the u.s
+[1:12] because they are said capable of
+[1:14] overcoming each of the challenges facing
+[1:16] nuclear energy today
+[1:18] although smrs have not formally entered
+[1:21] the market
+[1:22] some designs are well along in the
+[1:24] staging process
+[1:25] for instance new scale llc may soon
+[1:28] obtain an nrc license for an ipwr
+[1:32] that like existing reactors would use
+[1:35] water as a coolant and moderator
+[1:37] however the majority of smr proposals
+[1:40] registered with the iaea qualify as
+[1:42] advanced smrs employing liquid metal
+[1:46] molten salt or gas coolants conversely
+[1:50] many
+[1:50] advanced reactor designs classify as
+[1:53] smrs
+[1:54] so the concepts of advanced nuclear and
+[1:56] small modular reactors are intricately
+[1:59] related vendors are focusing our dnd
+[2:03] efforts on methods to accelerate reactor
+[2:05] construction and pushing to relax
+[2:07] sighting requirements for smrs
+[2:09] but at the back end of the fuel cycle
+[2:12] few high quality radio chemical
+[2:14] descriptions of smr waste streams have
+[2:16] been published
+[2:17] nevertheless many vendors assert that
+[2:19] these reactors will reduce the burden
+[2:22] of commercial nuclear waste disposal
+[2:25] however
+[2:25] the metrics employed to justify these
+[2:28] claims
+[2:28] namely in terms of high level waste mass
+[2:31] and radio toxicity do not convey the
+[2:34] radiochemical information
+[2:36] needed to assess the technical basis for
+[2:38] smr waste management and disposal
+[2:41] also rarely discussed are the low and
+[2:43] intermediate level waste streams
+[2:45] that will contain long-lived
+[2:46] radionuclides and so will warrant
+[2:49] disposal in a geologic repository
+[2:51] here i analyze three distinct smr
+[2:54] designs
+[2:55] in terms relevant to the planning of
+[2:57] nuclear waste storage and disposal
+[2:59] each of these designs are widely
+[3:01] marketed and enough design data
+[3:04] has been made available to support a
+[3:06] semi-quantitative waste analysis
+[3:10] so nuclear energy is generated from the
+[3:12] heat released by the fission of a heavy
+[3:14] uranium or plutonium nucleus
+[3:17] in addition to heat this reaction
+[3:19] produces radioactive fission products
+[3:21] and two to three neutrons the fission
+[3:24] products consist of short and long-lived
+[3:26] radionuclides with complex
+[3:28] physiochemical properties that create
+[3:30] short and long-term challenges for
+[3:32] nuclear waste disposal
+[3:34] the neutrons are a more productive force
+[3:36] with the potential to promote
+[3:38] fission of other heavy nuclei in the
+[3:40] fuel lattice
+[3:42] however a fraction of these neutrons
+[3:44] will leak out of the core
+[3:45] through its periphery this leakage
+[3:48] probability
+[3:49] is correlated to the surface area to
+[3:51] volume ratio of
+[3:52] fuel which is larger in the core of an
+[3:55] smr enhanced nuclear
+[3:59] enhanced neutron leakage is well
+[4:01] understood to reduce fuel burn up in
+[4:03] smrs
+[4:04] burn up a measure of fuel efficiency
+[4:08] is inversely proportional to the mass of
+[4:10] spent fuel generated
+[4:12] per unit energy extracted
+[4:15] burn up factors significantly into the
+[4:18] composition of the spent fuel waste
+[4:20] product
+[4:22] smr efficiency losses incentivize
+[4:26] the use of fuel with an initial fissile
+[4:29] composition greater than five weight
+[4:31] percent
+[4:33] uranium-235 of a radial neutron
+[4:36] reflector to surround the core
+[4:39] and of a neutron moderator other than
+[4:42] water
+[4:43] for instance graphite one or all of
+[4:46] these design changes are incorporated
+[4:48] into each of the smr
+[4:49] designs registered with the iaea
+[4:53] but even with these modifications fuel
+[4:56] burn up in smrs will still be lower than
+[4:58] in a large reactor of a similar type and
+[5:01] fuel cycle
+[5:02] the plutonium in low burn up smr fuel
+[5:05] will be relatively pure
+[5:07] in plutonium-239 which alexander glasser
+[5:12] at princeton university has studied in
+[5:14] the context of weapons proliferation
+[5:17] here i will analyze smr spent fuel
+[5:20] composition in terms of re-criticality
+[5:23] decay heat generation and radio
+[5:25] chemistry
+[5:27] furthermore near core components such as
+[5:30] the newly integrated neutron reflectors
+[5:33] will absorb neutrons and thereby
+[5:36] become activated moderator and coolant
+[5:40] materials inside the cool
+[5:42] inside the core will also gain this
+[5:44] induced radioactivity
+[5:46] despite their low power out despite
+[5:49] their low power output
+[5:51] neutron fluxes within and around smr
+[5:53] cores
+[5:54] are similar to a large reactor
+[5:58] for instance the power capacity of the
+[6:00] new scale ipwr
+[6:01] will be less than 20 times that of a
+[6:03] large pressurized water reactor
+[6:06] but the neutron flux at its core
+[6:09] periphery
+[6:10] will only be about 30 percent lower than
+[6:13] the large reactor
+[6:15] due to disproportionately high neutron
+[6:18] fluxes in smrs
+[6:21] they will generate disproportionately
+[6:23] large low
+[6:24] and intermediate level waste streams
+[6:28] so smrs using semi-traditional
+[6:32] pressurized water reactor technologies
+[6:35] are often designed
+[6:36] as integral pwrs or ipwrs
+[6:40] because their steam generators and
+[6:42] control mechanisms are housed
+[6:45] within the pressure vessel in order to
+[6:47] facilitate the rapid on-site assembly
+[6:50] of the reactor so here you can see
+[6:53] this inner um this inner reactor vessel
+[6:57] where you see this
+[6:59] steam riser tube this is all um
+[7:02] going to be in contact with the primary
+[7:04] coolant
+[7:05] that flows fro through the core where
+[7:08] it can like
+[7:12] gain radionuclides that have been
+[7:14] released from ruptured fuel pellets
+[7:17] and these radionuclides can contaminate
+[7:20] all the surfaces
+[7:21] that come in contact with the primary
+[7:25] coolant
+[7:26] so this is one way stream for
+[7:29] what is generally considered
+[7:31] contaminated
+[7:33] low and intermediate level waste which
+[7:35] is
+[7:36] mostly short-lived whereas the activated
+[7:39] low and intermediate level waste is
+[7:42] generally
+[7:43] more long-lived so it would require
+[7:45] disposal in a geologic repository
+[7:50] so here i've shown
+[7:54] the designs of a standard full-scale pwr
+[7:59] on the left and a small ipwr
+[8:03] on the right and
+[8:07] from these designs i've made
+[8:09] calculations
+[8:11] for the volumes of activated and
+[8:15] contaminated waste streams
+[8:17] and the burn ups i calculated from the
+[8:21] new scale
+[8:21] license application and the results were
+[8:25] consistent with
+[8:26] two previous studies of ipwr fuel
+[8:29] burn-ups
+[8:31] so although long-lived low and
+[8:34] intermediate level waste
+[8:35] is by volume a relatively small
+[8:38] waste stream the activation of steel
+[8:41] generates
+[8:42] a mixture of short and long-lived
+[8:44] radionuclides
+[8:45] that pose exposure risks that must be
+[8:47] mitigated over shortened
+[8:49] long time skills short-lived
+[8:51] radionuclides in the activated reactor
+[8:54] components
+[8:55] such as cobalt 60 will emit gamma
+[8:57] radiation
+[8:58] so plans to decommission shut down
+[9:00] reactors must seek to minimize
+[9:02] worker exposures to radiation in the u.s
+[9:06] this may involve
+[9:07] on-site storage of activated reactor
+[9:09] components for up to 60 years
+[9:12] to allow for the decay of short-lived
+[9:14] gamma
+[9:15] emitters once the reactor components
+[9:19] are finally moved off-site activated
+[9:22] reactor materials should be disposed of
+[9:24] in a geologic repository
+[9:26] that will limit and delay releases of
+[9:29] long-lived radioisotopes of nickel
+[9:31] niobium and molybdenum to the
+[9:33] environment
+[9:35] although ipwrs will diminish will
+[9:38] experience a diminished
+[9:39] fuel burn up that leads to their
+[9:41] discharging a relatively large volume
+[9:44] of high level waste or spent fuel
+[9:47] the chemical form of this will be
+[9:50] similar to that discharge by existing
+[9:52] reactors
+[9:53] this material nominally uranium dioxide
+[9:58] shows good stability under ambient
+[10:00] environmental conditions
+[10:02] given the high radioactivity and heat
+[10:05] generated within the matrix
+[10:07] this chemical stability is welcome at
+[10:09] storage and disposal facilities
+[10:12] however the fissile isotope composition
+[10:15] of low burn up spent uranium dioxide
+[10:17] discharged by
+[10:19] pwrs will be different from that of the
+[10:22] large reactor
+[10:23] and the associated consequences for this
+[10:25] will be discussed
+[10:26] later in this presentation
+[10:31] so in the popular media molten salt
+[10:34] reactors have been referred to as
+[10:36] thorium reactors more correctly thorium
+[10:39] is a potential fuel that could be used
+[10:41] in a molten salt reactor
+[10:43] however most of the proposed motion salt
+[10:46] reactor designs
+[10:48] would initially be fueled by uranium
+[10:51] which might serve to breed fissile
+[10:53] isotopes in a thorium blanket
+[10:56] my analysis focused on thermal spectrum
+[10:59] molten salt reactor designs
+[11:01] although fast spectrum molten salt
+[11:03] reactors have also been proposed they're
+[11:05] typically designed as large reactors and
+[11:07] so are not covered here
+[11:09] conversely mostly most of the thermal
+[11:12] spectrum
+[11:12] molten salt reactors classify as small
+[11:15] reactors
+[11:17] these designs employ graphite as a
+[11:20] moderator
+[11:21] and reflector the graphite is in the
+[11:23] form of a block that constitutes
+[11:25] up to 90 percent of the in-core volume
+[11:28] of a molten salt reactor
+[11:30] the graphite has tubes drilled into it
+[11:33] through which
+[11:33] molten lithium or sodium fluoride
+[11:36] containing dissolved fuel isotopes flow
+[11:39] unlike existing light water reactor fuel
+[11:42] which is contained within zirconium
+[11:45] cladding
+[11:46] the fuel for these reactors will be a
+[11:49] mixture of radioisotopes and molten salt
+[11:53] this fuel salt will duly serve to cool
+[11:55] the reactor
+[11:57] the graphite in the core will not only
+[12:00] be large in volume
+[12:01] its lifetime will be limited by radioed
+[12:04] by radiation damage to four to twelve
+[12:08] years for the more common molten salt
+[12:09] reactor designs
+[12:11] the lifetime of the steel reactor vessel
+[12:14] will also be limited because it will
+[12:18] corrode rapidly
+[12:19] when in contact with the molten fuel
+[12:22] coolant salt
+[12:24] on top of the anticipated large and low
+[12:26] and intermediate level waste streams
+[12:28] associated with these designs
+[12:30] molten salt reactors entail fuel
+[12:33] burn-ups even lower than an ipwr
+[12:36] terrestrial energy states that their
+[12:39] integral molten salt reactor
+[12:41] design shown here on the right will have
+[12:44] a fuel burn up
+[12:45] of only 26 megawatt days per kilogram
+[12:56] so in the sodium cooled fast reactor
+[12:58] category designs as small
+[13:00] as two megawatt thermal has been
+[13:03] proposed
+[13:04] although these fast reactors do not
+[13:06] require a neutron moderator like
+[13:08] graphite
+[13:09] they will require neutron reflectors and
+[13:11] radius
+[13:12] and radial shielding generally
+[13:14] consisting of steel and tetra boron
+[13:17] carbide respectively
+[13:19] shown here in orange and red for the
+[13:22] horizontal and vertical cross sections
+[13:24] obtained
+[13:25] from the fiba 4s design reflectors and
+[13:28] shielding will generate decommissioning
+[13:31] wastes that require chemically and
+[13:34] informed management the liquid sodium
+[13:38] employed to cool the reactor is also
+[13:40] destined to become
+[13:41] radioactive waste it will contain
+[13:44] radionuclide skin through contamination
+[13:46] and neutron activation pathways
+[13:48] however plans to manage and dispose of
+[13:51] this material
+[13:52] must consider its high chemical
+[13:54] reactivity
+[13:55] metallic sodium is what we call
+[13:56] pyrophoric
+[13:58] that means it burns when exposed to
+[14:00] water
+[14:01] hence it should be chemically treated
+[14:03] before it can be disposed of in a
+[14:05] geologic repository
+[14:06] where water will inevitably be present
+[14:10] treatment of the sodium coolant from
+[14:12] shut down experimental fast reactors
+[14:14] operated during the late
+[14:16] 20th century presented a significant
+[14:18] decommissioning challenge
+[14:20] and was largely accomplished through a
+[14:22] pilot scale water-based process
+[14:25] this process needs to be performed under
+[14:27] an oxygen-free atmosphere to avoid
+[14:30] explosion of a hydrogen by-product
+[14:33] the low and intermediate level waste
+[14:35] issues for sodium cooled smrs will be
+[14:38] compounded by the high initial fuel
+[14:40] enrichments
+[14:41] and low fuel burn-ups this 4s
+[14:44] reactor shown here having an output of
+[14:46] only 30 megawatts thermal
+[14:49] will achieve a burn up of only 34
+[14:52] megawatt days per kilogram
+[14:54] using fuel enriched to 18 percent
+[14:56] uranium-235
+[14:59] hence like the small ipwr molten salt
+[15:02] reactors
+[15:02] sodium cooled fast smrs will
+[15:06] achieve lower fuel burn-ups than
+[15:08] existing
+[15:09] light water reactors
+[15:12] so having described the pathways for
+[15:15] radioactive waste generation
+[15:17] and the qualitative properties of these
+[15:19] wastes i here show
+[15:21] the volume of the various waste streams
+[15:24] by waste and reactor type as you can see
+[15:28] not only are the energy equivalent
+[15:30] volumes of low and intermediate level
+[15:32] decommissioning wastes increased
+[15:34] dematically in the smrs
+[15:36] but they're spent fuel volumes shown in
+[15:39] green
+[15:40] will also exceed that of a traditional
+[15:43] pwr
+[15:44] predisposal processes to treat the
+[15:47] chemically reactive sodium
+[15:49] and corrosive salt fuels and coolants
+[15:52] are anticipated to generate additional
+[15:54] low-level waste which have not been
+[15:56] included in this analysis
+[15:58] in addition i do not show any
+[16:01] uncertainty bars
+[16:02] but the full-scale pwr waste streams
+[16:06] having been analyzed in detail for
+[16:09] existing reactors
+[16:10] should be viewed as more certain than
+[16:12] the smr waste streams
+[16:14] which in themselves i have strived to
+[16:17] express in terms of a lower bound
+[16:24] well far beyond volume a spent fuel
+[16:26] management and disposal system must take
+[16:28] into account the
+[16:30] heat generated within the material
+[16:32] through radioactive decay
+[16:34] the criticality risks associated with
+[16:37] its fissile isotopes
+[16:39] and the chemical form of the
+[16:40] radionuclides within the material
+[16:43] initially the decay heat is dominated by
+[16:47] contributions from the fission products
+[16:50] shown here in red and is managed through
+[16:54] a decades-long period of interim storage
+[16:57] at earth's surface either in actively
+[17:00] cooled ponds of water
+[17:01] or in passively cooled concrete casks
+[17:05] after a few decades the material can be
+[17:08] loaded into corrosion resistant disposal
+[17:10] canisters
+[17:12] in a way that mitigates the
+[17:13] re-criticality
+[17:15] or a fission reaction sustained by the
+[17:18] chemical by the fissile remnants in the
+[17:21] fuel
+[17:24] after cooling the spent fuel should be
+[17:27] placed in a geologically stable rock
+[17:29] formation
+[17:30] at a depth where groundwater flows
+[17:33] slowly and has a composition
+[17:35] that promotes the chemically st the
+[17:37] chemical stability
+[17:38] of the uranium dioxide fuel
+[17:42] this aims to allow for significant
+[17:44] radioactive decay
+[17:46] before a canister is breached note that
+[17:49] after
+[17:50] 10 000 years the spent fuel activity
+[17:53] will have decayed to
+[17:54] 1 1000th that
+[17:57] of that present a few years
+[17:59] post-discharge
+[18:01] although actinides such as plutonium are
+[18:04] responsible
+[18:05] for much of the long-lived radioactivity
+[18:08] this class of radionuclides is
+[18:10] relatively immobile
+[18:12] in free water if incorporated into
+[18:15] a uranium dioxide fuel matrix
+[18:19] nevertheless the molten salt and
+[18:22] metallic fuels that many smr
+[18:24] developers intend to use are highly
+[18:26] soluble
+[18:28] and so will need to be chemically
+[18:30] processed into a durable waste form
+[18:32] before they can
+[18:33] be safely disposed of in an underground
+[18:35] rock formation
+[18:38] fuel conditioning will increase pathways
+[18:41] for occupational radiation exposures
+[18:44] as well as for weapons proliferations
+[18:47] in fact the technologies that the u.s
+[18:50] department of energy is developing to
+[18:52] treat molten salt and sodium bonded
+[18:55] fuels
+[18:56] can be easily modified to separate
+[18:58] plutonium
+[18:59] and so represents a weapons
+[19:01] proliferation risks
+[19:04] ultimately the low burn up fuels that
+[19:06] smrs will
+[19:07] discharge will not significantly reduce
+[19:10] the duration
+[19:11] of interim storage the size of a
+[19:13] geologic repository
+[19:15] nor the associated long-term
+[19:18] environmental doses
+[19:20] because these are heavily influenced by
+[19:22] short and long-lived fission products
+[19:29] thus smrs will offer no significant
+[19:32] benefit to heat management of
+[19:34] and environmental doses from spent fuel
+[19:38] rather low burn up smr fuels contain
+[19:41] additional proliferation
+[19:42] and re-criticality risks due to the
+[19:45] relatively high concentrations of
+[19:47] fissile plutonium-239
+[19:49] and uranium-235 isotopes in these fuels
+[19:54] the possibility that a spent fuel
+[19:56] canister fails
+[19:57] and is flooded by groundwater cannot be
+[20:00] excluded from the safety case for a
+[20:02] geologic repository
+[20:04] since water is an effective neutron
+[20:06] moderator this could promote a sustained
+[20:08] critical reaction
+[20:10] that thermochemically degrades the
+[20:12] repository system
+[20:14] hence repository safety assessment
+[20:16] involves criticality calculations
+[20:19] which determine whether the
+[20:20] concentration and amount of fissile
+[20:23] material
+[20:23] in a spent fuel canister could sustain a
+[20:26] critical fission reaction
+[20:29] according to criticality according to
+[20:31] criticality analysis for
+[20:33] various repository designs pwr
+[20:36] fuel that initially contains five weight
+[20:38] percent
+[20:40] leu should be a radio irradiated to a
+[20:43] burn up
+[20:44] exceeding 39 megawatt days per kilogram
+[20:48] in order to diminish the likelihood of
+[20:50] re-criticality
+[20:52] in this case the concentration of
+[20:54] fissile uranium-235
+[20:56] and plutonium-239 in the fuel will be
+[21:00] around
+[21:01] weight percent the figure
+[21:04] on the right roughly illustrates the
+[21:06] relation between
+[21:07] critical mass and fissile isotope
+[21:10] concentration
+[21:11] for a spent fuel assembly
+[21:14] the area to the bottom left of the black
+[21:17] criticality curve
+[21:18] shows the subcritical region and the top
+[21:22] right shows the supercritical region
+[21:26] so a fuel assembly discharged by a full
+[21:28] full-scale pwr
+[21:30] initially enriched to five weight
+[21:32] percent lau
+[21:33] with a burn up of 50 megawatt days per
+[21:36] kilogram
+[21:37] which is standard for existing reactors
+[21:39] will contain
+[21:40] less than two weight percent uranium-235
+[21:45] and
+[21:54] so a large mass of material would be
+[21:56] required to sustain
+[21:58] a critical reaction in a water-flooded
+[22:00] canister
+[22:01] however with decreasing fuel burn up and
+[22:05] a concomitant
+[22:06] increase in fissile isotope
+[22:08] concentration
+[22:09] here on the horizontal axis
+[22:13] the critical mass decreases since this
+[22:16] decrease is exponential note here the
+[22:20] logarithmic scale for the y-axis
+[22:23] the canister fuel capacity should
+[22:25] exponentially decrease
+[22:27] with increasing spent fuel fissile
+[22:30] concentration
+[22:31] likely the smr trend towards higher
+[22:34] initial
+[22:35] fissile concentrations and lower fuel
+[22:38] burn up
+[22:38] will have severe consequences for
+[22:40] designing an
+[22:42] economic spent fuel canister
+[22:45] furthermore if individual fuel
+[22:47] assemblies will contain a supercritical
+[22:49] mass of fissile material
+[22:51] such as may be the case for sodium
+[22:54] cooled fast reactors
+[22:56] shown here by the yellow triangles then
+[22:58] in a radiated assembly
+[23:00] may need to be dis disassembled in order
+[23:04] to load a smaller number of fuel rods
+[23:07] into a canister
+[23:10] these operations would introduce
+[23:12] radiation exposure pathways before the
+[23:15] fuel is in place
+[23:17] in a repository a time during which the
+[23:20] spent fuel radioactivity
+[23:22] is high
+[23:28] so i have shown that smrs will produce
+[23:30] more spent fuel and
+[23:32] low and intermediate level waste and
+[23:34] existing light water
+[23:36] reactors and much of this waste will
+[23:38] present
+[23:39] significant disposal challenges with
+[23:42] respect to the chemistry of the fuel
+[23:44] coolant and moderator materials and with
+[23:47] respect to the fissile isotope
+[23:49] compositions although i've only assessed
+[23:52] three out of the dozens of proposed
+[23:54] designs in detail
+[23:56] many of the smr waste challenges can be
+[23:59] traced back to the issue
+[24:01] of enhanced neutron leakage from the
+[24:03] small core
+[24:05] this is driving the lower fuel burn ups
+[24:08] and the associated increase
+[24:09] in spent fuel fissile isotope
+[24:11] concentration
+[24:13] as well as the increase in
+[24:14] decommissioning waste
+[24:17] thus the conclusions drawn here are
+[24:19] broadly relevant to many smr designs
+[24:23] as a consequence of the waste mail and
+[24:26] management challenges that
+[24:28] spent smr fuels will propose it would
+[24:31] not be a surprise to see
+[24:33] increased industry advocation in the
+[24:36] realm
+[24:37] of spent fuel reprocessing an activity
+[24:40] that is widely recognized to pose a risk
+[24:42] for nuclear weapons proliferation
+[24:46] in fact developers who tout remarkable
+[24:48] reductions in high-level waste
+[24:50] often assume that a particular smr will
+[24:53] be implemented
+[24:54] together with commercial specular
+[24:56] reprocessing
+[24:58] and fuel designs for many molten salt
+[25:01] and sodium cooled reactors are
+[25:03] chemically optimized
+[25:04] to facilitate their industrial
+[25:06] reprocessing
+[25:09] an obvious follow-up to this study would
+[25:11] be to further probe the implications
+[25:15] that proliferation that smrs
+[25:18] the implications that the back end of
+[25:21] smr fuel cycles will have for
+[25:23] nuclear weapons proliferation and with
+[25:26] that
+[25:27] i would like to thank macarthur
+[25:29] foundation
+[25:30] and csac and i'm happy to take any
+[25:33] questions
+[25:38] great dr crawl so now we have an
+[25:42] opportunity for some q a
+[25:43] um please remember to enter your
+[25:45] questions in the q a box
+[25:48] uh in zoom and i'll go ahead
+[25:51] and read the questions as they come in
+[25:54] um
+[25:56] the first question is from rod ewing
+[25:59] and he asks what would be the service
+[26:03] typical service lifetimes of different
+[26:05] types of smrs
+[26:10] um well it depends on the smr um
+[26:14] a semi-traditional integral pressurized
+[26:17] water reactor
+[26:19] would have a lifetime of six years
+[26:22] which is similar to that of large
+[26:25] reactors
+[26:27] where molten salt reactors seem to have
+[26:30] the biggest
+[26:30] issue with the lifetime of the reactor
+[26:33] vessels themselves
+[26:35] their lifetimes are around 8 years
+[26:40] for the various proposed designs
+[26:44] but it's not so this
+[26:47] reactor vessel lifetime is
+[26:51] influenced by corrosion and also
+[26:54] the issue of uh graphite damage um
+[26:58] so yeah when you have such a short
+[27:01] lifetime then you're going to increase
+[27:03] the rate
+[27:04] at which you're generating you know
+[27:07] decommissioning
+[27:08] waste so
+[27:12] um even in some molten salt reactor
+[27:15] designs i've
+[27:16] seen it propose that the the fuel salt
+[27:20] is drained into a new
+[27:24] um reactor vessel um
+[27:27] so that instead of discharging the spent
+[27:31] fuel you're you're discharging reactor
+[27:33] vessels and graphite
+[27:35] whereas that spent fuel can
+[27:38] continue to be irradiated if you have
+[27:41] you know this
+[27:43] reprocessing system built into the
+[27:46] reactor the power plant um
+[27:50] so yeah many of these concepts like
+[27:53] greatly diverge from how we think about
+[27:57] you know nuclear waste traditionally
+[27:59] sodium cooled fast reactors
+[28:02] the 4s design that i showed here
+[28:05] had a 30-year lifetime and that seems to
+[28:09] be
+[28:10] similar for other sodium cooled chest
+[28:14] reactors
+[28:16] thank you um stephen sondheim asks
+[28:19] where you stand on the mass deployment
+[28:22] of smrs
+[28:23] do you view them as economic as compared
+[28:25] to other sources
+[28:28] such as renewables and um how long would
+[28:31] it take
+[28:32] to implement or install a significant
+[28:35] base that would have a
+[28:36] meaningful impact on climate change
+[28:40] um so several questions
+[28:43] okay um so i guess the first question
+[28:46] would be
+[28:47] are smrs economic to construct
+[28:51] the whole motivation behind you know
+[28:54] building these reactors
+[28:56] is a claim that they would be economic
+[28:59] um so the claim that small reactors
+[29:01] would be more economic
+[29:03] than a large reactor greatly diverges
+[29:06] from how we think
+[29:07] about energy economics today
+[29:11] you know we have this idea or a
+[29:14] theory or a law of economies of scale
+[29:18] however small modular reactor developers
+[29:21] are promoting the idea of
+[29:23] economy of multiples where you can
+[29:26] mass manufacture these
+[29:30] reactor modules and just ship them out
+[29:32] you know and plug and play at the
+[29:34] reactor site you're going to plug and
+[29:35] play the reactor there's no
+[29:37] not going to be a lot of construction
+[29:38] workers putting together this
+[29:41] big machine the caveat there
+[29:45] is that to
+[29:49] to make smrs economic you need to deploy
+[29:52] hundreds or thousands i don't know
+[29:55] nobody knows how many
+[29:56] smrs would need to be deployed to make
+[29:59] them economic
+[30:01] um and honestly in
+[30:05] some of the cost estimates i've seen
+[30:09] the cost of smrs
+[30:12] namely ipwrs those have
+[30:16] increased a lot actually since
+[30:19] the mid 2000s when the idea of
+[30:22] smrs first gained so much traction
+[30:26] so um like more recent cost analysis
+[30:30] put them at you know a more a cost more
+[30:33] comparable to
+[30:34] traditional nuclear
+[30:38] so i am very skeptical that smrs will be
+[30:44] more economic on the front end they may
+[30:46] be that may be the case
+[30:49] um you know they're promoting these
+[30:51] relaxed
+[30:52] regulations that could make smrs more
+[30:55] economic
+[30:57] um but on the back end of the fuel cycle
+[31:00] i have no doubt that the costs are going
+[31:04] to be increased
+[31:06] and those costs will be forced on to
+[31:08] future generations
+[31:10] um so
+[31:14] where do i stand on
+[31:18] using nuclear to combat climate change
+[31:22] um i personally think
+[31:25] that nuclear is valuable
+[31:28] at least for you know the rest of this
+[31:31] century
+[31:33] um beyond this century i think
+[31:35] renewables
+[31:36] are a much better option but you know
+[31:40] just sort of the grid scale energy
+[31:43] storage the distribution all of these
+[31:46] things are not
+[31:47] you know together yet so we really just
+[31:50] need to
+[31:51] use what's available to us and there has
+[31:55] been
+[31:55] a lot of progress made in spent fuel
+[31:58] disposal
+[32:00] but that is mainly with respect to
+[32:03] disposing
+[32:04] of the spent fuel from traditional light
+[32:07] water reactors
+[32:11] thanks uh we have a question from lori
+[32:12] johnston about whether smrs are being
+[32:14] developed for
+[32:16] applications in space related to
+[32:20] fuel water energy supporting
+[32:23] human habitation in space
+[32:28] um yeah you know
+[32:32] when the cost estimates for smrs
+[32:36] increased then advocates started
+[32:41] promoting niche applications
+[32:44] so one of those niche applications is
+[32:48] in space exploration
+[32:51] but with respect to whether space
+[32:54] exploration will be valuable
+[32:58] in getting water
+[33:01] and other resources
+[33:04] for human habitation i'm
+[33:08] i'm not really sure i
+[33:11] i don't i don't see where smrs would
+[33:15] how they would generate water
+[33:18] in in space for human consumption
+[33:24] thanks uh we have a question from dibak
+[33:26] das uh
+[33:27] could you tell us a bit more about where
+[33:29] and how these reactors are being built
+[33:31] and what kind of societal impact this
+[33:33] has had
+[33:35] are there disproportionate societal
+[33:36] effects from building these type of
+[33:38] reactors compared to others
+[33:45] thus far these reactors have mainly been
+[33:48] used in military applications
+[33:51] um such as you know army bases
+[33:55] in greenland and in alaska
+[33:59] but that was mostly very early
+[34:03] 1960s 1970s today
+[34:07] there aren't any smrs being built
+[34:11] it's a very common misconception that
+[34:14] these are
+[34:14] like actual existing reactors whereas
+[34:18] mainly they just exist on paper and in
+[34:21] the minds of their developers
+[34:25] um the societal impact
+[34:29] what concerns me a lot is
+[34:32] that smr developers
+[34:35] are advocating to
+[34:39] relax the siting requirements um
+[34:42] okay so one of the require one of the
+[34:45] regulations they want change in the us
+[34:47] is to reduce the emergency planning zone
+[34:52] um you know this radius around a
+[34:55] commercial reactor which
+[34:58] is a 50 mile radius so within that 50
+[35:02] mile radius around your reactor
+[35:04] anyone trying to build the reactor is
+[35:06] going to have to engage
+[35:07] local communities and inform them of
+[35:10] evacuation plans if
+[35:12] there's a nuclear disaster
+[35:16] so you know that's a that's a lot of you
+[35:18] know
+[35:19] community engagement you have to pay for
+[35:22] so you know one area where
+[35:26] smrs could be made more economic isn't
+[35:29] in
+[35:30] making that radius smaller and that
+[35:33] would make it easier
+[35:34] to cite smrs near population centers
+[35:39] so i don't know hollowed-out
+[35:43] industrial center having an smr
+[35:46] perhaps um you know but then
+[35:51] i do not think it would be prudent to
+[35:55] have smrs that have you know
+[35:58] potentially um you know like very
+[36:01] flammable fuels
+[36:03] stored close to
+[36:06] population centers like you know suburbs
+[36:09] and cities so
+[36:11] that i think will be a major question
+[36:14] for society
+[36:16] when it comes to smrs great um
+[36:20] uh the next question from richard denton
+[36:21] was actually addressing the military
+[36:23] versus civilian uses of
+[36:25] smrs which i think you you just
+[36:27] addressed although um
+[36:28] richard feel free to add the question
+[36:30] back at the q a if you want to be
+[36:32] at the end of the q a if you want to be
+[36:33] more specific um from
+[36:35] uh uh dr francois dios morin at 91 in
+[36:39] spain
+[36:40] thanks for very interesting talk he says
+[36:42] his question is about the management of
+[36:44] waste
+[36:45] from ipwrs and msrs where their higher
+[36:48] criticality risks require
+[36:50] extending the period of surface storage
+[36:52] before they can be disposed
+[36:54] of in geologic repositories
+[36:58] um i don't see
+[37:02] why the criticality risk
+[37:05] would diminish
+[37:08] with time so the point of interim
+[37:12] storage would
+[37:13] be that like you have the decay of the
+[37:17] heat
+[37:17] so once you in place the fuel in the
+[37:20] repository the
+[37:21] heat generation is lower and that
+[37:24] heat in the initial stage is mostly
+[37:28] driven by fission products
+[37:29] whereas criticality is mostly driven
+[37:33] by fissile isotopes
+[37:36] so if you store um
+[37:39] spent fuel on the surface for longer
+[37:43] your uranium and plutonium aren't going
+[37:46] to decay that much unless
+[37:48] you have them have the fuel stored on
+[37:52] the surface for
+[37:53] thousands and thousands of years right
+[37:55] because the half-lives of uranium-235
+[37:58] and plutonium-239
+[38:00] are um you know tens of thousands of
+[38:05] years
+[38:06] so um a longer period of surface storage
+[38:10] won't reduce the re-criticality
+[38:13] risk i think that would you know
+[38:16] surface storage would be even worse
+[38:19] because those criticality risks
+[38:21] could also occur while the fuel is in
+[38:24] interim storage
+[38:27] so uh from kylie keys holland sorry if
+[38:30] i'm
+[38:31] mispronouncing your name um what would
+[38:33] be the additional cost associated with
+[38:35] waste disposal from smrs
+[38:37] um and how much impact would there be
+[38:39] from the dispersed nature of smrs versus
+[38:41] traditional large
+[38:42] nuclear reactors so how much effect
+[38:44] would that have on the issues of
+[38:46] costs associated with waste disposal
+[38:48] having many smrs versus a small number
+[38:51] of traditional
+[38:51] power plants um
+[38:56] well transportation of nuclear waste
+[39:01] to interim storage facilities and two
+[39:04] final disk storage facilities is
+[39:07] not an insignificant cost on the back
+[39:11] end
+[39:12] so i would think when you have a lot of
+[39:14] dispersed smrs you're going to be
+[39:17] dealing with
+[39:19] increased transportation costs and
+[39:23] these could be much higher
+[39:27] um but a lot of smr
+[39:30] plants are actually designed to house a
+[39:33] multiple
+[39:35] of these uh reactor modules so
+[39:38] that a smr power plant
+[39:41] could be of a comparable size to that
+[39:44] of you know traditional large reactors
+[39:48] um in terms of
+[39:51] what will the final waste
+[39:55] cost amount to
+[39:59] it's a very interesting question i
+[40:01] really wish we had more cost data
+[40:04] especially in the us when it came to
+[40:06] nuclear when it comes to nuclear waste
+[40:08] disposal but unfortunately since the us
+[40:11] has little to no experience
+[40:15] with transporting commercial spent fuel
+[40:21] you know i don't know what that costs
+[40:24] in this country there's there's just no
+[40:26] cost data because
+[40:28] our program for spent fuel
+[40:31] management has been stalled for a decade
+[40:34] all the cost estimates
+[40:35] that were created were done so more than
+[40:38] 10 years ago
+[40:41] so it's it's a great question
+[40:44] but i think what can be said is that smr
+[40:49] you know the cost of smr waste
+[40:50] management will exceed
+[40:52] that of managing waste from
+[40:56] the existing reactors so um
+[40:59] the next question for melissa carlson um
+[41:02] actually
+[41:03] touches on this and maybe you've already
+[41:05] uh
+[41:06] addressed this um uh she says fantastic
+[41:09] presentation and extremely critical
+[41:10] research
+[41:11] um and um so she wanted to
+[41:14] maybe you could characterize a current
+[41:16] state of debate about
+[41:18] the what is the policy debate about
+[41:20] disposal
+[41:21] smr waste is this something that is an
+[41:23] issue for debate
+[41:25] oh smr waste um disposal of that waste
+[41:29] is not a policy debate
+[41:31] um mostly vendors are saying
+[41:34] to policymakers these reactors are
+[41:37] very beneficial when it comes to you
+[41:40] know waste
+[41:42] reduction and you know
+[41:46] like i said they're not providing any
+[41:48] data really to
+[41:49] to back up that claim and from what i've
+[41:52] seen
+[41:53] some policy makers are very just
+[41:56] genuinely confused um and they want real
+[41:59] information
+[42:01] but you know there's not a clear pathway
+[42:04] for them to get that information
+[42:07] um there is a bit more policy debate
+[42:11] around the existing um spent fuel in the
+[42:15] us today
+[42:16] like i said our program has been stalled
+[42:18] for
+[42:19] 10 years um that's mostly due to
+[42:23] you know political issues like it's
+[42:26] been a highly politicized topic
+[42:31] but when it comes to actually
+[42:34] confronting
+[42:36] the waste disposal issue
+[42:39] it you know just isn't that high on the
+[42:42] priority
+[42:43] of some policy makers it's
+[42:47] really just a radioactive topic to
+[42:49] handle politically
+[42:52] nicely put from professor st
+[42:55] hecker he says i've always thought the
+[42:58] main attraction of smrs is economics
+[43:00] do your findings greatly diminish the
+[43:03] potential economic benefits of smrs
+[43:07] um i would say on the back end they
+[43:10] could
+[43:11] um you know from what i've seen
+[43:15] a lot of the cost estimates for i mean i
+[43:18] haven't seen that many
+[43:19] cost estimates for smrs but the ones i
+[43:22] have seen
+[43:23] shown that they are not that cost
+[43:26] competitive
+[43:27] with traditional reactors obviously
+[43:30] you know these cost estimates are just
+[43:33] sort of a shot in the dark they're
+[43:35] always exceeded
+[43:37] by several factors when it comes to
+[43:39] actually constructing the reactor
+[43:41] whether smrs can you know
+[43:45] avoid that cost escalation in the
+[43:47] construction process
+[43:50] maybe i don't know i
+[43:53] i'm simply trying to characterize the
+[43:55] waste
+[43:56] and i from my findings i can say that
+[44:01] smrs will have
+[44:03] they will increase costs on the back end
+[44:07] they will not decrease back on costs and
+[44:10] back end costs
+[44:11] are not really factored into the cost of
+[44:14] reactor construction
+[44:17] thanks for brett leslie you seem to
+[44:20] indicate that lilw
+[44:22] required a deep geological repository
+[44:25] for disposal
+[44:26] rather than shallow land disposal can
+[44:29] you clarify the disposal pathway for the
+[44:31] wastes
+[44:31] lil w and spent fuel
+[44:35] so i should have been more specific
+[44:38] you have long lived low and intermediate
+[44:42] level waist
+[44:43] and you have short-lived low and
+[44:44] intermediate level waist
+[44:46] and the short-lived intermediate level
+[44:49] waste
+[44:51] yeah it can go to shallow
+[44:55] landfill like disposal
+[44:59] the long-lived low and intermediate
+[45:01] level waste
+[45:02] um in the u.s
+[45:06] that is current regulations
+[45:12] mandate that those be sent to a geologic
+[45:14] repository
+[45:16] because like the longer lived your
+[45:18] radionuclides
+[45:20] the more isolated you want it to be
+[45:24] um so when i
+[45:28] yeah maybe the presentation um wasn't as
+[45:31] clear in those categories but the
+[45:35] manuscript i'm writing is um
+[45:39] clarifies that a bit better right um
+[45:42] so three questions left um which i think
+[45:44] we still have time for
+[45:46] um uh from colin garvey mw uh
+[45:49] ramana and uh uh one last one from sig
+[45:52] hacker
+[45:53] so from colin garvey uh if large-scale
+[45:56] reactors are not acceptable to a
+[45:58] risk-averse public and if smr
+[45:59] manufacturers could convince the public
+[46:01] to accept new designs
+[46:03] could the benefits of reducing reliance
+[46:05] on petroleum-based fuels or petroleum
+[46:08] or hydrocarbon-based energy sources be
+[46:12] worth the cost
+[46:13] of higher radioactive waste
+[46:17] generated by semis um
+[46:22] so
+[46:26] i am unclear
+[46:29] as to like large light water
+[46:33] reactors are not acceptable to the
+[46:36] public
+[46:37] um i'm not extremely good with tracking
+[46:41] you know political polls and views on
+[46:43] nuclear energy but the last i checked
+[46:45] that was that the american public was in
+[46:49] favor
+[46:50] of nuclear energy
+[46:54] small modular reactors this idea that
+[46:57] they'll be more
+[47:01] politically or socially acceptable
+[47:04] because they're
+[47:04] smaller a lot
+[47:08] of this narrative has been constructed
+[47:11] by
+[47:11] developers so
+[47:17] will you know smrs
+[47:20] be beneficial in mitigating climate
+[47:23] change if the
+[47:24] if the public can accept them
+[47:28] i don't know i mean it's like
+[47:32] climate change is in our faces right now
+[47:36] whereas
+[47:36] these re-criticality risks are
+[47:39] something that would have to be dealt
+[47:41] with in 30 years
+[47:43] but i i think like there are ways
+[47:46] that you can design smrs to be
+[47:50] um you know more aware of
+[47:53] the issues we're dealing with at the
+[47:55] back end of the fuel cycle
+[47:56] so i i really think that there just
+[47:59] needs to be like a
+[48:00] greater dialogue between um
+[48:03] the back end and the front end but
+[48:07] you know this just isn't happening
+[48:11] and it hasn't happened so um
+[48:15] i don't know i mean if i were choosing
+[48:18] how to move forward with a clean energy
+[48:21] agenda
+[48:22] i would favor large light water reactors
+[48:27] and i would
+[48:29] demand that you know more improvements
+[48:32] to their safety
+[48:34] are implemented because there are ways
+[48:37] that you can
+[48:38] improve you know the the safety of large
+[48:43] reactors thanks um
+[48:47] from mw uh ramana um
+[48:50] he said i would like to bring you back
+[48:52] to the main focus of your talk which is
+[48:54] figuring out the spent fuel nuclear
+[48:56] waste implications
+[48:57] of these paper smr designs
+[49:00] tell us more about what programs you
+[49:02] used to model these reactor designs
+[49:05] did you do use mcnp was there enough
+[49:08] information available to do the modeling
+[49:10] in detail or did you have to make
+[49:11] assumptions
+[49:12] and did you reach out to any of the
+[49:14] developers and what was their reaction
+[49:17] i did i initially i tried reaching out
+[49:20] to
+[49:20] the developers but as it
+[49:24] turns out there are a lot of
+[49:27] challenges in modeling
+[49:31] small modular reactors you know you
+[49:33] can't
+[49:34] it's not straightforward to use existing
+[49:39] modeling software to to model like such
+[49:42] a drastically different
+[49:44] reactor design so i mean that's a big
+[49:46] area
+[49:47] of research in nuclear energy is
+[49:51] modeling
+[49:52] advanced reactors i
+[49:55] simply just looked at
+[49:58] um
+[50:01] looked at what's been published so the
+[50:04] the burn ups i showed
+[50:06] are what are showed by the
+[50:10] smr developers and then um
+[50:14] yeah for thermal spectrum ipwrs and
+[50:17] molten salt reactors like your
+[50:20] fuel composition is going to be fairly
+[50:23] similar for a specific burn up
+[50:28] you know what whether you know that's
+[50:29] been irradiated in a large reactor or a
+[50:31] small reactor
+[50:33] um i did use um the origin
+[50:36] software uh what's it or origami
+[50:41] it's like a pre-constructed library
+[50:45] um but it has just a very limited um
+[50:48] type of fuel so it's mostly just for
+[50:52] light water reactors and um
+[50:56] you know existing reactors it's it's not
+[50:59] something that's that relevant to
+[51:02] molten salt or sodium fast reactors
+[51:08] thank you um uh one more question from
+[51:11] uh hecker um is
+[51:15] uh in your abstract you say smrs have
+[51:17] received bipartisan congressional
+[51:18] support based on the pretense
+[51:21] of nuclear waste benefits
+[51:24] has that been a major argument for smrs
+[51:27] made to congress and who's making that
+[51:29] argument to congress
+[51:32] i would say that um
+[51:36] yeah there are just sort of blanket at
+[51:39] groups that advocate nuclear
+[51:43] technologies and so a lot of
+[51:46] congress people do not necessarily
+[51:50] distinguish between advanced reactors
+[51:52] and small modular reactors
+[51:54] so it's mostly when it comes to advanced
+[51:57] reactors
+[51:59] um you know that's where these waste
+[52:02] benefits are really
+[52:04] being promoted
+[52:07] so it's in a lot of the advocacy groups
+[52:10] in washington
+[52:10] if you go on their websites you'll find
+[52:14] smrs have great benefits with respect to
+[52:17] radioactive
+[52:18] waste and so um these are the same
+[52:22] groups that are engaging with policy
+[52:24] makers in the us
+[52:25] and they're also engaging with reactor
+[52:29] developers
+[52:30] so um you know to the non-expert
+[52:34] all these different classes of reactors
+[52:38] are not easy to navigate there are
+[52:41] smrs that i think have um
+[52:44] maybe more potential when it comes to
+[52:47] waste management um certain designs i
+[52:51] did not analyze them here because
+[52:54] there's less data so i mainly focused on
+[52:57] the designs that
+[52:59] we have experience with so far
+[53:03] in the form of experimental reactors at
+[53:05] national labs
+[53:06] but there are more advanced designs
+[53:11] but these have the disadvantage of
+[53:14] having
+[53:15] less data available to perform this type
+[53:19] of analysis
+[53:20] and so maybe the last question and we'll
+[53:23] wrap up then by noon
+[53:24] by 1pm is did you say something
+[53:28] about um what the timeline is for
+[53:29] implementation of smrs what is
+[53:32] you know by 2040 are these envisioned to
+[53:34] be
+[53:35] in commercial use or is the timeline
+[53:38] longer than that
+[53:39] because as you say they've been in on
+[53:41] paper for quite some time now
+[53:43] um so so what what does that debate
+[53:46] um look like
+[53:50] the timeline was for 2016.
+[53:54] so obviously we're beyond that
+[53:57] um i i mean i yeah i i've seen
+[54:01] in the next decade you know in the next
+[54:03] decade we want
+[54:04] smrs and like there are
+[54:07] timelines that say these reactors will
+[54:11] be
+[54:11] available on a large scale by 2040.
+[54:16] perhaps that will be the case i
+[54:20] will only say that i hope with this
+[54:23] accelerated development of these
+[54:25] reactors i
+[54:26] only hope that people are thinking about
+[54:29] the back end of the fuel cycle
+[54:31] um you know before before a particular
+[54:35] design
+[54:36] is deployed um rather than after
+[54:41] okay well that seems an appropriate note
+[54:43] on which to end the talk thank you very
+[54:44] much
+[54:45] for a great talk and great q and a
+[54:47] session and everybody please join me in
+[54:49] thanking dr crawl
+[54:51] for her participation in the research
+[54:55] center

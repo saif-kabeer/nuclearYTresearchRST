@@ -1,0 +1,2361 @@
+YouTube transcript
+Video ID: poTh31C4ia0
+Language: en-US
+Captions: authored or unspecified
+
+[0:00] Before beginning the presentation,
+[0:01] so I want to give some brief
+[0:04] context for risk informing as a
+[0:07] process it's using risk information,
+[0:11] both qualitative and quantitative
+[0:13] to help focus designs,
+[0:15] approaches and reviews consistent
+[0:18] with safety significance.
+[0:20] NRC has a long history of conducting
+[0:24] probabilistic risk assessments
+[0:26] to support its safety mission.
+[0:28] It's important to note that.
+[0:30] It's not a static process.
+[0:32] Risk information and risk informing
+[0:35] activities will continue to evolve as
+[0:39] operational experience and information grows.
+[0:43] There's really 2 aspects to risk import risk.
+[0:46] Informing one certainly is the development
+[0:50] of this risk information and the
+[0:53] collection of experience and data to
+[0:55] help one understand the risk significance,
+[0:59] but the other is.
+[1:00] Well, what do you do with that information?
+[1:02] If you just collect the information
+[1:04] in and do anything with it,
+[1:06] it really wouldn't be risking for me.
+[1:08] And so today's presentations where you
+[1:11] will be talking to both of these aspects,
+[1:15] both the development and the understanding
+[1:18] of risk information as well as well,
+[1:21] how is it implemented?
+[1:23] Say for a Regulatory agency for the
+[1:26] at the NRC in terms of reaping the
+[1:29] benefits of the risk information?
+[1:31] Next slide,
+[1:32] please.
+[1:37] Gates probabilistic risk
+[1:39] studies continue to provide.
+[1:42] Quantitative analysis of dry cast storage.
+[1:45] Past studies have shown the resilience
+[1:48] of dry cast storage designs to a
+[1:52] wide range of potential accidents,
+[1:55] including loading operations.
+[1:57] Some of these documented studies are
+[2:01] were conducted more than 10 years ago.
+[2:04] Every conducted a study in 2004 for
+[2:09] a voltage cask and RC did a study.
+[2:12] Later, a pilot study that
+[2:15] looked at welded canisters.
+[2:19] DSC for the Department of Energy
+[2:21] and the Yucca Mountain application.
+[2:23] Did some analysis of storage systems on.
+[2:30] Aging pads, and so there's there's a.
+[2:32] There's information out there.
+[2:35] But it's also important.
+[2:37] As I mentioned,
+[2:38] this is not a static process.
+[2:39] Can information continues to grow?
+[2:42] It's important to critically
+[2:45] evaluate those initial risk studies,
+[2:48] update the assessments with
+[2:50] further or modeling activities.
+[2:53] Experience and information.
+[2:54] NRCS Office of Nuclear Regulatory
+[2:57] Research is doing that.
+[2:59] Just that today there's a Level 3 PRA
+[3:03] that will update some of this earlier.
+[3:06] Risk assessment work that NRC did.
+[3:10] Brian Wagner will be talking
+[3:12] about this and this,
+[3:13] as well as other initiatives to
+[3:17] enhance NRCS risk information.
+[3:20] Additionally,
+[3:20] Zita Martin will be making a
+[3:23] presentation that looks at operational
+[3:26] risks and the experience she brings
+[3:28] to the table in terms of the.
+[3:31] Activities and risks associated with.
+[3:36] Dry cast storage.
+[3:37] That's the first part of the element
+[3:40] of risk informing you have to
+[3:42] develop and have an experience base.
+[3:45] Next slide, please.
+[3:49] But next, it's well,
+[3:50] what are you gonna do with that information?
+[3:53] It's just as important to how do we
+[3:56] fold that into the regulatory process?
+[4:00] There's some recent activity initiatives
+[4:02] at the NRC for risk informing that
+[4:05] have been undertaken as pilot programs.
+[4:08] First, there was a with the assistance
+[4:12] of Idaho National Laboratories.
+[4:14] A risk tool was developed
+[4:17] to assist the development.
+[4:19] The risk information in dry
+[4:22] cast storage amendment reviews.
+[4:25] NRC is also conducted a pilot program
+[4:27] to use risk insights integrated
+[4:29] approach to ensure the information
+[4:32] in an amendment is appropriate
+[4:34] placed in either the license or
+[4:37] the final safety analysis report
+[4:39] to ensure there's an appropriate
+[4:42] and necessary regulatory oversight.
+[4:44] It depends on where it is.
+[4:46] It gives different flexibilities
+[4:50] for the use of that information.
+[4:54] These pilot programs have been
+[4:57] conducted in cooperation and input,
+[4:59] certainly from the industry.
+[5:01] I would never want to suggest
+[5:04] NRC is doing this in isolation.
+[5:06] We also conduct public meetings to
+[5:09] assist the input from all stakeholders,
+[5:12] but there's also.
+[5:14] Another aspect of these initiatives
+[5:18] where industry lead efforts any.
+[5:20] I submitted a White paper to the
+[5:24] NRC on looking at defining spent
+[5:26] fuel performance safety margins that
+[5:29] provides the industry perspective on
+[5:31] the on the experience with loading
+[5:34] and maintenance of dry casts,
+[5:35] spent nuclear fuel storage and
+[5:38] transportation systems within a goal
+[5:41] to improve the regulatory framework
+[5:43] for licensing these systems.
+[5:46] Rod McComb from NEI,
+[5:48] the Nuclear Energy Institute will
+[5:50] provide some industry perspectives
+[5:52] related to that White paper,
+[5:55] but also perspectives on these types of
+[5:58] initiatives that have occurred since
+[6:00] that paper was submitted in 2019.
+[6:05] Topical reports are also an example of
+[6:08] another approach for risk informing
+[6:11] and RCS ever involving program.
+[6:13] Kim Manzione will close our
+[6:16] presentations with perspectives
+[6:17] on the use of risk information in
+[6:21] development of topical reports so
+[6:23] you can see today we're going to
+[6:26] talk to both aspects,
+[6:27] both development of information
+[6:29] and use of that information.
+[6:32] Next slide.
+[6:35] The panel represents a wide range of.
+[6:40] Perspectives and experience
+[6:42] for dry cast storage.
+[6:44] I think the discussions today
+[6:46] benefit from this wide variety of
+[6:49] perspectives with a common goal of
+[6:53] ensuring reasonable assurance of
+[6:55] adequate protection that benefits
+[6:56] both the NRC and all stakeholders.
+[7:01] So as as a brief introduction,
+[7:03] Brian Wagner, as I mentioned is
+[7:05] is an NRC employee in the Office
+[7:08] of Nuclear Regulatory Research.
+[7:10] He's a.
+[7:13] Reliability and risk engineer and
+[7:16] specializes in topics related
+[7:18] to risk informing spent,
+[7:20] fuel storage and transportation.
+[7:22] Our second speaker will be Rod McCullum
+[7:26] who has been working on regulatory.
+[7:29] Issues at NEI since 1998 but has over 35
+[7:34] years of experience in nuclear engineering,
+[7:37] licensing management,
+[7:39] regulatory policy, policy experience.
+[7:43] Currently, he leads industry efforts.
+[7:47] To reduce business risks associated with.
+[7:51] Use fuel management.
+[7:52] Commercial nuclear power
+[7:54] plant decommissioning,
+[7:55] emergent material degradation
+[7:56] issues and a variety of topics.
+[7:59] He brings a lot of experience to the table.
+[8:02] Next, Zita Martin,
+[8:04] who recently retired as the senior,
+[8:07] spent fuel program manager for
+[8:09] the Tennessee Valley Authority,
+[8:11] TVA in this.
+[8:13] In her role there,
+[8:15] she was responsible for developing,
+[8:17] ensuring program implementation of TVA,
+[8:20] spent fuel management strategies.
+[8:23] Zita has over 42 years of experience working
+[8:27] in the nuclear power industry dealing
+[8:30] with all types aspects of nuclear fuel,
+[8:33] fabrication and design,
+[8:34] fuel and core performance, criticality,
+[8:37] heat load analysis and wet and dry storage.
+[8:41] And finally,
+[8:42] Kim Manzione is the licensing
+[8:44] manager for Holtec International.
+[8:46] She is responsible for all of whole
+[8:49] text licensing actions for spent fuel
+[8:52] storage and transportation casts both
+[8:54] domestically and internationally.
+[8:56] She's responsible for serving,
+[8:58] supervising the preparation and
+[9:01] engineering change documentation to
+[9:03] support client activities and hope
+[9:06] and holtec manufacturing facilities.
+[9:09] Kim has over 14 years of experience
+[9:12] in the nuclear power industry and
+[9:15] all this wealth of experience and
+[9:17] different views brings to the table
+[9:20] good discussion we hope will follow
+[9:22] because it's it's a benefit that
+[9:25] everyone has different perspectives,
+[9:27] different viewpoints.
+[9:28] Bringing that information to the
+[9:31] table to risk inform for that
+[9:34] common goal of adequate safety is
+[9:37] critically important to the NRC.
+[9:39] And without further ado,
+[9:41] I want to stop my introduction and
+[9:43] we'll lead off with our first presenter,
+[9:46] Brian Wagner. Thank you.
+[9:50] Thanks Tim. As Tim mentioned,
+[9:52] my name is Brian Wagner.
+[9:53] I'm a liability and risk engineer
+[9:55] in the division of risk analysis
+[9:57] and the Office of Nuclear Research.
+[9:59] At the NRC Nuclear Regulatory Commission.
+[10:04] So today I'm going to talk about
+[10:05] we can go to the next slide.
+[10:07] I'm going to talk about.
+[10:09] Some of the challenges and benefits
+[10:11] to risk in forming dry casks.
+[10:13] I'll talk about a little background
+[10:16] on risk informing the NRC
+[10:18] specifically for the Dry Cask area.
+[10:20] I'll talk about some of the
+[10:22] benefits and challenges,
+[10:23] as well as some current research
+[10:26] that we're doing.
+[10:27] Next slide.
+[10:32] OK, background, I'm not gonna talk
+[10:34] about any of these in detail,
+[10:35] I'm just going to kind of give a
+[10:38] sampling of some of these documents.
+[10:40] The first category is is guidance.
+[10:42] There's been a number of policy and
+[10:44] plans to increase the use information
+[10:46] in the regulatory framework at the NRC.
+[10:50] The first one I want to mention is the PRA
+[10:53] policy statement that we put out in 1995,
+[10:55] which basically says to.
+[10:59] It was commissioned direction that
+[11:01] the agency should increase the use
+[11:03] of risk in all regulatory matters,
+[11:05] to the extent practicable.
+[11:09] We produced a.
+[11:10] We called the rhythm document,
+[11:12] which is a risk informed decision making
+[11:15] for new materials and waste applications,
+[11:17] and that was guidance to help
+[11:19] staff apply risk informed approach
+[11:22] for regulatory decision making.
+[11:25] That was back in 2008.
+[11:27] And then most recently here is Nureg 2150,
+[11:30] which I don't know the title there,
+[11:32] but it's a proposed risk
+[11:34] management regulatory framework.
+[11:35] And it provides a kind of strategic
+[11:38] vision and options for adopting more
+[11:40] risk informed regulatory framework.
+[11:42] So you know,
+[11:43] we've been looking for opportunities.
+[11:45] I'm sorry I meant to mention 2150 was
+[11:49] not just reactors trying to include
+[11:51] kind of all per views of the NRC,
+[11:54] including.
+[11:56] Waste and casks,
+[11:57] and and and all those things.
+[11:59] So we've been looking for opportunities
+[12:02] to risk inform dry casts for awhile.
+[12:06] And you know,
+[12:06] we made some progress in some areas
+[12:09] and we're trying to keep moving
+[12:10] the ball forward with that. Uhm?
+[12:14] And there's been a number of,
+[12:17] I think, to mention these briefly,
+[12:18] a couple of dry cast risk studies.
+[12:22] The first category is transportation.
+[12:24] There's been really two major
+[12:25] risk studies for that.
+[12:27] The first was performed by the NRC,
+[12:29] published until seven, which was Nureg 1864.
+[12:32] That was considered a pilot dry
+[12:34] cast puree to kind of showcase
+[12:37] methodology that could be used for
+[12:40] potential future diecast purees,
+[12:42] where they performed.
+[12:43] Uhm?
+[12:44] And then at the same time on the same time,
+[12:48] every electric power Research Institute
+[12:50] was also working at reicast puree.
+[12:52] To some degree,
+[12:53] they were meant to be complementary efforts,
+[12:56] one with that a PWR one let's
+[12:58] WR one that did well in Cask,
+[13:00] wanted the bulleted cask.
+[13:02] So they you know they had,
+[13:05] they had largely consistent results,
+[13:07] although they were somewhat different.
+[13:12] Additionally, performed a number
+[13:13] of transportation risk assessments,
+[13:14] the NRC has been doing
+[13:16] that every ten years or so.
+[13:18] First one I got there is back in 1977.
+[13:23] And then there's been four of them,
+[13:25] most recently in 2014.
+[13:29] They all found translation risks to be,
+[13:31] you know, acceptably low.
+[13:33] The newer studies use some updated methods.
+[13:36] I calculated lower risks from accidents,
+[13:38] although similar doses from.
+[13:43] Regular operation.
+[13:47] On next slide.
+[13:53] OK, I want to talk about
+[13:54] some of the the benefits.
+[13:55] To risk informing dry cask reviews and
+[13:59] and basically it's the same benefits,
+[14:02] the same kinds of benefits
+[14:03] as risk informing reactors or
+[14:05] anything else for that matter.
+[14:09] The. You know these previous tricast purees
+[14:14] have generally found the risks to be low.
+[14:19] Which is to say, you know spent people
+[14:21] is dangerous and there's a lot of spent
+[14:24] fuel in these casks, but if properly
+[14:27] managed the the risks can be low.
+[14:31] And this raises the possibility that
+[14:34] there might be additional margin
+[14:36] that we can take advantage of.
+[14:38] In risk informing. Uhm?
+[14:42] Which means that we can maybe reduce
+[14:44] the regulatory burden on some less
+[14:47] risky than aspects and focus on
+[14:50] the more risk significant aspects.
+[14:52] So we don't really need to focus
+[14:53] on the areas with with low risk
+[14:55] and also have low uncertainty.
+[14:56] We can focus on the areas that have high
+[14:59] risk or maybe higher uncertainty in results.
+[15:02] R and an advantage of puree
+[15:04] is is that it's a systematic.
+[15:07] Systematic process which really
+[15:09] creates a framework that you can
+[15:11] do a lot of things with.
+[15:13] You can identify some of the
+[15:15] more significant aspects.
+[15:19] Which are maybe areas where you want
+[15:22] additional data and additional analysis.
+[15:25] You can more easily test the
+[15:28] importance of somebody or assumptions.
+[15:31] Once you have this framework.
+[15:32] Once you've you know done the math,
+[15:33] it's easier to input different assumptions,
+[15:36] add failure mechanisms and see what
+[15:38] the the results of that would be.
+[15:41] Uhm?
+[15:43] And it gives you a framework to
+[15:46] evaluate the significance of.
+[15:47] Additional like new failure mechanisms
+[15:49] and we actually have an example,
+[15:51] I'll talk about an example of that later,
+[15:52] or trying to do that.
+[15:55] And.
+[15:57] So most of these benefits you know
+[15:59] the rest of PRA.
+[16:00] They're not necessarily unique to PRA.
+[16:04] Some of it is just having
+[16:06] a systematic process.
+[16:09] Next slide.
+[16:12] So there's some challenges
+[16:14] to realizing these benefits.
+[16:17] The the previous dry casks
+[16:20] period have been done they.
+[16:22] They have a number of
+[16:25] limitations in datascope.
+[16:26] What types of casts were considered?
+[16:29] So you really need mindful of
+[16:31] those limitations when attempting
+[16:32] to use this risk information,
+[16:34] you need to make sure that the insights
+[16:36] from those studies really apply to the
+[16:39] situation that you're looking at. Uhm?
+[16:41] And kind of one example of that is,
+[16:46] you know when you like,
+[16:47] look at the reaction concept context.
+[16:49] There's some components that are just
+[16:51] so plentiful in so many reactors
+[16:53] and running for so long that you you
+[16:56] really just have data you don't.
+[16:57] You also don't need to model
+[16:58] some of these things.
+[16:59] Some of these things,
+[16:59] like you know, pumps and valves.
+[17:01] We simply just collect data.
+[17:02] So then even.
+[17:04] Some things that would be uncertainties,
+[17:06] even some unknown unknowns just get
+[17:08] revealed in the data and I'm kind of
+[17:11] thinking of like corrosion and some
+[17:13] aging mechanisms where maybe you
+[17:15] didn't know that was a failure mechanism,
+[17:17] but it's just,
+[17:18] it's just happened over and over,
+[17:19] so you just have data on it.
+[17:21] Whereas at least to some degree.
+[17:25] Whereas that's less true for casks,
+[17:27] there's just fewer casks.
+[17:29] They haven't been around for as long.
+[17:31] You load each of them once,
+[17:33] so there's definitely some areas,
+[17:36] and it's not completely unique,
+[17:37] but there's some areas where you just
+[17:40] don't have the same level of data,
+[17:42] and you need to be a little
+[17:44] more careful with some of your
+[17:47] unknowns and uncertainties.
+[17:48] Uhm?
+[17:51] There's there's some.
+[17:53] You know areas we don't have as much
+[17:55] failure data or as much analytical data.
+[17:58] One example is the pavior of fuel
+[18:01] or accident conditions, and some of
+[18:03] these very low probability events.
+[18:04] There's just not great data
+[18:05] in some of those areas,
+[18:07] and that can be a challenge.
+[18:10] And when data is lacking,
+[18:11] purees tend to use generic
+[18:13] analysis or conservative analysis.
+[18:17] And that can be that can kind of skew
+[18:21] your results, particularly if you
+[18:23] have inconsistent conservatism's.
+[18:25] So you gotta be careful with that,
+[18:27] particularly when you're ranking
+[18:29] the look at the relative ranking
+[18:31] of risks compared to each other.
+[18:33] Like you know, you gotta be careful.
+[18:35] One risk is kind of high,
+[18:36] but it's not looking servelli
+[18:39] compared to another one. R.
+[18:44] Also, a lot of these calculations are.
+[18:46] You know some of them are not
+[18:48] necessarily done probabilistically,
+[18:49] all the way through,
+[18:50] so you need to be particularly conservative.
+[18:54] Assumptions need to be careful
+[18:55] of kind of clip edges.
+[18:56] Specs in your success criteria
+[18:59] calculations where.
+[19:00] You know, if you're just over
+[19:01] the line or just under the line,
+[19:03] it it makes a huge difference
+[19:05] if the cask is not breached.
+[19:07] You know the risk is,
+[19:08] you know extremely low or 0
+[19:10] where it is breached,
+[19:11] it's.
+[19:13] At least fractionally much higher than that.
+[19:16] So you need to be careful with
+[19:19] those sorts of things and really
+[19:21] make sure that your assumptions
+[19:23] are are robust for the situations
+[19:25] that you're looking at.
+[19:29] Uhm? So the worker protection there's
+[19:32] more precaution than a challenge really.
+[19:35] It's it's just that you know worker risk
+[19:37] is not usually included in purees, it's.
+[19:40] It's usually just out of scope.
+[19:42] And we have to be a little
+[19:44] careful about that with casks,
+[19:45] because the the consequences tend to be a
+[19:49] lot lower than we're used to for reactors.
+[19:52] But there are some cases
+[19:54] where like for drop events,
+[19:56] the the release might happen.
+[19:58] Very quickly and there is often for
+[20:00] some of these, some of these processes.
+[20:03] A lot of workers almost right
+[20:06] next to the cask.
+[20:07] So there could be cases where you
+[20:09] know you calculate the risk off-site
+[20:11] and it can be extremely low,
+[20:14] but that doesn't mean that there's not.
+[20:16] Perhaps a significant risk of the workers,
+[20:18] so we have to as we do these things.
+[20:20] You know we need to be careful
+[20:22] that we're continuing to correct
+[20:24] workers in the process.
+[20:26] I don't have a list down here,
+[20:27] but of course a challenge is cost.
+[20:29] It's not free to risk inform.
+[20:32] You got to develop the risk information,
+[20:34] the processes,
+[20:34] etc and that just takes it takes time.
+[20:37] It takes effort and in some cases it's
+[20:39] going to be worth the time and effort.
+[20:41] And in some cases it's not.
+[20:44] And of course,
+[20:45] there's not as much money flying around for
+[20:47] dry casks as there is for like reactors,
+[20:48] so you know it's not always going to
+[20:51] be feasible to spend 10s of millions of
+[20:54] dollars doing analysis unless there's
+[20:55] really going to be the benefit there.
+[20:59] Next slide.
+[21:03] And then talk a little
+[21:05] about some current research.
+[21:06] The first one is this
+[21:08] Level 3 puree projects.
+[21:09] This is a pretty big project.
+[21:12] See full scope comprehensive
+[21:13] site Level 3 PRA.
+[21:18] You know, it's perhaps unfortunate
+[21:20] evening 'cause it's a Level 3 puree,
+[21:22] but what we really mean is it's all
+[21:24] puree levels, levels 1/2 and three,
+[21:26] which is to say it considers all
+[21:28] the way from initiating events
+[21:31] through fuel damage throughout site
+[21:33] release to offsite consequences.
+[21:35] And it also includes all major major
+[21:38] radiological sources at the site,
+[21:40] so a lot of previous PR razor just
+[21:42] initiating events for the reactor,
+[21:44] this includes.
+[21:46] For the reactor at power,
+[21:49] this includes low power shutdown
+[21:51] and includes spent fuel pool and
+[21:53] includes dry casks being stored,
+[21:56] loaded and stored at the reactor.
+[21:58] So it's significantly increased scope
+[22:00] compared to a lot of previous Pra's.
+[22:05] So this work was directed
+[22:07] by the Commission in.
+[22:09] And that's around to suck
+[22:11] eleven 0089 back in 2011.
+[22:12] So we've been working on
+[22:14] this for over 10 years now,
+[22:16] especially considering the the
+[22:17] pre work we did before that.
+[22:20] And we have a number of
+[22:22] objectives for this project.
+[22:23] We want to reflect some technical bandit
+[22:26] advances that have occurred since we.
+[22:29] Published Nureg 1115,
+[22:31] which was I think all back in 1990.
+[22:35] We got new scope considerations
+[22:36] of the missions,
+[22:37] the pools and dry cast storage.
+[22:40] And we we want to get new
+[22:43] updated insights out of it.
+[22:45] A lot of change in the
+[22:47] industry in the last 30 years.
+[22:49] And we wanna see how that that
+[22:52] hashes out and probabilistic
+[22:54] risk analysis and and to see
+[22:56] you know with these new scope
+[22:58] considerations see how the risks
+[23:00] compared to each other to agree.
+[23:02] You know how Raptors at power
+[23:04] compared to little power compared
+[23:06] to that fuels compare dry cask.
+[23:08] And another goal is just to maintain,
+[23:10] enhance the pure capability of
+[23:12] the staff at the NRC.
+[23:16] And to a lesser extent,
+[23:17] that the the various labs,
+[23:19] contractors that are helping us with it.
+[23:24] Come next slide.
+[23:30] So alright, so for the dry cask portion
+[23:33] of the level 30 PRA model we you know
+[23:36] we started with the the methods in new
+[23:39] agencies for the previous dry cask
+[23:42] pilot pilot tricast PRA and we updated
+[23:45] the model here is that we thought
+[23:47] would benefit from improvements.
+[23:50] One example is we.
+[23:51] Wanted to look at detailed
+[23:52] event identification,
+[23:54] particularly given that there's less of
+[23:56] a knowledge base for dry cast parades.
+[23:58] We really want to make sure that
+[24:00] we're capturing everything to
+[24:02] look at in the first place.
+[24:03] So we did a hazard, not real analysis,
+[24:07] that has up to to really try to, you know,
+[24:10] do a thorough job of identifying mission
+[24:12] events and just positioning them in some way,
+[24:14] even if it's to be screened.
+[24:16] Uhm?
+[24:17] We did initial analysis for some sequences,
+[24:22] particularly significant scenarios.
+[24:24] We screened some others.
+[24:27] So we just want to refine that.
+[24:29] In some areas we.
+[24:32] Did some additional structural analysis,
+[24:34] 'cause that was an area that was
+[24:36] found to be pretty high risk.
+[24:38] Well, one of the higher risks in grade 1864.
+[24:42] I won't say high risk,
+[24:43] but so we really drilled it on
+[24:45] that event and did some additional
+[24:47] structural analysis there.
+[24:48] We enhanced and re evaluated the
+[24:51] consequence model that that's
+[24:53] previously the Dent ified several
+[24:54] times is a pretty major source
+[24:57] of uncertainty for dry casks,
+[24:59] just and it's of course important there's.
+[25:03] At least in principle,
+[25:04] there's a lot of material that
+[25:05] is actually in the cask.
+[25:07] So you really want to know how much
+[25:09] of that might be able to get out.
+[25:12] So that's something we really
+[25:14] drilled into a lot more than we
+[25:17] had in some previous analysis.
+[25:19] So the results were.
+[25:21] We found general consistency
+[25:23] with some previous.
+[25:25] Drug cast PRA is somewhat different.
+[25:27] Mix of the contributions to that risk.
+[25:30] Uhm?
+[25:35] We, you know, expect this to
+[25:38] give insight on what information
+[25:40] we have and what additional
+[25:41] information we can benefit from.
+[25:45] And and again, as I mentioned in the,
+[25:47] the benefits of risk informing dry casks is.
+[25:51] Having the the the model and the
+[25:53] updated analysis really gives us a
+[25:55] basis for doing additional analysis
+[25:57] sensitivities considering new events.
+[26:01] Having the model to kind
+[26:03] of plug those in into.
+[26:07] And the status is we've we've pretty
+[26:09] much finished the technical work.
+[26:10] There's a few things that were, you know,
+[26:12] responding to comments and things,
+[26:13] but we're largely done.
+[26:15] So the reports being reviewed and we're
+[26:18] hoping to release a draft publicly.
+[26:21] Later this year.
+[26:26] Next slide.
+[26:30] The next big thing that we're doing.
+[26:33] Which I guess isn't purely
+[26:34] a research effort, but.
+[26:35] It's developing the the
+[26:38] risk tool and job aid.
+[26:42] The really, really goal of this
+[26:44] is to use risk information to
+[26:47] focus licensing reviews on the
+[26:50] areas that are going to have
+[26:51] higher risks in it against rather
+[26:53] than the areas that might have
+[26:54] some lower risk compliance. The.
+[26:58] So we worked with the contractor
+[27:00] Idaho National Laboratories.
+[27:01] They developed the actual risk tool report,
+[27:05] which is publicly available in our
+[27:08] agency by document management system
+[27:10] under the accession number I've given here.
+[27:14] Uhm?
+[27:17] And it consists of of two pieces.
+[27:20] There's a tree Dr Diagram which gives
+[27:22] a preliminary estimation of the risks.
+[27:24] It's organized by component.
+[27:26] And it's color coded.
+[27:29] I'll show a picture of it on the next
+[27:31] slide and then the the rationale document.
+[27:33] That's you know why.
+[27:37] It was given that risk significance.
+[27:40] And this information is pulled from,
+[27:41] you know, previous risk studies,
+[27:43] safety margin investigations,
+[27:46] some safety evaluation reports and
+[27:49] input from NRC technical reviewers.
+[27:51] So the status of this is.
+[27:55] Ellen, additionally,
+[27:56] there's a job aid that provides a
+[27:59] instructions for using the risk tool.
+[28:02] We've been doing pilot
+[28:03] applications with this,
+[28:04] we're reviewing insights from those.
+[28:07] And we're continuing discussions about
+[28:09] how to integrate this into our processes
+[28:11] and how to use this information.
+[28:15] Next slide, you know, I understand you're
+[28:17] not gonna be able to see this really.
+[28:19] It's just to give you an idea of
+[28:21] what the risk tool report looks like.
+[28:22] On the left is the cover page.
+[28:24] The top right is the the tree diagram,
+[28:27] so you can kind of see what
+[28:28] the structure looks like.
+[28:29] It's organizing things by component.
+[28:34] And color coding the risk significance and
+[28:36] then the bottom right is the rationale.
+[28:37] So there's this text. There.
+[28:42] Next slide last slide.
+[28:45] So yeah, this scenario where
+[28:46] we're trying to kind of use some
+[28:48] of those insights and models.
+[28:52] It's we're looking at risk informing
+[28:54] consideration of chloride induced
+[28:56] stress growth and cracking CIS CC.
+[28:59] And there's there's several
+[29:01] aspects of this projects only.
+[29:02] Some of it is risk informing it,
+[29:04] so we're looking at enhancing
+[29:06] the staff understanding of
+[29:08] the technical issues key too.
+[29:11] Successfully managing CISCC.
+[29:15] We wanna. Look at.
+[29:18] You know, war parameters are really
+[29:21] affecting the growth rates from CIS CC.
+[29:24] We want to look at mitigation repair methods.
+[29:27] And then there's the risk informing
+[29:30] piece this just recently started.
+[29:32] So the the first step that we're
+[29:34] working on now is reviewing
+[29:36] existing risk information.
+[29:38] What sequences are relevant to CISCC
+[29:41] and we want to evaluate based on
+[29:43] those results we want to evaluate.
+[29:47] Which sequences that exist in current
+[29:50] Pra's are are relevant to CIS CC? How CSS?
+[29:54] Which one CIS DC might affect? Uhm?
+[29:57] And then, depending on how it goes next year,
+[30:00] we're planning on doing some
+[30:02] probabilistic assessment, not a full PRA,
+[30:04] not a full probabilistic risk assessment,
+[30:06] but just some probabilistic analysis.
+[30:09] 2.
+[30:12] You know to to see.
+[30:15] How serious is he might affect these
+[30:18] sequences and what the risk looks
+[30:19] like and the point of all this is
+[30:22] to have some kind of risk based
+[30:24] yet risk information to inform what
+[30:27] the inspection frequencies are.
+[30:32] So that's all I have. Thanks.
+[30:41] Excellent, thank you, Brian.
+[30:43] I believe we have some polling
+[30:47] questions that if we could
+[30:49] go to them. Would be useful.
+[31:01] In our IDM is risk informed decision making
+[31:04] in terms of implementing that at the NRC?
+[31:17] Well, I see. A strong
+[31:23] push for we need to do more.
+[31:25] Certainly there isn't anything yet.
+[31:28] It has not done enough so.
+[31:36] It's always good to get perspectives
+[31:39] and it's I like the strong,
+[31:43] some more support for.
+[31:45] Doing more in terms of risk
+[31:47] informed decision making.
+[31:54] So.
+[32:16] OK, if we could go to the next question.
+[32:26] This is.
+[32:32] Sort of the same question,
+[32:33] but directed more at the industry.
+[32:53] The next question. Seems like that was
+[32:57] similar to both NRC and industry. Yeah.
+[33:13] Have you used a risk informed?
+[33:18] As far as as far as an
+[33:21] official technical process.
+[33:24] Oh, that's good to see.
+[33:28] At least close to 50%. Possibly,
+[33:33] yes, it's bouncing around.
+[33:44] And then a. I believe the the last
+[33:48] polling question at this point.
+[34:01] So. Did the risk informed
+[34:06] decision making process.
+[34:07] Uh. Results in a different
+[34:10] outcome than you expected.
+[34:32] No.
+[34:35] OK, and then I think there's
+[34:37] one last one possibly.
+[34:41] Yes.
+[34:45] Sort of opinion is is the
+[34:48] nuclear industry safer today?
+[35:07] Strong views going for yes.
+[35:14] Well, thank you for participating
+[35:16] in in in those polling questions.
+[35:19] Always interesting to see
+[35:22] other views with that.
+[35:24] Let's we'll go to our next
+[35:27] presentation which is Rod Maccallum
+[35:30] from the Nuclear Energy Institute.
+[35:32] Thank you Tim.
+[35:33] I hope everyone can hear me if I can get
+[35:35] a thumbs up from one of my other panelists.
+[35:37] OK, head nods work too.
+[35:40] And good to see you again, Tim.
+[35:41] I I'm out here at the waste
+[35:44] management conference in Phoenix,
+[35:46] AZ where we are having some
+[35:48] of the same repository.
+[35:50] Geology discussions that you and I used
+[35:52] to have back in the day and I can.
+[35:55] I'm pleased to inform you that
+[35:57] geologists are still rock stars so.
+[36:01] And I I think that also I wanna I
+[36:05] wanna compliment Brian for shedding
+[36:06] some light on the risk tool.
+[36:08] We think that is important.
+[36:10] We think risk informing is
+[36:12] is important in this area,
+[36:13] particularly in and so we're looking
+[36:15] forward to seeing more visibility on that.
+[36:17] But like you had some some
+[36:19] cool screens that you can,
+[36:21] you can share and explain your
+[36:23] decision making processes there,
+[36:24] so that's probably a good use of technology.
+[36:30] I will warn everybody that this
+[36:34] entire presentation is a metaphor,
+[36:37] so I will welcome your challenging
+[36:40] questions at the end to try to poke
+[36:43] holes in the metaphor to work.
+[36:44] Work on how things fit within the metaphor.
+[36:47] My presentation is entitled safety,
+[36:49] focus, not risk informing,
+[36:51] and that's where the purpose,
+[36:52] because improved safety focus is
+[36:54] what you get when you successfully
+[36:57] risk informed and when you risk
+[37:00] inform a process so.
+[37:02] You know that that's why we are doing this.
+[37:06] And I will tell you if maybe
+[37:09] is an incentive to stick around
+[37:10] to the end of my presentation.
+[37:12] I I will explain why this is important
+[37:15] at the end of the presentation.
+[37:17] And I was glad also to hear Tim
+[37:19] you mentioned experience base being
+[37:21] important to risk in farming.
+[37:23] And Brian,
+[37:24] you've talked about the importance
+[37:25] of having enough data. I I would.
+[37:29] I would suggest that.
+[37:31] In dry cast storage, yes on both accounts.
+[37:34] Since 1986,
+[37:35] we've accumulated a massive
+[37:38] experience base with over 36 years.
+[37:41] We've loaded 3600 casts.
+[37:43] That's kind of an interesting
+[37:45] coincidence in the in the numbers
+[37:47] there and and and we've done so,
+[37:49] and we've been very safe and
+[37:50] we continue to be very safe.
+[37:51] And now that those casts have
+[37:52] been out there a while,
+[37:53] we continue to innovate and
+[37:55] drive safety improvements in our
+[37:57] aging management technologies.
+[37:59] So this area is.
+[38:01] Break for risk informing we have data.
+[38:04] We have an experience base,
+[38:06] so let's jump into the metaphor.
+[38:09] If we can have the next slide.
+[38:12] So this is a very crude representation
+[38:15] of perhaps an aperture like on a camera.
+[38:17] It works differently than a camera.
+[38:20] You see the the the three primary things
+[38:25] we do to make sure we're safe here.
+[38:27] One is regulation.
+[38:29] And of course that has to be
+[38:31] the circle closest to safety.
+[38:33] None of the other circles,
+[38:35] neither of the other circles can
+[38:37] get inside or on top of regulation,
+[38:39] because that would mean we would be
+[38:41] doing something less than the regulation.
+[38:43] So you you that is the minimum level
+[38:47] of protection and and then the
+[38:49] next level is the licensing basis,
+[38:52] we must negotiate our licensing
+[38:53] basis and that's what the licensing
+[38:55] processes and negotiation.
+[38:57] So that not only is it.
+[39:00] Outside of or bigger than it's
+[39:02] it's within the regulation,
+[39:03] but it's an outside circle,
+[39:05] so maybe the metaphor falls already,
+[39:07] but it needs to be more than the regulation.
+[39:13] It's both thicker and extends farther out,
+[39:17] so then the 3rd circle is our own licensee,
+[39:21] controls and procedures.
+[39:22] They certainly have to comply with our
+[39:25] licensing base in the regulations they
+[39:26] can't get on top of those circles either.
+[39:29] The space you see.
+[39:34] The space you see in between the circles
+[39:36] is what I would call margin and this
+[39:37] is the thing we've been in and and
+[39:39] Brian and Tim you alluded to these.
+[39:41] We've been working on the performance
+[39:43] margins and trying to as you get more data
+[39:46] and your experience based sharpens you,
+[39:49] you can indeed shrink these margins.
+[39:52] The thickness of the outer circles
+[39:54] grows as you put more and more
+[39:57] things under a licensee control.
+[39:59] We've not seen a need to change
+[40:01] the Regulation 10, save our part
+[40:03] 72 and part 71 work pretty well.
+[40:05] In RC reaffirmed recently part 71.
+[40:10] In the Transportation readiness assessment,
+[40:12] so we we've got a really good regulation.
+[40:15] It it?
+[40:15] It's a performance based regulation,
+[40:17] which is why that circle is not
+[40:19] as thick as the other two.
+[40:20] And but we still have plenty of margin
+[40:23] in our licensing bases and in the
+[40:25] other things we do so again as as we
+[40:28] use our experience base to tighten
+[40:30] these circles to bring them closer
+[40:33] together to strengthen the outer circle.
+[40:35] So we're relying less on just the regulation.
+[40:40] That's how we become safer.
+[40:41] That's how we improve our safety focus.
+[40:43] So the the lens on the camera you're
+[40:45] you're focusing the lens on the camera,
+[40:47] you're tightening the aperture and
+[40:48] so if we can go further into the
+[40:51] metaphor now in the next slide,
+[40:53] or it gives it,
+[40:54] you'll see two things coming up.
+[40:56] Guidance in rulemaking.
+[40:57] Again, you can bring the regulation
+[40:59] in tighter with rulemaking,
+[41:01] but we we don't suggest doing that
+[41:03] OneDrive storage we we like the regulation.
+[41:05] We have guidance both from the
+[41:07] NRC and as Brian alluded to,
+[41:09] from industry at times.
+[41:11] We can also bring the
+[41:12] circles closer together,
+[41:14] and I'm not moving the circles physically.
+[41:16] First of all,
+[41:17] I don't want to make you dizzy
+[41:19] with my poor PowerPoint skills
+[41:20] and and and and second of all,
+[41:22] I think this is in the eye of the beholder.
+[41:24] I I'd like you all to be thinking
+[41:27] about how you see this space between
+[41:29] the circles and and and what we can do
+[41:33] to get these circles closer together.
+[41:35] In in.
+[41:38] In making and improving our safety
+[41:40] focus and and in in strengthening
+[41:43] the licensee controlled circles
+[41:45] so going on to the next slide.
+[41:48] I think we took a big step with
+[41:51] the performance margin tools.
+[41:52] We we've we've done, pilots.
+[41:54] We've done perks, which is these phenomenal?
+[41:59] Or forgot the I risk ranking tools.
+[42:02] In other words,
+[42:02] we figure out between the experts
+[42:04] what's important and so we have.
+[42:06] We have really tightened the
+[42:07] circles a lot with the performance
+[42:09] margin tool so the risk tool is one
+[42:11] of the things that came out of
+[42:13] the performance margin effort.
+[42:14] The goal of the performance margin
+[42:16] effort was to understand what's in these
+[42:18] margins to to tighten these circles to to,
+[42:21] you know,
+[42:21] not have excess margin which causes
+[42:23] us to lose our safety focus.
+[42:25] If you're thinking way
+[42:26] out to the to the sides
+[42:28] of the rings instead of in the.
+[42:29] The red prize in the center you know again,
+[42:33] your safety focus is blurring.
+[42:35] The camera is going out of focus,
+[42:37] so the the performance margin
+[42:40] tools if we use them smartly,
+[42:42] we can tighten these circles
+[42:44] and and again the thickness.
+[42:46] I would ask you to envision
+[42:48] the thickness of the licensee.
+[42:50] Control Circle is expanding as we do this.
+[42:52] A big goal of most of the preferred
+[42:55] performance margin efforts was to get
+[42:58] more information under licensing control.
+[43:00] Either in the licensing basis
+[43:01] expanding the thickness of that circle,
+[43:03] the protectiveness of that circle,
+[43:05] or even beyond the licensing basis,
+[43:07] and in RCS risk tool goes
+[43:09] hand in hand with that,
+[43:11] because in RC is now also
+[43:13] tailoring its reduced.
+[43:14] What information do you need to review
+[43:16] based on the risks of significance
+[43:19] based on NRC's understanding
+[43:20] of the performance margin,
+[43:21] which again after 3600 casts in 36 years,
+[43:26] we we do have a very we have the
+[43:28] ability to sharpen the focus.
+[43:29] We have the ability.
+[43:30] Do you know what we need to know
+[43:33] to tighten the aperture here so
+[43:34] we we look forward to a lot of
+[43:36] things on the NRC side,
+[43:38] continuing to sharpen our focus to
+[43:40] continuing to tighten the aperture here so
+[43:43] we can be both safer and more efficient.
+[43:46] The dry cast storage safety record is,
+[43:48] is is really impressive,
+[43:50] so it makes it an idea.
+[43:52] However,
+[43:53] when we were making great progress on the
+[43:56] through the margins effort in sharpening,
+[43:58] our focus on safety and
+[44:00] tightening these circles.
+[44:01] We had we we we start to see inspection
+[44:04] findings in in Ouray ice that
+[44:06] still are not safety significant.
+[44:08] Hopefully the risk tool addresses
+[44:10] the non safety significant RA
+[44:12] eyes and I will here allude to
+[44:15] and quite honestly to the short
+[44:17] term operations tornado scenario
+[44:18] we have been working on this.
+[44:20] It's not safety significant everyone
+[44:22] in NRC and industry agrees.
+[44:24] It's not safe to significant
+[44:26] and Darcy has repeatedly said is
+[44:28] there's no need to delay loading
+[44:30] what the short term tornado.
+[44:31] Issue is is when we load a dry cast,
+[44:34] we move from a position that
+[44:37] is analyzed for Tornado missile
+[44:39] impact inside a building,
+[44:41] typically to another position that
+[44:43] is analyzed for Tornado missile
+[44:46] impacts out on the especi pad,
+[44:49] and as we make that journey with those
+[44:51] crawlers and cranes and you know,
+[44:53] putting lids on and and all that,
+[44:56] we do pass through for short periods of time.
+[45:02] In these periods of time configurations where
+[45:05] we do not have a Tornado missile analysis.
+[45:10] The generic issue for industry here and
+[45:12] and this has been consistent with the
+[45:14] way our licensing bases were constructed
+[45:16] over the last 36 years is that we don't
+[45:19] need a tornado missile impact for every
+[45:22] single configuration that we go through.
+[45:24] That would be a tremendous expenditure
+[45:27] of of of resources and it wouldn't
+[45:29] lead us to do anything different.
+[45:32] But nevertheless,
+[45:33] we continue to discuss this issue.
+[45:35] There continues to be a lack of
+[45:38] agreement and alignment on what really
+[45:40] the licensing basics mean. Here.
+[45:42] We've been at this for five months.
+[45:44] I I can tell you,
+[45:45] I have never seen an issue which is
+[45:48] taken up in that period in that kind
+[45:51] of a time period as many management
+[45:54] attention units in both NRC and industry.
+[45:57] As the short term operations tornado,
+[46:00] we all agree it's not safety significant,
+[46:02] but we can't.
+[46:03] Figure out how to disposition the issue
+[46:06] that is causing us to widen our aperture.
+[46:10] And blur our focus on safety.
+[46:13] So what do we do about that?
+[46:15] Well.
+[46:16] Enter the very low safety significance
+[46:19] issue resolution process and we're
+[46:22] hoping still that we can address the
+[46:24] short term tornado operations issue.
+[46:26] With that, we can bring our focus
+[46:28] back to the red prize in the center.
+[46:31] We can tighten the aperture.
+[46:33] We can make these things work Better
+[46:35] Together.
+[46:36] We can.
+[46:36] We can capitalize on the margins we
+[46:39] now understand, and I think you know.
+[46:42] While we're going through some
+[46:43] growing pains using the V.
+[46:45] Lisser process, if I'm allowed to use it,
+[46:47] an acronym that.
+[46:49] Convoluted.
+[46:50] You know on the tornado issue.
+[46:53] This is something we really need to
+[46:56] become proficient on in the world of
+[46:59] dry cast storage because yeah again,
+[47:02] you know, I think Brian said it.
+[47:04] How do you see risk informing
+[47:07] like reactors we've traditionally
+[47:08] actually been less risking for
+[47:10] him in dry storage where we,
+[47:11] we,
+[47:12] we we've had more detailed licensing bases,
+[47:15] more detailed RA eyes,
+[47:17] when those licensing bases are under review.
+[47:20] The reactors,
+[47:21] even though we've had these
+[47:23] tremendous safety margins all along
+[47:25] and we now understand them better.
+[47:26] So I would really invite my my
+[47:30] colleagues at NRC to engage in making
+[47:33] a dry cast storage a real area,
+[47:36] a testbed,
+[47:37] an area of focus where we we use
+[47:41] this process and maybe teach
+[47:43] the rest of NRC a little bit.
+[47:45] Because, you know,
+[47:46] this is important in every in
+[47:48] everything we're looking at that.
+[47:50] Our lens be tightly focused on
+[47:52] safety and that we not be diverting
+[47:55] our resources with issues that
+[47:57] are not important to safety.
+[47:59] So now I come to the conclusion and that
+[48:02] will explain why this is important.
+[48:05] We are living in a very dangerous
+[48:07] world right now.
+[48:08] I I don't have to tell you that
+[48:11] I actually caught myself on the
+[48:13] airplane to Phoenix thinking,
+[48:14] well,
+[48:15] what happens if there's a
+[48:16] nuclear war breaking out
+[48:17] while I'm up here and my
+[48:19] plane has no place to land?
+[48:20] And then I told somebody at the
+[48:22] conference that and they reminded me,
+[48:23] oh, they don't have to worry about that.
+[48:24] The electromagnetic pulse will just
+[48:26] cause your plane to fall from the sky.
+[48:29] So OK, I have one less thing to worry about,
+[48:32] but in this more dangerous world and
+[48:34] I would tell you that climate change.
+[48:36] Is just as much an existential
+[48:39] threat as Vladimir Putin,
+[48:41] but you know it's a it's a
+[48:43] threat that comes at us slower.
+[48:45] And I I use a lot of data about
+[48:46] that threat in the last session.
+[48:48] If you were in on the the changing
+[48:51] weather session and and kudos to NRC
+[48:54] for putting putting that one together.
+[48:56] So whatever our existential threats are,
+[49:01] we have to have energy security
+[49:03] to get through them,
+[49:04] and that energy security has
+[49:06] to be achieved without.
+[49:07] Putting more carbon into the
+[49:09] atmosphere so out here at Phoenix,
+[49:12] we've been talking a lot about the fuel
+[49:14] cycle issues of advanced reactors,
+[49:16] and I was on a panel yesterday here
+[49:19] where we talked about that and there
+[49:21] are a lot of challenges, you know.
+[49:23] Fortunately,
+[49:24] we've got this experience base with
+[49:26] dry cast storage of fuels that are
+[49:28] pretty much the same across the
+[49:29] board and very well understood.
+[49:31] We've we've really improved the
+[49:33] materials in and around the casks
+[49:35] as as as much as we can and.
+[49:37] I'm sure Kim you'll continue to innovate
+[49:39] to be more competitive, but you know, so.
+[49:43] So we've.
+[49:44] We've gotten to a good place,
+[49:46] but we're going to be
+[49:48] challenged in the future.
+[49:49] In in terms of new fuel types,
+[49:51] different types of materials,
+[49:52] we're going to have to use in these systems.
+[49:54] If our aperture is blurry.
+[49:56] If we're not tightly focused,
+[49:58] if these circles are not close together,
+[50:00] and if the outer circles
+[50:02] are not thick and strong,
+[50:03] we're going to struggle,
+[50:04] and that's going to have a negative
+[50:07] impact on industry journey
+[50:09] towards carbon free energy.
+[50:10] Not only will dry cast storage
+[50:12] become difficult when these new
+[50:13] fuels come out of the reactors,
+[50:14] that's kind of far down the line,
+[50:16] but public perception will.
+[50:19] You know, well,
+[50:20] these guys seem to not be
+[50:22] able to focus on safety here.
+[50:24] People notice that you know when we're
+[50:26] when we're having these discussions
+[50:27] in public and I'm kind of breaking
+[50:29] the 4th wall here a little bit.
+[50:30] But you know,
+[50:31] when we have these discussions
+[50:32] in public and we're not alive?
+[50:34] On again and and these discussions,
+[50:37] if they're not on things that
+[50:38] are our safety problems,
+[50:39] why are we even having them and
+[50:41] and then the third reason is,
+[50:43] and I think this is the most compelling
+[50:45] reason why it is important that
+[50:47] we really use dry cast storage as
+[50:49] an opportunity to hone our risk.
+[50:50] Informing Muscles is is because
+[50:54] because we have.
+[50:56] The understanding and the inherent
+[50:58] safety of these systems with
+[51:00] no moving parts
+[51:02] we we can. We can do more we we
+[51:04] can use the V lisser process,
+[51:05] for example more than they
+[51:08] can in their reactor site.
+[51:10] We don't need BR as we can do it simpler.
+[51:13] In short dry cast storage if we continue
+[51:16] to sharpen our safety focus through
+[51:18] what I would only calls qualitative
+[51:20] risk confirming 'cause I don't think
+[51:22] and and and Brian you said it,
+[51:23] do we really want to spend 10s of
+[51:25] millions of dollars doing dry cast PMH?
+[51:26] I don't think anybody in
+[51:28] this session wants to,
+[51:29] unless there's a a real
+[51:30] PRA fan in here somewhere,
+[51:32] and I apologize to you if
+[51:33] that's if that's the case,
+[51:34] so you know the survival of our
+[51:37] planet does rely on carbon free
+[51:40] energy and energy security,
+[51:41] and we get that with a whole lot of
+[51:44] really cool advanced nuclear technologies.
+[51:47] In order for these technologies to
+[51:49] be successful in order for them
+[51:51] to be economically competitive.
+[51:52] First of all,
+[51:53] we can't have the back end tying
+[51:54] its off and and second of all,
+[51:56] we have to sharpen.
+[51:57] Our focus,
+[51:57] tighten our aperture across the
+[51:59] industry in every aspect of the
+[52:01] reactors and the fuel and the use fuel.
+[52:03] So guys,
+[52:04] we got a great opportunity here
+[52:07] so let let let's go and and
+[52:09] and then let's do this.
+[52:10] I I look forward to continuing to
+[52:13] work with my colleagues in industry
+[52:16] and NRC to drive drive drive risk
+[52:19] informing through the the dry cast
+[52:22] storage knowledge base we have.
+[52:24] And with that I'll I'll conclude and I
+[52:26] guess we're taking questions at the end.
+[52:28] So thank you.
+[52:32] Yes, thank you Rod for a lot of
+[52:35] interesting concepts and challenges
+[52:36] to the NRC always appreciate it.
+[52:39] We do have a few polling questions.
+[52:42] Also at this point,
+[52:44] if we could bring those up.
+[52:47] Or at least the first one and.
+[52:51] Do you think the use of engineering analysis
+[52:55] is adequately reflected in PRA models?
+[53:09] And of course, I would say
+[53:11] you know this is always must.
+[53:14] Probably should be answered in
+[53:15] a risk informed way that you
+[53:17] can always add more detail,
+[53:19] but given the uncertainties.
+[53:21] Is there enough?
+[53:44] Let's see, we have a lot of good risk
+[53:47] analysts out there that it depends.
+[53:49] A lot of it is purpose of the analysis is
+[53:54] always a key part of how is it adequate?
+[53:58] Jim, that speaks volumes.
+[54:06] Interesting, could we
+[54:08] go to the next question?
+[54:17] Do you think risk informed
+[54:19] decision making for dried cast
+[54:21] storage systems would benefit?
+[54:23] If PRA analysis were updated.
+[54:45] And the last polling
+[54:48] question for. At this time.
+[54:55] And here it's sort of where do you
+[54:58] think the focus should be in terms
+[55:01] of benefiting the most for updating?
+[55:32] Certainly all of the above and
+[55:34] handling and operational accidents
+[55:36] are figuring prominently.
+[55:41] That that's a good lead into our next
+[55:45] speaker and Zita Mark Martin will be
+[55:49] bringing her years of experience at
+[55:53] the Tennessee Valley Authority to
+[55:56] in her presentation that looks at.
+[55:58] Operational risks and concerns
+[56:02] of handling etc Zittau.
+[56:08] Good morning.
+[56:11] Next slide, please.
+[56:25] So I will. I'll set up this
+[56:27] presentation with an introduction.
+[56:29] I'll walk you through the years
+[56:32] with some experiences in part 72.
+[56:35] Dry cast storage not used,
+[56:38] resolving issues,
+[56:39] not using a risk informed process.
+[56:41] Walk you through some more recent
+[56:43] experiences where risk was taken
+[56:45] into account in the solutions.
+[56:48] In arriving at Disillusions and.
+[56:51] Discuss a little bit of where do we
+[56:53] go from here and industry with risk
+[56:55] informed decision making next slide.
+[56:59] So two things my bio tells you.
+[57:01] First of all,
+[57:02] I'm old and second of all I've been.
+[57:05] I've seen the storage outside of
+[57:08] the industry grow significantly,
+[57:10] so with that in mind,
+[57:12] while there have been many changes
+[57:15] over the span of my career,
+[57:16] one thing remained constant.
+[57:20] The goal is safety,
+[57:21] and as Tim mentioned earlier,
+[57:23] reasonable assurance of adequate
+[57:26] protection is is the goal.
+[57:28] Safety is the main priority,
+[57:30] has been and always will be,
+[57:33] both nuclear safety and industrial safety.
+[57:37] Utilities have to comply, however,
+[57:39] with the letter of the law which
+[57:41] you know literal compliance,
+[57:43] I'm sure everybody knows that term,
+[57:45] not just the intent which is safety.
+[57:49] So utilities are required to
+[57:50] comply with the regulations,
+[57:51] so durable record is required and what I
+[57:54] mean by that is that we need some guidance.
+[57:57] Something to point to that says this
+[57:59] is if you do this, you're you're.
+[58:01] You're going to meet the regulations
+[58:03] and and and meet the letter of the law.
+[58:07] However, compliance sometimes leads to
+[58:11] increase industrial risk or increase dose.
+[58:14] As you'll see later next slide.
+[58:18] So I'm briefly going to go through
+[58:20] a couple of of issues that have that
+[58:22] came up early on in the industry.
+[58:27] Initially required burnup
+[58:29] measurements were required.
+[58:31] An initial version of an interim staff
+[58:35] guidance to confirm reactor records
+[58:37] prior to loading fuel and cash burn
+[58:40] up is an important parameter for
+[58:42] design and and loading of Kasten.
+[58:43] Said relates to dose and heat loads.
+[58:47] However, industry argued on the basis
+[58:50] of risk burnout measurements at a dose
+[58:52] time and cost without a commensurate
+[58:54] benefit to the health and safety of
+[58:56] the public due to the accuracy of the
+[58:59] already existing in core measurements.
+[59:01] However, the and this is where
+[59:03] communication comes into play.
+[59:05] Early in part 72 and RC personnel
+[59:07] had no part 50 experience,
+[59:09] but industry assumed they knew
+[59:11] the part 50 part of the operation
+[59:13] and and what we did to arrive
+[59:16] at those burnup measurements.
+[59:18] So there was we were talking over each other.
+[59:22] Essentially during a lot
+[59:24] of the discussions and and.
+[59:26] That is where you know communication
+[59:28] is is key and continued.
+[59:30] Open lines of communications
+[59:31] between industry and NRC is is key.
+[59:35] So SG 8 Rev 3 in 2012
+[59:40] contains the right solution.
+[59:42] However, it took many years for
+[59:43] the NRC and the industry to agree,
+[59:45] and 20 years for a durable
+[59:47] record, which is the.
+[59:50] Hi, I guess. Cayston and Neuro 2215
+[59:56] which wasn't published till mid 2020.
+[59:59] So as you can tell it took 20 years
+[1:00:02] to resolve a relatively simple
+[1:00:05] issue because we weren't really
+[1:00:06] looking at at the risk next slide.
+[1:00:11] Another issue that that came up
+[1:00:14] in the early days was Westinghouse
+[1:00:17] top nozzle stress corrosion issue
+[1:00:19] issue was identified in in 2001 at
+[1:00:22] a utility stress corrosion cracking
+[1:00:25] basically affected the handling
+[1:00:27] of a fuel assemblies assemblies.
+[1:00:30] Then then required modification for handling.
+[1:00:34] The discussion on how these modifications,
+[1:00:39] whether these modifications would be,
+[1:00:41] could be loaded into into cast and unsoed.
+[1:00:45] It took many years and many meetings
+[1:00:48] to come to a determination.
+[1:00:50] The process to generate a durable
+[1:00:52] record on what that conclusion was.
+[1:00:57] It was initiated in in 2010.
+[1:01:00] Again, your seat you're seeing
+[1:01:02] a a time span here where things
+[1:01:05] take a long time for resolve.
+[1:01:08] The durable record resulted in and it
+[1:01:12] wasn't the NRC letter issued in 2012
+[1:01:15] with an official risk regulatory issue
+[1:01:19] summary published in 23rd and late 2013.
+[1:01:23] So again 13 years to resolve
+[1:01:25] a relatively simple issue.
+[1:01:27] The benefit of this was at any I resurrected.
+[1:01:30] The regulatory issue
+[1:01:31] resolution protocol though,
+[1:01:32] or the rerep process with a lot of success.
+[1:01:36] The this process has been successfully
+[1:01:39] used for several issues since
+[1:01:41] and it keeps you focused on gaps
+[1:01:43] and solutions to the problem.
+[1:01:45] Next slide.
+[1:01:48] So in early another early experience
+[1:01:51] issue was what we call stack up
+[1:01:55] the initial questions by the NRC.
+[1:01:58] So I guess you know we Fast forward
+[1:02:01] about 10 years and and and we get 2
+[1:02:03] to 2010 with the NRC starts asking
+[1:02:05] questions about stack up and then
+[1:02:08] officially issues AURI unresolved issue.
+[1:02:14] Document in in early 2011, the.
+[1:02:20] It should begin with the questions on
+[1:02:23] the analytical methods used for the
+[1:02:26] unrestrained stack of configuration
+[1:02:28] during the loading process,
+[1:02:29] there was an issue of compliance.
+[1:02:32] The initial questions were about
+[1:02:35] analytical methods related.
+[1:02:37] Different analytical method was
+[1:02:38] used in the 5059 evaluation,
+[1:02:40] evaluating the part 50 part of the plant
+[1:02:44] and the 7248 evaluation evaluating the
+[1:02:47] dry storage side of the of the process.
+[1:02:51] And obviously the same methods
+[1:02:53] should be used in both,
+[1:02:55] so that's where the compliance
+[1:02:56] issue came in almost six years.
+[1:02:59] To resolve a compliance issue for
+[1:03:02] basically the the process of of stack up,
+[1:03:05] which is the transfer cask being on
+[1:03:08] top of the OVERPACKED to transfer the
+[1:03:11] canister with the fuel down into the
+[1:03:13] concrete over packed 4 storage outside.
+[1:03:16] Right on on this busy pad.
+[1:03:19] So as I stated in Slide 3,
+[1:03:23] compliance sometimes leads to increased
+[1:03:25] industrial risk and increase dose,
+[1:03:27] meaning the letter of the law versus
+[1:03:29] the intent which the intent is safety.
+[1:03:31] So until the issue is resolved,
+[1:03:33] loadings performed with physical restraints.
+[1:03:38] Cost industrial safety
+[1:03:40] concerns and increased dose.
+[1:03:42] Because you had these monstrous
+[1:03:45] restraints that had to be added to
+[1:03:47] make sure that during a seismic event
+[1:03:49] the cast will not tip over when the
+[1:03:51] analysis showed that it would not,
+[1:03:53] but still because of the compliance issue,
+[1:03:56] we were required to do that
+[1:03:58] if we were loading,
+[1:03:59] some loadings were cancelled or delayed,
+[1:04:01] causing additional problems for
+[1:04:03] the utilities from the problem of,
+[1:04:06] you know, managing your pool.
+[1:04:08] And again, all these things cost
+[1:04:11] increased dose and and and time and and.
+[1:04:14] And planning.
+[1:04:17] What started out as a compliance issue
+[1:04:19] resulted in the NRC prescribing with.
+[1:04:21] The analysis should look like so
+[1:04:23] risk it was generated in in 2015
+[1:04:26] and describes the seismic analysis
+[1:04:28] details for a stack up configuration.
+[1:04:32] This is a resulted in a benefit in
+[1:04:34] the sense that the risk provided
+[1:04:35] guidance for the industry,
+[1:04:37] but it took too long to resolve.
+[1:04:39] Again, we're looking at a pattern
+[1:04:41] here where it takes,
+[1:04:42] you know,
+[1:04:43] 10 or or even longer.
+[1:04:45] In some cases years to resolve a.
+[1:04:47] An issue that that really
+[1:04:51] was not a safety issue,
+[1:04:53] but more of a compliance
+[1:04:55] issue but next slide.
+[1:05:00] So Fast forward, another nine or
+[1:05:02] so years and and we get to the
+[1:05:05] performance margin White paper
+[1:05:06] that that we've discussed already.
+[1:05:08] The industry initiated this paper
+[1:05:11] in as a result of the high burnup
+[1:05:14] fuel demonstration project,
+[1:05:16] which, provided you know,
+[1:05:19] very favorable results.
+[1:05:21] The hot Burner field demo loaded
+[1:05:23] and instrumented cascan measured
+[1:05:24] parameters inside the cast.
+[1:05:25] The results showed large margins.
+[1:05:27] Heat loads were significantly
+[1:05:28] lower than predicted.
+[1:05:29] So as as Rod pointed out,
+[1:05:34] we we thought we you know needed to
+[1:05:36] take advantage of that by that margin.
+[1:05:39] Send it to sent the the White
+[1:05:41] Paper to the NRC.
+[1:05:45] Some of the recommendations in the
+[1:05:47] White Paper were a great approach,
+[1:05:49] initiated some.
+[1:05:50] Some of these grated approach,
+[1:05:52] or at least one one pilot was
+[1:05:54] initiated earlier through the RE
+[1:05:56] rip process and the other recommend.
+[1:05:58] Another recommendation was to
+[1:06:00] convene some perts those worthy.
+[1:06:05] Phenomena identification and
+[1:06:07] ranking tables which we had four
+[1:06:11] topics initially identified to
+[1:06:14] address and perch and what the
+[1:06:15] parts do is they rank the items or
+[1:06:18] the characteristics based on the
+[1:06:20] significance and impact to safety.
+[1:06:22] What that results in is that the
+[1:06:24] accuracy of less significant
+[1:06:25] characteristics are less important.
+[1:06:27] Again, it brings risk into
+[1:06:29] the equation next slide.
+[1:06:33] So going a little more detail into the
+[1:06:35] greater approach to great approach,
+[1:06:37] pilots were proposed and initiated.
+[1:06:40] As I said earlier, we had already
+[1:06:42] been initiated in through the rear end
+[1:06:44] process and that one was to improve
+[1:06:46] the formatting contact of the of the
+[1:06:49] certificate of compliance and the
+[1:06:51] tech specs of of the caste systems.
+[1:06:54] That one basically reformatted and
+[1:06:56] reduced the content or or or or or try to
+[1:07:00] streamline the certificate and the tax specs.
+[1:07:03] The second pilot great approach
+[1:07:06] pilot was was one that aimed to at
+[1:07:11] alternative licensing strategies,
+[1:07:12] again based on the significance
+[1:07:14] of the change,
+[1:07:15] you make a small change.
+[1:07:17] You you add a fuel assembly type or
+[1:07:19] something to that nature and it may not
+[1:07:22] require a as big of a review or detailed.
+[1:07:25] Viewers, if you, let's say,
+[1:07:26] change the heat load or increase the
+[1:07:29] heat load of the of the systems.
+[1:07:31] So the over the initial effort
+[1:07:34] was significant here since we
+[1:07:36] were developing a new process.
+[1:07:38] I believe this will provide large
+[1:07:41] benefits allowing us to concentrate
+[1:07:43] on important items as rod heads.
+[1:07:48] You know, pointed out it allows for
+[1:07:50] the appropriate level of effort for the
+[1:07:53] cast vendors, and faster NRC reviews.
+[1:07:54] Depending on the significance of the change,
+[1:07:57] so efficiency improvements for both
+[1:07:59] the industry and the NRC. Next slide.
+[1:08:05] The parts were 44 categories were initially
+[1:08:08] identified to perform perts on thermal.
+[1:08:12] The heat fuel performance and gross rupture,
+[1:08:15] which I'll talk in the next slide.
+[1:08:17] The first meeting of the PERT
+[1:08:20] teams was in October of 2019.
+[1:08:22] Every lead, the effort and the their reports
+[1:08:25] on on these perch were published in mid 2020.
+[1:08:29] Now you can see where
+[1:08:31] when we incorporate risk,
+[1:08:32] how the time frame has has shrunk
+[1:08:35] because we're concentrating not really
+[1:08:37] worried about the insignificant stuff.
+[1:08:39] We're we're concentrating on the on the
+[1:08:42] important things and the the every reports.
+[1:08:45] The perks identify substantial margins
+[1:08:47] and opportunities for regulatory,
+[1:08:49] safety and operational benefits
+[1:08:51] using potential alternative
+[1:08:53] fuel performance metrics.
+[1:08:55] So the the purchase identified potential
+[1:08:58] relaxation of specific regulatory
+[1:09:01] limits based on on latest data.
+[1:09:03] The options for use of margins
+[1:09:07] discussed by the industry.
+[1:09:10] What was also a result of
+[1:09:12] the person in that it was.
+[1:09:17] Or should I say as a result of the
+[1:09:19] perts we we think that there's other
+[1:09:21] options for the use of margins.
+[1:09:26] The benefit to this is again faster
+[1:09:29] NRC reviews, depending on margin,
+[1:09:31] to limit and increase operational
+[1:09:33] flexibilities for utilities and the
+[1:09:35] vendors efficiency improvements for
+[1:09:37] both NRC and vendors due to the focus
+[1:09:41] on risk or the impact of safety, again.
+[1:09:46] If you look at this effort relatively
+[1:09:48] short period of time to come
+[1:09:50] to the correct conclusions when
+[1:09:52] we focus on risk next slide.
+[1:09:56] So the 4th Pert was looked at gross
+[1:10:00] rupture the the first meeting of the.
+[1:10:04] The intent was to define gross rupture to
+[1:10:06] define what fuel needs to be placed into
+[1:10:10] individual cans before loading into into CAS.
+[1:10:12] You don't want something that's that's
+[1:10:15] falling apart to be placed into into the can,
+[1:10:18] because obviously the vendors
+[1:10:20] have to analyze some configuration
+[1:10:23] so the term gross rupture was.
+[1:10:25] It was developed so the expert team
+[1:10:27] determined that some level of fuel
+[1:10:29] failure can tell can be tolerated,
+[1:10:31] and canisters without compromising safety.
+[1:10:35] So this led to developing a new
+[1:10:37] metric for defining gross rupture.
+[1:10:39] As you can see,
+[1:10:40] the new metric was detection
+[1:10:43] of transuranic Cindy RCS.
+[1:10:44] If you detect transuranics,
+[1:10:46] you have gross rupture and then
+[1:10:49] you have to look for which assembly
+[1:10:51] has has the gross rupture.
+[1:10:53] The old metric,
+[1:10:54] or should I say the current
+[1:10:56] metric because I'm not sure that
+[1:10:58] this has been implemented yet.
+[1:11:00] Is that the clad defect?
+[1:11:02] It can be no greater than one millimeter,
+[1:11:04] so you can see it's it's a vast
+[1:11:08] improvement based on safety.
+[1:11:09] The PERT report with recommendations
+[1:11:11] is issued in in December of 2021,
+[1:11:14] so it took us a year to make
+[1:11:16] this significant.
+[1:11:17] The termination when we just look
+[1:11:19] at the risk and and the safety
+[1:11:22] of of what we were doing.
+[1:11:24] The benefit is that there are significantly
+[1:11:27] fewer assemblies required to be canned.
+[1:11:29] Basically placed it in an individual can
+[1:11:32] before we actually load it into the canister.
+[1:11:35] This saves utility significant time,
+[1:11:37] cost, and dose because it's
+[1:11:39] less work over the fuel,
+[1:11:41] less work over the spent fuel pool.
+[1:11:44] Again pointing out relatively
+[1:11:46] short period of time too.
+[1:11:51] Come to the correct conclusions
+[1:11:53] when we focus on risk next slide.
+[1:11:58] So what what should we concentrate on
+[1:12:03] when issues arise we need to ask So what?
+[1:12:07] What is the safety concern?
+[1:12:10] Advantage of my career is in both
+[1:12:13] wet and dry storage is that I look
+[1:12:17] at this as as optimizing the cast
+[1:12:20] loadings to benefit the part 50
+[1:12:23] spent fuel storage side of the House,
+[1:12:26] operation and criticality.
+[1:12:29] Heat loads etc.
+[1:12:31] So when fuel issues arise and large
+[1:12:34] chunks of fuel of the future fuel
+[1:12:37] populations are is not available
+[1:12:39] to load into canisters or such as
+[1:12:43] the top nozzle stress corrosion
+[1:12:45] cracking issue or campaigns are
+[1:12:48] delayed because of or cancelled,
+[1:12:50] such as with the stackup issue.
+[1:12:52] This causes real problems in in
+[1:12:55] your plan and in your optimization
+[1:12:58] of what you load it can cause.
+[1:13:01] You don't have campaigns that are
+[1:13:03] higher in those than they should be
+[1:13:05] because you have to load hotter fuel.
+[1:13:07] You know that's just a one example of
+[1:13:10] some of the impacts of of these issues, so.
+[1:13:15] The bottom line is that.
+[1:13:17] We must focus on items that impact safety.
+[1:13:21] This will ensure the utilities and the
+[1:13:23] NRC attention and resources are not diverted,
+[1:13:26] but rather focused on the right things.
+[1:13:30] The quick resolution of significant
+[1:13:32] issues when you focus is on safety.
+[1:13:37] We have come a long way in my
+[1:13:39] 40 plus years career in the
+[1:13:41] industry and 20 plus years in the
+[1:13:43] dry storage side of the House.
+[1:13:47] But in how we and I say we
+[1:13:51] the NRC and industry approach
+[1:13:53] issues and come to a resolution,
+[1:13:56] and this is a good thing.
+[1:13:57] There's there's good open lines
+[1:13:59] of communication and discussions
+[1:14:01] and and and honest and open lines
+[1:14:03] of communication and discussion.
+[1:14:05] And again, this is a good thing
+[1:14:07] as long as we make decisions based
+[1:14:10] on risk and the safety impact.
+[1:14:14] So thank you.
+[1:14:18] That's my presentation.
+[1:14:22] Thank you, Xena, for some very interesting.
+[1:14:26] Thoughts and viewpoints from
+[1:14:28] in an historical perspective?
+[1:14:31] Our final presentation is Kim Manzione
+[1:14:33] and will give us some perspectives with
+[1:14:37] respect to industry lead topical reports.
+[1:14:41] Kim, thank you and I'll I'm.
+[1:14:43] I'm acutely aware that I'm here,
+[1:14:45] so I'll I'll try and do this efficiently
+[1:14:47] so you can go to the next slide.
+[1:14:49] So I'm going to talk a little
+[1:14:50] bit about topical reports and how
+[1:14:52] Holtec has attempted to use them.
+[1:14:53] Kind of in the part 72 space
+[1:14:55] they've been used in operating
+[1:14:56] reactors part 50 world before.
+[1:14:58] They have not been used,
+[1:14:59] at least not to any great great
+[1:15:02] lengths in the part 72 world.
+[1:15:04] The idea would be that these topical
+[1:15:06] reports would increase the efficiency
+[1:15:08] of our other licensing actions so
+[1:15:10] often when a vendor such as holtec.
+[1:15:12] Submits an amendment to our storage license.
+[1:15:14] It's for a specific site that needs
+[1:15:16] it for a specific loading and has
+[1:15:18] a specific timeframe and so this
+[1:15:20] the approach that we're taking in
+[1:15:22] this topical reports is to hopefully
+[1:15:24] move some of the risk informing type
+[1:15:26] issues outside of that amendment
+[1:15:28] process that has a need and has a
+[1:15:30] schedule and allows us to address
+[1:15:32] them fully and then incorporate
+[1:15:33] them into an amendment later.
+[1:15:35] So I'm going to talk about two
+[1:15:36] different topical reports that we've
+[1:15:38] been working on over the past couple of
+[1:15:39] years so you can go to the next slide.
+[1:15:41] The first one we submitted was
+[1:15:43] a thermal topical report.
+[1:15:44] So for those of you who are not
+[1:15:45] familiar with spent fuel storage casts,
+[1:15:47] they passively dissipate the heat
+[1:15:49] from stored fuel.
+[1:15:50] The underlying concern is to ensure
+[1:15:52] that temperature limits of the fuel
+[1:15:55] and the materials in the rest of
+[1:15:57] the system remain within limits.
+[1:15:59] Up till now,
+[1:16:00] the NRC has reviewed these kind of
+[1:16:02] individualized loading patterns will
+[1:16:04] call them in each COC amendment.
+[1:16:06] Holtec has been very involved in
+[1:16:09] plant decommissioning and as we were,
+[1:16:11] we were supporting some of those plants.
+[1:16:13] We determined that if you looked very
+[1:16:15] specifically at the plants fuel inventory,
+[1:16:17] you could come up with a loading plan
+[1:16:20] or two for that site specifically
+[1:16:22] that would allow more optimal loading
+[1:16:25] patterns and that in terms of optimal,
+[1:16:27] it's both reduces the time the the
+[1:16:29] defueling time so you can get pool.
+[1:16:31] You can get fuel out of the pool
+[1:16:34] quicker as well as even lower dose
+[1:16:36] if you can correctly.
+[1:16:38] Load the assemblies into certain locations.
+[1:16:40] You can use some of the self
+[1:16:42] shielding of older cooler assemblies
+[1:16:43] to help shield the hotter,
+[1:16:45] newer assemblies so that so you
+[1:16:48] can get an optimization both in
+[1:16:50] terms of dose to the workers,
+[1:16:52] which obviously is a huge
+[1:16:54] benefit as well as speed,
+[1:16:55] which is is also good for getting
+[1:16:58] the the fuel out of the pool.
+[1:17:00] We we realized very quickly that
+[1:17:01] if we were going to introduce
+[1:17:03] these through license amendments,
+[1:17:04] that would be incredibly burdensome.
+[1:17:06] Each site would have its.
+[1:17:08] Own optimal pattern and to start having to
+[1:17:10] do an amendment for each individual site,
+[1:17:13] just seemed a little bit overkill
+[1:17:14] for both us and and for the NRC and
+[1:17:17] kind of defeats the whole purpose of
+[1:17:19] the part 72 general license process,
+[1:17:21] which is to have this kind of overarching
+[1:17:23] license that can be implemented at any
+[1:17:25] site so you can go to the next slide.
+[1:17:27] So what we came up with was a generic method
+[1:17:30] to establish allowable heat load patterns,
+[1:17:32] so we set out specific acceptance criteria
+[1:17:35] which are risk informed because they are.
+[1:17:38] Dealing with specifically
+[1:17:39] the performance of the fuel,
+[1:17:41] the performance of the system,
+[1:17:42] those acceptance criteria are the underlying
+[1:17:44] criteria that we try and meet right?
+[1:17:47] The heat load patterns that we put
+[1:17:48] in the COC were always intended to
+[1:17:50] meet these same acceptance criteria,
+[1:17:52] so it's the same acceptance criteria
+[1:17:53] we've already lose.
+[1:17:54] We've always used,
+[1:17:55] but that now is the end goal rather
+[1:17:58] than just meeting a heat load pattern.
+[1:18:01] But the calculations to show how you
+[1:18:03] how a site meets those acceptance
+[1:18:05] criteria are left to the licensee,
+[1:18:08] probably with the support of.
+[1:18:09] Of the vendors,
+[1:18:10] such as Holtec and and so that's
+[1:18:13] what I kind of outlined that this
+[1:18:14] this really focuses on the risk,
+[1:18:16] which would be a system component
+[1:18:19] having a temperature outside what
+[1:18:20] it is is rated for what it is,
+[1:18:22] what it's intended to perform to.
+[1:18:25] So you can go to the next slide.
+[1:18:27] So we submitted the thermal topical report
+[1:18:31] in March and and this was a huge success.
+[1:18:34] Quite frankly,
+[1:18:35] because we had a final SCR by
+[1:18:37] September of 2021.
+[1:18:38] That is faster than just about any
+[1:18:41] amendment I've ever been apart of in
+[1:18:44] my nearly ten years of full text.
+[1:18:46] So I really credit to the NRC staff for
+[1:18:50] prioritizing this and working with us.
+[1:18:53] It wasn't approach that was already
+[1:18:55] based on what staff had reviewed in our.
+[1:18:57] Our generic F star,
+[1:18:59] so it wasn't necessarily a significantly
+[1:19:01] new technical details to review,
+[1:19:03] but it it still all credits and
+[1:19:05] staff are working with us.
+[1:19:06] We also utilized something that that
+[1:19:08] the staff was calling regulatory
+[1:19:10] audits and what that allowed us to
+[1:19:13] do was have our technical experts
+[1:19:15] sit with the technical reviewers
+[1:19:17] and talks through questions before
+[1:19:19] our eyes were issued,
+[1:19:21] and so that that when we went to
+[1:19:23] respond and we want to provide
+[1:19:25] the technical information that.
+[1:19:27] The the two sides technical had
+[1:19:29] already talked together,
+[1:19:29] knew exactly kind of what everybody was
+[1:19:32] looking for and what we were able to provide.
+[1:19:34] So we want to really give the staff a
+[1:19:37] lot of credit for that kind of review.
+[1:19:39] But then I'll go to the next slide and
+[1:19:41] talk about a few of the challenges
+[1:19:43] we've had now with this topical report.
+[1:19:45] So the way part 72 works is the only
+[1:19:48] way a site can implement something
+[1:19:50] under a general license is if it
+[1:19:52] is in our
+[1:19:53] COC, and so we have to roll
+[1:19:56] this into a COC amendment,
+[1:19:58] which essentially says.
+[1:20:01] Please follow the method in the
+[1:20:02] topical report if you'd like to
+[1:20:04] develop your own loading pattern,
+[1:20:05] that simply that is what it says
+[1:20:08] the NRC has informed us that they
+[1:20:11] expect roughly 22 month review time
+[1:20:14] of this amendment to incorporate.
+[1:20:16] A topical report that they have
+[1:20:18] already reviewed and approved,
+[1:20:19] and so I think we have a
+[1:20:21] few concerns on our side.
+[1:20:23] Just about is that.
+[1:20:25] Really inefficient use of everyone's
+[1:20:28] time to spend that money.
+[1:20:29] Many months reviewing something that
+[1:20:31] is already technically complete
+[1:20:32] and the difficulties that we're
+[1:20:34] kind of running into is is more an
+[1:20:36] implementation process and this
+[1:20:37] kind of aligns with what what Zita
+[1:20:39] was saying in terms of some of the
+[1:20:41] issues that take us a very long time.
+[1:20:43] Are these kind of compliance issues
+[1:20:46] and and we need to find a better
+[1:20:48] way to address those because they
+[1:20:50] aren't safety significant and
+[1:20:52] so one of the ones that we keep
+[1:20:55] stumbling on is a is a 7248.
+[1:20:56] The change control provisions
+[1:20:58] part somebody too,
+[1:20:59] has a description already in it
+[1:21:01] of how did you change control,
+[1:21:03] but with the introduction of
+[1:21:06] the topical report,
+[1:21:07] there have been some struggles with
+[1:21:10] NRC staff in trying to figure out.
+[1:21:13] Are we still allowed to use the
+[1:21:16] change control process that's
+[1:21:17] already outlined in part 72?
+[1:21:19] So so on our end we're we're
+[1:21:21] really struggling with.
+[1:21:23] I guess why this is a new a new
+[1:21:26] problem to solve when when maybe
+[1:21:27] we thought it was already solved.
+[1:21:29] So I I think there's not a lot of
+[1:21:31] I think we're struggling with the
+[1:21:32] risk informing on that side in
+[1:21:34] that the technical approach has
+[1:21:36] already been reviewed and approved,
+[1:21:37] but the the implementation in the
+[1:21:40] compliance and the change control
+[1:21:41] of it is what is now going to take.
+[1:21:44] Twice as long as really the technical part.
+[1:21:47] Ah,
+[1:21:47] so then I'll go on to the next
+[1:21:49] slide and said,
+[1:21:49] we took some of the lessons we
+[1:21:51] learned from the topical report,
+[1:21:53] and then also wanted to roll them
+[1:21:55] into this shielding topical report,
+[1:21:57] which kind of has been alluded
+[1:21:59] to earlier in some of the talks.
+[1:22:01] Again,
+[1:22:01] one of the underlying safety
+[1:22:04] functions of the systems is to
+[1:22:05] provide shielding for the fuel
+[1:22:07] that stored within the current CEO
+[1:22:10] sees have some very complicated
+[1:22:12] fuel qualification tables.
+[1:22:14] Sometimes it's it's an equation,
+[1:22:15] sometimes it's a table,
+[1:22:16] but we'll just call them effekt
+[1:22:18] for for convenience and they
+[1:22:20] establish allowable combinations of
+[1:22:22] burn up and Richmond and cooling
+[1:22:24] pack together the next slide.
+[1:22:26] But again,
+[1:22:27] the underlying criteria that we
+[1:22:30] have here is the dose rates, right.
+[1:22:33] It doesn't particularly matter
+[1:22:35] how what the enrichment of a fuel
+[1:22:38] assembly is if the dose that it's
+[1:22:40] giving off to either the work or the
+[1:22:43] public is extremely minimal, right?
+[1:22:45] It's not the combination that I care about,
+[1:22:46] it's it's what's what's the actual
+[1:22:49] risk to a worker, to the public.
+[1:22:53] And so we developed a topical report that.
+[1:22:55] This confirms the process again by
+[1:22:57] focusing on that acceptance criteria,
+[1:22:58] the dose rate is the acceptance criteria.
+[1:23:02] We would subject that acceptance
+[1:23:04] criteria to NRC review,
+[1:23:05] and then licensees again would be
+[1:23:07] have the ability to do the calculation
+[1:23:08] to determine the combination of
+[1:23:10] fuel that meet those criteria so
+[1:23:11] you can go to the next slide.
+[1:23:15] We submitted this in May of this year
+[1:23:18] as a generic for the whole industry.
+[1:23:21] It's not specific to holtec systems,
+[1:23:23] it's currently under review by NRC.
+[1:23:25] We're hoping the review
+[1:23:26] will be done this year.
+[1:23:28] The current challenge on this one
+[1:23:29] and and again it kind of goes back
+[1:23:32] to risk informing is that the the
+[1:23:34] REI's we have gotten and responded
+[1:23:35] to on this ask for a significant
+[1:23:38] level of detail even beyond in
+[1:23:40] some cases what's already in the F
+[1:23:42] stars and the CEO sees that exist.
+[1:23:44] Today and so if we are going to
+[1:23:48] be so overly prescriptive in the
+[1:23:50] methodology and and not allowing
+[1:23:53] any changes right that if the
+[1:23:56] underlying concern is the dose rate.
+[1:23:59] We again at at Holtec,
+[1:24:01] and I think throughout the industry
+[1:24:03] are struggling with some of
+[1:24:05] the limitations imposed by the
+[1:24:07] questions in this type of report.
+[1:24:08] It it doesn't give us any sort of
+[1:24:10] flexibility and we might as well
+[1:24:12] just have the fuel qualification
+[1:24:13] tables in there if it's going
+[1:24:15] to be so prescriptive that those
+[1:24:17] combinations can't change regardless
+[1:24:18] of what the dose rate is.
+[1:24:20] So I'll go to the last slide and hopefully
+[1:24:22] I caught us up a little bit on time.
+[1:24:23] Sorry if I'm talking too quickly
+[1:24:25] so the topical reports we we've
+[1:24:27] certainly seen a benefit in terms of
+[1:24:29] the risk informed reviews, right?
+[1:24:30] It has very much allowed us to focus
+[1:24:32] on the underlying safety criteria.
+[1:24:35] The temperature limits,
+[1:24:36] the the dose rates,
+[1:24:37] which which are the underlying safety
+[1:24:39] criteria for everything that is
+[1:24:41] written in our SEO seasoned F source,
+[1:24:43] but we haven't yet been able to
+[1:24:46] gain that efficiency in reviews
+[1:24:48] that we were really hoping to gain.
+[1:24:50] Implementing a top 4. Turn to the COC.
+[1:24:52] Seems to be an extreme difficulty
+[1:24:55] that we were not really expecting,
+[1:24:58] and then these kind of limitations
+[1:25:00] that that have been put on that
+[1:25:02] seemed to go against the principle of
+[1:25:04] focusing on the underlying safety criteria.
+[1:25:07] They they've really limited limited the
+[1:25:10] usefulness of these topical reports.
+[1:25:12] So one of the things that I'm
+[1:25:14] I don't expect an answer.
+[1:25:15] I'm just throwing this out there
+[1:25:16] today is is maybe this?
+[1:25:18] Maybe topical reports isn't
+[1:25:19] the right way to go.
+[1:25:20] Maybe this is something
+[1:25:21] that we should be doing.
+[1:25:22] Just as part of our CEO seats,
+[1:25:24] maybe rather than doing a thermal
+[1:25:26] topical report we we should have just
+[1:25:28] built into the COC in the 1st place.
+[1:25:30] If it's gonna be a two year review cycle,
+[1:25:32] maybe I should just build it in
+[1:25:34] there in the first place in the COC,
+[1:25:36] define the actual safety metric
+[1:25:37] that we are trying to hit instead
+[1:25:39] of trying to do these surrogates
+[1:25:41] of fuel qualification tables of
+[1:25:43] heat load patterns and and define
+[1:25:45] that just up front in the COC.
+[1:25:48] This is something that we propose
+[1:25:49] very early on in the thermal
+[1:25:51] topcor report discussion and.
+[1:25:52] And we sort of got directed.
+[1:25:54] And that's fine in the way
+[1:25:56] of the topical report.
+[1:25:58] But maybe it's something that
+[1:25:59] we need to revisit as we look at
+[1:26:01] these kind of degraded approach.
+[1:26:02] That's going on in the risk informing
+[1:26:04] maybe is something that we need to look at.
+[1:26:05] Is this kind of focus on the
+[1:26:08] underlying safety criteria,
+[1:26:09] something we can just build into the COC.
+[1:26:12] So just the food for thought is as we
+[1:26:13] kind of go forward from someone who spent
+[1:26:15] a lot of time talking about topical
+[1:26:16] reports in the last couple of years.
+[1:26:17] And that's the last thing I had on my slides,
+[1:26:20] so I think that's it for me, thanks.
+[1:26:26] Thank you very much, Kim,
+[1:26:27] for catching us up to a degree.
+[1:26:30] I apologize for you having to you talk
+[1:26:33] very fast but but it was very clear.
+[1:26:37] I, I guess just I mean may be able to
+[1:26:40] get to 1 question but I would like to
+[1:26:44] point to a phrase that former Chairman
+[1:26:47] 7 accused a few years back and she
+[1:26:52] called it the frustratingly ponderous
+[1:26:55] path pace of of the regulatory process.
+[1:27:00] She did not mean it.
+[1:27:02] As criticism, as much as a recognition that
+[1:27:06] things move very slowly and deliberately,
+[1:27:10] but I will say that's why.
+[1:27:12] Risk informing is an evolving process.
+[1:27:15] Heard a lot of good things today.
+[1:27:18] Continued discussion can only benefit that,
+[1:27:21] and I think we all want to be more efficient.
+[1:27:24] And with that I know we don't have much time.
+[1:27:28] But could we bring up a?
+[1:27:31] A question or two?
+[1:27:42] And I'm not. At at least I have not. Uh.
+[1:27:49] I can't see any comments, but ah, here's one.
+[1:27:54] Here will the NRC update dry cast storage
+[1:27:57] transportation PRA studies using updated
+[1:27:59] milk or modeling to estimate canister
+[1:28:02] to environmental release fractions.
+[1:28:05] Will these updated studies consider aging
+[1:28:07] degradation as a new failure mechanism,
+[1:28:11] and I'll say that probably if Brian,
+[1:28:15] if you could take a uh,
+[1:28:17] that comment about updating the.
+[1:28:21] Using milk or. I've heard you wanna say that?
+[1:28:26] Yeah, I don't.
+[1:28:27] I don't, the answer is I don't know.
+[1:28:30] We I, I mean, I know we're always
+[1:28:33] updating milk or modeling in general,
+[1:28:35] not super involved in the transportation
+[1:28:40] piores you know it just did just doing
+[1:28:43] one in 2014 so I'm not sure if we're if
+[1:28:45] we have another one in the pipeline yet.
+[1:28:50] So yeah, but I mean, obviously the.
+[1:28:53] Cancer environmental release fractions
+[1:28:55] are an important aspect and we want to
+[1:29:00] do get the best of those that we can.
+[1:29:02] Given that the data that's available.
+[1:29:05] But of course, that's all I've got on that.
+[1:29:08] Thank you Brian.
+[1:29:10] Yes, and and certainly in that comment that
+[1:29:13] estimating the release of material from
+[1:29:15] a canister is a very important aspect,
+[1:29:19] and the studies to date have carried
+[1:29:21] with it a number of assumptions,
+[1:29:24] and so it is important to the extent
+[1:29:28] we can have update things rod your
+[1:29:31] have your hand raised and I don't want
+[1:29:34] to comment on milk or but I I do want
+[1:29:36] to go back to your quote of Sherman.
+[1:29:40] She was dedicated throughout her term
+[1:29:42] to making the process less ponderous.
+[1:29:44] Yes, we must recognize it's ponderous
+[1:29:46] for a reason,
+[1:29:47] but we also must recognize for nuclear
+[1:29:49] energy to be a competitive way to
+[1:29:52] decarbonize and stabilize our planet
+[1:29:54] that we have to become less ponderous.
+[1:29:57] And I just want to use that as an
+[1:29:59] opportunity to reiterate that dry
+[1:30:01] cast storage is an excellent place
+[1:30:03] to flex our muscles to to strengthen
+[1:30:05] our muscles in this regard.
+[1:30:09] Appreciate that we have
+[1:30:11] another question that we may.
+[1:30:14] Have a little bit of,
+[1:30:16] well, no we do not.
+[1:30:19] I don't know if we can continue
+[1:30:21] or can we go a little bit over?
+[1:30:23] I don't know if that's possible.
+[1:30:30] OK, there was a question about
+[1:30:33] how the members of the panel see
+[1:30:36] Risk Insights being applied to the
+[1:30:39] transportation of of spent nuclear
+[1:30:41] fuel and high level waste and.
+[1:30:47] I'll I'll go with.
+[1:30:50] Uh, let's just go around the table I,
+[1:30:53] I'll go first I. I think it's always
+[1:30:57] useful to look at the risks associated
+[1:31:00] with the transportation, the the.
+[1:31:02] There have been some recent risk studies.
+[1:31:05] They also. Estimating the amount of
+[1:31:09] release from a severe accident is
+[1:31:12] one of the more dominant assumptions
+[1:31:16] and parameters, but it it is.
+[1:31:20] Certainly similar to dry cast storage
+[1:31:23] transportation casts have been shown
+[1:31:26] to be very reliable and robust,
+[1:31:29] and it takes a very significant
+[1:31:32] accident to cause any release.
+[1:31:35] I'll turn to Brian.
+[1:31:38] Yeah, I don't know.
+[1:31:39] It must have had.
+[1:31:39] Other than that's something that
+[1:31:41] we've thought about a little
+[1:31:43] bit and might look into doing.
+[1:31:45] Perhaps in a similar vein of the risk tool.
+[1:31:49] So yeah, I think so.
+[1:31:50] The same principles apply that we see.
+[1:31:53] You know, kind of.
+[1:31:54] We've seen that there may
+[1:31:55] be some margin there.
+[1:31:56] We've got to be, of course,
+[1:31:57] careful.
+[1:31:59] But there might be some places
+[1:32:01] where we can take advantage
+[1:32:02] of some of that margin.
+[1:32:08] Yeah Tim, I I can weigh in on that and I
+[1:32:10] think it goes back to what you said at
+[1:32:12] the beginning about the experience base.
+[1:32:14] We have 1300 shipments of useful
+[1:32:16] and conducted in the United States.
+[1:32:18] I believe most of those regulated or many
+[1:32:20] of those regulated by NRC and if we start
+[1:32:23] shipping to interim storage or repository,
+[1:32:25] which I believe we should,
+[1:32:26] and the former sooner rather than later.
+[1:32:30] You know we're going to that
+[1:32:31] experience base is going to grow,
+[1:32:32] and I think it's going to give us what
+[1:32:34] you know as that experience base grows,
+[1:32:36] we're going to have more well
+[1:32:38] defined answers to what you said,
+[1:32:39] Tim, which is that you're not going
+[1:32:41] to have a significant release.
+[1:32:43] I, I think that being able to to
+[1:32:46] demonstrate that and act on that is is
+[1:32:49] is important because transportation,
+[1:32:51] a large scale transportation
+[1:32:53] campaign makes railroads nervous.
+[1:32:55] They're not nervous because
+[1:32:56] they think they're dangerous.
+[1:32:58] They know that much other
+[1:33:00] cargo is way more dangerous.
+[1:33:01] And spent fuel,
+[1:33:02] but they're nervous because they're you know,
+[1:33:05] they're thinking well these dedicated trains,
+[1:33:08] they they might mess up
+[1:33:10] our efficient commerce.
+[1:33:11] And if our regulatory framework
+[1:33:14] for transportation is efficient,
+[1:33:16] I think we were actually
+[1:33:18] reducing the possibilities for,
+[1:33:21] you know,
+[1:33:22] delays and concerns to choke commerce.
+[1:33:24] So I I think it's important to our
+[1:33:26] nation's rail commerce that we do
+[1:33:28] learn from the experience base when we
+[1:33:31] start a large scale shipping campaign.
+[1:33:35] Thank you Rod and. If I could,
+[1:33:38] let's go to one more question and then I
+[1:33:41] think it would be appropriate to wrap up.
+[1:33:43] I apologize to not getting to all
+[1:33:46] the comment comments, but this one.
+[1:33:49] Are there general findings being
+[1:33:51] seen for long term storage of spent
+[1:33:54] fuel at decommission reactor sites?
+[1:33:57] And might these change and what efforts are
+[1:34:00] focused on revisiting these conclusions?
+[1:34:04] And certainly long term storage is.
+[1:34:08] A fact of of the current situation in the US,
+[1:34:12] aging management programs are in place
+[1:34:15] that continue to look for at information
+[1:34:19] to support that the safety relevant
+[1:34:23] structure system and components continue
+[1:34:26] to function as they're intended,
+[1:34:29] and so I'm not aware of any information
+[1:34:32] to date coming out of aging management
+[1:34:35] programs that would suggest any of the.
+[1:34:40] Conclusions from dry cast storage
+[1:34:43] have changed.
+[1:34:45] However, I'm happy to hear any of the other.
+[1:34:50] Panel members to provide perspectives
+[1:34:52] on that.
+[1:34:56] I think aging management is the key
+[1:34:58] and I'll point out that every 40 years,
+[1:35:00] and hopefully we're not extending
+[1:35:01] licenses for multiple periods of 40 years
+[1:35:04] and placed at the decommission sites.
+[1:35:05] We might do that in an interim site,
+[1:35:07] but you know it is.
+[1:35:10] We will have to look at what
+[1:35:12] our aging management programs,
+[1:35:13] which are quite sophisticated.
+[1:35:14] Again thanks to Kim and her
+[1:35:17] colleagues in the industry,
+[1:35:18] we have the ability to continue to
+[1:35:20] extend our assurance and safety if if
+[1:35:23] we need me through aging management.
+[1:35:25] The technologies we've brought
+[1:35:26] to bear already and.
+[1:35:27] I'm thinking decades down the road,
+[1:35:29] those technologies will be
+[1:35:30] even more sophisticated.
+[1:35:34] Yes, agreed rod.
+[1:35:35] I mean that's part of what I speak of risk
+[1:35:39] informing it continues to evolve both.
+[1:35:41] What kinds of programs we have and and
+[1:35:44] and what information what it's telling us.
+[1:35:47] Aging management programs
+[1:35:49] 20 years ago weren't there.
+[1:35:52] No one was doing that today.
+[1:35:54] They are with just that goal
+[1:35:56] of of we want to continue to
+[1:35:59] ensure that safety is maintained.
+[1:36:03] And you know, I I,
+[1:36:05] I can't predict the future clearly.
+[1:36:08] But I think it it is appropriate that the
+[1:36:11] the information continues to be collected.
+[1:36:15] We continue to analyze it to
+[1:36:17] under better understand what,
+[1:36:19] if any issues might arise in the future.
+[1:36:23] And I would just point out that yes,
+[1:36:25] we do have management programs,
+[1:36:26] and as I mentioned for the CIS CC,
+[1:36:30] there's at least one example of where
+[1:36:32] we're looking at how that would
+[1:36:34] affect our PR results and what our
+[1:36:36] peer results tell us about those.
+[1:36:38] Are those corruption issues?
+[1:36:43] And with that I I would just like to.
+[1:36:46] End the session today.
+[1:36:49] I very much appreciate the views
+[1:36:52] from all our panel members
+[1:36:55] comments the polling questions.
+[1:36:58] And emphasize again that
+[1:37:00] risk informing evolves.
+[1:37:01] And I, I think.
+[1:37:06] I know at NRC I think we all come to work.
+[1:37:11] We can do better and be it be it
+[1:37:14] more efficient be in different focus
+[1:37:16] whatever and and that's that evolving
+[1:37:19] nature of risk informing we need to
+[1:37:23] continue to challenge ourselves and.
+[1:37:27] To be a better regulator,
+[1:37:30] and with that I I would like to ask
+[1:37:33] if any of the panel members want to
+[1:37:36] say any concluding remarks themselves.
+[1:37:39] Just raise your hand.
+[1:37:42] I think OK, my my panel members
+[1:37:45] are comfortable with that.
+[1:37:46] It possibly as a concluding remark,
+[1:37:49] I really want to appreciate everyone's
+[1:37:51] attendance at this and very much appreciate.
+[1:37:55] Once again the views that at least
+[1:37:59] cause us at NRC to think harder
+[1:38:03] and think about everything we do.
+[1:38:06] Thank you very much.
+[1:38:07] Thank you Tim.

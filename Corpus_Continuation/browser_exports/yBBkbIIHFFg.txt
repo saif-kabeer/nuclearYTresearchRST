@@ -1,0 +1,1977 @@
+YouTube transcript
+Video ID: yBBkbIIHFFg
+Language: en
+Captions: auto-generated
+
+[0:00] Got it. Well, uh, thank you everybody
+[0:02] for joining us. Um, I guess a few other
+[0:05] people will, uh, trickle in as we go,
+[0:08] but, uh, we are honored to have Dr. Adam
+[0:11] Stein join us, uh, today. Uh Adam heads
+[0:15] the nuclear innovation research at the
+[0:18] breakthrough institute has done some
+[0:20] really impressive work on modeling um
+[0:24] energy systems and risk perception
+[0:27] um and has been actively engaged with
+[0:30] the regulatory bodies that um look at
+[0:33] nuclear in the US. So um we'll have Adam
+[0:38] do a bit of a presentation and then
+[0:40] we'll open up for Q&A.
+[0:43] Uh, over to you, sir.
+[0:49] Is there a screen that needs to be
+[0:50] shared?
+[0:52] Thanks. I'm getting that up right now
+[0:56] hopefully.
+[1:17] There we go.
+[1:24] I assume everybody can see
+[1:27] my screen.
+[1:28] Yep.
+[1:30] Great.
+[1:32] Thanks for the invitation. I'm Dr. Adam
+[1:36] Stein, director of nuclear energy
+[1:37] innovation for the Breakthrough
+[1:38] Institute. I'm going to cover a very
+[1:41] wide range of topics today that I hope
+[1:44] is of interest to this group. Uh so I'm
+[1:47] going to go pretty quickly through some
+[1:48] slides in anticipation of having
+[1:51] discussion at the end.
+[1:56] So we did a modeling study a very broad
+[2:01] and in-depth modeling study that we call
+[2:04] it advancing nuclear energy. Uh it
+[2:08] analyzed the role of nuclear energy in
+[2:11] the US from now until 2050. Uh nuclear
+[2:16] energy as this group knows is clean
+[2:18] energy that's firm dispatchable. You can
+[2:21] cite it where you need it not where the
+[2:22] resources are. It also opens up
+[2:25] secondary applications such as
+[2:27] industrial process heat desalinization
+[2:29] and enables integration of high
+[2:32] renewables without the need to build
+[2:35] additional fossil fuels such as natural
+[2:37] gas plants to back them up. We find that
+[2:41] demand for advanced new energy is very
+[2:43] robust in this study across a range of
+[2:46] bounding scenarios.
+[2:59] We set this up as a bounding analysis
+[3:01] intentionally because it's very hard to
+[3:03] predict exactly what the future will
+[3:05] hold. Uh a lot of studies do scenario
+[3:08] analysis where they try to guess what
+[3:10] the future will look like. Instead, we
+[3:13] said what is the highest and lowest of
+[3:15] very important factors and went with
+[3:17] those. So the uh outcomes that we have
+[3:22] aren't
+[3:24] pin pin a tail on it and say this is the
+[3:26] value it is with high certainty that the
+[3:30] future is going to be somewhere in
+[3:31] between here.
+[3:33] In particular we looked at very low and
+[3:35] high initial costs and very low and high
+[3:38] learning rates.
+[3:44] We find that with sufficient capital
+[3:46] investment and deployment, you can
+[3:48] reduce the cost of new nuclear builds by
+[3:51] more than 50% over that time period.
+[3:55] Early capital mobilization is needed to
+[3:58] reach that sufficiently low cost in the
+[4:00] mid 2030s
+[4:02] uh through consistent deployment. That
+[4:05] means that if the market waits till 2040
+[4:09] to start actually building out nuclear
+[4:11] energy, uh these costs won't cost
+[4:13] reductions won't be realized.
+[4:17] To do that, we need finance par to
+[4:21] derisk the investment. So the market
+[4:23] will say we need to build this now
+[4:26] because right now the upfront cost of
+[4:28] nuclear energy which is very capital
+[4:30] intensive is a factor in decision-
+[4:33] making of whether they want to jump into
+[4:35] that market early or late.
+[4:39] However, consistent deployment uh gets
+[4:42] you a lot
+[4:45] if you build a steady supply chain. You
+[4:49] have orders on the books. you can build
+[4:52] out in a very different way than if you
+[4:54] have sparse orders and you're doing
+[4:56] oneoff constructions. Uh learning by
+[5:00] doing
+[5:01] lets you make the next one better and
+[5:04] better and better and reduce cost
+[5:06] iteratively. Uh this is observed in
+[5:10] every other market not just in energy
+[5:12] but in almost anything that you build
+[5:14] consistently. Uh so we find that
+[5:17] consistent building actually makes huge
+[5:19] improvements of capital efficiency. You
+[5:22] will produce potentially more uh
+[5:26] capacity constructed with less cost
+[5:30] verse the upper other upper and lower
+[5:33] balance as shown here. So similar lower
+[5:36] capital gets you more capacity
+[5:40] than the the optimistic scenario with no
+[5:43] learning.
+[5:46] How much do we see we can build? Well,
+[5:49] between 9 and 22% of capacity in 2050 is
+[5:54] nuclear uh which generates a much larger
+[5:58] scale of 25 to 49% of actual
+[6:01] electricity. This is both advanced
+[6:03] nuclear and conventional nuclear.
+[6:08] We also find that this is very not just
+[6:11] large demand but inelastic even in the
+[6:14] very pessimistic low learning high cost
+[6:16] scenarios we have 9% capacity and 25% of
+[6:20] generation because that's what the
+[6:22] system needs in order to back up all the
+[6:26] uh renewables that get built also in the
+[6:28] model you'll see the yellow and greenish
+[6:31] colors on top of these scales those are
+[6:33] solar and wind. So the model does build
+[6:36] out a significant amount of those as
+[6:38] well, but in order to do so, it needs
+[6:41] clean, firm electricity.
+[6:45] There's also other huge advantages in
+[6:48] that nuclear can be constructed where
+[6:50] it's needed, not where the resources
+[6:52] are. As I mentioned earlier, that
+[6:54] includes replacing fossil fuel plants
+[6:56] directly.
+[6:59] 130 to 223 depending on the scenario
+[7:03] fossil fuel power plant sites were
+[7:06] transitioned to new nuclear sites in our
+[7:09] model by 2050. The planning and timing
+[7:12] of these transitions is very critical.
+[7:14] We saw significant delays between the
+[7:17] closing of the fossil fuel plant and the
+[7:19] opening of a nuclear plant. uh which
+[7:21] means that without policy help that's
+[7:24] not going to be useful for a uh economic
+[7:28] transition of those communities to keep
+[7:30] the employment going etc. uh that can
+[7:34] that gap can be closed we feel with
+[7:36] proper policy.
+[7:39] In addition to that policy uh we also
+[7:42] find the licensing and regulation which
+[7:44] I work on considerably is a key factor.
+[7:47] Halo and other fuel availability for
+[7:50] some of the advanced reactors in this
+[7:51] study. uh we studied actually three
+[7:54] independent discrete advanced reactor
+[7:56] types that uh all fill different niches
+[8:00] of the market based on their
+[8:02] capabilities.
+[8:04] Um
+[8:05] environmental impact and
+[8:06] pre-qualification of and feasibility of
+[8:09] sites is important because it speeds up
+[8:10] the not just the licensing but the
+[8:12] construction timelines and overturning
+[8:16] state moratoras and limitations which I
+[8:18] know would interest this group uh is
+[8:20] also very important. If you look at the
+[8:22] map on the right there, those states
+[8:26] with orange currently have strict
+[8:28] moratoriums in place for their entire
+[8:31] state and they h stand to lose billions
+[8:35] of dollars of capital investment just
+[8:37] from construction of the nuclear sites
+[8:39] that are model deployed in those states.
+[8:48] So that's a summary of our advancing
+[8:49] nuclear report in brief. I wanted to
+[8:53] make sure I spend a little bit more time
+[8:55] on licensing because I think that that
+[8:58] is
+[8:59] harder for the average person even that
+[9:02] is enthusiastic about nuclear to really
+[9:05] understand what's going on there.
+[9:08] So a brief background on licensing.
+[9:10] There's currently two frameworks for
+[9:12] licensing. vision commercial reactors.
+[9:15] One's part 50 and one's part 52. 50 is a
+[9:19] two-step process where you license the
+[9:22] the plant and you get a separate
+[9:24] operations license.
+[9:27] 52 is a combined license where you
+[9:30] submit the design and the site
+[9:34] characterization and you do it all in
+[9:36] one shot.
+[9:38] 52 was
+[9:40] designed later to try to overcome some
+[9:44] of the challenges that earlier plants
+[9:46] had with
+[9:48] um changing designs from sight to sight
+[9:51] to site. So with 52, the intent was to
+[9:54] have a standardized design that you
+[9:56] would build on multiple sites.
+[9:59] That didn't take off. The first plant to
+[10:02] get licensed under 52 that might
+[10:04] actually enter operation is going to be
+[10:06] vocal and that has been a patchy
+[10:09] process. Uh the
+[10:13] almost every new applicant
+[10:16] especially advanced reactor is taking
+[10:19] advantage of the part 50 framework.
+[10:21] There are a few that have gone the 52
+[10:23] route uh but by far the majority are
+[10:26] planning to use part 50.
+[10:29] The challenge is that both of those were
+[10:30] designed specifically for large
+[10:32] lightwater reactors. Some of the
+[10:35] requirements only relate to large
+[10:37] lightwater reactors. Many of the
+[10:39] standards in those designs are not that
+[10:43] aren't technology specific are
+[10:46] sized in concept for a very large
+[10:50] system. uh such as
+[10:54] processes that you need to to show that
+[10:57] you are doing to protect the health and
+[11:00] safety of the public that might be
+[11:03] totally irrelevant if you think about a
+[11:05] reactor that is a thousand times
+[11:07] smaller.
+[11:09] It's like trying to regulate a
+[11:12] motorcycle with regulations that were
+[11:14] designed for a tractor trailer.
+[11:18] New designs that want to use these
+[11:20] frameworks must satisfy those existing
+[11:24] requirements or request exemptions from
+[11:27] them. Exemptions are largely only given
+[11:29] when you can make a case that they are
+[11:32] not applicable to your design or that
+[11:36] you with significant safety margin uh
+[11:40] easily achieve them through another
+[11:43] means.
+[11:45] Either way, the the exemptions are not
+[11:48] automatically granted. They too take
+[11:51] time to write, submit,
+[11:54] uh have reviewed. You pay for the NRC
+[11:57] staff time to review it. And then
+[11:58] there's still a chance that you're not
+[12:00] granted that exemption
+[12:02] even if it is necessary for the overall
+[12:05] application to work out.
+[12:09] There are many projects ongoing to
+[12:11] modernize these regulations, but many
+[12:14] either don't go far enough to be
+[12:15] effective or are very far behind.
+[12:19] One example of one that doesn't go far
+[12:21] enough to be effective is the there's an
+[12:24] alignment rule making right now to make
+[12:27] the standards consistent between part 50
+[12:29] and 52.
+[12:32] Those take best practices from using
+[12:34] each one and try to make both of them
+[12:38] roughly the same. That doesn't
+[12:41] necessarily help a new designer that
+[12:45] doesn't really want to use either, but
+[12:48] those are all that are there to use.
+[12:52] Another example of one that is delayed
+[12:55] is the emergency preparedness rule
+[12:57] making. It has taken several years to
+[13:00] get to the point of being a final rule
+[13:02] where it's gone through all the steps,
+[13:04] all the public comment and it's been
+[13:06] sitting with the commissioners waiting
+[13:08] for them to vote on it for more than a
+[13:10] year now and it it just was delayed
+[13:14] another six months. So, it's going to be
+[13:16] probably
+[13:19] per the NRC stated timeline 18 months
+[13:23] after the final rule got to the
+[13:25] commissioners before a decision will be
+[13:26] made on whether to finalize it or not.
+[13:32] In 2019, Congress said we need a new
+[13:36] framework that is technology inclusive
+[13:40] because the existing ones are not and it
+[13:42] needs to be
+[13:45] to there to enable innovation and
+[13:47] commercialization of advanced nuclear.
+[13:49] That's the nuclear energy innovation and
+[13:51] modernization act. That act also says
+[13:54] that it to realize the environmental,
+[13:57] economic, national security benefits of
+[14:00] these nuclear reactors. So it did not
+[14:02] just say
+[14:04] take what you have make sure it's the
+[14:07] same level of public health and safety
+[14:10] but technology neutral. It says also
+[14:13] needs to realize that there's these
+[14:16] other benefits and enable the innovation
+[14:19] to make that happen.
+[14:21] Part 53 is the backbone of that
+[14:23] framework.
+[14:25] It's supposed to be technology neutral
+[14:27] but it's also supposed to be two other
+[14:28] things. risk informed, which means you
+[14:31] focus on the most important risks or the
+[14:34] risks, the features or systems that are
+[14:38] most important to the risk of the
+[14:40] profile of the pole plant and it needs
+[14:42] to be performance-based which means it
+[14:44] uses metrics that are based to achieve
+[14:49] performance objectives. I usually use an
+[14:52] analysis an analogy where the existing
+[14:56] frameworks are prescriptive. They say
+[14:59] what you must do. So if you envision a
+[15:02] car, you must have a car that has four
+[15:06] wheels. It has turn signals on each
+[15:08] corner that are at least a certain
+[15:10] height above the ground. It has a
+[15:12] certain stopping distance. It has uh
+[15:16] airbags on both sides, etc., etc. It
+[15:19] says this prescribes things that must
+[15:22] do, it must be or how it must act.
+[15:25] Performance objectives are broader and
+[15:29] allow more flexibility. Instead of
+[15:32] saying it must have four wheels and all
+[15:34] those other things, it says the car must
+[15:35] be able to go straight down the road,
+[15:38] steer to avoid obstacles, stop in a
+[15:40] distance to maintain safety for the
+[15:44] occupants. The safety objective is this.
+[15:48] you must make sure that you meet those
+[15:50] objectives and then developers can more
+[15:53] flexibly design their car or in this
+[15:56] case a reactor to meet those objectives.
+[16:00] But the part 53 developmental process
+[16:02] has had significant challenges.
+[16:08] We recently put out a white paper about
+[16:10] the major challenges for this. We
+[16:14] focused on seven of them although there
+[16:16] are more. I'm going to focus on even
+[16:18] less of them in this talk due to time
+[16:22] but they are quantitative health
+[16:24] objectives facility safety program slows
+[16:28] reasonably achievable in the rule as a
+[16:31] design characteristic
+[16:34] alternative evaluation of risk insights
+[16:36] method having some of these
+[16:38] deterministic and prescriptive
+[16:40] provisions in this performance-based
+[16:42] rule the overall structure of the rule
+[16:46] and whether or not it actually satisfies
+[16:48] the mandate given in NEMA.
+[16:53] First is the rule structure right now.
+[16:55] There's two separate frameworks, an A
+[16:57] and a B. A relies heavily on
+[17:00] probabilistic risk assessment or P. Many
+[17:04] stakeholders objected to this as a
+[17:06] formal P is time consuming and
+[17:09] restrictive especially for say a very
+[17:11] small or very exceptionally safe reactor
+[17:14] design
+[17:15] and it wouldn't be a safety benefit um
+[17:20] versus other methods. There are other
+[17:22] ways to do risk analysis other than P.
+[17:25] Variant B is largely duplicative of part
+[17:27] 50 and 52, but they made it mostly
+[17:30] technology neutral. So they've taken out
+[17:33] many of the LWR specific requirements,
+[17:37] but it's still the same deterministic
+[17:39] prescriptive type method, not
+[17:42] performance-based. They've also
+[17:44] introduced the alternative evaluation
+[17:46] for risk insights which is airy which is
+[17:48] a way to satisfy that framework without
+[17:51] needing to do a PR at all.
+[17:54] Almost every stakeholder has indicated
+[17:56] that just a single framework with high
+[17:58] level performance metrics should be used
+[18:00] instead of these separate frameworks and
+[18:03] these specific ways to accomplish those
+[18:05] high objectives should be in guidance
+[18:07] instead of actual strict requirements
+[18:09] and rule.
+[18:12] We recently published something on air
+[18:15] that shows mathematically that it's
+[18:18] simply impossible.
+[18:21] The requirements as they have them
+[18:23] defined are so conservative that they
+[18:26] assume a bounding event occurs every
+[18:28] year of operation which is not feasibly
+[18:31] possible to have a severe accident where
+[18:34] you melt your core, rebuild it, start it
+[18:37] up, get approved from the NRC, and then
+[18:39] have another accident within a year.
+[18:42] that is infeasible on every level.
+[18:46] Similarly, this frequency contravenes
+[18:49] NRC policy and practice. They would
+[18:51] never let a reactor restart even if they
+[18:53] could rebuild it in a year right after
+[18:56] having a core melt event and do so again
+[18:59] and again and again for four years.
+[19:04] quantitative health objectives we I've
+[19:07] also published a very detailed white
+[19:09] paper on and I'm going to actually step
+[19:11] through a couple of those slides
+[19:13] but the quantitative health objectives
+[19:15] are part of the NRC safety goals these
+[19:18] are not actual requirements in any rule
+[19:20] and the commission has repeatedly said
+[19:22] that they are supposed to be guidance
+[19:24] for how the staff views regulations not
+[19:27] to actually use as a metric in a rule at
+[19:30] all
+[19:32] still the NRC staff put it directly In
+[19:34] the rule for part 53,
+[19:38] the QHOs or quantitative health
+[19:40] objectives are also not usable as a
+[19:41] performance method because health
+[19:44] outcomes are estimated using the linear
+[19:48] no threshold model and not actually
+[19:52] directly calculated to be a performance
+[19:54] metric. You need to be able to calculate
+[19:56] in real time so you know whether a
+[19:59] applicant or a lency in this case
+[20:01] actually is complying with that
+[20:03] objective or not.
+[20:08] It's just not calculable because of
+[20:10] uncertainty but also because it's
+[20:14] literally in the statistical noise. QHOs
+[20:17] are a metric of cancer rates, cancer
+[20:21] mortality relative to all cancer rates
+[20:24] in the US. So as you see in the chart I
+[20:27] made on the right, the dotted line for
+[20:29] each state, that's where the QH is. And
+[20:33] the rates of cancer mortality in every
+[20:35] single state are declining, which means
+[20:38] you're measuring this against changing
+[20:40] environment. They also don't directly
+[20:42] match the QHOs.
+[20:46] Most are more than 20% below the assumed
+[20:49] QHO rate.
+[20:53] The uncertainty is so great that you see
+[20:56] the QHO assumed rate on the right. No
+[20:59] state is even close to actually getting
+[21:01] to that rate. And there's a wide variety
+[21:04] of rates by state.
+[21:07] So if you adjust by state, not just the
+[21:10] US overall, the confidence interval is
+[21:14] even larger.
+[21:18] uh even at a state level the adjusted
+[21:21] QHO is just simply in statistical noise.
+[21:26] What does that mean? That means that
+[21:28] there is no not enough statistical power
+[21:33] to calculate it. Even if you find a
+[21:35] statistical significance like a P
+[21:37] result, it's not the same as statistical
+[21:40] power. means your sample size isn't
+[21:42] large enough to observe whether
+[21:44] something actually exists or not. You
+[21:46] generally get a false negative or a
+[21:48] false positive. And you can't tell which
+[21:51] without a large enough sample size. It's
+[21:53] almost like asking one person what they
+[21:55] think about something as you were
+[21:58] discussing before this presentation
+[22:00] started. Some people are doing that in
+[22:02] meetings expressing their opinions
+[22:05] whether it's pro or anti-uclear and
+[22:07] assuming that that because one person
+[22:09] said it it represents everybody. You
+[22:12] can't determine that. You don't have a
+[22:14] large enough sample size.
+[22:18] So how do you improve statistical power?
+[22:20] Well, you need a larger sample. To get
+[22:22] to a larger sample,
+[22:25] you need to not only have more people
+[22:27] that are affected. So if it was a small
+[22:30] accident and only a small number of
+[22:32] people affected, you would never get to
+[22:34] a large enough sample. But if a large
+[22:36] enough port was affected, you would have
+[22:38] to follow them through their lifetime to
+[22:41] observe whether a cancer occurred or
+[22:43] not. As you see with the vertical dash
+[22:46] line on the left side of this chart,
+[22:48] that's five rem dose per person. So if
+[22:51] everybody in a very large emergency
+[22:53] planning zone received five REM, which
+[22:56] is at the upper bound of what would
+[22:58] happen in an accident
+[23:01] and you track them through their entire
+[23:02] life, it would still not be enough
+[23:05] because you would need about five
+[23:06] million people in that sample to have
+[23:08] enough statistical power. And the
+[23:11] largest EPZ
+[23:13] uh 10 miles around the plan is about 1.2
+[23:15] million. And that was Indian Point which
+[23:18] as we know is now closed.
+[23:23] You'd also have to track them over their
+[23:25] foreseeable lifetime and most of the
+[23:26] effects would come 10 to 20 years later
+[23:29] which means this is not useful for
+[23:32] actually measuring whether a license ee
+[23:35] is complying with the requirements of
+[23:37] the license if you say oh 20 years ago
+[23:39] you violated this.
+[23:45] So, I've actually talked a little bit
+[23:47] longer than I planned, but um I would
+[23:50] love to discuss any of this with you.
+[23:56] Thank you, Dr. Stein. Um so, guys,
+[23:59] please uh raise your hand uh either um
+[24:02] in the image or in the um reactions and
+[24:07] um we'll start with start with David.
+[24:11] I have a question about why this is
+[24:14] happening this way at the NRC. Can you
+[24:18] give us any more idea about what you see
+[24:20] about the internal workings whether the
+[24:22] problems are political or methodological
+[24:26] staff related? Why
+[24:29] are they being so intrangent entrant
+[24:32] about this relative to what uh Congress
+[24:34] instructed them to do?
+[24:38] The challenge with part 53
+[24:43] is is partially rooted in the timeline.
+[24:47] NEMA required they accomplish this by
+[24:50] 2027.
+[24:52] And then Congress sent a letter, which
+[24:54] isn't law, saying, "We want you to get
+[24:56] this done by 2024."
+[24:58] And then the commission told the staff,
+[25:00] "We want you to get this done by 2024."
+[25:02] And the staff said, "Okay, but we can
+[25:05] only do that if we start by using the
+[25:07] existing rules as a basis."
+[25:10] And that was where
+[25:13] we went off the rails and it's been off
+[25:16] the rails ever since from the very start
+[25:18] of the rule making plan. So stakeholders
+[25:21] like Breakthrough Institute have been
+[25:23] trying to get them away from that saying
+[25:26] you might think that you will get to a
+[25:28] rule by 2024 taking this approach but
+[25:32] it's not going to be a rule that anybody
+[25:33] will use. We need to realign this with
+[25:38] actual expectations of NEMA now before
+[25:40] it's too late.
+[25:56] Thank you. Um,
+[26:00] I have a question.
+[26:02] I was struggling to raise my hand. Um,
+[26:05] is there a uh a country um or perhaps a
+[26:09] country in a certain time period that
+[26:11] you think is a good model for us to
+[26:14] emulate something like the US in the
+[26:16] 1950s or 60s or France in the 70s 80s or
+[26:19] South Korea or China now or is that not
+[26:22] really like a helpful way to look at the
+[26:23] problem? That is not a helpful way to
+[26:26] work the problem because those countries
+[26:29] achieve success in part by
+[26:34] nationalizing the early projects
+[26:38] and picking a winner in terms of
+[26:41] technology.
+[26:42] And as our advancing nuclear report
+[26:45] showed pretty strong convincingly at
+[26:47] least to me, we need several reactor
+[26:51] designs because they fit different
+[26:52] applications not just in the grid but in
+[26:55] non-ele electricity applications.
+[26:58] And so picking a winner here would be
+[27:01] detrimental outside of just electricity.
+[27:11] Um
+[27:12] after your presentation I mean we ended
+[27:14] with the NRC and the regulatory approach
+[27:17] and and the down downsides of what what
+[27:20] you have observed here. Can you uh
+[27:23] steelman the NRC for us? Can you explain
+[27:27] how one would defend
+[27:30] uh what the NRC is doing and and how um
+[27:35] what what people would argue to um to
+[27:38] explain in in the most positive terms
+[27:41] and your response to that uh aside from
+[27:44] like that timing u pressure on part 53
+[27:48] which I I never heard it's good
+[27:50] argument.
+[27:52] So
+[27:57] in positive terms, the NRC's
+[27:59] self-defined mission is to provide a
+[28:02] reasonable assurance of adequate
+[28:04] protection
+[28:05] of health and safety to the public and
+[28:09] protect the environment.
+[28:11] And so with that view,
+[28:14] the goal is to make sure that nothing
+[28:17] goes wrong.
+[28:19] And that's what they're doing.
+[28:22] they are being exceptionally
+[28:23] conservative to avoid any potential
+[28:27] accident
+[28:30] uh and that is a deeply held belief at
+[28:34] the NRC. However, the actual mission
+[28:37] given to them through the Atomic Energy
+[28:40] Act and the Reorganization Act of 1974
+[28:43] is broader than that. It's the general
+[28:46] welfare of the public and it is national
+[28:50] security, energy independence, a whole
+[28:53] bunch of other things that look beyond
+[28:55] the fence line of the power plant to
+[28:57] benefits to the public. But the NRC has
+[29:01] said that no, we just regulate health
+[29:03] and safety and environment protection
+[29:05] and that's that.
+[29:08] And so to the NRC, they know that they
+[29:11] need to modernize and do things that are
+[29:13] not LWR specific. They know that they
+[29:16] need to increase and uh gain a younger
+[29:21] workforce because they have a lot of
+[29:22] attrition right now through retirement.
+[29:25] uh and they know that things need to be
+[29:27] a little bit more flexible because
+[29:29] they're getting a lot of applicants from
+[29:30] a wide variety of reactor types, but
+[29:34] they don't see the difference in the
+[29:36] mission of that it's also for broader
+[29:40] benefits to the public.
+[29:43] And without internalizing that, I'm not
+[29:45] sure that they're going to have the same
+[29:46] perspective on what should be done as
+[29:49] external stakeholders in Congress do.
+[29:53] follow up on that. When you challenge
+[29:55] them with this kind of assumption that
+[29:58] they are um emphasizing the safety
+[30:01] aspect over all other concerns and don't
+[30:03] balance it for the uh with the
+[30:06] opportunity costs of like uh denying a
+[30:09] license extension, there will be a cold
+[30:11] fire power plant for example. Those
+[30:14] health effects will be much much worse
+[30:16] and guaranteed than anything that could
+[30:18] be imagined by
+[30:21] a
+[30:22] license extension for example or
+[30:24] something else. They they deny that.
+[30:27] They say no no we do balance that is
+[30:30] part of our mission. Um but you're
+[30:32] saying in a in an actual regulatory
+[30:35] practice they fall short of balancing
+[30:39] this.
+[30:40] They're so focused on on their field and
+[30:42] safety and that's it.
+[30:44] In this case NEPA is a highlight. NEPA
+[30:48] requires a no action alternative to be
+[30:50] considered. No action alternative means
+[30:54] you have to consider what if you didn't
+[30:55] build the plant and for nuclear but if
+[30:58] you didn't build the plant means you can
+[31:01] you can consider although they don't
+[31:03] usually we might be making progress on
+[31:06] that with them but they haven't
+[31:08] considered in the past the impacts of a
+[31:11] fossil fuel plant right it's it's there
+[31:14] that they could do that
+[31:17] the um on the other side for safety. No,
+[31:22] they absolutely don't consider that at
+[31:23] all. They have set these safety goals or
+[31:28] deterministic metrics that a reactor
+[31:30] must meet and that's that. It has
+[31:33] nothing to do with the alternatives.
+[31:37] Although the safety goals, the very top
+[31:40] level of safety goal says that nuclear
+[31:43] energy should not impose more risk to
+[31:45] the public than other energy sources.
+[31:47] And that's where they stop considering.
+[31:49] They don't actually
+[31:51] do that calculation. They then
+[31:56] realign it to the Q's which is relative
+[32:00] to cancer risk and has nothing to do
+[32:01] with other energy sources.
+[32:06] Hershel
+[32:13] we can't hear you.
+[32:24] You got to turn on the mic, Crystal.
+[32:31] Yeah, just unmute.
+[32:34] Yeah, I asked him to unmute. He seems
+[32:36] struggling. Uh why don't we
+[32:38] why don't we move to Alan and come back
+[32:41] to you, Hershel.
+[32:44] Okay. Um hi Adam. Thanks. Uh
+[32:48] we have uh heard recently I've been
+[32:51] hearing in uh on the Twitters and other
+[32:54] places about uh this uh idea that um
+[33:00] replacing a coal plant with a nuclear
+[33:01] plant is uh has uh another issue that's
+[33:06] that's been coming to light which is the
+[33:08] fact that the site is more radioactive
+[33:10] than NRC regulations will allow once
+[33:14] it's under the the purview of NRC
+[33:18] regulations
+[33:19] um because of the collash and and other
+[33:21] things. So um is that something that is
+[33:25] being worked on? Is that something
+[33:26] you're aware of? Um it seems like it's
+[33:29] related to this whole thing. So I
+[33:32] thought I'd ask. Thanks.
+[33:35] That is normally a good consideration.
+[33:38] There's two two things with that. If
+[33:40] it's beyond a certain limit, the EPA
+[33:42] will require that site to be remediated
+[33:45] and turned into a brownfield site first
+[33:49] before anything could be built on it,
+[33:52] which would reduce the the background
+[33:55] there. Second, NRC regulations do allow
+[33:58] for consideration of pre-existing
+[34:01] background radiation levels at a site
+[34:05] and then
+[34:07] um releases from the plant are relative
+[34:10] to the naturally occurring background.
+[34:12] So that would be taken into
+[34:14] consideration. It
+[34:15] is that a likely thing to be able to do?
+[34:17] I mean, is it easier? It's obviously
+[34:20] easier than remediation
+[34:22] uh physically, but is it
+[34:23] bureaucratically easier to do that?
+[34:25] No, it's it will be done regardless. You
+[34:28] will consider the existing background
+[34:30] rates at any site that you build on.
+[34:32] It's part of the environmental review.
+[34:35] So, it's not an issue.
+[34:38] No, I don't think it is an issue. The
+[34:40] the bigger issue would be expedience of
+[34:43] remediating a site that needs to be
+[34:44] remediated because if a plant closes
+[34:48] and it has to be remediated that's going
+[34:51] to be years of a gap,
+[34:53] right,
+[34:53] between closing that plant and nobody
+[34:56] can go years without employment. So
+[34:59] that's not really a benefit to that town
+[35:02] at all. That's a concern of mine because
+[35:06] not only to the people of that town but
+[35:09] also the um political will to try to
+[35:14] transition that site.
+[35:15] Sure. Yeah. You need inertia, right? You
+[35:16] need the inertia,
+[35:18] right? So I guess I'm I'm still not sure
+[35:21] I'm entirely clear the
+[35:25] there
+[35:25] you can do an environmental review for
+[35:27] any site which is part of the review
+[35:31] for your construction permit depending
+[35:34] on whether you go part 50 or 52
+[35:37] characterization of the already existing
+[35:39] background rate is part of that.
+[35:42] So you have to do it and if it's high
+[35:45] naturally the NRC doesn't say that you
+[35:48] have to reduce the natural background
+[35:50] rate. They just take into consideration
+[35:52] of what that rate is during operations
+[35:55] to see if there's
+[35:58] higher rates occurring once you start
+[36:00] operating.
+[36:03] Could I have a follow up on that? So if
+[36:05] I would turn a coal fire power plant
+[36:07] into a gas fire power plant, I would not
+[36:10] be forced to remediate the site. I could
+[36:12] just do a conversion and start
+[36:14] generating electricity uh with gas. But
+[36:17] if I would turn it into a nuclear plant
+[36:20] based on NRC regulations, I would first
+[36:22] have to remediate all the coal ash and
+[36:24] and radioactivity that is there from the
+[36:27] coal operation first.
+[36:30] Yes. And this is an EPA problem or an
+[36:33] NRC problem in this case. Once the site
+[36:35] is retired from being that power plant,
+[36:40] that's when they consider remediation.
+[36:42] So once you close that coal plant or gas
+[36:45] plant, at that point the EPA would
+[36:47] consider whether remediation would have
+[36:49] to occur.
+[36:50] Uh so even if I would turn the coal
+[36:52] plant into a gas firepower plant, I
+[36:54] would still first have to remediate
+[36:56] based on EPA rules.
+[36:57] Not if you actually convert the same
+[36:59] plant
+[37:01] because then the same plant still
+[37:02] exists. You're just repowering it.
+[37:06] And can we repower a coal fire power
+[37:08] plant with a nuclear plant?
+[37:10] There are some that are talking about
+[37:12] doing this. Yes. Um, it is
+[37:16] not my preferred pathway to building new
+[37:19] nuclear because the existing components
+[37:21] in a coal plant are not optimized to
+[37:24] what a nuclear reactor puts out both in
+[37:27] heat rates, enthalpy, a couple other
+[37:30] factors.
+[37:32] And if your reactor isn't sized to it,
+[37:36] then you're going to get low efficiency
+[37:38] from the plant.
+[37:40] Um, and you don't want to resize your
+[37:42] reactor. That's controversial. Jim,
+[37:46] can you hear me now?
+[37:48] Yes.
+[37:48] Good.
+[37:50] Yes.
+[37:50] My my personal uh view and experiences
+[37:54] is that the staff uh is incapable of
+[37:59] solving this problem. That's why you're
+[38:01] getting the results you're getting. It's
+[38:03] also inconsistent with job security.
+[38:08] the answer to what we have to do to
+[38:10] regulate in my view uh small module
+[38:14] reactors who are going to have to come
+[38:17] from outside the NRC and then presented
+[38:21] to the NRC otherwise they're going to be
+[38:23] in trouble with Congress. Uh I have some
+[38:27] thoughts on on what might work and I
+[38:31] will send you an email to that extent.
+[38:35] Uh I have to admit I'm a little
+[38:37] conceited
+[38:38] on in this regard. Uh in March of 1992,
+[38:44] I came before all five commissioners and
+[38:47] I presented what is now called uh
+[38:51] riskinformed
+[38:52] regulation. It's based on that. So it is
+[38:56] doable but it had to come from someone
+[39:00] outside the system. I will send you an
+[39:03] email and outline what I think has to be
+[39:05] done.
+[39:06] Great. Thanks.
+[39:09] Jim is next.
+[39:13] Hello. Can you hear me?
+[39:16] Yes. Okay. I had a question earlier. You
+[39:19] talked about how the safety goals or
+[39:22] safety standards were not based on
+[39:24] comparison to other energy sources, but
+[39:27] I thought I heard maybe they were based
+[39:28] on something else or or maybe it's just
+[39:31] completely arbitrary given that it's not
+[39:32] based on comparison to other energy
+[39:34] sources. So could you clarify that for
+[39:36] me? What is the basis of the safety
+[39:38] goal?
+[39:40] 1986
+[39:42] the commission decided that they had to
+[39:45] try to put together
+[39:49] what it how safe is safe enough and that
+[39:52] became the safety goals. These are as
+[39:56] they say goals of what the commission
+[39:59] would like to try to achieve through
+[40:03] their regulation standards.
+[40:05] um they're not intended to be plant
+[40:09] specific requirements, but they're it's
+[40:12] like an onion. The top level, what's
+[40:15] known as the qualitative objectives, is
+[40:18] that nuclear power should be as safe or
+[40:20] safer than other alternative energy
+[40:22] sources.
+[40:24] Then you get to quantitative objectives.
+[40:28] This is where the commission started
+[40:30] assuming things. They assumed that the
+[40:33] public would consider
+[40:36] that to be equivalent to a tenth of 1%
+[40:41] of all cancer rates prevalent in
+[40:44] society.
+[40:46] So you go from the qualitative,
+[40:49] what do we think it should be to the
+[40:51] quantitative and they relate it to
+[40:54] cancer rates from all cancer sources.
+[40:57] Keep in mind this was at the height of
+[41:00] lung cancer from smoking, right? Um
+[41:05] the
+[41:07] correlation doesn't make sense to me,
+[41:09] but that they were trying to find a
+[41:11] metric and at that time to be
+[41:16] forgiving to them there wasn't a good
+[41:18] metric quantifying the health impacts of
+[41:22] fossil fuel plants.
+[41:25] So what else would they use?
+[41:28] Maybe they should have used nothing
+[41:30] instead of a bad metric. But then from
+[41:33] there from the tenth of 1% that's where
+[41:37] you get into what is called the derived
+[41:41] health objectives which are the QHOs
+[41:43] which is a two in 10 million probability
+[41:48] of mortality from cancer relative to
+[41:52] nuclear power.
+[41:56] Okay. A spec a specific question. When
+[41:59] you say 0.1%.
+[42:01] Is that over the country or most exposed
+[42:04] individual you living near a plant?
+[42:07] That is national average.
+[42:11] My gut instinct is that you know nuclear
+[42:12] is millions of times safer than that.
+[42:16] Am I I mean I don't know. Am I wrong? In
+[42:18] fact, nuclear energy is statistically
+[42:22] orders of magnitude safer than the
+[42:24] QHO's.
+[42:26] So instead of being two in 10 million,
+[42:28] it's somewhere around two inund
+[42:33] million or some estimate it's more like
+[42:36] one in a billion uh probability of
+[42:40] cancer rates from nuclear power.
+[42:43] um through the operational history of
+[42:46] LWRs.
+[42:48] So the staff now in part D3 is using
+[42:51] that as justification, backward
+[42:53] justification, saying LWRs have met this
+[42:56] standard. New reactor should have no
+[42:59] problem and so we're going to make it a
+[43:01] standard. Well, it wasn't supposed to be
+[43:03] a standard. It was supposed to be a
+[43:05] goal. and making it a standard is
+[43:08] something you can never show whether it
+[43:10] actually is occurring or not in real
+[43:12] time which is my argument with using
+[43:14] them.
+[43:15] If
+[43:16] I may the little further on this if the
+[43:20] present lightwater reactors are already
+[43:24] a hundred or even a thousand times
+[43:26] smaller than this uh uh quantitative
+[43:30] goal of one in a thousand.
+[43:33] You'd have to have the uh advanced
+[43:35] reactors a thousand times more risky as
+[43:39] a group than the lightwater reactors
+[43:43] and they could still meet the goal. Yet
+[43:45] there's every reason to believe that the
+[43:49] emerging small modular reactors will be
+[43:52] equal to or even perhaps safer than the
+[43:56] LWRs.
+[43:58] I think the natural conclusion that I
+[44:00] reached is that if the staff really
+[44:04] implemented what this one in a thousand
+[44:06] or one in a billion, they would find
+[44:09] that most of their regulations are not
+[44:11] risk significant and therefore the jobs
+[44:14] that implement these regulations are
+[44:17] really unimportant to the protection of
+[44:19] the public and they're in deep trouble.
+[44:22] the commission will have a hard time
+[44:25] justifying any kind of uh uh safety goal
+[44:31] for any reactor because when you look at
+[44:33] the lightwater reactors, it's a non
+[44:36] problem. It's extremely difficult to
+[44:39] cause an early fatality and I don't know
+[44:42] if you can cause a latent one and if you
+[44:45] can it would be truly a very small part
+[44:49] is what the public accepts. So the po
+[44:52] problem with the commission is if they
+[44:54] do an honest job they're out of work.
+[44:58] The commission did a
+[45:02] almost decadel long series of reports
+[45:04] called the state of the-art reactor
+[45:06] consequence analysis or sorc.
+[45:08] Yeah.
+[45:09] In one conclusion of that is that
+[45:13] uh and this is their wording the
+[45:15] probability of an early fatality being a
+[45:19] prompt fatality from radiation sickness
+[45:22] or something similar to that is
+[45:24] essentially zero.
+[45:25] Yes. And the probability of a latent
+[45:28] fatality in the most severe accidents
+[45:31] was just over the QHOs, but the majority
+[45:35] of them were two orders of magnitude
+[45:37] under the QHOs, less likely. And that
+[45:40] was their own studies. And so in most
+[45:43] actions, they have stopped even
+[45:45] analyzing, to their credit, they have
+[45:48] stopped even analyzing early fatalities,
+[45:50] saying that the the probability is
+[45:52] essentially zero.
+[45:53] That's right.
+[45:55] So in effect they're saying they're
+[45:57] satisfied with the QHO for early
+[46:00] fatalities but uh even on the latence if
+[46:04] they're two orders of magnitude and with
+[46:06] a very faulted kind of analysis because
+[46:09] they just uh do not account for
+[46:13] recovery. They just take the linear
+[46:15] stuff and somehow magically it becomes a
+[46:18] latent fatality.
+[46:20] Uh where is the risk?
+[46:24] Where is it? Where are the mechanisms
+[46:26] that would make small reactors a hundred
+[46:30] or a thousand times more risky than our
+[46:33] vast experience with LWRs
+[46:36] doesn't exist for some of the same
+[46:39] reasons that you can't produce an early
+[46:42] fatality. A lot of it is meteorological.
+[46:45] A lot is biological is there's some part
+[46:48] of it has to do with the design but uh
+[46:51] fundamentally if you go through the
+[46:53] whole process of what causes an early
+[46:55] fatality you have all kinds of natural
+[46:58] events which are independent of the
+[47:01] design of any reactor and it gets to be
+[47:04] vanishingly small. So it's hard if you
+[47:08] really
+[47:10] if the commission said yes LWRs are way
+[47:14] below our very strict quality QHOs
+[47:18] quality you know health uh rules and we
+[47:22] don't see any situation which would make
+[47:26] uh a big difference in the advanced
+[47:30] reactors what then is their job
+[47:34] and it's and it's it's very little well
+[47:36] it has something to do of course with
+[47:38] the design.
+[47:40] Uh there were going back to Suarka for
+[47:43] example. Suarka
+[47:47] did a study of what happens if all the
+[47:51] uh they have an accident like a station
+[47:54] blackout and no operator takes any
+[47:57] action and no active piece of of safety
+[48:01] equipment like the emergency core
+[48:03] cooling system. None of it works. The
+[48:06] only remaining barrier between you,
+[48:09] between the reactor and the public is
+[48:12] the containment. And they do this
+[48:14] analysis and they come up uh with a uh
+[48:18] situation where almost nothing gets out
+[48:21] to the public. It all gets trapped
+[48:25] inside the containment building by
+[48:27] natural forces. So even if some safety
+[48:31] equipment in the view of the staff needs
+[48:33] a little more nudging one way or the
+[48:35] other, here's the SAR stuff which has
+[48:38] been peer-reviewed and approved of. It
+[48:41] says no. Uh if I have a a good barrier,
+[48:45] it doesn't have to be all concrete and
+[48:47] steel.
+[48:48] Uh if I have a a something equivalent to
+[48:51] a containment barrier, I'm not going to
+[48:54] have a source term of any significance.
+[48:56] And what gets out will get out very
+[48:59] gradually and be much smaller. And that
+[49:03] is exactly what happened in Fukushima.
+[49:06] It was delayed. It was a low slower
+[49:08] release and was much smaller. And as a
+[49:12] result, essentially zero health effects
+[49:15] from radiation.
+[49:17] So the staff doesn't in my view have a
+[49:21] strong technical argument to make that
+[49:24] nuclear power is a threat even equal to
+[49:28] their old uh QHOs. It's way below. I
+[49:32] can't see that small module reactors
+[49:35] would be any different. Probably even
+[49:38] smaller. The point is what do you do if
+[49:41] you are a staff person and your meal
+[49:47] ticket disappears
+[49:50] right? So uh let's move on to Gary.
+[49:53] Sorry Isuru.
+[49:55] That's what happens. That's what
+[49:58] happens. So I will write to Adam and I
+[50:01] lay this out. There are other ways to
+[50:04] solve this problem mostly through
+[50:06] consequence analysis, not Pas.
+[50:10] You don't need a P to prove it.
+[50:13] Thanks
+[50:17] doc. Dr. Stein, thank you for your
+[50:20] in-depth analysis. You've obviously
+[50:22] given this a lot of thought and uh given
+[50:25] that what the NRC has attempted is
+[50:28] wholly inadequate. Um do you have some
+[50:31] thoughts on uh the best path forward?
+[50:35] You know, I've heard it suggest
+[50:37] suggested that perhaps the NRC should be
+[50:40] abolished or an entirely new agency
+[50:43] formed um or other avenues. what what is
+[50:48] how do we move forward from where we are
+[50:50] now?
+[50:53] the NRC the best path forward is for the
+[50:56] NRC to actually consider risks relative
+[50:58] to other energy sources and they will
+[51:00] quickly find that it is in the best
+[51:04] interest of the public to license more
+[51:08] expeditiously
+[51:10] um with lower
+[51:13] thresholds of what they consider
+[51:15] adequate
+[51:17] um in order to
+[51:21] work in the general welfare. of the
+[51:23] public. That's part of the mandate,
+[51:26] their legal mandate by law in my view
+[51:29] already. So, they just need to be told
+[51:31] by Congress, this is what you really
+[51:33] need to be doing here. Um, second is
+[51:38] there is a lot of cultural inertia at
+[51:42] the NRC
+[51:44] that's going to need to be addressed
+[51:46] significantly.
+[51:48] But um there is also a lot of retirement
+[51:52] from the NRC right now. The challenge is
+[51:55] in parts going to be
+[51:59] getting
+[52:00] new the workforce to grow in general
+[52:05] because it doesn't have the best
+[52:06] reputation right now. And
+[52:10] new graduates don't want to go work
+[52:13] there because they see it as a barrier
+[52:15] instead of an opportunity to help.
+[52:18] And most people don't graduate with the
+[52:20] degree thinking, how can I go be a
+[52:22] barrier?
+[52:24] They want to go fix something or help
+[52:26] something, especially engineers. That's
+[52:27] what engineers love to do is fix things.
+[52:30] Um,
+[52:32] so those are two big components. The
+[52:35] third I would say is that
+[52:39] the
+[52:43] the
+[52:45] framework that is part 53 itself needs
+[52:47] to be salvaged. We don't get many
+[52:49] opportunities to write a whole new
+[52:50] framework. Part 52 was promulgated in
+[52:54] 1992 or three and the first plant that
+[52:57] is going to come online is Vogle
+[53:00] 30 years later.
+[53:03] Part 53 can't be this dead in the water
+[53:05] licensing framework. We're not going to
+[53:07] get another shot. So, it needs to be
+[53:09] fixed and Congress needs to give more
+[53:10] direction. And then the commission needs
+[53:12] to give the staff clear direction about
+[53:14] what should be in and out of that rule.
+[53:18] All the new current applicants say, "Oh,
+[53:20] we're just going to use part 1552." They
+[53:22] have to say that. That's all there is.
+[53:25] They also have to say they can get
+[53:26] through that otherwise they would have
+[53:28] no nobody would want to purchase a
+[53:31] reactor if there was no confidence they
+[53:33] could get a license. Right? But part 53
+[53:36] really is imperative because decisions
+[53:38] in one framework are being replicated in
+[53:42] another framework. For instance
+[53:45] is largely similar to the maximum
+[53:48] credible accident that Oakley was trying
+[53:50] to uh include in their licensing
+[53:52] framework. the RC said no to Olo's uh
+[53:57] methodology and then basically designed
+[54:00] their own version of it in ARIE for part
+[54:02] 53 instead.
+[54:04] So they're they're all connected. It's
+[54:07] not like one framework is totally
+[54:09] separate. Uh and we need to think about
+[54:12] these things as connected. Decision of
+[54:15] one place affects another.
+[54:19] So, uh, I'm hearing you say that really
+[54:24] the first
+[54:26] thing that needs to be done from an
+[54:28] advocacy point of view is talk to
+[54:31] Congress and get them to apply some heat
+[54:34] to NRC to basically
+[54:38] follow the mandate they've been given.
+[54:40] Is that right?
+[54:41] Yes. And I we are as Breakthrough
+[54:45] Institute, we are
+[54:48] spearheading an initiative build nuclear
+[54:50] now at build nuclear.org
+[54:54] um that is focused mostly on
+[54:59] getting these messages to key
+[55:01] stakeholders like Congress or state
+[55:03] leaders or etc to try to spread that
+[55:08] particular pressure.
+[55:11] That's great. Thank you.
+[55:16] Tim,
+[55:21] do you say Tim or Jim?
+[55:23] Sorry, you.
+[55:24] Me.
+[55:25] I have a brief statement followed by a
+[55:27] genuine question. I have something I
+[55:30] don't understand
+[55:31] in terms of engineers. The real truth is
+[55:33] that if they want to help nuclear move
+[55:35] forward, the NRC is probably the main
+[55:37] place that they need to go. Okay.
+[55:40] Anyway, that aside, um I'm actually
+[55:43] genuinely confused by something to do
+[55:46] with the P analyses. You know, we heard
+[55:48] that
+[55:50] NRC stopped analyzing because it's so
+[55:53] obvious that, you know, any plant would
+[55:56] would not be able to cause harm and it
+[55:58] would meet the I forget the acronym, you
+[56:00] know, would it meet that easily? Not
+[56:02] only that, we have decades of science
+[56:04] that are behind L&T, you know, if you're
+[56:07] willing to assume it. We all know it's
+[56:08] conservative, but we, you know, we know
+[56:11] conservatively LMT tells you what
+[56:13] radiation effects will be at most. So
+[56:16] given that background, I I'm genuinely
+[56:18] not understanding why plants would have
+[56:20] to do what is this like if they had a
+[56:24] meltdown, they would have to, you know,
+[56:26] open the books again and do a what is
+[56:28] it, an epidemiological study
+[56:31] and all? I don't I'm I honestly don't
+[56:33] understand why that's necessary. Why
+[56:34] don't they just say we released this
+[56:36] much radiation you know the dose priv
+[56:38] prof profiling say that you know there
+[56:40] was this much exposure to the public
+[56:42] conservatively under L&T therefore no
+[56:44] more deaths than this or going beyond
+[56:46] that they I I heard it said elsewhere in
+[56:49] this conversation that NRC already knows
+[56:51] it can't you know create so anyway could
+[56:53] you clear up the confusion for me why
+[56:55] there would be required to do this work
+[56:58] there's two different components here
+[57:02] the first is a safety case. The NRC is
+[57:05] in a position of saying, "Show me, prove
+[57:09] to me that you're safety case." They
+[57:11] don't tell you how to prove it. It's up
+[57:13] to the applicant to submit an
+[57:15] application that proves the safety case.
+[57:17] In that safety case, they would say,
+[57:19] "These are our bounding events. These
+[57:22] are our potential releases and source
+[57:24] terms, things like that."
+[57:27] That is where you do your P.
+[57:31] You look from the ground up, nuts and
+[57:33] bolts, safety systems, operational
+[57:37] programs that maintain your equipment,
+[57:40] etc.
+[57:42] How things function, what could fail
+[57:46] when something fails, what is the tree
+[57:49] of followon failures, what could domino,
+[57:53] etc. What other follow-on components
+[57:56] could fail that could lead to other
+[57:57] things. That's what a P is. It's a
+[58:02] detailed systematic approach to finding
+[58:05] weaknesses essentially. It takes a long
+[58:08] time, costs a lot of money to do. You
+[58:10] need to get it peer reviewed by somebody
+[58:12] else. It's way more in-depth than you
+[58:16] should be required to have to do for say
+[58:18] a micro reactor
+[58:21] where there are so few components, so
+[58:23] few systems. It's just a cost that is
+[58:26] not needed to show the safety case.
+[58:29] Now,
+[58:31] the epidemological study that I was
+[58:34] talking about would be the only way that
+[58:36] you could show that you didn't meet the
+[58:38] QHO because there is too high of a rate
+[58:41] of cancer around the plant after
+[58:43] something.
+[58:45] That's oversight. Once the plant's in
+[58:47] oper operation, the NRC needs to have
+[58:50] oversight to make sure that they are
+[58:53] operating within those safety limits
+[58:55] that they were approved to operate in.
+[58:58] And if you use something like the QHO's,
+[59:00] there is no way to show in real time
+[59:03] that they're achieving those objectives.
+[59:05] There's no way to achie have oversight
+[59:08] in real time. And that's the problem
+[59:10] there. So you have the safety case which
+[59:13] you get your design and plant level
+[59:15] license for and then you have your
+[59:18] operational license and continuing
+[59:21] operational oversight of the plant when
+[59:22] it's in operations.
+[59:26] I remain confused because I thought the
+[59:27] analysis showed that any plant would
+[59:29] easily meet the requirement they and I'm
+[59:33] also disappointed you have to do a P at
+[59:35] a plant-by-plan basis. I mean, you
+[59:37] should be able to just do it part of the
+[59:39] DCA. You this this plant design is this
+[59:43] safe.
+[59:43] That was the goal of part 52 was be that
+[59:47] you have a standard design and therefore
+[59:50] you could
+[59:52] basically attach that DCA for that
+[59:54] reactor design to multiple sites,
+[59:59] right? And the problem was
+[1:00:03] the the problem there's a couple
+[1:00:05] problems with that particularly you
+[1:00:07] might not know the site when you're
+[1:00:08] doing that.
+[1:00:10] New skill went that route to get a
+[1:00:12] design certification early that they
+[1:00:15] could apply to multiple sites later. Um
+[1:00:21] normally under part 52 you would put it
+[1:00:23] all in together. You put in your safety
+[1:00:24] case and your environmental review case
+[1:00:27] for that site all at once. They didn't
+[1:00:30] want to do that. They wanted to do just
+[1:00:31] the reactive design safety case. So they
+[1:00:33] did a design certification.
+[1:00:36] In part 50, they are always separate.
+[1:00:40] You do the design and the operational
+[1:00:43] license separate,
+[1:00:45] but in 52 you're saying you don't
+[1:00:46] necessarily have to do a P for each
+[1:00:49] reactor or each site.
+[1:00:51] Each site, right? There are some the NRC
+[1:00:54] will identify some site level components
+[1:00:59] that probably need to be considered but
+[1:01:01] it's not a full P again for each site.
+[1:01:04] Most of the P from your design
+[1:01:06] certification will be applicable to be
+[1:01:09] used on multiple sites
+[1:01:12] kind of like we do for CAS like here's a
+[1:01:14] set of input parameters for the P the
+[1:01:17] generic P we're within the bounds kind
+[1:01:20] of like we're within the bounds of the
+[1:01:21] licensing analysis and say we don't have
+[1:01:23] to do any more work. I mean is that at
+[1:01:24] least somewhat true?
+[1:01:26] Yes. I mean, if you if you did a part 52
+[1:01:30] application for Sescuana
+[1:01:34] and then you wanted to build the exact
+[1:01:36] same plant at Peach Bottom on the same
+[1:01:39] river, 20 miles away from each other or
+[1:01:41] so, there'd probably be almost no or
+[1:01:45] very little site level analysis to do.
+[1:01:49] You have to do the report, but it's
+[1:01:50] probably a thin one. Yeah, most of it is
+[1:01:53] referencing other analyses that were
+[1:01:55] already um approved. But if you wanted
+[1:01:59] to you do Sescuana at Diablo Canyon,
+[1:02:03] which is no longer river cooled, it is
+[1:02:06] in a much more seismically active area.
+[1:02:09] Sesuana is in one of the least active
+[1:02:12] areas in the nation. Then you would need
+[1:02:15] to do some site level analysis as well.
+[1:02:19] Okay.
+[1:02:22] Thank you, G. Gary,
+[1:02:24] may I
+[1:02:26] um
+[1:02:28] hold on, Hershel. Let's give Gary a
+[1:02:30] chance.
+[1:02:31] Sure.
+[1:02:34] Sorry. Can you hear me now?
+[1:02:35] Yep.
+[1:02:36] Okay. Yeah. Stein, I'm curious who
+[1:02:39] you're working with at the NRC and
+[1:02:41] because your comments seem really
+[1:02:44] critical and um I'm sort of surprised at
+[1:02:49] that because I had worked there 40 years
+[1:02:51] ago and the staff was mostly pro-
+[1:02:56] nuclear even though they were
+[1:02:58] professionally bound to be agnostic
+[1:03:01] towards nuclear and to try to regulate
+[1:03:03] the industry. I've worked with uh the
+[1:03:06] NRC on a lot of different projects,
+[1:03:08] although not in the last couple of
+[1:03:09] years. And so I am curious to know um
+[1:03:13] your analysis is from personal
+[1:03:15] relationships with people at the NRC or
+[1:03:18] from reading through 10 CFR 53 or
+[1:03:20] something different.
+[1:03:23] Well, all the above. I've worked on
+[1:03:26] nuclear regulation for many years now.
+[1:03:29] uh either myself or
+[1:03:32] somebody on my team goes to quite
+[1:03:34] literally every new reactor meeting at
+[1:03:37] the NRC and has for years now. And most
+[1:03:41] of the things that I spoke about today
+[1:03:45] are actual problems that we have brought
+[1:03:47] up to the staff on many occasions
+[1:03:50] showing our analysis and they are quite
+[1:03:54] unwilling to
+[1:03:56] make any adjustments. Is there a
+[1:03:59] specific contact at the NRC that you're
+[1:04:01] addressing or this to a general office?
+[1:04:04] Well, consider there there are many
+[1:04:05] specific contacts. Uh considering we
+[1:04:08] work on everything that relates to new
+[1:04:10] reactors, it's it's the whole office of
+[1:04:14] nuclear reactor regulation that we
+[1:04:16] interact with. Uh and we interact with
+[1:04:20] every single commissioner as well. Uh so
+[1:04:24] it's it's quite broad. Um,
+[1:04:28] some of them are very reasonable as you
+[1:04:31] say. Uh, but some of them are very very
+[1:04:36] not reasonable and would like to impose
+[1:04:39] things that are quite literally
+[1:04:41] impossible and those are things that we
+[1:04:44] have to push back on.
+[1:04:46] Are you working with the office of
+[1:04:47] nuclear energy also at DOE?
+[1:04:49] Oh yes. Uh, we work with DOE. uh we do
+[1:04:53] not we spend most of our time working
+[1:04:55] with and at the NRC directly but we do
+[1:04:59] work with DOE as well.
+[1:05:03] For instance, we recently had a webinar
+[1:05:06] uh about two months ago now I guess on
+[1:05:08] consentbased sighting with DOE for their
+[1:05:10] consentbased sighting program.
+[1:05:14] Okay. Is that just one is there a
+[1:05:17] specific contact that you're working
+[1:05:18] with at the NRC? someone we could
+[1:05:20] possibly talk to or contact directly
+[1:05:26] about which subject though because as I
+[1:05:28] said we work on
+[1:05:29] must be new reactor regulations that
+[1:05:31] they're putting out
+[1:05:33] if if you would like to reach out to
+[1:05:36] somebody the the top person is Miss
+[1:05:41] Andrea Vale
+[1:05:43] Andrea Vale
+[1:05:44] yes
+[1:05:45] is she in Bethesda or is she in
+[1:05:47] Washington or
+[1:05:48] she's in Bethesda A she is the director
+[1:05:51] of that office.
+[1:05:56] And does she have a nuclear background
+[1:05:58] or a physics background?
+[1:06:00] I'm not actually quite sure. She is
+[1:06:05] um I will say that she is a very bright
+[1:06:09] person that
+[1:06:12] um
+[1:06:14] listens to our concerns, but it it is
+[1:06:17] generally the staff under her that is
+[1:06:20] making these challenging decisions uh in
+[1:06:23] a way that
+[1:06:26] has led me to have to interact with her
+[1:06:28] more than should it be necessary.
+[1:06:32] And how would you spell her last name?
+[1:06:34] B I L.
+[1:06:37] Thank you so much for your time. Thank
+[1:06:39] you for your presentation.
+[1:06:41] You're welcome.
+[1:06:43] Thanks, Gary. Um, so, uh, Reswan had to
+[1:06:46] run, but I'm going to read out her
+[1:06:48] question. um kind of given the
+[1:06:52] challenges that you raise and the kind
+[1:06:54] of apparent evidence that nuclear is
+[1:06:57] safe if not safer than most renewables
+[1:07:00] and people have suffered uh from either
+[1:07:03] opportunity costs or premature nuclear
+[1:07:05] shutdowns or um nuclear not getting
+[1:07:08] bills. Uh, is there a way to cut through
+[1:07:10] the red tape through something like a
+[1:07:12] class action lawsuit? Uh, arguing tort
+[1:07:15] is breakthrough working on this already.
+[1:07:20] Law is largely not applicable to
+[1:07:22] anything related to nuclear due to the
+[1:07:24] price Anderson act. The same function
+[1:07:27] that
+[1:07:29] uh removes some of the liability that is
+[1:07:31] directed to companies in the event of an
+[1:07:34] accident beyond a certain point that the
+[1:07:38] government then backs up the coverage
+[1:07:40] also augments how tort law works.
+[1:07:48] We will convey that um Ryan Pickering.
+[1:07:54] Thank you Dr. Stein. I look forward to
+[1:07:56] rereading the advancing nuclear
+[1:07:58] presentation. I read it when it came out
+[1:08:00] and um we're learning all the time. My
+[1:08:03] question is have you seen any novel
+[1:08:07] financeers of nuclear coming forward?
+[1:08:11] You know, traditionally these were
+[1:08:12] financed by
+[1:08:14] utilities. We saw the announcement of
+[1:08:16] Dowo Chemical and X Energy. Do you see
+[1:08:20] any other types of categories or
+[1:08:23] specific companies or groups coming
+[1:08:25] together to finance new nuclear?
+[1:08:28] By new nuclear you mean actually
+[1:08:30] construction projects because new scale
+[1:08:34] and X energy both went public recently
+[1:08:36] through spaxs which is definitely a new
+[1:08:39] way to approach
+[1:08:41] funding a an organization
+[1:08:44] uh that or say how Westinghouse and GE
+[1:08:48] grew up. Um there are many venture
+[1:08:52] capital firms that have contributed to
+[1:08:55] uh many of the smaller startups and then
+[1:08:58] you have
+[1:09:01] largecale individual funders that have
+[1:09:04] worked to fund projects or companies
+[1:09:07] like Terrap Power for instance that's
+[1:09:09] led by Bill Gates but also many other
+[1:09:11] individual very large uh wealth
+[1:09:17] backers. So there's a very wide variety
+[1:09:22] of investment pathways right now. Um, I
+[1:09:26] recently presented to an S&P global
+[1:09:30] finance conference where investors were
+[1:09:34] largely there to talk about financing
+[1:09:37] renewables and then I had the one
+[1:09:40] presentation about nuclear and they're
+[1:09:42] like we can actually invest in this and
+[1:09:44] they're so some largecale banks just
+[1:09:48] don't see this as an opportunity yet. So
+[1:09:52] your typical investment pathway is the
+[1:09:54] one that's still sitting on the
+[1:09:56] sideline.
+[1:09:57] Uh and once they get involved, that's
+[1:09:59] where quite frankly the majority of
+[1:10:01] money actually is.
+[1:10:05] Thank you,
+[1:10:07] Carl Perez.
+[1:10:10] Yeah, thank you obviously Adam for for
+[1:10:13] you know being with us uh especially you
+[1:10:15] know in these hours. So so thank you for
+[1:10:17] for your patience. One question that I
+[1:10:20] had was relative to part 53, right? So
+[1:10:22] we talk about part 50, part 52 being
+[1:10:25] what most vendors say that they can use
+[1:10:27] um and and admittedly one of them,
+[1:10:31] right? Saying that we can use one of
+[1:10:32] these two uh parts. A lot of a lot of
+[1:10:36] what we notice is that it's to
+[1:10:37] accommodate different business models,
+[1:10:40] right? Um where where also part 50 and
+[1:10:43] part 52 depending on how you want to
+[1:10:44] operate as a company, right? So for
+[1:10:46] example, New Scale I think was
+[1:10:47] interested in not being a utility. So
+[1:10:49] for them it made sense to have a design
+[1:10:51] certification and then basically go and
+[1:10:53] and per site each respective utility
+[1:10:55] goes through that process. But they have
+[1:10:57] their certified design. It's just
+[1:10:58] unfortunate they only have it for their
+[1:11:00] 50 megawatt and not for their 77
+[1:11:02] megawatt just yet. But hopefully that
+[1:11:04] that will happen soon. Um but my
+[1:11:07] question about part 53 and my critique
+[1:11:10] of part 53 is a bit different. It's it's
+[1:11:14] uh I felt like it's it more has to do
+[1:11:16] with trying to do too much in the same
+[1:11:19] regulation because in part 53 what I see
+[1:11:22] is that there are two debates. There's
+[1:11:23] one which is how do you have a
+[1:11:25] technology neutral licensing framework
+[1:11:29] which is super hard to make in and of
+[1:11:30] itself. And then you have a second added
+[1:11:33] difficulty which is how do you have a
+[1:11:35] licensing framework that is amendable to
+[1:11:37] all reactor sizes
+[1:11:40] micro SMR large reactor because I would
+[1:11:43] argue that you can be a a different type
+[1:11:46] of of technology but if you're a large
+[1:11:48] scale reactor then part 50 and part 52
+[1:11:51] does make sense but it's true that in
+[1:11:54] terms of if you're trying to build at
+[1:11:56] smaller outputs the amount of stuff that
+[1:11:58] they're asking is is is super ownorous.
+[1:12:01] Um, so do you think that maybe another
+[1:12:03] alternative, you know, viewpoint would
+[1:12:05] be that maybe part 53 is trying to do
+[1:12:07] too much and that there should be a part
+[1:12:09] 53 focused on technology agnostic, you
+[1:12:12] know, framework and another part 54 on,
+[1:12:15] you know, having a linear or at least a
+[1:12:18] proportional to output type licensing
+[1:12:20] framework.
+[1:12:22] I don't agree with that and and this is
+[1:12:24] why I think that you're trying to solve
+[1:12:27] a problem the NRC created themselves.
+[1:12:30] If that truly was performance-based, you
+[1:12:32] would have these high level per
+[1:12:33] performance objectives such as this
+[1:12:37] threshold of dose could get out in a
+[1:12:40] severe accident. That's technology
+[1:12:42] neutral. That's an objective that every
+[1:12:44] design could have.
+[1:12:45] Exactly.
+[1:12:46] And that's easy to say. That's not hard
+[1:12:51] to put in writing. Uh
+[1:12:53] no, what's cumbersome is when you have
+[1:12:55] to apply for the non-applicability
+[1:12:56] exemptions and etc. But but yes.
+[1:12:58] Oh yes. not that is very cumbersome. Um
+[1:13:03] but if part 53 was a single framework
+[1:13:05] with high level performance objectives
+[1:13:07] as the core and these various approaches
+[1:13:10] that are currently framework A and
+[1:13:11] framework B were guidance meaning that
+[1:13:14] an applicant could choose to use that
+[1:13:16] pathway or they could choose to use
+[1:13:19] something else that works better for
+[1:13:22] them. uh they're optional instead of
+[1:13:26] codified in the regulation, then that
+[1:13:28] lets the framework keep the objectives
+[1:13:31] in the rule where they need to be, but
+[1:13:33] make the way to get to those objectives
+[1:13:36] flexible.
+[1:13:38] Correct. And and I guess that's what I'm
+[1:13:40] trying to hope for of a of a part 53 um
+[1:13:44] which is which is basically explaining
+[1:13:45] what these basic objectives are. And a
+[1:13:46] lot of the times you have to cross
+[1:13:48] reference them with different new regs.
+[1:13:49] So it is a really cumbersome process to
+[1:13:51] make sure that when you apply whether
+[1:13:53] it's a part 50 or part 52 you're like
+[1:13:56] for example xenon encryptton right
+[1:13:58] releases like it's regulated by the EPA
+[1:14:02] um not the NRC but but you still have to
+[1:14:04] reference that in your NRC application
+[1:14:06] to be able to show that or at least
+[1:14:09] demen demonstrabably show that you are
+[1:14:11] you are basically protecting uh you know
+[1:14:13] or at least from a radio protect
+[1:14:15] protection perspective uh caring for for
+[1:14:17] the the local dose except accepted for
+[1:14:20] for workers. So I guess what I'm trying
+[1:14:21] to say is do you and maybe this is what
+[1:14:25] you were disagreeing on but do you think
+[1:14:27] that because I think that part 53 in and
+[1:14:29] of itself where it's not telling you you
+[1:14:30] need to use these specific mechanisms
+[1:14:32] that are very prescriptive for for you
+[1:14:35] know guaranteeing safety right specific
+[1:14:37] type of pumps or or a specific apparatus
+[1:14:40] that is fully linked to lightwater
+[1:14:42] reactors. But what I've also seen uh and
+[1:14:45] experienced firsthand is the Canadian
+[1:14:46] licensing process, which isn't
+[1:14:48] prescriptive per se on on that on that
+[1:14:51] basis, but can definitely send you into
+[1:14:53] a into a whirlpool of forever licensing.
+[1:14:57] Um because it's a lot of times the
+[1:14:59] Canadian regulations are are or like the
+[1:15:01] vendor design review for example, you
+[1:15:03] would go to the regulator and they'd say
+[1:15:04] the vendor design review is like a
+[1:15:05] pre-licicensing that derisk the overall
+[1:15:08] licensing process. you have companies
+[1:15:10] that were supposed to be in that process
+[1:15:11] for three years that are now entering
+[1:15:13] their eighth year of the VDR of
+[1:15:15] pre-licicensing. So, it just goes to
+[1:15:17] show that this is not something that's
+[1:15:18] only, you know, a problem in in in the
+[1:15:20] US. Um but I guess to really come back
+[1:15:23] to my original question. So you think
+[1:15:25] that
+[1:15:26] lumping the technology agnostic
+[1:15:28] objectives and the the capacity
+[1:15:33] um you know having different capacities
+[1:15:35] therefore requiring different
+[1:15:37] regulations basically packing that into
+[1:15:40] one part 53 is is still the best way to
+[1:15:42] go.
+[1:15:43] I don't think you need different
+[1:15:44] capacities for or different relations
+[1:15:47] for different sizes. If you have a
+[1:15:49] gigawatt scale reactor and it can meet
+[1:15:52] the same dose in the event of a maximum
+[1:15:54] accident as a one megawatt micro
+[1:15:57] reactor, then it's meeting its safety
+[1:15:59] objective. Whatever barriers and defense
+[1:16:02] and depth you need to achieve that, as
+[1:16:05] long as you're achieving that
+[1:16:08] adequate protection of the public,
+[1:16:10] that's the objective.
+[1:16:12] The ways to get there can be defined as
+[1:16:16] what is acceptable for different size
+[1:16:18] classes. Uh in guidance such as current
+[1:16:24] guidance new um red guide 1.233 233 is
+[1:16:30] guidance on uh the licensing
+[1:16:32] modernization project that NEI and
+[1:16:35] others asked the NRC to approve is a new
+[1:16:38] pathway of how to approach part 50 using
+[1:16:42] a very P heavy approach. Part 50 doesn't
+[1:16:44] require P at all. They said if we want
+[1:16:47] to do a P, can we modernize it doing
+[1:16:50] this? That's didn't change the
+[1:16:53] regulation of part 50 at all, but it's a
+[1:16:56] pathway that the NRC then could say we
+[1:16:59] approved that this satisfies part 50.
+[1:17:02] Right?
+[1:17:03] All of those class level things or
+[1:17:05] framework A and B can just be in
+[1:17:07] guidance like that from the start with
+[1:17:10] the highle objectives itself being in
+[1:17:12] the rule.
+[1:17:14] So it could be licensed with part 50 or
+[1:17:16] part 52. That's basically as as even as
+[1:17:19] an advanced reactor that's non
+[1:17:20] lightwater reactor.
+[1:17:22] Yeah, there are pathways for that.
+[1:17:25] Um they must have misheard I must have
+[1:17:28] because basically my understanding was
+[1:17:30] at one point you were saying that we we
+[1:17:31] kind of have to advertise for that part
+[1:17:33] 50 part 52 because otherwise you know
+[1:17:35] there'd be no funding you know flowing
+[1:17:36] into this into this sector. But but
+[1:17:38] there's there's a real path.
+[1:17:40] There is a path. you still need all the
+[1:17:42] exemptions and stuff.
+[1:17:44] Correct. Correct.
+[1:17:45] But um there are other rulemakings going
+[1:17:48] on to try to
+[1:17:52] classify certain exemptions that would
+[1:17:55] be automatically granted to
+[1:17:56] non-lightwater reactors for instance,
+[1:17:58] right?
+[1:17:59] That's going way really slow. But like
+[1:18:01] as I said in my presentation, there are
+[1:18:03] some efforts to make 50 and 52 better
+[1:18:05] for advanced reactors. They're just not
+[1:18:08] there yet.
+[1:18:09] And and just to talk like cap the the
+[1:18:12] difference in um is that I know that
+[1:18:14] there's also a lot of things related to
+[1:18:16] operator requirements uh preliminary you
+[1:18:18] know emergency or evacuation plans etc.
+[1:18:22] And a lot of the contention as well that
+[1:18:24] I see within the micro reactor and small
+[1:18:26] module reactor community is saying that
+[1:18:28] these existing guidelines are basically
+[1:18:30] created for gigawatt scale reactors.
+[1:18:34] Which is why they think that a lot of
+[1:18:35] the the regulations are being proposed
+[1:18:36] are ownorous or extremely ownorous in
+[1:18:38] terms of you know having um you know
+[1:18:40] firefighters on site or or you know all
+[1:18:43] types of emergency response on site that
+[1:18:45] you would not necessarily require for a
+[1:18:46] micro reactor or should not be as
+[1:18:48] significant for a micro reactor. So when
+[1:18:50] I was talking about creating a different
+[1:18:51] licensing regime for different outputs,
+[1:18:54] it was more so addressing that bit which
+[1:18:56] is like you know the heavy
+[1:18:57] infrastructure associated with with a
+[1:18:59] nuclear facility or installation as we
+[1:19:01] know it
+[1:19:02] because it and by the way I'm so sorry
+[1:19:03] this is a long question but because
+[1:19:05] obviously I know this space just a bit
+[1:19:08] just a bit too um but I've spent a lot
+[1:19:11] of time cross referencing all the
+[1:19:13] different part 50 part 52 all the new
+[1:19:15] regs that came out with production
+[1:19:16] facilities utilization facilities
+[1:19:18] nonpower reactors, research reactor,
+[1:19:20] test reactors, and they all fall under
+[1:19:22] different little legislations that
+[1:19:23] require different things. And so it's
+[1:19:25] definitely super interesting to see how
+[1:19:27] whether it's a research or a test
+[1:19:29] reactor, the requirements on site of
+[1:19:31] security vary enormously.
+[1:19:35] So that's why I was talking about having
+[1:19:37] maybe commercial reactors with with a
+[1:19:39] different, you know, regulation. But
+[1:19:40] anyways, I digress.
+[1:19:43] Thanks, Carl. Um, just want to make sure
+[1:19:47] uh Dr. Stein, you're okay with a couple
+[1:19:49] of more questions?
+[1:19:50] I could probably do one more. It's kind
+[1:19:52] of late to
+[1:19:54] Great. Mr. Keith, close it up.
+[1:19:56] Um, well, first of all, thank you, uh,
+[1:20:00] Dr. Stein. This has been extremely
+[1:20:02] educational and and, uh, I think we've
+[1:20:05] all gotten a lot out of this. Um, but I
+[1:20:07] I guess I just wanted to have a
+[1:20:10] a a big picture question. you know,
+[1:20:12] we're all um as advocates for nuclear,
+[1:20:15] we're trying to figure out, you know,
+[1:20:17] where to spend our time and and you
+[1:20:20] know, the idea of a nuclear renaissance
+[1:20:22] is something we'd all like to see
+[1:20:23] happen, but we, you know, but but there
+[1:20:26] are various stumbling blocks, whether
+[1:20:27] that's public perception, whether that's
+[1:20:29] uh um you know, the economics or the or
+[1:20:32] the supply chains, the halo
+[1:20:34] availability, all that stuff. Um, I
+[1:20:37] guess I was wondering if you could
+[1:20:38] comment on, you know, where where this
+[1:20:42] issue of NRC bureaucracy or
+[1:20:45] dysfunctionality where where does that
+[1:20:48] fit into the the uh into the into the
+[1:20:51] set of of of problems? How how how would
+[1:20:55] you rank this in terms of the severity
+[1:20:57] in terms of impacting the bring in
+[1:21:00] jeopardy the renaissance that we'd like
+[1:21:01] to see happen?
+[1:21:03] This is the most severe, which is why
+[1:21:06] that's where I spend most of my time
+[1:21:09] because it is quite literally a barrier.
+[1:21:12] If it it could be a barrier.
+[1:21:17] There's multiple pathways to potentially
+[1:21:20] get Halo in the future. People are
+[1:21:22] working on that. There's
+[1:21:25] building a workforce is always a
+[1:21:26] challenge in any sector and it happens
+[1:21:30] a little bit here, a little bit there,
+[1:21:32] right? it's organic. Um, but everybody
+[1:21:35] has to go through the NRC.
+[1:21:38] And in my view, there wasn't enough
+[1:21:42] very fact-based,
+[1:21:45] analysis-based
+[1:21:48] work going on in the public interest at
+[1:21:51] the NRC to
+[1:21:54] get things on track. And so that's why
+[1:21:57] we put most of our effort there.
+[1:22:01] Um, clearly if we can't finance them,
+[1:22:04] nobody's going to actually build them.
+[1:22:06] But there's been huge efforts to change
+[1:22:10] that recently. Inflation reduction act,
+[1:22:14] the
+[1:22:15] um, IGA
+[1:22:18] uh, provided funding or tax incentives
+[1:22:22] to do so.
+[1:22:24] Uh they also provided significant loan
+[1:22:27] guarantee opportunities which is
+[1:22:30] essentially an opportunity to buy down
+[1:22:33] an interest rate on financing which is
+[1:22:36] the single largest cost of building a
+[1:22:38] new nuclear plant is the interest
+[1:22:42] uh and so buying that down helps
+[1:22:45] economic viability significantly.
+[1:22:48] where we haven't made a significant
+[1:22:50] stride is at the NRC.
+[1:22:54] Are there other countries that are doing
+[1:22:55] it right? Canada or some some other
+[1:22:57] places that we could be looking to as
+[1:22:59] examples.
+[1:23:00] Canada is doing it differently. I
+[1:23:02] wouldn't say it's right, but it
+[1:23:03] definitely is more on track than here
+[1:23:06] right now. It's encouraging that they
+[1:23:08] are sharing information back and forth.
+[1:23:10] They haveus to look at multiple designs
+[1:23:16] uh in tandem and share information to
+[1:23:18] help streamline things. But one thing
+[1:23:22] that Canada does much better in my view
+[1:23:24] than the NRC is pre-application. The NRC
+[1:23:27] says you you should talk to us early in
+[1:23:31] pre-application. Go over things, but
+[1:23:33] it's all applicantled.
+[1:23:36] The applicant decides what they think
+[1:23:38] they need to talk to the NRC about even
+[1:23:40] though they probably have never licensed
+[1:23:43] reactor before because none of them have
+[1:23:46] except GE and Westinghouse.
+[1:23:49] And so they don't have the experience of
+[1:23:51] what asks questions to even ask, right?
+[1:23:53] So they're going to these meetings just
+[1:23:56] talking about a topic. The IRC staff
+[1:23:58] sits there and listens and then the
+[1:23:59] meeting's over and nobody's accomplished
+[1:24:01] anything. In Canada, you submit for a
+[1:24:04] standard design review. You send in,
+[1:24:07] they tell you what they would need to
+[1:24:09] review it, and then they send back to
+[1:24:12] you as a product for what you're paying
+[1:24:14] for, an actual review of your safety
+[1:24:17] case, what you might be missing, what
+[1:24:19] you're going to have to address
+[1:24:21] potentially, or even change your design
+[1:24:24] if something's severe enough before you
+[1:24:25] would submit a full application.
+[1:24:28] Uh, the NRC just says, "Come talk to us.
+[1:24:31] Let's chat." and then they don't chat,
+[1:24:33] they just listen.
+[1:24:36] I guess one one last thing I wanted to
+[1:24:38] ask you in terms of uh
+[1:24:42] things that come up um the
+[1:24:44] responsiveness of NRC to to deal with
+[1:24:46] issues that come up. I mean, one of the
+[1:24:48] things that has gotten attention lately
+[1:24:50] is I guess at Bogle, uh there was a
+[1:24:53] there was a a pipe that was shaky and
+[1:24:55] needed some brace on it or something
+[1:24:57] that cost like a million dollars a day
+[1:24:59] to to deal with that. Is that emblematic
+[1:25:01] of some of the problem we have here or
+[1:25:05] No, that is an NRC success story.
+[1:25:08] Okay.
+[1:25:10] So, really short,
+[1:25:14] Southern said we're assuming it's going
+[1:25:16] to take a license amendment and 30 days
+[1:25:20] to get that license amendment. So, it's
+[1:25:22] about a million dollars a day. So, it's
+[1:25:24] going to cost us $30 million.
+[1:25:27] They have to make that public because of
+[1:25:29] all their agreements with monitoring
+[1:25:32] costs with their various funders and
+[1:25:35] things and they estimated on the high
+[1:25:37] end in case it went that long. What
+[1:25:40] really happened after that statement
+[1:25:41] came out is they got a public meeting
+[1:25:44] within 24 hours of asking for one which
+[1:25:47] usually takes
+[1:25:50] one to two weeks to settle.
+[1:25:52] They sent their application for this
+[1:25:55] license amendment to the NRC. Had this
+[1:25:58] public meeting, got feedback at the
+[1:26:00] public meeting and writing,
+[1:26:03] revised their application two days
+[1:26:06] later, submitted to the NRC, and within
+[1:26:09] about 24 hours got their actual license
+[1:26:11] amendment.
+[1:26:12] The NRC could not have gone faster on
+[1:26:15] that.
+[1:26:16] Okay.
+[1:26:17] The issue was if they weren't already in
+[1:26:21] the startup process, which is
+[1:26:22] operations,
+[1:26:24] if they still were in the construction
+[1:26:26] phase, this would have been trivial.
+[1:26:27] They would have literally just gone in
+[1:26:29] like this was a gas plant and fixed the
+[1:26:31] thing and then told the NRC that we
+[1:26:33] fixed the thing. It wasn't the wrong
+[1:26:36] pipe brace. It wasn't they realized they
+[1:26:39] had to add a new one. They literally
+[1:26:41] didn't install it correctly and nobody
+[1:26:43] caught it. So what they had to go in and
+[1:26:46] do was build the plant correctly. That's
+[1:26:48] what they had to do.
+[1:26:50] But because it was in mode four and that
+[1:26:53] safety system had to be operational per
+[1:26:56] their application text back in mode 4,
+[1:27:00] they normally would have had to shut
+[1:27:01] down to cold before they fixed it.
+[1:27:06] So their amendment was to modify that
+[1:27:10] tech spec before first criticality only.
+[1:27:13] so they could stay in mode four and not
+[1:27:16] waste 30 days cooling the plant down and
+[1:27:18] then heating it back up to where it was
+[1:27:20] and then go in and fix it where it was.
+[1:27:25] So all in all,
+[1:27:28] Southern made it as big as they could in
+[1:27:32] case it was a problem,
+[1:27:34] but it ended up being a success story.
+[1:27:37] So, is it kind of like the publicity may
+[1:27:40] be may have helped everybody to put
+[1:27:41] their heads together so that it would
+[1:27:43] not become an embarrassment?
+[1:27:45] It's possible. There were definitely was
+[1:27:47] a lot of pressure on the NRC after
+[1:27:48] saying that.
+[1:27:52] Great. Well, we'll we'll leave it there.
+[1:27:54] So, thank you so much, Dr. Stein. It's
+[1:27:56] really helpful um for all of us
+[1:27:59] who want to build nuclear now. So what
+[1:28:02] would you think like if we are advocates
+[1:28:05] um what we should just go to build
+[1:28:07] nuclear now and sign up what else do you
+[1:28:09] think we should be doing?
+[1:28:11] I would say sign up there. Soon we're
+[1:28:14] going to start putting out action alerts
+[1:28:18] through build nuclear now to everybody
+[1:28:19] that signs up asking you to contact
+[1:28:22] either the NRC or your Congress member
+[1:28:25] or whatever is relevant for that
+[1:28:28] particular action to try to put pressure
+[1:28:30] on where we think pressure is most
+[1:28:33] needed.
+[1:28:35] Great. Well, thank you again and for you
+[1:28:38] and all the work that you and your team
+[1:28:39] do. And uh thank you everybody for
+[1:28:42] sticking around and asking really good
+[1:28:44] questions and
+[1:28:46] being engaged in this uh work.
+[1:28:48] Thanks for having me.
+[1:28:51] Thank you. Thanks, Adam.
+[1:28:54] Thank you so much, Adam.
+[1:29:00] And Japan's prime minister from
+[1:29:01] And thank you Nuclear New York for
+[1:29:03] hosting.

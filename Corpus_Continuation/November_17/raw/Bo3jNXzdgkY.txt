@@ -1,0 +1,93 @@
+YouTube transcript
+Video ID: Bo3jNXzdgkY
+Language: en
+Captions: auto-generated
+
+[0:00] In every control room of every nuclear
+[0:01] reactor in the world, there is a button
+[0:03] with one single [music] purpose.
+[0:04] >> Different reactors call it different
+[0:05] things. Scram, reactor trip, emergency
+[0:08] shutdown. The idea is I want this
+[0:10] reactor to stop being a reactor right
+[0:13] now.
+[0:14] >> Scram will instantly [music] shut down
+[0:16] the reaction.
+[0:17] >> Especially in the case of Chernobyl, it
+[0:18] wasn't instant. It does insert negative
+[0:20] reactivity very rapidly, and the chain
+[0:22] reaction starts collapsing almost
+[0:24] immediately, but neutrons don't
+[0:26] magically disappear. More like a
+[0:28] spinning flywheel rather than a light
+[0:30] switch.
+[0:30] >> Soviet reactors, [music] that button is
+[0:32] called AZ-5.
+[0:34] >> But Dyatlov broke every rule we have,
+[0:36] pushed a reactor to the brink [music] of
+[0:38] destruction.
+[0:39] >> The reactor was in a highly abnormal
+[0:41] condition. Low power, any control rods
+[0:43] withdrawn, xenon poisoning issues, and
+[0:45] safety systems bypassed.
+[0:47] >> He did these things believing there was
+[0:49] a fail-safe, AZ-5.
+[0:51] >> That's the real tragedy. Operators
+[0:52] generally assume if things get weird, I
+[0:54] can always trip the reactor. That's true
+[0:56] for every modern reactor, not this one.
+[0:59] >> A simple button
+[1:00] >> to shut it all down, but in the
+[1:01] circumstances [music]
+[1:02] he created, there wasn't. The shutdown
+[1:04] system had a fatal [music] flaw.
+[1:06] >> Under a very specific set of conditions,
+[1:09] the initial insertion of the rods can
+[1:11] briefly add positive reactivity before
+[1:14] reducing it. Basically hitting the
+[1:15] accelerator before hitting the brakes.
+[1:18] That should never exist.
+[1:19] >> 1:23:40, Akimov engages AZ-5.
+[1:23] Fully withdrawn control rods begin
+[1:25] moving back into the reactor. These rods
+[1:27] are made of boron, which reduces
+[1:29] reactivity.
+[1:30] >> Boron is a neutron absorber. Every
+[1:31] neutron it absorbs can't go split
+[1:33] another uranium.
+[1:34] >> It's not the tips. Tips are made of
+[1:36] graphite, which accelerates reactivity.
+[1:39] >> Kind of. What they did was replace water
+[1:42] in the lower core region. And graphite's
+[1:44] a better moderator than water in an
+[1:46] RBMK. So, when the rod first entered, it
+[1:48] could briefly improve neutron moderation
+[1:51] and increase power locally.
+[1:52] >> But same
+[1:53] >> Yeah. The design worked under normal
+[1:56] operating conditions. The rods needed a
+[1:58] displacer section to avoid other
+[2:00] reactivity issues. Nobody expected
+[2:03] operators to be in that bizarre state
+[2:05] that faithful night. Unfortunately,
+[2:07] nuclear engineering doesn't care what
+[2:09] you expected. Physics only cares what
+[2:10] happens.
+[2:11] >> reason we are the only nation that
+[2:13] builds water cooled graphite moderated
+[2:16] reactors [music]
+[2:16] with a positive void coefficient.
+[2:19] >> Especially true for large power
+[2:20] reactors. Arguably a bigger issue than
+[2:22] the graphite tips cuz positive void
+[2:24] coefficient means when water turns into
+[2:26] steam, reactivity goes up. Most modern
+[2:29] reactors are designed so that when
+[2:31] cooling conditions worse, power goes
+[2:33] down. That's a dangerous feedback loop.
+[2:36] Cost certainly played a role and some of
+[2:38] the RBMK's advantages such as online
+[2:40] refueling and lower enrichments came
+[2:43] with safety trade-offs that were not
+[2:45] fully appreciated or not fully
+[2:47] disclosed.

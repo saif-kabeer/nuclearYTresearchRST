@@ -1,0 +1,848 @@
+So for nuclear, we know specifically
+where the spin fuel, also known as
+nuclear waste, is located. We know every
+dry casket and the location of each of
+one of those caskets, right? And it's
+perfectly safe to go around them, to
+take pictures with them, to uh walk
+around them, you know, like it's
+perfectly safe. What about the oil and
+gas industry waste? You just need to
+take a deep breath and that's it. They
+don't account for all of the emissions
+that they do while producing electricity
+using oil and gas, right?
+>> It's just one small part of the
+conversation. And yes, we have more
+interesting topics covered. So stay
+tuned.
+[Music]
+Hello and welcome back to yet another
+episode of the Mission Chunia podcast
+where we bring you stories at the
+intersection of sustainability,
+technology, and the energy transition.
+If you have been following the nuclear
+energy series, you have already heard
+from voices across the spectrum. From
+researchers and fusion startup founders
+to institutional leaders helping shape
+global nuclear policy. Each episode has
+explored a different lens on nuclear
+science, strategy, perception, and
+potential.
+But what underpins all of this? The very
+foundation for safe and reliable nuclear
+operations is risk.
+Not just perceived risk, but quantified,
+modeled, and continuously reassessed
+risk. That's where today's episode comes
+in. We are talking about probabilistic
+risk assessment or P, a tool central to
+nuclear safety and design decisions.
+But what exactly is P? How does it
+differ from traditional risk models and
+why should engineers, regulators and the
+general public care about it? To discuss
+this in detail and a lot more, let us
+bring in our guest who is Hi everyone,
+I'm Jennifer Ajaneda and I currently
+work as a probabilistic risk assessment
+senior engineer at Westinghouse Electric
+Company. I'm based in Texas and I
+support several US nuclear power plants
+including Comanche.
+>> So you are one of the very few
+practitioners that I have on this series
+around uh nuclear energy on the podcast.
+So to begin, let's look at the work that
+you do. What does a P engineer actually
+do and how did you actually end up as a
+P engineer?
+>> Sure. That's actually a very exciting
+question. So I currently work as you
+said as a probabilistic risk assessment
+engineer or for shortening that it's a P
+senior engineer at the Westinghouse
+electric company. I am currently based
+in Texas and I give support to several
+US nuclear power plants including
+Comanche which is located here at the
+north of Texas. So as for what is P
+basically my role involves evaluating
+the potential risk associated with
+operating a nuclear facility from any
+type of equipment failures to even human
+performance. Our work is focused on
+identifying any type of vulnerabilities
+that also could help the plant and
+operators to make decisions and enhance
+safety and also reliability. So it's
+basically a field where engineering,
+data analysis and I would also say
+systems thinking all come together and
+every day I feel lucky to be part of it.
+>> That's interesting. Quite a lot of uh
+subsections coming into your role now as
+a engineer who's worked in this sector
+for some time now. How do you think the
+role of a P has changed in the last few
+years that you've been? You did mention
+about decision analytics, systems
+thinking and everything that's coming
+into picture but to an extent even in
+Westinghouse I think the technologies
+are evolving. So how is your role
+evolved in this period from what you
+actually learn to kind of what's
+actually happening on ground on
+projects?
+>> Yeah. So I think as a PR engineer we are
+constantly trying to keep on track with
+everything that's currently happening.
+As you said, even though part of my
+majority of my work is related to
+current operating commercial nuclear
+power plants, we have also been learning
+about the SMRs, the small motor reactors
+or even the micro reactors, right? But
+the the very interesting thing about P
+proistic risk assessment is essentially
+how it is structured, right? So we are
+in charge of asking and obviously
+answering three big questions with P. So
+is it what could go wrong, how likely it
+is to happen and what are the
+consequences if it does right. So in the
+nuclear industry whereas we're working
+with the small mon reactors or
+commercial reactors, we use P to
+quantify and understand risks across the
+entire plant. They could be mechanical
+systems, electrical components, even
+human actions as I previously um
+mentioned like everything right. So we
+use real world data, simulations and
+also logical models in order to estimate
+risk frequencies and potential outcomes,
+right? It's like trying to predict the
+future but with data.
+And I would say that what makes P
+powerful is that it doesn't just stop in
+the design level specifically talking
+about SMRs, right?
+>> But it also evolves with the plant while
+either it is being designed or it's
+already under construction or it's
+already operating or even if it's under
+the commissioning um activities. Right?
+So as the system ages, new technologies
+are introduced or procedures are
+updated. We also have so many
+procedures, so many guidelines, um rules
+to follow, right? So P adapts and and
+that is in order to ensure
+that helping the plan in order to remain
+safe under changing conditions.
+>> That's interesting. The depth in your
+answer does that you're pretty much
+involved. But now stepping back again, I
+understand that you have a degree and
+you are also passionate about
+sustainability. How did all of this
+actually shape your career and how did
+you get into this niche space in nuclear
+energy? Are there any interesting
+stories related to this?
+>> Oo 100% trust me I would be talking
+about nuclear endlessly.
+So uh as as you correctly said I have a
+bachelor's degree in sustainable
+development engineering. I got it at the
+technology mter technology institute in
+Mexico City and I got my degree in 2018
+and ever since then I've been very
+excited about the industry. Well since I
+was a little child. I was like 12 years
+old when I read Angels and Demons which
+is a novel by Dan Brown where it
+mentions the CERN institute which is a
+research and development um institute
+about nuclear technologies and science
+in Europe. So I started doing my
+research. I was so passionate about uh
+certain topics and then I came across
+the nuclear energy and nuclear
+technologies. I started learning about
+it and like hey this seems to be the
+answer to many different issues that we
+as a humanity share as a whole. Let's
+call it global warming, climate change,
+cancer, the problems with agriculture, I
+don't know, pests, you know, like many
+different common issues that we all
+shared regardless of where we are
+located around the world, right? And
+later on as I just kept doing my
+research and reading I realized that
+there are a lot of misconceptions around
+it. So that's basically at 12 years old
+when I realized I really wanted to focus
+my career on this. So later on I got my
+degree as I as I just shared in
+sustainable development engineering. I
+learned a lot about many different
+sources of energy most of them clear
+clean like solar uh wind hydraulic but
+then uh I started questioning myself if
+I am learning about clean sources of
+energy where is nuclear and believe it
+or not after 5 years uh trying to obtain
+my degree I only got one class about
+nuclear energy I was still pretty
+excited about the topic and that's when
+I had the opportunity along with my
+family to move to the US. Another
+opportunity took me to the International
+Atomic Energy Agency. I I had an
+internship there which I recommend to
+all of your listeners. If they really
+want to start getting involved uh in the
+nuclear energy industry or um it could
+be nuclear technology, nuclear energy,
+they should definitely look into the
+international atomic energy agency
+internships opportunities.
+So I went there. I live there for almost
+a year and I work hand inhand with
+people at the technical cooperation
+program. They have a strong relationship
+with the countries that are currently
+pursuing this technology and again it
+could be related to producing
+electricity or it could be for
+hospitals, it could be for cancer
+treatment for pests, for agriculture,
+for animals. So there are many different
+uses peaceful uses of nuclear technology
+that that definitely impresses me. So
+when I came back to the US after a year
+of internship, I was very focused on
+looking for my dream job, right? And the
+nuclear energy industry is extremely
+extremely big. You don't need to be a
+nuclear engineer like myself. I'm not a
+nuclear engineer to to become part of
+the industry, right? We need
+communicators. We need engineers. We
+need electrics. we need we need people
+focused on polish I don't know many many
+different careers financial economics
+many different things so I saw all of
+the opportunities and I came across this
+one that was called P and it was so
+exciting for me to see how easily there
+were using the word risk right because
+for many people when I when I still
+shared at you know family meetings hey
+I'm a nuclear engineer it's like oh my
+goodness isn't at like high-risisk
+position or are you in danger? And it's
+like no, not at all. So after
+continuously, you know, working as an
+engineer, keeping preparing myself
+because I'm always learning. I will
+never call myself an expert. there's
+always an extra step to to do that. I
+realize there's also an opportunity to
+keep uh engaging with the public and
+informing or or fighting everything that
+they are already misunderstanding about
+the concept of nuclear about the concept
+of risk and and the industry itself
+right so that's when I also decided to
+use my free time to build a a brand
+called nuclear hazelnut which I
+basically used to share my daily life as
+a PR engineer and also misconceptions
+about nuclear.
+>> Sure, we will definitely get to your
+work around nuclear hazelnet. But your
+journey is very interesting and as you
+rightly pointed towards the end when you
+speak about risk and especially putting
+risk and nuclear energy there is
+definitely a lot of public fear. Now as
+an engineer when you look at public fear
+versus the engineering reality how do
+you think your role helps bridge that
+gap? That's a very interesting question.
+I would say that as for my role, one of
+the most frustrating and at the same
+time fascinating aspects of working in
+the nuclear is as I was sharing with you
+is how misunderstood is the concept of
+risk. Right? So when people hear nuclear
+they often think about high risk or or
+about danger, but in reality the nuclear
+industry, trust me, it sets the gold
+standards for safety. And when I share
+this with the people, I have the backup
+of what I do on a daily life, right? So
+I can say yes, I can assure you that
+nuclear energy is one of the safest
+safest sources of energy because I do
+this, this, and that on my daily basis,
+right? I work here. I go personally to
+the site. I walk around the side. I meet
+with the people uh doing the incredible
+job of operating a plant 24/7 just to
+provide clean energy for you and your
+neighborhood. Right? As for what I do, I
+would say or I would also like to share
+with the people that every risk is
+quantified and is mitigated. Trust me,
+we have a plan A, a plan B and even a
+plan Z for everything that could happen
+in the plan. What? And we also have a
+high level of reliability and
+redundancy. So for example, I'm using a
+pump. What happen if that pump stops
+working? I have another one. What happen
+if that other one is not working? I have
+another one. You know, like we are
+prepared for every type of a scenario.
+And yeah, I can assure you it's actually
+one of the safest energy industry in the
+world. I think I have that credibility
+when I say I do this for a living,
+right? I I not only read about it on
+magazines, but I constantly interact
+with people working on nuclear power
+plants. I have the data. I quantify the
+data. I know how to mitigate it along
+with my team. So I also share with them
+that P as it as a whole, it helps us
+bring facts to the forefront and remind
+the public that well not technology is
+risk-free. nuclear remarkably it's very
+well prepared.
+>> Well, I definitely like the confidence
+in your voice when you speak about this,
+but as you rightly said, you have the
+data, you have the facts. So, can you
+give us some comparisons between the
+risk in nuclear versus other industry uh
+say for example risk in other power
+generating sectors or risk in other
+industries in general. I'm sure you
+would have some data that you can back
+up and probably convince a lay person in
+a conversation.
+>> Yes, that's an excellent question. So, I
+think I would like to compare it for
+right now at the top of my mind with the
+oil and gas industry. And that is
+because ever since I was little, I've
+been involved with it because most of my
+parents, my cousins, my aunts, my uncles
+have been working in the oil and gas
+industry in in Mexico City, right? So I
+was kind of familiar with how they work
+and how they do things and how they have
+a guidelines, right? And I would say
+that the level of let's call them rules,
+level of guidance, level of precision
+that they have, it's not as similar as
+in nuclear power plants. And just to
+tell you an example, if you Google oil
+and gas events, oil and gas accidents,
+you're going to have more than a
+hundred. If you Google nuclear
+accidents, you're only going to have
+Chernobyl, Three Mile Island, and
+Fukushima.
+Those are the only ones that are you're
+going to be reading about. So I think
+that's like point blank the perfect
+example on how you can compare the
+credibility about safety and risk
+between industries right
+>> but uh Jennifer this is exactly the
+point when we look at data this probably
+favors nuclear statistically but the
+fear that is probably inherent in people
+is like the impact of a dangerous
+situation arising out of a nuclear
+project is probably high because it
+lives a lasting impression uh on the
+planet on the community. So I think
+probably comparing it with oil and gas
+or other sectors people generally feel
+like okay that is a short term whereas
+nuclear could be long term is the
+understanding correct or is there
+something that you would like to clarify
+on this? Yeah, certainly. I think
+there's a very great example that I
+always use when comparing, for example,
+the footprint that nuclear power leaves
+compared to, for this specific example,
+oil and gas, right? So for nuclear, we
+know specifically where the spin fuel,
+also known as nuclear waste, is located,
+right? We know every dry casket and the
+location of each of one of those
+caskets, right? And it's perfectly safe
+to go around them, to take pictures with
+them, to uh walk around them, you know,
+like it's perfectly safe. What about the
+oil and gas industry waste? You just
+need to take a deep breath
+and that's it. There's a waste. They
+don't account for all of the emissions
+that they do while producing electricity
+using oil and gas, right? And that's
+that's the example that I that I
+certainly use especially when I'm
+speaking uh in countries where their air
+pollutions are like the level of air
+pollutions are very high like Mexico and
+I don't know prove me wrong tell me if
+I'm telling you lies
+>> well this is a good example that
+probably even I heard it for the first
+time and maybe I can probably use it for
+if I get into a position when I have to
+defend nuclear at some point But uh this
+is good. But now getting back to the big
+picture when big events happen like for
+example the Fukushima or Chernobyl
+there's a lot of conversation happening.
+So as someone who's got into the sector
+after those events now how do you think
+the entire landscape you said like
+safety in nuclear is probably the gold
+standard. So how do you think the big
+events have actually shaped this?
+>> Yeah for sure. I mean for the starters
+and just as a little bit of background
+Chernobyl happened due to lack in
+certain designs it didn't have a
+containment and also political reasons
+right the extent of that event could
+have certainly been shorter with better
+decisions and we as a industry as a
+whole we certainly learned from from
+that right so now all of the nuclear
+reactors that you see they have a
+containment and let's not even talk
+about the guidelines again and and the
+very strong rules that now are currently
+part of a daily basis of operating a
+nuclear power plant, right? Um but now
+talking about Fukushima which is a
+little bit more recent, right? So
+Fukushima changed everything for us as
+as talking about PR practices, right? It
+it taught us that we need to consider
+not just expected but also unimaginable
+events. And I'm going to go a little bit
+deep into that afterwards.
+>> Sure.
+>> Before Fukushima, P models often stopped
+at single unit failures. Right. But now
+post Fukushima, we started modeling uh
+multi-unit and multi-hazard events like
+what happens when an earthquake plus a
+tsunami plus a power outage all happen
+at once, right?
+>> Uh using this as an example, we also
+enhanced how we model a station
+blackouts. For example, when we lose
+outside power, because believe it or
+not, even when a nuclear power plant is
+producing power, it still needs a backup
+power. True.
+>> And what would happen also with hydrogen
+generation events which are very known
+as being um potentially hazardous and
+able to cause an explosion, right? These
+lessons weren't just academic to put it
+that way. This these lessons led to
+concrete upgrades in the plans around
+the world. Change also in the policies
+and also in global collaborations on
+nuclear resilence. Right.
+>> To me.
+>> True.
+>> It definitely it is definitely an
+example of how the industry learns and
+and evolves. We don't ignore our past.
+We integrate it and we also build a
+safer future. And now going a little bit
+back about what I mentioned about
+unimaginable events. I I think I've
+shared a little bit on about the
+following on my page. But believe it or
+not, we not only model about potential
+earthquakes, potential tsunamis,
+potential natural events like flooding.
+You know, we also modeled what would
+happen if a plane would just
+accidentally crash into the container.
+Can you imagine what would happen? Would
+you do you have like any idea at the top
+of your mind?
+>> Well, I think the power plant would
+everything go to shutdown and uh yeah,
+would it just be safe for everyone to
+come at least if they are able to come
+out of the airplane, would they be safe?
+>> Yeah, that's for sure. I think you you
+had a good idea cuz so often when I make
+this point and I ask this question,
+people potentially think that it would
+be the worst case scenario. But just to
+keep talking about this example, the
+length of the concrete from the
+containment is about 1 and a half meter
+thick. So with that potential event
+happening, nothing would happen to the
+containment. We obviously would put the
+plant in a safe environment. Obviously,
+we would safely shut it down and assess
+the potential risk that this event would
+cause, but nothing would happened. No
+hazardous releases, no radiation
+releases and our reactor could stay safe
+and I have the numbers.
+>> That's good. Now you did mention about
+all the scenarios that you model you the
+cases that you consider and to assess
+all the risk and probability. What else
+do you do in a typical day as a P
+engineer?
+>> Oh, that's a great question. So, no two
+days are the same, which is something
+that I love. As a P engineer, some days
+I'm reviewing plan configuration
+changes, for example, like whether
+taking a pump offline to do some test or
+maintenance and how would these
+activities will increase the risk or the
+overall plant risk, right?
+>> Other days I'm analyzing even reports
+what happened when there was like
+emergent situations where a pump went
+offline unexpectedly, right? Uh some
+other days I'm answering questions from
+plant staff, working with them uh or
+also working on risk informed
+inspections for the NRC.
+There are also regular tasks like
+updating our P models where we input new
+data even which is from operating
+experience from the industry from other
+plants or also within our design. Um I'm
+also evaluating mitigating system
+performance indexes and also supporting
+outage uh refueling outage plannings
+right and those days are very exciting
+if you ask me and I mean yes there's a
+neverending list of acronyms hopefully
+I'm not using a lot of them right now
+but just as a funny fact I still have
+printed like a cheat sheet on my desk
+just in case I need to read about
+acronyms because for PR engineers It's
+never ending as you can see P it's such
+a great example instead of saying
+probabilistic risk assessment engineer
+it's P right so for the systems and for
+the plant and for certain studies and
+and guidelines we still have acronyms so
+there's like a never- ending list of of
+acronyms and uh I mean above all my day
+is about collaboration right working
+with mechanical electrical operation
+teams to in order to make risk informed
+decisions that keep our plans running
+safely and smoothly.
+>> That's good. Looking at multiple
+scenarios and no two days being the same
+to having a list of acronyms on all the
+jargon and in a company like
+Westinghouse whose role is also evolving
+now with small modular reactors and
+other things coming into the picture.
+How is the emergence of new tech and the
+role of technology like AI? How is it
+all changing the landscape for
+professionals like you in the industry?
+Oh, that's definitely a huge opportunity
+for us all, right? Because we're
+continuously learning about AI,
+especially the amount of energy that it
+needs to keep operating and that's where
+nuclear comes in, right? Because of the
+continuous growth of this technology and
+also the usages of this technology
+because it's not only uh how fun would I
+look as a studios gibly picture, right?
+But it's uh as much as for example
+helping people doing research or
+reducing the time that you spend doing
+research certain reading articles or or
+gathering certain information. It
+certainly saves a lot of time, right?
+And I think there are a lot of peaceful
+usages of AI, but that that requires
+cooling and that requires a lot a lot of
+electricity and 24/7 cuz you and I are
+located in different part of the worlds
+right now, right? Uh so when I am
+asleep, you are obviously
+super awake and doing all of your
+activities and potentially using AI. And
+when you're sleeping, I am awake using
+AI. Right? So, it's a 24/7 constant
+requirements for electricity.
+And how good it would be if we provide
+that electricity clean. And now talking
+about SMRs, SMRs, the incredible
+characteristics that they have among
+producing electricity 24/7 is their
+mobility, right? they can be
+transportated or built at any location
+because they need a smallest um land
+compared to the current operating
+nuclear power plants. Right? So even
+though they provide a little bit less uh
+clean electricity than the current super
+big uh operating commercial nuclear
+power plants, these ones are modular.
+These ones can be moved from certain
+locations where transmission lines
+couldn't even exist. Right?
+>> So with the small motor reactors, you
+could be and now linking it to AI. With
+the smart motor reactors, you could be
+providing 247 electricity with no um
+with no breaks to AIS to servers AIS
+located in remote locations in a clean
+manner, right? And also in a safe
+manner. So I do believe that in the next
+coming years we could be seeing the
+pilot versions of the many different and
+very exciting models of SMRs and I'm I'm
+looking forward to that.
+>> A quick question on that, a follow-up
+question on that. So how does a P
+engineer rate risk and safety for an
+SMR? Easy, medium or very tough compared
+to conventional reactors? Well, I would
+say that since the technology is
+similar, we already have half of the
+work, right? But as I previously
+mentioned, we are still currently
+evolving. And right now, I would say
+that we are in a situation like the
+chicken at and the egg, right? What
+comes first? The pilot version of the of
+the SMR or the P? But we need the P to
+have the pilot version, right? But we
+need the pilot version in order to have
+P. So we are constantly working together
+while designing these SMRs and also
+improving and trying to structure the P
+models that we currently have for
+commercial power stations into SMRs. So
+as I told you, we already have like 50%
+of the work that needs to be done,
+right? We have the experience, we have
+the people that know P, but now we need
+to accommodate it into SMRs. So I think
+it's a it's a work in development. You
+definitely need P. You don't start a
+nuclear reactor or you don't start an
+SMR or or even start the pilot version
+without P, right? Without accounting for
+the overall risk that it could be
+associated with the model, but it's
+certainly under development. I would say
+whether you put a new design, a new
+piece, a new model, we also use it on P.
+So it's just in constant development in
+con in constant evolution I would say.
+>> Uh last question on SMRs. So you did
+mention it's close to 50% done. So how
+many years will the next 50% take? When
+can we actually see commercial projects
+from SMRs? Oo I would say according to
+the timeline that we have been uh
+reading all along the internet 2030
+would be the closest probably earlier
+>> but yeah come on as a person in the
+industry I would expect a more close
+answer even though I'm not going to hold
+you accountable for that so even you
+think it's 230
+>> I would love to think about an earlier
+date I would love to say 2026 because
+there already a lot of pilot models but
+then stories like new scale and I don't
+know if you were familiar but they
+already had the first authorized and
+approved model by the NRC in order to
+become a pilot uh version right so it
+was the first one and everybody in the
+industry was extremely excited to you
+know welcome that new model at the as
+the first pilot version of an SMR
+recently approved by the NRC but what
+happened it's not only about having the
+excitement of building these type of of
+projects, right? We also depend on
+money. We also depend on investments. So
+when certain changes occur because it's
+not the same of having a project in
+paper than starting actually that
+project and start building that project,
+right?
+>> There are a lot of financial overturns
+and you could say, okay, this is my
+model in paper, but when I'm trying to
+build it, I need something more. you
+know there's something else that I
+didn't accounted for or I accounted for
+but I needed bigger right so that
+changes the budget that you have to
+build that project and that's
+unfortunately what happened with the new
+skill project they stop working towards
+it because there were a lot of overturns
+in the budget so I would love to to tell
+everybody here listening oh our upcoming
+SMR it's coming in 2026 right oh hell
+it's coming next month but it definitely
+requires more decisions and the
+engineers and the designers that are
+working uh building the pilot version,
+right? So, I always share that within
+the nuclear energy industry, everybody
+wants to be the second. Nobody wants to
+be the first because this is what
+happens. In this case, New Scale was the
+first and unfortunately the project was
+um cancelled, right? even though it had
+all the approvals that it needed and it
+had all the people and all the hands on
+the job that that were needed, money is
+still uh a very important factor on
+these type of projects, right?
+>> Um so yeah, that that's why I was saying
+okay it could be earlier, it could be
+later as long as it is safe.
+>> So NRC is the Nuclear Regulatory
+Commission, right?
+>> Yes. Yes. It's the the nuclear
+regulatory commission in the United
+States.
+>> Fair. Now, finally, I think you have a
+lot of positive things to share and I
+think nuclear hazelnut is what you
+actually started to kind of share
+insights and all the things that you're
+working on. So, how is it going and what
+plans do you have for nuclear hazelnut?
+>> Oh, absolutely. So as as I shared I
+started like nuclear hazelnut uh in
+order to start like sharing nuclear
+facts right but it's definitely grow it
+has grown into a platform for outreach
+and I mainly use it to talk about safety
+and and to boss meets and to connect
+with people who are curious or skeptical
+about nuclear energy. Social media has
+definitely been a powerful uh tool in
+this sense, right? And I've had
+conversations about waste management or
+the scale of land uses for renewables
+against nuclear energy, the potential
+for small motor reactors as we just
+talked about. All of that has sparkled a
+lot of very interesting conversations
+and I think I would love to just keep
+doing that to have to keep having the
+opportunity and platforms like yours to
+just talk about the real face of the
+nuclear energy industry as somebody that
+is working on the inside, right? Because
+ultimately nuclear energy isn't just
+about neutrons and megawatts, right? But
+it's about the people. It's about trust
+and it's about the future that we as a
+society would like to build. Because
+when I talk about nuclear technology and
+nuclear power, I also like to share that
+the benefits of working with the
+peaceful uses of that technology
+will benefit your neighbor, will benefit
+the people around the world whether you
+know them or not because it help us as a
+society, as a humanity. whereas you are
+located and that's what I love about
+nuclear it bring us together.
+>> Fantastic. I will definitely let the
+listeners of Mission Junior podcast know
+where they can follow your work and
+everything that you're doing because
+definitely as when they listen to your
+work I'm I'm sure they'll feel like
+really happy because the conversation
+that we just had was very insightful and
+it clearly shows your passion and also
+the work that you've been doing. So
+Jennifer, it's been an absolute pleasure
+having you on the podcast today. Thank
+you for again joining me on the show and
+sharing all your insights.
+>> Yeah, it has been wonderful to be here
+and to connect with so many listeners
+that are engaged with this incredible
+podcast. Thank you so much again for
+having me, Gish. I appreciate that.
+That was Jennifer unpacking the often
+misunderstood and underappreciated but
+absolutely critical world of
+probabilistic risk assessment in nuclear
+energy. From how P has evolved in
+response to major nuclear events to its
+current role in shaping safer and more
+resilient designs especially in the
+context of small modular reactors. This
+episode brought clarity to the framework
+that quietly underpins much of nuclear
+safety narrative. We also explored the
+future of P, particularly how advances
+in AI and digital tools could reshape
+risk modeling and decision-m in nuclear
+systems. These are the kinds of
+behindthescenes shifts that will
+determine not just how nuclear is
+pursued, but how reliably it performs in
+tomorrow's energy systems. So, if you
+have been following our nuclear series,
+this episode adds yet another essential
+perspective, one grounded in data,
+probability, and engineering foresight.
+Next, we continue the series with more
+voices from the cutting edge of nuclear,
+exploring how science, policy, and
+technology are coming together to shape
+the sector's future. With that, this is
+Girish Vwakumar signing off. And as
+always, thank you for listening to
+Mission Tunia, conversations towards the
+global zerocarbon transition.

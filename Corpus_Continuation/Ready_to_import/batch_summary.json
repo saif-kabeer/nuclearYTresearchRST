@@ -1,0 +1,31 @@
+{
+  "documents": 56,
+  "assignments": 685,
+  "method_counts": {
+    "passage_assessed": 57,
+    "explicit_topic_expression": 628
+  },
+  "remaining": 243,
+  "blocks": 3614,
+  "code_counts": {
+    "01 Sustainability dimensions\\Low-carbon electricity": 120,
+    "03 Legitimation strategies\\Rationalization": 16,
+    "01 Sustainability dimensions\\Radioactive waste": 249,
+    "01 Sustainability dimensions\\Water and resource use": 28,
+    "01 Sustainability dimensions\\Economic viability": 47,
+    "01 Sustainability dimensions\\Energy security and resilience": 20,
+    "01 Sustainability dimensions\\Safety and health": 113,
+    "02 Evidence and knowledge\\Statistics and quantitative comparisons": 10,
+    "02 Evidence and knowledge\\Uncertainty and limitations": 2,
+    "01 Sustainability dimensions\\Reliability": 56,
+    "01 Sustainability dimensions\\Biodiversity and ecosystems": 5,
+    "03 Legitimation strategies\\Authorization": 1,
+    "01 Sustainability dimensions\\Justice and intergenerational impacts": 16,
+    "03 Legitimation strategies\\Mythopoesis": 2
+  },
+  "import_status": "Confirmed in MAXQDA 2026-11-09",
+  "project_path": "D:/RST research/Nuclear_Sustainability_Practice 2.mqda",
+  "project_total_assignments_observed": 692,
+  "prior_assignments": 7,
+  "project_total_transcripts": 57
+}

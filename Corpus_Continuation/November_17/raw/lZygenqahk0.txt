@@ -1,0 +1,1361 @@
+YouTube transcript
+Video ID: lZygenqahk0
+Language: en
+Captions: auto-generated
+
+[0:00] Thanks, John. Good afternoon. Uh, I am
+[0:02] Steve Crown. I serve as chair of the
+[0:04] riskinformed performance-based
+[0:06] principles and policy committee, RP3C,
+[0:09] and I welcome you to this presentation
+[0:12] in the series of community of practice
+[0:14] webinars. This is the sixth year that
+[0:16] the RP3C of the ANS has been putting on
+[0:20] these events. Presentations and
+[0:22] recording of the events are available to
+[0:25] the public at the ANS website under the
+[0:28] tab RP3C.
+[0:30] There are now over 50 such recordings
+[0:32] available. The purpose of RP3C is to
+[0:36] help modernize ANS standards. Recently,
+[0:39] there has been a combination of
+[0:40] legislation and executive orders that
+[0:43] make now an opportune time to pursue
+[0:46] modernization of activities associated
+[0:49] with nuclear design, operation, and
+[0:52] standards to development. The NRC has
+[0:55] shown a willingness to receive submitts
+[0:57] which employ a range of risk informed
+[1:00] performance-based techniques. The
+[1:02] purpose of these webinars is to offer
+[1:05] practitioners of the concepts and
+[1:08] methods related to RIPB a chance to
+[1:11] share their knowledge and experience.
+[1:14] Such such a practice will such these
+[1:17] practices will be used for implementing
+[1:19] nuclear technology and evaluating its
+[1:22] safety and effectiveness.
+[1:25] ing realization within the nuclear
+[1:27] community that conventional prescriptive
+[1:29] and deterministic approaches are not
+[1:32] going to support innovative use of
+[1:34] nuclear technology.
+[1:36] Socializing our IPB approaches like we
+[1:40] do as part of this community of practice
+[1:43] can help drive change in industry and
+[1:46] regulatory practices.
+[1:48] AN ANS offers the COP files on its
+[1:52] website to serve as a knowledge
+[1:54] repository of experience from a wide
+[1:56] range of practitioners in the field. The
+[1:59] RP3C hopes use of this knowledge base
+[2:02] will speed the modernization of ANS
+[2:05] standards and enhance the
+[2:07] state-ofthe-art.
+[2:08] These events are generally scheduled for
+[2:11] the last Friday of each month. Today
+[2:13] we'll hear from Dr. Douglas Bowen of
+[2:16] Oakidge National Laboratory and he will
+[2:19] provide us perspective of a of a
+[2:22] wellaccepted
+[2:24] and
+[2:26] um well- reggarded set of standards as
+[2:28] they have worked to try to implement
+[2:31] riskinformed and performance-based
+[2:33] methodologies in that set of standards.
+[2:37] Doug, we're happy to have you here
+[2:38] today.
+[2:41] >> Thank you very much, Steve. Appreciate
+[2:42] it.
+[2:45] So appreciate the ANS and and Steve once
+[2:48] again for for having me. Um
+[2:53] I currently support um
+[2:56] I've supported this standard since about
+[2:59] 2000 or so. Um I have a
+[3:03] um most of my career has been in nuclear
+[3:04] criticality safety since the mid 1990s.
+[3:07] uh worked at USK um at the Paduka gas
+[3:11] diffusion plant for a while doing
+[3:13] criticality safety. I spent four years
+[3:15] there, 12 years at Los Alamos in the
+[3:17] criticality safety group where I spent a
+[3:20] lot of my time working on on standards
+[3:22] type work and uh been at Oakidge
+[3:25] National Laboratory for 14 years
+[3:27] supporting the nuclear criticality
+[3:29] safety program as the uh execution
+[3:31] manager supporting NNSA and their
+[3:34] mission toh support the the high level
+[3:37] needs of the crit safety community. Um,
+[3:40] I've supported standards in just about
+[3:42] every regard, being working group
+[3:45] member, um, enduser, working group
+[3:47] member, working group chair of of, uh,
+[3:50] ANSA.1.
+[3:51] Um, I've been u, this the subcommittee
+[3:54] chair of ANSA for about 10 years or so.
+[3:57] Um, and, uh,
+[4:00] I'm going to be transitioning to the
+[4:02] chair position for the consensus
+[4:04] committee, nuclear critical safety
+[4:05] consensus committee. So, a lot of the
+[4:08] stuff I'm I'm telling you are things or
+[4:10] talking about today are are things that
+[4:12] we're struggling with in ANSH still. We
+[4:14] have some position as to as to what we
+[4:18] think the ANSHA standards are and how
+[4:20] they can be effective in supporting end
+[4:22] users, but it's clearly a work in
+[4:24] progress. The more I I read and the more
+[4:27] I interact with the community of
+[4:29] practice here in and and read the
+[4:32] documents from RP3C, I I I learn a
+[4:35] little bit more. So what I'm looking
+[4:37] forward to at the end is some valuable
+[4:39] discussion um so that I can um broaden
+[4:42] my horizons and share that with the
+[4:46] criticality safety um standards
+[4:48] community.
+[4:50] So what I wanted to focus on is uh
+[4:56] wanted to provide a little bit of
+[4:57] context because when I've talked with
+[5:00] people about
+[5:01] risk informed performance-based
+[5:03] standards and applicability to ANSA
+[5:06] um one thing that is immediately
+[5:09] apparent is that criticality safety
+[5:11] standards um are different than
+[5:14] standards that are used to support the
+[5:17] the nuclear industry with respect back
+[5:19] to the power industry. Um, we're not in
+[5:25] in 10 CFR part 53 guidance. We tend to
+[5:29] use other other guidance. Um, and I'll
+[5:33] I'll talk about that in my talk. And so
+[5:36] what I'm going to do is talk a little
+[5:37] bit about what a criticality accident is
+[5:40] very quickly, what the consequences are,
+[5:43] and why we have ANSA standards for
+[5:46] criticality safety. talk a little bit
+[5:49] about um
+[5:52] how they're structured, you know, and
+[5:54] and those types of things before we get
+[5:55] into a discussion about the risk risk
+[5:59] informed performance-based uh
+[6:01] discussions that we've had on ANSA. Um
+[6:05] I've there's an awful lot of guidance
+[6:07] out there from RP3C and I've gone
+[6:09] through some of the training modules.
+[6:11] I've listened to some of the the talks
+[6:13] and I I've read the charter and some of
+[6:15] the other things and I'm I'm still
+[6:17] putting things together. So that's where
+[6:19] I I would appreciate some discussion at
+[6:21] the end. But we on the consensus
+[6:23] committee and the ANS8 subcommittee have
+[6:26] done an awful lot of uh discussion about
+[6:29] this and we have a at least a tentative
+[6:32] um position on this to provide to the
+[6:34] working group chair. So I'll talk about
+[6:35] that last.
+[6:38] So let's let's talk about what's nuclear
+[6:41] criticality safety. A lot of my
+[6:43] colleagues here at Oakidge National
+[6:45] Laboratory
+[6:46] um strongly feel that criticality safety
+[6:49] is a branch of reactor physics where
+[6:51] we're talking about doing calculations
+[6:53] and analysis to support advanced
+[6:56] reactors to support um validation of
+[6:59] computer codes and cross-sections and
+[7:00] things like that. But I will um argue
+[7:05] that the reason we have criticality
+[7:07] safety is to prevent um a criticality
+[7:10] accident to protect people like my
+[7:12] colleague uh Michael Martinez here from
+[7:14] Los Alamos National Lab who's working on
+[7:18] casting plutonium um plutonium shapes to
+[7:22] support the LAN mission. And
+[7:26] I used to support Michael every day for
+[7:28] for 12 years. and I I used to work with
+[7:31] them pretty closely. So, one of the
+[7:33] things we try to do um there's a risk of
+[7:36] criticality accidents um when you're
+[7:37] handling file material by hand. So,
+[7:40] nuclear criticality safety is the
+[7:42] prevention of an accidental criticality,
+[7:45] meaning preventing a self-sustaining
+[7:47] nuclear chain reaction from occurring
+[7:49] outside of a reactor where it's not
+[7:50] intended or controlled. And so you're
+[7:53] trying to control things like how much
+[7:54] file material you have, what shape it's
+[7:57] in, um could water um get released by
+[8:01] some abnormal condition and interact
+[8:04] with the material to reduce the critical
+[8:06] mass and have an accident. And so those
+[8:09] these are the people we're trying to
+[8:10] protect. And so we're we're trying to
+[8:13] make sure that people who process,
+[8:15] transport, store file materials or so
+[8:17] forth that that they're that they're
+[8:20] safe. And so we're we're intending to
+[8:22] protect workers. We had one criticality
+[8:24] accident um where we had an issue
+[8:26] offsite um because of uh the nature of
+[8:30] the the operations in this one facility.
+[8:34] Um there were there were the public was
+[8:36] close by and we had some shortlived
+[8:38] vision products that got out that
+[8:40] provided some negligible doses to the
+[8:42] public. But primarily criticality safety
+[8:45] is to protect. It's a worker safety
+[8:47] issue more than anything. And so the the
+[8:50] consequence of a criticality accident is
+[8:53] a if there is an accident, you you get a
+[8:56] large
+[8:59] a large release of neutrons and gamma
+[9:01] rays that within about 15 ft or so could
+[9:05] be lethal to those people in the area.
+[9:08] Um
+[9:10] first criticality accident that we know
+[9:11] of happened in 1953 in in a place called
+[9:14] Mak in the in the former Soviet Union.
+[9:18] The last criticality accident that we
+[9:20] know about happened in 1999 in Tokamura,
+[9:23] Japan. And over that time, we've had 22
+[9:26] accidents. And there's a little
+[9:28] histogram on the bottom right here. And
+[9:31] what I'm showing is that we had a large
+[9:34] number of accidents between 1953 and say
+[9:38] the mid 1960s or so. and the criticality
+[9:42] safety consensus standard, the very
+[9:43] first one, which is analogous to our
+[9:45] ANSA 8.1 standard for nuclear
+[9:49] criticality safety for operations
+[9:50] outside of of reactors. That's when that
+[9:54] came out and it reduced significantly
+[9:57] the the rate of criticality accidents in
+[9:59] the world. And we've had just a
+[10:01] smattering of accidents since, at least
+[10:03] that we know of.
+[10:06] So, just really quick, uh, the profile
+[10:08] of those 22 accidents that we've had is
+[10:10] 21 of the 22 involved liquids because
+[10:13] they're hard to control. They could leak
+[10:15] from, um, a geometry that's we consider
+[10:18] to be safe, like a a skinny tank and and
+[10:21] leak into something that might be larger
+[10:23] and less favorable from a criticality
+[10:25] safety standpoint. We've had one
+[10:27] accident in 1978 in the Soviet Union um
+[10:31] that involved metal. Um so most of our
+[10:35] accidents happen in solution
+[10:37] environments. We've had nine fatalities
+[10:40] um over the years. Um no accidents
+[10:43] occurred in in transportation or storage
+[10:46] operations.
+[10:48] But one of the things that uh they kept
+[10:50] coming up over and over again is that
+[10:52] human error was the root cause in just
+[10:54] about every case.
+[10:56] poor conduct of operations,
+[10:59] um, human errors, which of course you
+[11:01] cannot preclude human errors, those just
+[11:02] happen. People were violating procedures
+[11:06] and we were using lots of unfavorable or
+[11:10] very large tanks um, in a lot of our
+[11:13] operations in the olden days um, back in
+[11:16] the 60s and so so we we got smarter and
+[11:19] started doing things a little bit
+[11:20] better. So, this is just an example of
+[11:23] an accident that happened in 1958 on in
+[11:26] June um at the Y12
+[11:30] plant in Oakidge, Tennessee. And uh just
+[11:34] very briefly um there was a 55gallon
+[11:36] drum that was meant to contain um
+[11:39] basically water very low um
+[11:42] concentrations of fish material and
+[11:45] there was a um a valve that was that was
+[11:49] open inadvertently um that was connected
+[11:52] to operations that were in progress at
+[11:55] in a different wing of the facility. Um
+[11:58] the wing that where the accident
+[12:00] occurred was shut down for inventory
+[12:02] purposes and somehow material from the
+[12:06] B1 wing made it into this 55gallon drum
+[12:09] to the point where we had 56 L of
+[12:11] solution with 2.1 kg of U235 that
+[12:15] resulted in a criticality accident um
+[12:18] with people in the vicinity. So we ended
+[12:20] up having some significant radiological
+[12:23] exposures.
+[12:25] Um this figure shows that um there were
+[12:30] there was a criticality accident alarm
+[12:32] system. Um we have a standard for that
+[12:34] in ANSA standards and there's a a little
+[12:38] cross at the bottom that's labeled drum.
+[12:41] Um
+[12:43] you can see the evacuation pathways from
+[12:45] the accident and people are are trained
+[12:49] um once there's a criticality accident
+[12:51] if one is actually occurs during
+[12:54] operations that people evacuate as
+[12:57] quickly as they possibly can. And um
+[13:00] these workers had uh lower doses as a
+[13:03] result of that and their consequences
+[13:05] were were limited. But it clearly shows
+[13:08] that we're worried about worker safety,
+[13:10] not really a public safety thing. And
+[13:13] this is one of the reasons that a lot of
+[13:14] people in ANSA standards now see our
+[13:19] standards as somewhat different than
+[13:21] standards that are employing the risk
+[13:23] inform performance-based methodologies
+[13:25] because there's much larger hazard with
+[13:28] events that occur in a reactor
+[13:31] environment, a re at a nuclear power
+[13:32] plant.
+[13:35] So just some key principles in crit
+[13:37] safety. We like to control how much file
+[13:39] material we have and in the geometry or
+[13:42] the shape that it's in. We like to make
+[13:44] sure that in a fuel fabrication facility
+[13:47] where you have might have a very large
+[13:49] geometrical configuration, lots of lots
+[13:52] of file material around that you keep
+[13:55] water out because the critical mass um
+[13:57] could be reduced as a result of that and
+[14:00] the probability of a criticality
+[14:01] accident goes up. if you have an upset
+[14:03] like that. So we we have standard for
+[14:06] moderating controlling moderator
+[14:08] materials. Um we like to control the
+[14:11] spacing between file materials to get an
+[14:13] extra safety margin and if they're
+[14:15] closer to to uh something that can
+[14:18] reflect neutrons back um into the
+[14:21] system. Um we like to control those
+[14:23] types of things to keep as much safety
+[14:25] margin as we can. We tend to use a lot
+[14:28] of administrative controls. There's
+[14:30] procedures and training. lots of
+[14:32] double-checking inhand procedures,
+[14:34] independent verifications to help
+[14:35] maintain safety. But our preferred
+[14:38] approach is to use passive engineered
+[14:40] controls. Um, active engineered controls
+[14:43] are fine too, but there's still a human
+[14:45] element to those. So, we use those uh a
+[14:47] little less um than the passive
+[14:49] engineered features. That's our
+[14:51] preference.
+[14:52] And in crit safety, um, our application
+[14:55] are areas are are places where you have
+[14:57] lots of file material that are that's
+[14:59] being processed by hand, like fuel
+[15:01] fabrication facilities, research
+[15:03] laboratories that are that are working
+[15:06] with material um, file material samples
+[15:09] and things like that. Um, and isotope
+[15:12] production. Um, we have a hyper reactor
+[15:15] here at ORNL that that irradiates
+[15:17] targets and we we dissolve those and we
+[15:20] end up with with special actides that
+[15:24] have um a significant criticality risk
+[15:27] and so we have to control um those types
+[15:30] of things. Um repositories you know if
+[15:33] you go to whip you see mass limits on
+[15:36] the drums and things like that that's
+[15:37] there for criticality safety purposes.
+[15:40] Our defense production facilities
+[15:42] control um file materials um you know
+[15:46] just about every aspect um of of the
+[15:50] process for criticality safety because
+[15:53] there's lots of plutonium and uranium in
+[15:55] these facilities and also in spend
+[15:58] nuclear fuel and in transportation in
+[16:00] spend nuclear fuel we have a credit we
+[16:02] have a burnup credit standard that that
+[16:04] helps to to give us more safety margin
+[16:06] and so forth
+[16:09] and on the regulate regulation and
+[16:11] oversight. In the United States, there
+[16:13] tends to be two two regulatory blankets.
+[16:16] So, we have the DOE facilities that that
+[16:20] fall under um that 10 CFR 830. There's a
+[16:24] little illustration there at the bottom
+[16:25] right. I should have started with NRC
+[16:27] first, but u 10 CFR part 830. That's
+[16:31] nuclear safety rule. are the the DOE has
+[16:35] a has um directives in the form of DOE
+[16:39] orders. 420.1C is the one that that we
+[16:42] use um right now that endorses the ANS8
+[16:45] series standards for criticality safety
+[16:47] for to to control criticality safety to
+[16:50] imple have provide guidance and
+[16:52] requirements for implementing a nuclear
+[16:55] criticality safety program and our
+[16:56] standards fall under that blanket. And
+[16:59] then there's of course uh procedures and
+[17:02] uh documented safety approvals and and
+[17:05] things that kind of help with
+[17:06] implementing criticality safety at the
+[17:08] sites. It's analogous in the in the NRC
+[17:11] world. Um we've got 10 CFR part 70.
+[17:15] That's that's the uh the requirements
+[17:18] documents. We've got new rag 1520 that
+[17:20] talks about how compliance is evaluated.
+[17:23] And then a little bit lower than that,
+[17:24] there's a REGG guide 3.71 that actually
+[17:28] uh endorses the ANS8 series standards in
+[17:31] addition to
+[17:33] um some ISO standards too. I think
+[17:35] actually just one um the one for
+[17:37] criticality alarm systems, ISO 7753,
+[17:41] but it's a very similar type of setup
+[17:43] and and they do endorse the standards in
+[17:45] that way and that information gets
+[17:47] propagated into their license documents.
+[17:52] So very similar type structure, but um
+[17:54] we don't tend to fall within the part 50
+[17:58] um regulations.
+[18:00] And the bottom line before I switch
+[18:01] gears and we start talking a little bit
+[18:04] more about ANS8 status is that all of
+[18:06] our standards and criticality safety
+[18:08] basically comes down to one major thing
+[18:11] is that everything we do with visionable
+[18:14] material by hand. um we have to
+[18:17] determine that the entire process will
+[18:19] be safe or subcritical under both normal
+[18:22] and credible abnormal conditions. So if
+[18:25] you're following a procedure, you want
+[18:26] to make sure everything you're doing in
+[18:28] that procedure is always safe or
+[18:30] subcritical and anything that could
+[18:32] credibly go wrong um that that is safe
+[18:35] as well. And we use the double
+[18:37] contingency principle a lot to meet
+[18:40] process analysis um especially at the
+[18:42] NRC facilities. But uh that's that's
+[18:45] another another approach just to meet uh
+[18:47] the process analysis requirement.
+[18:50] Okay. Um so that's a little bit of
+[18:53] context with respect to what a
+[18:56] criticality accident is and what the
+[18:59] regulations look like and and some of
+[19:00] the details about the con what a
+[19:02] criticality accident is and what the
+[19:04] consequences are. So, I'll switch gears
+[19:08] for brief status of the ANS8 series
+[19:11] standard so you can kind of see what
+[19:13] we're working on. Um, we've got a
+[19:16] consensus committee, nuclear criticality
+[19:18] safety committee that has a consensus
+[19:21] committee that has 18 um 18 members wide
+[19:26] representation throughout the NRC and
+[19:29] the DOE regulatory um arenas. And so we
+[19:35] have pretty wide representation on on
+[19:37] that committee and uh of course the the
+[19:41] purpose there is to to manage the
+[19:43] development and maintenance of standards
+[19:45] and to ensure consensus and then we're
+[19:47] following the rules of consensus. Um
+[19:50] under ANS8 we have a a lot of our
+[19:54] experts um in the field um got 17 people
+[19:59] under the subcommittee and our job and
+[20:01] the subcommittee is to ensure that the
+[20:04] standards that are developed by the
+[20:05] working groups are technically adequate
+[20:08] and um and meet the enduser um goals.
+[20:14] And so we try to maintain consistency
+[20:17] between the standards and things and uh
+[20:20] takes a lot of time to develop these
+[20:22] standards. So under the the various so
+[20:26] the NCSCC and the ANSA committees
+[20:30] oversee
+[20:31] these 18 standards. Um,
+[20:35] and I'll talk a little bit about how
+[20:37] they're broken out, but there's 18
+[20:38] standards and we always they're all very
+[20:42] active most of the time and uh we have
+[20:46] uh
+[20:48] very stable um
+[20:51] very stable group of volunteers to keep
+[20:53] those going. Um I'll talk a little bit
+[20:56] more about the status of each of those
+[20:58] in a second, but we we also have a lot
+[21:00] of business that we conduct in ANSA. We
+[21:03] we're always concerned about succession
+[21:05] planning because I think across the the
+[21:09] society I think we have issues with
+[21:11] respect to a lot of our experience
+[21:12] retiring right now and we're always
+[21:15] struggling to make sure that we have
+[21:17] lots of um the best experience we have
+[21:19] to do our standard revisions and and
+[21:22] maintain those. We also have uh
+[21:25] concerned about time scales for getting
+[21:26] things done. Um we think it takes too
+[21:29] long so we're trying to figure out ways
+[21:31] of fixing it. Um,
+[21:34] we have some discussions about NRC
+[21:36] involvement in ANS8 standards. Won't get
+[21:39] into that here unless there are any
+[21:41] questions. Um, and also there's uh lots
+[21:44] of questions about some of the new
+[21:45] standards that have come out recently.
+[21:47] Um, how to implement those at DOE sites.
+[21:50] And I had one concern that I'll actually
+[21:52] share with you in a second. Um, basis
+[21:54] statements are things that I'm having
+[21:56] the working group members and the
+[21:58] working group chairs focus on uh to
+[22:00] support clarification requests and
+[22:02] future revisions by actually writing
+[22:04] down a basis for all their
+[22:06] recommendations and requirements so that
+[22:09] at the working group level they have a
+[22:11] little bit of context um about all the
+[22:14] discussions that went into all of the
+[22:15] requirements and recommendations as
+[22:17] written. And we're also the early intent
+[22:21] of ANS 8 standards especially in the
+[22:25] 1960s7s
+[22:27] um when we didn't have a lot of
+[22:28] criticality safety staff or ability to
+[22:30] compute um or determine subcriticality
+[22:34] based on radiation transport calculation
+[22:37] is we have lots of subcritical limits
+[22:38] that were developed um to help people um
+[22:43] as guidance um to to look at uh safe
+[22:48] limits that they can actually use on a
+[22:50] process floor if needed or in a
+[22:52] criticality evaluation.
+[22:55] There's also an international
+[22:56] criticality database we've been talking
+[22:58] about to to share events and lessons
+[23:01] learned which is how we get smarter and
+[23:03] they influence the development of the
+[23:05] ANS8 standards as we go through. So
+[23:07] that's something we've been talking
+[23:09] about uh supporting. And also as of
+[23:12] late, we've been talking a lot about the
+[23:14] ER3CP committee and the guidance that's
+[23:18] been promagated from there and how we're
+[23:20] going to use it in ANS8.
+[23:23] This I'm just putting up for a second
+[23:26] talks a little bit about the ANSH
+[23:27] standards that we have. Um they're
+[23:30] broken into three general categories.
+[23:32] the administrative standards that tend
+[23:34] to get implemented as requirements
+[23:36] documents in a criticality safety
+[23:38] program. Um we have a lot of startup um
+[23:42] companies right now that are developing
+[23:44] criticality safety programs based upon
+[23:46] the ANSA administrative standards
+[23:49] especially ANS81 and 819.
+[23:52] Um, we have application standards that
+[23:54] if they're applicable, you could pull
+[23:56] them off the shelf and use them. And,
+[23:58] uh, say if you're wanting to implement a
+[24:00] poison control program to to control
+[24:03] neutron absorption, you can pull ANS 814
+[24:06] or 821 off the shelf and and implement
+[24:08] it at your site and use it. Um, for
+[24:11] emergency response, if you do happen to
+[24:13] have a criticality accident, need to
+[24:15] detect an accident, and then plan if you
+[24:19] happen to have one, there's some
+[24:21] emergency response standards to help
+[24:22] with that. And most recently, um, we're
+[24:26] generating a guidance standard for, um,
+[24:29] a glossery of terms specific to NSA.
+[24:35] Okay. So, I'm switching gears on you
+[24:37] again. Now with that context, I wanted
+[24:40] to talk a little bit about the ANS8
+[24:42] series standards. Um,
+[24:46] basically are they risk informed
+[24:48] performance-based standards? And I did a
+[24:50] couple of presentations.
+[24:52] Um, I wrote a a a
+[24:56] paper summary for the um for the Orlando
+[24:59] meeting and I was invited to to talk a
+[25:02] little bit about ANS standards and so
+[25:04] forth. And so a lot of the context here
+[25:08] um to the end of my talk is going to be
+[25:10] based upon some of the information that
+[25:12] we've we've discussed.
+[25:15] So I always started off um these
+[25:19] discussions with why write a standard to
+[25:21] begin with is you want to have
+[25:24] established requirements like shall
+[25:26] statements in a standard that drive the
+[25:28] standard user to accomplish one or more
+[25:30] outcomes. the should statements. We have
+[25:33] a lot of those that are recommendations.
+[25:36] Um it provides additional guidance to
+[25:38] the standard user. Um these are things
+[25:41] that may not apply at all sites. Um but
+[25:44] if if you don't the regulators usually
+[25:47] uh um demand that in their program
+[25:51] documents for criticality safety in
+[25:53] their in their criticality safety
+[25:54] programs or their license that if you're
+[25:57] not going to implement a recommendation
+[25:58] that you you actually say why that
+[26:01] recommendation is not applicable.
+[26:05] So the standard user and of course the
+[26:07] regulators and the authorities will have
+[26:09] a high level of confidence that the
+[26:10] outcomes will be accomplished if the
+[26:13] shall statements are met. So that's
+[26:15] that's one of the goals why why you
+[26:18] would want to write a standard and some
+[26:19] of the outcomes is you you want to have
+[26:22] a clear statement of the ultimate
+[26:23] outcomes called for in a standard. What
+[26:26] the what the goal actually is, what you
+[26:28] want to get out of it. And
+[26:32] one of the things that we also talked
+[26:34] about was risk informed
+[26:35] performance-based methodologies that
+[26:37] were derived from NRC policies to
+[26:39] improve and modernize the standards. See
+[26:42] that as a as something that is always we
+[26:46] something we should strive for. If
+[26:47] there's a way we can make our standards
+[26:49] better, we should we should do that.
+[26:51] Which is why I've been trying to
+[26:52] increase the awareness of it in the ANSA
+[26:56] community.
+[26:57] So according to the RP3C committee, the
+[27:01] risk informed performance-based
+[27:02] standards can can achieve the same
+[27:05] outcomes but more efficiently. So we
+[27:08] should listen to that and and come up
+[27:10] with some kind of a position for our
+[27:12] standards. I also shared with them that
+[27:16] where the um RP3C committee actually is
+[27:21] uh between the consensus committees and
+[27:23] the and the standards board. A lot of
+[27:25] people didn't realize that. And so
+[27:30] I went to the the various committees and
+[27:32] talked a little bit about
+[27:36] um the guidance that's been um generated
+[27:39] and promagated by the by the RP3C
+[27:42] committee um and trying to modernize the
+[27:46] standards and and try to convince them
+[27:50] that the risk informed performance-based
+[27:53] methodologies could help Um
+[27:57] and it it sounds like it it these you
+[28:00] know one some of the things we talked
+[28:02] about was that based upon some very
+[28:03] rigorous uh regulatory guidance like in
+[28:08] in our in our case uh 10 CFR part 70 or
+[28:11] in 10 CFR830
+[28:14] if you employ these methods the
+[28:16] assumption is that you might be able to
+[28:18] to be more innovative more efficient um
+[28:21] provide more flexibility to the people
+[28:23] doing the work And so that's that's how
+[28:26] I was I was trying to uh communicate the
+[28:29] the benefits. Um but we've had a lot of
+[28:32] confusion. So that's that's the first
+[28:34] thing is to try to educate people um and
+[28:38] decide what we're going to do as a
+[28:40] community. So for several years now,
+[28:43] we've been talking about that confusion
+[28:45] and and the guidance that's been
+[28:47] promagated by RP3C
+[28:50] to see if whether or not we need to
+[28:53] consider new or revised NCS standards
+[28:55] using the this methodology. And so we
+[28:58] talked about this in Orlando at the
+[29:00] meeting and um
+[29:04] also gave him some background
+[29:05] information about the policy manual for
+[29:07] the Nana standards committee and the uh
+[29:11] the um charter for
+[29:14] risk informed performance-based
+[29:16] principles and policy committee. And um
+[29:20] also, you know, it a lot of people were
+[29:23] assuming that these were mandated um
+[29:25] that they're getting pushed down on top
+[29:27] of us. But one thing that's been very
+[29:30] clear to me in the guidance is that it's
+[29:32] it's they're not it's not mandated, but
+[29:34] it's suggested to improve the
+[29:36] effectiveness of the standards.
+[29:39] And so, um where this actually um hits
+[29:42] us, um the most is when we do a
+[29:45] reaffirmation.
+[29:47] we fill out our reaffirmation paperwork
+[29:49] or we do a new PINS form,
+[29:52] we always get asked, will the standard
+[29:55] include risk informed or
+[29:56] performance-based methods? And
+[30:00] nobody really in ANSA until we started
+[30:03] talking about it and even now perhaps
+[30:05] still don't really understand what that
+[30:07] means. I think we have more awareness of
+[30:10] it. It's one of the reasons that I've
+[30:12] been focusing on it and um
+[30:17] the word is starting to get out and so
+[30:20] we we provided the key RIPB objectives
+[30:24] to the working group chairs
+[30:27] and they've had discussions within their
+[30:30] working groups and they've they've
+[30:32] deliberated on how they're actually
+[30:35] going to answer those questions in the
+[30:36] pins and the reaffirmation forms.
+[30:40] And so we've gone through the attributes
+[30:42] for risk informed and performance-based
+[30:46] um methodologies um communicating to
+[30:50] them that there could be the potential
+[30:52] for a better standard at the end um if
+[30:54] they're facing a revision. One of the
+[30:57] things that they did not know is that
+[31:00] if if those methods or the methodologies
+[31:03] are are applicable or um something that
+[31:09] they want to envision or or to consider,
+[31:13] we've been telling them that the
+[31:15] procedures um actually require them to
+[31:17] contact the RP3C committee
+[31:20] um about the time that they're doing
+[31:22] their pins form so that they can get the
+[31:25] guidance that they need to to help them
+[31:28] implement those methodologies into a new
+[31:30] standard or into a revision. So, we've
+[31:34] been trying to share that information
+[31:35] with everybody.
+[31:38] And some of the things that have come up
+[31:40] as a result of these discussions is that
+[31:43] some of the guidance, some of the
+[31:45] training I believe that that I viewed
+[31:48] and some other people have viewed um
+[31:51] actually
+[31:54] call out ANSA standards um based on
+[31:57] their characteristics as conventional
+[32:00] standards. Um a lot of us actually
+[32:03] thought they were more
+[32:04] performance-based. I guess they could
+[32:05] be, but they were called out as
+[32:09] conventional standards because we tend
+[32:10] to use the shallood and maze
+[32:13] um in in all of our requirements and
+[32:16] recommendations and our permissive maze
+[32:18] statements that usually take them to a
+[32:20] reference document of some kind for
+[32:22] guidance. And so we we tend to do that a
+[32:25] lot. So they're very prescriptive in
+[32:27] that regard. Um,
+[32:30] and based upon the guidance that you
+[32:32] provided, like I said, that they tend to
+[32:35] be prescriptive. Um,
+[32:38] they they could I guess you could some
+[32:41] of our standards do dictate some of the
+[32:44] step-by-step procedures that have to be
+[32:45] followed to meet what you're trying to
+[32:47] get out of the standard as an
+[32:49] operational requirement or a goal. Um,
+[32:53] but one of the things that that also
+[32:55] falls in line of some of the
+[32:57] performance-based criteria that the RP3C
+[33:01] committee has promagated is that our
+[33:03] standards tend to focus on what to do
+[33:05] instead of how to do it. And so that
+[33:08] we're we're um because every every
+[33:11] single site is different, we're dealing
+[33:13] with multiple regulatory
+[33:15] environments, we have to create
+[33:18] standards that allow the end users to
+[33:21] um implement the ANS standards as as
+[33:25] they see fit at their site using a
+[33:27] graded approach and and also employing
+[33:29] economic principles
+[33:32] um as well. But one of the things that
+[33:35] we also we don't actually come out and
+[33:37] say they we don't preclude the use of
+[33:40] risk informed methods to achieve their
+[33:41] goals. So actually Melo Alamos before I
+[33:45] got there, they did an experiment of
+[33:48] using probabilistic risk assessment to
+[33:50] do criticality safety evaluations for
+[33:52] the plutonium facility.
+[33:55] And uh excuse me. And that resulted in
+[34:01] a few opinions about that particular
+[34:03] kind of methodology for use at that site
+[34:07] is that it would take longer and it
+[34:09] would usually cost more money. And so
+[34:11] they abandoned it, but they had a lot of
+[34:13] respect for it because they did learn a
+[34:15] few things out of it.
+[34:17] So anyway, bottom line is that uh
+[34:21] is
+[34:23] I guess there's a lot of confusion about
+[34:26] where our standards really fit and we're
+[34:28] still having a lot of those discussions.
+[34:30] If you go to the actual
+[34:32] >> Doug,
+[34:33] >> yes,
+[34:33] >> sorry, just before you move, uh could
+[34:35] you go back to slide 27? Uh there was a
+[34:38] question here in the chat that I think's
+[34:40] related to the middle bullet here. Um so
+[34:44] the question is has there ever been
+[34:46] interest to expand any of the ANS8
+[34:50] standards to include possible outcomes
+[34:53] if a shall statement is not met?
+[35:04] I guess I need more context for that. So
+[35:07] if we had
+[35:12] >> we can we can come back to that as part
+[35:15] of the Q&A.
+[35:16] >> Yeah, I would like
+[35:18] >> why don't I give a a quick clarification
+[35:20] and then let you think about it uh
+[35:22] towards the end. Um,
+[35:26] simply because a statement is made in a
+[35:30] standard that you shall do something is
+[35:33] not a guarantee that it will be done
+[35:35] 100% of the time.
+[35:38] >> So that's that's kind of the basis of
+[35:40] the question. Um, it's not black or
+[35:43] white
+[35:45] necessarily. There could be shades of
+[35:48] gray. and what what what is the
+[35:53] committee's thought process about
+[35:55] dealing with that? So, but we do want to
+[35:58] let you get your get get your through
+[36:01] your pres presentation.
+[36:02] >> Yeah, thank you very much for that. Uh
+[36:07] we'll talk about it here in a moment. Um
+[36:11] if you actually look at each of the
+[36:13] standards in the ANSA
+[36:16] um arena um all 18 standards and you
+[36:20] look in the forward um it'll tell you
+[36:22] whether it's whether the working group
+[36:25] it's a kind of a requirement that we
+[36:27] have them state in there if they
+[36:29] considered risk informed
+[36:30] performance-based methodologies
+[36:32] to support that standard. It doesn't
+[36:35] preclude it, but it it there's a
+[36:37] statement in there um in a lot of the
+[36:39] standards that actually say whether or
+[36:41] not they they think it would be useful
+[36:43] for that standard. Um there's there's a
+[36:46] lot of standards that they say that they
+[36:49] come out and say no. Um we don't feel
+[36:51] like risk informed performance-based
+[36:54] methodologies um would be applicable to
+[36:57] this standard. Um, a lot of them are
+[37:00] still the ones in red here, um, are the
+[37:04] ones that that are older and really
+[37:07] haven't gone through a general revision
+[37:08] in quite some time and so they've been
+[37:11] reaffirmed over and over again. Um
+[37:15] but anyway, there's one one particular
+[37:17] standard, the NS83 2022 standard that
+[37:21] actually comes out and uh says that you
+[37:24] can employ both methods towards the
+[37:28] goals of that particular standard. And
+[37:31] this is one of the uh the latest issues
+[37:34] that we've been discussing within ANS8
+[37:37] and uh the consensus committee. Um this
+[37:40] standard has to do with our criticality
+[37:42] accident alarm systems. Um provides
+[37:45] requirements for implementing an alarm
+[37:48] if you foresee that the risk is
+[37:52] sufficiently high. And so the the
+[37:55] there's a needs analysis that the
+[37:57] standard has you do. Um the ANSA1
+[38:01] standard, our mother standard tells you
+[38:03] have to be subcritical under normal and
+[38:05] credible abnormal conditions. Usually a
+[38:08] control set gets implemented and you can
+[38:11] assume that if everything goes well and
+[38:14] you have healthy conduct of operations
+[38:15] and everyone's doing the right thing and
+[38:17] people are properly trained and educated
+[38:20] that a criticality accident is
+[38:22] incredible at that level. Um there also
+[38:26] things like well you don't you don't
+[38:28] really there are unknown unknowns
+[38:31] perhaps you missed a credible abnormal
+[38:33] condition. there's residual risk after
+[38:36] you implement control structure. Your
+[38:38] conduct of operations could fail or or
+[38:41] deviate from time to time um over a
+[38:43] period of time for various reasons. So
+[38:46] it might be prudent to is to implement a
+[38:48] criticality alarm system. And so that's
+[38:51] this residual risk
+[38:54] is something that's evaluated in this
+[38:56] standard. And the working group actually
+[38:59] said that the uh the standard
+[39:01] incorporates concepts of generating risk
+[39:03] informed insights and gives
+[39:05] performance-based requirements and they
+[39:08] leave it up to the user of how to
+[39:10] implement that.
+[39:11] The problem is is that we had an issue
+[39:14] come from one of our ANSA
+[39:17] subcommittee members saying that they
+[39:20] were having difficulty implementing this
+[39:21] standard based upon what was stated in
+[39:23] the forward of the standard
+[39:26] and the regulators and the department of
+[39:28] energy were going to require
+[39:30] probabilistic risk assessment to
+[39:32] implement this standard and the site was
+[39:34] not in favor of that. That involved a
+[39:38] there was a lot of consternation. and
+[39:40] there was a lot of discussion um on the
+[39:43] DOE side there's not a lot of risk
+[39:46] informed methodologies that can be used
+[39:48] to implement a standard in that way on
+[39:51] the NRC side of course there is there's
+[39:54] a lot more experience with risk informed
+[39:56] methodologies and in fact the regulator
+[39:58] who was recommending this approach was
+[40:00] an NRXNRC
+[40:02] regulator and was very well-versed on
+[40:05] those methodologies
+[40:07] and so that caused that caused uh some
+[40:09] major problems. Um especially since um
+[40:14] the it was based upon a statement in the
+[40:17] forward of the standard, which of course
+[40:19] isn't really formally part of the the
+[40:21] standard. Um but the chair of A3 stated
+[40:25] that he perceived those methodologies
+[40:27] were applicable and could be used, but
+[40:29] they weren't meant to be mandatory. So
+[40:32] that's something we've been stuck on for
+[40:33] a little while and a lot of sites do not
+[40:36] want to implement this standard because
+[40:37] of the the regulatory approach and the
+[40:42] difficulty implementing the standard. So
+[40:44] that in a nutshell resulted in us having
+[40:47] a lot of discussions at the print
+[40:49] consensus committee level. We were
+[40:51] already having some discussions and some
+[40:53] assignments of actions at that time and
+[40:56] u so we did have some of these
+[40:59] discussions at the ANSA level and at the
+[41:02] consensus committee level and the chair
+[41:05] of the consensus committee recently
+[41:06] decided that the RP3C guidance is not
+[41:09] applicable
+[41:10] um based upon the nature of their
+[41:12] purpose. It's one of the reasons I gave
+[41:14] a little bit of context about the the
+[41:16] nature of of a criticality accident,
+[41:19] but the information's been promagated to
+[41:22] the ANSA committee subcommittee and the
+[41:24] working groups as they fill out the pins
+[41:27] forms and reaffirmation paperwork. If
+[41:29] they want to employ these methods, they
+[41:31] certainly can. They would just need to
+[41:33] work with the RP3C committee per the
+[41:35] procedures to be able to implement that.
+[41:38] Um, but the standard approach right now
+[41:40] is that the consensus committees
+[41:43] basically closed this action. I imagine
+[41:46] we'll have plenty more discussions about
+[41:47] this, but the default option is that
+[41:53] we won't use these methodologies, but we
+[41:56] could. Um, so that's something that that
+[41:59] we're currently uh I imagine we're going
+[42:02] to have much more discussion about this
+[42:04] um as we move forward.
+[42:07] So any ANSA working group that initiates
+[42:10] pins that invokes the use or potential
+[42:12] use of these methods are expected to
+[42:15] follow the guidance and seek seek
+[42:18] guidance from RP3C before continuing on.
+[42:23] So in conclusion, you know, we're
+[42:27] we're looking at the the guidance from
+[42:30] the standards board and RP3C
+[42:33] in towards the goal of modernizing um
+[42:37] our standards. I think a lot of people
+[42:39] like these methodologies and we're we're
+[42:42] trying to learn more about them to see
+[42:44] how they can improve ours. And based on
+[42:47] a review of the methodologies presented,
+[42:50] um,
+[42:53] our standards tend to be compatible with
+[42:55] the with the methodologies that are
+[42:57] discussed.
+[42:58] um for example the use of P
+[43:01] um in ANSA1 and and so forth but we
+[43:05] don't want to mandate that because as
+[43:07] you as I mentioned in in with the ANSA3
+[43:11] example it's it's tough um for a lot of
+[43:14] sites to be able to implement that kind
+[43:16] of uh a methodology um right right away
+[43:21] we just don't have a lot of experience
+[43:22] with that in the DOE and a lot of the
+[43:24] sites um are DOE sites Um
+[43:30] the ANS8 series standards would be
+[43:32] called conventional in comparison. A lot
+[43:34] of people are starting to see them as
+[43:36] more performance-based
+[43:38] um due to the excessive use of shall or
+[43:42] maze. And um just a a quick summary that
+[43:46] we're saying that by default the
+[43:50] guidance we don't believe from RP3C is
+[43:53] applicable. We don't believe it's
+[43:54] applicable, but
+[43:57] we're going to leave that up to the
+[43:58] working groups to decide and whether or
+[44:01] not it will benefit their standard and
+[44:03] then they can follow the procedure. So,
+[44:05] in a nutshell, that's the that's what I
+[44:07] wanted to share with you and I I'm happy
+[44:10] to answer questions and we already have
+[44:13] one that's that's h pretty challenging.
+[44:15] So, I'm looking forward to some
+[44:16] discussion.
+[44:18] >> Thanks, Doug. Um and so before we jump
+[44:22] back into the uh the question that we
+[44:26] had brought up earlier, there is one
+[44:27] here that may even kind of segue into
+[44:30] that. So, uh, in terms of the ANS8
+[44:36] standards in particular, how do you see
+[44:40] those standards changing, if you do see
+[44:42] them changing with the recent move by
+[44:47] the Department of Energy to remove Aara,
+[44:51] as low as reasonably achievable, from
+[44:54] the regulations?
+[44:57] >> That's a really good question. Um it's
+[45:00] uh a very prevalent concern right now. I
+[45:06] don't see um the NSHA standards changing
+[45:10] a lot. I see a lot of the DOE guidance
+[45:15] um our regulatory structure um that
+[45:18] works alongside the ANSA standards
+[45:21] um changing more so um than the ANSA
+[45:25] standards. But I could also see if
+[45:30] those
+[45:31] if those goals
+[45:34] um if the goals of the Department of
+[45:35] Energy um and the pendulum is swinging
+[45:38] back from from a regulatory based system
+[45:41] more to expert-based,
+[45:44] I could see
+[45:46] the DOE um imple um endorsing specific
+[45:50] parts of the standards and not all of
+[45:53] the parts of the standards. So, for
+[45:55] example,
+[45:57] um I could see them like the NRC does,
+[46:00] they they don't understand the safety
+[46:02] margin associated with their subcritical
+[46:04] limits. So, they will not endorse the
+[46:06] subcritical limits and they'll pick and
+[46:08] choose what requirements and
+[46:10] recommendations they want to have um in
+[46:12] their ly structure, their lency
+[46:14] documents or license documents. Um I
+[46:18] already see the DOE pushing back on
+[46:21] standards that are somewhat new. um
+[46:24] they're pushing back on ANSA.3
+[46:27] 2022, our criticality alarm system
+[46:30] standard because of the rigor associated
+[46:32] with that. I also see them pushing back
+[46:34] on like our ANSA28 standard for
+[46:37] non-destructive assay um because it's
+[46:39] fundamentally changing criticality
+[46:41] safety programs, giving more
+[46:45] folks responsibilities in a crit safety
+[46:47] program like non-destructive assay
+[46:49] people and so forth. So, I'm already
+[46:52] starting to see a little bit of push
+[46:53] back on and selectiveness on on um
+[46:57] endorsing wholeheartedly the all of the
+[47:00] standards. So, that's that's my opinion
+[47:03] about that.
+[47:09] Okay, great. Um, we did have uh one
+[47:12] other uh question come in and then uh I
+[47:17] may have uh Steve see if he can help
+[47:20] reframe the uh bringing back up the the
+[47:23] question about the the shall statements.
+[47:27] Um and and so this one I think is is a
+[47:29] little bit uh broader and does kind of
+[47:32] touch on some of the the themes that you
+[47:35] were hitting on during your talk. And so
+[47:38] just for the the benefit of the group
+[47:40] here, would you mind touching on the
+[47:42] costs of criticality safety and the
+[47:44] potential benefit or lack of benefit
+[47:47] from adjusting safety margins or
+[47:50] providing more flexibility in
+[47:51] criticality safety programs?
+[47:54] >> Yeah, that's that's a good question. Um,
+[48:00] you know, one of the things that we talk
+[48:01] about in ANS8 from time to time is the
+[48:05] fact we have possibly too many standards
+[48:07] and we're trying to
+[48:10] overcontrol things. And to be honest, I
+[48:13] don't necessarily see that. I see um
+[48:17] regulators, their regulatory environment
+[48:21] um forcing um a lot of rigor on the
+[48:26] people who actually do criticality
+[48:28] safety and that forces costs time frames
+[48:31] up. So it's it's my strong opinion and
+[48:35] having ridden over a thousand crit
+[48:37] valves in my career, I can say that
+[48:39] early in my career, we were writing
+[48:41] criticality evaluations using ANS8
+[48:44] guidance
+[48:45] um rather effectively towards you know
+[48:49] the the end user of our standards that
+[48:51] people were trying to protect like
+[48:53] Michael Martinez and in that glove box
+[48:55] that I showed you that that was my job
+[48:58] is to help him at some point. I I can't
+[49:03] remember exactly when it happened. Mid
+[49:05] 2000s perhaps at Los Alamos when I was
+[49:07] there. Um we were starting to write
+[49:11] documents for regulators and not the
+[49:13] people we were trying to protect and
+[49:16] that violates in my opinion the flavor
+[49:18] of the standards. So I don't see an
+[49:20] issue with the standards necessarily.
+[49:22] Perhaps you could consolidate some of
+[49:24] the standards u make them a little bit
+[49:26] easier um in in some cases to implement
+[49:30] some things but I see the fact that
+[49:34] regulators tend to impose a lot of
+[49:36] requirements that that are that are very
+[49:38] costly. Um I was writing 600page
+[49:42] criticality evaluations in Paduka when I
+[49:44] was there. It probably didn't help the
+[49:46] workers out at all doing their job, but
+[49:49] it was to convince the regulators that
+[49:52] we were safe. Um, when I was at Los
+[49:55] Alamos and for the first four years of
+[49:58] my career there, we were more
+[50:00] expert-based. We were out in the field
+[50:02] more often and our criticality
+[50:04] evaluations were one to five pages long
+[50:07] and would take one to two days, maybe
+[50:09] three to write. And I would say that we
+[50:13] were perfectly safe. Um we could the
+[50:16] regulators are not too ex there weren't
+[50:19] too many of them around at the time but
+[50:23] the agreements that we had with
+[50:25] operations and the criticality staff and
+[50:28] since we were back there all the time
+[50:29] and we were experts in criticality
+[50:31] safety and in the processes I think that
+[50:34] we we were we were on pretty solid
+[50:37] ground. Um these days I think people
+[50:41] spend too much time in their offices
+[50:42] doing calculations and writing
+[50:44] documentation and perhaps not focused on
+[50:48] the person they're trying to protect and
+[50:49] that that causes the evaluations
+[50:53] um and criticality safety just to be
+[50:56] more expensive and and more tedious and
+[51:00] extremely expensive and time
+[51:03] uh time consuming.
+[51:08] One of the things that I would point out
+[51:11] as context for that is uh when uh 10
+[51:17] CFR830
+[51:19] part B came out uh the the safety
+[51:24] management rule
+[51:27] designated criticality sa the
+[51:29] criticality safety program as a safety
+[51:32] class protection.
+[51:34] So by definition by fiat.
+[51:38] >> Um so I think that uh caused a
+[51:44] part of the change towards greater
+[51:48] proceduralization
+[51:50] be because that wasn't the way things
+[51:52] had been uh done in the past.
+[51:56] Uh so that was a I think a major sea
+[52:00] change for the criticality safety
+[52:03] community to to deal with. Um
+[52:07] >> yeah, that's a good
+[52:09] >> um I want to make sure we get all of our
+[52:11] uh uh uh member questions in. I was
+[52:15] there another question to be addressed.
+[52:17] Uh Brandon,
+[52:19] >> so I think we we may we got about five
+[52:21] minutes left. So, um the the question
+[52:24] that uh is kind of still on the table,
+[52:26] I'll I'll reread it. Um but I'm not sure
+[52:30] that I'm fully uh grasping the context.
+[52:34] So, Steve, if you would add some some
+[52:36] additional uh context and that may be
+[52:38] helpful. But the the question was on on
+[52:41] the question of shall um or I'm sorry uh
+[52:45] it was has there ever been interest to
+[52:47] expand the standards to include possible
+[52:50] outcomes if a shall statement is not
+[52:53] met?
+[52:56] >> Well,
+[52:58] I
+[53:00] you know it's interesting. It's a very
+[53:03] interesting question. um
+[53:06] the standards aren't meant to be used
+[53:09] off the shelf like that. So if you
+[53:12] intend to you you need to proceduralize
+[53:15] them into some context for a particular
+[53:17] site or facility. So if if you have a a
+[53:21] shall
+[53:22] um statement, you would expect that the
+[53:25] criticality safety program would make
+[53:26] that a requirement. And there's all the
+[53:30] criticality safety program is
+[53:33] they according to the rules um in in
+[53:37] both the NRC and the DOA I think more in
+[53:39] the NRC side it's whatever is in their
+[53:41] license um they can skip requirements
+[53:45] um as long as there's agreement between
+[53:48] the regulator and and the lency but on
+[53:51] the DOE side whatever is a shallow is is
+[53:56] hardritten into if into a criticality
+[53:59] safety um program document um if it's
+[54:03] applicable you have to do it. So there
+[54:05] may be some some places where you can't
+[54:07] implement everything and that's an
+[54:10] agreement between the uh the site crit
+[54:15] safety staff and the management and and
+[54:17] the and the regulator. But if if
+[54:20] something gets missed, um I would say
+[54:23] that that's a that's an issue with the
+[54:25] effectiveness of their criticality
+[54:26] safety program. Um
+[54:31] that
+[54:33] usually it's been my experience that
+[54:36] that's when nefarious things are
+[54:38] happening. um in in some cases um
+[54:44] people don't understand the programs and
+[54:46] aren't following the criticality safety
+[54:48] program. There's if you have good
+[54:51] conduct of operations and people are
+[54:53] following their programs that should
+[54:54] never happen um for the applicable
+[54:56] requirements of their site. But if it
+[54:58] does, the program needs to come into
+[55:01] compliance with the requirements.
+[55:04] So in my experience at Sale Los Alamos,
+[55:07] we've actually had to pause operations
+[55:09] when things like that did not happen to
+[55:11] make sure that people understood the
+[55:13] importance of of the criticality safety
+[55:16] program um and various aspects of it. Um
+[55:20] in particular things like SHA statements
+[55:23] and in particular like uh give you an
+[55:26] example the use of process analysis to
+[55:28] ensure normal and credible abnormal
+[55:30] conditions are subcritical. We had um I
+[55:35] can't remember exactly about a dozen
+[55:38] operations when we did conops reviews
+[55:40] there where operations were not um
+[55:45] complying with that shall statement that
+[55:48] the proc of process analysis. Um in
+[55:51] other words, people were doing work with
+[55:53] file material
+[55:55] outside of any guidance, any procedure.
+[55:58] they were just doing it ad hoc and they
+[56:00] weren't telling anybody and when we went
+[56:03] out and figured out that they were doing
+[56:05] that we had to pause operations and get
+[56:08] them to come into compliance with the
+[56:09] requirements. So I see that as a higher
+[56:11] level thing. Um you know is at the at
+[56:16] the contractor level regulatory level um
+[56:19] where you have to have confidence
+[56:23] that formality of operations and the
+[56:25] intent of management to to run the
+[56:28] programs is is solid and healthy and
+[56:31] then you can use the standards um the
+[56:34] way they're written.
+[56:37] I think that's I think that's a very
+[56:39] fair answer and I think uh we we'll uh
+[56:45] the next question why Brandon why don't
+[56:48] you go to the uh P related question
+[56:51] because I I think it's important to get
+[56:54] that on the table but I would but as as
+[56:58] Doug has already said probabilistic risk
+[57:01] assessment is only very infrequently
+[57:04] used in criticality safety evaluations.
+[57:08] I think he referred early in the earlier
+[57:11] in the presentation to a uh a case study
+[57:15] that was done at PF4 at uh Los Alamos,
+[57:19] which I'm familiar with. Uh but it is
+[57:21] not the norm. Is I think that's a fair
+[57:25] statement, is it not, Doug?
+[57:28] >> That's correct. And there's no
+[57:30] prohibition on using those methods. In
+[57:32] fact, the twoe hands-on training course
+[57:35] that we do for DOE for criticality
+[57:38] safety, we actually uh talk about all
+[57:41] the methodologies that could be used to
+[57:43] support uh process analysis and some of
+[57:47] those are you know probabilistic risk
+[57:49] assessments, risk informed methods and
+[57:51] so forth. So yeah, this those are
+[57:55] certainly available tools for the
+[57:57] criticality safety specialist.
+[58:00] >> Okay. Well, thank you very much, Doug.
+[58:02] And in wrapping up, uh, you know,
+[58:05] Brandon and I have been, uh, in
+[58:07] consultation with the ASN8, uh, group to
+[58:12] continue this dialogue about how risk
+[58:16] informed and performance-based
+[58:18] methods because they're not always
+[58:21] linked. There are uh, you know, specific
+[58:25] attributes of each of those uh, that may
+[58:28] or may not be useful. But I want to
+[58:31] emphasize that and it's something that
+[58:33] Brandon and I continuously emphasize
+[58:36] when we have the privilege of dealing
+[58:38] with consensus standards groups chairs
+[58:41] is that the important thing is
+[58:44] understanding the intent and um the the
+[58:49] intent and purpose of the standard and
+[58:52] how the committee chairs and members
+[58:55] believe th that purpose and intent is
+[58:58] being met at present.
+[59:00] because
+[59:02] they are the developer of the standards.
+[59:03] They are the subject matter expert. And
+[59:06] as Doug said, the RP3C
+[59:09] groups, the RP3C committee and people
+[59:13] who are assigned to assist are are
+[59:15] advisors on a methodology that um is
+[59:21] intended to enhance standards, not
+[59:25] impede standards. Uh but the major thing
+[59:29] that we work to clarify in our
+[59:32] discussion with the committee chairs is
+[59:35] the purpose of the standard and how the
+[59:38] committee believes that purpose is
+[59:40] presently being implemented.
+[59:43] Be it whatever methodology is presently
+[59:47] in use, but the focus is always
+[59:49] effective standards that that achieve
+[59:52] the purpose that they were written for.
+[59:56] So Doug, I really appreciate you're
+[59:58] coming and talking about it. I think
+[1:00:01] Brand I can speak for Brandon when I say
+[1:00:03] we have we have appreciated the ongoing
+[1:00:05] dialogue and we're committed to
+[1:00:08] continuing um the the dialogue.
+[1:00:12] >> Yes, same for me. I appreciate
+[1:00:14] everybody's time today. Um great
+[1:00:17] questions and I appreciate everybody's
+[1:00:19] time.
+[1:00:20] >> Okay. Well, thank you everybody. a great
+[1:00:23] great session and this is exactly what
+[1:00:25] these sessions are intended to do is
+[1:00:28] talk about
+[1:00:30] safety important practices uh among
+[1:00:33] practitioners.
+[1:00:35] Thank you all and we will see you next
+[1:00:38] month.
+[1:00:41] >> Thank you.
+[1:00:42] >> Very good. Thanks everybody.

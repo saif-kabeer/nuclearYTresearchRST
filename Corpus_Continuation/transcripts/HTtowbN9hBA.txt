@@ -1,0 +1,1261 @@
+I'd like to welcome everybody to this
+next presentation in the series of
+community of practice webinars.
+This is the sixth year that the
+riskinformed performance-based
+principles and policy committee RP3C we
+call it of ANS has been putting on these
+events. Presentations and recordings of
+the events are available to the public
+at the ANS website under the tab RP3C.
+There are now over 50 such recordings
+available.
+The purpose of these webinars is to
+offer practitioners of concepts and
+methods related to riskinformed and
+performance-based approaches, RIPB we
+call it, a chance to share their
+knowledge and experience.
+I would expect that such practice will
+be used for implementing nuclear
+technology and evaluating its safety and
+effectiveness.
+The purpose of RP3C is to help modernize
+ANS standards.
+Recently, there have been a combination
+of legislation and executive actions
+that make now an opportune time to
+pursue modernization of all activities
+associated with nuclear design,
+operation, and standards development.
+The NRC has shown great willingness to
+receive submittals that employ the full
+range of RIPB techniques. They have
+stated that they are looking for a
+demand signal from industry submittals
+to exercise all the methods currently
+available. Some of you may have noticed
+that part 53, the new rule making uh uh
+you know has been issued and uh that
+allows for all the uh the methodologies
+that we talk about at these um webinars.
+There is growing realization within the
+nuclear community that conventional
+prescriptive and deterministic
+approaches are not going to support
+increasing use of nuclear technology to
+play its rightful role for the benefit
+of society. Socializing alternative
+approaches could drive changes in
+industry and regulatory practices.
+ANS offers the community of practice
+files on its website to serve as a
+knowledge repository
+of experience from a wide range of
+practitioners in the field. We hope that
+more people will use this knowledge base
+to pursue modernization of all the
+activities.
+This will speed up needed changes in the
+state-of-the-art as well as the state of
+practice.
+These events are generally scheduled for
+the last Friday of a month. Uh today we
+will hear from Lindsay F who will speak
+about an issue that has been a source of
+uh great difficulty I would say for at
+least a couple of generations and that
+is the terminology associated with
+riskinformed and performance-based
+approaches. So, Lindsay, go ahead,
+please.
+>> Okay, wonderful. Oh, thank you for the
+introduction and good afternoon. Uh,
+thank you all for taking the time this
+afternoon to call in and listen to my
+presentation. Um, so today, uh, I'm
+going to be talking to you about the
+terminology um, for risk informed
+performance-based
+studies and how it's different across
+the nuclear industry. I'm presenting on
+behalf of myself and Dr. Dr. Megan Harka
+uh who is from Vanderbilt University.
+And I'll just do a quick disclaimer that
+this presentation reflects my views as
+an individual. Um so it doesn't
+represent an official position by my
+company uh strategic man management
+solutions or by Vanderbilt.
+So I'm going to just give you a quick
+overview of what we're going to talk
+about um agenda wise. So I'm going to
+break guests up into two main parts. Uh
+first I'm going to talk to you about a
+project that we've completed comparing
+terminology frequently associated with
+risk informed performance-based approach
+from different industry stakeholders.
+So we're going to talk about um how we
+have different approaches based on our
+different industry stakeholders. So we
+did a comparative study that compared
+DOE NRC and NEI terminology and then I'm
+going to talk about a proposal that we
+have to move toward a common vocabulary.
+After that, I'm going to talk for just a
+minute about updating the ANS guidance
+document. Um, and that's really more a
+call for volunteers. So, we'll get there
+uh in just a just a few minutes.
+Okay. Um, so let's start with
+terminology. The key point here is that
+we're not speaking the same language.
+That's really a problem statement. I'll
+give you a spoiler in advance. All my
+working life I've spent uh as a
+contractor or as a federal employee for
+the Department of Energy. So, my
+language is probably a little bit
+different than the majority of what
+you're experiencing when you're working
+with reactor technology and the NRC.
+So, I'm going to start with a quick
+thought exercise.
+Imagine yourself as a new nuclear
+engineer. So, uh you're attending
+meetings, you're reading documents,
+you're getting everything ready and
+learning all the things you need to
+know, extensive training for about two
+years before you're confident and
+competent with the lingo and ready to
+go. But now you're all trained up and
+you've really been contributing to your
+team. So what happens in year five? And
+I'll point out that year five is
+actually the outside of average for
+younger millennials and Gen Z. And you
+find the perfect promotion on LinkedIn.
+But you have to make the jump from an
+NRC lency to a DOE contractor.
+That means basically your two years of
+training starts all over again. You have
+to learn a new vocabulary and a whole
+new language so that you can be truly
+effective in that new job. This is
+something that we see all the time when
+we're hiring people into the energy
+department who are just doing a career
+transition but within the nuclear
+industry and they want to make a small
+change.
+So you may know, but if not, I bet
+you're wondering how did we get to this
+point where we kind of have two separate
+silos and even more forming up around
+them. And I think my short answer is the
+US regulatory environment. The rules and
+regulations that you follow are strongly
+dependent on who the owner of your
+facility is and what the flavor of your
+facility is. So reactor versus
+non-reactor, Department of Energy versus
+NRC, and then even more so if you add in
+our international stakeholders.
+So here's my quick timeline of how the
+silos formed. In 1954,
+uh, Eisenhower signed the Atomic Energy
+Act to pave way for the Civilian Nuclear
+Power Program and the Atomic Energy
+Commission. Then in 1974, they abolished
+the commission and split up the into the
+Energy R&D administration and the NRC.
+These silos as environments have now
+operated for 50 plus years now. Now
+they've had some benchmarking and
+they've had some back and forth
+crossover between them particularly in
+the early 90s where they've shared
+information and one of them has kind of
+taken the terminology from the other
+specifically thinking of the early 90s
+with the department of energy kind of
+benchmarking NRC and taking things like
+USQ and other terms and then stealing
+them and now using them forever.
+But in general we've just developed two
+completely different sets of nuclear
+vocabulary and regulatory requirements.
+Okay, so here's another question. Why do
+the linguistics matter? Obviously, all
+sides of this coin have worked out to
+the point where we can run and operate
+nuclear facilities. So, who cares if
+they're using different words? My answer
+in impact is that there's the potential
+for miscommunication even among subject
+matter experts in this field. And now
+that we see nuclear is really growing,
+collaboration between stakeholders is
+more important than ever and it's
+growing more than ever. So there are
+pretty major potential impacts for
+miscommunication.
+These things impact our ability to do
+training and workforce development
+that two-year timeline over and over and
+over again. So we just keep having to
+train people in their new situation.
+They complicate regulatory requirements
+to the point where we're having to kind
+of navigate back and forth between them.
+Has anyone here had to hire experts from
+both NRC and DOE before to try to
+understand the differences in what
+they're regulating? And they impact our
+ability to participate in global efforts
+and be the leaders in the nuclear
+industry that we otherwise could be. All
+of this boils down though in the end to
+one major issue for me. If we can't
+communicate with each other, how can we
+possibly communicate to the general
+public? What will they think when they
+see that we have different terms for
+very simple things like likelihood and
+that we're not able to communicate back
+and forth with each other and therefore
+not clearly communicate with them.
+So hopefully at this point I've
+convinced you at least the study was
+worthwhile um and its outcomes are
+important. So let me delve into some
+details and I'll talk a little bit about
+what we did.
+We looked at three standards for
+non-reactor nuclear facilities. Um
+they're all US-based and we just did a
+desktop exercise. So in this particular
+instance, we weren't doing interviews.
+We were just comparing back and forth.
+Um these were DOE standard 3009 2014
+which is the preparation of non-reactor
+nuclear facility DSAs document and
+safety analysis. NERG 1520 for uh the
+standard review plan for fuel cycle
+facilities license applications.
+and then NEI1804
+uh which is the RAB technology inclusive
+guidance for non- lightweight reactor
+licensing basis development.
+Our methodology is pretty
+straightforward. Um so we selected terms
+uh based on DOE licensing requirements
+and that's basically because the study
+was born out of CRASP uh which is a DOE
+uh partnership consortium for research
+that Vanderbilt participates in.
+We reviewed uh DOE, NRC, and NEI
+documents and looked for uh how they
+define similar terminology.
+And then we used subject matter
+expertise to refine and understand
+similarities and differences between
+those. We reviewed the documents using
+the identified terms as a basis for
+comparison. We did something called
+content analysis where we basically
+coded all of the terms and made sure
+that um they were in context and that
+they were used appropriately um in that
+setting for that particular standard. To
+do that, we had to use subject matter
+expertise to really refine and kind of
+repeat the process. It really ends up
+being a cyclical process um doing
+content analysis in this way. And then
+we drew conclusions on the terminology,
+how it's applied, and then repeated the
+process as necessary until we got a set
+of results we were happy with.
+So, here's our overall coding structure.
+Um, I'm not going to go through this in
+a whole lot of detail, but you can kind
+of see if you want to look back at the
+slides what particular issues we were
+looking at coding. Um, but we looked in
+kind of several uh thematic areas. So,
+we were looking for terms related to
+risk, analysis,
+consequences,
+events,
+accidents, frequency, and then controls.
+I'm going to talk in a little bit more
+detail about frequency because that was
+one that I think is really interesting
+and again highlights how major the
+differences can be.
+So here are the results uh as they
+relate to frequency in particular. So
+orange on this table indicates that uh
+this that term is is not present in that
+standard at all. So it doesn't exist. Um
+green just indicates that it's there.
+the uh frequency and control definitions
+in particular showed a large degree of
+disharmony. Um so you can kind of see
+down at the bottom of this slide uh
+there's a lot of orange here and we'll
+see another slide in just a minute
+that'll help uh kind of clarify why that
+is the way it is. I just wanted to put
+in a pitch. Um if you wanted to check
+out the full results um we did write
+this into a paper. It's going to be in
+the nuclear technology journal um some
+point in the coming months.
+Okay, so let's talk about frequency. Um,
+so this is really um I think kind of one
+of the foundational points uh when
+you're doing uh risk analysis. And so
+it's interesting to me that starting
+from this headache of a chart um where
+everything it looks a little different
+and everything has different terms uh we
+might think about someday combining
+these so that the orange and the green
+and the purple all are kind of seeing a
+common theme.
+Um I'm just going to look at a few that
+I think are are really interesting. So
+NEI and uh DOE standard 3009 2014
+actually have pretty good agreement on
+what is anticipated.
+Um but it's it's interesting because
+they call it different things. So uh I
+think we could probably come to terms
+with the fact that anticipated
+operational occurrence is the same thing
+as anticipated uh in the DOE framework.
+That's not such a big deal. Doesn't look
+too bad if you stick there. Where it
+gets really strange um is when you get
+to unlikely. Um so uh unlikely in the
+DOE range you can see is 10 the minus2
+to 10 the minus4
+in NEI that's called a design basis
+event.
+But what is really fascinating is that
+in new 1520 which by the way does not
+prescribe uh likelihood definitions. It
+allows the lency to select what makes
+sense for them. Uh it does reference uh
+part 61 which has these definitions in
+it. So um that's why they're included
+here in the chart but unlikely uh if
+you're in part 61 world uh looks like
+10us4 to 10 the minus 5. So it's not
+even covering the same frequencies.
+Um that gets even more confusing when
+you go out and you have different words
+for different things. Uh extremely
+unlikely in DOE is just considered a
+beyond design basis event in NEI which
+is partly covered by unlikely and partly
+by highly unlikely in part 61. So you
+can kind of see how if I were trying to
+communicate with someone uh particularly
+if I got over into the range 10 the
+minus2 or less frequency-wise uh it
+would be pretty difficult for us to be
+communicating and making sure that we're
+all speaking the same thing. Almost need
+like a decoder ring to figure out what
+people are talking about when you get to
+that range.
+So here the question um what are the
+benefits of harmonizing terminology? Um
+so is this really something that we
+should pursue? We'll talk a minute about
+why it's difficult but it's pretty
+difficult and I know it's a huge effort.
+I think if we could reduce ambiguity and
+provide uh better consistency and
+clarity of risk assessments to
+stakeholders uh particularly
+stakeholders that include the public, I
+think they would just be a lot more
+confident in our ability to um clearly
+define risk and know what we're talking
+about.
+It would allow us an improved ability to
+verify and validate models used during
+risk analysis. Um, it would mean that
+our experts could potentially
+communicate back and forth with each
+other so that perhaps someone from the
+NRC would be able to easily pick up a
+DOE document and say, "Oh, I see what
+you did and yes, I think that makes
+sense to me." Or vice versa.
+If we did consistent adoption of risk
+concepts and terminologies across
+stakeholder groups including those
+without formal training um then we could
+potentially communicate a lot easier uh
+both inside and outside of the US um
+including to to people who maybe the
+media or people who don't have training
+in the area
+and then we would have an improved
+ability of our stakeholders to engage in
+risk debates. Um, so if we're going to
+get up and talk about uh what it means
+when you put a reactor, an NRC or a new
+licensed reactor on a DOE site, um, it
+would just greatly help us if we could
+communicate back and forth and debate
+whether the risk is acceptable. Um, in
+the same language,
+what are the barriers? Um, so why, if
+this is such an important thing, like
+I'm saying it is, has it not been done
+yet? Um, I think probably my first
+answer is just inertia. Um, so I don't
+even know if it's possible to really get
+everyone speaking the same language in
+any kind of soon time period. Um, is it
+possible to make changes and if so,
+whose version would be adopted? Um, can
+you even imagine the retraining and the
+resources that we would have to put into
+doing that? Um, I think just trying to
+get the changes to be made when we are,
+like I said, we're functioning in our
+silos. I don't think the silos are
+broken. It's just that they're not
+communicating with each other. So, I
+don't think there's a whole lot of
+inertia uh to harmonize.
+Uh, also important to note that
+legislation is not easy or fast to
+change. Uh, drafting changes through
+publication within a single programmatic
+silo can take years. And so if we try to
+branch out and make a a cross
+communication between the two and um
+have everyone try to understand exactly
+what we're changing in our legislation,
+I think we'd be looking at a very long
+and very complicated process.
+Um, so these these are quotes from uh
+the public uh and various commenters on
+rules uh that I I just think are
+interesting because they basically show
+what happens if we don't change.
+Um so one of them here from a an
+educated stakeholder who knows nuclear
+safety analysis. How can the nuclear
+safety analysis community expect the
+public to understand risks and benefits
+of nuclear energy if subject matter
+experts can't reach agreement on the
+terminology used within safety analysis?
+The consequences of non-standard
+terminology are increased regulatory
+burden, confusion, and overprescriptive
+requirements.
+And then here we have this rule mixes
+regulatory terminology.
+Terms are used interchangeably and in
+some instances but in other instances
+it's stated that one does not mean the
+other. So that creates even more
+regulatory uncertainty. This lack of
+clarity makes it difficult to even
+determine what's intended and completely
+obscures what would be sufficient to
+meet the requirements in the rule. Um so
+I think those three quotes kind of sum
+it up. uh we we have confusion when we
+use things interchangeably. Um if you're
+trained in all of the different silos
+and you try to speak to someone without
+having a common language, um you're
+probably going to be confusing and
+you're going to mix terms. And if you
+look back to that likelihood graph, you
+can see that unlikely does not mean
+unlikely depending on where you're
+talking. So it can create way more
+uncertainty and confusion.
+So, here's a proposal.
+Um, I think, like I said, swallowing the
+whole elephant at once would probably be
+pretty complicated in this particular
+arena, but maybe we could do some sort
+of step-wise harmonization.
+Um our first thought was that maybe we
+could just develop a concordance of
+riskrelated terminology used within the
+US nuclear industry so that we could
+facilitate a holistic understanding of
+variations in the terminology. And by
+concordance I don't just mean a
+dictionary or a um a decoder tool. I
+mean something that talks about the
+context of them and helps you to
+understand kind of the actual
+definitions and how they interplay with
+each other.
+Maybe we should just develop a
+crosswalk. Find harmony in a single area
+first. So maybe if likelihood is
+lowhanging fruit because that's pretty
+easy to calculate and state, maybe
+that's a good area to start with. Maybe
+it's another place. Um I don't know
+where uh the regulatory arena is headed
+at the moment, but there could be an
+easier place to look at. Maybe it's in
+control strategies or what we call uh
+systems and how we control them.
+We were thinking it would be wise to
+leverage a committee-based approach. Um,
+so obviously we can't have one group
+making the uh the statement that the
+other group should start using their
+language. I think we would need to put
+together a committee to be able to do
+this. Uh I think a kind of a neutral
+organization is probably your best bet.
+something like ANS um could potentially
+leverage all areas in the nuclear
+industry um and do a better job
+coordinating them than if we tried to go
+through a single aisle.
+Um and then I think we could provide
+guidance that uses program neutral
+language and try to do the translating
+for people. So that's kind of my segue
+into my next topic here. Um, which is we
+should look at the language in our
+guidance.
+So I'm going to talk for just a minute
+about updating the RAP guidance
+document.
+So this is a project that we are kind of
+just kicking off. Um, and the goal is to
+update the guidance document that
+endorses the use of risk informed
+performance-based methods. Um, there's
+the title of the document uh in ANS
+standards. It was issued in uh 2022 for
+trial use. So we're hoping that by now
+maybe we have some trial use that we can
+uh build from. Our goals would be to
+provide clarity and update based on user
+feedback and then work to enhance
+usability with additional tools or
+examples that might come up. And I'll
+give you a couple of examples of things
+that might be good um when we get to the
+next slide. Whoops. The one after this
+actually. Okay. So here are our
+milestone tasks. Uh task one is to
+conduct a comprehensive stakeholder
+informed review of the existing
+guidance. So we're going to talk about
+volunteering for that in a minute, but
+we're hoping to get input from people
+who have used the document or people who
+have looked at the document and decided
+that they could not use it for some
+reason.
+Then we're going to update it to reflect
+best practices, stakeholder input, any
+other insight that we get from those
+interviews.
+present the updated document uh to this
+committee for comment and then revise
+updated guidance uh per the feedback
+whatever feedback that is that we get.
+So our real conclusion here um is just a
+call for volunteers. So Dr. Harkma and I
+want to speak to people who have used
+the guidance document to understand
+firsthand perspectives. We're curious
+about what's been working well.
+uh what would help clarify when
+risk-informed performance-based methods
+are appropriate for you to use and what
+tools might help you implement those
+methods more easily. So for instance,
+when you pull up the guidance document,
+would it be helpful if there was just a
+checklist that said, hey, if you check
+any of these boxes, then you could
+consider doing this um using these
+methods.
+or maybe it would help you to just have
+a flowchart that describes the process
+of incorporating this into standards and
+how that works for you.
+And then basically an open question um
+what other feedback do you have to
+share? Is there anything else that would
+be helpful uh that we could pitch in?
+So with that I will close and I will
+look for any questions. Uh just thank
+you for your time. Um sorry about the
+small intrusion. Hopefully dad has that
+under control now. And uh here's my
+contact info, my email if you want to
+get in touch with me and Megan's email
+as well.
+>> Thanks, Lindsay. Um I so yeah, just a
+reminder for folks uh if you have any
+questions, please feel free to drop them
+in the chat. I know that Prasad and I,
+uh can easily uh use up more than the
+remaining 30 minutes, so don't feel
+obligated to come up with some. Um so
+yeah uh Prasad I'll I'll let you uh go
+ahead with the the first question and
+then um I'll I'll go ahead with one
+after that.
+>> Thank you Brandon. Uh Lindsay thank you
+very much for uh telling us what your
+effort is going to cover. uh I sure wish
+you a lot of success you know because as
+I mentioned earlier this is something
+that has uh been a source of uh problems
+for a long time. So just by way of a
+suggestion on uh uh for you to catch up
+with uh uh you know what the ANS
+experience is I would suggest one of the
+documents that you look at is the ANS
+glossery
+you know what you'll find over there if
+you look at it is uh you know how
+difficult it has been uh even for very
+standard terminology ology uh and how
+there is a a you know range of meanings
+associated with some of these terms. Uh
+now to some extent I believe that this
+is just uh
+part of uh the nature of language
+itself. So I'd like to ask you, you
+know, what is your view on the need for
+very precise
+meanings associated with terms? You
+know, it seems to me not everything uh
+needs to be expressed uh very precisely.
+There has to be some kind of a range,
+don't you think?
+>> Yeah. So I I think that's a good
+question. Um, so I think ranges are
+great uh when they overlap.
+Um, so I think um what concerns me
+probably the most when I look at the the
+study that we did is that there are a
+lot of orange boxes um in our content
+analysis. So there are a lot of terms
+that just don't appear or aren't
+important um in one arena that are
+important in others.
+And I think when there is no overlap at
+all uh in how we describe things, it's
+confusing. And then when there's just
+enough overlap that they could be the
+same uh but they're not, that also is
+confusing. Um so I think it is important
+when we're using language, especially
+when we're writing standards. Uh I you
+know from my time spent in the DOE
+office of nuclear safety policy I can
+tell you that writing
+terminology to be used in a standard
+that people are going to have to meet uh
+is a challenge because you want there to
+be some flexibility there. Um, we're not
+totally prescriptive about what
+something means or what they can do with
+a term, but you want to have just enough
+of a range that they have enough working
+room and um aren't totally constrained
+by it. So, it's it's a good point. It's
+a good question.
+>> Thanks, Lindsay. Um and so just to kind
+of keep up with the things that are
+coming through the chat, Farid had
+mentioned in addition to looking at the
+ANS glossery that ANS 53.1
+may also be of interest for some terms.
+And then uh Greg Hudson actually
+mentioned a a question that was on my
+mind as well. So looking at your slide
+seven, you had looked at some uh DOE
+standards uh or a DOE standard, an NRC
+standard, and then an industry guidance
+document that is, you know, intended for
+the NRC regulatory framework. And so
+just in general curious if the initial
+scoping included international documents
+and then just uh more broadly how the
+uh an effort to harmonize terminology to
+include international
+nuclear uh safety standards in addition
+to the domestic ones. how that might um
+compare.
+>> Sure. Uh so no is the answer to the
+first question. So this the scoping was
+kind of provided by uh CRASP and uh the
+Department of Energy's Office of
+Environmental Management. So they were
+really focused on US specific guidance.
+Um that wasn't a Dcope. That was just
+kind of where the project started.
+I do think in the long run
+it would be really wonderful if the
+whole world uh were capable of using the
+same general terms and the same kind of
+at least regulatory fundamentals
+um to do this work. So I I think it's a
+great goal. Um I just know it's a lofty
+goal. Uh so I think we could accomplish
+potentially
+uh the US kind of working under the same
+at least regulatory definitions to some
+extent. Um but it would be really
+amazing if those definitions could also
+agree with what the international
+community is using. Um so I think it's a
+good point. Um maybe this maybe the US
+could be a jumping point. um maybe
+adopting international terminology would
+actually just be the easiest solution
+for all problems, but then we would have
+to change everything. So, it probably
+would be unpopular for that inertia
+reason that we were talking about.
+>> Yeah. No, I think that makes sense. And
+uh Brian, I do see your your hand up, so
+I'll go to you in just a second. Um uh
+Dennis did mention in the chat regarding
+the international terminology kind of to
+your point um the IAEA uses the term
+graded approach which uh ties into some
+of the risk informed and
+performance-based principles but uh the
+even uh Lindsay like you were mentioning
+the kind of the base term uh graded
+approach is it kind of builds up a
+little bit differently. Um, so just one
+question. Uh, sorry, sorry, Brian. I'll
+go to you right after this. I did want
+to ask one question here. Uh, just since
+we are on this slide. Um I I noticed
+that these are really at kind of the
+lower level like you know kind of the
+implementation standard uh level and I'm
+interested given some of your past
+experience as well when you think about
+even the use of similar terms like in
+particular risk informed or
+performance-based when you look at even
+within department of energy standards or
+or I guess I should say department of
+energy guidance kind of as as the
+broader term. Do you have a sense or
+kind of a a feeling of if the they are
+used consistently
+at different levels like the standard
+versus the order versus the policy like
+even I I guess the question is you know
+as there's kind of the dimension of the
+the different regulatory frameworks but
+then there's also the dimension of the
+the level of of the guidance and so even
+within the same regulatory framework do
+you think that it's uh there's some
+potential uh variability within uh you
+know the different levels.
+>> That's a that's a interesting question
+that I don't think I've ever thought
+about before. Um so I think for defined
+terms uh things that you would find in
+an appendix uh with a definition next to
+them, I think we're pretty consistent
+down the regulatory framework. So, um,
+the way that DOE system works, uh, we
+have 10 NCFR 830, which is our our
+legislative piece, and then we work down
+into orders, standards, and then guides
+and handbooks.
+And I think for the most part, um,
+orders and standards are helping further
+flesh out and define things that are in
+the law, um, rather than kind of adding
+new and different things.
+There are some interesting occurrences.
+I can think of one in particular
+actually as it relates to um specific
+administrative controls where we
+potentially actually have a different
+spin on things in guidance documents and
+handbooks than we do in the standards.
+So I think there is there is a little
+bit for sure of kind of creep at least
+of definitions to include more and
+different things as you go down and down
+into the more detailed
+guidance. Um but I think for the for the
+most part at least up at the top the the
+main definitions are consistent within
+that framework.
+>> Thank you. Yeah, go ahead Brian.
+Well, first of all, thanks Lindsay.
+Excellent presentation. Very important
+subject. I particularly like the slide
+that had the the uh the hazard on the on
+the x-axis and then the ranges of likely
+and unlikely uh from different sources
+and those sorts of things. My my um uh
+not so much a question but a but just a
+comment. Um maybe one of the solutions
+is not so much harmonizing these sort of
+fuzzy phrases amongst the different
+silos but just get rid of them. Um you
+know in in I'm a structural engineer we
+work in ASC43 and ANS 2.26 and so we
+have seismic design categories and so we
+have numbers assigned to each of those
+and we don't say design for a very
+unlikely or extremely unlikely event. We
+make you pick a number and um you know
+that's pro that you know one of my one
+of my pet not pet peeves but one of the
+things that's always annoys me is is you
+know this design basis event is
+described as 10 the minus4 up to
+something else. Well we designed for 10
+the minus 5 basis events all the time in
+seismic design. So it is a seismic it is
+a design basis event that's outside of
+the range that was on your slide for
+instance. So, so I I would just say
+maybe maybe one of the things that me
+and other standard developers can strive
+for is to maybe not use those terms and
+and go straight to the numbers.
+>> Yeah, thank you. It's an interesting
+point. I think um I I think it kind of
+is there's a little bit of back and
+forth, right? So if you want to have
+ranges, acceptable ranges,
+um then you're not going to be totally
+numerical,
+uh or you're going to have a cutoff at
+some point. Um and it it both are
+important in figuring out how they work
+together, the cutoffs and the ranges is
+definitely a good exercise. But I I
+agree with things like likelihood. It is
+a little strange, right? Um rather than
+just calculating a likelihood, you
+calculate a likelihood and then you put
+it in a range and that tells you whether
+it's appropriate or not. So yeah, no, I
+I like that point. Thank you.
+>> Yeah, thanks for your presentation.
+And so, uh, as a bit of a, I think, um,
+kind of supplement to Brian's
+perspective there, Ronnie has, uh,
+mentioned in the chat that it, it seems
+like the comparisons, uh, that are being
+made here and the conclusions that are
+being drawn are focused on differences
+in terminology across industries.
+uh you know non-nuclear or yeah
+non-reactor nuclear facilities, fuel
+cycle facilities and commercial reactors
+and uh Lindsay you did acknowledge that
+the silos are not broken and so Ronnie
+suggests perhaps given the daunting task
+of task of harmonizing terminology the
+inconsistent use of terminology is not a
+problem as long as the terms are
+consistently used and understood within
+each silo and since it has been such a
+challenge within in the commercial
+reactor silo. Perhaps uh starting there
+with the inconsistent use of terminology
+within a single silo uh might be a way
+to kind of start taking a few bites of
+the elephant instead of the the whole
+thing that I added in the paraphrasing
+of the elephant. But um I think that was
+hopefully what Ronnie was intending
+there.
+>> Yeah, I I think that's a really great
+point. Um, so I'm not as familiar with
+the NRC side of the house. Um, so I I
+can't really speak to what the
+differences are there, but I think where
+things exist. Yeah. Where where we're
+using different different terminology
+within the silo that we've already built
+up. Certainly, we should tackle that at
+some point. And it would make, you know,
+licensing a whole lot easier if we could
+do that. So yeah, I I think that's a
+wonderful idea.
+>> And so uh we have another
+um couple suggestions here. Um I think
+first worth mentioning. Uh Greg was uh
+following up on the commentary about
+international regulatory practices. And
+so I believe uh Greg mentions that there
+was an effort several years ago among
+several regulators to harmonize
+regulatory practices and uh suggest that
+it might have by definition involved
+dealing with terminology differences.
+I'm not entirely sure but I am familiar
+with the nuclear harmonization and
+standardization initiative through the
+IAEA. So that may be a place um that has
+produced some some relevant analysis and
+discussion. And then um there is a
+question here uh regarding familiarity
+with 10 CFR70
+and the integrated safety analysis rule
+which is consequence driven. um unlikely
+and highly unlikely are defined by the
+LE and the framework for program
+expectations is codified um referring to
+NERG 1520. I believe you either have
+1537 or or 1520 up here. So that was
+part of the scope of of your study.
+Correct.
+>> Correct. Yeah, we did look at 1520.
+>> I'm sorry. Was there there a question?
+>> Oh, I think those were just uh
+suggestions for for looking at it. So,
+um I I did have another question here
+kind of as as we think about going
+towards the uh the guidance document for
+RP3C. I think a lot of the um
+example terms that you had on your
+slides were uh focused on kind of the
+the risk aspect uh the frequency the
+consequence I guess in your study when
+you were looking at these um either you
+know explicitly or implicitly did you
+see anything about performance-based uh
+how to what extent was that defined
+discussed test. Um I I guess in some of
+the feedback that we've gotten on the
+guidance document, uh it seems that like
+separating out performance-based uh it
+seems a little bit fuzzy at times. Um
+and so interested to see if if you're if
+you have any insights from from the
+study that you've conducted.
+>> Yeah. So that it it's um treated totally
+separately uh which is interesting um
+particularly in DOE space uh there's not
+they usually
+those are copied by even two separate
+standards so they're they're not even
+they're not even held under the same
+area. Um so there there is very little
+about uh performance-based in standard
+3009.
+Um, I think it's interesting to see that
+that's something. So, so I did notice in
+the guidance document that it quotes the
+NRC several times. Um, and I think it's
+just something that is moving ahead
+faster in guidance for uh, NRC side of
+the house, not just reactors because I
+think it is for nonreactor
+implementation as well, but um, DOE just
+hasn't really signed on to any of this
+as much yet. Um although I do know that
+they're becoming more aware. Um I've
+seen it at least that they're
+participating and and getting involved a
+little bit more, but I don't think
+they've made the change in any of their
+directives yet.
+>> Great. Yeah. Thanks. So I think that'll
+be a very interesting and and ripe area
+for exploration as we look at the
+guidance document. Dennis, uh did you
+want to go ahead?
+Sorry, I'm on two devices here and I had
+to figure out which one to unmute. So,
+uh although I can put video on one and
+and audio on the other.
+uh you mentioned harmonization uh IEA uh
+and um international harmonization
+effort um in the area of a risk informed
+um you know we didn't publish a lot in
+in that area but the general conclusions
+were that for a while because the US
+experts like myself and others have been
+working with the IEA on the base
+methodology for how to do risk
+assessment the methodologies for
+performing the risk risk assessment that
+underlies the risk informed portion of
+it is is harmonized and we use very
+similar methods and very similar terms
+and so on. But uh the the current effort
+right now that uh they're trying to do
+this related to harmonization is the
+update of all of their standard safety
+standards to to account for non-
+lightwater reactors.
+um we're we're we're we just gave up on
+that that there's just no way because of
+partially because of terminology because
+the use of the word graded approach and
+other other terms like that and and
+because the methodology for doing safety
+assessment is so differ different and
+they have a very formal defense and
+depth program for example that's much
+different than what the US has or Canada
+or others and so there is no
+harmonization on any sort risk informed
+performance based aspect of things just
+on the underlying uh P methodology. So
+um you brought up harmonization but
+there I the messy uh harmonization e
+effort that's uh it's just not going to
+it's going to go it's it's trying to
+harmonize right now individual standards
+like mechanical standards electrical
+standards standards civil and to make
+sure that we understand how they you
+know let's say the vessel standard looks
+like from one place to another how they
+compare how they differ and can we fix
+it. Um, but as far as risk for reform
+forms based, that's not it's not going
+to be anything in that area anytime in
+the foreseeable future.
+Hope that helps.
+>> It does. Yeah. Thank you. And that makes
+sense. I I think uh like I said, it it's
+a very significant difference to try to
+overcome. So,
+thank you,
+>> Lindsay. Let me uh uh suggest uh
+something because you're working on the
+guidance document and uh of course we
+put in a lot of effort into the
+different parts of the guidance
+document. Uh if you look at appendix B
+of the guidance document, you'll see a
+bunch of definitions
+and those definitions have been taken
+out of a a commission uh document that
+is the NRC at the highest level uh at
+the commission level issued a document
+that uh uh I I think tried in its day to
+achieve what um what you are trying to
+accomplish which is you know at least
+put forward a standard set of uh
+attributes
+associated with each of these terms and
+you know identify the specific
+attributes. So it seems to me if we want
+to take that approach then we have to
+begin by saying that hey since we can't
+agree on the meanings of all these terms
+we will at least agree that you know
+some uh institutional body you know some
+uh somebody has the authority to sort of
+lay down the axiomatic rules associated
+with the meaning and so uh you know what
+the commission said in this document SRM
+toki 98144
+uh you know is uh is part of appendix B
+of the guidance document. So it it seems
+to me one approach you might think about
+is um you know uh if if we all uh in
+relation to nuclear safety adopt what
+the commission has said uh it it should
+make life a little bit easier. Uh I I I
+don't know do you have any thoughts on
+whether that would be easier or not?
+Yeah, I think so. I think it would be I
+I think we just have to find a starting
+point. So, I'm I think we can propose uh
+whatever starting point makes sense and
+know that
+if if that was a commission document, uh
+the Secretary of Energy and the
+Department of Energy might immediately
+not love it. But, um, I I think a
+starting point is really what's going to
+kick off the effort. And so, uh, yeah, I
+I I think it's a great Thank you for
+pointing it out. And I think it's a good
+good place to look.
+>> Yeah, I I I'll be glad to help you uh
+along those lines, you know, so uh keep
+me in mind. Thank you.
+>> Wonderful. Thank you.
+And so, yeah, just to kind of repeat uh
+and amplify Lindsay's request there
+towards the end, uh we are certainly
+looking for volunteers to uh provide
+some insight and to kind of weigh in and
+and support the the effort to make sure
+that the the RP3C guidance document is
+as useful and as used as possible. Um,
+I've got uh kind of one more comment and
+then another request and then uh I'll
+I'll wait for any other uh maybe one
+more question to beat the buzzer here
+and then we can uh we can wrap up. Um,
+okay. So, we did we did end up getting
+another one. So just uh before asking
+the last question Lindsay uh you had
+mentioned that within the DOE world uh
+the performancebased is addressed in in
+a separate DOE standard from risk
+informed uh Ronnie had mentioned that
+this does support kind of the or
+illustrate the concepts
+uh I'm sorry illustrate that the
+concepts of risk informed and
+performance-based are orthogonal al and
+independent meaning that they're
+complimentary but not necessarily
+related and so uh as a followup to that
+uh it would be interesting to know which
+DOE standard do you happen to know off
+the top of your head which one has the
+performance-based approaches addressed
+>> oh I think it's going to vary pretty
+widely depending on what the specific uh
+design criteria would be but I think
+order 420
+is probably a good place to start.
+>> Okay. Okay. And then oop, sorry. Go
+ahead.
+>> Oh, I was just gonna say that's more
+more about performance and less about
+the risk analysis side of the house.
+>> Okay. And then yeah, uh Ronnie, we can
+always we can always follow up uh later
+on with more specifics if if that would
+be useful. Uh and so I think uh the last
+uh question here before we uh we'll wrap
+up here is uh I think I think this is a
+a pretty good one to end on. So in your
+study when you were looking at the DOE
+and the NRC standards, does it seem that
+the DOE range is usually more relaxed
+compared to the NRC? I guess that could
+refer to, you know, the the consequence
+or the frequency bins and um could that
+perhaps be a cause of them being
+different? maybe phrased a little bit
+more generically. Um, you know, as you
+were looking at these and comparing
+them, did any sort of um reasons for the
+differences emerge or um I know that you
+had talked about kind of the history and
+just developing in in different um I
+guess petri dishes for lack of a better
+term. Uh certainly contributed to that.
+interested uh on on any insights to
+anything in addition to just the
+specific histories.
+>> Yeah. So, so what's interesting about
+the history um is that I I think 92 or
+93
+uh was the year that DOE did massive
+benchmarking with the NRC
+and they kind of um adopted a lot of NRC
+terminology and definitions over into
+DOE space. Um and so you know the DOE
+has technical safety requirements um the
+equivalent of tech specs. They have a
+USQ process
+um like the 5059 process in the NRC. So
+there there are similar things and I
+think the NRC used to call those things
+um USQs as well. They just that term has
+kind of died out. So I think it is
+mostly because they have just grown into
+in separate petri dishes. Um, so DOE
+from '92 till now kind of took what they
+had taken from the NRC and made it their
+own. Um, and then NRC was obviously
+growing and developing separate from
+that uh at the same time. So I think
+that the way that they've gotten further
+apart probably than they were in the
+early 90s um just based on growing
+separately.
+>> Yeah. No, I think that makes
+>> the same. Yeah. Yeah. I was just going
+to say in the end the goal is the same
+which is um to provide a safe risk
+envelope for the person who's trying to
+operate the facility.
+>> Yeah. And and I mean we're definitely
+living in a interesting time. you know,
+Pride mentioned it at the top that the
+the draft wording for part 53 has come
+out and there's there's some additional
+content expected to uh come out from the
+NRC in the upcoming weeks and uh you
+know the Office of Nuclear Energy just
+uh did some some pretty substantial
+updates to to some of their guidance.
+So, it will be interesting to see how
+all of that plays into uh working on the
+the guidance document. So, first of all,
+Lindsay, thank you. Uh as you can tell
+from all of the questions, uh I think
+this was uh one of the longer uh one of
+the the longer sessions that we've had
+for questions and there's still things
+coming into the chat. So, uh, I think
+it's a a pretty much a a foregone
+conclusion that we will have you back,
+uh, before too long to, uh, continue
+talking about this and and get updates
+on on your prog progress working with
+Dr. Harka. Um, in addition to that,
+thank you everybody for participating
+the this was a a great conversation
+today and we will uh look forward to
+keeping this going. And so just to uh
+put it on your radar, uh same time, same
+place, the uh last Friday of April,
+which I believe is the 24th, we've got
+uh Larry Perkins from the Department of
+Energy lined up to come and chat a
+little bit more about how DOE standards
+and uh that process is is um conducted.
+So, you know, we might be able to get a
+little bit more insight and uh hopefully
+apply some of the lessons learned and
+and the experience to what we're doing
+here at ANS. So, with that, uh thank you
+again, Lindsay, and thank you to the
+audience. I hope everybody has a great
+weekend and uh we will see you before
+too long.
+Bye-bye.

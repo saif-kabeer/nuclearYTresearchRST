@@ -1,0 +1,326 @@
+YouTube transcript
+Video ID: zL48IaE9PV8
+Language: en
+Captions: auto-generated
+
+[0:11] Okay, hello everyone. My name is
+[0:13] Chanyong Kim, who is the PhD student in
+[0:15] Ulsan National Institute of Science and
+[0:17] Technology in South Korea. And today I'd
+[0:20] like to have presentation about the
+[0:22] seismic fragility analysis of nuclear
+[0:24] reactor concrete containment considering
+[0:26] acoustic emission.
+[0:28] So, this present presentation will
+[0:30] follow the orders as shown in here. And
+[0:33] I'd like to start from the introduction.
+[0:35] So, for the seismic fragility analysis
+[0:38] of the structure in nuclear power
+[0:39] plants, the guidelines suggested by
+[0:41] Electric Power Research Institute have
+[0:43] been used for many decades.
+[0:45] And for the containment structure, the
+[0:47] shear strength equation suggested by
+[0:49] Umakoshi in 1981 is commonly used.
+[0:52] So, in this method, the nonlinear
+[0:54] behavior of the containment structure is
+[0:56] simplified using effective shear area or
+[0:59] the inelastic energy absorption factor.
+[1:01] So, in recent studies, many researchers
+[1:03] have been conducted nonlinear time
+[1:05] history analysis and tried to using
+[1:07] appropriate damage index such as damage
+[1:09] parameters or the drift level of the
+[1:11] structure.
+[1:13] And in current guideline, it is
+[1:15] suggested that the concrete compressive
+[1:17] strength increase by time should be
+[1:18] considered for the assessment. However,
+[1:20] the evaluation guidance for the
+[1:22] degradation in the concrete is not
+[1:23] enough.
+[1:25] And in 2010, the symptom of
+[1:27] alkali-silica reaction was firstly
+[1:28] reported in Seabrook plant. So, it is
+[1:31] well known that the expansion and
+[1:32] microcracks due to the alkali-silica
+[1:33] reaction could decrease the structural
+[1:35] capacity.
+[1:37] So, this study is focused on conducting
+[1:39] seismic fragility analysis with the
+[1:41] appropriate damage index for the
+[1:42] containment structure and also try to
+[1:44] evaluate the effects of alkali-silica
+[1:45] reaction on the containment structure.
+[1:48] So, next chapter is about the finite
+[1:50] element model and the ground motion. So,
+[1:52] the target target structure is the
+[1:55] containment structure of the nuclear
+[1:56] power plant in typically used in the
+[1:58] Korea. And OpenSees version 3.3 is used
+[2:02] for the analysis.
+[2:03] So, for the configuration, we used
+[2:05] multi-layer shell element developed by
+[2:07] Wen and Yu et al. 2015.
+[2:10] And this element using multi-layer shell
+[2:12] section which is composed of several
+[2:13] layers for the concrete and
+[2:14] reinforcement. So, for the concrete
+[2:17] constitutive model, we used plane stress
+[2:19] user material developed by same authors
+[2:21] for the shell element. And it is
+[2:23] composed of tension damage model of
+[2:25] Roland and compression damage model of
+[2:27] Mazars.
+[2:30] to validate this finite element model,
+[2:32] we tried to compare with the
+[2:33] experimental result of Kato et al. at
+[2:35] 1981. And this experimental result is
+[2:38] used for the reference
+[2:39] for the shear strength equation in the
+[2:41] current guideline.
+[2:43] So, we tried to using
+[2:45] we tried to develop the cyclic analysis
+[2:48] result and tried to compare with the
+[2:49] experimental result as it shown in the
+[2:51] right figure.
+[2:52] So, in terms of the relation between the
+[2:54] drift level and the average shear
+[2:55] stress,
+[2:56] the analysis results are well matched
+[2:58] with experimental result and we decided
+[3:00] this element model has invalidity.
+[3:04] Thereafter, we tried to develop the
+[3:05] input ground motion. So, at first, we
+[3:07] conduct spectral matching process and
+[3:09] thereafter we select 30 30 earthquake
+[3:13] time history sets.
+[3:15] So, the target response spectrum is the
+[3:17] response spectrum suggested by
+[3:18] NUREG/CR-0098.
+[3:21] And the ground motion selection is based
+[3:23] on the SRP 3.7.1 guideline,
+[3:26] which was which was suggested about the
+[3:29] ground motion incoherence.
+[3:32] Next is about the alkali-silica reaction
+[3:34] model. So, as it forementioned, the
+[3:36] symptoms of
+[3:37] alkali-silica reaction was firstly
+[3:39] identified during the license renewal of
+[3:41] the Seabrook plant around 2012.
+[3:44] And actually, the alkali-silica reaction
+[3:45] is the reaction between the siliceous
+[3:47] aggregate and the alkali contents in the
+[3:49] cement. So, it it will make the
+[3:51] alkali-silica reaction gel,
+[3:53] which will absorb the water. And this
+[3:55] water imbibition will result in
+[3:56] expansion and microcracks. So, finally,
+[3:59] the concrete
+[4:00] material properties will be decreased.
+[4:03] So, many
+[4:05] many constitutive model have been
+[4:06] proposed to simulate this behavior. And
+[4:08] in this study, we
+[4:11] adopt adopt the model suggested by
+[4:13] Saouma and Hariri et al. 2006.
+[4:15] So, in this model, the ASR strain is
+[4:18] defined as the function of time,
+[4:20] temperature, humidity, stress state, and
+[4:22] activation energy.
+[4:24] So, we tried to combine this model with
+[4:25] the plane stress user material, which
+[4:28] also tried to input the calculation of
+[4:30] alkali-silica reaction expansion and
+[4:32] degradation due to expansion.
+[4:34] So, there- thereafter, we tried to
+[4:36] validate this model with the
+[4:37] experimental results from the other
+[4:39] researchers. So, this is the
+[4:42] experimental result of Gautam et al.
+[4:43] 2016.
+[4:45] And firstly, we tried to compare the
+[4:47] result and calibrate the parameters with
+[4:50] the cube specimen with a no confinement.
+[4:54] So, we calibrate the latent time
+[4:56] parameters, characteristic time
+[4:57] parameters, and the maximum volumetric
+[4:59] strain as it presented in this slide.
+[5:02] And tried to using same parameters for
+[5:04] the other specimen with different
+[5:06] confinement condition for the uniaxial
+[5:08] confinement or the biaxial confinement.
+[5:11] So, the evolution trend and distribution
+[5:13] of the strain in each direction is
+[5:15] similar with the experimental result.
+[5:17] And finally, we tried to compare the
+[5:19] analysis result with the
+[5:21] report about the Seabrook plant.
+[5:24] So, actually, we do not we do not know
+[5:26] exactly about the geometry of the
+[5:27] Seabrook plant and some reinforcement
+[5:29] detail of the Seabrook plant. So, just
+[5:31] using the same finite element model for
+[5:33] the Korean nuclear power plants, but
+[5:36] just tried to compare with compare the
+[5:37] strain level with the reported value.
+[5:40] So, in the analysis result, as you can
+[5:43] see, the strain in the meridional
+[5:45] direction, which means the vertical
+[5:47] direction, is about 0.01148%
+[5:50] in the
+[5:51] first floor. And for the hoop direction,
+[5:53] it is about 0.0070%
+[5:55] in the first floor. So,
+[5:57] there is some little bit difference with
+[5:59] the reported value.
+[6:01] But, we decided this level is very
+[6:04] similar and tried to using this for the
+[6:06] further analysis.
+[6:08] And in terms of the
+[6:10] maximum base shear, it is decreased
+[6:12] about 4.3%
+[6:14] and drift at the maximum base shear is
+[6:16] decreased about 14% when the
+[6:18] alkali-silica reaction is considered.
+[6:21] Next is about the fragility analysis
+[6:23] method. So, in this study, we using the
+[6:28] method suggested by EPRI
+[6:30] 1003959 guideline, the study of Cheddar
+[6:33] et al. 2008, which was dealing with the
+[6:35] fragility analysis on CANDU containment
+[6:36] structure.
+[6:38] So, in this method, the uncertainties of
+[6:41] parameters are considered using
+[6:43] logarithmic standard deviation. And EPRI
+[6:45] guideline suggested about some reference
+[6:47] value for the
+[6:49] standard deviation. So, in this study,
+[6:51] we just considering about the
+[6:53] uncertainties in damping, frequency, and
+[6:55] the concrete compressive strength.
+[6:57] So, Latin hypercube sampling method is
+[6:59] applied to develop the fragility
+[7:01] analysis sets.
+[7:03] And next is about the estimation of the
+[7:05] uncertainties of seismic demands. So, in
+[7:07] this step, we using 30 earthquake time
+[7:10] history sets and using finite element
+[7:12] model. But, for this model, we set all
+[7:15] the
+[7:16] parameters as the median value. So, we
+[7:18] assume that the analysis results are
+[7:20] only affected by the randomness of
+[7:22] earthquake.
+[7:23] And in next step, we tried to estimate
+[7:25] the uncertainties of seismic capacity.
+[7:27] So, we combine 30 earthquake time
+[7:29] histories with the finite element model
+[7:31] analysis sets
+[7:33] developed by Latin hypercube sampling.
+[7:35] And in this step, we assume that the
+[7:37] seismic capacity is only affected by the
+[7:39] uncertainties of structural parameters.
+[7:42] And next is about the consideration of
+[7:44] alkali-silica reaction. So, actually,
+[7:45] the ASR model we developed is not yet
+[7:48] fully validated for the dynamic
+[7:49] analysis.
+[7:50] So, instead, we just modifying the
+[7:52] material properties a little bit
+[7:54] and tried to modifying the changing
+[7:57] material properties.
+[7:59] So, the
+[8:01] fragility curves will be developed by
+[8:02] the following equations in this slide.
+[8:06] And next is about the result and
+[8:07] discussion. So,
+[8:09] when the alkali-silica reaction is not
+[8:10] considered, the seismic demands are
+[8:13] could be expressed as a polynomial
+[8:15] polynomial fit in this slide.
+[8:17] And the maximum and the maximum drift at
+[8:19] the horizontal direction is assumed to
+[8:22] be the seismic demand in this study. So,
+[8:24] beta from our results are is about
+[8:26] 0.1833.
+[8:30] Next is about the seismic capacity. So,
+[8:33] in the left figure, we can see that
+[8:35] the drift level is still increased
+[8:37] as the PGA increase. But, in the right
+[8:40] figure and the middle figure, you can
+[8:42] see the drift level at the maximum base
+[8:44] shear is not increased beyond the
+[8:46] certain PGA level. So, we assume that
+[8:48] the maximum drift at the maximum base
+[8:49] shear cycle could be used as the some
+[8:51] index for the seismic capacity.
+[8:54] And we tried to using this index for the
+[8:56] fragility analysis. So, the median
+[8:58] seismic capacity at the drift level is
+[9:00] about 0.4405%.
+[9:03] And beta from our results is about
+[9:05] 0.3294.
+[9:07] So, it is close to the generic value of
+[9:09] 0.32 suggested by Cheddar et al. 2008.
+[9:14] Thereafter, we tried to estimate the
+[9:16] uncertainties of seismic demand and
+[9:17] seismic capacity when the alkali-silica
+[9:19] reaction is considered. So, the median
+[9:21] seismic demands are
+[9:23] could be expressed as polynomial fit in
+[9:25] this slide. And beta from our results is
+[9:27] about 0.2093.
+[9:31] Thereafter, the median seismic capacity
+[9:33] is estimated estimated by the same
+[9:36] damage index, which I which I have
+[9:38] talked before. And the drift level is
+[9:40] about 0.4067%.
+[9:43] So, it is decreased about 10%. And beta
+[9:46] from our results is about 0.2843.
+[9:49] So, by using these
+[9:51] beta values,
+[9:53] we developed the fragility fragility
+[9:55] curves and tried to develop I try to
+[9:57] compare it with
+[9:59] So, the median capacity for the
+[10:01] containment structure when the AS
+[10:02] correction is considered is
+[10:05] increased about 20%
+[10:07] when the AS correction AS correction is
+[10:09] not considered.
+[10:11] So, this is the conclusion. So, when in
+[10:13] the in the AS analysis for containment
+[10:16] show that the strain level is lower than
+[10:18] 0.015% in both hoop and meridional
+[10:21] directions.
+[10:22] So, this level is similar with the
+[10:24] reported value from the Seabrook plant
+[10:26] which which was program which was
+[10:29] reporting about 0.013% in both
+[10:31] direction.
+[10:32] And in the static sec in the in the
+[10:35] cyclic lateral load analysis after the
+[10:37] AS analysis
+[10:38] the containment showed the maximum ratio
+[10:41] and the drift at this point is decreased
+[10:43] about 4.3% and 14% respectively.
+[10:47] So,
+[10:49] when we when we when we try to use the
+[10:51] damage index based on the
+[10:53] drift
+[10:54] the median capacity of the containment
+[10:55] structure is about 3.279g and Huckle is
+[10:59] about 1.407g which was very similar with
+[11:02] the
+[11:03] previous reported value.
+[11:05] And the median capacity decreases about
+[11:08] 12% when the effects of AS correction is
+[11:10] considered as changing material
+[11:12] properties. So, in future works we try
+[11:14] to using the develop AS model and try to
+[11:18] develop the fragile curves with that
+[11:20] model.
+[11:21] So, this is the end of presentation and
+[11:23] and thank you for all the attendees in
+[11:26] this presentation.

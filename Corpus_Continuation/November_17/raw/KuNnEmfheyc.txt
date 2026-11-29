@@ -1,0 +1,1397 @@
+YouTube transcript
+Video ID: KuNnEmfheyc
+Language: en
+Captions: auto-generated
+
+[0:00] Okay, great. Thank you, Emily. Um hi
+[0:02] everyone. Thank you so much for joining
+[0:04] us tonight for this exciting webinar. Um
+[0:07] our guest this evening is Assil Halimi.
+[0:10] He is a PhD candidate in the Nuclear
+[0:12] Science and Engineering Department at
+[0:14] MIT, and he's the co-president of the
+[0:16] American Nuclear Society Student
+[0:18] Section, also at MIT.
+[0:21] Uh he graduated from the University of
+[0:23] Lyon, France in Mathematics and
+[0:26] Economics in 2018 and has two engineer's
+[0:29] degrees uh from places that I'm going to
+[0:31] mispronounce cuz I don't speak French
+[0:33] very well. Uh one is in a degree in
+[0:35] Electrical Engineering from the Institut
+[0:38] National des Sciences Appliquées and uh
+[0:42] in Nuclear Engineering in 2019 from the
+[0:45] Institut National des Sciences
+[0:49] et Techniques Nucléaires.
+[0:51] Uh and before joining the graduate
+[0:53] program at MIT, he worked as a core
+[0:55] physics engineer uh at a company that
+[0:59] operates Belgian nuclear power plants.
+[1:01] And he's also interned at several
+[1:03] organizations around the world in
+[1:05] Africa, Europe, and the US working on
+[1:08] many different technology applications
+[1:10] like aircraft, electric propulsion, oil
+[1:14] and gas distribution, and turbine
+[1:16] maintenance, uh and system design
+[1:18] platforms and education. Um and I have
+[1:21] been looking forward to this
+[1:22] presentation for a while because um as
+[1:24] some of you who are on this call know,
+[1:26] we we give these presentations about
+[1:29] climate and health, and when we get to
+[1:31] the section at the end about the
+[1:32] solutions, I always give a shout-out to
+[1:35] our engineering colleagues who are
+[1:37] saving the world for us. But when I get
+[1:39] to my one slide about nuclear
+[1:41] engineering and science, I'm not really
+[1:44] sure what I'm talking about. So, I'm
+[1:46] really looking forward um to Mr.
+[1:48] Halimi's presentation tonight. Uh thanks
+[1:51] so much, everyone, for joining us. Um
+[1:53] and please feel free to put uh questions
+[1:55] in the chat as we go, and we'll um call
+[1:58] them out at the end Uh um or um
+[2:02] uh um or maybe I'll call on you and have
+[2:04] you uh read your questions yourselves if
+[2:06] you like. So, thank you very much.
+[2:10] Take it away.
+[2:13] Thank you. Thank you, Deborah. Thank
+[2:15] you, Emily for organizing these
+[2:17] sessions.
+[2:18] I think uh climate change is um a
+[2:21] multi-dimensional challenge and you
+[2:23] bringing the societal part and the
+[2:25] technical part together is uh an
+[2:28] important task. Thank you.
+[2:30] Um I'm going to share my screen.
+[2:33] Um
+[2:42] I hope everyone can see my screen and
+[2:45] can hear me well.
+[2:47] Yep.
+[2:48] Yeah. So, the topic I wanted to talk
+[2:50] about today is uh nuclear engineering
+[2:53] and energy and how that related to
+[2:56] climate change and sustainability. But,
+[2:58] just before starting
+[3:01] I wanted
+[3:02] I wanted to make a disclaimer uh
+[3:05] regarding the opinions expressed in this
+[3:07] presentation represent only those of the
+[3:10] the presenter uh and not those of the
+[3:12] organizations I work for or I represent
+[3:15] uh specifically MIT and the American
+[3:17] Nuclear Society.
+[3:22] So, I'm going to start with the news.
+[3:25] You probably see every day um or
+[3:29] regularly how we
+[3:31] uh
+[3:31] break new records in terms of
+[3:33] temperatures measured uh around the
+[3:36] globe. And uh here the one I'm reporting
+[3:39] is one of July uh 2023 and you can see
+[3:43] that we have 1.2
+[3:46] °C above the baseline period. So, when
+[3:48] we say
+[3:50] uh let's limit climate change to 1.5 to
+[3:53] 2° C. It's compared to certain baseline
+[3:56] period. And here it's uh represented as
+[4:00] the period between 20 uh 9 uh 1950 and
+[4:05] uh 1980. And sometimes we use the time
+[4:08] period that is before the industrial
+[4:10] industrial revolution in order to talk
+[4:13] about temperature increase induced by
+[4:16] human activity.
+[4:18] And so, why why do we care uh about uh
+[4:21] this temperature temperature of the
+[4:22] globe? Uh first, what we care about is
+[4:25] not the temperature that we measure
+[4:26] every day. Uh and that's kind of the
+[4:29] distinction between uh climate and
+[4:32] weather. Uh what we care about is the
+[4:34] average temperature around the globe and
+[4:36] how is that evolving? And um
+[4:40] Earth is located at the certain location
+[4:43] uh from uh in the solar system from the
+[4:46] sun and receives a certain amount of
+[4:48] heat. Uh and it it's located uh at this
+[4:52] position where the heat flux is such
+[4:55] that it is uh uh suitable for uh life uh
+[5:00] to thrive. Uh however, that's not
+[5:03] enough. If we look at the moon, which is
+[5:05] just next to Earth,
+[5:07] and uh the moon does not have an
+[5:09] atmosphere, the temperature at night is
+[5:12] minus 208 Fahrenheit, and the
+[5:14] temperature during the day is 250
+[5:17] ° Fahrenheit. So, you need more than
+[5:19] just the location, you actually need
+[5:22] that thick layer around your planet in
+[5:25] order to ensure that you have a
+[5:26] temperature
+[5:27] uh that is uh homogeneous and that is
+[5:30] suitable for life and more specifically
+[5:32] human life.
+[5:34] So, um
+[5:35] I'm going to talk a little bit about how
+[5:37] humans will change the composition of
+[5:39] this layer of atmosphere that is around
+[5:42] the surface of the Earth. And what we
+[5:44] talk about is the mostly is greenhouse
+[5:47] effect, which is this ability of this
+[5:50] atmosphere to trap the heat uh
+[5:53] in in the
+[5:55] on Earth's surface. And it does that
+[6:00] thanks to the the property of some gases
+[6:02] that we call greenhouse gas
+[6:05] gases. And
+[6:07] humans
+[6:09] mostly emits carbon dioxide
+[6:14] which is one of these gases, but also
+[6:16] emits methane and you have nitrous oxide
+[6:20] and F gases.
+[6:22] But you can see that in terms of the
+[6:24] share, a carbon dioxide represent about
+[6:26] three quarters.
+[6:28] And that's why that's our primary
+[6:30] target. But we should not forget that
+[6:32] about a quarter of these greenhouse gas
+[6:35] emissions is are also contributing and
+[6:39] we should not consider solutions that
+[6:41] will target reducing carbon dioxide and
+[6:44] at the same time increasing other
+[6:46] emissions.
+[6:48] The second part I wanted to show is how
+[6:52] do we split the emission of these
+[6:55] greenhouse gases
+[6:57] based on the different activities
+[6:59] of humans. So we have electricity and
+[7:02] heat production about a quarter,
+[7:04] agriculture, forestry,
+[7:06] buildings, transportation, industry, and
+[7:09] other energy uses. So that's kind of
+[7:12] similarly shared between these different
+[7:14] sectors. But if we look at each sector,
+[7:17] the industry uses energy, transportation
+[7:20] uses energy, buildings use energy in
+[7:22] order to construct them. So if we look
+[7:24] actually at what's the share of energy
+[7:28] within all these these sectors,
+[7:30] it is about three quarters. And that's
+[7:33] why when we try to look at greenhouse
+[7:36] gas emissions, we look at energy as the
+[7:39] first target because it represent these
+[7:42] three quarters of all emissions.
+[7:46] Now
+[7:48] Now the what we want I wanted to show is
+[7:51] uh
+[7:52] how the greenhouse gas emissions are
+[7:55] distributed between countries. Uh so we
+[7:57] have
+[7:58] uh this is a 2014 data.
+[8:01] Uh um we have China about 30%, United
+[8:04] States 15%, EU about 10%,
+[8:08] uh and then India and other uh countries
+[8:11] other developing
+[8:12] uh countries. And you can see that
+[8:16] just targeting uh or trying to solve the
+[8:18] problem by using emissions of one
+[8:20] country is not enough.
+[8:22] Um uh and more
+[8:24] uh
+[8:25] we have to emphasize also the fact that
+[8:28] uh
+[8:29] developing countries will occupy a
+[8:31] larger share
+[8:32] of this pie. And therefore uh trying to
+[8:36] figure out a solution for climate change
+[8:38] will uh certainly uh require
+[8:42] uh
+[8:43] global cooperation between several
+[8:46] countries uh and not just one.
+[8:50] Um
+[8:51] now I wanted to clarify some of the
+[8:53] concepts and dynamics related to energy.
+[8:55] And uh uh
+[8:57] first plot that I show here is uh
+[9:01] the decomposition of the sources of
+[9:03] energy or what we call the primary
+[9:05] energy. And you can see that first we
+[9:07] can get petroleum, natural gas,
+[9:09] renewable energy, coal, and nuclear
+[9:12] straight from nature. And then on the
+[9:15] right side you can see the different end
+[9:17] use uh
+[9:19] that's
+[9:20] uh actually represent how do we see
+[9:22] energy in our everyday life. We see it
+[9:24] as transportation, we see it as
+[9:26] industry, we see it as applications in
+[9:28] our residential activities or commercial
+[9:31] activities.
+[9:32] Sometimes uh some of this energy comes
+[9:34] straight from the primary energy.
+[9:36] Example, if take the gas from petroleum
+[9:40] that is refined, you take that and then
+[9:43] fill your tank and drive your car. But
+[9:46] in some situations,
+[9:48] uh you don't use energy straight from
+[9:50] the source or you don't use the primary
+[9:52] energy, but you go through what we call
+[9:53] an energy vector like electricity.
+[9:57] And therefore, what you have to question
+[9:59] is where does your electricity come from
+[10:03] or what's the primary source of that
+[10:05] electricity?
+[10:07] Um so, in some cases, if your
+[10:09] electricity is generated by natural gas
+[10:13] uh or petroleum, then uh your carbon
+[10:15] emissions are still high. If it is
+[10:17] generated by nuclear or renewable
+[10:20] energy, in that case, your electricity
+[10:22] is clean and and and and you can
+[10:26] uh drive your electric car uh um
+[10:30] knowing that the effect on the
+[10:32] environment is not uh
+[10:34] is not that uh
+[10:35] that bad.
+[10:38] Uh the second plot that I wanted to show
+[10:40] here on the right is how this primary
+[10:42] energy I was talking about it had
+[10:44] evolved since the '50s in the US. Uh
+[10:47] more specifically, its production in the
+[10:50] US since the '50s. And you see here the
+[10:53] decomposition of this primary energy. Uh
+[10:55] we have coal in blue, we have natural
+[10:57] gas, crude oil, natural gas plant
+[11:00] liquids.
+[11:01] And these, compared to nuclear and
+[11:04] renewables, which includes
+[11:07] hydropower, uh these carbonized sources
+[11:11] uh represent roughly 70 to 70% of the
+[11:14] total
+[11:16] in the US. And the challenge of the
+[11:18] coming uh 30 years is to bring this this
+[11:22] share to zero or to some value that is
+[11:24] around zero if we account for some uh
+[11:27] carbon sinks uh or carbon capture. But
+[11:30] we know that
+[11:32] the the
+[11:33] of the decrease is uh is is significant
+[11:36] and we have to bring it to
+[11:39] a much lower levels and the dynamics
+[11:42] that have to take place are
+[11:45] way different than what we have seen in
+[11:47] the past.
+[11:55] Now I wanted to talk about nuclear
+[11:57] energy more specifically and clarify
+[12:00] some of the concepts. So we get energy
+[12:03] from nuclear
+[12:05] starting from three different reactions.
+[12:08] The first one is fission where you take
+[12:11] a large heavy atom like uranium 235 and
+[12:14] then use a neutron and you split into
+[12:17] two fission products and in that process
+[12:21] you release some binding energy.
+[12:24] Fusion is kind of the reverse. You take
+[12:26] two light elements like deuterium and
+[12:28] tritium
+[12:29] and then you fuse them to create a
+[12:31] heavier element and in that process
+[12:33] similarly you release binding energy.
+[12:36] And then third way of generating energy
+[12:38] is to use the radioactive decay of some
+[12:41] unstable elements like radium here
+[12:45] that decays to radon and in that process
+[12:48] it releases some small particle
+[12:51] like
+[12:52] positron or an electron or an alpha
+[12:54] particle.
+[12:57] Another feature of nuclear energy is the
+[13:00] fact that it has a very high energy
+[13:02] density compared to other
+[13:04] energy sources.
+[13:06] And you can see here that this funny
+[13:09] cartoon that shows um
+[13:13] how log scales are needed actually in
+[13:15] order to compare such discrepancy in
+[13:18] terms of energy density. This is
+[13:21] practically related to the four
+[13:23] fundamental forces of nature. And um
+[13:28] the nuclear uh fission, for example,
+[13:32] is related to the strong nuclear force
+[13:34] compared to other forces that are weaker
+[13:37] like gravity, like electromagnetism, or
+[13:40] the weak nuclear force.
+[13:43] So, what does that mean practically?
+[13:46] If we take power plants that generates 1
+[13:49] GW electric of power or 1,000 MW
+[13:52] electric power,
+[13:55] if you want to use coal, you will have
+[13:57] to use about 6,700 ton per day of coal
+[14:02] in order to operate that plant. For
+[14:04] natural gas, you have to use 3,700
+[14:08] ton per day in order to operate the same
+[14:11] the power plant with the same power
+[14:13] output. And then for nuclear fission,
+[14:15] all you need is 3 kg
+[14:18] of a fuel per day in order to generate
+[14:22] the same amount of power. So, that's
+[14:24] kind of gives you a practical idea of
+[14:28] how this energy
+[14:30] density comes to play.
+[14:35] Now, our first topic was climate change,
+[14:39] and so
+[14:41] in this plot I wanted to show how
+[14:44] the different energy generation
+[14:47] tools that we have
+[14:49] compared in terms of CO2 emissions. So,
+[14:51] here on the Y axis, you can see grams of
+[14:55] CO2 per unit of energy called kilowatt
+[14:58] hour.
+[14:59] And
+[15:01] our fossil sources like coal, biomass
+[15:04] co-firing, natural gas
+[15:07] have
+[15:08] a high level of CO2 per unit of energy
+[15:12] produced. And then if we look at other
+[15:14] sources like renewables, nuclear, this
+[15:17] value is low. We're talking about 12 g
+[15:21] CO2 per kilowatt hour. And this plot
+[15:24] takes into account all the CO2
+[15:26] emissions, not just on during operation,
+[15:29] but you have to consider
+[15:31] how much you emit during the
+[15:32] construction, during the mining, during
+[15:34] the transport, during the commissioning,
+[15:37] and the waste disposal.
+[15:40] Also, you can see that we talk always
+[15:42] about low-carbon sources. There are no
+[15:44] such zero-carbon sources cuz you have
+[15:48] somehow in the life cycle to go through
+[15:52] some process that will emit some CO2.
+[15:56] Now, um
+[15:58] I will talk about a material usage and
+[16:01] how much, in order to build or construct
+[16:04] your power plant, how much material you
+[16:06] have to mine
+[16:08] in in nature and therefore disturb the
+[16:11] ecosystems in order to construct your
+[16:13] power plant. You can see for some of the
+[16:16] renewable sources like solar PV, like
+[16:19] hydro, like wind, you have to use a
+[16:21] consequential amount of concrete,
+[16:24] cement, or steel.
+[16:27] Yeah, here the way the Y axis represents
+[16:30] the amount of material
+[16:32] per unit of energy.
+[16:34] And um
+[16:35] so by that same metric, if you look at
+[16:38] thermal power plants like coal, natural
+[16:41] gas, and nuclear, they have such a high
+[16:44] energy density that their power plant
+[16:46] will not consume as much concrete,
+[16:49] steel, and glass, etc.
+[16:53] But that's that's not a full story cuz
+[16:56] if you look at renewable sources, they
+[16:58] don't consume fuel. Practically, the sun
+[17:01] is always here, the wind is not always,
+[17:04] but most of the time here, the wind is
+[17:06] here, too.
+[17:08] But for our thermal plants, you have to
+[17:11] add the fuel and you have to mine that
+[17:13] fuel from nature. So, what we added here
+[17:15] is how much coal you need to mine in
+[17:17] order to
+[17:19] give the same unit of energy here. And
+[17:21] you can see we have plus 280 thousand uh
+[17:25] ton per terawatt hour. Uh that's
+[17:27] actually very high, even higher than the
+[17:31] upper limit of this scale. So, I just
+[17:34] added uh
+[17:35] uh an arrow here.
+[17:37] Uh same thing for natural gas, 160,000
+[17:40] ton per terawatt hour.
+[17:43] And that's also very high uh compared to
+[17:46] uh the limit of this plot. And then for
+[17:48] nuclear, uh the value is 125 ton per
+[17:52] terawatt hour. So, if we take into
+[17:54] account how much material you have to
+[17:56] mine either to construct a power plant
+[17:59] or to operate the power plant as fuel,
+[18:02] uh nuclear comes out to have
+[18:06] the lowest value.
+[18:09] Now, another another factor that is
+[18:11] important in order to compare different
+[18:14] uh sources
+[18:16] generating electricity. And here I just
+[18:19] simply took three uh
+[18:21] major sources, nuclear, solar, and wind.
+[18:25] And uh here this is kind of the
+[18:27] performance in space and time, or how
+[18:29] much space does it take to construct a
+[18:31] solar plant, wind uh power plant, or
+[18:34] nuclear power plant. And in order to
+[18:36] measure that, we talk about
+[18:39] uh uh
+[18:40] the power density uh per area, uh or uh
+[18:44] how much megawatt
+[18:46] electric can you generate given a square
+[18:49] kilometer
+[18:51] uh of area. And you can see for nuclear
+[18:52] is about megawatt electric per square
+[18:54] kilometer.
+[18:58] For solar and wind, these values are
+[19:00] much lower.
+[19:02] The energy density is is much lower. So,
+[19:04] you have to use a lot of space, and this
+[19:07] can be a problem if we look at uh
+[19:10] uh if we look at countries uh that uh
+[19:14] do not have uh as much space uh for
+[19:16] solar, uh that can be a concern.
+[19:19] Um, and same thing for wind uh to lower
+[19:21] extent if we consider the fact that
+[19:24] around those wind turbine we can have
+[19:26] some activities.
+[19:28] But a high number of them are not
+[19:30] actually allowed to take place around
+[19:32] the wind uh
+[19:33] turbines. The second factor is the
+[19:35] capacity factor or how much during a
+[19:38] year your producing electricity.
+[19:41] And if you can nuclear, 90% of the time
+[19:45] the power plant is generating
+[19:46] electricity during the day, during the
+[19:48] night. Uh, the only time it has to shut
+[19:51] down is to do the refueling or the
+[19:54] maintenance.
+[19:55] For solar and wind the capacity factor
+[19:59] is is is lower, uh less than 30% for
+[20:01] solar and less than 40% uh for wind. And
+[20:06] um that this is inherently due to the
+[20:08] fact that the sun is not always there
+[20:10] and the wind is not always there.
+[20:13] Uh, now uh I want to talk a little bit
+[20:15] about waste. Um, there is clearly uh
+[20:19] concern when we look at the public
+[20:21] opinions here in the US and
+[20:23] and in the world uh related to the waste
+[20:27] that is generated by nuclear power. And
+[20:30] uh this is a figure that shows uh
+[20:32] total projected global waste by 2050. It
+[20:36] was uh
+[20:38] uh produced by the International
+[20:39] Renewable Energy Agency. You can see
+[20:42] that uh solar and wind um
+[20:45] have uh some uh elements that will be uh
+[20:49] left in the environment uh that are
+[20:52] toxic, that are uh carci- carcinogenic
+[20:55] um and um
+[20:58] and therefore
+[21:01] we have uh compared to nuclear, we have
+[21:04] also a a of energy that generate the
+[21:08] this waste. And this is a high
+[21:11] motivation for these two sources to
+[21:14] consider recycling, which will
+[21:16] inevitably increase the cost. But if you
+[21:18] just consider the business model that is
+[21:20] applied today, uh solar and wind uh will
+[21:23] have much much higher waste and and
+[21:25] therefore uh
+[21:27] um impact on the ecosystems. So nuclear
+[21:31] um you can see here barely see uh
+[21:34] its share uh
+[21:35] in terms of
+[21:37] uh generated waste.
+[21:38] Uh and and one uh
+[21:41] uh interesting example that you probably
+[21:42] will remember after this presentation is
+[21:45] uh
+[21:46] if you take one person lifetime uh spent
+[21:48] fuel volume uh from nuclear nuclear
+[21:52] power plant, if this person uh would
+[21:55] have used only energy generated by
+[21:58] nuclear,
+[21:59] this amount of waste will be comparable
+[22:03] to the size of a glass.
+[22:05] And that's kind of uh the size of the
+[22:08] waste that you generate if you only use
+[22:10] nuclear.
+[22:14] Now um
+[22:15] this plot shows
+[22:18] uh the fatalities related to operating
+[22:20] power plants. And uh this is not a a
+[22:24] very uh
+[22:25] uh cheerful way of looking at uh how
+[22:29] different sources
+[22:30] produce uh energy. Uh we we we have to
+[22:34] take into account this in order to uh
+[22:36] compare different technologies. And you
+[22:39] can see that for coal uh
+[22:41] and more specifically in China, the
+[22:43] fatalities are much much higher. This is
+[22:45] due to um
+[22:47] uh respiratory diseases that are uh
+[22:50] induced by
+[22:52] uh dust and fine particles that are
+[22:54] generated by coal plants.
+[22:56] And then to uh lesser extent, we have uh
+[22:59] oil, biofuel, coal, other fossil fuels.
+[23:04] And then if we look at renewables and
+[23:05] nuclear, we have the lowest the lowest
+[23:08] values. Uh this this number here
+[23:10] includes
+[23:11] the accident of Chernobyl, which uh
+[23:14] reported uh
+[23:15] deaths related to
+[23:18] uh
+[23:19] the accident.
+[23:22] Another important aspect related to
+[23:26] nuclear is radioactivity. We worry about
+[23:28] a lot about how much dose we get, uh
+[23:32] this relationship with uh getting
+[23:34] exposed to radioactivity. We have to
+[23:37] remember that we are daily exposed to
+[23:39] radioactivity. And the way we measure
+[23:41] this is um
+[23:44] using units called millisieverts. And
+[23:47] what I'm reporting here is the annual
+[23:49] effective dose uh for different uh
+[23:53] for different professions.
+[23:55] And uh you can see here for medical,
+[23:57] aviation, nuclear power, uh industry,
+[23:59] education, etc.
+[24:01] And this number is actually not the
+[24:03] highest for nuclear workers. People who
+[24:06] receive on average uh the highest doses
+[24:09] are uh
+[24:11] the personnel working for aviation.
+[24:14] And uh keep in mind these figures. Uh if
+[24:16] you look at some locations around uh
+[24:19] Earth
+[24:20] uh that are naturally radioactive like
+[24:23] Denver in Colorado, we have annually on
+[24:26] average 12.4 millisieverts received by
+[24:29] the people living in the area.
+[24:33] Ramsar in Iran,
+[24:34] some people in that area receive uh
+[24:37] doses as high as 260 millisieverts
+[24:41] uh annually. And that was not correlated
+[24:45] to any increase of
+[24:48] cancer around the area.
+[24:53] The ISS on or the International Space
+[24:55] Station, people going there, they will
+[24:58] get 200 up to 400 millisievert.
+[25:01] And I just reported here the
+[25:03] recommendations that are
+[25:07] uh
+[25:08] recommended by the International
+[25:10] Commission for radiation protection.
+[25:13] For the general public, it's 1
+[25:14] millisievert annually. And then for
+[25:16] nuclear workers, it's maximum 20
+[25:19] millisievert annually.
+[25:24] Um now, I want to talk a little bit
+[25:26] beyond energy applications.
+[25:29] Other
+[25:30] applications of nuclear
+[25:33] science. And so, for energy, we also
+[25:37] in addition to generating electricity,
+[25:39] we can generate hydrogen, district
+[25:41] heating.
+[25:43] It is used for health care, for
+[25:45] diagnosis, therapy, sterilization,
+[25:48] insect control.
+[25:50] Uh it is used for transportation,
+[25:52] particularly for nuclear-powered ships.
+[25:55] In space missions, more specifically,
+[25:58] space missions that go beyond the Mars
+[26:00] orbit and cannot be powered for longer
+[26:04] times
+[26:05] by sun.
+[26:08] Agriculture, we use it for
+[26:11] for plant mutation. We use it for
+[26:13] fertilizers labeling, for food
+[26:15] irradiation. And then for the industry,
+[26:18] we have also plenty of uses. Tracers,
+[26:21] instrumentation, carbon dating.
+[26:23] Desalination desalination and consumer
+[26:26] products.
+[26:28] Consumer products, you can cite one, um
+[26:31] smoke detectors. Smoke detectors use
+[26:35] um
+[26:36] an element called americium 241. And
+[26:39] that element is actually a byproduct of
+[26:42] plutonium 241 that is generated in
+[26:45] nuclear power stations.
+[26:50] Uh now, a little bit of history. And I
+[26:53] wanted to talk about major accidents
+[26:55] that happened during the operation of
+[26:59] commercial commercial power plants.
+[27:01] And so, the first major one occurred in
+[27:04] the US, Pennsylvania, in March 1979.
+[27:09] And
+[27:11] TMI unit two that had experienced
+[27:15] partial core meltdown, and that started
+[27:18] from the event of losing
+[27:22] a feed water pump.
+[27:24] And then afterwards, the progression of
+[27:26] the accident had been allowed by
+[27:29] misinterpretation of instrumentation
+[27:31] signals, lack of understanding of
+[27:33] accident phenomenology,
+[27:36] and other factors.
+[27:38] And
+[27:39] so,
+[27:40] after that,
+[27:42] so the operator had managed to control
+[27:46] the the meltdown and restored the
+[27:49] cooling in the core. However, some
+[27:52] radioactivity was released was released
+[27:54] beyond the vessel and beyond the reactor
+[27:56] containment out to the atmosphere. And
+[28:00] so, just to give you an idea of how much
+[28:02] people had received during that event,
+[28:05] the people who were around the area had
+[28:08] received an average of 14 microsievert.
+[28:11] And if you go and get a chest X-ray, you
+[28:15] will have 32 microsievert.
+[28:18] And despite that, we had spontaneous
+[28:21] evacuation of 150,000 people from the
+[28:24] area.
+[28:29] The second accident occurred about seven
+[28:31] years after
+[28:34] TMI accident and
+[28:36] in the former Soviet Union.
+[28:39] And this was due to misconducted
+[28:42] operator test. Clearly, the operators
+[28:45] didn't have
+[28:47] any idea of how the physics
+[28:51] of the reactor um
+[28:53] um
+[28:54] uh
+[28:55] was was evolving during the accident.
+[28:58] And in addition to that, the design who
+[29:00] is by the way a very different than uh
+[29:04] the designs of nuclear reactors that we
+[29:06] built today or we build in the west
+[29:09] or operate in the west. And that design
+[29:12] had some weaknesses that uh
+[29:14] made the situation worse. And
+[29:17] uh created this power surge that led to
+[29:20] a steam explosion that destroyed the
+[29:22] reactor enclosure for for for this um
+[29:27] uh for this plant. Uh and the plant had
+[29:31] uh
+[29:32] the moderator for this plant was
+[29:35] graphite and that graphite was burning
+[29:38] for days. So many people had died trying
+[29:42] to extinguish that fire.
+[29:46] Uh the last accident or the last major
+[29:49] accident occurred in March 2011 in Japan
+[29:55] and it's
+[29:56] eastern coast.
+[29:57] And this occurred after an unprecedented
+[30:00] earthquake
+[30:02] that occurred
+[30:04] under the ocean. And that unprecedented
+[30:06] earthquake, think magnitude 9.1, had
+[30:09] generated a tsunami wave that was beyond
+[30:14] the design of the seawall that was
+[30:16] protecting the power plant. So water had
+[30:20] um
+[30:21] came into the plant and flooded
+[30:24] parts of the plant including
+[30:27] the building where the diesel
+[30:30] generators emergency diesel generators
+[30:33] were located. Uh therefore those diesel
+[30:36] generators were not able to provide a
+[30:38] heat sink to the plant and we had uh
+[30:42] three core meltdowns and four hydrogen
+[30:44] explosions
+[30:46] um in in in the power plant.
+[30:49] We had uh radioactive elements that were
+[30:51] released in the environment.
+[30:53] I and uh to note here, there is uh
+[30:58] no direct death had that had been
+[31:01] reported from the accident. Actually, uh
+[31:05] most of the people who died in the
+[31:07] Fukushima disaster were related either
+[31:10] to
+[31:11] the tsunami itself
+[31:13] or to the evacuation of uh over 160,000
+[31:18] people uh that lived around the area.
+[31:25] Um now back back to the present, and um
+[31:28] going to talk a little bit about
+[31:30] um
+[31:32] uh the situation of nuclear today in the
+[31:34] US more specifically, and we we see
+[31:38] today a growing consensus on the role of
+[31:41] nuclear uh energy in fighting climate
+[31:43] change. Actually,
+[31:45] uh a lot of figures are actually
+[31:47] supporting nuclear. We have Bill Gates
+[31:50] uh who uh publicly supports nuclear and
+[31:53] uh
+[31:54] has a startup called TerraPower uh
+[31:56] that's developing an advanced reactor uh
+[31:59] that we'll show um in few slides from
+[32:02] now.
+[32:03] Uh
+[32:04] last year, or I think this year, we've
+[32:06] seen the release of Nuclear Now, which
+[32:08] is a
+[32:09] uh documentary by Oliver Stone, who um
+[32:14] worked on de- deconstructing some of the
+[32:16] myths that were related to uh nuclear
+[32:19] and the misperception from from public.
+[32:22] Um
+[32:24] and politically speaking, we uh we see
+[32:28] uh an increasing support from uh both
+[32:31] parties in the US during the
+[32:33] uh last few years,
+[32:35] uh and and that kind of translates into
+[32:38] some of the policies that we are seeing
+[32:40] today. The Inflation Reduction Act has
+[32:43] uh several provisions for keeping the
+[32:46] current nuclear power plants operating,
+[32:49] but also investing
+[32:51] uh on uh deploying in new advanced
+[32:55] reactors uh in the US.
+[32:57] And then I just put some of statement of
+[33:00] uh figures
+[33:01] public figures in the Silicon Valley who
+[33:03] either support or invest uh
+[33:06] uh some of their uh money in in in
+[33:09] nuclear startups.
+[33:14] Um probably this is the most technical
+[33:16] slide. I'll just talk about
+[33:18] what's going on in nuclear power plant
+[33:20] kind of
+[33:21] uh
+[33:22] remove uh the dust on uh some of the
+[33:27] uh ideas that public can have uh around
+[33:30] what's going on in a nuclear plant. So,
+[33:32] in the world
+[33:34] uh most of the power plants, uh we have
+[33:37] about 460 commercial reactors. 90% of
+[33:41] them are either what we call PWRs or
+[33:43] pressurized water reactors or BWRs,
+[33:46] boiling water reactors.
+[33:48] And they are shown I I show them here,
+[33:51] and the way they operate is we have your
+[33:54] fuel that is located here. This is a
+[33:56] PWR, and then you pump water that will
+[33:59] cool your fuel,
+[34:00] and then take the hot water to heat
+[34:04] another water
+[34:05] uh tank that is called a steam generator
+[34:08] that will generate the steam, which
+[34:10] turns the turbine, and then turns the
+[34:12] generator to produce electricity.
+[34:15] Uh in the other design, which is the
+[34:17] boiling water reactor, we pump water
+[34:19] directly to the core, and then generate
+[34:22] the steam in the core, and then send the
+[34:25] steam directly to the turbine, turn the
+[34:27] turbine, turn the generator, and you
+[34:29] have electricity.
+[34:31] The difference between the two, you can
+[34:32] see that it's this component. It's
+[34:34] called the steam generator. In one case
+[34:37] we generate steam in this component and
+[34:40] the other case we generate steam
+[34:41] directly in the core.
+[34:44] So, both these types of reactors are
+[34:47] used for mostly generating electricity,
+[34:50] but we have cases where they have been
+[34:52] used for district heating, for
+[34:54] desalination,
+[34:56] and for isotope production for different
+[34:59] uses.
+[35:01] And now I
+[35:04] talking about today and and who's
+[35:06] building reactors, we see that mostly
+[35:09] Asian countries and China is leading the
+[35:12] race with
+[35:14] constructing several reactors and they
+[35:16] have plans for
+[35:18] tens of reactors in the coming years
+[35:21] and same thing for India, Republic of
+[35:23] Korea. However, in the US we've been
+[35:26] building only two nuclear reactors
+[35:29] recently and they will um
+[35:32] I think one start operating this year
+[35:34] and one will start by the
+[35:37] 2024.
+[35:40] These are the two units at Vogal in in
+[35:42] in Georgia. And
+[35:43] these units we're talking about
+[35:45] traditional large reactors and the US is
+[35:48] having is been having a hard time
+[35:51] meeting the budget and the schedule
+[35:54] regarding these units and that's why
+[35:57] we don't see many orders for
+[36:00] traditional large reactors in the US.
+[36:03] And so I'm going to talk a little bit
+[36:04] about this cost problem and
+[36:08] and
+[36:10] I will start by giving an example. This
+[36:12] is a natural gas power plant.
+[36:15] It's output is 1.6
+[36:17] gigawatts electric.
+[36:19] It takes 2.5 years to construct and
+[36:22] about 1.5 billion
+[36:25] uh
+[36:26] investment to build.
+[36:29] Uh, on the opposite side you have a
+[36:30] nuclear plant, Georgia Power, and it
+[36:34] takes
+[36:35] uh, for about uh, a little bit more of
+[36:38] power, it takes 10 years to construct
+[36:41] and a $32 billion
+[36:44] uh,
+[36:44] as an investment. Um, of course, for
+[36:47] nuclear compared to natural gas, the
+[36:48] fuel is much cheaper. So, we can allow
+[36:50] ourselves to have a plant that is 3x 4x
+[36:55] uh, more expensive. However, uh, if you
+[36:57] have a project of this size, it's kind
+[37:00] of stops the investors, stops the
+[37:03] utilities from taking such a huge risk
+[37:06] uh, when the size of a project is
+[37:08] approximately the size of the company
+[37:11] itself.
+[37:13] So, these are several reasons why
+[37:15] uh,
+[37:16] these reactors are not going
+[37:19] well in in in in in the US. So,
+[37:21] construction has started with little
+[37:23] design completed. We have lost
+[37:25] experience and non-consolidated supply
+[37:28] chain because we didn't build reactors
+[37:30] in years here in the US. The regula-
+[37:33] regulatory process
+[37:35] uh, is averse to design changes during
+[37:37] construction. And it has to be noted
+[37:39] that Fukushima accident occurred and had
+[37:42] uh,
+[37:43] implied some updates regarding the
+[37:45] design. So, that kind of
+[37:47] delayed further uh, the construction of
+[37:50] of of this plant. And an aggravating
+[37:53] factor which is labor productivity that
+[37:55] had decreased significantly in the West.
+[37:59] Where we've seen more productivity in
+[38:01] factories, but less and less
+[38:03] productivity
+[38:04] uh, in in in construction sites.
+[38:08] Now, I'm going to talk about
+[38:10] the solutions or what we think are the
+[38:12] solutions. And in the US, the approach
+[38:15] is to build smaller plants. When you
+[38:18] build a smaller plant, naturally your
+[38:21] construction time will decrease. You
+[38:23] will control the engineering and the
+[38:25] licensing uncertainty
+[38:27] by having this small project compared to
+[38:30] mega project with a high risk. And then
+[38:32] you reduce the management burden.
+[38:35] Uh, there is, uh,
+[38:37] related to the fact that you have a
+[38:38] smaller labor force and therefore you
+[38:41] can
+[38:42] have better control of of what's going
+[38:45] on on site. But also the idea here is to
+[38:48] shift some of the labor from the site to
+[38:51] the factories. So, some of the
+[38:53] components and the systems, instead of
+[38:57] doing the welding or the assembly on
+[38:59] site, we'll do it,
+[39:02] uh, on in factories where, um,
+[39:05] you have a better control of the
+[39:07] uncertainty of the and of the different
+[39:09] manufacturing processes.
+[39:11] Uh, of course, uh, there's no free lunch
+[39:15] and when you go from a large plant to a
+[39:17] smaller plant, you have to sacrifice
+[39:20] some of the economies of scale. And the
+[39:22] the economies of scale will touch your
+[39:24] capital cost, will touch your operation
+[39:27] maintenance cost, and to a lesser extent
+[39:29] your fuel cost. And, uh, part of the
+[39:32] challenge of, uh, succeeding in making
+[39:35] this,
+[39:36] uh, leap in terms of designing new power
+[39:39] plants is to innovate in,
+[39:41] uh, in terms of
+[39:43] systems and designing the power plant in
+[39:45] such a way that you mitigate, uh, the
+[39:49] effect of economies of scale and you
+[39:51] enhance the certainty and minimize the
+[39:53] risk related to the project. That's kind
+[39:56] of a little bit related to what I do in
+[39:58] my PhD thesis.
+[40:00] Uh, try to look at, uh, these different
+[40:02] trade-offs and see how we can improve
+[40:04] the design of these small reactors.
+[40:08] So, uh, speaking of which, uh, light
+[40:11] water reactors, so these are some of the
+[40:14] examples of startups that are, uh,
+[40:17] uh,
+[40:18] developing in the US but also around the
+[40:20] world. Uh you have um
+[40:23] new scale power which is
+[40:25] uh construct this
+[40:28] construct this module which is a
+[40:29] pressurized water reactor. I don't know
+[40:31] if you remember the pressurized water
+[40:33] reactor that I showed earlier but kind
+[40:35] of compacted in a single module. Uh and
+[40:38] so you build this module in a factory
+[40:41] and then you move it on site where you
+[40:43] simply have the reactor building and
+[40:45] different older components where most of
+[40:47] the work is done on the factory.
+[40:50] Um
+[40:52] Similarly, you have whole tech with
+[40:54] their SMR 160 which is similar
+[40:56] pressurized water reactor. We have a
+[40:58] boiling water reactor by GE uh which is
+[41:01] a 300 megawatt electric output. And then
+[41:04] if you go outside of the US, we have
+[41:06] uh companies like EDF in France
+[41:09] developing their own small modular
+[41:10] reactors. In the UK, we have Rolls-Royce
+[41:13] developing their own small modular
+[41:15] reactor and in China, they have
+[41:17] uh their own uh model uh of a smaller
+[41:20] size reactor.
+[41:22] Now um in terms of reactors, we don't
+[41:25] have only water cooled but we have
+[41:27] different design types that use to cool
+[41:30] the core or to cool the fuel, they use
+[41:32] gas or uh liquid metals. And some of
+[41:36] these examples uh here we have the HTRPM
+[41:39] in China. There is a pebble bed reactor
+[41:41] cooled by gas. And it has uh finished
+[41:44] construction uh recently.
+[41:48] In the US, we have X-energy developing a
+[41:51] similar concept uh pebble bed reactor.
+[41:53] We have Kairos Power uh similarly
+[41:56] and Natrium which is the uh Bill Gates
+[41:58] company uh that is developing also uh
+[42:01] sodium cooled uh reactor with uh molten
+[42:05] salt tanks in order to modulate power.
+[42:08] And then in Boston, we have Boston
+[42:10] Atomics uh which is a startup that uh
+[42:13] came out of uh our department and is
+[42:16] working on a concept where you have a
+[42:17] horizontal constructed reactor in order
+[42:20] to improve the productivity on site
+[42:24] for constructing such such reactors.
+[42:29] And then you saw on the previous slide
+[42:31] most of the reactors were on the size of
+[42:33] 100 few hundred megawatt electric. A
+[42:37] micro reactors take the concept of
+[42:39] making the reactor smaller even further.
+[42:42] And here we're talking one, two,
+[42:45] maximum 50 megawatt electric reactors
+[42:47] and they are very
+[42:50] very small. And to give you an idea,
+[42:53] this is a comparison of
+[42:56] 10 megawatt
+[42:57] wind turbine and
+[43:00] a micro reactor with the same power
+[43:02] output.
+[43:04] Or similarly solar farm
+[43:07] compared to 10 megawatt micro reactor.
+[43:10] So here you can see
+[43:13] um
+[43:14] the power density at play
+[43:17] in in in in deploying such reactors. And
+[43:20] so we have
+[43:21] a certain number of
+[43:24] startups here mostly here in the US that
+[43:26] develop
+[43:27] these concepts.
+[43:29] And now to end this presentation I
+[43:31] wanted to um
+[43:33] give you some takeaway messages.
+[43:36] At first back to our climate change. So
+[43:38] meaning
+[43:40] the goals when when we talk about 1.5 to
+[43:42] 2 degrees in the next 30 years
+[43:45] imply um
+[43:47] implies having a fundamental change in
+[43:50] the energy
+[43:52] sources mix. And the transition has to
+[43:54] be made from carbon based sources to low
+[43:57] carbon technologies.
+[43:59] And nuclear energy technology positions
+[44:01] itself among the few proven, scalable
+[44:04] and sustainable options to achieve
+[44:05] economy decarbonization in the next 30
+[44:08] years.
+[44:09] And um
+[44:11] building traditional reactors, Asia uh
+[44:14] has been doing it uh successfully in the
+[44:16] past few years. However, uh in the West
+[44:20] uh we're having a hard time replicating
+[44:22] uh the successes of the past.
+[44:24] And the new path here is to consider
+[44:27] advanced small-size reactors
+[44:29] uh that hold a promise of reducing the
+[44:31] cost and construction duration and
+[44:33] enable enabling this fast-paced
+[44:36] transition that we need in the next uh
+[44:38] decades.
+[44:40] And finally,
+[44:41] uh opinions regarding nuclear power are
+[44:43] shifting to strongly support maintaining
+[44:45] the existing fleet, constructing new
+[44:47] nuclear power plant, and uh investing in
+[44:50] advanced reactors.
+[44:52] And uh to finish, I just wanted to
+[44:54] highlight uh this plot that shows
+[44:57] the evolution of average life expectancy
+[45:00] compared to how much energy we use
+[45:03] uh in different countries in the world.
+[45:05] And we have
+[45:06] a fair correlation here that shows that
+[45:09] your life expectancy would increase and
+[45:11] uh
+[45:12] uh
+[45:13] this increase is high is is more
+[45:16] significant at the beginning here where
+[45:18] you have the first unit of energy use
+[45:21] uh in order to increase life expectancy
+[45:23] but also uh lifestyle. And what we are
+[45:26] facing now when we talk about removing
+[45:29] fossil fuels, removing those energy
+[45:32] sources that we have,
+[45:34] is going backwards uh on this curve. And
+[45:38] nuclear energy is offering us a way to
+[45:41] keep our energy use
+[45:44] at a at a significant or uh at a decent
+[45:47] level and at the same time uh keeping
+[45:50] our lifestyle and uh life expectancies.
+[45:54] And with that, I will end here. I will
+[45:55] be happy to take questions.
+[46:00] Thank you so much. Um
+[46:03] do you like to stop sharing your screen
+[46:05] so we can see you a little bit better?
+[46:10] Excellent. That was a really fantastic
+[46:13] presentation. Thank you so much. You
+[46:15] made a really good explanation of the
+[46:17] technology and all of the reasons why we
+[46:20] are going to need to use nuclear energy
+[46:22] to do something about climate change. Um
+[46:25] and I feel like I understand how nuclear
+[46:27] reactor works a lot better than I did in
+[46:29] the past.
+[46:30] Um so we've got a couple of comments in
+[46:32] the chat and we also have some
+[46:35] questions. And if anybody has any other
+[46:37] questions and they want to raise their
+[46:38] hand, that would be fine, too. Um but
+[46:41] I'll start by reading
+[46:43] some of the questions in the chat. So we
+[46:45] had one question which I was wondering
+[46:48] about as well. Why why is Denver why did
+[46:51] Denver and that particular town in Iran
+[46:53] have such high number of such a high
+[46:56] radiation exposure?
+[46:59] Yeah,
+[47:00] so that's related for Denver to two
+[47:03] factors. So we have the attitude.
+[47:07] Actually Colorado is one of in terms of
+[47:09] attitude one of the highest in the West
+[47:11] and that's get you more exposure to
+[47:15] radiation cosmic radiation.
+[47:18] That's one factor and the second factor
+[47:20] is the type of rocks in the area
+[47:25] that is granitic and that type of rock
+[47:29] can contains radon which is an alpha
+[47:33] emitter. And so whether you build the
+[47:36] houses using
+[47:38] materials from the area using the rocks
+[47:40] from the area will get you exposed more
+[47:43] to radiation.
+[47:46] Excellent. Okay, and it looks like
+[47:47] Kathleen has her hand raised. If
+[47:50] Kathleen if you want to unmute you could
+[47:51] ask your question.
+[48:00] Sorry about that. Give me a second. Um
+[48:03] So, I'm I'm curious. I So, first of all,
+[48:06] very impressed. Um I went from knowing
+[48:09] like nothing to um a little bit, which
+[48:11] was a lot more than I knew. So, thank
+[48:13] you so much. And um and it is a good
+[48:16] story for why we should think about
+[48:18] nuclear. I'm wondering when people worry
+[48:21] about nuclear,
+[48:23] what Are there things
+[48:26] So, for instance, I was just trying to
+[48:27] think about what would make me really
+[48:28] scared. So, I wonder if, for instance,
+[48:31] terrorists would have a lot easier um
+[48:35] uh ability to affect that than a big
+[48:36] solar array or whatever. But, not only
+[48:39] that, I'm just wondering Yes, about
+[48:40] that. But, are there other things that
+[48:42] you haven't mentioned that we should be
+[48:44] worried about or think about actually?
+[48:48] Yeah. Um yeah, there are several
+[48:50] concerns. I talk about the waste. Um
+[48:53] There are concerns related to
+[48:55] proliferation. And uh we uh sometimes
+[48:58] make the
+[49:00] or often make the association between
+[49:02] the military use of uranium and the
+[49:05] civil use of uranium. And it turns out
+[49:07] that we have uh standards
+[49:11] um
+[49:11] for decades now. Uh the fuel that we
+[49:14] have in our uh nuclear reactors is much,
+[49:16] much different than what you need uh to
+[49:19] get a bomb. And uh so, we have standards
+[49:23] that are enforced by the IAEA, the
+[49:25] International Atomic Energy Agency. Uh
+[49:27] Atomic Energy. Um
+[49:30] And so, uh we have also inspectors um by
+[49:32] this agency that go to all different
+[49:35] power plants. But, the bottom idea here
+[49:37] is to say that the fuel We design
+[49:40] reactors that use fuel
+[49:44] that has an enrichment that is so much
+[49:47] low
+[49:48] that is
+[49:49] the the you would need the same of
+[49:52] effort to turn uranium you find on the
+[49:55] ground somewhere to a bomb than uranium
+[49:59] you find in the plants to a bomb.
+[50:02] So, yeah, there there are some
+[50:04] design by design of the nuclear reactors
+[50:08] uh
+[50:09] prevents the proliferation. Of course,
+[50:11] the risk is not zero, but it's similar
+[50:13] as I said to just getting uranium from
+[50:16] from outside and mining it and and doing
+[50:19] the same thing. Um um
+[50:23] Um I'm thinking if there is there are
+[50:25] other
+[50:27] So, yeah, we the waste waste actually is
+[50:29] a big concern
+[50:30] especially here in the US and it
+[50:34] as I showed
+[50:35] uh
+[50:36] the the waste amount is is is lower. We
+[50:39] have uh today uh
+[50:41] a technology of managing the waste.
+[50:45] Uh where we put the fuel in fuel casks.
+[50:48] Uh we have questions that are all
+[50:50] related to
+[50:51] are we taking care of that waste? Uh and
+[50:54] and the answer is yes,
+[50:57] of course. Uh and then we have uh
+[51:02] uh
+[51:03] Uh
+[51:04] so, for for some of the waste there is
+[51:07] uh what we call high activity uh
+[51:10] long
+[51:11] life waste that stays there for uh
+[51:14] thousands of years. We have two
+[51:17] solutions. So, for the current reactors
+[51:19] um
+[51:20] um
+[51:22] the experts of the sector agree that
+[51:25] putting that waste uh under geological
+[51:29] layers that have proven to be stable for
+[51:33] hundreds of thousands of years is a
+[51:35] solution. And the second part of the
+[51:37] solution is
+[51:39] we can change the reactor designs
+[51:41] themselves so they can produce much less
+[51:43] waste. And that's part of the generation
+[51:45] four or some of the reactors that are
+[51:47] not water cooled that I showed earlier.
+[51:50] Those reactors actually transmute
+[51:53] the heavy elements that are much more
+[51:55] highly radioactive and that stay longer
+[51:58] in nature.
+[51:59] And so yeah, two folds
+[52:02] answering this uh
+[52:04] uh waste uh
+[52:06] issue.
+[52:08] Excellent.
+[52:10] Um okay, so I have another question here
+[52:12] uh about whether the reactors that are
+[52:14] cooled by liquid metals are inherently
+[52:17] safer for meltdown than traditional
+[52:19] reactors.
+[52:21] Um yes, uh we have a experiments that uh
+[52:27] we had in the US during the '80s where
+[52:29] we called a a reactor called the EBR-II
+[52:32] uh in Idaho that experimented
+[52:35] uh using sodium to cool the fuel.
+[52:38] And and the idea there is to uh design a
+[52:41] reactor so that in case the temperature
+[52:45] will increase in case we lose control.
+[52:47] So they actually did an experiment where
+[52:50] they tried all the worst configuration
+[52:53] possible.
+[52:54] And then they left the control room and
+[52:57] then let the reactor evolve and try to
+[53:00] see if it will melt down and it didn't
+[53:03] because by design the reactor when it
+[53:05] gets hotter
+[53:07] the reaction will decrease. Uh the
+[53:10] fission will decrease. So we'll have
+[53:11] less fission so it gets cooler. And kind
+[53:14] of self-stabilize itself uh by design.
+[53:17] So yeah,
+[53:19] uh
+[53:20] that idea is uh is correct.
+[53:23] Okay, I have so many questions here so
+[53:25] I'll just keep picking some out. Okay,
+[53:27] uh
+[53:27] so someone says a a lot of people think
+[53:30] fusion will be the savior of the human
+[53:32] race. Is that really likely to be safer
+[53:34] or cheaper than fission-based energy?
+[53:36] What do you think about
+[53:37] Yeah, that's uh
+[53:39] that's great question. I I I I talk with
+[53:42] colleagues about this and yes, that's
+[53:45] that's an option that's
+[53:47] option that we have in order to fight
+[53:49] for climate change. I can't tell you if
+[53:51] it's going to be the cheapest option. I
+[53:53] can't tell you if it's going to be the
+[53:56] dominant technology. That will depend on
+[53:58] many factors.
+[54:00] One factor it depends on how much money
+[54:03] we invest in order to accelerate
+[54:05] deployment of such technology because we
+[54:07] know
+[54:09] we know
+[54:11] by
+[54:12] physics principles that we can generate
+[54:14] electricity using fusion.
+[54:16] Um
+[54:18] Um secondly, policy has to be favorable
+[54:22] and the regulatory system has to be in
+[54:25] favor of deploying such technology. And
+[54:27] the third
+[54:29] aspect is
+[54:30] people working in the field. These are
+[54:32] the people who are are going to make it
+[54:35] cheaper or not. It's actually my
+[54:37] colleagues. I work on fission but my
+[54:39] colleagues work on fusion.
+[54:41] And if if if they work hard enough, they
+[54:43] can make machine that is much cheaper or
+[54:46] not.
+[54:47] So these are the factors. I can't tell
+[54:49] what's the outcome.
+[54:51] Okay, thank you. And now we have two
+[54:53] people who have asked a question. I I
+[54:55] don't know if you can answer it or not,
+[54:56] but we have the Seabrook power plant
+[54:59] nuclear power plant in New Hampshire
+[55:01] that gives us a lot of our energy. Um
+[55:04] So do you have any idea how long that
+[55:06] can keep operating safely?
+[55:10] Yeah,
+[55:11] um
+[55:13] So just to clarify the NRC, which is
+[55:15] nuclear regulatory commission here in
+[55:17] the US, will not authorize operating any
+[55:20] nuclear power plant
+[55:22] if it's not safe.
+[55:24] Um just to clarify that point. Then
+[55:27] here in the US, we are extending the
+[55:30] life of nuclear power plants.
+[55:32] When we say extending the life of
+[55:34] nuclear power, way, not mean that we
+[55:36] will keep all the old machines and the
+[55:38] components.
+[55:39] Most of them are changed. We change
+[55:42] them. We
+[55:43] uh make updates to the plant. What we
+[55:46] don't change is the reactor building and
+[55:49] the reactor vessel. Uh these are the
+[55:51] parts that are uh sensitive and it would
+[55:54] take so much money that you would rather
+[55:56] build a new plant instead. And so, most
+[55:59] of the work that is done is to make sure
+[56:01] that the reactor building and the
+[56:03] reactor vessel uh is is is um
+[56:07] will safely operate for an an extension
+[56:09] of 10 years, 20 years. Here in the US,
+[56:13] we have extended several reactors to uh
+[56:15] 60 years. We talk about extending
+[56:18] extending the operation of some reactors
+[56:20] to 80 years.
+[56:22] And this is an important factor if we
+[56:23] talk about sustainability. If we look at
+[56:26] other power plants, um coal, natural
+[56:29] gas, usually the lifetime is 40 years.
+[56:32] You have to build new one. You have to
+[56:33] mine all those elements from the
+[56:36] environment in order to construct a new
+[56:38] reactor. Whereas for a nuclear power
+[56:40] plant, it is there for uh almost 100
+[56:43] years. So, you don't have to build it
+[56:45] again.
+[56:48] Excellent. Um so, we're running out of
+[56:50] time. I'm going to just read one more
+[56:52] question here, and I don't know if you
+[56:55] can help us with this, but the question
+[56:56] is, why is it that there's more support
+[56:59] for nuclear energy from Republicans than
+[57:01] Democrats, and how can we change that?
+[57:04] I can't tell.
+[57:06] Um I don't work in the field of
+[57:09] analyzing the
+[57:11] political views and how how is that
+[57:13] related. I um I'm happy to see that both
+[57:16] parties today are working together uh
+[57:19] and recognizing the fact that uh that
+[57:21] that nuclear is an answer not only for
+[57:25] climate change, energy transition, but
+[57:27] also for energy security, which is a
+[57:30] topic that is uh getting more and more
+[57:33] important today uh given what's going on
+[57:35] around the world and the supply
+[57:38] of oil and oil and gas.
+[57:41] Excellent. And I hate to do this, but
+[57:43] I'm going to ask one more question cuz I
+[57:45] just saw this one in the chat and it
+[57:47] says as I understand it the newer
+[57:49] generation reactors can use previously
+[57:51] depleted uranium. Is that true and can
+[57:54] you elaborate on that?
+[57:55] Yeah. Yeah, that is that is that is
+[57:57] correct. Some of them are
+[58:00] planning to buy existing fuel. Actually
+[58:03] in France they did it and they continue
+[58:04] to do it. They use they reuse the same
+[58:07] fuel from some plants to build a new
+[58:10] fuel called mixed oxide fuel where they
+[58:14] mix some of the waste fuel waste fuel
+[58:18] that was from
+[58:20] older plant not older plant but plants
+[58:22] that operate with fresh fuel to operate
+[58:24] with that fuel. So we call this
+[58:26] recycling. We have multi recycling and
+[58:29] then generation four will take that
+[58:31] concept further to kind of use more and
+[58:35] more of that waste and therefore reduce
+[58:38] the final impact on
+[58:41] on the environment.
+[58:44] Well, thank you so much. This was really
+[58:46] fantastic.
+[58:47] My pleasure.

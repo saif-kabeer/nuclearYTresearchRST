@@ -1,0 +1,574 @@
+Thank you for joining me today. To
+start, would you mind introducing
+yourself, your field, and the main
+questions your work focuses on?
+>> Okay, say that again.
+>> Uh, my bad. To start, would you mind
+introducing yourself, your field, and
+the main questions your work focuses on?
+>> Okay. Uh, it's Daniel Spire. Uh, I'm a
+chemical engineer graduate from New York
+University. Uh I got my PhD uh the year
+they closed the school which was in the
+Bronx which was 1973.
+Um and my field
+uh and my heat my thesis was about heat
+exchangers
+and uh then uh after that I worked for a
+util I I interviewed with Khan Edison
+their nuclear group. It turned out my
+thesis was relevant to a problem with
+one of the nuclear reactors and um so I
+ended up doing work for a decade uh in
+the utility uh in charge of in the end
+in charge of nuclear safety analysis for
+Indian point for what's called system
+analysis uh nuclear engineering which is
+what I was doing is actually both
+traditional
+mechanical and chemical engineering and
+nuclear engineering. The nuclear is more
+nuclear physics which is not what I did
+there although I teach it now or I did
+at NYU but so I was doing what's called
+thermodynamics heat transfer and fluid
+flow it's generally called thermofluids
+and that's where my interest is as far
+as um engineering and then after working
+for the utility for 10 years oh I guess
+I will add um after uh after uh three
+mile accident uh I was in charge
+back up uh the utilities had to form
+groups to do analysis to present the NRC
+because there were so many analysis
+required it would overburdened everybody
+the NRC wouldn't be able to handle all
+the analysis and nobody else would so we
+did analysis by groups for Westinghouse
+was one of the reactors types and I was
+that's the utility I had had Westing
+house reactors and there was a group
+that did an analysis and I was in charge
+of that group and the analysis was
+actually done by Westinghouse. My group
+reviewed it and then there was another
+group that developed procedures. It
+turns out that accident three mile
+island is ultimately about inadequacy of
+operating procedures or accident
+procedures what to do. It didn't give
+enough detail. So my interest has always
+been basically in heat transfer, fluid
+flow and thermodynamics
+and then I continued those areas uh as
+in teaching. Uh I don't do other
+research. I'm also I do other things.
+I'm also a photographer for one of my
+colleges. I do the theater photography
+and a few other things. So, but my
+interest in the engineering is largely
+heat transfer fluid flow and
+thermodynamics.
+>> And I've been teaching uh at Cooper
+Union, which is where I'm talking to you
+from now. Uh and New York University,
+which has an engineering school in
+Brooklyn, we used to be Brooklyn College
+Technic Institute. And then I teach in a
+two-year college. I teach physical
+sciences, astronomy,
+meteorology, chemistry, and physics.
+Yeah. So that's a little bit about me.
+>> Uh, thank you. That's really descriptive
+and detailed. Next question. You did
+your PhD in chemical engineering at NYU
+and ended up in nuclear power. What
+first drew you to engineering and how
+did you find your way to reactor safety?
+>> Um,
+I don't know. I I guess I mean
+I'm not theoretical minded. So I guess
+engineering as opposed to physics or
+chemistry
+and uh
+uh I'm not exactly sure why I I mean I
+like chemistry and and and and
+engineering as as opposed to theoretical
+chemistry. So I guess it was a natural
+to go into chemical engineering. And
+then again the reason I ended up in
+nuclear engineering is my thesis which
+was a traditional was almost more
+mechanical engineering heat exchangers
+and analyzing them is common to chemical
+and mechanical engineering. It doesn't
+depend on chemicals. So it's it's you
+might say it's more mechanical
+engineering. In fact I teach in
+mechanical engineering departments not
+chemical engineering departments. But
+anyhow, then it turned out my thesis had
+direct relationship to an analysis that
+had to be done for one of the reactors
+that that didn't have the current at the
+time didn't have the current levels of
+safety equipment. It had to be upgraded
+and we had to show whether it was okay
+or not. And my thesis directly related
+to that. So that's how I ended up in
+nuclear. They recognized what I had done
+for my thesis was directly applicable to
+work for that. So that was the fit.
+Okay, thank you. Uh, can you tell us
+what a loss of coolant accident analysis
+is and more specifically what you're
+actually calculating in one of these
+analysis
+and why it matters,
+>> right? and and the the work that was
+being done at Indian for the Indian
+point that that was similar to my thesis
+for my PhD thesis was actually for the
+loss of cool accident. A loss of cool
+accident is where you have a you assume
+a nuclear reactor basically circulates
+water and the water goes through the
+nuclear core. The nuclear core is where
+it generates heat and it's taken in by
+the water and then the hot water is used
+to turn a turbine which generates
+electricity.
+And if you assume if the pi if there are
+pipes and water growing around you you
+could say well what happens if a pipe
+breaks? So that's this that's the
+problem. If you if a pipe breaks, then
+the water that's in the reactor was
+which is at high pressure will will
+leave and you have to then provide
+makeup water. You have to put water back
+in to make up the water that's being
+lost. And that's that that's that's a
+very rapid change in pressure and
+temperature and water volume and so on.
+And that's the analysis that has to be
+done uh to show that it's everything is
+okay. That's
+um that's a decision that the NRC or or
+what was then the Atomic Energy
+Commission said this is the accident we
+think you have to look at. Um later on
+things are done by what are called
+probabilistic methods not deterministic
+methods. So today another way of saying
+that would be you have to look at things
+that have even a small probability but
+not negligible probability and then you
+would say okay if I had an earthquake
+for instance is it likely I would break
+a pipe that that's associated with a
+nuclear reactor and if the answer is yes
+then that's the kind of analysis you'd
+have to do and in fact that would be if
+you if you instead of going back in time
+and saying well you have to do this
+analysis more looking forward you'd say
+well what are the things that are
+possible or probable and if it's not
+totally negligible likelihood
+then and there's some cut off point then
+you need to do that and the breaking of
+a pipe would be an example due to due to
+for instance an earthquake would be an
+analysis you'd have to do when this
+happens the nuclear fuel actually
+becomes uncovered under water and
+nuclear reactors
+operate about a called process called
+nuclear fision. The uranium for instance
+uranium 235 which is the predominant
+fuel absorbs a neutron is unstable and
+breaks up and in breaking up it releases
+energy. You can stop that almost
+instantly. But what you can't stop is
+when you do this after several months
+you build up radioactive products. those
+radioactive products continue to break
+up over time and there's nothing you can
+do about that. You just have to supply
+heat removal to remove the energy that's
+produced that way. When it first starts
+happening, it's it's almost 10% of the
+reactor power. So, if the reactor is
+3,000 megawatts thermal,
+it's on the order of 300 megawws of
+energy that you have to remove. It's a
+huge amount. And therefore you have to
+have rem energy removal capability. And
+this loss of coolax is where you see
+initially what's happening over the long
+term you remove energy. But over the
+very short term if all of the fuel melts
+then you have a huge amount of
+radioactivity that's released. So the
+loss colon axin is to show that after
+during the first few minutes at least
+that things will be okay. You'll end up
+with something that you can cool later
+on. So it addresses the very near term
+so that to ensure that everything it's a
+detailed analysis which I did for one of
+the Indian point reactors. That's the
+thing that was similar to my thesis.
+>> Okay. Thank you. That was really
+descriptive.
+>> Okay. By the way, uh the loss of cooling
+accident is something that has happened
+at Stream Island. Although it wasn't a
+break pipe, it's a valve stuck open. So
+it was a what was a lost colon accident
+and um and Fukushima is not a
+traditional lost accident but there are
+certain aspects of it that are similar.
+It's it's very common in terms of what's
+going on. It's the most common accident
+you have to think about when you do
+nuclear power.
+>> Okay. Pivoting into three mile island
+incident. You chaired the group
+responsible for the generic safety
+analysis of every operating Westinghouse
+reactor in the US.
+>> What changed in that field after the
+three Mile Island incident?
+>> Well, one thing was perception.
+Nuclear engine nuclear power plants were
+no longer desirable because people were
+concerned about safety and companies
+were concerned about losing the money
+involved. If you if you put in $5
+billion to make a power plant and then
+you lose it because of an accident,
+you've lost it is a large loss of
+revenue and then I say people were
+concerned about the safety. So that was
+the peric perception was the first
+problem. Uh the thing that changed
+however was the the accident the
+analysis led to procedures that
+addressed the accident in a better way.
+the procedures before that were were
+were less detailed and and
+didn't include weren't complete. Maybe
+back up when you when you do analysis,
+you you have to say, well, what if and I
+mentioned analysis, you have to show if
+something is very unlikely, you don't
+have to consider it, but if something
+has is is not very very unlikely, you
+need to you need to be able to include
+it in your analysis. and you have to
+have procedures that protect for that
+accident. And uh but that implies you
+have to think about what the accidents
+could be. It turned out the tmi accident
+the valve is stuck open. Nobody really
+thought about well what happens if that
+valve sticks open once you ask the
+question actually it was pretty obvious
+if you really know your stuff what what
+the result would be. And uh but I didn't
+think well what if that valve sticks
+open. I didn't think about it until it
+happened. There's a difference between
+that and and like the aircraft industry.
+The aircraft accidents are so common on
+a relative basis to nuclear that
+anything that's gone wrong will have
+gone wrong. If it hasn't gone wrong in
+this in in 50 years of aviation, it's so
+unlikely you don't have to consider it.
+But that's not true with nuclear. You
+can't say, "Well, if a nuclear accident
+didn't happen, we don't have to consider
+it." You're not supposed to have a
+nuclear accident. So, you're supposed to
+think of all of the things. And so,
+anyhow, after 3 Mile Island, the
+analysis was far more extensive in terms
+of postulating things that could go
+wrong and improve the procedures.
+Uh but that doesn't that doesn't
+consider reactor types like Chernobyl
+which is the the the Soviet reactors and
+it doesn't consider
+errors in judgment. There's that doesn't
+mean things are well Fukushima the seaw
+wall was not designed high enough and
+the utility says a high large tsunami is
+basically an act of God. it's unlikely.
+It turns out it's not true. There's a
+dozen or two dozen tsunamis of similar
+height that have occurred in the last
+couple hundred years. So, there was a
+mistake in
+in the utility not building the the wall
+to prevent a way from taking on
+important equipment. And there was a
+breakdown in the regulatory group that's
+supposed to oversee nuclear that didn't
+say, "Wait a minute, that's not high
+enough." So, uh, but, um, TMI was a real
+awakening for the domestic utilities and
+really helped in in making sure that
+things are done better. But it's not
+proof. It's just Oh, anyhow. Yeah.
+Uh okay thank you that was really
+informative. You spent most of your
+career in industry before joining the
+faculty of t NYU tenant school of
+engineering in 2008 and what made you
+move to teaching and what do you most
+want students to take from your courses?
+Uh first of all I was actually I mean I
+did some work before nuclear and then
+when I was after my PhD I did consulting
+with my thesis advisor and then when I
+after I had my PhD and I worked for
+nuclear and con Edison I did that for
+about a decade and then for a couple of
+decades after that I was I was I was an
+independent contractor. I was an
+independent consultant. So I did
+consulting for a few decades afterwards
+and then I joined well but during that
+time I also joined the university
+um and uh and teaching is much more
+rewarding in many ways. Uh and
+I guess as far as um
+the my view for te for students is I
+would like them to understand
+not just plugging into equations but
+really understand where the where the
+equation comes from. Put into words what
+the equation is actually saying and
+being able to solve it simply. Not
+complicated analysis but simple
+analysis. But but but from an
+understanding point of view as opposed
+to plugging in numbers and that's my
+major interest whatever course I'm
+teaching for them.
+>> Okay. Uh that answer really resonated
+with me a lot. Thank you. It was really
+descriptive informative as well. And
+nuclear power is being talked about
+again as a climate solution. How do you
+think about that conversation given what
+you've seen?
+Um
+first of all it is a one of the I think
+there are a whole range of answers to
+new to the climate change and and there
+have to be answers and and we're not
+doing it what we should I mean not by
+any means enough but to background
+nuclear power is something that doesn't
+create it's not burning fossil fuels so
+it's not prod producing carbon dioxide
+uh greenhouse gas a greenhouse
+um methods uh solar and wind
+although they produce some CO2 when you
+build the a windmill or you build a
+solar and for that matter you build a
+nuclear reactor the building process
+involves some carbon dioxide emission
+but it's trivial it's really the
+operation of it that that gets a lot of
+carbon dioxide and the issue with solar
+and wind is you have to eight hours of
+the day you have sun and and the rest of
+the say you don't. So you have to be
+able if you want to use that as a
+principal means you've got to be able to
+store the energy in batteries and
+batteries are expensive but that is part
+of the solution. We just have we're
+developing cheaper and large batteries.
+So part of the solution is using solar
+and wind when it's available and wind
+doesn't available usually at night
+because wind is due to sun basically. If
+the sun is shining and the heat is air
+is rising somewhere and the air has to
+replace what's rising and that's called
+wind. So wind is related to the sun up
+and down as well. So um it means you
+need to
+have less expensive ways of storing
+energy. But that's not the only answer.
+Nuclear is part of the answer because it
+doesn't generate carbon dioxide. In
+fact, there's now talk about small
+nuclear reactors that they would that
+aren't large, aren't expensive, and but
+that has its own issues because it's
+somehow they think if it's small, it's
+not dangerous or somehow safety is
+different. Small versus large does not
+affect really the safety question. It
+isn't that different. So, there's some
+difficulties associated with that. But
+nevertheless, I think that is the way to
+go. I think we need to have several ways
+of of overall of getting rid of the the
+huge carbon dioxide emission because
+right now that's the the earth is in
+terrible shape. I mean, we're going to
+we will in a few hundred years have
+melted all the ice in on Antarctic and
+melted the ice in on Greenland and
+Iceland and we'll have seas that have
+put the Pacific Rim countries underwater
+and therefore it it's totally
+destabilizing and it's killing so many
+life forms. So, the situation is
+terrible and nuclear is part of the
+answer. I don't think it's the only
+answer, but I think there's nuclear and
+and solar and wind and hydro and and so
+on. There is part of the answer. Yeah,
+that's a really nice explanation. Thank
+you. How would you explain a nuclear
+power plant
+to a high school student who has never
+studied it?
+Okay, first of all, nuclear is what we
+call nuclear fision. If a neutron is
+near the uranium 235, it's one of the
+isotopes uranium, it can be absorbed by
+the nucleus of the atom and that makes
+the atom unstable and then it breaks up
+and it releases energy. So that's the
+process. There's also something called
+nuclear fusion which is what stars do
+but we don't have nuclear fusion
+reactors on earth and we have not been
+able to make it so far and maybe that
+will happen maybe not but the ones we do
+have we have the nuclear fision process
+which releases heat. Basically, if we do
+that in a pot of water,
+the water will absorb the heat energy
+and we can generate steam.
+And we generate steam, we can take the
+steam and pass it through a turbine,
+which basically takes the steam energy
+and translates it into rotating motion,
+which is what the turbine does. So, the
+turbine has a shaft that's rotating
+because of the steam that went through
+it. That rotating shaft can move around
+with a magnet with wire windings around
+it. And that's a little electric motor.
+And what that does is it actually
+generates electricity.
+So we have a pot of water. We have
+nuclear power which generates heat
+energy. We get steam from the pot of
+water. We take that to a turbine that
+turns the into a motion, a rotating
+motion. And that rotating motion we can
+then use to generate electricity. And
+that's the simplest form of a nuclear
+reactor. It's called a boiling water
+nuclear reactor. The only difference is
+it's not a pot of water. It's full
+coming in and flow coming out. But in
+essence, it's the pot of water. So
+that's how I would describe a nuclear
+reactor of a simple form.
+>> Okay. Final question. What is one
+project or topic you would recommend to
+a high school student curious about
+energy or nuclear engineering?
+Uh
+uh
+well I think
+first thing is I think a student should
+have a well-rounded education and I
+think that means they should have
+chemistry
+and I think it should mean they have
+physics and that means we're I think we
+are talking about students who are able
+to do calculus because I don't think
+physics makes sense if we don't
+understand calculus. So that means the
+students we're talking about are at a
+level that isn't typical of everybody
+else if they want to go into the field.
+And you know what? That's a little
+unfair because there are many things in
+nuclear engineering that that you don't
+that that I mean the an operator of a
+nuclear reactor which is an important
+position is is probably may know a
+calculus but not necessarily. So they
+have to have a good understanding of
+what the different equipment is and they
+need to have a sense of how valves and
+things work. But I I think I've
+overstated it when I said the calculus
+part. But um
+uh
+ask that question again to me. I'm
+sorry. Let me see. And let me think of
+how I want to answer it. Go ahead. Once
+more.
+>> Uh what is one project or topic you
+would recommend to a high school student
+curious about energy or nuclear
+engineering?
+>> Right.
+H
+I guess the answer is I don't know how
+to answer that. I would think they
+should be interested of course in having
+a chemistry course and a physics course
+and and and reasonable math. uh when I
+specifically
+uh to to get into nuclear
+well
+I guess the main thing is not what they
+should study I guess the main thing is
+what is their over overarching interest
+if they really think nuclear is an
+answer to some of the issues we face and
+they want to go into it that's a strong
+motivation and then they will pick up
+the courses they need I don't you know
+so I think really the question is what
+is your interest. Ultimately, I mean,
+everyone should work at stuff they that
+they find interesting, enjoyable, that
+they think is important. And I think the
+mechanism you do to do that just follows
+from the from the subject. Then if you
+decide you're interested in nuclear and
+you think it's really important or you
+think it's really fun to look at, then
+you'll end up doing a little bit of
+physics, then you'll learn a little bit
+about nuclear fision. you'll do some of
+the chemistry that you have to have and
+you'll pick up the stuff. So, I think
+you the goal is what am I what do I
+think is important? What would I enjoy
+doing? And then I think everything else
+will fall into place.
+>> That's the best I can say.
+>> Okay. Uh it's a great place to end.
+Thank you so so much for taking the time
+to for this interview. I really enjoyed
+listen listening to what you shared.

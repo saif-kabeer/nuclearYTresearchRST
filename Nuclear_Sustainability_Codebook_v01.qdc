@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<CodeBook xmlns="urn:QDA-XML:codebook:1.0" origin="Nuclear sustainability codebook v0.1">
+  <Codes>
+    <Code guid="cdadb874-3d13-4b96-8bae-ea4fd8899444" name="01 Sustainability dimensions" isCodable="false" color="#3993DD">
+      <Description>Draft v0.1, 2026-11-08. Based on Introduction- SCOM.docx research questions; operational subcodes proposed for pilot refinement. Code meaningful attributed claims with enough surrounding context. Multiple layers may overlap. Keep video ID, speaker and timestamp traceable. Speaker discipline is verified metadata, not inferred from stance. Parent is organizational. No video has been coded by this import.</Description>
+      <Code guid="bb5c26f6-6060-4f81-8eb1-ca9a1b9ceb76" name="Low-carbon electricity" isCodable="true" color="#3993DD">
+        <Description>Claims about greenhouse-gas emissions or climate mitigation from nuclear electricity. Include lifecycle and operational emissions, both low-emission claims and challenges. Exclude general environmental claims without a climate connection.</Description>
+      </Code>
+      <Code guid="dd5e20b8-4fd1-4f0a-a20e-6426fa982660" name="Reliability" isCodable="true" color="#3993DD">
+        <Description>Claims about continuous electricity supply, dispatchability, intermittency or grid stability. Exclude national energy independence unless dependable supply is also discussed.</Description>
+      </Code>
+      <Code guid="87078cca-54f8-4ca7-b8bb-9364c3d51f16" name="Radioactive waste" isCodable="true" color="#3993DD">
+        <Description>Claims about radioactive waste generation, storage, disposal, reprocessing or long-term management. Exclude radiation unrelated to nuclear-energy waste.</Description>
+      </Code>
+      <Code guid="233e1870-11cf-4d1a-9b86-ee3e4fd31171" name="Safety and health" isCodable="true" color="#3993DD">
+        <Description>Claims about reactor accidents, radiation exposure, public or worker health, and safety measures linked to nuclear energy.</Description>
+      </Code>
+      <Code guid="3a9100a2-27d5-4dbd-81c0-88d7b2ea24f3" name="Biodiversity and ecosystems" isCodable="true" color="#3993DD">
+        <Description>Claims about effects on species, habitats, ecological systems or ecosystem recovery. Exclude human-health-only claims.</Description>
+      </Code>
+      <Code guid="ff6f42e1-8350-4b59-9890-f0f366681ed1" name="Water and resource use" isCodable="true" color="#3993DD">
+        <Description>Claims about cooling water, thermal pollution, land, mining, uranium availability or other material demands.</Description>
+      </Code>
+      <Code guid="ef3dfd44-a9a7-4fb6-a442-488eaf4f93e3" name="Economic viability" isCodable="true" color="#3993DD">
+        <Description>Claims about costs, financing, construction delays, affordability, decommissioning or economic trade-offs.</Description>
+      </Code>
+      <Code guid="026205c5-697f-4e06-8426-b070a8cf27b3" name="Energy security and resilience" isCodable="true" color="#3993DD">
+        <Description>Claims about import dependence, fuel-supply security, geopolitical vulnerability, conflict or infrastructure resilience.</Description>
+      </Code>
+      <Code guid="92e0bcf3-96e7-4e04-b8ae-a2fefbcb8343" name="Justice and intergenerational impacts" isCodable="true" color="#3993DD">
+        <Description>Claims about distribution of benefits or harms, consent, fairness or burdens on future generations. Also code Moral evaluation when used as justification.</Description>
+      </Code>
+    </Code>
+    <Code guid="18cc0aa0-61cf-4a16-9c50-57c3edd83204" name="02 Evidence and knowledge" isCodable="false" color="#2AA897">
+      <Description>Draft v0.1, 2026-11-08. Based on Introduction- SCOM.docx research questions; operational subcodes proposed for pilot refinement. Code meaningful attributed claims with enough surrounding context. Multiple layers may overlap. Keep video ID, speaker and timestamp traceable. Speaker discipline is verified metadata, not inferred from stance. Parent is organizational. No video has been coded by this import.</Description>
+      <Code guid="65432279-687d-452c-aaee-81681ce8485b" name="Empirical observations and experiments" isCodable="true" color="#2AA897">
+        <Description>Uses observations, measurements, monitoring or experiments to support or challenge a claim. Record what evidence is actually described; do not assume it is valid.</Description>
+      </Code>
+      <Code guid="ef1d626d-188a-4734-92fb-b936a14d3bb4" name="Models and scenarios" isCodable="true" color="#2AA897">
+        <Description>Uses simulations, projections, forecasts or modeled pathways. Do not code a speculative future statement without an identifiable modeling basis.</Description>
+      </Code>
+      <Code guid="e448df93-c91d-4d2d-98c2-e9264e284ede" name="Statistics and quantitative comparisons" isCodable="true" color="#2AA897">
+        <Description>Uses numerical quantities, rates or comparisons as evidence. Numbers alone are not proof of research quality.</Description>
+      </Code>
+      <Code guid="cfcb4f3d-fa96-46a3-a4b5-8bc25ef3109a" name="Published studies and assessments" isCodable="true" color="#2AA897">
+        <Description>Invokes identifiable studies, reviews, assessments or reports. Record citation details where supplied. This can overlap with models or empirical evidence.</Description>
+      </Code>
+      <Code guid="52d74426-5ece-4690-bb9d-205b460cfd07" name="Professional experience" isCodable="true" color="#2AA897">
+        <Description>Invokes personal scientific, engineering or field experience as a basis for a claim. Credentials alone belong under Authorization.</Description>
+      </Code>
+      <Code guid="48dabcdb-99a5-491c-b664-72b5f1347499" name="Uncertainty and limitations" isCodable="true" color="#2AA897">
+        <Description>Explicitly addresses evidence gaps, assumptions, uncertainty, limits of knowledge or disagreement. Uncertainty does not automatically mean conditional support.</Description>
+      </Code>
+      <Code guid="84d330e9-52b3-4c8e-b9da-2ef3232012fb" name="Standards of evidence and disciplinary boundaries" isCodable="true" color="#2AA897">
+        <Description>Discusses what counts as credible knowledge, whose expertise is relevant, or why methods from one discipline are accepted or challenged.</Description>
+      </Code>
+    </Code>
+    <Code guid="cd3226f3-aa6c-48b1-8a31-cbf5da376f80" name="03 Legitimation strategies" isCodable="false" color="#9B59B6">
+      <Description>Draft v0.1, 2026-11-08. Based on Introduction- SCOM.docx research questions; operational subcodes proposed for pilot refinement. Code meaningful attributed claims with enough surrounding context. Multiple layers may overlap. Keep video ID, speaker and timestamp traceable. Speaker discipline is verified metadata, not inferred from stance. Parent is organizational. No video has been coded by this import.</Description>
+      <Code guid="88c56dcc-2b57-4c98-b6de-f0d8979b6b0f" name="Authorization" isCodable="true" color="#9B59B6">
+        <Description>Justifies or challenges a claim by invoking experts, institutions, credentials or recognized authority. Include only when authority functions as a warrant, not merely a name in passing.</Description>
+      </Code>
+      <Code guid="76a95e6c-3aa6-4e52-9082-89f1668a3a09" name="Rationalization" isCodable="true" color="#9B59B6">
+        <Description>Justifies or challenges a claim through causal explanations, mechanisms, practical purposes or consequences. A factual statement alone is insufficient unless it contributes to justification in context.</Description>
+      </Code>
+      <Code guid="13734009-e530-4b1c-95e4-871918d0c5af" name="Moral evaluation" isCodable="true" color="#9B59B6">
+        <Description>Justifies or challenges nuclear energy through values, ethical duties, fairness or responsibility toward people and future generations. A topic mention alone is insufficient.</Description>
+      </Code>
+      <Code guid="ab873987-8656-40e6-848d-99e465cd4b09" name="Mythopoesis" isCodable="true" color="#9B59B6">
+        <Description>Justifies or challenges a claim through a narrative whose events and consequences convey a lesson, reward or warning. Do not apply to every prediction or historical reference.</Description>
+      </Code>
+    </Code>
+    <Code guid="9471581e-f8c9-4312-ae06-f708c17c094a" name="04 Sustainability position" isCodable="false" color="#E5A23A">
+      <Description>Draft v0.1, 2026-11-08. Based on Introduction- SCOM.docx research questions; operational subcodes proposed for pilot refinement. Code meaningful attributed claims with enough surrounding context. Multiple layers may overlap. Keep video ID, speaker and timestamp traceable. Speaker discipline is verified metadata, not inferred from stance. Parent is organizational. No video has been coded by this import.</Description>
+      <Code guid="357e3160-99be-4c31-9393-f8167fbcd2ba" name="Sustainable" isCodable="true" color="#E5A23A">
+        <Description>Constructs nuclear energy as sustainable without an explicit qualifying condition within the relevant claim and context. General support for nuclear energy alone is insufficient.</Description>
+      </Code>
+      <Code guid="0fc5b119-2935-44eb-823e-65e83167e558" name="Conditional sustainability" isCodable="true" color="#E5A23A">
+        <Description>Presents nuclear energy as sustainable only when explicit conditions, safeguards or circumstances are met. Preserve the condition in the coded passage.</Description>
+      </Code>
+      <Code guid="6e35a51b-bbfa-4358-933d-815664404677" name="Unsustainable" isCodable="true" color="#E5A23A">
+        <Description>Constructs nuclear energy as incompatible with sustainability. Criticism of one drawback alone is insufficient.</Description>
+      </Code>
+      <Code guid="a72cdfc4-e74d-4bd9-9202-0d60479818fe" name="Unclear or mixed" isCodable="true" color="#E5A23A">
+        <Description>A relevant sustainability evaluation remains unresolved or contains inseparable mixed positions after context review. Do not use as a substitute for unread or uncoded text.</Description>
+      </Code>
+    </Code>
+  </Codes>
+</CodeBook>

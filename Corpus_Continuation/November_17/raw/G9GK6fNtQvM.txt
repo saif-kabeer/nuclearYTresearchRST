@@ -1,0 +1,2531 @@
+YouTube transcript
+Video ID: G9GK6fNtQvM
+Language: en
+Captions: auto-generated
+
+[0:01] welcome everyone to the next gen 4
+[0:03] international webinar presentation
+[0:06] today's presentation
+[0:08] on the role of nuclear energy and
+[0:10] reducing co2 emissions promises to be a
+[0:13] very eye opening event we are pleased to
+[0:16] have
+[0:17] a group of renowned
+[0:19] panelists with us
+[0:20] to discuss we'll have uh presentations
+[0:23] from each of them for about 20 minutes
+[0:25] and then open it up for panel discussion
+[0:27] with your questions
+[0:29] if you do have questions you can direct
+[0:31] them to the panelists
+[0:33] that that they need that they're
+[0:34] pertinent to
+[0:35] it's my privilege at this point to
+[0:37] introduce dr patricia pavier
+[0:44] dr pavier is the group leader of the
+[0:46] radiological materials group at pacific
+[0:48] northwest national laboratory she's the
+[0:50] national
+[0:52] technical director of the molten salt
+[0:53] reactor program on
+[0:55] behalf
+[0:57] of department of energy
+[1:00] she's also currently the chair of the
+[1:02] gen 4 forum education and training
+[1:04] working group
+[1:06] patricia
+[1:08] thank you so much berta good morning
+[1:10] good afternoon and good evening everyone
+[1:13] uh thank you again alberto for
+[1:16] everything i know it's very difficult
+[1:18] when you have a technical issue
+[1:20] but that shows that you are alive
+[1:23] so i'm very pleased to introduce our
+[1:25] special joint webinar today which is
+[1:28] organized by the generation for
+[1:30] international forum and the
+[1:32] international atomic energy agency with
+[1:35] an international panel featuring our
+[1:38] three distinguished speakers
+[1:40] so dr shannon bark satan from idaho
+[1:43] national laboratory with mr wei wong
+[1:46] from the iaea and miss diane cameron
+[1:49] from the nuclear energy agency
+[1:52] they will provide a presentation on the
+[1:55] role of nuclear energy in reducing co2
+[1:57] emissions and all the questions will be
+[2:00] answered at the end of
+[2:02] our usual q a session i'm also very
+[2:06] happy to introduce my co-chair doctor
+[2:09] tatiana j ramovich good morning tatiana
+[2:13] she's a team leader and a project
+[2:15] manager for the water cooled reactor
+[2:18] technology development at the iaea and
+[2:21] she is also the technical selection
+[2:23] committee chair for the iaea marie
+[2:26] slodovska curie fellowship program a few
+[2:29] highlights illustrating our eminent
+[2:31] career our project director and chief
+[2:34] engineer in europe and japanese nuclear
+[2:37] industry
+[2:38] university professor in japan and the
+[2:41] united states and director of the
+[2:43] university research reactor in the usa
+[2:47] she has contributed to more than 300
+[2:49] scientific papers and technical reports
+[2:52] so thank you again tatiana for being
+[2:54] with us today and i give you the floor
+[2:57] thank you very much patricia very happy
+[3:00] to be here and please that we organize
+[3:02] this uh webinar jointly
+[3:06] so let me introduce our first speaker we
+[3:09] will go to
+[3:10] shannon
+[3:14] just giving the time to
+[3:16] diana to figure out the
+[3:19] technical issues in joining us
+[3:24] so let me introduce our first speaker dr
+[3:27] shannon bragg sitton she is the director
+[3:29] for the integrated energy and storage
+[3:32] systems division in the energy and
+[3:34] environment science and technology
+[3:35] directorate at idaho national laboratory
+[3:38] that includes power and energy systems
+[3:41] energy storage and electric
+[3:43] transportation and hydrogen and
+[3:45] electrochemistry departments
+[3:47] she also serves as the national
+[3:49] technical director for the department of
+[3:51] energy office of nuclear energy
+[3:53] integrated energy systems program
+[3:56] dr bragg sitton is currently serving as
+[3:58] the chair of the gen 4 international
+[4:00] forum interim task force on non-electric
+[4:03] applications of nuclear heat
+[4:06] shen on the floor is yours
+[4:09] thank you tatyana and good morning to
+[4:11] all of you
+[4:12] if we could just go to the first slide
+[4:14] please
+[4:15] let me start by apologizing that this is
+[4:17] going to be in a bit of a reverse order
+[4:19] my slides actually build on the previous
+[4:21] speakers which you haven't heard from so
+[4:24] we're just going to give you the bottom
+[4:25] line and the answer up front uh with the
+[4:28] next slide
+[4:30] so you'll get a little bit more on the
+[4:32] motivation for why we're doing the work
+[4:33] that we're doing in just a moment but
+[4:36] my first slide is quite aptly titled the
+[4:39] bottom line up front so today most of
+[4:41] our nuclear plants and and planned
+[4:43] nuclear new build projects are large
+[4:45] scale systems
+[4:47] dedicated to the production of
+[4:49] electricity
+[4:51] however we see a huge
+[4:54] uh
+[4:55] uptick in the number of reactor
+[4:57] technologies that are being developed at
+[4:59] a variety of scales including
+[5:01] micro megawatt scale systems up through
+[5:04] hundreds of megawatts small modular
+[5:06] reactors up through very large scale
+[5:08] systems
+[5:09] with more than 60 to 70 companies
+[5:11] developing these technologies around the
+[5:13] world and many of these are advanced
+[5:15] high temperature designs
+[5:18] many ambitious goals have also been set
+[5:21] globally
+[5:23] for economy-wide decarbonization so this
+[5:25] means not just decarbonizing our
+[5:27] electric grid but also industry and
+[5:29] transportation
+[5:31] these goals drive
+[5:33] many different activities around
+[5:34] electrification of industry
+[5:36] electrification of transportation but
+[5:38] they also drive many of the technology
+[5:40] development areas needed to provide heat
+[5:43] directly from clean energy sources or to
+[5:46] provide clean hydrogen production
+[5:48] to support various energy demands
+[5:52] and we find that that nuclear energy can
+[5:54] be quite comparable to
+[5:56] a significantly increased renewable
+[5:58] penetration on the grid now we have a
+[6:00] lot of work to do to prove the economics
+[6:03] of these advanced and new smaller
+[6:04] technologies
+[6:06] but there's many options and potentials
+[6:09] potential deployment options available
+[6:11] for these systems and we have to
+[6:13] remember that these systems can also
+[6:15] provide heat although we use our nuclear
+[6:17] technologies primarily for electricity
+[6:19] today
+[6:21] they are dispatchable and they provide
+[6:22] high power density and this heat can be
+[6:25] directly utilized in a number of
+[6:27] applications so let's go to the next
+[6:29] slide to look at a vision of our future
+[6:32] clean energy systems
+[6:35] within the integrated energy systems
+[6:37] work that i do at idaho national
+[6:40] laboratory on and on behalf of the
+[6:42] department of energy in the u.s we look
+[6:44] at a number of solution options where we
+[6:47] want to maximize the use of all of our
+[6:50] clean energy generation options which
+[6:52] means nuclear energy at a variety of
+[6:53] scales and temperatures
+[6:55] working directly with
+[6:58] other clean energy technologies such as
+[7:00] variable renewables or fossil energy
+[7:02] with carbon capture in order to provide
+[7:04] both heat and electricity
+[7:07] for electricity production to support
+[7:09] the grid but also to support the
+[7:11] production of process intermediates such
+[7:13] as hydrogen to support water
+[7:15] purification
+[7:16] industrial applications or chemical
+[7:18] processes and you'll see energy storage
+[7:21] in the center of this
+[7:22] this image which can also be a key to
+[7:25] how we integrate these systems
+[7:27] effectively such that we can operate
+[7:29] them
+[7:30] safely reliably and to meet these
+[7:33] various energy needs in a way that all
+[7:35] of those demands are met at once so on
+[7:38] the next slide you see some options for
+[7:40] potential nuclear-driven integrated
+[7:43] energy systems
+[7:45] in the schematic you can see a number of
+[7:46] integration approaches this might
+[7:49] directly utilize the heat from a nuclear
+[7:51] system to drive the technology areas on
+[7:54] the right or in some cases we may need
+[7:56] to augment that heat using chemical heat
+[7:59] pumps or electric heating to match the
+[8:01] output of heat from a nuclear system to
+[8:04] the heat demand on the right side of
+[8:06] this this slide we also can directly
+[8:09] integrate using electricity behind that
+[8:11] grid interconnection
+[8:13] or we can produce a process intermediate
+[8:15] such as hydrogen
+[8:16] which you can see is a feedstock to many
+[8:19] of the applications industrial
+[8:20] applications that are shown on the right
+[8:22] hand side of this image so one of the
+[8:25] key questions we have to ask is
+[8:28] how do we prioritize these numerous
+[8:30] options that are available to us if we
+[8:32] want to decarbonize these processes on
+[8:35] the right where do we need to
+[8:38] tackle that challenge first well we can
+[8:40] look at the heat demand or the energy
+[8:42] demand of each of these processes
+[8:44] initially how large is that demand how
+[8:46] large are each of the installations
+[8:49] typically utilized for those
+[8:51] applications such as metal manufacturing
+[8:54] or pulp and paper manufacturing
+[8:56] and what are the associated emissions if
+[8:59] we replace the current fossil-fired
+[9:01] resources to that that provide heat to
+[9:04] these processes where with these clean
+[9:06] energy options where are our biggest
+[9:08] wins
+[9:09] and so this is how we begin to
+[9:11] prioritize our options and within the
+[9:13] u.s program and in many programs around
+[9:15] the world we see a high priority being
+[9:17] placed on hydrogen production because as
+[9:20] you can see that light blue arrow shows
+[9:22] up on many of the processes on the right
+[9:25] and so we look at how can we
+[9:26] economically produce clean hydrogen
+[9:29] using low temperature electrolysis high
+[9:32] temperature electrolysis that basically
+[9:35] means breaking down water or steam or
+[9:37] thermochemical processes to produce that
+[9:40] feedstock necessary for these processes
+[9:42] on the right
+[9:44] so on the next slide you see a snapshot
+[9:46] of how we assess the potential of these
+[9:49] different technologies if we look at the
+[9:52] typical tools and analysis approaches
+[9:55] used to plan energy systems we find some
+[9:58] challenges in applying these these tools
+[10:00] to
+[10:01] these new integrated energy system
+[10:04] options typical capacity expansion
+[10:06] models and production cost models focus
+[10:09] on individual generators contributing to
+[10:11] the grid and they typically focus only
+[10:14] on electricity applications so we found
+[10:16] a need to develop a different approach
+[10:19] to the technical and economic assessment
+[10:21] of these
+[10:23] unique novel systems that might help us
+[10:25] to answer the approach to decarbonizing
+[10:27] both industry as well as the electric
+[10:30] grid i won't have time to go into all of
+[10:33] these tools but i do want to point you
+[10:35] to this tool set called the framework
+[10:36] for optimization of resources and
+[10:38] economics that we have developed within
+[10:40] the national laboratories
+[10:42] in the u.s that support the optimization
+[10:45] of system sizing
+[10:47] dispatch of the energy in real time
+[10:49] while utilizing very detailed process
+[10:52] models to understand not only the system
+[10:54] operation under nominal
+[10:56] operating conditions and static
+[10:58] conditions but also under dynamic
+[11:00] conditions such that we can prove the
+[11:02] economics of these cases and understand
+[11:05] the potential options for deployment
+[11:07] we did recently complete a training
+[11:09] course that will be available on our
+[11:11] website soon and i encourage you to take
+[11:13] a look at that
+[11:14] in the meantime let's take a look at an
+[11:16] example where we used these tools to
+[11:18] assess the technical and economic
+[11:20] potential of nuclear hydrogen production
+[11:23] now this particular example was a
+[11:25] collaboration among multiple national
+[11:27] laboratories as well as industry
+[11:30] aimed at evaluating the potential use of
+[11:32] nuclear plants to make hydrogen via high
+[11:35] temperature electrolysis
+[11:37] while still supporting grid electricity
+[11:39] demand
+[11:40] this was motivated by a need to enhance
+[11:43] economics associated with a particular
+[11:45] nuclear plant operating in the u.s
+[11:48] so we applied this tool set to evaluate
+[11:50] technical feasibility as well as
+[11:52] economic feasibility
+[11:54] now one of the cases that we wanted to
+[11:57] ensure is that while supporting the
+[11:59] electricity market we also always were
+[12:01] able to support the hydrogen market
+[12:04] meaning that we had to incorporate
+[12:05] hydrogen storage
+[12:07] in order to enable variable electricity
+[12:10] production and hydrogen dispatch so you
+[12:13] can see a number of assumptions here
+[12:15] that were included in that study but
+[12:16] let's look at some of the results on the
+[12:18] next slide
+[12:22] these analysis tools can help us to
+[12:25] determine the optimal dispatch of
+[12:26] electricity once we optimize the sizes
+[12:29] of the system based on electricity
+[12:31] demands electricity pricing and hydrogen
+[12:33] demands and we set establish the size of
+[12:36] those systems we can then look at how
+[12:39] the energy in that system would be
+[12:40] dispatched so if i draw your attention
+[12:42] to the figure on the right you can see a
+[12:45] map of the hydrogen production on the
+[12:47] left relative to a three day period of
+[12:49] time and on the right you see the
+[12:51] electricity pricing that black curve
+[12:54] shows some of the dynamics in
+[12:55] electricity pricing in this particular
+[12:57] grid location this is impacted by both
+[13:00] demand as well as a significant amount
+[13:02] of wind energy in that particular region
+[13:05] when the electricity price is low the
+[13:07] system optimally chooses to produce
+[13:10] hydrogen and send that hydrogen into the
+[13:12] storage system such that when grid
+[13:15] pricing is very high
+[13:17] when either that wind is not available
+[13:19] or demand increases we can dispatch
+[13:22] hydrogen from storage
+[13:24] and send that energy to produce
+[13:26] electricity for the grid instead and you
+[13:29] can see this cycling going back and
+[13:31] forth where we are optimally using the
+[13:33] energy in that system
+[13:35] to meet the various demands in the
+[13:37] region
+[13:39] now quickly looking at the left hand
+[13:40] side this this takes a bit to
+[13:43] evaluate overall and to understand the
+[13:45] various components here but if i drive
+[13:48] uh draw your eye to a an electricity
+[13:51] price of thirty dollars
+[13:53] uh thirty dollars per megawatt hour from
+[13:55] that low temperature uh light water
+[13:57] reactor system we can see by coupling
+[14:00] that system with high temperature
+[14:01] electrolysis we might anticipate
+[14:04] a hydrogen production price of about a
+[14:05] dollar eighty per kilogram
+[14:08] now the the gray box and the orange
+[14:10] colored boxes compare that price to
+[14:14] the price of the incumbent technology of
+[14:16] producing hydrogen using c methane
+[14:18] reforming
+[14:19] with carbon capture and sequestration
+[14:22] and without carbon capture and
+[14:23] sequestration and what i really want you
+[14:26] to notice here is we're already in
+[14:28] that realm of uh competitiveness
+[14:31] depending on a range of natural gas
+[14:33] prices which is why these boxes have a
+[14:35] range on the hydrogen pricing so this is
+[14:38] really encouraging and gives us some
+[14:41] some potential to move forward on
+[14:42] nuclear production of hydrogen to
+[14:44] support
+[14:45] a variety of applications so on the next
+[14:48] slide you can see that bottom line
+[14:50] that
+[14:51] when grid pricing is low hydrogen
+[14:54] becomes more profitable profitable high
+[14:56] grade pricing we see that sale to the
+[14:58] grid is more profitable
+[14:59] this hydrogen production and utilization
+[15:01] of storage allows us to be very flexible
+[15:03] in how the plant operates
+[15:06] and we can then support hydrogen demands
+[15:08] for steel manufacturing ammonia and
+[15:10] fertilizer production as well as
+[15:12] transportation or even electricity
+[15:14] production for the grid for the
+[15:15] particular plant studied we can see a
+[15:17] potential revenue increase of 1.2
+[15:20] billion
+[15:21] over a 17-year lifespan remaining for
+[15:24] that plant and this led to an award from
+[15:28] the department of energy in the u.s that
+[15:30] is cost shared to demonstrate this
+[15:32] technology to install hydrogen
+[15:35] production at this nine mile point plant
+[15:37] in new york and i encourage you to take
+[15:39] a look at that full report to see the
+[15:41] overall results
+[15:42] on the next slide you'll see that this
+[15:44] is just the first of several steel in
+[15:47] the ground demonstration projects that
+[15:49] will move to that next step of using
+[15:51] nuclear energy to support an array of
+[15:53] demands beyond just the electric grid
+[15:56] and these will start with relatively
+[15:58] small-scale hydrogen production systems
+[16:01] uh with the first producing hydrogen
+[16:02] later this year and these will then be
+[16:05] the basis for scaling up that hydrogen
+[16:07] production to produce a significant
+[16:09] quantity to support an array of markets
+[16:12] for that hydrogen
+[16:14] in the the latter portions of these
+[16:17] demonstration projects
+[16:19] if we go to the next slide
+[16:22] you'll see some of the other questions
+[16:24] that were asked number one how does this
+[16:26] challenge our
+[16:27] operators within the control room so we
+[16:30] were able to utilize a laboratory here
+[16:32] at idaho national laboratory called the
+[16:33] human system simulation laboratory to
+[16:35] demonstrate how
+[16:37] operators can manage that energy
+[16:39] dispatch between
+[16:41] thermal energy users and electrical
+[16:44] energy users so
+[16:45] this
+[16:46] this laboratory mocks up a control room
+[16:49] for a nuclear plant
+[16:51] so behind this we have the coating that
+[16:53] makes it represent a pressurized water
+[16:55] reactor we also have a high temperature
+[16:57] electrolysis system and we were able to
+[16:59] understand how we can place those new
+[17:02] controls and how this interacts with the
+[17:04] operator
+[17:05] to ensure safe and reliable operation of
+[17:08] this overall integrated system now that
+[17:10] is producing both electricity and
+[17:12] hydrogen
+[17:13] on the next slide you'll see a quick
+[17:15] snapshot of additional studies that we
+[17:17] have done to assess the safety of using
+[17:19] these nuclear systems in this novel
+[17:21] fashion
+[17:22] we were able to conduct a probabilistic
+[17:24] risk assessment
+[17:26] for a generic
+[17:28] light water reactor
+[17:30] and through those analyses uh evaluate
+[17:33] whether or not the licensing criteria
+[17:35] would be met by co-location of this
+[17:38] hydrogen production facility at that
+[17:40] nuclear plant and the findings were
+[17:42] quite positive in that we could easily
+[17:45] see the safety case being met without
+[17:47] license amendment for citing that high
+[17:49] temperature electrolysis system within a
+[17:51] kilometer of those generic plants and we
+[17:54] do expect that safety case to be met for
+[17:56] even greater or excuse me even smaller
+[17:58] distances
+[17:59] now this would require analysis of
+[18:03] specific plants and specific geographic
+[18:05] features before deployment at a specific
+[18:07] location
+[18:08] but again this is quite promising that
+[18:10] we can operate these systems safely and
+[18:12] effectively without a significant change
+[18:15] to the licensing criteria
+[18:18] on the next slide you'll see a quick
+[18:19] summary of the the next high priority
+[18:21] areas that we are looking at
+[18:24] for advanced reactors in providing heat
+[18:26] and electricity to a number of
+[18:28] applications
+[18:30] first we're doing a deep dive on thermal
+[18:31] energy storage to understand the best
+[18:34] technologies to couple with a variety of
+[18:36] advanced reactor systems in order to
+[18:38] allow them to better support in a
+[18:39] flexible manner electricity markets or
+[18:42] industrial applications
+[18:44] we're also looking at where we utilize
+[18:46] that hydrogen that we've now
+[18:49] been producing
+[18:51] and the first technology area is
+[18:53] synthetic fuel production
+[18:55] many applications will be very difficult
+[18:57] to replace
+[18:58] via electricity or hydrogen so we may
+[19:01] also need liquid fuels in the future
+[19:03] that have significantly reduced
+[19:05] emissions overall so we are looking at
+[19:08] the production of synthetic liquid fuels
+[19:10] to support for example the aircraft
+[19:12] industry and and air transport
+[19:15] finally we're looking at new pathways
+[19:17] for utilization of those fossil
+[19:18] resources that are now being displaced
+[19:20] those carbon resources can instead be
+[19:23] used as a feedstock to support a
+[19:25] production of a number of high-value
+[19:28] products and so we're conducting
+[19:30] analyses the techno-economic assessments
+[19:33] necessary to understand how we integrate
+[19:35] advanced reactors
+[19:37] to convert this carbon to
+[19:39] applications such as asphalt for our
+[19:41] roads
+[19:42] on the next
+[19:44] next set of this i will just quickly go
+[19:46] through
+[19:47] some of the experimental applications
+[19:48] that we also support
+[19:50] now deployment of these systems on an
+[19:52] operating nuclear plant may not be the
+[19:54] first step instead we need to look at
+[19:56] new additional tools and facilities that
+[19:58] can support validation technology
+[20:00] demonstration
+[20:02] uh control system development etc
+[20:05] so on the next slide you see a quick
+[20:06] snapshot of the laboratory here at idaho
+[20:10] national laboratory that integrates
+[20:12] electrically heated systems that emulate
+[20:14] nuclear technologies a thermal energy
+[20:17] distribution system that allows us to
+[20:19] move that heat to those coupled energy
+[20:21] users and co-located in this laboratory
+[20:24] we we produce hydrogen uh the ins the
+[20:27] indoor system shown here is a very small
+[20:29] scale hydrogen production system but
+[20:32] just outside this high bay we have large
+[20:34] scale systems for that hydrogen
+[20:36] production that is integrated with these
+[20:38] technologies inside such that we can
+[20:40] begin to understand how we distribute
+[20:42] energy in real time and how we operate
+[20:45] these systems for large-scale hydrogen
+[20:47] production
+[20:48] on the right you see technologies for
+[20:50] microgrid emulation
+[20:52] that allow us to understand how these
+[20:54] systems operate within an isolated
+[20:56] microgrid or within a broader balancing
+[21:00] area of a larger scale grid and
+[21:02] emulating those power systems in that
+[21:04] grid infrastructure alongside this new
+[21:07] nuclear driven integrated system we also
+[21:10] include a number of energy users such as
+[21:13] electric vehicle charging that can cause
+[21:15] significant variation in electricity
+[21:18] demands
+[21:19] on the next slide you'll see that this
+[21:21] is also connected to our human system
+[21:23] simulation laboratory that control room
+[21:25] i showed previously and these facilities
+[21:27] also allow us to connect to other
+[21:29] laboratories to further enhance our
+[21:31] ability to demonstrate
+[21:32] multiple integrated energy systems while
+[21:35] not requiring us to fully lo co-locate
+[21:38] all of those systems in the same
+[21:40] laboratory
+[21:41] on the next slide you'll see that we're
+[21:43] rapidly moving toward demonstration of
+[21:45] advanced nuclear technologies
+[21:47] on this timeline that shows an initial
+[21:50] demonstration of a microreactor at idaho
+[21:53] national laboratory that is expected to
+[21:55] go critical later next year this is the
+[21:57] marvel system
+[21:58] and as we march up this timeline you see
+[22:00] a number of technologies
+[22:02] that will be developed within the next
+[22:04] decade
+[22:05] first demonstrating operation in the
+[22:07] mid-2020s of a number of different
+[22:10] advanced reactor technologies and
+[22:12] leading out to the end of the decade a
+[22:14] first commercial deployment of a
+[22:16] multi-module small modular reactor plant
+[22:18] with the voyager system developed by new
+[22:20] scale and in partnership with the u-amps
+[22:23] utility so these systems are a reality
+[22:25] and they're coming very soon and many of
+[22:27] these developers are looking to these
+[22:30] non-electric applications in addition to
+[22:32] electricity production
+[22:34] and on the next slide you'll see that
+[22:36] gif has recently launched a task force
+[22:39] to evaluate these non-electric
+[22:40] applications of nuclear heat
+[22:43] we've talked about the various roles
+[22:45] that these nuclear plants can
+[22:48] fulfill in a number of different regions
+[22:52] and this task force is working to pull
+[22:54] together our knowledge base across
+[22:57] the gif members across a number of
+[22:59] organizations and research laboratories
+[23:02] to help us better understand the
+[23:04] potential of these different options the
+[23:06] readiness of these different options the
+[23:08] emissions potential the emissions
+[23:10] reduction potential and the overall
+[23:12] costs of these systems
+[23:14] we do expect to still find some of these
+[23:16] challenges that uh that we need to
+[23:19] overcome before we can fully deploy
+[23:20] commercial systems
+[23:22] but we hope that this task force will
+[23:24] help us provide guidance to the energy
+[23:26] communities and will accelerate the
+[23:28] technology development
+[23:32] on the next slide you'll see that we
+[23:33] have a number of key questions that we
+[23:35] are answering with regard to the optimal
+[23:37] combinations of these systems
+[23:40] but i know i'm running out of time so
+[23:42] let me just switch to uh the next slide
+[23:46] and this one just go ahead and click
+[23:47] through this slide we have a number of
+[23:49] options under evaluation around the
+[23:51] world and we're pulling this knowledge
+[23:53] base together to understand where we are
+[23:55] what are the gaps and what are the
+[23:57] challenges that we have yet to overcome
+[23:59] and finally let me leave you on the next
+[24:01] slide with a vision of the future of a
+[24:04] potential distributed energy system that
+[24:06] could support
+[24:08] all of the energy demands within a
+[24:10] remote location where within this image
+[24:12] you see advanced reactors you see wind
+[24:15] and solar all working together
+[24:17] collectively to support
+[24:19] the electricity demand but also to drive
+[24:21] industrial applications such as this
+[24:24] electrified steel mill or hydrogen
+[24:26] applications
+[24:28] hydrogen utilization in steel
+[24:30] manufacturing or hydrogen utilization
+[24:33] for the grid or for fuel cell vehicles
+[24:36] we can bring all of these technologies
+[24:38] together to reliably
+[24:40] and resiliently support all of these
+[24:42] energy demands without emissions so i
+[24:45] hope that we can reach this vision of
+[24:47] the future on both small scale and large
+[24:49] scale and now i i hope that we can go
+[24:52] back to our other speakers and you can
+[24:54] see some of that motivation that would
+[24:56] have built up to this presentation so i
+[24:58] hope
+[24:59] i hope this didn't leave you too far
+[25:01] behind on on some of the order of this
+[25:03] and i look forward to your questions
+[25:05] thank you so much
+[25:13] thank you shannon
+[25:17] so our next uh speaker is mr weiwang
+[25:21] from the iaea is the director of the
+[25:24] division of planning information and
+[25:26] knowledge management in the department
+[25:29] of nuclear energy
+[25:31] since joining the iaea in march 2016 mr
+[25:34] wong has led the agency's activities in
+[25:37] the capacity building in member states
+[25:40] in energy planning and information and
+[25:42] knowledge management in addition to
+[25:44] coordinating joint energy planning
+[25:47] initiative with the united nations
+[25:50] department of economic and social
+[25:52] affairs
+[25:53] the international
+[25:55] renewable energy agency irena and the
+[25:58] u.n regional commissions he has also
+[26:01] served as the organizational focal point
+[26:04] to the inter-governmental panel on
+[26:07] climate change and the united nations
+[26:10] framework conventions on climate change
+[26:13] and he directly contributed to many key
+[26:15] international events unsustainable
+[26:18] development goals and climate change
+[26:20] such as the un high-level political
+[26:23] forum the u.n high-level dialogue and
+[26:25] energy u.n global conference on
+[26:28] strengthening synergies between system
+[26:31] development goals and paris agreements
+[26:34] and a number of climate change
+[26:36] conference of the parties including the
+[26:38] cop 26 he was the lead scientific
+[26:41] secretary of the first iaea
+[26:44] international conference on climate
+[26:46] change and the role of nuclear power
+[26:49] convinced in october 2019 so it's my
+[26:52] privilege to have you away with us and
+[26:55] thank you so much for giving us your
+[26:58] presentation
+[27:00] thank you thank you very much patricia
+[27:03] and hello everyone
+[27:05] it's my great pleasure to be in this
+[27:06] webinar and there also this dynamic
+[27:09] panel to share some information on
+[27:11] climate change emergency and what
+[27:12] nuclear can contribute
+[27:14] before i start i quickly give some
+[27:18] explanation about
+[27:19] the content the content from this
+[27:21] presentation uh comes from um
+[27:24] agencies publication
+[27:26] and also our partner partners adaptation
+[27:29] which aim at communicating with their
+[27:32] policy makers and also other non-nuclear
+[27:36] stakeholders
+[27:38] but content we have a lot of publication
+[27:40] which has in-depth
+[27:42] and comprehensive information about each
+[27:44] of the topics
+[27:46] which you can see in other opportunities
+[27:50] to to get that information so for that i
+[27:53] tried to give some overview about what
+[27:55] agency has been
+[27:57] doing and in in terms of this climate
+[28:00] change comeback and also the role of
+[28:01] nuclear energy
+[28:04] next piece
+[28:08] i'm sure you all have followed the
+[28:10] development of the global studies on
+[28:11] climate change the 16 series of ipc's
+[28:14] reports including the latest release one
+[28:17] is the ipcc ar6 working group 3 report
+[28:20] all these studies reaffirmed the
+[28:21] greenhouse gas from human activities are
+[28:24] responsible for
+[28:25] approximately 1.1 degree of warming
+[28:28] since industrialization started
+[28:31] so unless there are immediate rapid and
+[28:33] large scale reduction in greenhouse gas
+[28:35] emission
+[28:37] limiting this temperature rise to 1.5 or
+[28:39] even 2 degree will be beyond the reach
+[28:42] so from this chart in the slide you can
+[28:44] see the global greenhouse gas continues
+[28:46] to grow
+[28:47] and in the past decade despite a lot of
+[28:50] efforts has been made you can see the
+[28:52] fossil fuel and the industry still
+[28:54] dominate greenhouse gas emission
+[28:56] so that's why u.n secretary general
+[28:58] appealed to all countries that we are on
+[29:01] the fast track to climate disaster to
+[29:03] keep the 1.5 limit agree in paris
+[29:05] agreement within the reach
+[29:07] we need to cut global emission by 45
+[29:10] this decade so to answer this global
+[29:13] emergency call there is a need of global
+[29:15] action with all stakeholders involved
+[29:17] with all available policies and the
+[29:19] tools
+[29:20] next please
+[29:25] uh let's take a quick look at
+[29:28] how this can be addressed in this slide
+[29:30] you can see the detailed breakdown of
+[29:31] different sectors of greenhouse
+[29:33] emissions
+[29:34] you can see the power sector accounts
+[29:36] for 40 percent of total greenhouse gas
+[29:38] emission followed by transport industry
+[29:40] which are 24 percent and 23 respectively
+[29:44] so among the power sector more than
+[29:46] two-thirds of come from coal obviously
+[29:49] decarbonizing the power sector with a
+[29:51] low carbon electricity and electrifying
+[29:54] other sectors with deployment of low
+[29:56] carbon energy carriers are the keys to
+[29:58] ensure the objectives of the paris
+[30:00] agreement can be achieved so for this
+[30:03] nuclear energy can help
+[30:05] so let's take a quick look where nuclear
+[30:07] power stands now next piece
+[30:14] so this is the global status of nuclear
+[30:16] power including both in operation and
+[30:18] under construction the current number of
+[30:20] the reactor in operation is
+[30:22] 441 with install capacity 391 gigawatt
+[30:26] electric
+[30:27] and the distribute in 32 countries and
+[30:30] also 52 reactors are under the
+[30:33] construction with capacity around 53
+[30:35] gigawatts
+[30:37] distributed in 17 countries
+[30:39] so europe ranks number one in terms of
+[30:41] the number of countries operating mpp
+[30:44] and a total capacity us has the largest
+[30:46] number fleet followed by france and
+[30:49] china
+[30:50] so nobody notably uh the nuclear power
+[30:52] club has added two new commerce in the
+[30:55] past two years uae and the belarus two
+[30:58] more turkey
+[30:59] bangladesh are on the road
+[31:01] since the operation of the first
+[31:02] commercial reactor 65 years ago the
+[31:05] nuclear power now accounting for 10
+[31:08] global electricity mix and 4 percent of
+[31:10] global energy mix has not only provided
+[31:12] reliable low carbon electricity and
+[31:15] energy supply and pro abroad
+[31:18] brought important social economic
+[31:20] benefit but also contribute to the
+[31:22] global climate change combat
+[31:25] so this unique contribution to climate
+[31:26] change mitigation has been gaining more
+[31:28] and more recognition
+[31:30] so next please
+[31:37] so this slide gives you some a quick
+[31:39] reflection of low carbon attribute of
+[31:41] nuclear energy on the right chart you
+[31:43] can see the live life
+[31:45] lifetime cycle greenhouse gas emission
+[31:48] comparison among the different low
+[31:50] carbon technologies over the lifetime
+[31:52] you can see from the resource extraction
+[31:55] to decommissioning nuclear power and
+[31:57] hydro electricity have the lowest median
+[31:59] life cycle greenhouse gas emission per
+[32:02] unit of electricity output in comparison
+[32:05] to wind power and the solar
+[32:07] you can also see which stage has more
+[32:09] greenhouse emission of respective low
+[32:12] carbon technologies
+[32:14] so on the on the right side uh chart
+[32:17] uh you can on the left chart you can see
+[32:19] the total estimated avoidance of
+[32:21] greenhouse gas by different the low
+[32:23] carbon technology in the past half
+[32:25] century so nuclear is estimated to avoid
+[32:28] more than 70 gigaton greenhouse gas
+[32:30] emission
+[32:31] following by hydro uh the following
+[32:33] following the hydro which is the highest
+[32:35] avoidance
+[32:37] uh this estimate is calculated using the
+[32:40] average global average fossil
+[32:42] fuel mix despite despite increasing
+[32:45] decreasing share of the low carbon
+[32:47] technologies nuclear steel account for
+[32:50] one third of low carbon energy
+[32:53] technologies the other renewable began
+[32:56] to make a noticeable contribution to low
+[32:59] carbon generation from around 2000
+[33:02] so when increasing share of the
+[33:04] renewable in low carbon power system
+[33:07] some technical and economical changes
+[33:09] need to be addressed by the policy
+[33:11] makers including increasing needs of the
+[33:13] flexibility so now let's take a look at
+[33:16] how nuclear power can contribute to this
+[33:19] next
+[33:27] so uh with increasing share of a
+[33:30] variety renewable and the flexibility
+[33:32] will be at the heart of the future low
+[33:34] carbon electric system with a high up
+[33:36] front capital cost and the relative
+[33:38] relatively
+[33:39] low operating cost the majority of the
+[33:42] existing nuclear power plants are
+[33:44] designed to be operated in the base load
+[33:46] mode for most of the efficient use of a
+[33:48] capital investment but agencies started
+[33:51] on non-base low mpp operation has shown
+[33:53] this is feasible to design a new plant
+[33:56] or convert an existing plant for
+[33:58] flexible operation safely reliably and
+[34:01] efficiently
+[34:02] this has been proved
+[34:05] it has been proven successful by several
+[34:07] operators and some valuable experience
+[34:09] of flexible operation has been collected
+[34:12] the left chart you can see
+[34:14] the one study shows nuclear power can be
+[34:16] more flexible than coal and gas to match
+[34:19] the demand and supported integration of
+[34:22] a renewable
+[34:23] and the right child gives you a flexible
+[34:25] example
+[34:27] of edf nuclear fleet since 1980s
+[34:30] nuclear power plant in france has been
+[34:32] operated flexibly to provide a good
+[34:35] service such as frequency and voltage
+[34:37] regulation
+[34:39] required for grid stability in safe and
+[34:42] cost effective way although most of
+[34:44] these variants
+[34:46] are performed by a small number of units
+[34:49] a french nuclear power plant can run up
+[34:52] and down by a big unit such as reducing
+[34:55] the normal
+[34:56] nominal power from 100 to 20 in 30
+[34:59] minutes
+[35:01] would also like to mention the two other
+[35:03] examples of flexibility the new scale
+[35:05] one of the new smr design
+[35:07] uh
+[35:08] which already in a quite advanced stage
+[35:10] for deployment can also increase its
+[35:13] electrical power output from 20 to 100
+[35:16] percent in 27 minutes and the thermal
+[35:19] power output from 20 to 100 in 96
+[35:22] minutes
+[35:23] the hualong one the chinese and new uh
+[35:26] gigawatt uh generation three plus
+[35:29] reactor design which already have four
+[35:31] units in commercial operation can also
+[35:34] have a good load following feature with
+[35:36] two modes in the range of fifteen
+[35:38] percent to hundred percent of rated
+[35:40] power five percent per minute and the 10
+[35:43] percent permit
+[35:46] and the flexibility of service allow the
+[35:48] nuclear powered uh power plant to
+[35:50] adequately work with renewable and help
+[35:52] realize cost effective and reliable low
+[35:55] carbon electricity system so agency has
+[35:58] been coordinated corporation among the
+[36:00] member state to share information and
+[36:02] experience on the hybrid system
+[36:06] next is
+[36:10] so this slide uh illustrates another
+[36:13] another nuclear value in terms of the
+[36:16] use of the critical minerals consumption
+[36:19] and land
+[36:20] use per generation unit so the reason ie
+[36:24] reported the role of a critical mineral
+[36:26] in clean energy transition shows the
+[36:27] nuclear power has a relatively low
+[36:29] material intensity which means that is
+[36:32] unlikely to face the bottlenecks in the
+[36:34] supply of critical minerals that might
+[36:37] hamper the deployment of other low
+[36:38] carbon energy sources so this study does
+[36:42] not talk about some common
+[36:44] methods such as steel aluminum and
+[36:46] concrete which are very
+[36:48] important key bark materials
+[36:51] widely used across many clean energy
+[36:53] technologies
+[36:54] but several other studies also show
+[36:56] nuclear
+[36:57] used less
+[36:59] these materials comparing to wind and
+[37:01] the solar due to its high energy
+[37:03] intensity
+[37:04] the rise chart from
+[37:06] from one aea study give you a visualized
+[37:09] comparison you can see the nuclear
+[37:11] requires uh requires a much smaller land
+[37:14] area per generation unit among
+[37:18] the low carbon energy sources because of
+[37:20] the same merit higher energy density so
+[37:23] it is in line with other studies
+[37:25] although there could be more
+[37:26] comprehensive comparative assessment of
+[37:29] land use requirements such as properties
+[37:31] and condition of required land the
+[37:34] nature of land use duration and the
+[37:36] reversibility of the transformation
+[37:39] so let's move to the economic dimension
+[37:42] of nuclear please
+[37:47] all this low carbon technology including
+[37:49] nuclear power are characterized by a
+[37:51] high proportion of overnight investment
+[37:54] and the financing costs
+[37:56] so assessing their relative cost of
+[37:58] different generation technology is a
+[38:00] complex so from a basic economic point
+[38:03] of view the levelized cost of
+[38:05] electricity
+[38:07] nuclear power is an economic source of
+[38:09] electricity generation combining the
+[38:11] advantage of security reliability and a
+[38:14] very low greenhouse gas emission
+[38:17] so the chart here give you an overview
+[38:19] of the lcov afcoe cost structure of
+[38:23] different low carbon technologies you
+[38:24] can see nuclear is still comparably
+[38:28] competitive to other
+[38:29] uh reliable renewable at the seven pro
+[38:32] especially at the seven point uh real
+[38:34] discount rate
+[38:37] and also could be the cheapest one the
+[38:39] discount rate down to three percent
+[38:42] so from the cost structure you can also
+[38:44] see the overnight investment costs and
+[38:46] interest accrued during the nuclear
+[38:48] power plant construction is about
+[38:50] two-thirds of the generation cost
+[38:52] while over seventy percent for onshore
+[38:55] wind and eighty percent for solar so
+[38:57] such capital intensive technologies are
+[39:00] sensitive to cost of capital and the
+[39:01] load factor
+[39:04] so here the lcoe does not include the
+[39:06] integration cost or the system cost and
+[39:09] external cost environment such as
+[39:11] environment and health
+[39:13] so
+[39:14] although the overall capital cost of
+[39:16] nuclear is comparatively competitive and
+[39:18] different the financing mechanisms for
+[39:20] nuclear finance finance are also
+[39:22] available the capital intensive nuclear
+[39:25] projects still face insufficient
+[39:27] investment particularly in the regular
+[39:29] market
+[39:30] so lack of a misalignment of the
+[39:32] incentive provided by the existing
+[39:34] policy and the regulatory framework
+[39:36] impacted the deployment of nuclear
+[39:39] so in addition to a long-term political
+[39:41] commitment to
+[39:43] for decarbonization several principles
+[39:45] for policy design have been identified
+[39:47] such as carbon price competitive
+[39:49] short-term electricity markets for
+[39:51] efficient dispatch the mechanism
+[39:54] fostering long-term investment so
+[39:56] internalization of system costs etc
+[40:00] so uh let's move to
+[40:03] the next step uh take a look at the
+[40:05] social dimension of nuclear power
+[40:08] so investment in nuclear power can be
+[40:10] shown to generate multiple benefits in
+[40:12] countries and communities hosting
+[40:14] nuclear power plants it can boost
+[40:16] economic activities and job creation
+[40:19] in the short term and enhance
+[40:21] sustainable growth development
+[40:23] industrial industrialization over the
+[40:25] long term
+[40:26] so one joint start between iaea and aea
+[40:29] shows the total employment in the
+[40:31] nuclear power sector of given the
+[40:33] national economic economy is about 200
+[40:36] 000 labor years over the life cycle
+[40:39] of one gigawatt generation capacity
+[40:42] so using uh france as an example is it
+[40:45] is estimated from that nuclear program
+[40:47] have to create
+[40:49] 125 000 direct jobs and the 285 000
+[40:53] indirect job
+[40:55] so that the rights chart illustrate the
+[40:57] result of one recent study of imf
+[41:00] estimates it showed that investment in
+[41:02] nuclear power generates a larger
+[41:04] economic impact than investment in other
+[41:07] forms of energy
+[41:09] with a strong
+[41:10] spending multiplier
+[41:15] so next please
+[41:21] so now let's talk about the nexus of
+[41:24] nuclear and climate adaptation so like
+[41:27] all other power system nuclear power
+[41:29] plants are not immune to changing
+[41:31] weather conditions extreme the weather
+[41:33] and other environmental conditions
+[41:35] worldwide are forcing more frequent
+[41:37] shutdowns or partially throttling
+[41:39] nuclear reactors across all regions
+[41:42] but data shows a better comprehension
+[41:44] and anticipation of the risk adaptive
+[41:47] operational practices and the new
+[41:50] regulatory measures
+[41:51] have largely reduced the impact of
+[41:54] extreme weather condition and reported
+[41:56] losses
+[41:57] decreased from 2010
+[42:00] in most of countries so in general with
+[42:02] the robust facility design the regular
+[42:05] adaptation upgrades and the limited
+[42:07] reliance on vulnerable fuel supply
+[42:09] chains nuclear power plant has
+[42:11] demonstrated a strong reliability in the
+[42:14] face of extreme weather conditions
+[42:16] which can contribute to the
+[42:18] decarbonization energy system
+[42:21] next please
+[42:27] so after addressing the main attributes
+[42:29] of nuclear energy let us take a quick
+[42:31] look at the nexus between nuclear and
+[42:33] the sustainable development groups some
+[42:35] studies conducted by agency give some
+[42:38] analysis on nuclear power
+[42:40] characteristics in comparison with
+[42:42] alternative resources from economic
+[42:45] social and environmental dimension
+[42:47] so these metrics show the nuclear is a
+[42:49] favorable on many indicators for example
+[42:52] in economic dimension except overnight
+[42:54] costs nuclear performed well on resource
+[42:57] adequacy energy return
+[42:59] over energy investment energy
+[43:01] reliability and security in addition to
+[43:04] what already mentioned this uh lcoe
+[43:07] in the previous slide so in
+[43:09] environmental dimension except the waste
+[43:11] and water aspect it performed well on
+[43:14] other indicators including land use i
+[43:16] mentioned already
+[43:19] in social dimension besides the
+[43:21] employment benefit i just mentioned in
+[43:23] early and it has good scores on human
+[43:25] health and the fatality over supply
+[43:27] chain
+[43:28] so asian study also shows nuclear
+[43:30] technologies support many sdgs
+[43:33] nine out of the 17 sdgs and nuclear
+[43:35] power particularly contribute to sdg7
+[43:38] stdg8 sdg 13 and the 17 which manifests
+[43:43] the nuclear energy as a sustainable
+[43:44] energy source
+[43:46] so now let's move to see what could be
+[43:48] the future of an nuclear energy
+[43:52] so there are many studies on the global
+[43:54] trend of nuclear energy including
+[43:56] agency's projection publication rds-1 it
+[43:59] is an annual publication containing uh
+[44:01] containing the estimates of energy
+[44:03] electricity and the nuclear power trend
+[44:06] up to 2050.
+[44:08] 2021 edition
+[44:10] uh
+[44:11] has a its highest a high occasional
+[44:14] scenario in 2021 edition just published
+[44:17] expect that nuclear power generation
+[44:19] capacity will be doubled to 17
+[44:23] 792 gigawatts by 2050 from the current
+[44:27] 393 gigawatt
+[44:30] the low case projection indicate the
+[44:31] world nuclear capacity by 2050 would
+[44:33] remain essentially the same as now
+[44:36] 392 gigabytes
+[44:38] the high case projection is similar to
+[44:40] iaea's projection in the publication uh
+[44:43] released last year net zero by 2050 a
+[44:46] roadmap for global energy sector
+[44:48] compared with the 2020 edition
+[44:51] uh this new publication has been revised
+[44:55] uh up by just over the estimate of high
+[44:59] case has been revised
+[45:01] up by just over 10 which reflects
+[45:04] encouraging sign of increasing awareness
+[45:07] that nuclear powers role in achieving
+[45:09] net zero emission
+[45:11] so the realization of the iea high case
+[45:13] scenario would require significant
+[45:15] action including an accelerated
+[45:17] implementation of innovative nuclear
+[45:19] technologies to allow the potential of
+[45:22] nuclear energy in clean energy
+[45:23] transition to be released
+[45:26] next please
+[45:30] as mentioned earlier decarbonizing the
+[45:32] electricity production through the great
+[45:34] use of low carbon soils such as nuclear
+[45:36] power hydro wind and solar is one of the
+[45:39] key two keys another one is to
+[45:41] decarbonize hard to abate sectors like
+[45:44] heating industry and transportation
+[45:47] by clean
+[45:48] heat sources and alternative energy
+[45:50] carriers such as hydrogen and other
+[45:52] synthetic fuels which has been mentioned
+[45:55] by a channel
+[45:57] nuclear power is well suited to
+[45:59] decarbonizing the production of heat and
+[46:01] hydrogen on the massive scale and an
+[46:03] increasingly competitive cost so this is
+[46:06] crucial when the whole world is moving
+[46:07] away from coal and the fossil fuel power
+[46:10] plant and speeding up towards
+[46:12] low carbon energy world so let's take a
+[46:15] look at what nuclear can contribute
+[46:17] next please
+[46:21] so burning coal accounts for amongst 45
+[46:24] for 45 of the energy sector of carbon
+[46:27] dioxide emission worldwide as well as a
+[46:29] substantial local air pollution linked
+[46:31] to millions of premature deaths every
+[46:34] year so transition away from coal is the
+[46:37] key to success of the clean energy
+[46:38] transition
+[46:39] so among the 32 countries currently
+[46:42] operating nuclear power plants and the
+[46:43] 10 countries deciding to include nuclear
+[46:46] energy in their energy mix
+[46:48] several of them are heavily redependent
+[46:50] on coal for electricity generation and
+[46:52] heat supply so this country account for
+[46:55] 85 global code generation so one study
+[46:58] show replacing just one percentage point
+[47:01] of this code generation with nuclear
+[47:03] power would reduce annual emission by
+[47:05] around 100 megaton carbon dioxide
+[47:09] so if 20 of them replaced with 250
+[47:12] gigawatt of nuclear generation
+[47:14] would reduce
+[47:15] emission by 2 gigaton carbon dioxide
+[47:19] so in addition to offering the low
+[47:21] carbon electricity nuclear bonds can
+[47:24] have the potential to replace code in
+[47:26] other applications such as district
+[47:27] heating and industry process and the
+[47:30] desalination
+[47:31] this table in
+[47:33] in this chart the table in this chart
+[47:35] gives some illustrative analysis on the
+[47:37] sustainability of the different nuclear
+[47:39] technology so you can see
+[47:42] the large water cool reactor regardless
+[47:45] the
+[47:46] regardless the size are mainly suitable
+[47:48] for electricity and the district heating
+[47:51] and the various smr design in different
+[47:53] stage of development could be well
+[47:55] suited to replace small co-file
+[47:58] plant units across wide range of
+[48:00] applications
+[48:02] and some studies show nuclear power
+[48:04] plant can help for either entirely
+[48:06] replacing the or potentially repowering
+[48:09] power plants on the brownfield site with
+[48:11] the aim to maintain the generation
+[48:13] capacity ensure the continued
+[48:16] uh base load and the load following
+[48:17] capabilities and the retained jobs on
+[48:20] the site this is also very crucial for
+[48:22] the just a transition during
+[48:24] this global effort
+[48:27] so next please
+[48:35] let's talk about this uh
+[48:37] application of nuclear in uh
+[48:39] co-generation sector so there have been
+[48:42] decades of experience of co-generation
+[48:44] in some countries mainly in europe up to
+[48:47] today about 15 percent of the current
+[48:49] operating nuclear power plants are used
+[48:51] to supply heat in form of steam or hot
+[48:55] water along with the power production to
+[48:57] support disrepairing seawater
+[49:00] desalination and industrial process heat
+[49:03] the total accumulated operating reactor
+[49:06] years on non-power work application is
+[49:07] more than 750 reactor years including
+[49:10] 200 reactor year district heating
+[49:12] application
+[49:13] mainly in europe region and
+[49:16] and also some uh industry application uh
+[49:19] for oil and the
+[49:21] oil sand oil share extraction and and
+[49:25] the enhancement of oil recovery ah in
+[49:27] canada switzerland and india
+[49:30] so up to now only one percent of little
+[49:32] power heat is directed to non-electric
+[49:35] application and this indicates a big
+[49:37] potential for nuclear to provide more
+[49:40] low carbon heat in the decarbonization
+[49:42] process so some countries are expecting
+[49:45] their nuclear heating program so last
+[49:47] november one large-scale nuclear heating
+[49:50] project in high-end nuclear power plant
+[49:52] in china was in commercial operation
+[49:54] by replacing 12 co-file
+[49:57] plans higher nuclear power plant provide
+[49:59] the low carbon heat to 4.5 million
+[50:01] square meters benefiting the whole 200
+[50:04] 000 resident in high-end city
+[50:07] the project is estimated to reduce 180
+[50:11] thousand tons of carbon dioxide emission
+[50:13] each year
+[50:15] chinchilla nuclear power in china also
+[50:17] commissioned its first phase of the
+[50:18] district heating a demonstration project
+[50:20] last december which provide heat to 4000
+[50:24] residents
+[50:25] one whole project is completed about
+[50:29] 590 000 times carbon dioxide can be
+[50:32] reduced annually
+[50:34] the timeline nuclear power plant of
+[50:35] czech is also expanding its district
+[50:37] heating program which will benefit 30
+[50:40] 000 residents and can help to reduce 80
+[50:44] 000
+[50:45] tons of carbon dioxide each year
+[50:48] so co-generation of nuclear power plant
+[50:50] does not only contribute to greenhouse
+[50:51] gas emission reduction but helped to
+[50:53] gain the energy efficiency as well so
+[50:56] according to the information of china
+[50:58] with the current co-generation
+[50:59] application the energy efficiency of
+[51:01] high-end nuclear power plant has
+[51:03] increased from 39.69
+[51:06] to 39.9
+[51:09] with the future expansion to 45 million
+[51:11] square meters of heat provide
+[51:14] uh heat supply the efficiency is
+[51:17] estimated to rise to 59.9 percent
+[51:21] which can largely increase the economics
+[51:23] of innuclear power
+[51:26] next please
+[51:36] so shannon has already mentioned a lot
+[51:38] about this topic hydrogen so hydrogen is
+[51:41] increasingly viewed as an effective and
+[51:43] versatile energy carry to help
+[51:45] decarbonize hard to obey sectors
+[51:48] such as long-haul transport steer making
+[51:51] chemical production and other heat
+[51:53] application
+[51:54] uh
+[51:55] sorry please go to the hydrogen yes
+[51:58] the next one
+[52:07] yes thank you so it can be used as a
+[52:09] form of energy storage to address some
+[52:12] challenges of operating a low carbon
+[52:14] power system and facilitate the
+[52:16] integration of a high share stock
+[52:18] renewable
+[52:19] so demand for hydrogen is expected to
+[52:22] increase significantly in the next 30
+[52:24] years as the transition towards a net
+[52:26] zero economy advances
+[52:30] hydrogen can be produced in various way
+[52:32] using different energy sources such as
+[52:34] natural gas coal biomass and electricity
+[52:37] the interest in hydrogen production
+[52:39] using nuclear energy is growing
+[52:41] internationally due to the potential to
+[52:43] deliver electricity and the heat from
+[52:46] hydrogen
+[52:47] for hydrogen
+[52:48] synthetics in a sustainable
+[52:51] uh cost effective manner so conventional
+[52:54] electrolysis technology are applicable
+[52:56] for hydrogen production with nuclear
+[52:58] power so nuclear energy can also be
+[53:00] combined with more energy efficient
+[53:03] though the less mature the high
+[53:06] temperature electrolysis electrolysis
+[53:08] and thermochemical hydrogen production
+[53:11] processes
+[53:12] so this could potentially enable nuclear
+[53:14] power to further increase its
+[53:16] contribution to low carbon energy supply
+[53:18] beyond electricity
+[53:20] so there are a number of the
+[53:21] demonstration project in the world to
+[53:23] analyze the feasibility and the business
+[53:25] opportunities of hydrogen production
+[53:27] using the existing light water reactors
+[53:30] coupled with low temperature electrical
+[53:32] visors
+[53:34] so this project are driven by the need
+[53:35] to improve the economics of existing
+[53:38] nuclear power plant especially in the
+[53:40] electricity market with low or sometimes
+[53:42] negative prices
+[53:44] by producing additional high value
+[53:46] product
+[53:47] so there are also some r d activities
+[53:49] focusing on the advanced reactors and
+[53:52] smarts including high temperature gas
+[53:54] reactors for non-electric applications
+[53:57] in particular hydrogen production using
+[53:59] high temperature steam electrolysis or
+[54:02] the thermochemical processes which has
+[54:04] been mentioned also by
+[54:06] seanan in her slides
+[54:09] so some close
+[54:10] uh to a market deployment already
+[54:13] the main issue for nuclear hydrogen is
+[54:16] is economies so a number of cases of
+[54:19] scenarios estimate the hydrogen could be
+[54:21] generated with nuclear power for a price
+[54:23] between
+[54:24] below the 3.5 dollars per kilogram
+[54:29] uh
+[54:30] but in order to be the competitive the
+[54:32] price of nuclear hydrogen is is supposed
+[54:34] to be around two dollars per kilogram i
+[54:36] think that sean mentioned some kind of a
+[54:39] simulation uh through the the u.s
+[54:43] uh r d effort and the simulation um asmr
+[54:48] production
+[54:49] on
+[54:50] hydrogen so agency also carried out some
+[54:54] studies on nuclear hydrogen and
+[54:55] developed
+[54:56] one tour the hydrogen economics
+[54:59] evaluation program to support a member
+[55:01] state to analyze various options for
+[55:03] future energy economies
+[55:07] and also agency recently also
+[55:11] applied
+[55:13] a test one special tool
+[55:16] frame to analyze the
+[55:19] hydrogen production economy
+[55:23] next please
+[55:30] so as internet intergovernmental
+[55:32] organizations specializing in nuclear
+[55:34] technology within the u.n family agency
+[55:36] has carried out many programmatic
+[55:38] activities and projects to support its
+[55:40] member states assurance performance of
+[55:42] the peaceful use of nuclear technology
+[55:45] while more countries are committed in to
+[55:48] increasing climate ambition and carbon
+[55:50] neutrality in the middle of this century
+[55:53] so agency is providing more specific
+[55:55] support to ensure that nuclear energy
+[55:57] can release its full potential so in r d
+[56:00] sector agency is facilitating the
+[56:02] cooperation on innovative r d in both
+[56:04] nuclear power and fuel cycle technology
+[56:06] to strengthen nuclear safety and widen
+[56:09] its non-power application
+[56:11] agency also carried out some
+[56:13] techno-economic analysis on nuclear
+[56:15] energy and its application including
+[56:17] long-term operation smart deployment
+[56:20] hydrogen production to understand the
+[56:22] main challenges and the barriers and to
+[56:25] improve its economic compatibility
+[56:28] so now more than 70 smr designs are
+[56:31] under the development in 18 countries
+[56:33] agency has been intensified's work in
+[56:35] providing support to member states in
+[56:38] their development and the licensing in
+[56:40] order to facilitate safe and secure
+[56:42] deployment of smr and other advanced
+[56:44] nuclear technologies
+[56:46] to maximize this contribution
+[56:50] one asmr platform was established to
+[56:52] provide
+[56:53] expertise
+[56:55] to with one
+[56:57] stop shop
+[56:58] for agency's member state to access
+[57:01] agent of different support and the
+[57:03] expertise on smr
+[57:06] early this month dg grocery launched a
+[57:09] new initiative the nuclear harmonization
+[57:11] and standardization initiative bring
+[57:14] together the policy makers regulatory
+[57:17] bodies
+[57:18] and designers vendors and operators
+[57:20] develop common regulatory and industry
+[57:23] approach to smrs
+[57:27] so
+[57:30] in order to address the position of
+[57:31] nuclear power in a clean energy
+[57:33] transition
+[57:34] one twg was also established in 2021 to
+[57:38] provide the policy and technical advice
+[57:40] on the role of nuclear allergy in clean
+[57:42] energy transition
+[57:43] so noticing more countries have pledged
+[57:46] to achieve carbon neutrality in the mid
+[57:48] century agency is using its analytical
+[57:50] tools and expertise to support member
+[57:53] states to develop its assigned space
+[57:55] energy and the climate policy and
+[57:58] explore the different possible pathway
+[58:00] to achieve that
+[58:01] so next please
+[58:08] so when working with member state and
+[58:10] international partners to further
+[58:11] strengthen technical readiness economic
+[58:13] competitiveness and nuclear safety and
+[58:15] the security
+[58:16] to allow nuclear potential to be
+[58:18] released agencies also conduct a very
+[58:20] risk outreach engagement with
+[58:22] non-nuclear community to disseminate the
+[58:25] value and attributes of nuclear energy
+[58:27] and dispel the misinformation and
+[58:29] misperception
+[58:31] so as part of un
+[58:33] system agency has participated all uh
+[58:36] cops of the un fgrc
+[58:38] so last year under the leadership of dg
+[58:40] rossi agency has made a first large
+[58:44] presence in cop 26 by dozens of side
+[58:47] events
+[58:48] bilateral policy dialogue and the media
+[58:50] engagement the message of nuclear
+[58:53] is and will be the continuous part of
+[58:55] the solution has been well spread
+[58:58] in order to keep the momentum we are
+[59:00] planning to continue this effort in
+[59:01] combat cop 27 hosted by egypt this year
+[59:06] as one member of u.n energy
+[59:08] agency also actively participate in the
+[59:10] high-level dialogue energy this is one
+[59:13] important initiative and sdg-7 launched
+[59:15] by u.n secretary general
+[59:17] agency has contributed its global world
+[59:19] map and the u.n energy compact
+[59:21] it is encouraging to see the increasing
+[59:24] recognition of nuclear energy in climate
+[59:26] change combat and clean energy
+[59:27] transition
+[59:30] from the eu taxonomy uh
+[59:32] complementary delegate act
+[59:35] uh issued this early this year to the
+[59:38] latest announcement of philippines on
+[59:40] relaunching its nuclear program
+[59:43] next please
+[59:47] so in conclusion that achieving carbon
+[59:49] neutrality is ambitious but feasible
+[59:51] task as long as all stakeholders can
+[59:53] work together with all available tools
+[59:56] and low carbon technologies including
+[59:58] nuclear technologies
+[1:00:00] in order to ensure nuclear can continue
+[1:00:02] to play an indispensable role and
+[1:00:04] release its full potential in climate
+[1:00:05] change compact nuclear community needs
+[1:00:07] to take more proactive action and work
+[1:00:10] in a collective manner including
+[1:00:12] advocating favorable regulatory and the
+[1:00:15] policy framework for level playing field
+[1:00:17] facilitating innovative technology
+[1:00:19] advancement improving economic
+[1:00:22] competitiveness
+[1:00:23] enhancing communication with non-nuclear
+[1:00:26] stakeholders including policy makers and
+[1:00:29] the public
+[1:00:30] so international
+[1:00:32] cooperation will be the key to ensure
+[1:00:34] this endeavor
+[1:00:36] for success so this is what agency has
+[1:00:39] been doing
+[1:00:40] in cooperation with our membership and
+[1:00:42] partners we are striving to turn iaea
+[1:00:45] high case projection and ie net zero
+[1:00:48] ambition scenario into reality in the
+[1:00:50] decades to come thank you very much i
+[1:00:52] stopped here i give a flow back to
+[1:00:55] prophet tatiana
+[1:01:00] thank you very very much for
+[1:01:03] comprehensive and very detailed overview
+[1:01:05] of uh activities i'm now introducing our
+[1:01:08] third speaker of a day
+[1:01:10] that's miss diane cameron so diane is
+[1:01:12] the head of the nuclear technology
+[1:01:14] development and economics division in
+[1:01:16] the nuclear energy agency
+[1:01:18] she has a distinguished career in the
+[1:01:20] canadian government and she served as
+[1:01:22] the director of the nuclear energy
+[1:01:24] division at natural resources canada
+[1:01:27] from 2014 to 2021
+[1:01:30] as the director she heated up the
+[1:01:31] division responsible for leading and
+[1:01:33] coordinating canadian public policy and
+[1:01:35] nuclear energy diane was one of the
+[1:01:38] canada's generation four international
+[1:01:41] forum policy group members
+[1:01:43] they on the floor is yours
+[1:01:46] thank you uh can you hear me all right
+[1:01:50] yes perfect wonderful
+[1:01:52] uh good morning good afternoon good
+[1:01:54] evening to uh to everyone who has joined
+[1:01:57] us today for this uh wonderful event
+[1:02:00] um it's my pleasure to be here today
+[1:02:03] following a few little technical
+[1:02:04] difficulties turn into the next slide
+[1:02:07] please i'll start today by setting out
+[1:02:10] some context situating our discussion
+[1:02:13] about nuclear energy and nuclear
+[1:02:14] innovation within a climate imperative
+[1:02:17] before turning to nuclear energy the
+[1:02:20] role that it plays in mitigating
+[1:02:21] emissions and its role in pathways to
+[1:02:24] net zero by 2050 i'll identify some
+[1:02:27] specific opportunities as well as
+[1:02:29] challenges and a few recommendations for
+[1:02:32] action
+[1:02:33] um next slide please first some context
+[1:02:36] turning to the next slide please so this
+[1:02:38] presentation was uh
+[1:02:41] had had we not faced the technical
+[1:02:42] difficulties would have been sort of the
+[1:02:44] scene setting presentation but i'll try
+[1:02:46] to sort of reposition it as the the
+[1:02:49] wrap-up um really uh taking note of the
+[1:02:53] potential of the technologies that were
+[1:02:55] outlined by uh shannon and
+[1:02:58] also picking up on several of the
+[1:03:00] threads
+[1:03:01] that then way wove into the conversation
+[1:03:04] and we'll sort of bring it all together
+[1:03:06] here and it does all build on
+[1:03:10] the mounting climate change crisis which
+[1:03:12] has been identified by leaders and by
+[1:03:14] governments around the world as one of
+[1:03:16] the defining challenges for our
+[1:03:18] generation and nothing short of an
+[1:03:20] existential threat
+[1:03:22] international organizations such as the
+[1:03:24] united nations and the oecd have found
+[1:03:27] that climate change has the potential to
+[1:03:28] threaten peace
+[1:03:30] and security of people as well as
+[1:03:32] environment
+[1:03:33] nature and economy
+[1:03:35] the un intergovernmental
+[1:03:38] panel on climate change has also
+[1:03:40] identified climate change as a threat
+[1:03:42] to food security which could lead to
+[1:03:44] scarcity driven conflicts in addition to
+[1:03:47] migration and refugee crises around the
+[1:03:49] world
+[1:03:50] and in 2021 the un ipcc report concluded
+[1:03:55] that climate change is widespread it is
+[1:03:58] rapid and it is intensifying the report
+[1:04:01] called for strong rapid and sustained
+[1:04:03] reductions in greenhouse gas emissions
+[1:04:06] and similarly the international energy
+[1:04:08] agency has reported that the path to net
+[1:04:10] zero emissions is narrow
+[1:04:13] and will require massive deployment of
+[1:04:16] all available clean energy technologies
+[1:04:19] turning to the next slide please
+[1:04:21] simply put the magnitude of the
+[1:04:23] challenge should not be underestimated
+[1:04:26] now here we take a look at
+[1:04:29] various organizations from the
+[1:04:30] international energy agency and
+[1:04:32] bloomberg new energy finance to shell
+[1:04:35] and bp amongst many others who have
+[1:04:38] published pathways uh trying to show us
+[1:04:41] how we can get from where we are today
+[1:04:43] to a net zero world by 2050 and there
+[1:04:46] are a lot of these pathways out there uh
+[1:04:48] in a special report uh by the ipcc they
+[1:04:52] reviewed 90 of these pathways that are
+[1:04:55] consistent with the 1.5 degree scenario
+[1:04:57] and and 200 pathways for the two degree
+[1:05:00] scenario now despite the large number of
+[1:05:03] these published pathways there continues
+[1:05:05] to exist considerable uncertainty
+[1:05:08] uncertainty with respect to the
+[1:05:09] feasibility and with respect to the
+[1:05:11] costs of reaching net zero by 2050. in
+[1:05:14] particular many of these published
+[1:05:16] pathways depend on energy technology
+[1:05:18] innovations that have not yet been
+[1:05:20] commercialized or even demonstrated in
+[1:05:23] some cases such as widespread deployment
+[1:05:25] of carbon capture utilization and
+[1:05:27] storage technologies and an integrated
+[1:05:29] hydrogen economy
+[1:05:31] it is notable however that none of the
+[1:05:34] published pathways none of them
+[1:05:36] project particularly aspirational
+[1:05:38] scenarios for nuclear innovation in
+[1:05:41] other words all of the published
+[1:05:43] pathways include levels of nuclear
+[1:05:44] energy development based on currently
+[1:05:47] available commercial technologies some
+[1:05:50] are a little more ambitious in terms of
+[1:05:52] the extent of the deployment for example
+[1:05:54] bloomberg bloomberg new energy finance
+[1:05:56] envisages up to 7400 gigawatts of
+[1:06:00] installed global capacity by 2050 but
+[1:06:02] none of the pathways actually depend on
+[1:06:04] nuclear innovation that has not yet been
+[1:06:06] realized this is a significant gap in
+[1:06:09] current public uh publications on
+[1:06:11] pathways but it's also an opportunity
+[1:06:13] because those of us who work in nuclear
+[1:06:15] energy know
+[1:06:17] that the potential exists for near-term
+[1:06:20] and medium-term nuclear energy
+[1:06:21] innovation to play a significantly
+[1:06:23] larger role in decarbonization
+[1:06:25] strategies turning to the next slide
+[1:06:28] please
+[1:06:29] despite the uncertainties in the
+[1:06:31] pathways
+[1:06:32] some conclusions are already clear
+[1:06:34] number one
+[1:06:36] all published pathways present
+[1:06:38] significant challenges for the energy
+[1:06:40] sector from a technological and economic
+[1:06:42] and a policy perspective reaching net
+[1:06:45] zero will require rapid and far-reaching
+[1:06:47] transformation transformation
+[1:06:50] transformative change of the energy
+[1:06:52] sector which will require massive
+[1:06:54] investments in energy innovation as well
+[1:06:56] as progress in a number of energy
+[1:06:58] technologies that are under development
+[1:07:00] that's the first conclusion the second
+[1:07:02] conclusion is that all of these pathways
+[1:07:04] require and this is really important for
+[1:07:06] us today all of the pathways without
+[1:07:09] exception require global installed
+[1:07:11] nuclear capacity to grow significantly
+[1:07:14] often more than doubling from current
+[1:07:15] levels by 2050 and four of the ipcc
+[1:07:19] pathways call for nuclear to grow by a
+[1:07:21] factor between two and six times that's
+[1:07:24] between 2010 and 2050 reaching as much
+[1:07:27] as 13 000 terawatt hours by 2050 up from
+[1:07:30] 2600 terawatt hours in 2010.
+[1:07:34] turning to the next slide please so now
+[1:07:37] i'd like to turn to the role of nuclear
+[1:07:38] energy in these climate change
+[1:07:40] mitigation efforts and in our pathways
+[1:07:42] to net zero
+[1:07:44] in this presentation
+[1:07:45] i'm going to talk about new analysis
+[1:07:48] that the nea is publishing uh in a
+[1:07:50] couple of weeks
+[1:07:52] that begins to quantify the full
+[1:07:54] potential for nuclear energy to
+[1:07:56] contribute to emissions reductions which
+[1:07:58] can be understood as the sum of
+[1:08:00] contributions from one long-term
+[1:08:02] operations of existing fleets two new
+[1:08:05] builds of large-scale generation three
+[1:08:08] reactors that is technologies that
+[1:08:09] already exist today number three
+[1:08:12] deployment of innovative small modular
+[1:08:14] reactors and number four
+[1:08:17] non-electric applications including heat
+[1:08:19] and hydrogen amongst other forms of
+[1:08:21] sector coupling
+[1:08:23] our analysis seeks to identify both
+[1:08:26] conservative and aspirational pathways
+[1:08:29] for these
+[1:08:30] roles that the nuclear sector can play
+[1:08:33] in other words minimum and maximum
+[1:08:35] ambitions for lto that's long-term
+[1:08:37] operations generation three that's the
+[1:08:39] large-scale new build smrs and non-power
+[1:08:42] applications of nuclear power and i'll
+[1:08:44] speak to each one of these in turn and
+[1:08:47] next slide please so first let's talk
+[1:08:49] about long-term operations shown in
+[1:08:52] solid blue here you can see the
+[1:08:54] installed capacity between 2020 and 2050
+[1:08:56] from existing nuclear power plants that
+[1:08:58] are already planning long-term
+[1:09:00] operations that's our minimum scenario
+[1:09:04] shown in striped blue we show you an
+[1:09:06] aspirational but still achievable and
+[1:09:08] still realistic scenario the installed
+[1:09:10] capacity between 2020 and 2050 that
+[1:09:13] could be achieved through long-term
+[1:09:15] operations of the entire existing fleet
+[1:09:18] with each reactor operating for 80 years
+[1:09:21] and in red the cumulative emissions that
+[1:09:23] could be avoided from these long-term
+[1:09:25] operations of
+[1:09:27] existing nuclear power plants so here we
+[1:09:30] are talking about existing plants not
+[1:09:32] even existing technologies but existing
+[1:09:33] operating plants we see that 49 gigatons
+[1:09:36] of cumulative emissions could be avoided
+[1:09:38] between 2020 and 2050 and this is very
+[1:09:40] achievable and very economic wei talked
+[1:09:43] about the economics of nuclear
+[1:09:46] we have the same findings that the
+[1:09:48] economics of long-term operations are
+[1:09:50] the most favorable economics
+[1:09:53] turning to the next slide please next
+[1:09:55] let's talk about generation three new
+[1:09:57] builds
+[1:09:58] in solid blue you can see the installed
+[1:10:01] capacity from 50 generation 3 reactors
+[1:10:04] that are already under construction
+[1:10:06] and in striped blue
+[1:10:08] a more aspirational scenario the
+[1:10:11] installed capacity that could be
+[1:10:12] achieved if all of the generation 3 new
+[1:10:14] builds that are planned
+[1:10:16] actually are realized
+[1:10:18] and in red the cumulative emissions that
+[1:10:20] would be avoided from all of these new
+[1:10:22] builds 23 gigatons of cumulative
+[1:10:24] emissions between 2020 and 2050.
+[1:10:28] so also still very achievable based on
+[1:10:33] projects that are already under
+[1:10:34] construction or already planned based on
+[1:10:36] existing and successful technologies
+[1:10:39] turning to the next slide please
+[1:10:41] now let's talk about the pipeline of
+[1:10:43] nuclear innovation starting with small
+[1:10:45] modular reactors we consider four up
+[1:10:48] possible applications of smrs
+[1:10:50] on grid power generation in particular
+[1:10:52] for coal replacement and coal retrofit
+[1:10:56] off grid for remote sites including
+[1:10:58] mining and remote communities where
+[1:11:00] micro reactors could replace diesel so
+[1:11:02] we're talking about off coal and now off
+[1:11:04] diesel and a possible market for marine
+[1:11:06] merchant shipping which is more
+[1:11:08] speculative but under active
+[1:11:09] consideration by some so here we're
+[1:11:11] talking about getting off of bunker fuel
+[1:11:13] and the last high temperature smrs for
+[1:11:16] industrial heat application including
+[1:11:18] getting off of natural gas or fossil
+[1:11:20] cogeneration so off coal off diesel off
+[1:11:23] bunker fuel and off fossil cogeneration
+[1:11:27] next slide please
+[1:11:28] a key point to understand here
+[1:11:30] is that near-term smrs are expected
+[1:11:34] in a range of sizes and a range of
+[1:11:36] temperatures ranging from 1 to 300
+[1:11:39] megawatts in size and from 285 to 850
+[1:11:43] degrees celsius in temperature some very
+[1:11:46] high temperature reactors reaching as
+[1:11:47] high as 1000 degrees celsius are in the
+[1:11:50] research and development stages but not
+[1:11:52] ready for near-term deployment
+[1:11:55] on this scatter plot we show you some uh
+[1:11:57] but not all of the smrs under
+[1:11:59] development just to give you an idea of
+[1:12:01] what's in the pipeline of innovation
+[1:12:04] that could be deployed
+[1:12:05] to help us on these pathways to knit
+[1:12:08] zero by 20 50. the horizontal axis shows
+[1:12:11] you the range of sizes and the vertical
+[1:12:13] axis shows you the range of temperatures
+[1:12:15] we've added some additional dotted lines
+[1:12:17] to indicate the temperatures required by
+[1:12:19] various heavy industries and these are
+[1:12:21] so-called difficult to abate or hard to
+[1:12:23] abate heavy industry applications that
+[1:12:25] require high temperature heat and today
+[1:12:27] depend mainly on fossil co-generation
+[1:12:29] for that heat
+[1:12:31] paper soda ash chemicals ammonia
+[1:12:34] refineries aluminum steam methane
+[1:12:36] reforming and so on one key takeaway
+[1:12:39] from this graph is that the markets
+[1:12:40] could support a range of different smrs
+[1:12:43] across multiple different applications
+[1:12:45] so
+[1:12:46] when smr doesn't fit all applications so
+[1:12:49] we need some micros some grid scale some
+[1:12:51] lower temperature and some higher
+[1:12:53] temperature reactors to to abate all of
+[1:12:55] these sectors
+[1:12:57] uh next slide please
+[1:12:59] and that brings us back to climate
+[1:13:01] change mitigation
+[1:13:03] in solid blue you can see a conservative
+[1:13:05] estimate of installed capacity between
+[1:13:07] 2020 and 2050
+[1:13:08] and
+[1:13:10] uh
+[1:13:10] and this estimate is based on an
+[1:13:13] informed uh by literature review and
+[1:13:16] analysis of global markets by the nea uh
+[1:13:19] cross-referenced with canada's smr road
+[1:13:21] map and the uk's nuclear national
+[1:13:23] laboratories amongst others so that's
+[1:13:26] our conservative estimate of the role
+[1:13:28] that new that smrs could play uh in the
+[1:13:31] 2020 to 2050 timeline but in stripe blue
+[1:13:34] we show you a more aspirational
+[1:13:36] projection where we have taken the
+[1:13:38] conservative estimates of smr markets in
+[1:13:40] 2035 and extrapolated out to 2050. now
+[1:13:44] this is an initial estimate
+[1:13:46] but we believe it's entirely achievable
+[1:13:49] and it is a possible
+[1:13:51] a possible scenario in a possible
+[1:13:53] pathway here you can see the potential
+[1:13:54] for exponential growth in the market
+[1:13:56] that would result from fleet depo
+[1:13:58] deployment and economies of multiples
+[1:14:00] in red we show you the cumulative
+[1:14:02] reductions in emissions avoided between
+[1:14:04] 2020 and 2050. so that's another 15
+[1:14:07] gigatons of emissions avoided between
+[1:14:09] 2020 and 2050.
+[1:14:12] turning to the next slide please
+[1:14:14] let's take a step back for a moment and
+[1:14:16] here i'll recall some of the concepts
+[1:14:18] that were already introduced by shannon
+[1:14:20] so i won't spend a lot of time here
+[1:14:22] but this slide depicts the future of
+[1:14:24] hybrid energy systems that will include
+[1:14:27] heat and hydrogen in addition to power
+[1:14:30] here you can see a vision for how all
+[1:14:32] these sources of non-emitting energy can
+[1:14:34] be integrated to provide a variety of
+[1:14:36] power and non-power applications and
+[1:14:38] this is an important concept because we
+[1:14:40] know that there is no single
+[1:14:42] silver bullet all available non-emitting
+[1:14:44] technologies will be needed
+[1:14:46] including non-emitting sources of heat
+[1:14:49] and potentially hydrogen and working
+[1:14:51] together in an integrated system
+[1:14:53] turning to the next slide please
+[1:14:55] just a little bit on hydrogen even
+[1:14:57] though my colleagues both touched on
+[1:15:00] this already i'll just say a few words
+[1:15:02] there is an enormous amount of momentum
+[1:15:05] around the world and for hydrogen as a
+[1:15:08] part a potential part of the solution
+[1:15:10] but to climate change
+[1:15:12] but hydrogen only has the potential to
+[1:15:14] contribute to decarbonization and i'll
+[1:15:16] just state the obvious if and only if it
+[1:15:18] is produced with low carbon sources
+[1:15:21] and its production itself does not crowd
+[1:15:23] out decarbonization of other parts of
+[1:15:25] the energy system for example by
+[1:15:26] competing for low carbon electricity
+[1:15:29] where supply is limited and so the
+[1:15:31] hydrogen economy along with hybrid
+[1:15:33] energy systems more broadly is a complex
+[1:15:36] concept characterized by complex dynamic
+[1:15:39] interactions across energy subsystems
+[1:15:41] and hydrogen cannot be modeled as simply
+[1:15:44] another source of demand for the
+[1:15:45] electricity system because hydrogen is
+[1:15:47] also a tool for energy storage and
+[1:15:50] sector coupling which makes it both a
+[1:15:52] source of supply as well as demand
+[1:15:54] we will be
+[1:15:55] advancing at the nea and some more
+[1:15:58] detailed analysis on the hydrogen
+[1:15:59] economy to understand the levelized
+[1:16:01] costs of hydrogen and also some systems
+[1:16:04] level analysis on the costs of hydrogen
+[1:16:07] that take into account its role both as
+[1:16:09] supply and demand
+[1:16:11] on the supply and demand sides of the
+[1:16:12] energy equation
+[1:16:14] based on our early analysis however we
+[1:16:16] can already draw some preliminary
+[1:16:18] conclusions and turning to the next
+[1:16:20] slide
+[1:16:21] and here you can see in light green
+[1:16:25] the annual emissions avoided from
+[1:16:27] nuclear power applications
+[1:16:29] in medium green the annual emissions
+[1:16:31] avoided from nuclear heat
+[1:16:33] applications so we've got power and dark
+[1:16:35] green heat in medium green no i'm sorry
+[1:16:38] light green was power
+[1:16:40] medium green is heat and dark green are
+[1:16:43] the potential annual emissions avoided
+[1:16:44] from nuclear hydrogen production
+[1:16:46] these are initial estimates we plan to
+[1:16:48] do more work to
+[1:16:50] tease out the details and really bring a
+[1:16:52] lot of rigor around these numbers but
+[1:16:54] these give you an order of magnitude and
+[1:16:56] a starting point for the conversation in
+[1:16:59] red we show the cumulative emissions
+[1:17:00] avoided and from all of these power and
+[1:17:03] non-power applications and that reaches
+[1:17:05] a total of 87 gigatons
+[1:17:08] of emissions to be avoided between 2020
+[1:17:10] and 2050.
+[1:17:12] turning to the next slide please
+[1:17:14] here's another view of the same analysis
+[1:17:17] so i've just taken the results that
+[1:17:18] we've already walked through and stacked
+[1:17:20] them in a single chart in solid blue and
+[1:17:23] striped blue you see the minimum and
+[1:17:25] maximum scenarios for installed capacity
+[1:17:27] from long-term operations of the
+[1:17:29] existing fleet
+[1:17:30] in solid orange and striped orange the
+[1:17:33] minimum and maximum scenarios for
+[1:17:34] installed capacity from generation three
+[1:17:37] new builds that we talked about we've
+[1:17:39] got solid and stripe yellow to represent
+[1:17:42] the minimum and maximum uh installed
+[1:17:44] capacities for small modular reactors
+[1:17:46] and these are the same figures that
+[1:17:49] we've presented throughout the the the
+[1:17:51] talk today just stacked together so you
+[1:17:52] can see the combined event and a
+[1:17:54] combined effect and again you can see
+[1:17:56] the cumulative emissions avoided in red
+[1:17:58] that is 87 gigatons of emissions avoided
+[1:18:01] between 2020 and 2050.
+[1:18:04] there's one more piece of information on
+[1:18:06] this graph that i'd like to draw your
+[1:18:07] attention to it's the green horizontal
+[1:18:10] line across the top that's labeled ipcc
+[1:18:14] 1.5 degree scenario so at the beginning
+[1:18:16] of this presentation i spoke about
+[1:18:18] pathways to net zero and i mentioned
+[1:18:20] that the ipcc had reviewed 90 pathways
+[1:18:23] for the 1.5 degree scenario
+[1:18:25] and and
+[1:18:27] we analyzed those 90 scenarios and we
+[1:18:30] too observed that on average they call
+[1:18:34] for
+[1:18:35] 1160 gigawatts of global installed
+[1:18:38] nuclear capacity by 2050
+[1:18:41] that is nearly triple today's global
+[1:18:44] installed nuclear capacity which is just
+[1:18:46] shy of 400 gigawatts
+[1:18:48] when we first saw this figure
+[1:18:50] effectively a target of 1 160 gigawatts
+[1:18:53] by 2050 our hearts sank a bit because
+[1:18:57] our first impression was holy smokes
+[1:18:59] that seems
+[1:19:01] possibly unachievable
+[1:19:03] um but then we sort of put that analysis
+[1:19:06] aside and we completed our stepwise
+[1:19:08] analysis started with lto conservative
+[1:19:11] ambitious
+[1:19:12] gen 3 conservative ambitious smrs
+[1:19:14] conservative ambitions heat and hydrogen
+[1:19:16] etc and we found somewhat coincidentally
+[1:19:19] that it just might be doable to reach
+[1:19:22] this uh so-called target of 1160 by
+[1:19:25] 2050.
+[1:19:28] but that's only if the world can realize
+[1:19:30] the aspirational
+[1:19:32] scenarios not just the conservative
+[1:19:33] scenarios but the aspirational scenarios
+[1:19:35] for lto gen 3 and smrs
+[1:19:38] and then we could we could reach this
+[1:19:40] target
+[1:19:42] turning to the next slide before we all
+[1:19:44] sigh a sigh of relief and declare
+[1:19:46] success let's take a closer look at what
+[1:19:48] it means though on this graph we show
+[1:19:50] you planned lto in blue and planned gen
+[1:19:53] 3 in orange
+[1:19:56] because while the aspirational targets
+[1:19:57] may be achievable
+[1:19:59] they're not currently planned
+[1:20:01] which means there will be a gap
+[1:20:03] which is what's shown in gray if we
+[1:20:05] don't change our plans
+[1:20:07] and because the long timelines for
+[1:20:08] nuclear projects to close the capacity
+[1:20:12] gap that starts to appear during the
+[1:20:14] 2030 to 2050
+[1:20:16] time frame governments would need to
+[1:20:18] take policy decisions
+[1:20:20] now to close that gap
+[1:20:23] so again just to recap it's achievable
+[1:20:26] but it's not currently planned and so in
+[1:20:28] order to achieve this outcome we need to
+[1:20:31] change our plans and we need to do that
+[1:20:33] now to take to make this a reality
+[1:20:36] turning to the next slide and one more
+[1:20:38] slide thereafter i'd like to now turn to
+[1:20:40] the challenges facing governments and
+[1:20:42] facing nuclear projects the nuclear
+[1:20:45] sector is already making important
+[1:20:46] contributions to climate change
+[1:20:48] mitigations
+[1:20:49] and it can and it should do more but it
+[1:20:52] faces many challenges and the first one
+[1:20:55] is that there is an urgency to action
+[1:20:58] and there are key enabling conditions
+[1:21:00] for success that the nuclear sector and
+[1:21:02] energy policy makers more broadly should
+[1:21:04] address in the area of system costs
+[1:21:07] project timelines public confidence and
+[1:21:09] clean energy financing
+[1:21:11] i'm turning to the next slide which i
+[1:21:13] think is my last slide
+[1:21:18] uh and the next one please
+[1:21:20] i i like to end on this this concept um
+[1:21:24] beyond technical feasibility
+[1:21:27] there are a number of other conditions
+[1:21:29] for success
+[1:21:30] and those include
+[1:21:32] policy frameworks regulatory readiness
+[1:21:35] including international regulatory
+[1:21:38] cooperation to enable fleet deployments
+[1:21:40] across international boundaries
+[1:21:44] ramped up supply chains and talent
+[1:21:46] pipelines are necessary for for success
+[1:21:49] understanding the market demand and the
+[1:21:52] exact requirements of the market beyond
+[1:21:54] just knowing that
+[1:21:56] there are so many gigawatts of pow of
+[1:21:58] coal power that need to be replaced we
+[1:22:00] need to understand exactly how coal
+[1:22:03] owning power utilities um take their
+[1:22:06] decisions what are their technical
+[1:22:07] requirements what are their timelines
+[1:22:09] same thing for that's for the off coal
+[1:22:12] challenge for the off diesel for the off
+[1:22:13] bunker fuel and for the off fossil co
+[1:22:15] generation we need to understand exactly
+[1:22:18] what those end user customers need and
+[1:22:21] on on how they make their decisions
+[1:22:24] public confidence and community support
+[1:22:26] is amongst
+[1:22:28] the most essential enabling condition
+[1:22:30] and that requires building trust which
+[1:22:32] is not something that can be done
+[1:22:35] overnight and so these relationships
+[1:22:37] these trust building relationships and
+[1:22:39] these public engagement um initiatives
+[1:22:41] are so important
+[1:22:43] and
+[1:22:43] strategic partnerships we're operating
+[1:22:46] in a different kind of world now it's no
+[1:22:48] longer strictly speaking vertically
+[1:22:50] integrated state-owned enterprises that
+[1:22:52] are driving the sector we're going to
+[1:22:54] need private public partnerships we're
+[1:22:56] going to need international partnerships
+[1:22:58] and and strategic partnerships across
+[1:23:01] the entire length of the nuclear supply
+[1:23:03] chain but also sector coupling
+[1:23:05] partnerships between the nuclear um
+[1:23:09] sector and the end use industrial
+[1:23:11] sectors
+[1:23:12] and lastly we know that these projects
+[1:23:14] are going to require a combination of
+[1:23:16] public and private financing and so if
+[1:23:18] we turn our attention to all of these
+[1:23:20] enabling conditions and we
+[1:23:23] decide to change our plans from
+[1:23:25] conservative to ambitious i think we can
+[1:23:27] chart a path to net zero where nuclear
+[1:23:30] energy is playing the role that it
+[1:23:32] should play and needs to play and with
+[1:23:34] that that concludes my presentation
+[1:23:36] thank you very much
+[1:23:39] oh thank you diane thank you shannon and
+[1:23:42] thank you way
+[1:23:43] at this point in the webinar
+[1:23:45] presentation we usually take a look at
+[1:23:46] the upcoming webinars
+[1:23:49] scheduled we have scheduled uh the next
+[1:23:52] three months but in the interest of time
+[1:23:54] i think it's a good opportunity
+[1:23:57] to
+[1:24:00] open it up to the questions
+[1:24:02] right now to the panelists
+[1:24:04] i will go ahead and advance and you can
+[1:24:06] read about the upcoming webinar
+[1:24:07] presentations at your leisure
+[1:24:13] patricia
+[1:24:14] yes
+[1:24:15] thank you thank you berta i don't i
+[1:24:17] don't know if the camera is working
+[1:24:20] uh okay yes the camera is working
+[1:24:22] hopefully
+[1:24:23] uh so i'm gonna start we have a lot of
+[1:24:25] questions we're gonna start we're gonna
+[1:24:28] go 15 minutes more
+[1:24:30] uh i'm sorry it's live so we manage what
+[1:24:34] we can first of all i would like to
+[1:24:37] thank very much our three exceptional
+[1:24:40] speakers it has been really a
+[1:24:42] comprehensive and inspiring webinar and
+[1:24:45] someone who said that it takes all the
+[1:24:47] time
+[1:24:48] for the speakers that they need to
+[1:24:50] explain what we're doing so thank you
+[1:24:52] very much for the three speakers the
+[1:24:54] first question is for shannon
+[1:24:57] shannon
+[1:24:58] has inl performed economic modeling for
+[1:25:02] offshore nuclear generation
+[1:25:06] no we have not yet looked at offshore
+[1:25:08] generation uh the tools that we have
+[1:25:12] developed and that i briefly introduced
+[1:25:15] do take into account regional data
+[1:25:17] regional demand regional pricing etc so
+[1:25:20] it's not a case that we would not be
+[1:25:21] equipped to do we have the proper
+[1:25:24] input data so i it's something we
+[1:25:26] haven't looked at yet we've looked at
+[1:25:28] existing fleet plants operating within
+[1:25:30] the us but certainly something that
+[1:25:32] would be of interest going forward
+[1:25:35] thank you shannon
+[1:25:37] thank you enough
+[1:25:39] liz thank you
+[1:25:40] i have a question for way
+[1:25:42] way
+[1:25:43] uh the audience said it is good news
+[1:25:46] that more and more countries are joining
+[1:25:48] the nuclear power industry but can you
+[1:25:51] discuss what the nuclear forecasts will
+[1:25:53] be with particular focus on the number
+[1:25:56] of reactors shutting down over the next
+[1:25:58] several decades and how that may be
+[1:26:01] expected to impact the global emission
+[1:26:07] thank you very much for the question i
+[1:26:08] think that is uh the reality that uh
+[1:26:11] because uh
+[1:26:12] going uh choosing nuclear is a sovereign
+[1:26:15] right of the countries so
+[1:26:17] countries can make their decision on
+[1:26:19] that so we respect that one in in the
+[1:26:21] meantime we assess that the potential
+[1:26:24] uh additional uh nuclear power capacity
+[1:26:28] added by this so-called uh embarking
+[1:26:30] countries we know there are in addition
+[1:26:32] to the current 32 countries we we see
+[1:26:35] some uh
+[1:26:36] quite interest from some developing
+[1:26:39] world emerging economy uh
+[1:26:41] as i mentioned we always talk about like
+[1:26:43] 30 countries and
+[1:26:45] who are interested in that and which i
+[1:26:47] mentioned in my slides talking about the
+[1:26:48] recent announcement by the philippine uh
+[1:26:51] announcement on their relaunch their
+[1:26:53] nuclear
+[1:26:54] energy program this is a kind of a good
+[1:26:56] sign for the nuclear community so we
+[1:26:59] hope more countries like that to to
+[1:27:00] consider that
+[1:27:02] when they are moving toward this
+[1:27:04] ambitious uh uh commitment uh
+[1:27:07] in in the framework for paris agreement
+[1:27:10] so we see that there is good chance to
+[1:27:12] to have that that is why uh we have this
+[1:27:15] uh uh
+[1:27:16] high case projection which actually
+[1:27:19] based on the policy announcement or some
+[1:27:21] kind of uh data available from different
+[1:27:24] studies of countries so
+[1:27:26] the high pace of projection is not
+[1:27:29] prediction but it's kind of a
+[1:27:31] reflection of this uh potential interest
+[1:27:34] so with that if we can as i mentioned if
+[1:27:37] we can work together to continue to uh
+[1:27:40] you know contribute that we can turn
+[1:27:42] this projection into reality so that's
+[1:27:45] what i can say now
+[1:27:48] thank you a patricia
+[1:27:49] yes
+[1:27:51] diane i have a question for you so diane
+[1:27:54] in what country do you foresee building
+[1:27:58] a reactor
+[1:27:59] that will be designed to produce
+[1:28:01] hydrogen instead of essentially just
+[1:28:05] base load power or load follow with only
+[1:28:08] 10 20 percent drop from nameplate
+[1:28:11] capacity
+[1:28:12] it seems like we reduced power reactor
+[1:28:15] size to save on upfront capital cost but
+[1:28:19] not to produce hydrogen is this
+[1:28:23] profitable
+[1:28:27] um it's an interesting question
+[1:28:29] uh so
+[1:28:31] there is um i think an active debate
+[1:28:34] about whether or not nuclear produced
+[1:28:36] hydrogen uh is expected mainly from
+[1:28:39] gigawatt scale reactors or
+[1:28:42] maybe consideration of the role that
+[1:28:44] smrs might play in hydrogen production i
+[1:28:47] don't think
+[1:28:49] we have
+[1:28:50] the full road map yet
+[1:28:52] smrs may allow hydrogen production
+[1:28:55] closer to the sites of consumption and
+[1:28:57] sites of demand whereas a grid scale
+[1:29:00] large-scale reactors could unlock
+[1:29:02] gigawatt scale production of hydrogen
+[1:29:05] and we may end up seeing that
+[1:29:08] that that the market can support a mix
+[1:29:11] of the two
+[1:29:12] and in terms of which countries are
+[1:29:15] going to be first to deploy there are
+[1:29:16] several demonstration projects already
+[1:29:19] uh starting and we see a lot of interest
+[1:29:23] on the demand side in europe for uh for
+[1:29:26] hydrogen uh but i i think it's early
+[1:29:29] days uh but you you may want to also i
+[1:29:32] ask shannon to weigh in on this question
+[1:29:34] i think she's probably given it a great
+[1:29:36] deal of thought as well
+[1:29:40] yeah i'll be happy to jump in quickly
+[1:29:42] you know bottom line the economic
+[1:29:44] viability of nuclear produced hydrogen
+[1:29:46] is highly dependent on the the location
+[1:29:50] it is dependent on other applications
+[1:29:53] for that energy that power from the
+[1:29:55] system what is what is it competing
+[1:29:57] against
+[1:29:58] uh the studies that we have conducted
+[1:30:00] have shown that yes it is economically
+[1:30:01] viable in some of the regions that we
+[1:30:04] have assessed and and the technologies
+[1:30:06] that you're using for that hydrogen
+[1:30:07] production as well
+[1:30:09] another factor in this is uh how
+[1:30:12] c-methane reforming might be looked at
+[1:30:15] in the future will carbon taxes or
+[1:30:18] incentives for clean uh hydrogen
+[1:30:20] production be applied which can change
+[1:30:23] and shift that economic viability of the
+[1:30:26] nuclear produced hydrogen
+[1:30:28] so i would
+[1:30:29] if interest if it is of interest in the
+[1:30:31] area that you are located i would
+[1:30:33] suggest looking very specifically at
+[1:30:35] what the
+[1:30:36] competition is what are the incumbent
+[1:30:37] technologies where the hydrogen markets
+[1:30:39] how might those change over time what
+[1:30:42] will that demand look like over time and
+[1:30:44] then assess the economic viability of
+[1:30:46] these approaches one of the benefits of
+[1:30:48] nuclear produced hydrogen to get
+[1:30:50] to clean hydrogen production versus
+[1:30:53] renewables
+[1:30:54] is that it's dispatchable it's available
+[1:30:56] we can go to these high temperature
+[1:30:58] processes which increase the efficiency
+[1:31:00] of hydrogen production by about 20 to 25
+[1:31:02] percent relative to
+[1:31:04] electricity driven low temperature
+[1:31:06] electrolysis so these are all factors
+[1:31:08] that have to be considered
+[1:31:10] in making that investment decision
+[1:31:15] let's follow up with shannon ah sorry
+[1:31:19] yeah i can just very quick uh additional
+[1:31:21] uh information that the agency now is
+[1:31:23] coordinating among the member state to
+[1:31:24] collect this information regarding the
+[1:31:27] hydrogen production
+[1:31:28] uh
+[1:31:29] we are doing this like a case studies uh
+[1:31:32] supported by some countries who are
+[1:31:34] testing uh this
+[1:31:35] uh possibility uh in uh to see if it can
+[1:31:39] be scaled up to a commercial uh
+[1:31:42] application of this uh nuclear uh
+[1:31:45] production hydrogen production obviously
+[1:31:48] currently it is there uh in the pilot
+[1:31:50] stage for some uh
+[1:31:53] operators
+[1:31:54] uh so we will see uh how in the future
+[1:31:57] because i think economics is the main
+[1:31:59] issue the technology is not the issue
+[1:32:01] the economic is the main issue for
+[1:32:03] nuclear hydrogen production
+[1:32:07] thank you all three of you so
+[1:32:09] kind of lined up question to follow
+[1:32:12] the question was for shannon but i will
+[1:32:14] give the floor to all three of you if
+[1:32:16] you would like to add
+[1:32:18] when do you think
+[1:32:19] there will be a nuclear-driven
+[1:32:21] integrated energy system deployed
+[1:32:39] okay okay
+[1:32:41] when will we see a
+[1:32:43] deployment of a nuclear driven
+[1:32:45] integrated energy system
+[1:32:48] we're moving in that direction very
+[1:32:50] rapidly so those demonstration projects
+[1:32:52] that i pointed to the first of those is
+[1:32:55] already under construction yes it is a
+[1:32:57] small scale hydrogen production facility
+[1:32:59] but it will be co-located on site at an
+[1:33:02] operating nuclear plant with production
+[1:33:03] of hydrogen this calendar year
+[1:33:06] the next implementations of that that go
+[1:33:08] to
+[1:33:09] different plants in different regions
+[1:33:11] will occur in 2023 and 2024. i think the
+[1:33:14] next question is when will we see a
+[1:33:16] nuclear new build with integrated energy
+[1:33:19] system applications i expect to see that
+[1:33:22] this decade
+[1:33:23] you saw my timeline with many of those
+[1:33:25] advanced nuclear plants being deployed
+[1:33:28] either as a demonstration system in the
+[1:33:31] mid 2020s or a commercial unit in the
+[1:33:33] late 2020s
+[1:33:35] some of those may actually include an
+[1:33:38] integrated system application let me
+[1:33:40] point to the
+[1:33:41] terrapower demonstration system an
+[1:33:43] atrium reactor that will be deployed in
+[1:33:45] wyoming just one state over from where
+[1:33:48] i'm sitting today
+[1:33:49] that one is going to be deployed
+[1:33:51] initially as an integrated type system
+[1:33:53] that incorporates thermal energy storage
+[1:33:56] as a primary component of the base
+[1:33:58] design that allows us to isolate that
+[1:34:00] nuclear island they expect to deploy
+[1:34:03] that system in about 2027
+[1:34:05] and that thermal storage system allows
+[1:34:07] us then much
+[1:34:09] easier integration with thermal energy
+[1:34:11] users than a traditional nuclear plant
+[1:34:14] and how that is deployed
+[1:34:19] thank you with somebody
+[1:34:20] some others or panelists like to add
+[1:34:22] something
+[1:34:23] diane they
+[1:34:26] diane you're muted
+[1:34:28] just to confirm um and corroborate uh
+[1:34:31] the timelines that shannon has cited so
+[1:34:34] um yes we expect to see a a a few
+[1:34:38] different types of nuclear uh innovation
+[1:34:41] deployed in the very near future and we
+[1:34:44] definitely see a lot of movement around
+[1:34:47] micro reactors that would be used for
+[1:34:50] off-grid sector coupling with um with
+[1:34:53] mining or remote communities in the
+[1:34:56] remote community context we see interest
+[1:34:58] for those micro reactors to be coupled
+[1:35:00] with variable renewables
+[1:35:02] in the mining sector we see an
+[1:35:05] interest for those microreactors to be
+[1:35:07] deployed for both heat and power at the
+[1:35:09] mining site so those are forms of
+[1:35:12] integrated energy systems or hybrid
+[1:35:14] systems if you will and they're not all
+[1:35:16] going to be the same right some of them
+[1:35:17] will have different uh coupling of
+[1:35:20] generation options others will have
+[1:35:22] different coupling of uh outputs and and
+[1:35:24] value streams and we expect uh grid
+[1:35:28] scale deployment for example
+[1:35:31] uh at darlington uh in ontario canada by
+[1:35:35] 2028 i think is what they're aiming for
+[1:35:37] that'll be a grid scale reactor that
+[1:35:41] then sort of paves the way for a fleet
+[1:35:43] in the west of canada where they'll be
+[1:35:45] aiming to phase out coal in the mid
+[1:35:47] 2030s and
+[1:35:49] phase out coal replace coal with
+[1:35:52] an smr fleet excuse me
+[1:35:54] in the early 2030s and so those
+[1:35:56] timelines um i'm sorry i didn't mention
+[1:35:58] the timeline for the micro reactors
+[1:36:00] demonstrations in uh progress right now
+[1:36:03] expecting commercial deployment uh by
+[1:36:05] the end of the decade and grid scale uh
+[1:36:08] deployment also by the end of the decade
+[1:36:10] and build out in the 2030s
+[1:36:14] thank you
+[1:36:19] so tachyana i see on my watch it's 7 14
+[1:36:22] a.m so we still have a lot of questions
+[1:36:26] but considering that we have other
+[1:36:28] commitments each one of us i'm gonna i'm
+[1:36:31] gonna give the floor to tatiana for a
+[1:36:33] concluding remarks but i'll take the
+[1:36:35] opportunity again thank you very much to
+[1:36:38] our three speakers and my co-chair
+[1:36:41] tatiana
+[1:36:43] thank you so much thank you so much
+[1:36:46] thank you so much to all three of our
+[1:36:48] speakers distinguished speakers and
+[1:36:50] specialists in the field i'm sure that
+[1:36:52] audience had a great time
+[1:36:55] learning uh new things and knowing how
+[1:36:58] to get to the net zero future that is
+[1:37:01] actually uh coming close to uh in
+[1:37:04] realizing technological solutions i want
+[1:37:07] to thank um give patricia specifically
+[1:37:10] and berta for organizing flawlessly this
+[1:37:13] webinar
+[1:37:14] and we are very pleased from the iaea
+[1:37:16] side that we uh we are able to
+[1:37:18] contribute so we are looking forward to
+[1:37:20] our next uh
+[1:37:22] joint coordinated webinar in the near
+[1:37:24] future as well i also want to thank um
+[1:37:27] really a big number of attendees today
+[1:37:30] so thank you for staying with us it was
+[1:37:32] a longer time than we planned but i am
+[1:37:35] sure that it brought a lot of
+[1:37:38] interesting information to everyone so
+[1:37:40] once again thank you everybody and back
+[1:37:42] to patricia
+[1:37:45] thank you tatiana as you know our gif
+[1:37:48] webinar are all
+[1:37:50] recorded and archived on the give
+[1:37:52] website so do not hesitate to spread the
+[1:37:55] word out the more we talk about nuclear
+[1:37:58] energy and its benefits the better so
+[1:38:02] again thank you very much everyone i
+[1:38:05] wish you a very good day or very good
+[1:38:06] evening wherever you are and i will see
+[1:38:10] you again uh next month bertan i for our
+[1:38:13] next webinar
+[1:38:15] have a good day everyone bye bye thank
+[1:38:17] you tata now thank you to the presenters
+[1:38:20] bye

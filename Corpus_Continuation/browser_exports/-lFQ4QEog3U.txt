@@ -1,0 +1,1378 @@
+YouTube transcript
+Video ID: -lFQ4QEog3U
+Language: en
+Captions: authored or unspecified
+
+[0:00] [MUSIC PLAYING]
+[0:08] MATT BONGIOVI: Hey, everyone.
+[0:09] Welcome to "Talks at Google."
+[0:11] I'm Matt Bongiovi, and I'm thrilled
+[0:12] to be welcoming Richard Wolfson to our stage today.
+[0:16] Richard is a professor of physics emeritus
+[0:18] at Middlebury College, where he has also
+[0:20] taught in the environmental studies program,
+[0:22] as well as at the Middlebury Institute in Monterey.
+[0:25] Richard did his undergraduate work in physics and philosophy
+[0:28] at MIT and Swarthmore.
+[0:30] He holds a master's in environmental studies
+[0:32] from the University of Michigan and a PhD in physics
+[0:35] from Dartmouth.
+[0:37] As an author, Wolfson's work has focused
+[0:39] on making science accessible to non-scientists.
+[0:43] And he's here with us today to do just
+[0:44] that, as he discusses his book, "Nuclear
+[0:47] Choices for the 21st Century--
+[0:48] A Citizen's Guide."
+[0:51] It's an unbiased guide to nuclear technology
+[0:53] and the controversies that surround it.
+[0:56] His book covers everything from the basic physics
+[0:58] needed to understand nuclear technologies to nuclear power
+[1:01] plants, nuclear weapons, nonproliferation frameworks
+[1:04] and treaties, and much more.
+[1:06] It's remarkably extensive and genuinely accessible
+[1:08] to readers, no matter what your background.
+[1:11] Now, throughout Richard's talk today, you
+[1:13] might have some great questions popping into your head.
+[1:15] And when you do, please go ahead and add them to the YouTube
+[1:17] chat on the right.
+[1:18] We will have time shortly for Richard
+[1:20] to answer some of these, so be sure to get
+[1:22] your questions in early.
+[1:24] But first, Rich, thank you so much for being here.
+[1:26] And please, take it away.
+[1:29] RICHARD WOLFSON: Thank you.
+[1:30] I'm delighted to be here.
+[1:32] I'm going to be talking largely about nuclear energy,
+[1:35] particularly from an environmentalist perspective.
+[1:38] I won't be talking about nuclear weapons
+[1:40] or nuclear medical technology.
+[1:42] I'll be talking largely about nuclear energy.
+[1:45] Just a word about my book, it is the reincarnation
+[1:48] of a book I first wrote 25 years ago with the MIT Press.
+[1:52] My new version is with my colleague
+[1:53] Ferenc Dalnoki-Veress from the Middlebury Institute
+[1:56] of International Studies Center for Nonproliferation Studies.
+[1:59] So we had a good time putting this together.
+[2:01] And the book was just published in March.
+[2:03] I do want to mention one other book that I'll
+[2:05] be referring to heavily, which is my textbook "Energy,
+[2:08] Environment, and Climate," which I'm in the process of writing
+[2:11] the fourth edition.
+[2:12] And so I'll have many new updates associated with that.
+[2:16] So let's get started.
+[2:19] I'm not the only environmentalist
+[2:20] with a perspective on nuclear power.
+[2:22] And I just want to give you a few others.
+[2:24] James Lovelock, whom you've probably heard of,
+[2:26] is the founder of the Gaia hypothesis,
+[2:29] that Earth is kind of a unified system that
+[2:31] keeps itself under control by a number of feedback devices.
+[2:36] He says, this has proved to be the safest of all energy
+[2:39] sources.
+[2:40] James Hansen, who's a retired climatologist for NASA,
+[2:45] who was famous for being the first person
+[2:47] to testify in Congress, back in 1988,
+[2:50] to warn us about global warming--
+[2:52] he warns us of the danger of anti-nuclear environmentalists
+[2:56] who could cause the development of advanced safe power
+[2:59] to be slowed.
+[3:00] Kristin Zaitz is one of the co-founders
+[3:03] of a remarkably named organization, Mothers
+[3:07] for Nuclear.
+[3:08] And she claims it's actually the safest way
+[3:10] to make reliable electricity.
+[3:13] Stewart Brand, who people of a certain age
+[3:15] will remember as the author of the "Whole Earth Catalog,"
+[3:17] says, "with climate change, those
+[3:19] who know the most are the most frightened.
+[3:20] With nuclear power, those who know the most
+[3:23] are the least frightened."
+[3:24] Now, these are four environmentalists
+[3:27] who believe strongly in nuclear power.
+[3:29] I'm somewhere a little more nuanced.
+[3:32] But I'm also not in this extreme direction of Greenpeace,
+[3:36] who says nuclear power is an unacceptable
+[3:38] risk to the environment and humanity.
+[3:40] We have to shut it all down.
+[3:41] So those are some other perspectives.
+[3:43] But I'm going to give you my perspective.
+[3:45] And I'm going to look at four questions.
+[3:47] First of all, is nuclear energy safe?
+[3:51] What are its environmental impact?
+[3:53] And then I'm going to focus on the really
+[3:56] issue of the day, which is could nuclear solve our climate
+[3:58] crisis, and will it solve our climate crisis if it could?
+[4:04] So I want to begin with a look at what I
+[4:05] call the nuclear difference, which contrasts
+[4:08] nuclear reactions, the reactions that power our nuclear power
+[4:11] plants, and also our nuclear weapons
+[4:13] and also the sun, with chemical reactions, which are typically
+[4:17] what we do when we burn fossil fuels--
+[4:19] coal, oil, natural gas--
+[4:21] or we metabolize our food in our own bodies.
+[4:24] So here's a typical chemical reaction.
+[4:25] It would be burning coal.
+[4:27] Coal is mostly carbon.
+[4:29] The black circle is a carbon atom.
+[4:31] The two blue circles joined are an oxygen molecule,
+[4:35] two oxygen atoms joined.
+[4:37] And when coal burns, it joins carbon with oxygen
+[4:40] to make carbon dioxide, the greenhouse
+[4:43] gas that we're worried about in the context of climate change.
+[4:45] And it also makes 4.1 energy units.
+[4:48] Never mind the units-- well, I'll tell you what they are.
+[4:50] They're electron volts, a physicist's favorite unit.
+[4:53] But we don't need to worry about that.
+[4:54] The point is it makes four of them, roughly.
+[4:56] And so I've indicated that by a rather small amount of energy
+[5:02] over here on the right.
+[5:05] A nuclear reaction, or the typical nuclear reaction
+[5:08] we're interested in here, is fissioning uranium--
+[5:10] splitting uranium nuclei.
+[5:12] What happens in this case is a neutron--
+[5:14] that's what the n is, a small subatomic particle
+[5:17] with no electric charge--
+[5:18] comes in and hits an isotope of uranium,
+[5:21] uranium-235, the rare kind that is
+[5:24] able to undergo this reaction.
+[5:26] The uranium splits.
+[5:28] It produces a bunch of radioactive stuff.
+[5:30] It varies with individual reactions.
+[5:33] And it produces three more neutrons,
+[5:35] which go on to allow a nuclear chain reaction to occur.
+[5:38] But for our purposes, the big deal
+[5:40] is it also produces 200 million energy units.
+[5:44] So I've shown you a great big energy here.
+[5:46] There's 4.1 energy units from the chemical reaction
+[5:50] and 200 million from the nuclear reaction.
+[5:52] And I call that the nuclear difference.
+[5:54] And it has many manifestations, which
+[5:56] I want to run through quickly.
+[5:57] Nuclear reactions, whatever kind they are-- fission,
+[6:01] nuclear fusion, radioactive decay--
+[6:03] produce millions of times more energy than chemical reactions,
+[6:06] like burning fuels or metabolizing food.
+[6:09] And I want to look at some manifestations of that.
+[6:11] Here's one.
+[6:11] On the left, you see a coal-burning power plant.
+[6:14] This happens to be in Kansas.
+[6:15] It's fueled each week by 14 110-car trainloads
+[6:20] of coal come in.
+[6:21] So roughly two a day come in.
+[6:23] Coal is piled up into a big pile,
+[6:25] and the coal is burned in the power plant.
+[6:27] On the right, you see a refueling of the former Vermont
+[6:30] Yankee nuclear power plant, now shut down,
+[6:32] in my home state of Vermont.
+[6:34] And this plant was refueled with two truckloads of nuclear fuel
+[6:38] every 18 months.
+[6:39] That's the nuclear difference.
+[6:41] We need 14 110-car trainloads a week to fuel a coal plant.
+[6:44] We need a couple of truckloads every 18 months to fuel
+[6:47] the nuclear plant.
+[6:48] There are other manifestations.
+[6:50] A single nuclear weapon can destroy a city.
+[6:53] Here's a photo of Hiroshima after the bombing.
+[6:55] Nuclear radiation damages living cells
+[6:58] because the high energy associated
+[6:59] with nuclear reactions spews out particles at very high speeds,
+[7:03] and they can damage living cells.
+[7:05] And the picture I'm showing you here is actually
+[7:07] a useful version of that, which is nuclear radiation
+[7:11] is being used to damage cancer cells in cancer treatment.
+[7:14] So that can be a good thing or a bad thing.
+[7:17] The other aspect to the nuclear difference
+[7:18] is we need far more fossil fuels than nuclear fuels.
+[7:21] So we mine about 7 billion tons a year of coal.
+[7:24] Here's a strip mining of coal.
+[7:27] Whereas uranium, we mine about 60,000 tons a year-- much less.
+[7:32] The nuclear difference also affects how much waste products
+[7:36] we produce from these two kinds of power production.
+[7:38] Fossil fuels are contributing about 40 billion tons
+[7:41] of carbon dioxide every year into Earth's atmosphere.
+[7:45] Nuclear waste, we produce about 10,000 tons every year,
+[7:48] 10,000 tons versus 40 billion tons of HLW.
+[7:53] HLW stands for High Level Nuclear Waste.
+[7:55] It's dangerous stuff.
+[7:57] But look how much less of it there
+[7:59] is than the stuff we're dumping into the atmosphere,
+[8:01] as if it were an open sewer, with our fossil fuel burning.
+[8:04] The picture on the right, by the way,
+[8:06] shows some so-called dry casks, which
+[8:08] is how we're now storing the nuclear waste at power plants.
+[8:11] And I'm not going to say much about nuclear waste.
+[8:14] But if you have questions about it,
+[8:15] I'm prepared to answer them.
+[8:18] Now, is nuclear energy safe?
+[8:19] Well, of course it's not.
+[8:21] No energy source is perfectly safe.
+[8:23] And here's a compilation from a number of studies of the death
+[8:28] rate per terawatt hour.
+[8:30] A terawatt hour is a unit of electrical energy produced.
+[8:33] So just think of the left-hand side
+[8:35] as a measure of how many deaths there are per energy
+[8:39] produced from different power plants.
+[8:41] And remember, there are many more coal
+[8:44] and, particularly, gas power plants
+[8:46] than there are nuclear or wind or hydro or solar.
+[8:49] So these are per energy produced.
+[8:52] There are actually more deaths from fossil fuels,
+[8:54] absolutely, than this picture would indicate.
+[8:57] But look at the situation.
+[8:58] Coal produces something like 25 deaths per terawatt hour
+[9:02] of electricity.
+[9:03] Oil is down a little bit.
+[9:04] Biomass is down about to under five.
+[9:07] Natural gas is about two to three.
+[9:09] Nuclear is next, at 0.07.
+[9:12] I can't even see the bar on this graph;
+[9:14] wind at 0.04, from accidents associated with people
+[9:18] servicing wind turbines; hydroelectricity
+[9:21] from a number of possibilities, including dam breaks and solar,
+[9:27] largely from people falling off roofs
+[9:29] when they're servicing solar systems or installing them.
+[9:31] But the death rate from these different energy sources
+[9:34] is very, very different.
+[9:35] And by any objective measure, nuclear
+[9:37] is one of the safer, although it's not
+[9:39] by any means the safest.
+[9:41] So no energy source is perfectly safe.
+[9:43] So there's always an answer that nuclear energy is dangerous.
+[9:46] But to make that statement, you have to compare it
+[9:48] with other energy sources.
+[9:50] Is it safe?
+[9:51] And when we compare it with fossil fuels,
+[9:53] there's a new study just published this winter
+[9:55] in the journal "Environmental Research,"
+[9:57] by scientists from Harvard and three British universities.
+[10:01] And they conclude that particulate pollution only--
+[10:06] that's just one aspect of the pollution produced
+[10:08] by fossil fuel combustion--
+[10:10] is responsible for 9 million premature deaths annually.
+[10:13] In China, it's 2.4 million.
+[10:15] In India, it's 2.5 million.
+[10:17] In Europe, it's 1.5 million.
+[10:19] In North America, it's 500,000.
+[10:22] And I simply took that estimate from the previous graph
+[10:26] of nuclear deaths per generation of energy
+[10:28] and I scaled it to ask, what would
+[10:30] happen if all the fossil energy were replaced with nuclear?
+[10:33] And the answer would be about 25,000 premature deaths
+[10:36] annually worldwide.
+[10:37] Now, that is a lot of deaths.
+[10:41] But it pales by comparison with 9 million premature deaths
+[10:44] annually from fossil fuels.
+[10:46] And again, that's only from the particulate pollution
+[10:49] produced by fossil fuels.
+[10:50] It doesn't take into account climate
+[10:52] change or any other bad things that fossil fuels do.
+[10:56] So nuclear is comparatively safe,
+[10:59] by most objective measures, compared
+[11:01] to the other ways we have making electricity,
+[11:04] particularly making it with fossil fuels.
+[11:07] There's another connection to nuclear power
+[11:09] that is the one that actually troubles me the most,
+[11:12] and that's the weapons connection.
+[11:13] Because most nuclear reactors require that we enrich uranium,
+[11:17] in that uranium-235, the kind that can undergo
+[11:20] fission easily.
+[11:22] And once you have enrichment technology,
+[11:24] you can easily produce weapons-grade uranium,
+[11:26] which is exactly what's happening right now in Iran.
+[11:28] And up on the upper-right, we see
+[11:30] some of the centrifuges that are used to enrich uranium.
+[11:34] Nuclear reactors also produce plutonium.
+[11:36] And it can, with considerable difficulty--
+[11:38] it's a technological challenge.
+[11:39] But it can be done-- it can be separated out
+[11:41] to make nuclear weapons.
+[11:43] That said-- and I worry about nuclear weapons proliferation.
+[11:46] To me, that's the most dangerous aspect of nuclear power.
+[11:49] But the fact is only one country produced
+[11:51] its first nuclear weapon from anything
+[11:54] to do with a civilian nuclear program.
+[11:55] That was India, and it had a research reactor, not a power
+[11:59] reactor, given to it by Canada and supplied with materials
+[12:03] by the US.
+[12:05] Other countries, the USSR formerly and the United
+[12:07] Kingdom, have in the past had reactors
+[12:10] that were designed both to produce civilian power
+[12:12] and plutonium.
+[12:13] But these are countries that had already
+[12:15] developed nuclear weapons without needing
+[12:17] a civilian power program to do it.
+[12:19] So I worry about nuclear weapons proliferation.
+[12:21] If a nuclear war happened, because of nuclear power,
+[12:24] all bets would be off about saying nuclear power is safe.
+[12:27] But I think that is highly unlikely,
+[12:29] given the history of nuclear weapons development.
+[12:32] What about some environmental impacts?
+[12:34] Well, nuclear has far fewer impacts environmentally.
+[12:42] Pardon me.
+[12:42] I've just got to get a timer going here.
+[12:44] Let me see.
+[12:44] There we go.
+[12:47] And again, this is all related to the nuclear difference.
+[12:50] Look at the fuel.
+[12:51] A coal-burning power plant, these
+[12:52] are plants of comparable electrical power output.
+[12:55] It burns 360 tons of coal an hour.
+[12:58] A nuclear plant burns 30 tons of uranium a year.
+[13:01] You saw that in the picture of the two power
+[13:03] plants being refueled.
+[13:06] A coal-burning power plant produces 400,000 tons
+[13:08] of air pollutants per year.
+[13:10] Nuclear, it's only about 6,000 tons,
+[13:12] and they're quite benign compared
+[13:13] to what a coal plant produces.
+[13:15] A coal plant produces 1,000 tons of carbon dioxide an hour,
+[13:19] the climate-changing greenhouse gas.
+[13:21] Nuclear produces none.
+[13:22] That doesn't mean nuclear has no climate impact,
+[13:24] but it doesn't produce carbon dioxide.
+[13:28] Solid waste, about 30 tons an hour from a coal-burning power
+[13:33] plant-- roughly 30 tons, a little bit less,
+[13:35] of high-level radioactive waste per year from a nuclear plant.
+[13:39] Land use required for a coal plant-- and in both cases,
+[13:42] these include the requirements for mining--
+[13:45] 17,000 acres versus about 2,000 acres for a nuclear plant.
+[13:50] And then what about radiation?
+[13:52] Well, the nuclear plant produces more radiation
+[13:54] than most coal plants.
+[13:56] But coal does contain radioactive materials, uranium
+[13:59] and its byproducts.
+[14:00] And there are some coals, which if burned in coal-burning power
+[14:04] plants, actually produce more radiation
+[14:07] than do nuclear plants.
+[14:09] The comparison isn't really that good,
+[14:11] and we have to be careful with it.
+[14:12] But even coal produces some radiation.
+[14:16] And the biggie that I want to deal
+[14:18] with in most of the rest of this talk, though,
+[14:20] is the climate impact.
+[14:22] So this is a graph that appears in my book "Energy,
+[14:24] Environment, and Climate," and will
+[14:25] appear in the new book with perhaps slight modifications.
+[14:28] And what we're looking at here are the amount
+[14:31] of CO2 emissions on the left, equivalent CO2 emissions--
+[14:35] sometimes other gases are produced that we
+[14:37] make in equivalence to CO2.
+[14:39] And they're in grams per kilowatt hour.
+[14:41] A kilowatt hour is a unit of electrical energy produced.
+[14:44] So this is basically how much CO2
+[14:47] do you make for every unit of electrical energy you produce.
+[14:50] And the red bars are the high estimates
+[14:53] and the blue bars are the low estimates.
+[14:55] In the case of the fossil fuels--
+[14:57] coal, oil, and natural gas, the high estimates
+[15:01] are sort of typical old-style power
+[15:04] plants that we have been burning these things in for years.
+[15:06] The blue estimates are some of our highest-tech, most
+[15:09] efficient power plants that we can produce today.
+[15:11] And so you can see the low estimates are
+[15:14] about half the high estimates.
+[15:15] In this case, we're quite firm about these estimates
+[15:18] because we know how much carbon dioxide is produced
+[15:20] by burning fossil fuels.
+[15:22] Surprisingly, the next one down on this list,
+[15:25] in terms of production of CO2 equivalent,
+[15:29] is solar photovoltaics-- my favorite form of energy,
+[15:32] and the favorite of many environmentalists.
+[15:34] Why is that so high?
+[15:36] It's so high because making solar photovoltaic panels
+[15:39] is energy-intensive.
+[15:40] And if that energy comes from fossil-fuelled power plants,
+[15:43] then there's equivalent CO2 emissions
+[15:45] tied up in the manufacture of the solar photovoltaics.
+[15:48] On the other hand, if you make the solar photovoltaics
+[15:51] with solar electricity or wind electricity or hydroelectricity
+[15:54] or even nuclear electricity, then you're
+[15:56] way down in this low estimate.
+[15:58] And we are quickly transitioning from using coal
+[16:01] to make photovoltaic panels to using renewables.
+[16:06] Hydroelectricity varies dramatically
+[16:08] because if you build a hydro dam in the tropics,
+[16:12] you trap a lot of organic material in it, which
+[16:14] decays and produces methane, which
+[16:16] is a powerful greenhouse gas.
+[16:18] And so you get a substantial equivalence.
+[16:20] On the other hand, if you build that hydro plant
+[16:22] in a northern or temperate climate,
+[16:24] that probably doesn't happen much at all.
+[16:26] Biomass, down low.
+[16:28] Wind, down low, with a couple of estimates
+[16:30] again depending on how you manufacture the wind turbines.
+[16:34] And finally, nuclear, and there's
+[16:35] more controversy about nuclear.
+[16:37] That red bar could be perhaps twice as high.
+[16:40] And the blue bar could be perhaps very close to zero.
+[16:44] Most of the carbon footprint of nuclear power
+[16:48] comes in two things-- one in the huge amount of concrete that's
+[16:51] required to build a nuclear power
+[16:53] plant-- the same by the way is true for an offshore wind
+[16:55] turbine.
+[16:56] And making concrete releases carbon dioxide
+[16:59] so that's one reason.
+[17:01] But the other reason is the processing of nuclear fuel.
+[17:03] Even though we don't need much of it, the enrichment of it
+[17:06] is a very energy-consumptive process.
+[17:08] And so making nuclear fuel requires electricity.
+[17:11] And that electricity comes from somewhere.
+[17:12] And if it comes from coal-burning power plants,
+[17:15] it has a significant carbon impact.
+[17:17] So all forms of energy have some carbon emissions,
+[17:23] some greenhouse emissions associated
+[17:25] with them, some climate impact.
+[17:27] But it's much lower, especially in the low estimates,
+[17:31] for the non-fossil fuels.
+[17:32] And nuclear is right in amongst those as one of them.
+[17:36] So nuclear has much less climate impact
+[17:39] than many of the other ways we make electricity.
+[17:42] But it's not zero.
+[17:45] So let's talk about nuclear energy's role
+[17:47] in making our energy system for the world today.
+[17:52] Historically-- and today we use it
+[17:54] primarily for electricity generation.
+[17:56] And we also use it for nautical propulsion.
+[17:58] So on the right, you see a nuclear-powered nuclear missile
+[18:01] submarine.
+[18:03] In the future, we may have nuclear power plants that
+[18:06] directly produce hydrogen. And down here
+[18:09] you see a hydrogen filling station.
+[18:11] And that's going to be important if we
+[18:12] want to get not only the electric power
+[18:14] system, but also the transportation
+[18:16] system off fossil fuels.
+[18:19] And another possibility in the future, and also in the past,
+[18:22] is desalinization.
+[18:23] The picture down here shows a desalinization plant
+[18:26] that operated in the late 20th century in what's
+[18:32] now Kazakhstan.
+[18:34] So those are possible future uses of nuclear energy.
+[18:37] But I want to emphasize that today by far the biggest
+[18:41] use of nuclear energy is in electricity generation.
+[18:44] And I want to spend the rest of my talk discussing that,
+[18:47] particularly in the context of climate change.
+[18:54] Nuclear energy's role today is to provide about 10%.
+[18:58] There's the 10% level on this graph.
+[19:00] There's time from about 1970 when we really began ramping up
+[19:04] nuclear power up to today.
+[19:07] Today, nuclear power supplies about 10%
+[19:10] of the world's electricity.
+[19:12] It wasn't always that way.
+[19:13] In the 1950s, it was zero, because we didn't
+[19:16] have nuclear power plants.
+[19:17] We began building them in the '50s and '60s
+[19:20] and really ramped them up in the '70s.
+[19:22] And up we went in the share of nuclear power.
+[19:26] And it reached not quite 20%, 17% or so, in the mid-1990s.
+[19:32] And then it began a long, slow decline,
+[19:36] which steepened for a while and then has slowed.
+[19:39] But it's still a decline.
+[19:41] So big-number takeaway from this is
+[19:43] today, nuclear power supplies about 10% of the world's
+[19:46] electricity.
+[19:47] It varies from country to country.
+[19:49] In the United States, it's 20%.
+[19:51] In France, it's 70% or something.
+[19:53] But it varies.
+[19:54] But it's worldwide, about 10% of the world's electricity
+[19:57] is from nuclear power.
+[20:01] Now, I'm a kind of energy geek, so I
+[20:03] love to look in detail about where electricity comes from.
+[20:06] And one of my first questions when
+[20:07] I teach an environmental class of any kind
+[20:10] is to ask my students, where does it
+[20:13] go when you flush your toilet?
+[20:15] And where does it come from when you plug something
+[20:18] into the wall?
+[20:20] Where does your electricity come from
+[20:21] and where does your waste go?
+[20:23] And most students don't have any idea.
+[20:25] So let's look at that.
+[20:27] So here are some graphs.
+[20:28] This is, again, going to come out
+[20:29] in my new version of my book, "Energy,
+[20:31] Environment, and Climate."
+[20:32] And it's going to look very different than it
+[20:34] did in the last edition.
+[20:35] So for the world as a whole--
+[20:37] don't worry about these minor labels you can't read perhaps.
+[20:40] But here are the color codes to those.
+[20:43] The world gets not quite 2/3 of its electricity
+[20:46] from fossil fuels.
+[20:47] Now, be careful.
+[20:48] I'm only talking here about electricity.
+[20:51] I'm not talking about other energy.
+[20:52] We get about 80-something percent of our total energy
+[20:55] from fossil fuels.
+[20:57] But a lot of that energy goes into transportation
+[20:59] and other processes that don't count as making electricity.
+[21:02] So about 2/3 of our electricity comes
+[21:04] from fossil fuels, or about 10%, as I
+[21:07] said in the previous graph; from nuclear, about 16%; from hydro
+[21:10] and other, which includes biomass and wind and solar
+[21:14] and a host of other possibilities, geothermal,
+[21:18] is about 10%.
+[21:19] And that number has come up dramatically just
+[21:21] between the two most recent additions of my book.
+[21:24] In China, it's pretty similar.
+[21:26] Fossil fuels are a little bit more; nuclear, a bit less;
+[21:29] other, about the same; hydro, about the same.
+[21:32] France is very different.
+[21:34] France gets 70% of its electricity from nuclear.
+[21:37] That's a conscious decision by France
+[21:39] to chart a path to energy independence.
+[21:43] France doesn't have a lot of fossil fuel resources,
+[21:46] and it didn't want to be dependent on foreign sources.
+[21:49] So it made a conscious decision to go nuclear.
+[21:51] And France still get 70% of its electricity from nuclear,
+[21:55] 10% from hydro, 11% from some of these other sources,
+[21:58] and only 9% from fossil fuels.
+[22:01] So France's greenhouse gas footprint
+[22:04] is much less than most other countries.
+[22:06] Here's the United States, not much different
+[22:08] from the world or China; a little bit less fossil fuel,
+[22:12] 62%; more nuclear, almost 20%.
+[22:15] Hydro is about less than some of the others,
+[22:17] because we really tapped out our hydro potential.
+[22:19] And some of the other sources are 12%.
+[22:22] So that's what it looks like in the world in 2020
+[22:25] for making electricity.
+[22:26] The big takeaway is fossil fuels dominate.
+[22:29] Nuclear is about 10%.
+[22:30] But it doesn't have to be that way.
+[22:32] It could be different.
+[22:41] Let's move on and look at the United States.
+[22:43] I'm aware I'm speaking to a global audience.
+[22:46] But I want to just show you some things for the United States.
+[22:49] Because the different states illustrate
+[22:51] just how dramatically different things can be.
+[22:53] So again, here's electricity in three states
+[22:56] I've chosen to look at in the United States in 2020.
+[23:00] California-- and these are changing very rapidly,
+[23:03] as I'll show you shortly--
+[23:04] is still at not quite half fossil fuels, mostly natural
+[23:07] gas.
+[23:08] California gets about 8% of its energy from nuclear.
+[23:11] Now, I got to correct that.
+[23:13] These graphs are showing you the energy generated in each state.
+[23:18] They aren't necessarily the electrical energy
+[23:20] consumed in each state, because states sell energy
+[23:24] across their borders.
+[23:26] So California gets some nuclear energy
+[23:29] perhaps from outside its borders.
+[23:31] It gets some from--
+[23:32] and that isn't counted here.
+[23:33] But it generates 8% of the energy generated in Vermont
+[23:36] from its only remaining nuclear plant, which is scheduled
+[23:40] to shut down in 2024 or 2025.
+[23:43] California gets a substantial amount of energy,
+[23:46] compared to any other state, from geothermal--
+[23:48] from its vast geothermal resources.
+[23:50] And it gets a lot of wind.
+[23:51] And look at this.
+[23:52] It gets almost a quarter of its energy from solar.
+[23:54] And that number is huge and is growing very rapidly,
+[23:57] which is a very interesting challenge to the electric power
+[24:00] grid.
+[24:02] So that's California.
+[24:03] Here's Iowa, not exactly a liberal
+[24:06] tree-hugging environmentalist's state.
+[24:10] But its fossil energy generation is less than California's.
+[24:14] It's only about a third.
+[24:16] It doesn't get much nuclear, about 5%.
+[24:18] This is from generation within the state.
+[24:20] It doesn't get much hydro.
+[24:22] And it gets almost 2/3 of its energy from wind.
+[24:25] And that number has grown dramatically,
+[24:27] as I'll show you shortly.
+[24:28] It gets a tiny bit of solar and a tiny bit
+[24:30] from biomass burning.
+[24:32] So look at the difference between California and Iowa,
+[24:35] just vast difference.
+[24:36] And Iowa and Texas are the wind-friendliest states
+[24:40] in terms of energy generation.
+[24:42] Here's New Hampshire.
+[24:43] New Hampshire, in the Northeast, which
+[24:45] is still heavily dependent on nuclear
+[24:47] even as we're shutting down nuclear plants fairly rapidly,
+[24:51] gets only 22% from fossil fuels.
+[24:53] It does have a large fossil-fueled power
+[24:56] plant in-state-- again, not gets its energy,
+[24:58] but generates its energy in-state.
+[25:01] But 60%, almost, is nuclear; a bit of hydro, some wind;
+[25:05] only 1% solar, but it's there.
+[25:07] And biomass-- New Hampshire has a lot of forests,
+[25:09] and they do have some wood-burning power plants.
+[25:14] So these are very different states.
+[25:16] And there are reasons for these differences.
+[25:18] Some of the reasons are resources.
+[25:20] Other reasons are policy.
+[25:22] And to the extent that these changes are due to policy,
+[25:25] they show you we have some control
+[25:27] over the mix of electricity sources that we work with.
+[25:30] And let me just focus in on Iowa.
+[25:32] Here's that same graph for Iowa from the third edition
+[25:35] of my book, which is still the current edition
+[25:37] until the new one comes out later this year or next year.
+[25:40] And Iowa was getting almost 2/3 of its energy
+[25:43] from fossil fuels, and a substantial 30% from wind,
+[25:46] a little bit from nuclear and hydro.
+[25:48] We then go to, today, the picture I just showed you,
+[25:51] and the fossil share has shrunk dramatically.
+[25:53] The nuclear and hydro have shrunk a little bit.
+[25:56] And wind has grown dramatically to this 57% of Iowa's energy.
+[26:01] My own state of Vermont has changed dramatically also.
+[26:04] Here's the picture in the second edition of my book, "Energy,
+[26:07] Environment, and Climate."
+[26:09] Vermont had a large-- well, not a large,
+[26:11] a medium-sized nuclear power plant, Vermont Yankee.
+[26:14] And it generated most of the electricity made in Vermont.
+[26:17] 74% of the electricity made in Vermont was nuclear.
+[26:20] We were the most nuclear state in the country,
+[26:23] comparable to France.
+[26:25] We got some of our energy in-state from hydro,
+[26:27] and a little bit from other sources,
+[26:30] including biomass and some fossil.
+[26:32] Switch to 2020, and Vermont has changed dramatically.
+[26:35] Because in 2014, the Vermont Yankee power plant
+[26:38] was shut down.
+[26:39] It was shut down after years of protests
+[26:41] by environmentalists, who wanted it shut down.
+[26:43] But that's not why it shut down.
+[26:45] It shut down because it couldn't compete economically
+[26:47] with cheap natural gas produced in North America by fracking.
+[26:52] And so it was shut down.
+[26:53] Perfectly functional power plant,
+[26:55] with a reasonably safe record, producing about 600 million
+[26:58] watts of power, shut down.
+[27:00] And Vermont had to produce power in other ways.
+[27:03] And it had to import a lot of power.
+[27:05] And again, these graphs are showing you
+[27:07] the energy generated within the state,
+[27:10] not the energy actually used.
+[27:11] So we generate more than half our energy from hydro.
+[27:14] Biomass and wind and solar all contribute almost equally.
+[27:18] And solar is growing quite rapidly.
+[27:22] What these pies don't show you is the total electricity
+[27:25] generated in Vermont dropped dramatically when we shut down
+[27:28] that nuclear power plant.
+[27:30] And we're now importing a lot more energy
+[27:31] than we were, most of it hydroelectric energy
+[27:34] from Quebec.
+[27:36] But some of it is nuclear energy from New Hampshire
+[27:38] and other states in the Northeast.
+[27:40] I think we get about 30% of our energy from nuclear.
+[27:43] But we don't generate any nuclear in-state anymore.
+[27:45] So these graphs, again, show we can make dramatic changes
+[27:48] in our energy mix.
+[27:51] So now let me get to my last questions.
+[27:53] Could nuclear solve our climate crisis?
+[27:57] And I want to put a little proviso there.
+[27:59] It's not going to solve the crisis.
+[28:01] But could it help solve the crisis?
+[28:03] And here I want to quote from the Intergovernmental
+[28:06] Panel on Climate Change's Special Report in 2019.
+[28:09] "We need a sharp decline in greenhouse gas emissions
+[28:12] by 2030."
+[28:13] Now, it's 2021 today.
+[28:15] "That would require rapid and far-reaching transitions
+[28:17] in energy, land, urban, and infrastructure, including
+[28:20] transport and buildings, and industrial systems."
+[28:23] Now, I've just showed you some graphs that
+[28:25] show how rapid and far-reaching transitions in energy
+[28:28] are at least possible.
+[28:30] Are they likely, and could they be
+[28:33] spurred by an increase in nuclear power?
+[28:36] That's what I want to focus on in the remainder of this talk.
+[28:39] So here is a graph that I'm going to put, again,
+[28:42] in this new edition of my book, showing the historical climate
+[28:45] emissions since 1990-- historical carbon
+[28:47] emissions going up until 2019.
+[28:50] Here's the drop of about 6% due to COVID.
+[28:53] We've rebounded already in 2021.
+[28:56] And if you extrapolate this, we're heading up.
+[28:58] These are carbon emissions in billions
+[29:00] of tons of carbon per year-- not carbon dioxide, but carbon.
+[29:04] If we had a 1% annual decrease and switched to that,
+[29:07] it would be a dramatic change.
+[29:09] And that is in fact what the countries of the world
+[29:11] had pledged in their commitments to the Paris Climate Agreement.
+[29:15] They aren't living up to those commitments,
+[29:17] so we probably aren't going to see even as minimal a decrease
+[29:21] as this 1%.
+[29:23] We need a 1.8% annual decrease if we
+[29:26] are going to have a 50/50 chance of holding global warming
+[29:30] to under 2 degrees.
+[29:32] And Joe Biden in April just announced this goal
+[29:35] for the United States, to bring us down by 2030 to well
+[29:39] below where we were in 1990.
+[29:42] I show you this graph not to discourage you,
+[29:44] but because I want to emphasize just how dramatic a change is
+[29:48] needed in our carbon emissions if we're to solve,
+[29:52] if we can call it that, the climate crisis to hold
+[29:54] global warming to less than 2 degrees
+[29:57] Celsius in the Industrial era, or better yet, 1.5 degrees
+[30:01] Celsius.
+[30:03] So could nuclear help solve this crisis?
+[30:05] Well, it possibly could.
+[30:06] Because I showed you earlier, it's
+[30:08] a low-carbon energy source.
+[30:09] Also it's a baseload power.
+[30:12] You run big nuclear plants all the time around the clock.
+[30:15] And so they produce reliable, steady power the same way
+[30:18] fossil fuel plants do.
+[30:19] So it's a direct replacement for fossil fuels, or could be.
+[30:24] But there's a problem here.
+[30:25] And that is electricity, as shown
+[30:27] in this pie graph, accounts for only about 25%
+[30:31] of our greenhouse gas emissions.
+[30:34] Agriculture, which has nothing to do with--
+[30:37] or little to do with energy generation--
+[30:39] produces another quarter of it.
+[30:41] Transportation, buildings, and industry
+[30:43] produce most of the rest.
+[30:45] They could be made to produce less carbon.
+[30:49] But the electricity sector is only 25%.
+[30:52] And remember that nuclear is used primarily
+[30:54] to make electricity.
+[30:55] It's not used for transportation.
+[30:58] Its energy is not used directly in industry.
+[31:02] But electrification of some of these other sectors would help.
+[31:06] And that's why there's all this talk about electric cars.
+[31:09] And some of you may be switching your heating systems
+[31:12] to electric heat pumps, which are a clever way of extracting
+[31:15] energy from the outside environment using electricity
+[31:19] instead of burning a fuel directly.
+[31:21] Now, all these electrified vehicles
+[31:24] and electrified heating systems, whether they
+[31:26] help with the climate problem depends on where
+[31:29] the electricity comes from.
+[31:30] If it comes from coal-burning power plants,
+[31:32] you're not achieving much.
+[31:34] But it doesn't have to.
+[31:36] And part of the push for electrification
+[31:38] is not so you can say, I drive a Tesla,
+[31:40] so nothing comes out my tailpipe.
+[31:42] It's more because we know how to change our electricity mix,
+[31:47] as I showed you in some of those earlier graphs,
+[31:49] from high-carbon sources, fossil fuels, to low-carbon sources.
+[31:53] And so electrifying cars and heating systems
+[31:56] is only half the game.
+[31:57] The other half is to make sure we get that electricity
+[32:00] from low-carbon energy sources.
+[32:01] And nuclear could be one of those.
+[32:06] But the question I want to end with
+[32:08] is, will nuclear solve our climate crisis?
+[32:11] So here's a graph from my new book,
+[32:12] "Nuclear Choices," the one I'm speaking about here.
+[32:16] The world has about 450 operating nuclear reactors,
+[32:19] and their average age is about 40 years.
+[32:22] That's the average lifetime for which they were built.
+[32:25] Many of them have had their licenses extended to 60 years,
+[32:28] and in a few cases, even 80 years.
+[32:30] So they will operate, some of them, beyond that 40 years.
+[32:33] But most of them are going to need
+[32:35] replacing, or shutting down without replacing,
+[32:38] in the coming years.
+[32:39] And here's a graph showing the 1950s, when nuclear power
+[32:43] started, up to almost 2020.
+[32:45] The greens are startups of new nuclear power plants.
+[32:48] And you can see they peaked in around the 1980s.
+[32:52] And it was by the 1990s that nuclear power,
+[32:54] with all these plants coming online,
+[32:56] was then producing its greatest share of the world's
+[32:59] electricity.
+[33:00] But then nuclear plants, startups began to decline.
+[33:03] The reasons were many.
+[33:04] They were largely economic.
+[33:06] But they also followed the Three Mile Island accident, and then
+[33:09] in 1986, the Chernobyl accident; and then
+[33:12] in 2010, the Fukushima accident, or incident or disaster,
+[33:17] however you want to call it.
+[33:18] So nuclear startups declined and declined and declined until
+[33:21] about 2010.
+[33:22] And there's been a very slight uptick in them since then.
+[33:26] The red curves are the shutdowns of nuclear power plants.
+[33:29] And they peaked around 1990.
+[33:31] But there was a big peak again around 2011
+[33:34] following Fukushima, 2011-2012.
+[33:37] And there have been almost as many shutdowns as startups.
+[33:40] So we are barely doing what we would
+[33:43] need to do to replace the shutting down of some
+[33:46] of these aging reactors.
+[33:48] And add into that the fact that it
+[33:50] takes 10 to 20 years of lead time to license
+[33:53] and produce and test and bring online a new nuclear power
+[33:57] plant, and you can see there's an issue here.
+[34:00] If you look at what reactors are under construction today
+[34:03] in the world in 2020, there are about 40
+[34:06] under construction in Asia.
+[34:08] Most of them are pressurized water reactors,
+[34:10] which are descendants of the submarine propulsion reactors
+[34:14] developed in the 1950s.
+[34:15] It's the most common type of reactor
+[34:17] used in the world, probably the safest, but not clear.
+[34:20] Eastern Europe and Russia are contributing.
+[34:22] We have two reactors under construction in North America,
+[34:27] two in South America, and a handful in Western Europe.
+[34:30] But most of the action is in Asia and Eastern
+[34:33] Europe and Russia.
+[34:36] If you look at public support for nuclear power,
+[34:39] it's not good.
+[34:39] Here's a poll that was taken just after the Fukushima
+[34:42] incident, or accident or disaster
+[34:43] or however you want to call it.
+[34:45] And it shows public support for solar is very high;
+[34:47] for wind, it's high; for hydro, it's
+[34:49] high; for gas, OK; for coal, not so good;
+[34:52] and nuclear is the worst, despite the fact
+[34:55] that nuclear is arguably safer and certainly
+[34:57] less greenhouse-emitting than coal-burning power plants.
+[34:59] But public support is not strong.
+[35:03] The International Atomic Energy Agency,
+[35:05] which is charged with regulating nuclear issues
+[35:08] around the world, and also has a role to promote nuclear energy,
+[35:13] has projected the share of global electricity
+[35:17] that will be produced by nuclear.
+[35:18] Today it's 10%.
+[35:20] So the low projection and the high projection
+[35:22] agree, because they're what's actually the case.
+[35:25] By 2030, the IAEA's low projection
+[35:28] takes nuclear down to 8%.
+[35:30] And by 2050, it's down to about 5% or 6%.
+[35:34] The high projections only go up to about 12%
+[35:37] and then begin to decline.
+[35:39] And part of the reason for that is nuclear
+[35:41] is going to struggle to keep up with replacing
+[35:44] all those reactors.
+[35:45] But the other reason for that difference
+[35:47] is as we electrify the world, we're
+[35:49] going to need more and more and more electricity.
+[35:51] And you've seen that nuclear is going to have
+[35:53] trouble contributing to that.
+[35:55] So we're going to have to build other sources of electricity.
+[35:58] Finally, it's difficult for nuclear
+[36:00] to compete economically, both with natural gas
+[36:02] and with solar and wind.
+[36:04] And here is this remarkable graph
+[36:05] showing the decline in the cost of solar energy,
+[36:08] solar photovoltaic panels in dollars
+[36:10] per watt of installed capacity over about the last decade--
+[36:14] remarkable decline, which has made solar, in many places,
+[36:18] the cheapest form of energy.
+[36:20] The cost to build a power system with solar photovoltaics
+[36:24] is a little over $1 a watt.
+[36:26] Natural gas, it's a little under, up to about $2.
+[36:29] And look at nuclear, it's about $6 a watt.
+[36:32] Nuclear just can't compete economically these days.
+[36:36] So I think it's unlikely, because of the aging
+[36:38] reactors, the shutdowns, the long lead
+[36:40] time, the unpopularity, and the economic issues,
+[36:43] that nuclear will solve our climate crisis.
+[36:45] Now, I could be wrong.
+[36:47] On June 2, "The Guardian" produced this article
+[36:49] saying, "Bill Gates and Warren Buffett
+[36:51] to build a new kind of nuclear reactor in Wyoming."
+[36:54] It's a natrium liquid sodium reactor.
+[36:56] Here's another type of liquid sodium
+[36:58] reactor under consideration.
+[37:00] There's a pebble-bed reactor in which
+[37:02] nuclear fuel is forged into these tiny pebbles
+[37:06] with the uranium core.
+[37:07] Each one is its own containment and waste storage system.
+[37:11] And those particles are forged into pebbles.
+[37:14] This is about a couple of inches across.
+[37:16] And these are loaded into some kind of bin.
+[37:19] And this is a reactor that ostensibly
+[37:21] can have all its cooling systems removed and it won't melt down.
+[37:25] So these are interesting, innovative new reactor designs.
+[37:28] But I remind you, we need a sharp decline in greenhouse gas
+[37:31] emissions by 2030.
+[37:33] And something that's still on the drawing boards
+[37:35] is unlikely to be producing substantial amounts
+[37:38] of electric power by 2030.
+[37:40] It doesn't mean it couldn't later in the century.
+[37:42] But it's unlikely to meet the urgency of the climate crisis.
+[37:47] There's the Generation-IV Consortium,
+[37:49] a group of countries and scientists
+[37:52] who are looking at some specific designs for much more
+[37:56] advanced nuclear reactors that would be safer,
+[37:58] that might themselves quote, "burn up" nuclear waste.
+[38:02] One of them could produce hydrogen directly
+[38:04] to be used as a fuel for transportation.
+[38:07] So I could be wrong if some of these come to pass.
+[38:09] But these are still on the drawing board.
+[38:11] And the IPCC, I remind you, says we
+[38:14] need a sharp decline in greenhouse gas emissions
+[38:16] by 2030.
+[38:17] So I'm unlikely to be wrong for that reason.
+[38:19] We aren't going to take things that are on the drawing board
+[38:22] or under study and be producing a lot of electricity
+[38:25] with them by 2030.
+[38:27] Small modular reactors are probably
+[38:29] a little more promising.
+[38:30] These are small reactors that typically, oh,
+[38:34] are in the range of 60 to maybe as much as 300
+[38:36] million watts of power, mostly on the smaller side.
+[38:39] They're typically going to be buried underground.
+[38:41] They might be put into power plants
+[38:46] where there would be maybe 10 or 12 of these things.
+[38:49] NuScale, which is a US company, has had their safety approval
+[38:54] in 2020 for their small modular reactor.
+[38:57] And they hope to get full approval soon.
+[38:59] And they're smaller and easier to build and quicker to build,
+[39:02] so maybe they'll work.
+[39:03] And the Russians are big on these.
+[39:04] And they have this 70-megawatt floating small modular reactor
+[39:09] power plant which has recently been deployed to Murmansk.
+[39:12] They can tow it into a city and plug it into the city
+[39:15] and supply electric power.
+[39:17] So these are a little more promising.
+[39:19] But again, they're mostly still on the drawing boards.
+[39:22] And I remind you that we need a sharp decline in greenhouse gas
+[39:25] emissions by 2030.
+[39:29] Well, let me end with a topic I haven't said much about yet,
+[39:33] and that's the other form of nuclear power, the other form
+[39:36] of getting energy from nuclear reactions.
+[39:38] And that's nuclear fusion.
+[39:40] Nuclear fission, which we've already talked about,
+[39:42] is what we use now to produce energy in our nuclear power
+[39:45] plants.
+[39:46] We split heavy nuclei, usually uranium but also
+[39:49] plutonium-- in fact, plutonium supplies about a third
+[39:52] of the energy near the end of the fuel
+[39:54] cycle in a nuclear power plant.
+[39:56] But there's another nuclear reaction, called fusion,
+[39:58] which joins light nuclei to release energy.
+[40:01] That's the process that powers the sun.
+[40:03] So virtually all the energy coming to Earth--
+[40:06] 99.98% of it comes from the sun-- is from fusion.
+[40:09] We don't know how to make fusion in a controlled way on Earth
+[40:12] to make electric power.
+[40:14] We do know how to make fusion happen
+[40:16] in our so-called quote, "hydrogen bombs," which
+[40:18] use fusion and fission both to release
+[40:21] almost unlimited amounts of destructive energy.
+[40:24] We're working on fusion where we would
+[40:26] merge a particular isotope of hydrogen, called deuterium,
+[40:29] that has one proton and one neutron,
+[40:31] and another isotope of hydrogen called tritium that
+[40:34] has two neutrons and a proton.
+[40:36] And they join to make helium and a neutron and lots of energy.
+[40:40] But we don't know how to make that happen in a power plant.
+[40:43] But if we did, there is a huge resource there,
+[40:46] because 1 in every 6,500 hydrogen nuclei
+[40:50] is deuterium, the fuel we would use.
+[40:52] It makes each gallon of seawater the energy equivalent
+[40:56] of 350 gallons of gasoline.
+[40:58] And if you calculate how long that
+[41:00] will last at our current energy consumption rate,
+[41:02] it's 25 billion years, about 5 times as long as the sun
+[41:06] is going to continue to shine.
+[41:07] So if we muddle through all the other problems that
+[41:09] are facing us, at some point we'll
+[41:11] face a problem with the sun going out.
+[41:13] In fact, first it will get stronger.
+[41:14] But maybe we'll be able to solve that problem
+[41:16] with nuclear fusion.
+[41:18] Fusion is a huge challenge.
+[41:19] You have to heat the fuel up to about 100 million degrees.
+[41:22] You've got to contain that hot fuel long enough
+[41:25] for fusion to occur.
+[41:26] And you've got to figure out how to extract the energy
+[41:28] in a practical power plant.
+[41:30] On the left is the ITER experimental fusion reactor
+[41:33] being built by a huge international consortium
+[41:35] in France.
+[41:36] It was going to be operational in 2024.
+[41:39] Now it's waiting-- it's till 2025.
+[41:41] And this is just an experiment.
+[41:42] It's not going to produce electric power.
+[41:45] We had another approach to fusion,
+[41:47] bombarding the fuel with laser beams,
+[41:49] at the National Ignition Facility
+[41:51] in Livermore, California.
+[41:53] This is the target chamber where 192 laser beams
+[41:56] converge on the fusion fuel.
+[41:59] But we've actually abandoned the--
+[42:02] not completely, but largely abandoned
+[42:04] the quest for fusion energy there.
+[42:06] And this has gone back to its primary purpose, which
+[42:08] is testing nuclear explosives without actually exploding
+[42:12] them.
+[42:12] So the fusion is a big challenge.
+[42:14] And again I remind you, we need a sharp decline in greenhouse
+[42:16] gas emissions by 2030.
+[42:18] And that experimental fusion reactor
+[42:20] is only going to be operational for experiments in 2035.
+[42:24] So I don't think fusion is going to do it
+[42:26] for us, at least for the short-term,
+[42:28] with our climate crisis.
+[42:30] Now, I'll end with my own energy vision.
+[42:32] Because people often ask me, well,
+[42:33] what do you think will be our energy future?
+[42:35] And my answer is, indirect solar or direct solar--
+[42:39] direct solar photovoltaic systems that convert
+[42:43] sunlight directly into electrical energy.
+[42:45] They are all over the place these days,
+[42:47] because of the low cost of them.
+[42:49] My house is powered by photovoltaics.
+[42:51] My computer right now is powered by photovoltaic energy.
+[42:54] We make more energy in cloudy Vermont than our house uses.
+[42:58] You're looking here at the largest PV power
+[43:01] plant in North America.
+[43:02] It's not in the United States.
+[43:03] It's in Mexico.
+[43:04] Here's a Danish wind farm.
+[43:05] Wind and hydro are indirect solar,
+[43:08] because the wind and the water cycle
+[43:09] are driven by solar energy.
+[43:11] But I acknowledge there might be a place 100 years from now
+[43:14] for nuclear fusion.
+[43:16] And I wouldn't rule-- and here's a nuclear fusion power plant
+[43:19] concept.
+[43:20] I wouldn't rule out the possibility of advanced fission
+[43:23] reactors of the type I've described.
+[43:25] But I don't think we're going to need those,
+[43:27] because we're going to get really good at producing
+[43:29] energy, particularly by solar photovoltaics
+[43:32] and possibly wind.
+[43:33] We're going to develop storage systems.
+[43:35] We're going to develop long-distance energy
+[43:37] transmission lines.
+[43:38] And I think we will have enough energy just
+[43:41] from direct and indirect solar.
+[43:43] And that will be a very nice energy future.
+[43:46] So I'll stop there and turn it over to questions.
+[43:50] MATT BONGIOVI: Yeah, Rich, thank you so much.
+[43:52] I feel like I have a much better grasp
+[43:53] about the trade-offs-- of nuclear and environmental
+[43:56] trade-offs.
+[43:57] You mentioned at the beginning of your talk
+[43:59] that when you look at different environmentalists,
+[44:02] they have a variety of opinions on nuclear energy.
+[44:06] How would you summarize the biggest disagreements
+[44:08] between people who are pro versus against nuclear energy?
+[44:12] Is it different risk profiles or different interpretations
+[44:15] of data or something else?
+[44:17] RICHARD WOLFSON: I don't think it's
+[44:18] different interpretations of data,
+[44:21] because the data is pretty solid.
+[44:23] I think it is the issue that the risks of nuclear,
+[44:28] the risk of a major nuclear accident are significant.
+[44:33] By the way, they're no larger than the risks of a major dam
+[44:37] break on a hydroelectric dam.
+[44:40] But they're big.
+[44:41] Chernobyl was a big event.
+[44:45] Chernobyl will have killed probably tens of thousands
+[44:47] of people, maybe less, worldwide in the 50
+[44:50] years after the accident.
+[44:52] So people are going to say, well, there's a huge risk here
+[44:54] and we can't take the risk of very rare events.
+[44:58] On the other hand, we seem to take willingly
+[45:01] the risk of nine million deaths a year
+[45:03] from the steady burning of fossil fuels.
+[45:05] So I do think it's a different risk profile.
+[45:08] I don't think it's about data.
+[45:10] And I also think it's about weighing risks in relation
+[45:13] to other dangers we face.
+[45:15] And the first nuclear environmentalists I quoted, not
+[45:18] Greenpeace, but the others are all concerned about the climate
+[45:21] problem.
+[45:22] And they see nuclear energy as a solution
+[45:24] to the climate problem.
+[45:25] I don't, for the reasons I talked about.
+[45:27] But it's not because I'm against nuclear power.
+[45:29] It's because I don't think it has time
+[45:32] to solve the climate problem.
+[45:33] And I think there are better ways to solve it.
+[45:36] MATT BONGIOVI: That makes sense.
+[45:37] And how, if at all, do these dynamics change
+[45:40] if there is improvements in, specifically
+[45:44] in the US, the electric grid and ability to store electricity,
+[45:47] the ability to transmit it across the US?
+[45:50] Do those things have an impact?
+[45:51] RICHARD WOLFSON: Yes, because they make the renewable solar
+[45:54] and wind, which have the problem of intermittency, much more
+[45:57] viable.
+[45:58] And they reduce the impetus, I think,
+[46:00] to develop advanced nuclear capabilities,
+[46:03] because we don't need as much of that.
+[46:06] I mean, we're always going to need some steady baseload power
+[46:08] plants.
+[46:10] And they could be, to some extent, nuclear.
+[46:12] They could be solar, thermal-- they could
+[46:14] be solar thermal with storage.
+[46:17] So they're solar thermal power plants
+[46:20] that actually heat a fluid and use it to generate electricity.
+[46:23] And they can store energy overnight.
+[46:25] And so they can run more or less continuously.
+[46:27] So there are other options.
+[46:29] But if we have good storage and good long-term energy
+[46:35] transmission, that's going to make renewables better.
+[46:38] And I should add if we lived in a world, which we don't, where
+[46:41] there was plenty of international cooperation,
+[46:44] you could imagine a world that was entirely solar-powered,
+[46:47] always producing solar power on the daytime side of the planet.
+[46:50] And with enough cooperation that we
+[46:52] ship that power all over the place,
+[46:54] that's a real Utopian vision.
+[46:56] But it's technically certainly possible.
+[46:58] And it alleviates the need for lots of energy storage.
+[47:02] MATT BONGIOVI: Right.
+[47:03] And thinking about this middle term,
+[47:06] are there ways that we can convert fossil fuel
+[47:09] plants to nuclear plants or vice versa, or to solar plants.
+[47:12] Or are they not swappable?
+[47:15] RICHARD WOLFSON: That's an excellent question.
+[47:18] First of all, there are a number of historical incidents
+[47:20] of nuclear plants.
+[47:22] I can think of one case in Midland, Michigan
+[47:24] where a nuclear power plant was under construction,
+[47:26] and they decided to switch to natural gas.
+[47:29] Because a lot of the parts of the nuclear plant,
+[47:31] the turbines particularly that generate
+[47:33] the electricity and the generators, those share.
+[47:35] They're common.
+[47:36] These plants are very similar.
+[47:37] A nuclear plant boils water with nuclear fission.
+[47:42] And a coal plant boils water with burning coal.
+[47:45] And a gas plant boils water with burning gas.
+[47:47] So they are swappable.
+[47:48] There was also a rather innovative nuclear plant
+[47:52] in Colorado, a gas-cooled reactor that
+[47:58] operated for a number of years, but was not economical.
+[48:01] And it was converted to a gas plant.
+[48:04] Now, we can go the other way too.
+[48:05] And this is interesting.
+[48:06] The Chinese are developing a nuclear power
+[48:10] module that can replace the boiler in a coal-fired power
+[48:15] plant.
+[48:15] Because China has a big problem with carbon emissions,
+[48:18] and it's building more coal plants.
+[48:20] And it also has a big problem with air pollution.
+[48:23] And the first place it's thinking
+[48:24] of deploying these nuclear substitutes for fossil boilers
+[48:28] is in some of its worst-polluted cities.
+[48:31] So they would swap out the coal-fired boiler
+[48:33] and swap in this nuclear thing.
+[48:35] So the answer to your question is you can go both ways.
+[48:37] Because so much of the power of a power plant, the stuff that--
+[48:42] the pipes that move hot steam, the turbines that
+[48:45] spin with the hot steam, and the generators that
+[48:47] make the electricity are common to all thermal power plants,
+[48:50] power plants that work by heating a fluid
+[48:52] and using it to turn a turbine.
+[48:55] MATT BONGIOVI: Right, right.
+[48:56] So we have some great audience questions
+[48:58] that I want to jump to.
+[48:59] The first one is from Matthias who asks,
+[49:01] what about the still-unresolved problem of nuclear waste
+[49:04] storage?
+[49:05] What about the large public subsidies
+[49:06] which go into funding and running those reactors?
+[49:09] RICHARD WOLFSON: Yes, good question.
+[49:10] May I share-- is my screen still shared?
+[49:16] Can you still see my screen?
+[49:18] MATT BONGIOVI: Yeah, it looks like it just come up.
+[49:20] RICHARD WOLFSON: OK.
+[49:20] So I made a slide because I anticipated that question.
+[49:23] But I didn't want to make my talk about nuclear waste.
+[49:25] MATT BONGIOVI: Yeah.
+[49:26] RICHARD WOLFSON: Let me talk about the subsidies first.
+[49:27] I agree, there are substantial subsidies for nuclear power.
+[49:30] One of the most insidious is a limit
+[49:33] on the insurance liability of nuclear power plants.
+[49:37] In the early 2000s there was a push
+[49:40] to develop more nuclear power in the United States.
+[49:43] They thought there would be dozens of reactors built.
+[49:45] The end result is there are only two.
+[49:47] Two more were partly built and canceled
+[49:49] at a cost of billions of dollars to South Carolina's
+[49:52] electric rate payers.
+[49:54] So there are subsidies.
+[49:56] There are also substantial subsidies for fossil fuels.
+[50:00] And there are also subsidies for wind and solar.
+[50:03] So if you want to talk about subsidies,
+[50:05] basically all forms of energy get subsidies.
+[50:08] And you could argue whether they're fair
+[50:09] or whether they're equitable, but it's true everywhere.
+[50:12] And I personally think nuclear probably
+[50:14] gets more than it needs to.
+[50:17] But if it didn't, probably we wouldn't have much of it
+[50:19] in the US.
+[50:20] That said, the older nuclear plants
+[50:21] that were built in the '70s and early '80s are operating.
+[50:25] And except for the competition with natural gas,
+[50:27] they're pretty economical.
+[50:29] Now, let's talk about nuclear waste.
+[50:31] My personal belief is that the nuclear waste
+[50:34] problem is partly technical.
+[50:36] But I think that part has been largely solved.
+[50:40] I think it's mostly a political problem.
+[50:43] And I'm showing you here just a few things.
+[50:45] Here's where nuclear waste comes from.
+[50:47] We put uranium in a reactor and it turns into these--
+[50:51] I said in an early slide, it turns
+[50:54] into radioactive stuff, the products that
+[50:56] arise when uranium is split.
+[50:58] It turns into isotopes of plutonium
+[51:01] and other so-called transuranic isotopes
+[51:03] that will last for as much as tens of thousands of years.
+[51:06] But if you look at the decay of nuclear waste
+[51:08] over time, by about 1,000 years the products
+[51:14] of nuclear fission, the nuclei that are formed when uranium
+[51:17] splits, they're back down to the radioactivity
+[51:19] of natural uranium ore.
+[51:21] The other waste, the transuranic waste,
+[51:24] the elements that are heavier even than uranium,
+[51:27] that takes a long time--
+[51:29] like 100,000 years to get down to the level
+[51:32] of natural uranium.
+[51:33] But the point is we think we are understanding
+[51:36] how to separate those wastes out and how
+[51:38] to use them as fuel in some of these more advanced reactors.
+[51:41] Now, I don't think we should be producing
+[51:44] mountains of nuclear waste without having
+[51:46] solved this problem.
+[51:47] But I think part of the problem is
+[51:49] that people think, oh, it's going
+[51:51] to last millions of years.
+[51:53] Well, it is, but not at anywhere near the level
+[51:55] of radioactivity it has now.
+[51:57] We do not have a good solution in the United States.
+[52:00] Here is, again, these dry cask storages
+[52:03] that sit on concrete pads at nuclear power plants.
+[52:06] They're good for about 100 years.
+[52:09] Here's the tunnel going into Yucca Mountain in Nevada, which
+[52:12] as far as I can see is pretty much dead.
+[52:15] But maybe it will be revived.
+[52:16] But the United States is not the only country working on this.
+[52:19] Finland is breaking ground on the world's first nuclear waste
+[52:22] repository, and it should be operational in a few years.
+[52:25] France is not far behind.
+[52:26] And I think Sweden is also doing the same.
+[52:28] I personally think-- and I rely on some geologist colleagues
+[52:33] who have worked on Yucca Mountain--
+[52:35] to believe that the problem is partly technical.
+[52:38] But it's partly political because we
+[52:40] didn't solve it before we started
+[52:42] producing nuclear waste.
+[52:43] And I think that's a problem.
+[52:44] But again, we have another waste problem
+[52:47] associated with fossil fuel burning
+[52:49] because we are allowed to use the atmosphere
+[52:51] as an open sewer.
+[52:52] And we dump 40 billion tons of carbon dioxide
+[52:55] into the atmosphere every year.
+[52:57] And you know that today that's already
+[52:59] causing climate problems.
+[53:01] So I think nuclear waste is a problem.
+[53:02] And I think we haven't handled it well.
+[53:05] But I think, again, you have to ask
+[53:06] about the problem in the context of other waste
+[53:09] products produced by other forms of energy production.
+[53:14] MATT BONGIOVI: Yeah, that makes sense.
+[53:16] Our next question is from TS who asks,
+[53:19] is thorium viable as a fuel source for nuclear power
+[53:21] plants now, or is it still in the drawing board phase?
+[53:25] RICHARD WOLFSON: That's a good question.
+[53:27] Thorium is another radioactive element.
+[53:31] It isn't really used as a nuclear fuel.
+[53:34] But by bombarding it with neutrons,
+[53:36] it can be turned into an isotope of uranium, uranium-233,
+[53:41] which doesn't really occur in nature,
+[53:43] but which can be used in a power plant.
+[53:45] So people talk about thorium reactors.
+[53:47] These are reactors that actually produce uranium-233
+[53:50] and then fission it on-site.
+[53:54] People have been building experimental thorium reactors
+[53:57] since the start of the nuclear age.
+[54:00] I don't know of any thorium reactor
+[54:03] today that is economically and technically
+[54:07] viable for producing energy.
+[54:09] I didn't talk about thorium reactors.
+[54:13] Well, I guess I mentioned molten salt reactors, some of which
+[54:16] could be thorium-based and use actually
+[54:18] a liquid fuel with the thorium incorporated into the fuel.
+[54:22] So there are no thorium reactors viably operating today
+[54:27] to produce power, at least at any large scale that I know of.
+[54:33] I think there is reason to experiment
+[54:35] with thorium reactors.
+[54:36] I think they could contribute to that long-term future
+[54:39] in which there are advanced nuclear reactors.
+[54:41] And there are countries, particularly India,
+[54:44] with abundant thorium resources.
+[54:46] The sands on the beaches of India
+[54:48] have a lot of thorium in them.
+[54:49] And India is working actively on thorium reactors.
+[54:52] But we're not there yet.
+[54:53] And again, the problem is we have nine years,
+[54:55] according to the IPCC, to get the climate
+[54:58] emissions under control.
+[54:59] So maybe thorium reactors are great.
+[55:01] But we don't have time to find out
+[55:03] if we're going to solve the climate problem.
+[55:05] MATT BONGIOVI: Right.
+[55:06] And as we look to wrap up here, we
+[55:08] have one last question that we have time for.
+[55:10] Luke asks, nuclear energy is expensive now,
+[55:13] but wasn't decades ago, I believe.
+[55:15] How much better a position would we
+[55:16] be in now with respect to climate change
+[55:18] if there hadn't been an anti-nuclear movement?
+[55:23] RICHARD WOLFSON: That's a good question,
+[55:24] and I don't really have a good answer.
+[55:28] Certainly the anti-nuclear movement
+[55:30] contributed to the need for safety
+[55:33] and other regulations that raised the price
+[55:36] of nuclear power substantially.
+[55:38] But I think it was more the industry
+[55:39] itself that brought that on itself.
+[55:41] Because the early power plants, although they were economical,
+[55:44] were not as safe as the power plants we're building today.
+[55:48] Now, they weren't horribly dangerous,
+[55:50] but they weren't as safe as what we're building today.
+[55:52] And the incident at Three Mile Island, that killed no one
+[55:57] and had nothing to do with anti-nuclear protesters,
+[56:01] was one big speed bump.
+[56:03] And a lot of expensive regulations
+[56:06] went in place after that, similarly after Chernobyl,
+[56:09] similarly after Fukushima to some extent.
+[56:12] So I suspect a historian of the nuclear age
+[56:17] would find some role for the anti-nuclear movement
+[56:20] in raising the price of nuclear power, and probably some role
+[56:27] also in shutting down viable nuclear plants,
+[56:30] particularly in the United States,
+[56:31] and therefore requiring more energy to produce
+[56:35] by fossil fuels.
+[56:36] But I don't know what the relative merits of those
+[56:39] would be.
+[56:39] And I suspect the anti-nuclear movement has played
+[56:42] a somewhat smaller role than plain old economics
+[56:45] and the industry itself.
+[56:47] But I could be wrong.
+[56:49] MATT BONGIOVI: That makes sense, yeah.
+[56:51] So we're just about out of time.
+[56:52] Richard, I want to thank you again so much for joining us.
+[56:55] It's been an absolute pleasure having you here with us today.
+[56:58] RICHARD WOLFSON: Well, it's been great to be here.
+[57:00] And I'm just going to show one quick last slide which
+[57:02] shows that we don't have very many sources of energy
+[57:04] on Earth.
+[57:05] And most of it comes from sunlight,
+[57:07] which is again why I'm pushing for a future in which we
+[57:09] get most of our energy from the sun.
+[57:12] MATT BONGIOVI: Yeah.
+[57:14] Yeah, thank you.
+[57:15] So Richard's book, "Nuclear Choices for the 21st Century,"
+[57:17] is available now wherever books are
+[57:19] sold, including through your local and independent
+[57:21] bookseller.
+[57:21] For everyone who joined us today,
+[57:23] we look forward to seeing you at our next "Talks at Google"
+[57:25] event.
+[57:25] Please stay safe and take care.
+[57:28] [MUSIC PLAYING]

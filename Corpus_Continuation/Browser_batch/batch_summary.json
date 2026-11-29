@@ -1,0 +1,26 @@
+{
+  "prepared_at": "2026-11-10T18:31:41.355659+06:00",
+  "documents": 65,
+  "assignments": 1019,
+  "blocks": 4598,
+  "words": 447535,
+  "language_counts": {
+    "en": 61,
+    "en-US": 4
+  },
+  "caption_type_counts": {
+    "auto-generated": 57,
+    "authored or unspecified": 8
+  },
+  "remaining_without_import_file": 175,
+  "import_status": "Confirmed in MAXQDA 2026-11-10; batch total 1019",
+  "method_counts": {
+    "explicit_topic_expression": 941,
+    "passage_assessed": 78
+  },
+  "held_caption_tracks": 3,
+  "assessment_document_count": 8,
+  "project_documents": 122,
+  "project_assignments": 1711,
+  "observed_import_evidence": "MAXQDA displayed the new document group with 1019 assignments and both project totals at 1711."
+}

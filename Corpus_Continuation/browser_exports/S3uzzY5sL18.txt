@@ -1,0 +1,1322 @@
+YouTube transcript
+Video ID: S3uzzY5sL18
+Language: en
+Captions: auto-generated
+
+[0:00] [Music]
+[0:03] welcome everyone um so my name is natal
+[0:07] vanot and I work at the Belgian nuclear
+[0:09] Research Center we will talk about
+[0:12] radiological impact assessment for
+[0:13] wildlife so very specific uh
+[0:16] radiological impact so it will be about
+[0:18] rad nuclei about radiation and it will
+[0:20] be for wildlife so not for humans but
+[0:23] for wildlife so this makes it this
+[0:25] presentation very specific so um first
+[0:28] of all I would like to start a little
+[0:29] bit with a problem setting so um for
+[0:32] example for nuclear power plants we have
+[0:34] a discharge limits that are there for
+[0:36] the rcle and they are there to protect
+[0:39] people but we want to know if people are
+[0:41] protected does it also mean that the
+[0:42] environment is protected are these
+[0:45] discharge limits safe enough for example
+[0:47] um so that is a question that we want
+[0:50] that we want to answer a question that
+[0:52] we
+[0:53] have so until now often was said if man
+[0:56] is protected the environment is
+[0:58] protected but that's obviously not true
+[1:00] because a lot of the organisms are
+[1:03] exposed to radioactivity during their
+[1:06] entire life which makes that they are
+[1:08] very that they are more at risk or can
+[1:10] be more at risk than uh humans so there
+[1:14] is definitely need to investigate the
+[1:18] effects of these radi unclees on the
+[1:21] environment and um there has been
+[1:24] already been done a lot of effort to
+[1:26] tackle these things so for example we
+[1:29] have uh unscare um which is the United
+[1:32] Nations scientific committee on the
+[1:33] effects of atomic radiation and they
+[1:36] form actually the scientific basis um
+[1:39] that is then used to um make
+[1:42] recommendations by the icrp by the
+[1:45] international atomic energy agency uh
+[1:48] which are then translated into European
+[1:51] and National legislation and this is
+[1:53] something a lot of work has been done uh
+[1:56] on
+[1:57] that uh so it's very important to take
+[1:59] the protection of the environment into
+[2:02] consideration um but when we look at the
+[2:05] environment then we and this is a
+[2:08] difference with um when we only look at
+[2:11] humans in the environment you don't have
+[2:14] one organism but you have an A Whole
+[2:16] Enchilada of different organisms and
+[2:19] this graph is actually it's a very old
+[2:22] one already um but it gives actually
+[2:24] very nice um how the different groups of
+[2:28] organisms um
+[2:30] have their s specific sensitivity to the
+[2:33] radiation so you can see if you um here
+[2:36] you have different on the uh y- axis you
+[2:39] have the different groups of organisms
+[2:42] present in the environment and on the
+[2:44] x-axis you have the acute Leal dose
+[2:47] range so and this indicates for example
+[2:50] that mammals to which we belong are
+[2:53] actually one of the more radiosensitive
+[2:56] organisms in the
+[2:58] environment so and this this is if you
+[3:00] compare it for example with viruses or
+[3:02] bacteria or algae they are more
+[3:07] radioresistant uh and this gives a very
+[3:10] interesting mixture of of radio
+[3:13] sensitivities and also within a group
+[3:15] for example within the plants you
+[3:17] already have a big variation in
+[3:19] radiation sensitivity and when you want
+[3:22] to protect the environment you want to
+[3:23] protect this whole enchilada of
+[3:26] organisms so we need actually an object
+[3:29] itive a science driven a
+[3:32] science-based benchmark value which will
+[3:36] be a dose or a concentration or a dose
+[3:38] rate that is assumed to be safe based on
+[3:42] this scientific evidence of um exposure
+[3:46] and
+[3:47] response so this is in fact very
+[3:49] important so these Benchmark values they
+[3:52] give an indication of a dose rate that
+[3:54] is considered safe for the environment
+[3:57] and the difference with with humans is
+[3:59] that for the environment you want to
+[4:01] protect not specifically an individual
+[4:03] because for humans you do protect an
+[4:06] individual but for the environment you
+[4:08] want to protect actually more the
+[4:10] population and ecosystem
+[4:12] functioning so this a bit this is a bit
+[4:14] the difference between the
+[4:17] approaches um and these Benchmark values
+[4:20] they are then used by the risk assessors
+[4:23] to make decisions as a as a value to
+[4:26] make decisions and as said they have to
+[4:28] be derived on the scientific information
+[4:31] so they have to be transparent and
+[4:37] science-based and to do that or to do
+[4:40] the risk assessment of the environment
+[4:43] there is a in 2006 there was a European
+[4:47] project called the era project um that
+[4:51] is that that gives a certain approach or
+[4:54] way of how we have to tackle the risk
+[4:56] assessment to the environment H so Erica
+[4:58] stands for Environmental risk from
+[5:00] ionizing radiation in the environment
+[5:02] and it was it was a project to develop
+[5:05] this approach how to tackle the
+[5:07] radiation impact on the environment how
+[5:09] to evaluate that and as said it was
+[5:12] important to look at protecting the
+[5:15] populations the structure and ecosystem
+[5:17] functioning so not necessarily the
+[5:20] individual not that one fish or that one
+[5:22] that one insect and the end points that
+[5:25] are considered so this is really
+[5:27] science-based and the end points
+[5:29] considered are morbidity mortality and
+[5:32] reproductive capacity because those will
+[5:34] Define actually your ecosystem
+[5:38] functioning um this this approach also
+[5:41] included the derivation of these
+[5:43] screening values so actually these
+[5:45] Benchmark values to which you can
+[5:47] compare the actual dose of the organism
+[5:50] to see if it's safe or not and the these
+[5:53] are based on the species sensitivity
+[5:55] distribution so science based but that
+[5:57] approach how it's done I will come back
+[5:59] back to that
+[6:01] later um so as said it's very it's a
+[6:04] very transparent way of approaching this
+[6:07] risk assessment and it's um it's
+[6:10] specifically designed to uh it's
+[6:13] actually tiered approach and it's
+[6:15] designed to screen out situation of no
+[6:17] regulatory concern but I will also come
+[6:20] back to that uh
+[6:22] later I would want to say with this
+[6:24] together with this era approach of um of
+[6:27] evaluating the risk to the environment
+[6:29] together with that there is also an era
+[6:31] tool an Erica assessment tool to do that
+[6:34] for for non-human biota and it is that
+[6:37] tool that Jordi will explain uh in in
+[6:40] the second part of this presentation so
+[6:42] this era tool and this approach you can
+[6:45] also to download it from Internet it's
+[6:47] freely available you can use that so
+[6:51] when we then look at the environmental
+[6:52] risk assessment um there is a multiple
+[6:55] step screening approach that uh is then
+[6:58] developed so first do the problem
+[7:00] formulation exposure analysis the
+[7:03] effects analysis and then the risk
+[7:05] characterization and this um figure
+[7:09] gives actually the overview of what what
+[7:12] is being done in such a risk
+[7:14] assessment so first of all we have the
+[7:17] discharges to the environment
+[7:19] radioactivity gets into the environment
+[7:21] can be in the Aquatic environment can be
+[7:23] in a terrestrial environment and from
+[7:26] for example The Aquatic environment
+[7:28] these rcle will get in will be in the
+[7:30] water or get in the water and from the
+[7:32] water they can be taken up by organisms
+[7:35] that live in the water and they cause an
+[7:37] internal dose when radiation has an
+[7:40] effect in the organism it has an
+[7:42] internal
+[7:43] dose so the uptake is through ingestion
+[7:46] um through inhalation um not in the
+[7:49] water but um for the fish and then you
+[7:52] can have from the water also an external
+[7:55] exposure because a fish will for example
+[7:57] live in the contaminated water and will
+[7:59] be also irradiated from the outside you
+[8:01] so you will have an internal and an
+[8:04] external uh dose and then from the water
+[8:08] the radionucleide can get into the
+[8:09] sediments and these sediments can also
+[8:11] externally irradiate your
+[8:13] organism and the same is the same
+[8:16] principle um can be applied for the
+[8:18] terrestrial environment where you have
+[8:20] the radioactivity that is present in the
+[8:22] soil it can cause a direct external dose
+[8:26] through exposure and it can be taken up
+[8:30] by the organisms by plants and cause an
+[8:33] internal uh dose and this is um add
+[8:38] together is is summed up and then we
+[8:39] have a total exposure and then we have
+[8:42] to compare this total dose to this
+[8:45] Benchmark value and the Benchmark value
+[8:48] is actually derived by looking at
+[8:50] scientific evidence uh towards
+[8:52] relationship between those and effects
+[8:55] and when you compare that when you
+[8:57] compare the the benchmarks and the uh
+[9:00] external and internal exposure you can
+[9:02] evaluate the risk to the
+[9:07] biota so the first step so this was the
+[9:10] General approach but the first step that
+[9:12] you have to do is actually to formulate
+[9:14] your problem because when you have a
+[9:16] certain scenario it's important for
+[9:18] example to first of all to define the
+[9:20] objective of the study what do you want
+[9:22] to do has there been a discharge to the
+[9:25] environment and do you want to know
+[9:26] whether the environment is at risk or
+[9:28] are there certain discharge limits
+[9:30] already put forward and do you want to
+[9:32] know if they are safe enough for also
+[9:34] for the environment so this is really
+[9:36] what is the objective what is the
+[9:38] question from for example the government
+[9:40] from the site owner that's to define the
+[9:43] objective of your study and then you
+[9:45] have to look at the time and the space
+[9:47] frame so this this means is it a one
+[9:50] onetime discharge is it related to an
+[9:53] accident scenario or is it a continuous
+[9:55] release over time for example um how big
+[9:59] is the area that is contaminated or that
+[10:01] will be contaminated or can potentially
+[10:03] be
+[10:05] contaminated and then we have to know uh
+[10:07] something about the source term about
+[10:08] the characteristics this means which
+[10:10] radio nucleid are involved which ones do
+[10:12] you expect what are the characteristics
+[10:15] of these radi nucleid some are maybe
+[10:17] more dangerous than others um what will
+[10:19] be the the speciation in which form are
+[10:22] they present in the environment will
+[10:23] they precipitate will they be very
+[10:25] mobile these are all things that you
+[10:27] have to look for and and
+[10:30] evaluate and then determining the
+[10:32] reference organisms this means that we
+[10:35] have a contaminated environment there
+[10:37] are aot there can be a lot of organisms
+[10:39] present but which organisms are there
+[10:41] which one are most at risk um and then
+[10:44] you have to deduce from this group of
+[10:46] organisms specific reference organisms
+[10:49] that you can use for the assessment
+[10:51] because you're not going to do the
+[10:52] assessment for all the individual
+[10:54] specific organisms but you will group
+[10:56] them and then look at them as a group
+[10:58] and Define a reference
+[11:01] organism so there are two things that uh
+[11:04] from this problem formulation there are
+[11:05] two things that I want to um show you a
+[11:08] little bit more in detail and the first
+[11:11] thing is uh you have for example a
+[11:13] discharge into the environment and then
+[11:15] this radioactivity can be dispersed in
+[11:17] the environment will be spread it will
+[11:19] not be it will not stay where it is
+[11:21] discharged and you can model that and uh
+[11:24] this is also partly included in this
+[11:26] area too um which shortly will like
+[11:29] explain later but for example for the
+[11:32] dispersion for the environmental
+[11:33] transport there are different types of
+[11:36] models that you can use for that but
+[11:38] they have their advantages and
+[11:39] disadvantages but you can go from a very
+[11:42] simple um box dilution Model A very
+[11:45] simple model for which you have you
+[11:48] don't need a lot of information and it
+[11:50] gives you a very general um general idea
+[11:54] of how this radi nuclei uh will be
+[11:56] spread in the en environment or you can
+[11:59] can go to more sophisticated dispersion
+[12:01] models for which you will need a lot of
+[12:03] data and site specific information so it
+[12:06] also depends on again your problem
+[12:08] definition which one is more appropriate
+[12:10] uh for for your purpose and uh one of
+[12:14] the uh ele or one of the um coefficients
+[12:18] that you will uh will see is a KD which
+[12:21] is a solid liquid distribution
+[12:23] coefficient uh and this one is actually
+[12:26] the ratio of the activity concentration
+[12:28] in a s phas here it is sediment but can
+[12:31] also be soil uh and activity
+[12:34] concentration in the uh in the
+[12:37] um um liquid phas which can be here the
+[12:40] the river water but it can also be the
+[12:42] poor water for example when you have it
+[12:44] in the soil and this one is actually a
+[12:48] value that is often used in these models
+[12:51] but you will see that it is very
+[12:54] specific it's rcle specific and it is
+[12:56] very dependent on the type of the soil
+[12:58] or the environment M so it means that
+[13:00] you uh you do not always have these
+[13:03] values specifically for your site but
+[13:07] you will have to look for them or for
+[13:08] your specific radio nucle but you have
+[13:11] to look for the one that fits your
+[13:13] purpose best and
+[13:17] um I can already say there is a high
+[13:20] variability in these KD values you will
+[13:22] see that so this is also something it's
+[13:24] very much needed in these models but
+[13:26] will also introduce quite some
+[13:28] uncertainty
+[13:30] because they can really change orders of
+[13:34] magnitude and then the other thing um
+[13:37] that I wanted to uh highlight a little
+[13:38] bit are these reference organisms so in
+[13:41] this era tool um we have actually
+[13:44] reference organisms which are imaginary
+[13:48] entities that are representative for a
+[13:51] spe specific group of organisms with the
+[13:54] same dimensions and with the same weight
+[13:56] for example or similar so that you do
+[13:59] not have to do the evaluation for every
+[14:01] single individual or or type of species
+[14:04] but that you can group them and um this
+[14:07] is also used so all these organisms are
+[14:10] presented as ellipsoids and it is also
+[14:12] used for the dmetry because we assume
+[14:15] that radioactivity or radi nucleus are
+[14:17] homogeneously distributed Within These
+[14:20] ellipsoids and that's how um these doses
+[14:23] are calculated within the tool so this
+[14:25] is an
+[14:27] assumption and these are for example the
+[14:30] reference organisms that are present in
+[14:32] the era tool I'm not going to read all
+[14:34] of them but um also know that if for
+[14:37] example if you have a specific case
+[14:40] where you have very specific organism
+[14:42] that needs to be protective protected or
+[14:45] an organism um where you really have to
+[14:48] what you really want to include in your
+[14:49] evaluation and it is not in that list
+[14:53] then you can also in the tool for
+[14:54] example create your own new organism
+[14:58] with certain dimension ions and certain
+[15:00] weight within limitations but that's
+[15:04] possible and also to take into account
+[15:07] that some organisms that's also
+[15:08] something that that has to be uh put
+[15:10] into the model um or in the approach
+[15:13] that some organisms are for example they
+[15:16] live certain period of their life for
+[15:20] example in the air and another periods
+[15:22] another percentage of their life on the
+[15:24] water or in the water in the sediment or
+[15:27] so that it's not only in one one area
+[15:29] that they're present or one
+[15:31] environmental compartment but that they
+[15:33] can be present in different
+[15:38] compartments okay and then for the
+[15:40] exposure analysis so first we had
+[15:42] problem formulation we know that
+[15:44] radioactivity is present in the
+[15:46] environment in the terrestrial
+[15:47] environment or the Aquatic environment
+[15:49] and now we want to know or calculate to
+[15:52] how much which dose actually is received
+[15:55] by the
+[15:56] organisms and this looks maybe a bit
+[15:59] complicated but I will guide you through
+[16:01] it but as I said what we want to know is
+[16:03] an external exposure and an internal
+[16:06] exposure so an external exposure from
+[16:10] external irradiation from the
+[16:11] radioactivity that is present in the
+[16:14] water or in the soil or in the sediment
+[16:17] and an internal Expo exposure due to the
+[16:20] ingestion or inhalation of the
+[16:23] contaminants so these are the two
+[16:26] exposures so and first of all as said we
+[16:28] we start with the environmental
+[16:31] concentrations uh and these are the
+[16:33] concentrations in the water the sediment
+[16:35] and soil and this is the first factor
+[16:37] that is uh that is present in the
+[16:40] equation for a specific medium and for a
+[16:43] specific
+[16:44] radionucleide because we look at the
+[16:46] different rcle
+[16:49] separately and then we want to go from
+[16:51] these
+[16:52] concentrations in the
+[16:54] environment to uh for example for to an
+[16:58] inter
+[16:59] concentration so for the internal
+[17:02] exposure you need a concentration ratio
+[17:06] that gives actually the ratio of the of
+[17:08] the um element in the organism compared
+[17:12] to the concentration of the element in
+[17:14] the uh in the media in the water or in
+[17:17] the soil and these concentration ratios
+[17:20] are also radionucleide specific uh and
+[17:23] organism specific and these are uh
+[17:27] present in the era
+[17:29] um tool so this is for to calculate an
+[17:32] internal concentration you have to know
+[17:34] how much from the external concentration
+[17:37] is taken up by the organism and for as I
+[17:40] said before for the external exposure
+[17:42] you need the occupancy Factor how much
+[17:45] of his or her lifetime does this
+[17:47] organism spend in a certain
+[17:53] environment um for example if you have a
+[17:55] bird you can have external irradiation
+[17:58] from from the soil but it will not spend
+[18:01] its entire lifetime living on the soil
+[18:03] so that is taken into
+[18:07] account and then you know how much um
+[18:11] activity is present in an organism and
+[18:14] how much activity an organism is
+[18:16] externally exposed to and then you have
+[18:19] to convert that into a certain dose and
+[18:22] for that those conversion factors or
+[18:24] coefficients are also present in the era
+[18:27] tool because they are also radionucleide
+[18:30] and organism
+[18:33] specific and if you sum these two
+[18:36] together you have actually a predicted
+[18:39] environmental dose rate so this is the
+[18:41] dose rate that you predict your organism
+[18:45] um uh
+[18:50] absorbs and what you want to
+[18:52] do yeah this is what I said the
+[18:55] occupancy Factor the different habitats
+[18:58] uh and this is again the concentration
+[18:59] ratio but I think that's clear uh the
+[19:02] thing what I want to tell with this
+[19:04] slide is that if you look at a
+[19:06] concentration ratio the whole food chain
+[19:08] is taken is implicitly taken into
+[19:11] account so for example the concentration
+[19:13] concentration ratio for um a wolf takes
+[19:17] already the uptake through different
+[19:20] tropic levels into
+[19:24] account and then we come to the effects
+[19:27] analysis so as I said what you want to
+[19:29] do is compare the dose rate that you
+[19:31] obtained in phase two with actually a
+[19:34] benchmark value in phase three to see if
+[19:37] you have an effect or a
+[19:41] risk and this is how these So within the
+[19:44] era approach or in the era project um
+[19:49] these Benchmark values this Benchmark
+[19:52] values one value was derived and as I
+[19:55] said this was done in a scientific B
+[19:58] science based transparent way so all the
+[20:03] information that or most of the
+[20:05] information that was present at that
+[20:07] time for the effects the radiation
+[20:10] effects on organisms were was put in a
+[20:12] database and that's called the Frederica
+[20:14] database and from that
+[20:18] information for each organism that we
+[20:21] had in that information for which
+[20:22] information was available for each
+[20:24] organism a dose response curve could be
+[20:27] put together those response curve with
+[20:31] on that's I don't know how that
+[20:35] works um so on the x-axis you have the
+[20:39] dose rate in microG graes per hour and
+[20:41] on the xaxis on the y axis you have the
+[20:44] effect and then you get a dose response
+[20:46] curve and for each organism an edr1
+[20:49] value was derived so the effective dose
+[20:52] rate causing 10% effect and that was
+[20:55] done for a lot of
+[20:57] organisms these edr1 values were ranked
+[21:01] from small to to large and put again in
+[21:04] a graph where you have again the dose
+[21:07] rate on the x-axis and they were Al so
+[21:09] each dot represent a certain
+[21:12] organism then you get again an a dose
+[21:15] response curve and then we could derive
+[21:18] an
+[21:20] hd5 um dose rate in which 5% of the
+[21:24] species were affected at this 10% level
+[21:28] and then you get actually a dose rate of
+[21:32] of 80 microgr per hour on which a safety
+[21:36] Factor was applied and in the end we get
+[21:39] actually this Benchmark value of 10
+[21:41] microG per hour so if the dose rate that
+[21:45] species are exposed to is less than this
+[21:47] 10 microG per hour we can screen out
+[21:50] that side for from further
+[21:56] evaluation so that is actually what you
+[21:58] do then in step four that is comparing
+[22:01] the dose rate that you obtained from
+[22:03] step two with the Benchmark value of 10
+[22:06] microG grade per hour that you obtain
+[22:08] from step
+[22:10] three and uh that's what yeah that's
+[22:14] what they call the risk quotient so
+[22:16] that's actually just dividing these two
+[22:18] values by each other so the dose rate
+[22:22] with the Benchmark value and then when
+[22:25] this risk quotient is less than one then
+[22:28] you can can say that your environment is
+[22:30] not considered at risk you can screen
+[22:32] out that
+[22:34] um that site and if your risk quotient
+[22:39] is above one it does not necessarily
+[22:42] mean that your environment or site is at
+[22:46] risk but it gives you an indication that
+[22:49] you need to go into more
+[22:51] detail and this is also the whole
+[22:54] principle of this graded approach you
+[22:56] start first with a screen
+[22:59] with very generic data with a very
+[23:02] conservative conservative approach and
+[23:05] you can already screen out probably a
+[23:08] lot of sites that are of no regulatory
+[23:10] concern and for the sites that show that
+[23:14] there might be a concern you go to a
+[23:17] more detailed analysis with more site
+[23:19] specific data to look more into detail
+[23:24] if there might be a risk or not so this
+[23:27] is all that I had to say so please
+[23:32] JY good afternoon
+[23:35] when um I am Jordi Bal colleague of
+[23:38] Natalie bout I'm from the Belgian
+[23:41] nuclear Research Center Senior scientist
+[23:44] I'm also professor of the environmental
+[23:46] radiation physics for the University of
+[23:48] Central Lancashire and what I do is uh
+[23:52] radioecology the interaction of radio
+[23:54] nucle with the environment and as indeed
+[23:58] Natalie has said we will continue this
+[24:00] lecture talking about uh dispension
+[24:03] modeling in the arol and the uh some
+[24:05] practical things about how to use such a
+[24:08] thing um the as natal has well pointed
+[24:12] in her picture that shows the
+[24:14] concentrations ofs in the environment
+[24:17] soil will be water uh and that graph
+[24:21] that had this had show this assumes that
+[24:24] the biot living where the radioactivity
+[24:28] is that they are exposed to but this
+[24:30] radioactivity may come from somewhere
+[24:32] else in a normal assessment you have
+[24:35] concentrations in one place I start with
+[24:37] that and then you make the assessment
+[24:39] for that but what if the source is far
+[24:42] away from The receptors uh Erica has an
+[24:46] extra capability to model this and it's
+[24:49] done with dispersion models which are
+[24:51] very simple models uh that are built
+[24:55] into for the screening level calculation
+[24:58] and in the and they built into the era
+[25:00] tool in this tiers one and two that
+[25:03] natal has mentioned these models come
+[25:05] from a publication from the
+[25:07] international atomic energy agency
+[25:09] called Safety report series 19 and they
+[25:12] are a series of relatively simple easy
+[25:15] to ous models for various types of
+[25:17] ecosystem freshwater Marine terrestrial
+[25:22] and they are generic they are designed
+[25:24] to require the minimum number of
+[25:25] parameters and they are designed to be
+[25:29] uh fit for purpose which means
+[25:31] sufficiently complex to be uh real
+[25:35] realistic but sufficiently simple to be
+[25:38] practical a very complex detailed model
+[25:41] may look better in theory but it require
+[25:44] so many parameters that it just the
+[25:46] uncertainty and the result is just as
+[25:47] big as you might with a simple model
+[25:49] designed to give a slight overestimate
+[25:52] which is what you want when you're doing
+[25:54] an assessment to ensure that your dose
+[25:57] is slight overestimate and never
+[26:00] underestimate and this is called
+[26:02] conservatism there a different meaning
+[26:04] in science than in politics and uh these
+[26:08] models are generally uh very simple in
+[26:11] terms of parameter requirements and they
+[26:13] assume an equilibration between the
+[26:15] radioactivity in the water in the
+[26:18] various in the sediments in the soil in
+[26:20] the different various compartments
+[26:22] between which it's
+[26:25] distributed um I will go through very
+[26:28] types of these models because I mean the
+[26:31] tool can be used to do impact
+[26:32] assessments you could also use it to
+[26:35] just do this person model in
+[26:36] calculations using the atmospheric The
+[26:39] Aquatic model Etc so there are people
+[26:40] that use the ARA tool for convenience
+[26:43] because these dispersion models are in
+[26:44] there others that use them as a part of
+[26:47] the Eric assessment as the first step
+[26:50] The Aquatic model is uh designed to
+[26:52] simplify the representation of
+[26:54] radionuclear Transport in surface water
+[26:57] which the depends on a lot of things
+[26:59] from diffusion
+[27:01] addaction physicochemical processes that
+[27:04] can become very
+[27:05] complicated so this is a simple model in
+[27:08] which the discharges of the radi
+[27:09] nucleate are assumed To Be steady and
+[27:12] continuous if you need something with a
+[27:14] variable discharge you need another type
+[27:16] of model uh the surface waters assume
+[27:19] steady St steady state flow so not
+[27:22] turbulent mixing or things like that the
+[27:25] flows um and and that's another
+[27:28] important thing for the river model
+[27:30] there is a thing that in here is where
+[27:33] the conservativism comes in when you
+[27:36] have a river and this River uh the flow
+[27:39] is not constant there are drier years
+[27:41] there are years that it rain more and
+[27:44] when it's ter is full of water the river
+[27:46] river gets wider and the flow gets
+[27:49] bigger and when it's very dry the it's
+[27:52] get smaller and and and and shallower
+[27:56] and the flow is less and the are some
+[27:58] sets of empirical mathematical formula
+[28:01] that allow you to calculate for a river
+[28:02] of a certain width and flow and depth
+[28:06] what is the minimum annual flow over a
+[28:10] period of 30 years okay which is for dry
+[28:14] conditions of course if the flow is very
+[28:17] low the same amount of radi nucle means
+[28:19] bigger concentration because you're
+[28:21] dividing by a smaller number the the the
+[28:24] if the volume is lower okay so so what
+[28:26] the first thing you do in these models
+[28:27] is to put a flow and then it tells you
+[28:29] no you it calculates the 30-year low
+[28:33] flow rate and that's important for
+[28:35] things that you might be doing later um
+[28:39] okay and uh it is assumed that rcle are
+[28:42] released along the River Bank uh and you
+[28:45] can have a river bank and receptor at
+[28:48] the same side of the river bank or at
+[28:49] the opposite side of the river bank like
+[28:52] in this picture here and the trick about
+[28:54] this is that for a certain distance if
+[28:56] you release in one side of the river
+[28:58] there's not been enough mixing for the
+[29:00] contamination to reach to the other side
+[29:02] of the river and this is a parameter in
+[29:04] the model that needs to be used it's a
+[29:07] simple analytical model calculates the
+[29:10] concentration in water at a certain
+[29:12] distance from this aquatic plume
+[29:15] calculates the sediment concentration
+[29:17] using uh the KV which natal mentioned
+[29:20] which is the the con the ratio of the
+[29:23] concentration of R nucle in sediment
+[29:26] divided by the con ation on radc in the
+[29:29] surrounding water of the sediment this
+[29:32] is a semiempirical parameter that is
+[29:35] used uh in Erica and it's your turn in
+[29:38] this model and what you require very few
+[29:41] things this charge rate River withd the
+[29:43] flow the distance between the source and
+[29:46] the receptor and the location of the
+[29:47] receptor and there are many complex
+[29:49] River models that you can use that have
+[29:52] all the orography and all the proc
+[29:55] Dynamic processes and that is expans and
+[29:58] complicated and specialistic to use this
+[30:01] type of model I'm showing here is
+[30:03] something for when you want a slight
+[30:05] overestimate to make a rapid calculation
+[30:08] which is what you require when you do an
+[30:09] impact assessment rather than a research
+[30:11] study if you uh activated the ARA tool
+[30:15] and you went for the choose River model
+[30:18] as instead of entering concentrations at
+[30:21] that point you will end with a screen
+[30:23] like this and you enter the like in this
+[30:27] example you a discharge rate because the
+[30:29] input of the model is a discharge rate
+[30:31] in beels per second if you have beels
+[30:35] per cubic meter uh this multiplied by
+[30:38] the flow rate in cubic meter per second
+[30:40] gives you the discharge rate in Vos per
+[30:43] second just saying um then you enter the
+[30:46] flow rate the depth and the width but
+[30:48] there is a button that says estimate and
+[30:51] this estimate is to calculate what the
+[30:53] flow rate and the width for the 30-year
+[30:56] low minimum of flow because then it's
+[31:00] less weave and less flow so you can
+[31:02] either use numbers or ask the ER to
+[31:05] estimate using these semiempirical
+[31:07] equations that it has then we have the
+[31:11] lake models and the reservoir models and
+[31:14] this the easiest way to explain this is
+[31:17] by using the bathtub principle you are
+[31:20] in your bathroom taking a bath and uh
+[31:23] you um I mean people are slightly larger
+[31:26] like me always have this problem you
+[31:29] feel the bath you go in and then it
+[31:30] starts the water starts going out
+[31:31] through that hole under the top and it's
+[31:33] very annoying so what do you do to
+[31:35] maintain the volume constant is opened
+[31:37] that up until volume operates constant
+[31:40] and this is the bath to model so the
+[31:42] small Lake of the ER tool has this type
+[31:47] of model with an input and an output and
+[31:49] a balanced volume inside and it can
+[31:52] calculate the delusion of this charge
+[31:55] coming say for example from a nuclear
+[31:57] plant relas ing into that Lake what
+[31:59] concentrations will we maintain when
+[32:01] these flows are are maintained so it
+[32:04] requires discharge rates again uh inflow
+[32:08] and outflow the volume of the lake and
+[32:10] also the expected duration of this
+[32:12] discharge or life of the nuclear
+[32:14] facility and that that is a small Lake a
+[32:18] small lake is less than 400 kilometers
+[32:21] Square I think it's designed like you
+[32:23] can see you see a person standing on the
+[32:26] other Shore is the definition of small
+[32:28] Lake if not it's a big one so uh the
+[32:31] large lake is more sophisticated
+[32:34] includes wind flow when the the wind
+[32:37] blowing on the surface and pushing the
+[32:39] water and some other various things like
+[32:41] partial mixing but both require limited
+[32:45] amount of parameters depth a distance
+[32:47] between the release point at the lake
+[32:49] and the beach so reepal distance and the
+[32:53] current velocity because there is a
+[32:55] current surface current in sat that's
+[32:57] the other model then we have the
+[32:59] atmospheric model I think that's a more
+[33:02] conventional and some of you may be
+[33:03] familiar with the gaan plume dispersion
+[33:05] model for atmospheric dispersion it's a
+[33:09] moment in which you have a chimney and
+[33:11] there is a material coming out on the
+[33:14] from the Smoke Stack and then it
+[33:16] disperses using a a housian one E2 minus
+[33:21] x square type of dispersion equation
+[33:24] which also factorizes the wind direction
+[33:26] and the wind speed and the weather and
+[33:30] and factors of this kind but this model
+[33:33] is very conventional and classical but
+[33:35] be careful because it applies between
+[33:37] 100 meters and 200 kilometers of the
+[33:40] chimney no more I've seen many
+[33:42] assessments by national regulatory
+[33:44] bodies abroad I must say that uh appli
+[33:48] it for distances of several thousand
+[33:49] kilometers and give completely wrong
+[33:51] answer these models that are
+[33:53] approximative tend to be for a certain
+[33:55] range of applicability
+[33:58] and this in here again you put the
+[34:00] discharge rate of the radi nucle the
+[34:02] duration of the discharge there is dry
+[34:04] and wet deposition coefficients because
+[34:07] they also include the rain if the rain
+[34:08] is washing out some of this plume onto
+[34:11] the ground or the dry deposition of the
+[34:13] those particles distance to the receptor
+[34:16] and they even have building effects if
+[34:19] there is a building between the Chim and
+[34:21] you the air current goes a certain way
+[34:24] and it includes the depending on the
+[34:26] dimensions of that building in make
+[34:27] makes a slightly more sophisticated type
+[34:30] of
+[34:31] calculations and this is a typical
+[34:33] example of what it would look in the ARA
+[34:35] tool you you put here I put a discharge
+[34:37] of titium because tritium is what comes
+[34:39] more out of a nuclear power plant stack
+[34:41] it's the main the main thing coming out
+[34:43] from a chimy in in reactor and this is
+[34:47] uh along with the noval gases you put
+[34:49] the discharge rate in backos per second
+[34:52] and the release High the distance to the
+[34:54] receptor wind speed the fraction of time
+[34:57] the per is standing in the where the
+[34:59] wind is blowing because this is called
+[35:01] an occupancy Factor the the position
+[35:04] coefficients where there is a start
+[35:06] means ER uses a default value and uh
+[35:09] various other things uh and then you can
+[35:12] come out with the those assessment
+[35:13] because the ARA calculates then the
+[35:15] concentration where the animal is
+[35:17] standing say and from there continues
+[35:20] running the rest of ARA to arrive to the
+[35:22] those assessment so these models are
+[35:23] fully integrated although you can also
+[35:26] ruin them stand alone
+[35:29] and for coast and estories for a coastal
+[35:32] water it uses a large lake model but
+[35:35] it's only valid for less than 100
+[35:37] kilometer from the discharge point so
+[35:39] some people have seen using this to
+[35:42] calculate the spread of the plumo
+[35:43] Fukushima over the Pacific Ocean all the
+[35:46] way to the United States no for that you
+[35:48] need a global circulation model for EST
+[35:52] which is uh um when the River Reach
+[35:55] reaches the sea and therefore there is a
+[35:56] salinity in interface where is blackish
+[35:59] water they you can use the river model
+[36:02] with adjustments for the tiles because
+[36:04] there is ties coming in and out and
+[36:06] there is the phenomenon of tidal
+[36:08] rectification in asine environment also
+[36:10] you familiar with theography know this
+[36:13] has to be taken into account because it
+[36:14] restricts the outflow of the water and
+[36:17] again it requires simple parameters like
+[36:20] discharge rates and depth and width flow
+[36:23] rate the tital periodic periodicity and
+[36:27] Loc of the S receptor Etc so these
+[36:30] models are quite very since tool is free
+[36:34] and you can download they just type Eric
+[36:36] assessment tool and it will be given to
+[36:38] a site it's Ru by filia in Sweden it's
+[36:41] free but you have to register but you
+[36:43] don't pay anything you can get for free
+[36:45] these models by by get downloading this
+[36:48] era
+[36:49] tool so this is um the all I wanted to
+[36:53] say about the dispersion models and now
+[36:56] a few very practical thing slides about
+[36:59] how does theica look when you try to
+[37:00] make it run and what are the basic
+[37:02] operations that you can do in
+[37:05] how uh when you uh I'm sorry for the
+[37:08] misspelling of organisms when you get
+[37:10] the era tool activated after an issue an
+[37:13] initial set of screens that you Ed to
+[37:16] describe the assessment put your name
+[37:19] and describe there is a series of
+[37:21] screens because it makes a report in the
+[37:23] end so you can do it all in there you
+[37:26] arrive to the first practical screen
+[37:27] which has a list of
+[37:29] rites 88 rites to cover the all the
+[37:32] expected
+[37:33] ER environmental risk assessment
+[37:36] scenarios like Norm routine release post
+[37:38] accidental and waste
+[37:40] repositories and you have these in the
+[37:43] left hand site and the column listed in
+[37:45] alphabetical order and you keep
+[37:46] selecting them for the radio nucleates
+[37:48] that you want to do the assessment for
+[37:50] but sometimes there are exotic isotopes
+[37:53] that are very strange and they not
+[37:55] common to assessments that are not the
+[37:58] in this screen however Erica allows you
+[38:01] to select them by creating them an
+[38:04] example say you I want to do Lum 177 one
+[38:07] of these strange medical isotopes that
+[38:09] have very short half lives and they are
+[38:10] not in the least you said add isotope
+[38:13] and Erica has the relevant icrp um data
+[38:18] tables Decay tables and everything to
+[38:20] fish them back the reason you have to
+[38:22] fish them back is that if you put all
+[38:24] the radi nues in this menu it will be a
+[38:26] huge file and it will be too large to
+[38:28] put in a computer so it just gives a
+[38:30] selection and then you add the other
+[38:32] then you select Marine terrestrial or
+[38:36] assessment or fresh water to see what
+[38:38] type of assessment you have and at that
+[38:40] point you can select the reference
+[38:41] organisms which are on the second column
+[38:43] and that they are natal indicated in
+[38:46] that slide that had a very long list for
+[38:48] the environments then you you can run
+[38:51] this as a as a single point which is
+[38:53] where you normally run it but you could
+[38:55] run it as a series of data for different
+[38:58] locations or as a temporal series of
+[39:01] data for one given location if you have
+[39:04] tables for different years and all these
+[39:06] so that ER crunches all the numbers
+[39:08] without you having to make one
+[39:09] assessment for every one of these cases
+[39:11] but normally we use it in single point
+[39:15] then you select the screening value of
+[39:17] 10 microG per hour um then you uh select
+[39:22] um the the the uncertainty factors which
+[39:26] are usually not default and whether you
+[39:29] use site specific media concentration
+[39:31] which means the normal case you have so
+[39:34] many recos per liter in this Lake how
+[39:36] much the fees you are going to get or
+[39:39] use the i i srs9 model if the source and
+[39:43] the recipient are in a different
+[39:45] location which I have already
+[39:47] explained and then this has various
+[39:49] levels from simple to complex requiring
+[39:52] less data to more data as Natalie
+[39:55] exactly explained the tier one is a
+[39:58] highly conservative type of assessment
+[40:00] where where you have minimal data input
+[40:03] and it gives a thing called the uh the
+[40:06] maximum measured or estimated media
+[40:09] concentrations
+[40:10] emcl environmental media concentration
+[40:13] levels are programmed in the tool what
+[40:16] is an amcl I'll tell you in a moment
+[40:18] environmental media concentration limits
+[40:20] this is basically the first organism to
+[40:23] hit 10 microG per hour for a given um uh
+[40:27] radioactivity concentrations it tells
+[40:29] you which is if you put if you you
+[40:31] select all organisms which one would be
+[40:34] the first one to hit the the 10 Micro
+[40:36] per hour and so it's a kind of a more
+[40:38] restrictive thing if if everything is
+[40:41] below the mcls it simply says you passed
+[40:45] the assessment okay and then you can go
+[40:47] to the you can say thank you very much
+[40:51] i' this height can be excluded from
+[40:53] consideration or further study because
+[40:55] at tier one we have passed the
+[40:57] assessment Al so we wanted because I was
+[41:00] involved in the design of this thing and
+[41:03] and we we thought this would avoid a lot
+[41:05] of work unfortunately the governments
+[41:08] and the nuclear plans and The Operators
+[41:09] they all required a full detailed tier
+[41:12] two assessment so this is not so used in
+[41:14] the way it should have been because it
+[41:16] would save a lot of work if everything
+[41:17] passes at tier one it will pass also
+[41:21] tier two and tier three obviously what
+[41:23] you cannot have is something that passes
+[41:25] tier one and fail Ste too because then
+[41:28] the it would say that when you restrict
+[41:30] more the assessment we're contradicting
+[41:33] the hypothesis the conservatism of the
+[41:35] first path and when I was in there in
+[41:38] this project there was a um coordinator
+[41:41] was K Magnus Larson some Sweden and he
+[41:44] had a bottle of aquab beit to present to
+[41:46] the person that made an assessment with
+[41:48] Erica that passed tier one but failed
+[41:51] toer too and nobody got the bot I mean
+[41:54] that's as simple as that so
+[41:57] then we can exit the situation however
+[42:00] if we crack an any MCL if we reach to a
+[42:03] point where uh at least one of the
+[42:06] species considered reach to 10 Micro it
+[42:09] says let's now look at it more seriously
+[42:12] and then comes the tier two the tier two
+[42:14] which is most generally used reduced
+[42:16] conservatism the here you can start
+[42:18] manipulating parameters because in tier
+[42:20] one the parameters that are set in the
+[42:22] ARA to that means that for example if I
+[42:25] have concentration factors
+[42:27] uh or or KVs that are more realistic
+[42:30] than the default values for ER because
+[42:32] the default values for are designed to
+[42:34] be on the upper more conservative level
+[42:38] because I've made measurements in the
+[42:39] site and all this then I can make a less
+[42:42] conservative assessment and this is what
+[42:44] happens if you fail tier one you go you
+[42:46] take measurements you measure
+[42:48] concentration factors you measure you
+[42:50] may even measure biot activities
+[42:52] activities in the water and say okay
+[42:54] with more realistic values that are
+[42:56] sight specific
+[42:58] how does the assessment look and it has
+[43:00] a traffic light system uh with
+[43:03] indicating the situation is of
+[43:05] negligible concern if it's green exit
+[43:08] the assessment of potential concern when
+[43:11] you are close to this uh um this
+[43:14] screening value of 10 Micro per hour or
+[43:16] of more concern in this case you should
+[43:19] continue the work and tier three which
+[43:22] we will not describe because it's very
+[43:24] seldom used is a probabilistic
+[43:26] retrospective of of the site basically
+[43:29] the bottom line is uh maybe my
+[43:32] assessment uh I exceed the 10 micr per
+[43:36] hour but that the probability of
+[43:39] exceeding it is in maybe less than 5% of
+[43:44] the of the of the situations because you
+[43:47] can put probability distributions for
+[43:50] the key parameters KVs con factors in
+[43:52] there to calculate this that would still
+[43:55] that could tell you that even if you
+[43:57] fail tier two 95% for example of the of
+[44:01] the biota would not receive the maximum
+[44:04] dose that tells you again if you can
+[44:07] pass the assessment at that level so uh
+[44:11] as I said when you start uh the
+[44:13] assessment you first document the
+[44:15] process we were a bit naive here because
+[44:17] we thought there'll be an end to all all
+[44:20] these long reports because people will
+[44:22] document this in the tool and you'll
+[44:24] just have to send to the government the
+[44:26] ER to but no they still want the long
+[44:29] reports and everything else but you can
+[44:31] document things here uh what year you
+[44:33] are in do you need to engage
+[44:35] stakeholders not for the people invested
+[44:38] in social sciences and that they have
+[44:40] considerations about we have to consult
+[44:42] about these
+[44:43] results uh formulation of the problem
+[44:46] description of the assessment Etc after
+[44:49] that comes the data entry at tiers one
+[44:52] and two you can either enter uh
+[44:55] empirical data like concentrations of uh
+[44:58] in water for the various reg nucle or in
+[45:01] soil or you can enter model predictions
+[45:04] a model has been used to predict those
+[45:07] concentrations from a source that is
+[45:08] situated far away or E to use its own
+[45:13] models and then at three and then uh
+[45:17] tier three you have more detailed type
+[45:19] of inputs with distributions of
+[45:22] probabilities for the for the parameters
+[45:25] this light is very dull and it always
+[45:27] get stuck when I give it but it's about
+[45:29] the definition of the emcl for tier one
+[45:32] it's
+[45:35] basically basically it's saying f is the
+[45:38] dose rate that a given organism can
+[45:40] receive uh for a unit concentration of
+[45:43] rcle and the predicted no effect those
+[45:46] rate divided by this is gives you the
+[45:49] emcl it's a trigger to pass or fail and
+[45:53] that depends on the organisms and the
+[45:55] rcle considered
+[45:57] and these are emcl calculated for
+[46:00] different biotas in different
+[46:02] environments if you want to calculate uh
+[46:04] do it by hand say okay the MCL for
+[46:08] carbon 14 is
+[46:10] 84 um so therefore um therefore if you
+[46:15] your your concentration is bigger than
+[46:18] that concentration then you already know
+[46:20] you're going to fail tier one otherwise
+[46:22] like er do it for you uh then we have
+[46:27] the risk assessment we have a risk quo
+[46:29] defined by in tier one it's a bit
+[46:33] different from the natality definition
+[46:35] for uh of this portion it's the um
+[46:39] measur activity concentration divided by
+[46:41] the MCL and if that's bigger than one
+[46:43] the ARA tool tier one says boom you
+[46:45] failed the the tier
+[46:49] one and by I forgot to say the risk
+[46:52] question is humed for all the individual
+[46:54] radio nucle to give the overall uh
+[46:57] qution of the mixture it is a bit like a
+[46:59] copy from toxicity from additivity in
+[47:03] concentration addition in in in
+[47:05] ecotoxicology to give you that overall
+[47:09] uh
+[47:11] ratio um okay then in tier one you
+[47:14] select ready nucle and uh and uh like in
+[47:19] here um and you can select your
+[47:22] predicted no effect do rate as we we do
+[47:25] in all the other tiers and then it
+[47:27] automatically uh you put in the T the
+[47:30] concentrations of radi nucleid in the
+[47:32] water for the different isotopes or soil
+[47:35] if it's a terrestrial
+[47:36] assessment and then boom it comes out
+[47:38] with this thing that tells you uh for
+[47:41] each isotope which species has failed
+[47:45] the tier one and that would indicate I
+[47:49] cannot stop at tier one I have to get
+[47:51] into more detail on the on the
+[47:53] problem tier two here it's the point is
+[47:57] not these ratios is amcl it's the those
+[48:01] rates in the reference organisms this is
+[48:03] making the real assessment to all the
+[48:05] way to calculate those rates and by the
+[48:07] way those rates in humans are in in in
+[48:11] usually in cber per year and cir as you
+[48:14] know is is a calculation that takes into
+[48:17] account the the effect of radiation
+[48:19] biological effect of radiation with the
+[48:21] radiation weighting factors in Era you
+[48:23] do it in in grave perod and in fact you
+[48:26] it in micro graes per hour based on
+[48:30] because it's the number that has less
+[48:32] zero in general when you do assessment
+[48:34] so you use a convenient unit you always
+[48:36] see them in micro R per hour and in tier
+[48:40] two you can see how the concentration
+[48:43] ratios are derived don't change them if
+[48:45] you have some of yours and inspect the
+[48:48] various occupancy factors described by
+[48:50] Natalie for the occupation and different
+[48:52] part of the environment
+[48:55] Etc the uh ER tool has a b a database of
+[48:59] uh concentration factors and this
+[49:03] database uh doesn't have values for all
+[49:06] R nule these concentration factors or
+[49:09] concentration ratios by the way are for
+[49:10] elements not for isotope because is
+[49:13] different isotopes of the same element
+[49:14] will have the same concentration Factor
+[49:16] because it's a chemical and biological
+[49:18] thing it's not a physical thing in
+[49:21] general you will have gaps unless you
+[49:23] choose the most common radi nucleid and
+[49:26] organism
+[49:27] like C and
+[49:29] fish but Erica has a method to feel the
+[49:32] missing guts it's Bor by a series of
+[49:36] interpolations and extrapolations but
+[49:38] using a variety of methods and you see
+[49:41] the the right for example similar
+[49:43] taxonomy if I have the concentration
+[49:45] factor for a lizard but I don't have it
+[49:49] for a bird it assumes that okay verbs
+[49:52] are also descendant from reptiles so
+[49:54] let's use the same concentration Factor
+[49:56] a bit brutal but it does tend to work in
+[49:59] Practical terms and it tends to be
+[50:01] conservative or you can see that is a
+[50:04] similar radi nucle for example if you
+[50:06] want uh let me
+[50:08] see uh the concentration factor for
+[50:12] barium is
+[50:14] missing but you you want one you have
+[50:17] the one for radium well these are
+[50:19] neighbors in the periodic table in the
+[50:21] same column so it will extrapolate for
+[50:23] similar chemically behaving radi nuclear
+[50:25] because the concentration Factor depends
+[50:26] on the biology so there is always a
+[50:29] biological analog or in the chemistry
+[50:31] and then there is a chemical analog if
+[50:34] you press all these various buttons you
+[50:36] can fill the table like this and then ER
+[50:38] will not only will only allow you to
+[50:40] continue when the table is
+[50:43] filled uh now the risk assessment is
+[50:47] based on the basis of the natal risk quo
+[50:50] which is basically the dose rate divided
+[50:54] by the predicted no effect dose rate
+[50:56] which is the 10 microG per hour so the
+[50:58] those rate calculated by your tool
+[51:00] divided by 10 microG per hour is a
+[51:01] number if this number is and then when
+[51:04] if assume for all radi nucleid if it's
+[51:06] less than one you've passed the
+[51:08] assessment if not you have to do more
+[51:11] more
+[51:12] study and then also there is a thing
+[51:14] called the conservative RIS qution and
+[51:16] the non-conservative which is the one
+[51:19] multiplied by three so if the assessment
+[51:22] says you're L your your conservative
+[51:25] risk qu
+[51:27] is less than one green light if it says
+[51:30] your conservative RIS qution is less
+[51:34] than one but the non-conservative one
+[51:36] which is three times more is bigger than
+[51:38] one you're orange and if you exceed the
+[51:41] two you're red is a pass or fail
+[51:45] mechanism um this is the just exactly
+[51:48] what I
+[51:49] said um okay and also this that's the
+[51:54] the the graphical version of what I have
+[51:56] explained because there are cases that
+[51:58] are borderline which is when you are
+[52:00] between the conservative RIS qution and
+[52:03] and and the other in the and the other
+[52:06] one and that allows you to make
+[52:08] decisions about whether you need to
+[52:09] investigate more about this site maybe
+[52:11] take more measurements to make sure that
+[52:13] you're doing the assessment
+[52:14] realistically as
+[52:16] possible so in tier two you start again
+[52:19] with the list of R nides you select them
+[52:22] the organisms you select them just like
+[52:24] in tier one
+[52:26] uh but now uh it goes to a screen of
+[52:29] distribution coefficient which are from
+[52:31] Erica's database they are in there but
+[52:33] you can change them if you don't like
+[52:35] them these distribution coefficients
+[52:37] come from the II hand book of parameter
+[52:39] values it's a II publication but you may
+[52:43] have a better measurement for your site
+[52:45] and you can put them manually and it
+[52:47] will then change the color to Blue I
+[52:49] think it is when you do
+[52:51] that then here here there are the
+[52:53] occupancy factors in the next tablet is
+[52:55] is for example it's a very simple system
+[52:58] say there is a frog that spends half of
+[53:01] the time swimming and half of the time
+[53:03] standing on the shore then the occupancy
+[53:06] Factor on soil will be 0.5 the occupancy
+[53:10] factor in water will be 0.5 and the con
+[53:14] the occupational F factor for in the
+[53:16] bottom of the water will be zero so you
+[53:18] classify them all in this way and then
+[53:22] you enter your concentrations and this
+[53:24] is how it would look in AR to
+[53:27] you can enter concentrations in the
+[53:29] water for example in aquatic or in the
+[53:31] soil in terrestrial but if you don't
+[53:34] have some of them but you have
+[53:35] measurements directly on the animal you
+[53:38] can also enter in beos per kilo in the
+[53:40] fish or in the amphibian there pro has a
+[53:44] combination of the two it will allow you
+[53:47] to do the assessment because to
+[53:49] calculate the concentration in the
+[53:51] animal it multiply the concentration of
+[53:53] the Water by the concentration CL
+[53:56] likewise if you have the concentration
+[53:58] in the animal you can get the
+[54:00] concentration in the Water by dividing
+[54:02] by the concentration Factor so provided
+[54:04] you can go in both directions assessment
+[54:06] can
+[54:08] continue and then you had the result and
+[54:10] in the result you have this traffic
+[54:12] light thing that I've measured and it
+[54:14] tells you the RIS qus were expected and
+[54:17] for conservative and from here you go to
+[54:19] your
+[54:20] conclusions the tier three um sorry
+[54:26] um I think we are near the end no okay
+[54:30] yeah yeah yeah yeah we're near the end
+[54:32] uh the tier three is is a probabilistic
+[54:35] thing and here I'm not going to go in
+[54:36] details because you're not going to use
+[54:38] it very often but you enter probability
+[54:41] distributions of
+[54:42] parameters and for the rest is is quite
+[54:45] similar except that now you enter
+[54:47] different probabilities you can use Doan
+[54:50] binomial Square triangular various types
+[54:53] of of distribution the coeny factor
+[54:57] the
+[54:58] concentrations and now you get the the
+[55:01] output as a probability distribution but
+[55:04] for those who like probabilistic
+[55:05] analysis you can run a tier three for
+[55:08] many things including those and the last
+[55:11] two slides uh the final reflection is
+[55:14] that the ARA tool can makes makes many
+[55:17] assumptions and
+[55:18] simplifications the geometry of the biot
+[55:21] is simplified using ellipsoids assumes
+[55:24] homogeneous distribution
+[55:27] only a few organisms with simple
+[55:28] geometry can be defined it does size
+[55:31] interpolations with certain
+[55:34] ranges and there are some things that ER
+[55:36] cannot do uh limitation on which
+[55:39] reference organisms appear under which
+[55:42] ecosystems you cannot calculate those
+[55:44] coefficient for marine bird in air for
+[55:47] example because uh because of this um
+[55:51] the plant geometries are unrealistic and
+[55:54] for this you need more advanced models
+[55:55] which we are the developing at because a
+[55:58] plant is not an ellipsoid it's a fractal
+[56:01] a tree is a fractal basically for a
+[56:02] mathematician so that's where the method
+[56:05] would fail a bit under the
+[56:07] Symmetry and uh and and also what what
+[56:10] part is above ground and below ground
+[56:12] this is complex to to
+[56:15] describe and that's it uh I hope that uh
+[56:18] we've been able to give a brief quick
+[56:21] introduction I advise you to play with
+[56:24] the Tool uh download it if you want to
+[56:27] use it and uh and then God knows where
+[56:29] might find the use for it in the next
+[56:31] few days I will have to figure that one
+[56:33] out um thank you so much for your
+[56:36] attention
+[56:46] [Music]

@@ -1,0 +1,4987 @@
+{
+  "video_id": "8p8UzQQROes",
+  "shortlist_no": "52",
+  "source_url": "https://www.youtube.com/watch?v=8p8UzQQROes",
+  "attempted_at": "2026-11-09T04:23:36.477402+00:00",
+  "language": "English (auto-generated)",
+  "language_code": "en",
+  "is_generated": true,
+  "segments": [
+    {
+      "text": "Hi, I'm Wendy Zukerman and you're",
+      "start": 0.64,
+      "duration": 3.72
+    },
+    {
+      "text": "listening to Science Versus from Gimlet",
+      "start": 2.32,
+      "duration": 4.64
+    },
+    {
+      "text": "Media. A quick note before we start,",
+      "start": 4.36,
+      "duration": 5.28
+    },
+    {
+      "text": "this is Wendy from the future. We've",
+      "start": 6.96,
+      "duration": 4.84
+    },
+    {
+      "text": "made a couple of small changes to this",
+      "start": 9.64,
+      "duration": 4.48
+    },
+    {
+      "text": "episode. For details, have a look at the",
+      "start": 11.8,
+      "duration": 4.32
+    },
+    {
+      "text": "show notes. Okay.",
+      "start": 14.12,
+      "duration": 4.48
+    },
+    {
+      "text": "Let's begin.",
+      "start": 16.12,
+      "duration": 2.48
+    },
+    {
+      "text": "On today's [music] show, we're pitting",
+      "start": 18.76,
+      "duration": 5.24
+    },
+    {
+      "text": "facts against fallout as we ask, \"How",
+      "start": 20.12,
+      "duration": 6.0
+    },
+    {
+      "text": "dangerous is nuclear power?\"",
+      "start": 24.0,
+      "duration": 3.68
+    },
+    {
+      "text": ">> It's an accident at the Three Mile",
+      "start": 26.12,
+      "duration": 3.32
+    },
+    {
+      "text": "Island nuclear power plant.",
+      "start": 27.68,
+      "duration": 3.48
+    },
+    {
+      "text": ">> There's a hell of a lot of radiation in",
+      "start": 29.44,
+      "duration": 3.04
+    },
+    {
+      "text": "the reactor building.",
+      "start": 31.16,
+      "duration": 3.04
+    },
+    {
+      "text": ">> There has been a nuclear accident in the",
+      "start": 32.48,
+      "duration": 2.48
+    },
+    {
+      "text": "Soviet Union.",
+      "start": 34.2,
+      "duration": 2.44
+    },
+    {
+      "text": ">> A third explosion at the Fukushima",
+      "start": 34.96,
+      "duration": 6.56
+    },
+    {
+      "text": "nuclear plant causes a reactor to leak.",
+      "start": 36.64,
+      "duration": 6.76
+    },
+    {
+      "text": ">> Over the last four decades, there have",
+      "start": 41.52,
+      "duration": 4.36
+    },
+    {
+      "text": "been three major nuclear power plant",
+      "start": 43.4,
+      "duration": 5.28
+    },
+    {
+      "text": "accidents: Three Mile Island, Chernobyl,",
+      "start": 45.88,
+      "duration": 5.4
+    },
+    {
+      "text": "and most recently, Fukushima. These",
+      "start": 48.68,
+      "duration": 4.6
+    },
+    {
+      "text": "disasters are frightening and their",
+      "start": 51.28,
+      "duration": 5.05
+    },
+    {
+      "text": "consequences play out for years.",
+      "start": 53.28,
+      "duration": 4.36
+    },
+    {
+      "text": ">> [music]",
+      "start": 56.33,
+      "duration": 3.83
+    },
+    {
+      "text": ">> And the fear of nuclear power has had a",
+      "start": 57.64,
+      "duration": 4.36
+    },
+    {
+      "text": "special place in our cultural",
+      "start": 60.16,
+      "duration": 5.72
+    },
+    {
+      "text": "imagination for decades. James Bond",
+      "start": 62.0,
+      "duration": 6.2
+    },
+    {
+      "text": "fights baddies in nuclear reactors.",
+      "start": 65.88,
+      "duration": 4.56
+    },
+    {
+      "text": ">> Stay away from the radiation. James!",
+      "start": 68.2,
+      "duration": 4.48
+    },
+    {
+      "text": ">> And the nuclear plant in The Simpsons is",
+      "start": 70.44,
+      "duration": 4.24
+    },
+    {
+      "text": "constantly having troubles.",
+      "start": 72.68,
+      "duration": 4.28
+    },
+    {
+      "text": ">> Oh, meltdown. It's one of those annoying",
+      "start": 74.68,
+      "duration": 3.08
+    },
+    {
+      "text": "buzzwords.",
+      "start": 76.96,
+      "duration": 3.48
+    },
+    {
+      "text": ">> 15 seconds to core meltdown. But nuclear",
+      "start": 77.76,
+      "duration": 6.0
+    },
+    {
+      "text": "power also has some big upsides because",
+      "start": 80.44,
+      "duration": 5.48
+    },
+    {
+      "text": "when you use it to create electricity,",
+      "start": 83.76,
+      "duration": 4.56
+    },
+    {
+      "text": "it releases practically no greenhouse",
+      "start": 85.92,
+      "duration": 4.84
+    },
+    {
+      "text": "gases into the atmosphere.",
+      "start": 88.32,
+      "duration": 4.24
+    },
+    {
+      "text": "And that's why the Intergovernmental",
+      "start": 90.76,
+      "duration": 3.24
+    },
+    {
+      "text": "Panel on Climate Change says that",
+      "start": 92.56,
+      "duration": 3.8
+    },
+    {
+      "text": "nuclear power could be an important part",
+      "start": 94.0,
+      "duration": 5.56
+    },
+    {
+      "text": "of the low-carbon energy mix. But still,",
+      "start": 96.36,
+      "duration": 5.68
+    },
+    {
+      "text": "in the US, a majority of people oppose",
+      "start": 99.56,
+      "duration": 4.92
+    },
+    {
+      "text": "nuclear power and they don't want any",
+      "start": 102.04,
+      "duration": 5.48
+    },
+    {
+      "text": "more plants built in America. So today,",
+      "start": 104.48,
+      "duration": 5.04
+    },
+    {
+      "text": "we're going to dig into the fears around",
+      "start": 107.52,
+      "duration": 4.64
+    },
+    {
+      "text": "nuclear power and we're not going to be",
+      "start": 109.52,
+      "duration": 4.96
+    },
+    {
+      "text": "comparing nuclear power to other energy",
+      "start": 112.16,
+      "duration": 5.92
+    },
+    {
+      "text": "sources like coal or wind or solar. It's",
+      "start": 114.48,
+      "duration": 5.12
+    },
+    {
+      "text": "a really important part of this",
+      "start": 118.08,
+      "duration": 3.56
+    },
+    {
+      "text": "discussion, but it's also a really",
+      "start": 119.6,
+      "duration": 4.36
+    },
+    {
+      "text": "complicated one. So, we're saving that",
+      "start": 121.64,
+      "duration": 5.72
+    },
+    {
+      "text": "comparison for its own episode. In this",
+      "start": 123.96,
+      "duration": 6.76
+    },
+    {
+      "text": "episode, we're going to look at one,",
+      "start": 127.36,
+      "duration": 5.599
+    },
+    {
+      "text": "what is the likelihood of another plant",
+      "start": 130.72,
+      "duration": 5.56
+    },
+    {
+      "text": "melting down in the future? And two,",
+      "start": 132.959,
+      "duration": 5.281
+    },
+    {
+      "text": "what are the real health risks if you're",
+      "start": 136.28,
+      "duration": 4.56
+    },
+    {
+      "text": "trapped in the fallout zone?",
+      "start": 138.24,
+      "duration": 4.76
+    },
+    {
+      "text": "Plus, we're going to explain to you",
+      "start": 140.84,
+      "duration": 6.24
+    },
+    {
+      "text": "exactly how nuclear power works by going",
+      "start": 143.0,
+      "duration": 7.52
+    },
+    {
+      "text": "inside a nuclear power plant right to",
+      "start": 147.08,
+      "duration": 5.44
+    },
+    {
+      "text": "the reactor core.",
+      "start": 150.52,
+      "duration": 4.0
+    },
+    {
+      "text": "When it comes to nuclear power, there",
+      "start": 152.52,
+      "duration": 5.2
+    },
+    {
+      "text": "are lots of calm fembots counting down.",
+      "start": 154.52,
+      "duration": 4.48
+    },
+    {
+      "text": ">> Two, one.",
+      "start": 157.72,
+      "duration": 4.16
+    },
+    {
+      "text": ">> But then, there's science.",
+      "start": 159.0,
+      "duration": 5.56
+    },
+    {
+      "text": ">> Crisis has been averted. Everything is",
+      "start": 161.88,
+      "duration": 3.4
+    },
+    {
+      "text": "super.",
+      "start": 164.56,
+      "duration": 2.6
+    },
+    {
+      "text": ">> Science versus nuclear power is coming",
+      "start": 165.28,
+      "duration": 3.72
+    },
+    {
+      "text": "up right after the break.",
+      "start": 167.16,
+      "duration": 5.6
+    },
+    {
+      "text": ">> Science [music] versus",
+      "start": 169.0,
+      "duration": 3.76
+    },
+    {
+      "text": ">> Lady, this is it.",
+      "start": 181.36,
+      "duration": 3.0
+    },
+    {
+      "text": ">> This is it?",
+      "start": 182.68,
+      "duration": 3.52
+    },
+    {
+      "text": "I'm at the Palo Verde Nuclear Power",
+      "start": 184.36,
+      "duration": 4.44
+    },
+    {
+      "text": "Station in Arizona. It's the largest",
+      "start": 186.2,
+      "duration": 4.319
+    },
+    {
+      "text": "nuclear power plant in the United",
+      "start": 188.8,
+      "duration": 5.08
+    },
+    {
+      "text": "States. And I'm here to see exactly what",
+      "start": 190.519,
+      "duration": 6.081
+    },
+    {
+      "text": "nuclear power is. My senior producer,",
+      "start": 193.88,
+      "duration": 4.68
+    },
+    {
+      "text": "Caitlyn Sorey, is here with me.",
+      "start": 196.6,
+      "duration": 4.44
+    },
+    {
+      "text": ">> practically imagine the Simpsons lady",
+      "start": 198.56,
+      "duration": 4.36
+    },
+    {
+      "text": "being like",
+      "start": 201.04,
+      "duration": 4.88
+    },
+    {
+      "text": "We will melt down in five, four,",
+      "start": 202.92,
+      "duration": 4.24
+    },
+    {
+      "text": "three, two.",
+      "start": 205.92,
+      "duration": 2.88
+    },
+    {
+      "text": ">> We're standing inside one of the",
+      "start": 207.16,
+      "duration": 4.56
+    },
+    {
+      "text": "buildings where nuclear power gets made.",
+      "start": 208.8,
+      "duration": 4.84
+    },
+    {
+      "text": "It's a massive concrete dome, and",
+      "start": 211.72,
+      "duration": 4.32
+    },
+    {
+      "text": "there's lots of big pipes and weird",
+      "start": 213.64,
+      "duration": 5.44
+    },
+    {
+      "text": "submarine echo noises. It's all very",
+      "start": 216.04,
+      "duration": 4.08
+    },
+    {
+      "text": "steampunk.",
+      "start": 219.08,
+      "duration": 2.56
+    },
+    {
+      "text": ">> Dude, it looks like the future in the",
+      "start": 220.12,
+      "duration": 2.92
+    },
+    {
+      "text": "'80s.",
+      "start": 221.64,
+      "duration": 3.64
+    },
+    {
+      "text": ">> Looks like the future in the '80s. So,",
+      "start": 223.04,
+      "duration": 3.72
+    },
+    {
+      "text": "we're getting a tour of the facility,",
+      "start": 225.28,
+      "duration": 3.679
+    },
+    {
+      "text": "and our guide is Paul Bury. And we're in",
+      "start": 226.76,
+      "duration": 4.759
+    },
+    {
+      "text": "this big room, and at the center of the",
+      "start": 228.959,
+      "duration": 5.281
+    },
+    {
+      "text": "room is a pool, and it's glowing an",
+      "start": 231.519,
+      "duration": 5.401
+    },
+    {
+      "text": "eerie blue. Now, at the bottom of the",
+      "start": 234.24,
+      "duration": 5.24
+    },
+    {
+      "text": "pool, that's where all the action",
+      "start": 236.92,
+      "duration": 3.64
+    },
+    {
+      "text": "happens.",
+      "start": 239.48,
+      "duration": 2.76
+    },
+    {
+      "text": ">> So, what you're looking at right here,",
+      "start": 240.56,
+      "duration": 3.44
+    },
+    {
+      "text": "straight down, is the actual reactor",
+      "start": 242.24,
+      "duration": 3.4
+    },
+    {
+      "text": "vessel itself.",
+      "start": 244.0,
+      "duration": 3.6
+    },
+    {
+      "text": ">> So, in this pool sits the nuclear",
+      "start": 245.64,
+      "duration": 4.319
+    },
+    {
+      "text": "reactor vessel. It's basically a metal",
+      "start": 247.6,
+      "duration": 5.12
+    },
+    {
+      "text": "container, but inside the container is",
+      "start": 249.959,
+      "duration": 5.721
+    },
+    {
+      "text": "what makes nuclear power so special.",
+      "start": 252.72,
+      "duration": 5.799
+    },
+    {
+      "text": "It's uranium, and it's been stuffed into",
+      "start": 255.68,
+      "duration": 6.0
+    },
+    {
+      "text": "metal tubes. This is what makes up the",
+      "start": 258.519,
+      "duration": 6.481
+    },
+    {
+      "text": "nuclear reactor core. So, what is going",
+      "start": 261.68,
+      "duration": 6.8
+    },
+    {
+      "text": "on when nuclear power is being created?",
+      "start": 265.0,
+      "duration": 5.6
+    },
+    {
+      "text": "Well, some of the uranium in the core at",
+      "start": 268.48,
+      "duration": 5.24
+    },
+    {
+      "text": "the bottom of this pool breaks apart,",
+      "start": 270.6,
+      "duration": 5.6
+    },
+    {
+      "text": "and that means uranium atoms split into",
+      "start": 273.72,
+      "duration": 4.6
+    },
+    {
+      "text": "two. It's a process called nuclear",
+      "start": 276.2,
+      "duration": 4.32
+    },
+    {
+      "text": "fission, and when it happens, it",
+      "start": 278.32,
+      "duration": 3.64
+    },
+    {
+      "text": "releases heat.",
+      "start": 280.52,
+      "duration": 2.76
+    },
+    {
+      "text": ">> Right now, is that is like that's",
+      "start": 281.96,
+      "duration": 3.08
+    },
+    {
+      "text": "splitting atoms and creating heat?",
+      "start": 283.28,
+      "duration": 3.56
+    },
+    {
+      "text": ">> Well, absolutely. You are watching the",
+      "start": 285.04,
+      "duration": 4.16
+    },
+    {
+      "text": "effect of fission.",
+      "start": 286.84,
+      "duration": 3.24
+    },
+    {
+      "text": "So, that's exactly what you're",
+      "start": 289.2,
+      "duration": 1.32
+    },
+    {
+      "text": ">> seeing.",
+      "start": 290.08,
+      "duration": 2.0
+    },
+    {
+      "text": ">> That's amazing.",
+      "start": 290.52,
+      "duration": 4.399
+    },
+    {
+      "text": "Now, when one uranium atom splits apart,",
+      "start": 292.08,
+      "duration": 5.32
+    },
+    {
+      "text": "it creates a little bit of heat. But to",
+      "start": 294.919,
+      "duration": 4.241
+    },
+    {
+      "text": "get the amount of heat that this plant",
+      "start": 297.4,
+      "duration": 4.8
+    },
+    {
+      "text": "is looking for, you want to split a ton",
+      "start": 299.16,
+      "duration": 5.84
+    },
+    {
+      "text": "of uranium atoms, which is why there's",
+      "start": 302.2,
+      "duration": 6.28
+    },
+    {
+      "text": "that big bundle of uranium in the core.",
+      "start": 305.0,
+      "duration": 5.8
+    },
+    {
+      "text": "You see, every time a uranium atom",
+      "start": 308.48,
+      "duration": 5.72
+    },
+    {
+      "text": "splits, it doesn't just release heat. It",
+      "start": 310.8,
+      "duration": 6.8
+    },
+    {
+      "text": "also releases neutrons. And when these",
+      "start": 314.2,
+      "duration": 5.96
+    },
+    {
+      "text": "little guys are set free, they can go",
+      "start": 317.6,
+      "duration": 4.96
+    },
+    {
+      "text": "hurtling into other uranium atoms that",
+      "start": 320.16,
+      "duration": 4.96
+    },
+    {
+      "text": "are hanging out nearby. And that can",
+      "start": 322.56,
+      "duration": 3.88
+    },
+    {
+      "text": "then split [music] those atoms,",
+      "start": 325.12,
+      "duration": 3.48
+    },
+    {
+      "text": "releasing more and more neutrons,",
+      "start": 326.44,
+      "duration": 4.16
+    },
+    {
+      "text": "splitting more and more atoms, and",
+      "start": 328.6,
+      "duration": 4.798
+    },
+    {
+      "text": "releasing more and more heat.",
+      "start": 330.6,
+      "duration": 4.818
+    },
+    {
+      "text": ">> [music]",
+      "start": 333.398,
+      "duration": 2.02
+    },
+    {
+      "text": ">> Now, we wouldn't normally be allowed to",
+      "start": 336.08,
+      "duration": 3.92
+    },
+    {
+      "text": "get inside of the building where all of",
+      "start": 338.2,
+      "duration": 3.84
+    },
+    {
+      "text": "this is going on, but the reactor core",
+      "start": 340.0,
+      "duration": 3.64
+    },
+    {
+      "text": "is temporarily shut down for",
+      "start": 342.04,
+      "duration": 3.24
+    },
+    {
+      "text": "maintenance.",
+      "start": 343.64,
+      "duration": 4.0
+    },
+    {
+      "text": "Still, even when the reactor is turned",
+      "start": 345.28,
+      "duration": 4.84
+    },
+    {
+      "text": "off like today, some atoms are still",
+      "start": 347.64,
+      "duration": 4.96
+    },
+    {
+      "text": "splitting.",
+      "start": 350.12,
+      "duration": 4.52
+    },
+    {
+      "text": "So, why I bother with this big",
+      "start": 352.6,
+      "duration": 4.96
+    },
+    {
+      "text": "complicated reaction? Well, it's the",
+      "start": 354.64,
+      "duration": 5.2
+    },
+    {
+      "text": "heat that we're interested in because",
+      "start": 357.56,
+      "duration": 4.64
+    },
+    {
+      "text": "that heat will be used to turn water",
+      "start": 359.84,
+      "duration": 5.56
+    },
+    {
+      "text": "into steam. In the plant, our guide Paul",
+      "start": 362.2,
+      "duration": 6.88
+    },
+    {
+      "text": "pointed at two big steam generators.",
+      "start": 365.4,
+      "duration": 5.24
+    },
+    {
+      "text": ">> They're massive, right? That's what",
+      "start": 369.08,
+      "duration": 3.68
+    },
+    {
+      "text": "generates all the steam. That one and an",
+      "start": 370.64,
+      "duration": 3.64
+    },
+    {
+      "text": "identical one on the other side.",
+      "start": 372.76,
+      "duration": 4.12
+    },
+    {
+      "text": ">> Now, all that steam is then used to spin",
+      "start": 374.28,
+      "duration": 5.08
+    },
+    {
+      "text": "turbines, which voila, gives you",
+      "start": 376.88,
+      "duration": 4.0
+    },
+    {
+      "text": "electricity.",
+      "start": 379.36,
+      "duration": 3.32
+    },
+    {
+      "text": "And this is actually the same way that a",
+      "start": 380.88,
+      "duration": 4.64
+    },
+    {
+      "text": "coal or a gas power plant works. And",
+      "start": 382.68,
+      "duration": 5.44
+    },
+    {
+      "text": "here's what you need to know. Nuclear",
+      "start": 385.52,
+      "duration": 4.8
+    },
+    {
+      "text": "power plants have to make sure that",
+      "start": 388.12,
+      "duration": 4.68
+    },
+    {
+      "text": "their cores are constantly surrounded by",
+      "start": 390.32,
+      "duration": 5.16
+    },
+    {
+      "text": "water because without that water, the",
+      "start": 392.8,
+      "duration": 6.099
+    },
+    {
+      "text": "whole system would overheat.",
+      "start": 395.48,
+      "duration": 3.439
+    },
+    {
+      "text": ">> [music]",
+      "start": 398.899,
+      "duration": 2.581
+    },
+    {
+      "text": ">> Conclusion. Nuclear power works by",
+      "start": 398.919,
+      "duration": 5.241
+    },
+    {
+      "text": "splitting uranium atoms, which creates a",
+      "start": 401.48,
+      "duration": 5.16
+    },
+    {
+      "text": "lot of heat. And that heat is used to",
+      "start": 404.16,
+      "duration": 4.96
+    },
+    {
+      "text": "turn water into steam and that steam",
+      "start": 406.64,
+      "duration": 5.48
+    },
+    {
+      "text": "spins turbines to ultimately create",
+      "start": 409.12,
+      "duration": 5.24
+    },
+    {
+      "text": "electricity. [music]",
+      "start": 412.12,
+      "duration": 4.32
+    },
+    {
+      "text": "So, if you've ever driven past a nuclear",
+      "start": 414.36,
+      "duration": 4.48
+    },
+    {
+      "text": "power plant, now you know that those",
+      "start": 416.44,
+      "duration": 4.6
+    },
+    {
+      "text": "plumes that look like a smoke stack",
+      "start": 418.84,
+      "duration": 4.2
+    },
+    {
+      "text": "coming from the plant, they're not",
+      "start": 421.04,
+      "duration": 6.8
+    },
+    {
+      "text": "smoke. They're steam. So far, so good.",
+      "start": 423.04,
+      "duration": 7.44
+    },
+    {
+      "text": "But nuclear power isn't just creating",
+      "start": 427.84,
+      "duration": 5.32
+    },
+    {
+      "text": "steam. It also has a dangerous",
+      "start": 430.48,
+      "duration": 4.2
+    },
+    {
+      "text": "byproduct.",
+      "start": 433.16,
+      "duration": 3.24
+    },
+    {
+      "text": "As Caitlyn and I were standing over the",
+      "start": 434.68,
+      "duration": 4.52
+    },
+    {
+      "text": "core, we were quickly shuffled away.",
+      "start": 436.4,
+      "duration": 5.2
+    },
+    {
+      "text": ">> That's amazing. And so, how did they do",
+      "start": 439.2,
+      "duration": 3.44
+    },
+    {
+      "text": "that? How are they",
+      "start": 441.6,
+      "duration": 2.36
+    },
+    {
+      "text": ">> We can let's talk about that way and",
+      "start": 442.64,
+      "duration": 2.64
+    },
+    {
+      "text": "I'll talk about it out there. Again, I",
+      "start": 443.96,
+      "duration": 2.52
+    },
+    {
+      "text": "just want to We're not getting a whole",
+      "start": 445.28,
+      "duration": 2.68
+    },
+    {
+      "text": "lot of dose here, but I really want no",
+      "start": 446.48,
+      "duration": 1.96
+    },
+    {
+      "text": "dose.",
+      "start": 447.96,
+      "duration": 2.2
+    },
+    {
+      "text": ">> It's a bit hard to hear, but our guide",
+      "start": 448.44,
+      "duration": 4.36
+    },
+    {
+      "text": "is saying that he wants no dose of",
+      "start": 450.16,
+      "duration": 5.12
+    },
+    {
+      "text": "radiation, that is. And that's because",
+      "start": 452.8,
+      "duration": 4.88
+    },
+    {
+      "text": "when the uranium atoms split, giving us",
+      "start": 455.28,
+      "duration": 5.16
+    },
+    {
+      "text": "heat, the elements that are left behind",
+      "start": 457.68,
+      "duration": 5.04
+    },
+    {
+      "text": "are radioactive, which means that",
+      "start": 460.44,
+      "duration": 4.24
+    },
+    {
+      "text": "they're releasing a powerful kind of",
+      "start": 462.72,
+      "duration": 5.44
+    },
+    {
+      "text": "radiation called ionizing radiation. And",
+      "start": 464.68,
+      "duration": 5.96
+    },
+    {
+      "text": "this [music] can damage our DNA and our",
+      "start": 468.16,
+      "duration": 3.92
+    },
+    {
+      "text": "health.",
+      "start": 470.64,
+      "duration": 3.32
+    },
+    {
+      "text": "And those bits of radiation can get into",
+      "start": 472.08,
+      "duration": 4.28
+    },
+    {
+      "text": "the air and settle on a railing. To",
+      "start": 473.96,
+      "duration": 4.44
+    },
+    {
+      "text": "prevent that radiation from touching our",
+      "start": 476.36,
+      "duration": 3.92
+    },
+    {
+      "text": "skin or accidentally getting into our",
+      "start": 478.4,
+      "duration": 3.96
+    },
+    {
+      "text": "mouth, we had to wear a lot of",
+      "start": 480.28,
+      "duration": 3.88
+    },
+    {
+      "text": "protective gear before going into the",
+      "start": 482.36,
+      "duration": 4.24
+    },
+    {
+      "text": "reactor. You're talking coveralls,",
+      "start": 484.16,
+      "duration": 4.6
+    },
+    {
+      "text": "several layers of gloves, two layers of",
+      "start": 486.6,
+      "duration": 5.12
+    },
+    {
+      "text": "booties, and safety glasses. We were",
+      "start": 488.76,
+      "duration": 5.44
+    },
+    {
+      "text": "even given strict instructions not to",
+      "start": 491.72,
+      "duration": 5.04
+    },
+    {
+      "text": "touch our face or even our glasses while",
+      "start": 494.2,
+      "duration": 4.28
+    },
+    {
+      "text": "we were in the core.",
+      "start": 496.76,
+      "duration": 3.76
+    },
+    {
+      "text": ">> Oh, no. My glasses are falling down and",
+      "start": 498.48,
+      "duration": 3.12
+    },
+    {
+      "text": "I'm not allowed to touch them.",
+      "start": 500.52,
+      "duration": 2.88
+    },
+    {
+      "text": ">> You're not allowed to touch them.",
+      "start": 501.6,
+      "duration": 2.72
+    },
+    {
+      "text": ">> All right.",
+      "start": 503.4,
+      "duration": 2.44
+    },
+    {
+      "text": "Come on, nose. Do what you were meant to",
+      "start": 504.32,
+      "duration": 3.12
+    },
+    {
+      "text": "do.",
+      "start": 505.84,
+      "duration": 3.4
+    },
+    {
+      "text": ">> It's like a classic nose problem.",
+      "start": 507.44,
+      "duration": 3.04
+    },
+    {
+      "text": ">> My glasses.",
+      "start": 509.24,
+      "duration": 3.0
+    },
+    {
+      "text": ">> So, these layers of protections and",
+      "start": 510.48,
+      "duration": 4.32
+    },
+    {
+      "text": "safety precautions are for people inside",
+      "start": 512.24,
+      "duration": 4.84
+    },
+    {
+      "text": "the plant. But when people talk about",
+      "start": 514.8,
+      "duration": 5.0
+    },
+    {
+      "text": "nuclear power, their main concerns are",
+      "start": 517.08,
+      "duration": 5.72
+    },
+    {
+      "text": "actually about radiation getting out.",
+      "start": 519.8,
+      "duration": 5.8
+    },
+    {
+      "text": "So, after we toured the reactor and took",
+      "start": 522.8,
+      "duration": 5.28
+    },
+    {
+      "text": "off our booties, we went to find the man",
+      "start": 525.6,
+      "duration": 4.96
+    },
+    {
+      "text": "in charge of making sure that radiation",
+      "start": 528.08,
+      "duration": 5.16
+    },
+    {
+      "text": "stays where it's supposed to. Jack",
+      "start": 530.56,
+      "duration": 5.44
+    },
+    {
+      "text": "Cadogan is an executive at Palo Verde,",
+      "start": 533.24,
+      "duration": 4.8
+    },
+    {
+      "text": "and he was keen to tell us about its",
+      "start": 536.0,
+      "duration": 5.16
+    },
+    {
+      "text": "safety measures. But first, we had a",
+      "start": 538.04,
+      "duration": 6.24
+    },
+    {
+      "text": "burning question for him.",
+      "start": 541.16,
+      "duration": 7.56
+    },
+    {
+      "text": ">> So, are you the Mr. Burns of Palo Verde?",
+      "start": 544.28,
+      "duration": 7.16
+    },
+    {
+      "text": ">> Mr. Burns? Who's the Mr. Burns?",
+      "start": 548.72,
+      "duration": 3.92
+    },
+    {
+      "text": ">> Like in The Simpsons.",
+      "start": 551.44,
+      "duration": 2.12
+    },
+    {
+      "text": ">> Oh.",
+      "start": 552.64,
+      "duration": 2.68
+    },
+    {
+      "text": "Oh my gosh. Yes, I guess I would be the",
+      "start": 553.56,
+      "duration": 3.04
+    },
+    {
+      "text": "Mr. Burns. That's right.",
+      "start": 555.32,
+      "duration": 3.56
+    },
+    {
+      "text": ">> Now with that out of the way, we asked",
+      "start": 556.6,
+      "duration": 4.84
+    },
+    {
+      "text": "Jack to tell us exactly how they contain",
+      "start": 558.88,
+      "duration": 5.2
+    },
+    {
+      "text": "radiation. Like if he had to describe it",
+      "start": 561.44,
+      "duration": 5.12
+    },
+    {
+      "text": "as if he himself was a radioactive",
+      "start": 564.08,
+      "duration": 4.84
+    },
+    {
+      "text": "particle, what would he have to do to",
+      "start": 566.56,
+      "duration": 4.48
+    },
+    {
+      "text": "get out of the building?",
+      "start": 568.92,
+      "duration": 4.6
+    },
+    {
+      "text": "He said, once he, as a radioactive",
+      "start": 571.04,
+      "duration": 4.76
+    },
+    {
+      "text": "particle, escapes from the core,",
+      "start": 573.52,
+      "duration": 5.32
+    },
+    {
+      "text": ">> I'm still inside the big thick reactor",
+      "start": 575.8,
+      "duration": 6.68
+    },
+    {
+      "text": "containment building, which is concrete",
+      "start": 578.84,
+      "duration": 6.76
+    },
+    {
+      "text": "walls, you know, feet thick, and also",
+      "start": 582.48,
+      "duration": 5.84
+    },
+    {
+      "text": "with a a complete steel liner that's all",
+      "start": 585.6,
+      "duration": 4.96
+    },
+    {
+      "text": "welded inside. So, all of those barriers",
+      "start": 588.32,
+      "duration": 3.92
+    },
+    {
+      "text": "have to be breached for for me as a",
+      "start": 590.56,
+      "duration": 3.76
+    },
+    {
+      "text": "little radioactive particle to get out.",
+      "start": 592.24,
+      "duration": 4.4
+    },
+    {
+      "text": ">> So, radioactive particles would have to",
+      "start": 594.32,
+      "duration": 5.8
+    },
+    {
+      "text": "get through roughly 4-ft thick concrete",
+      "start": 596.64,
+      "duration": 6.44
+    },
+    {
+      "text": "as well as steel walls. And Jack tells",
+      "start": 600.12,
+      "duration": 5.72
+    },
+    {
+      "text": "us about another safety feature. He says",
+      "start": 603.08,
+      "duration": 4.84
+    },
+    {
+      "text": "that if something did go wrong, like",
+      "start": 605.84,
+      "duration": 4.48
+    },
+    {
+      "text": "anything serious, a natural disaster, a",
+      "start": 607.92,
+      "duration": 4.44
+    },
+    {
+      "text": "power failure, then there are these",
+      "start": 610.32,
+      "duration": 4.52
+    },
+    {
+      "text": "devices called control rods that",
+      "start": 612.36,
+      "duration": 4.92
+    },
+    {
+      "text": "automatically dropped, and it cuts off",
+      "start": 614.84,
+      "duration": 3.92
+    },
+    {
+      "text": "the nuclear reaction.",
+      "start": 617.28,
+      "duration": 2.92
+    },
+    {
+      "text": ">> What it does is it sucks up all the",
+      "start": 618.76,
+      "duration": 3.04
+    },
+    {
+      "text": "little neutrons.",
+      "start": 620.2,
+      "duration": 3.2
+    },
+    {
+      "text": ">> Oh, wow. So, all these neutrons like",
+      "start": 621.8,
+      "duration": 2.8
+    },
+    {
+      "text": "pinging around, pinging around, like",
+      "start": 623.4,
+      "duration": 2.24
+    },
+    {
+      "text": "splitting all these atoms, making all",
+      "start": 624.6,
+      "duration": 2.24
+    },
+    {
+      "text": "this heat, and then you just put this in",
+      "start": 625.64,
+      "duration": 2.12
+    },
+    {
+      "text": "and it's like",
+      "start": 626.84,
+      "duration": 1.76
+    },
+    {
+      "text": ">> You put the rod [clears throat] in, and",
+      "start": 627.76,
+      "duration": 2.68
+    },
+    {
+      "text": "it's like a magnet for it. It sucks up",
+      "start": 628.6,
+      "duration": 3.48
+    },
+    {
+      "text": "all the neutrons into it, and now",
+      "start": 630.44,
+      "duration": 3.12
+    },
+    {
+      "text": "there's no neutrons to have the chain",
+      "start": 632.08,
+      "duration": 2.8
+    },
+    {
+      "text": "reaction anymore. So, that's how you",
+      "start": 633.56,
+      "duration": 4.16
+    },
+    {
+      "text": "shut down the chain reaction.",
+      "start": 634.88,
+      "duration": 5.04
+    },
+    {
+      "text": ">> Okay, so those are some of the safety",
+      "start": 637.72,
+      "duration": 3.84
+    },
+    {
+      "text": "features in place that are meant to",
+      "start": 639.92,
+      "duration": 4.08
+    },
+    {
+      "text": "contain radiation inside nuclear",
+      "start": 641.56,
+      "duration": 4.16
+    },
+    {
+      "text": "facilities.",
+      "start": 644.0,
+      "duration": 3.839
+    },
+    {
+      "text": "But what happens when those features are",
+      "start": 645.72,
+      "duration": 5.08
+    },
+    {
+      "text": "pushed to the limit, like what happened",
+      "start": 647.839,
+      "duration": 6.0
+    },
+    {
+      "text": "at Fukushima Daiichi in Japan?",
+      "start": 650.8,
+      "duration": 5.4
+    },
+    {
+      "text": "Let's find out exactly how that disaster",
+      "start": 653.839,
+      "duration": 5.441
+    },
+    {
+      "text": "went down, and why the safety features",
+      "start": 656.2,
+      "duration": 4.639
+    },
+    {
+      "text": "weren't enough.",
+      "start": 659.28,
+      "duration": 3.04
+    },
+    {
+      "text": ">> Hello, good afternoon. Japan has been",
+      "start": 660.839,
+      "duration": 3.201
+    },
+    {
+      "text": "hit by its biggest earthquake since",
+      "start": 662.32,
+      "duration": 2.68
+    },
+    {
+      "text": "records began. [music]",
+      "start": 664.04,
+      "duration": 4.08
+    },
+    {
+      "text": ">> On the 11th of March, 2011, a magnitude",
+      "start": 665.0,
+      "duration": 5.36
+    },
+    {
+      "text": "9 earthquake shook the northeast of",
+      "start": 668.12,
+      "duration": 3.2
+    },
+    {
+      "text": "Japan. [music]",
+      "start": 670.36,
+      "duration": 4.08
+    },
+    {
+      "text": "It cracked a 500-km chunk of the Earth's",
+      "start": 671.32,
+      "duration": 6.08
+    },
+    {
+      "text": "crust. And at the time, there were three",
+      "start": 674.44,
+      "duration": 4.96
+    },
+    {
+      "text": "nuclear reactors [music] up and running",
+      "start": 677.4,
+      "duration": 4.92
+    },
+    {
+      "text": "at the Fukushima Daiichi power plant.",
+      "start": 679.4,
+      "duration": 4.68
+    },
+    {
+      "text": ">> A heightened state of alert has been",
+      "start": 682.32,
+      "duration": 4.12
+    },
+    {
+      "text": "declared at this nuclear power plant,",
+      "start": 684.08,
+      "duration": 3.96
+    },
+    {
+      "text": "and residents living around it told to",
+      "start": 686.44,
+      "duration": 2.72
+    },
+    {
+      "text": "leave their homes.",
+      "start": 688.04,
+      "duration": 3.6
+    },
+    {
+      "text": ">> The quake hit the plant, and just as",
+      "start": 689.16,
+      "duration": 4.36
+    },
+    {
+      "text": "planned, the shaking triggered the",
+      "start": 691.64,
+      "duration": 4.92
+    },
+    {
+      "text": "control rods to drop. They sucked up the",
+      "start": 693.52,
+      "duration": 5.04
+    },
+    {
+      "text": "neutrons and stopped the uranium [music]",
+      "start": 696.56,
+      "duration": 4.88
+    },
+    {
+      "text": "atoms from splitting. But, the reactor",
+      "start": 698.56,
+      "duration": 5.92
+    },
+    {
+      "text": "was still super hot. You can think of it",
+      "start": 701.44,
+      "duration": 5.2
+    },
+    {
+      "text": "like a giant kettle. So, even if you",
+      "start": 704.48,
+      "duration": 3.96
+    },
+    {
+      "text": "turn it off, it takes a while [music] to",
+      "start": 706.64,
+      "duration": 4.6
+    },
+    {
+      "text": "cool down. And because these cores were",
+      "start": 708.44,
+      "duration": 5.24
+    },
+    {
+      "text": "so hot, the only way to really cool them",
+      "start": 711.24,
+      "duration": 5.2
+    },
+    {
+      "text": "down was by pumping in lots of cold",
+      "start": 713.68,
+      "duration": 3.553
+    },
+    {
+      "text": "water.",
+      "start": 716.44,
+      "duration": 1.2
+    },
+    {
+      "text": ">> [music]",
+      "start": 717.233,
+      "duration": 2.487
+    },
+    {
+      "text": ">> Now, the earthquake had knocked out some",
+      "start": 717.64,
+      "duration": 4.24
+    },
+    {
+      "text": "of the plant's power supply. But, the",
+      "start": 719.72,
+      "duration": 4.96
+    },
+    {
+      "text": "team still had backup. Within about a",
+      "start": 721.88,
+      "duration": 4.6
+    },
+    {
+      "text": "minute, emergency [music] generators",
+      "start": 724.68,
+      "duration": 4.32
+    },
+    {
+      "text": "automatically kicked in, pumping in more",
+      "start": 726.48,
+      "duration": 5.64
+    },
+    {
+      "text": "cold water, just as planned. [music]",
+      "start": 729.0,
+      "duration": 5.16
+    },
+    {
+      "text": "But, here's the thing. The earthquake",
+      "start": 732.12,
+      "duration": 4.36
+    },
+    {
+      "text": "wasn't the only thing to worry about,",
+      "start": 734.16,
+      "duration": 4.033
+    },
+    {
+      "text": "because it had also triggered a 14-m",
+      "start": 736.48,
+      "duration": 2.6
+    },
+    {
+      "text": "[music]",
+      "start": 738.193,
+      "duration": 3.727
+    },
+    {
+      "text": "high tsunami. That's a wall of water",
+      "start": 739.08,
+      "duration": 4.4
+    },
+    {
+      "text": "about 46 [music]",
+      "start": 741.92,
+      "duration": 2.56
+    },
+    {
+      "text": "ft high.",
+      "start": 743.48,
+      "duration": 2.52
+    },
+    {
+      "text": ">> Extraordinary. I mean, you can see the",
+      "start": 744.48,
+      "duration": 3.64
+    },
+    {
+      "text": "power lines going down as all of that",
+      "start": 746.0,
+      "duration": 3.983
+    },
+    {
+      "text": "water rolls through.",
+      "start": 748.12,
+      "duration": 1.96
+    },
+    {
+      "text": ">> [music]",
+      "start": 749.983,
+      "duration": 1.817
+    },
+    {
+      "text": ">> I mean, this is just extraordinary",
+      "start": 750.08,
+      "duration": 4.28
+    },
+    {
+      "text": "seeing these pictures as this unfolds",
+      "start": 751.8,
+      "duration": 3.84
+    },
+    {
+      "text": "before our very eyes.",
+      "start": 754.36,
+      "duration": 3.483
+    },
+    {
+      "text": ">> The huge wave smashed the coastline",
+      "start": 755.64,
+      "duration": 3.76
+    },
+    {
+      "text": "[music] and flooded parts of the power",
+      "start": 757.843,
+      "duration": 4.477
+    },
+    {
+      "text": "plant, including the basement. And",
+      "start": 759.4,
+      "duration": 4.338
+    },
+    {
+      "text": "that's where the backup generators",
+      "start": 762.32,
+      "duration": 2.08
+    },
+    {
+      "text": "[music]",
+      "start": 763.738,
+      "duration": 3.742
+    },
+    {
+      "text": "were. They were shot, which meant no",
+      "start": 764.4,
+      "duration": 5.92
+    },
+    {
+      "text": "more cold water pumping past the cores.",
+      "start": 767.48,
+      "duration": 4.84
+    },
+    {
+      "text": ">> The heat has to go somewhere, and that",
+      "start": 770.32,
+      "duration": 3.92
+    },
+    {
+      "text": "heat usually goes into steam. [music]",
+      "start": 772.32,
+      "duration": 3.8
+    },
+    {
+      "text": "So, they have many problems on their",
+      "start": 774.24,
+      "duration": 3.908
+    },
+    {
+      "text": "hand, but the most crucial is having",
+      "start": 776.12,
+      "duration": 4.4
+    },
+    {
+      "text": "[music] a reliable electricity supply to",
+      "start": 778.148,
+      "duration": 4.012
+    },
+    {
+      "text": "keep those pumps running.",
+      "start": 780.52,
+      "duration": 2.68
+    },
+    {
+      "text": ">> But, they didn't [music] find that",
+      "start": 782.16,
+      "duration": 3.4
+    },
+    {
+      "text": "electricity supply, and the temperature",
+      "start": 783.2,
+      "duration": 5.8
+    },
+    {
+      "text": "in the core soared past 250°",
+      "start": 785.56,
+      "duration": 4.52
+    },
+    {
+      "text": "C.",
+      "start": 789.0,
+      "duration": 3.52
+    },
+    {
+      "text": "That's almost 500° F.",
+      "start": 790.08,
+      "duration": 3.12
+    },
+    {
+      "text": "C.",
+      "start": 792.52,
+      "duration": 3.2
+    },
+    {
+      "text": "The fuel in all three cores started",
+      "start": 793.2,
+      "duration": 4.12
+    },
+    {
+      "text": "melting through its steel [music]",
+      "start": 795.72,
+      "duration": 4.16
+    },
+    {
+      "text": "casing. In one of them, the radioactive",
+      "start": 797.32,
+      "duration": 5.76
+    },
+    {
+      "text": "fuel eventually ate through 70 cm of",
+      "start": 799.88,
+      "duration": 6.44
+    },
+    {
+      "text": "concrete. That's almost 30 in.",
+      "start": 803.08,
+      "duration": 5.72
+    },
+    {
+      "text": "And the heat continued to build inside",
+      "start": 806.32,
+      "duration": 5.4
+    },
+    {
+      "text": "the core. It was like a pressure cooker.",
+      "start": 808.8,
+      "duration": 5.16
+    },
+    {
+      "text": ">> The pressure is soaring. We begin to see",
+      "start": 811.72,
+      "duration": 4.64
+    },
+    {
+      "text": "steam, this radiated steam let out of",
+      "start": 813.96,
+      "duration": 3.6
+    },
+    {
+      "text": "the containment center.",
+      "start": 816.36,
+      "duration": 2.72
+    },
+    {
+      "text": ">> Valves were opened to release the",
+      "start": 817.56,
+      "duration": 3.6
+    },
+    {
+      "text": "pressure, which then sent radioactive",
+      "start": 819.08,
+      "duration": 5.0
+    },
+    {
+      "text": "steam into the air around Fukushima.",
+      "start": 821.16,
+      "duration": 5.6
+    },
+    {
+      "text": "Then, there was another problem.",
+      "start": 824.08,
+      "duration": 5.32
+    },
+    {
+      "text": "It got so hot inside all the three",
+      "start": 826.76,
+      "duration": 4.72
+    },
+    {
+      "text": "reactor containment buildings that",
+      "start": 829.4,
+      "duration": 3.84
+    },
+    {
+      "text": "hydrogen from the steam started",
+      "start": 831.48,
+      "duration": 4.48
+    },
+    {
+      "text": "collecting, and hydrogen is highly",
+      "start": 833.24,
+      "duration": 4.08
+    },
+    {
+      "text": "flammable.",
+      "start": 835.96,
+      "duration": 6.6
+    },
+    {
+      "text": "So, all three reactors exploded.",
+      "start": 837.32,
+      "duration": 5.24
+    },
+    {
+      "text": ">> A little while ago, there was another",
+      "start": 845.4,
+      "duration": 3.48
+    },
+    {
+      "text": "explosion at a damaged nuclear power",
+      "start": 847.04,
+      "duration": 3.44
+    },
+    {
+      "text": "plant in the northern part of the",
+      "start": 848.88,
+      "duration": 3.48
+    },
+    {
+      "text": "country, and radiation levels have",
+      "start": 850.48,
+      "duration": 3.72
+    },
+    {
+      "text": "soared to four times their previous",
+      "start": 852.36,
+      "duration": 2.64
+    },
+    {
+      "text": "level.",
+      "start": 854.2,
+      "duration": 2.96
+    },
+    {
+      "text": ">> Between the release of radioactive steam",
+      "start": 855.0,
+      "duration": 4.0
+    },
+    {
+      "text": "and then the three explosions, which",
+      "start": 857.16,
+      "duration": 3.84
+    },
+    {
+      "text": "breached containment buildings,",
+      "start": 859.0,
+      "duration": 4.52
+    },
+    {
+      "text": "radioactive material had escaped into",
+      "start": 861.0,
+      "duration": 4.0
+    },
+    {
+      "text": "the air.",
+      "start": 863.52,
+      "duration": 4.04
+    },
+    {
+      "text": "More than 80,000 people were evacuated",
+      "start": 865.0,
+      "duration": 6.52
+    },
+    {
+      "text": "because of the meltdown at Fukushima.",
+      "start": 867.56,
+      "duration": 3.96
+    },
+    {
+      "text": ">> [music]",
+      "start": 871.814,
+      "duration": 3.746
+    },
+    {
+      "text": ">> The big question is, though, how likely",
+      "start": 872.839,
+      "duration": 4.401
+    },
+    {
+      "text": "is it that we could see another",
+      "start": 875.56,
+      "duration": 4.16
+    },
+    {
+      "text": "Fukushima anytime soon?",
+      "start": 877.24,
+      "duration": 5.16
+    },
+    {
+      "text": ">> I think a lot of people think of",
+      "start": 879.72,
+      "duration": 4.64
+    },
+    {
+      "text": "nuclear power plants as just sort of",
+      "start": 882.4,
+      "duration": 4.52
+    },
+    {
+      "text": "ticking time bombs, and they see the",
+      "start": 884.36,
+      "duration": 4.56
+    },
+    {
+      "text": "the stack on the horizon and steam",
+      "start": 886.92,
+      "duration": 3.76
+    },
+    {
+      "text": "coming out of it, they feel kind of",
+      "start": 888.92,
+      "duration": 3.12
+    },
+    {
+      "text": "uncomfortable.",
+      "start": 890.68,
+      "duration": 3.56
+    },
+    {
+      "text": ">> This is Spencer Wheatley. He's at ETH",
+      "start": 892.04,
+      "duration": 4.84
+    },
+    {
+      "text": "Zurich University in Switzerland, and he",
+      "start": 894.24,
+      "duration": 5.4
+    },
+    {
+      "text": "studies risk, including the risk of a",
+      "start": 896.88,
+      "duration": 5.68
+    },
+    {
+      "text": "nuclear power plant melting down.",
+      "start": 899.64,
+      "duration": 4.96
+    },
+    {
+      "text": "And to Spencer, he sees the risk of a",
+      "start": 902.56,
+      "duration": 4.64
+    },
+    {
+      "text": "meltdown, just like any other risk out",
+      "start": 904.6,
+      "duration": 3.08
+    },
+    {
+      "text": "there.",
+      "start": 907.2,
+      "duration": 2.68
+    },
+    {
+      "text": ">> Risk is unavoidable, but, you know,",
+      "start": 907.68,
+      "duration": 5.68
+    },
+    {
+      "text": "nuclear is treated as a special case",
+      "start": 909.88,
+      "duration": 6.04
+    },
+    {
+      "text": "due to human dread of radiation.",
+      "start": 913.36,
+      "duration": 4.36
+    },
+    {
+      "text": ">> So, one way that we can look at how",
+      "start": 915.92,
+      "duration": 4.56
+    },
+    {
+      "text": "risky nuclear power is is simply by",
+      "start": 917.72,
+      "duration": 4.76
+    },
+    {
+      "text": "tracking historical accidents that have",
+      "start": 920.48,
+      "duration": 4.28
+    },
+    {
+      "text": "happened around the world. And according",
+      "start": 922.48,
+      "duration": 6.12
+    },
+    {
+      "text": "to one analysis, 1.5% of all the",
+      "start": 924.76,
+      "duration": 5.52
+    },
+    {
+      "text": "reactors that have ever been built",
+      "start": 928.6,
+      "duration": 3.92
+    },
+    {
+      "text": "around the world have released",
+      "start": 930.28,
+      "duration": 4.96
+    },
+    {
+      "text": "radioactive materials.",
+      "start": 932.52,
+      "duration": 5.4
+    },
+    {
+      "text": "Yeah, 1.5%.",
+      "start": 935.24,
+      "duration": 5.12
+    },
+    {
+      "text": "But some of these accidents probably",
+      "start": 937.92,
+      "duration": 5.0
+    },
+    {
+      "text": "wouldn't happen today. Like, if we look",
+      "start": 940.36,
+      "duration": 5.08
+    },
+    {
+      "text": "at the former USSR and specifically at",
+      "start": 942.92,
+      "duration": 5.24
+    },
+    {
+      "text": "what happened in Chernobyl, we can see",
+      "start": 945.44,
+      "duration": 5.68
+    },
+    {
+      "text": "that that plant had some real design",
+      "start": 948.16,
+      "duration": 4.44
+    },
+    {
+      "text": "problems.",
+      "start": 951.12,
+      "duration": 3.88
+    },
+    {
+      "text": "So, remember all of that concrete and",
+      "start": 952.6,
+      "duration": 5.0
+    },
+    {
+      "text": "steel at the reactor core at Palo Verde,",
+      "start": 955.0,
+      "duration": 5.04
+    },
+    {
+      "text": "all that containment?",
+      "start": 957.6,
+      "duration": 3.48
+    },
+    {
+      "text": "Well,",
+      "start": 960.04,
+      "duration": 2.52
+    },
+    {
+      "text": ">> the reactor at Chernobyl didn't have a",
+      "start": 961.08,
+      "duration": 2.96
+    },
+    {
+      "text": "containment.",
+      "start": 962.56,
+      "duration": 2.88
+    },
+    {
+      "text": "All right. So, that wasn't that wasn't a",
+      "start": 964.04,
+      "duration": 1.76
+    },
+    {
+      "text": "good old",
+      "start": 965.44,
+      "duration": 1.92
+    },
+    {
+      "text": ">> any containment.",
+      "start": 965.8,
+      "duration": 3.32
+    },
+    {
+      "text": ">> Uh it didn't have a containment dome.",
+      "start": 967.36,
+      "duration": 3.48
+    },
+    {
+      "text": "Yeah. So, that that was the design at",
+      "start": 969.12,
+      "duration": 2.24
+    },
+    {
+      "text": "the time.",
+      "start": 970.84,
+      "duration": 1.08
+    },
+    {
+      "text": ">> What?",
+      "start": 971.36,
+      "duration": 2.68
+    },
+    {
+      "text": ">> It it wasn't a good safety culture.",
+      "start": 971.92,
+      "duration": 3.56
+    },
+    {
+      "text": "Let's Let's put it that way.",
+      "start": 974.04,
+      "duration": 4.0
+    },
+    {
+      "text": ">> Another way to tell how risky a plant is",
+      "start": 975.48,
+      "duration": 4.64
+    },
+    {
+      "text": "is to look at the risk assessments that",
+      "start": 978.04,
+      "duration": 4.52
+    },
+    {
+      "text": "nuclear power plants make.",
+      "start": 980.12,
+      "duration": 5.36
+    },
+    {
+      "text": "So, each nuclear power plant in the US",
+      "start": 982.56,
+      "duration": 5.12
+    },
+    {
+      "text": "has to crunch their own numbers to",
+      "start": 985.48,
+      "duration": 4.32
+    },
+    {
+      "text": "figure out the likelihood of their",
+      "start": 987.68,
+      "duration": 5.32
+    },
+    {
+      "text": "nuclear reactor cores getting damaged.",
+      "start": 989.8,
+      "duration": 6.56
+    },
+    {
+      "text": "It's called a PSA. No, not a public",
+      "start": 993.0,
+      "duration": 6.52
+    },
+    {
+      "text": "service announcement, something even",
+      "start": 996.36,
+      "duration": 4.92
+    },
+    {
+      "text": "cooler.",
+      "start": 999.52,
+      "duration": 3.44
+    },
+    {
+      "text": "A probabilistic",
+      "start": 1001.28,
+      "duration": 4.16
+    },
+    {
+      "text": "safety analysis.",
+      "start": 1002.96,
+      "duration": 4.8
+    },
+    {
+      "text": "So, to make these PSAs, basically",
+      "start": 1005.44,
+      "duration": 4.88
+    },
+    {
+      "text": "nuclear power plants like Palo Verde",
+      "start": 1007.76,
+      "duration": 5.04
+    },
+    {
+      "text": "look at every part of the power plant",
+      "start": 1010.32,
+      "duration": 4.32
+    },
+    {
+      "text": "and think,",
+      "start": 1012.8,
+      "duration": 4.6
+    },
+    {
+      "text": "\"What if this broke? Or what if that",
+      "start": 1014.64,
+      "duration": 5.28
+    },
+    {
+      "text": "broke?\" And then they have to consider",
+      "start": 1017.4,
+      "duration": 5.12
+    },
+    {
+      "text": "all the knock-on effects. And at every",
+      "start": 1019.92,
+      "duration": 5.0
+    },
+    {
+      "text": "stage, they're asking, \"What's the",
+      "start": 1022.52,
+      "duration": 4.919
+    },
+    {
+      "text": "chance of any of those things actually",
+      "start": 1024.92,
+      "duration": 3.84
+    },
+    {
+      "text": "happening?\"",
+      "start": 1027.439,
+      "duration": 3.721
+    },
+    {
+      "text": "Spencer describes the PSA as a",
+      "start": 1028.76,
+      "duration": 4.4
+    },
+    {
+      "text": ">> It's a very, let's say, demanding and",
+      "start": 1031.16,
+      "duration": 5.08
+    },
+    {
+      "text": "involved I I um hesitate to say, [music]",
+      "start": 1033.16,
+      "duration": 5.44
+    },
+    {
+      "text": "but brainstorming exercise.",
+      "start": 1036.24,
+      "duration": 4.88
+    },
+    {
+      "text": ">> So, they're thinking, like, what if the",
+      "start": 1038.6,
+      "duration": 4.32
+    },
+    {
+      "text": "control rods don't drop?",
+      "start": 1041.12,
+      "duration": 2.8
+    },
+    {
+      "text": ">> Maybe they were damaged.",
+      "start": 1042.92,
+      "duration": 2.68
+    },
+    {
+      "text": ">> And what if water isn't getting pumped",
+      "start": 1043.92,
+      "duration": 2.64
+    },
+    {
+      "text": "through the core?",
+      "start": 1045.6,
+      "duration": 3.04
+    },
+    {
+      "text": ">> And maybe you've also lost the backup",
+      "start": 1046.56,
+      "duration": 3.12
+    },
+    {
+      "text": "cooling systems.",
+      "start": 1048.64,
+      "duration": 2.92
+    },
+    {
+      "text": ">> Then they add up all the probabilities,",
+      "start": 1049.68,
+      "duration": 3.52
+    },
+    {
+      "text": "and that gives them a number that tells",
+      "start": 1051.56,
+      "duration": 4.64
+    },
+    {
+      "text": "them how risky their business is. More",
+      "start": 1053.2,
+      "duration": 5.12
+    },
+    {
+      "text": "specifically, it tells the plant what",
+      "start": 1056.2,
+      "duration": 4.0
+    },
+    {
+      "text": "its risks are for different kinds of",
+      "start": 1058.32,
+      "duration": 3.447
+    },
+    {
+      "text": "accidents.",
+      "start": 1060.2,
+      "duration": 3.28
+    },
+    {
+      "text": ">> [music]",
+      "start": 1061.767,
+      "duration": 4.713
+    },
+    {
+      "text": ">> So, using the PSA, US nuclear power",
+      "start": 1063.48,
+      "duration": 5.28
+    },
+    {
+      "text": "plants have to show that their reactors",
+      "start": 1066.48,
+      "duration": 4.84
+    },
+    {
+      "text": "are unlikely to have a kind of major",
+      "start": 1068.76,
+      "duration": 4.8
+    },
+    {
+      "text": "accident that releases radioactive",
+      "start": 1071.32,
+      "duration": 6.08
+    },
+    {
+      "text": "material more than once in every 100,000",
+      "start": 1073.56,
+      "duration": 6.8
+    },
+    {
+      "text": "years. So, this kind of accident is one",
+      "start": 1077.4,
+      "duration": 5.04
+    },
+    {
+      "text": "that could cause serious health problems",
+      "start": 1080.36,
+      "duration": 4.8
+    },
+    {
+      "text": "to people outside the plant.",
+      "start": 1082.44,
+      "duration": 4.84
+    },
+    {
+      "text": "So, that's [clears throat] one in every",
+      "start": 1085.16,
+      "duration": 6.12
+    },
+    {
+      "text": "100,000 years. Now, there's also a rule",
+      "start": 1087.28,
+      "duration": 6.48
+    },
+    {
+      "text": "for if they have smaller accidents, the",
+      "start": 1091.28,
+      "duration": 4.56
+    },
+    {
+      "text": "kind that could damage the reactor core,",
+      "start": 1093.76,
+      "duration": 4.28
+    },
+    {
+      "text": "but not actually release any radioactive",
+      "start": 1095.84,
+      "duration": 4.76
+    },
+    {
+      "text": "material outside of the plant.",
+      "start": 1098.04,
+      "duration": 5.2
+    },
+    {
+      "text": "Here, their PSA should say that that",
+      "start": 1100.6,
+      "duration": 5.72
+    },
+    {
+      "text": "kind of accident is only possible once",
+      "start": 1103.24,
+      "duration": 6.32
+    },
+    {
+      "text": "in every 10,000 years.",
+      "start": 1106.32,
+      "duration": 4.64
+    },
+    {
+      "text": "Okay, I'm happy with that. Are you happy",
+      "start": 1109.56,
+      "duration": 2.8
+    },
+    {
+      "text": "with that? Like, if that was if that was",
+      "start": 1110.96,
+      "duration": 2.16
+    },
+    {
+      "text": "actually true?",
+      "start": 1112.36,
+      "duration": 1.88
+    },
+    {
+      "text": ">> Yeah, I mean, it sound it sounds",
+      "start": 1113.12,
+      "duration": 1.84
+    },
+    {
+      "text": "reasonable.",
+      "start": 1114.24,
+      "duration": 3.52
+    },
+    {
+      "text": ">> Except, Spencer says that there are 99",
+      "start": 1114.96,
+      "duration": 5.2
+    },
+    {
+      "text": "reactors in the US, each with their own",
+      "start": 1117.76,
+      "duration": 5.8
+    },
+    {
+      "text": "risk assessments. 99 reactors with 99",
+      "start": 1120.16,
+      "duration": 5.4
+    },
+    {
+      "text": "problems? Spencer says, \"Those bad for",
+      "start": 1123.56,
+      "duration": 2.92
+    },
+    {
+      "text": "you, son.\"",
+      "start": 1125.56,
+      "duration": 4.04
+    },
+    {
+      "text": ">> So, once every 10,000 years for an",
+      "start": 1126.48,
+      "duration": 4.48
+    },
+    {
+      "text": "individual",
+      "start": 1129.6,
+      "duration": 3.32
+    },
+    {
+      "text": "um, reactor, and therefore once every",
+      "start": 1130.96,
+      "duration": 4.32
+    },
+    {
+      "text": "100 years for the US fleet.",
+      "start": 1132.92,
+      "duration": 5.16
+    },
+    {
+      "text": ">> But, Spencer says it's hard to know how",
+      "start": 1135.28,
+      "duration": 6.04
+    },
+    {
+      "text": "much we can trust these figures, because",
+      "start": 1138.08,
+      "duration": 6.72
+    },
+    {
+      "text": "these PSAs, they can miss things. In",
+      "start": 1141.32,
+      "duration": 4.76
+    },
+    {
+      "text": "fact,",
+      "start": 1144.8,
+      "duration": 2.96
+    },
+    {
+      "text": "they can miss a lot of things.",
+      "start": 1146.08,
+      "duration": 4.88
+    },
+    {
+      "text": ">> In between 2000 and 2010, 30% of",
+      "start": 1147.76,
+      "duration": 5.64
+    },
+    {
+      "text": "experienced events were not captured.",
+      "start": 1150.96,
+      "duration": 3.24
+    },
+    {
+      "text": ">> 30%?",
+      "start": 1153.4,
+      "duration": 2.32
+    },
+    {
+      "text": ">> 30%.",
+      "start": 1154.2,
+      "duration": 3.52
+    },
+    {
+      "text": "So, and those are These are events that",
+      "start": 1155.72,
+      "duration": 4.8
+    },
+    {
+      "text": "could be seen as having real safety",
+      "start": 1157.72,
+      "duration": 4.68
+    },
+    {
+      "text": "relevance. So, they weren't They were",
+      "start": 1160.52,
+      "duration": 5.44
+    },
+    {
+      "text": "not themselves core melt events, but",
+      "start": 1162.4,
+      "duration": 5.36
+    },
+    {
+      "text": "they're so-called precursors.",
+      "start": 1165.96,
+      "duration": 3.92
+    },
+    {
+      "text": ">> And that 30% is from the Nuclear",
+      "start": 1167.76,
+      "duration": 5.0
+    },
+    {
+      "text": "Regulatory Commission, or the NRC. And",
+      "start": 1169.88,
+      "duration": 5.64
+    },
+    {
+      "text": "in some of those cases, the events were",
+      "start": 1172.76,
+      "duration": 6.4
+    },
+    {
+      "text": "small, but some were pretty big. Like,",
+      "start": 1175.52,
+      "duration": 5.68
+    },
+    {
+      "text": "there was this time at a plant in South",
+      "start": 1179.16,
+      "duration": 5.4
+    },
+    {
+      "text": "Carolina in 2010 where an electric cable",
+      "start": 1181.2,
+      "duration": 6.28
+    },
+    {
+      "text": "failed, which set off a fire. And an NRC",
+      "start": 1184.56,
+      "duration": 5.6
+    },
+    {
+      "text": "report said that the crew failed to,",
+      "start": 1187.48,
+      "duration": 6.4
+    },
+    {
+      "text": "quote, \"properly control the plant.\" End",
+      "start": 1190.16,
+      "duration": 5.04
+    },
+    {
+      "text": "quote.",
+      "start": 1193.88,
+      "duration": 3.08
+    },
+    {
+      "text": "Interestingly, we actually have some",
+      "start": 1195.2,
+      "duration": 4.0
+    },
+    {
+      "text": "audio of the workers at that time.",
+      "start": 1196.96,
+      "duration": 3.96
+    },
+    {
+      "text": ">> Who would have thought a nuclear reactor",
+      "start": 1199.2,
+      "duration": 3.36
+    },
+    {
+      "text": "would be so complicated?",
+      "start": 1200.92,
+      "duration": 3.44
+    },
+    {
+      "text": ">> 5 minutes before critical mass.",
+      "start": 1202.56,
+      "duration": 3.04
+    },
+    {
+      "text": ">> Critical what?",
+      "start": 1204.36,
+      "duration": 3.68
+    },
+    {
+      "text": ">> And sometimes these PSAs don't just miss",
+      "start": 1205.6,
+      "duration": 5.24
+    },
+    {
+      "text": "the near misses. Sometimes, they're",
+      "start": 1208.04,
+      "duration": 4.6
+    },
+    {
+      "text": "astoundingly off.",
+      "start": 1210.84,
+      "duration": 3.56
+    },
+    {
+      "text": ">> For Fukushima, they said that a core",
+      "start": 1212.64,
+      "duration": 3.24
+    },
+    {
+      "text": "damage was a one in a million year",
+      "start": 1214.4,
+      "duration": 2.72
+    },
+    {
+      "text": "event.",
+      "start": 1215.88,
+      "duration": 2.8
+    },
+    {
+      "text": "Um, but then, of course, three core",
+      "start": 1217.12,
+      "duration": 3.44
+    },
+    {
+      "text": "damages happened at Fukushima. So, in",
+      "start": 1218.68,
+      "duration": 3.24
+    },
+    {
+      "text": "that case, it's it's due to a poor",
+      "start": 1220.56,
+      "duration": 2.16
+    },
+    {
+      "text": "analysis.",
+      "start": 1221.92,
+      "duration": 4.6
+    },
+    {
+      "text": ">> A poor analysis. Yeah. Cuz ultimately,",
+      "start": 1222.72,
+      "duration": 5.92
+    },
+    {
+      "text": "they didn't consider the idea of a",
+      "start": 1226.52,
+      "duration": 5.64
+    },
+    {
+      "text": "massive earthquake and tsunami.",
+      "start": 1228.64,
+      "duration": 6.0
+    },
+    {
+      "text": "But here's the thing. Even if you know",
+      "start": 1232.16,
+      "duration": 5.24
+    },
+    {
+      "text": "the effects of a natural disaster, some",
+      "start": 1234.64,
+      "duration": 5.52
+    },
+    {
+      "text": "things are just so bloody tricky to",
+      "start": 1237.4,
+      "duration": 4.92
+    },
+    {
+      "text": "predict. Say if we were spitballing",
+      "start": 1240.16,
+      "duration": 4.0
+    },
+    {
+      "text": "things that go wrong, like one of the",
+      "start": 1242.32,
+      "duration": 3.88
+    },
+    {
+      "text": "things you think is, all right, Mary",
+      "start": 1244.16,
+      "duration": 4.4
+    },
+    {
+      "text": "forgets to turn on the light. Like, how",
+      "start": 1246.2,
+      "duration": 4.6
+    },
+    {
+      "text": "much can they include human error into",
+      "start": 1248.56,
+      "duration": 3.24
+    },
+    {
+      "text": "their analysis?",
+      "start": 1250.8,
+      "duration": 3.08
+    },
+    {
+      "text": ">> Well, it's difficult, right? I mean, so",
+      "start": 1251.8,
+      "duration": 3.92
+    },
+    {
+      "text": "if you think of Fukushima, they lost all",
+      "start": 1253.88,
+      "duration": 3.24
+    },
+    {
+      "text": "offsite power.",
+      "start": 1255.72,
+      "duration": 2.96
+    },
+    {
+      "text": "Um, and they were in a blacked-out",
+      "start": 1257.12,
+      "duration": 4.28
+    },
+    {
+      "text": "control room without any information.",
+      "start": 1258.68,
+      "duration": 4.92
+    },
+    {
+      "text": "Um, and they were wearing, you know,",
+      "start": 1261.4,
+      "duration": 4.8
+    },
+    {
+      "text": "anti-contamination gear, and the the",
+      "start": 1263.6,
+      "duration": 5.2
+    },
+    {
+      "text": "site was covered in in debris and",
+      "start": 1266.2,
+      "duration": 4.76
+    },
+    {
+      "text": "flooded and so on. So, it's it's clearly",
+      "start": 1268.8,
+      "duration": 4.92
+    },
+    {
+      "text": "extremely difficult to to model human",
+      "start": 1270.96,
+      "duration": 6.24
+    },
+    {
+      "text": "reliability in such situations.",
+      "start": 1273.72,
+      "duration": 5.32
+    },
+    {
+      "text": ">> Conclusion. According to nuclear power",
+      "start": 1277.2,
+      "duration": 4.16
+    },
+    {
+      "text": "plants in the US, they can only operate",
+      "start": 1279.04,
+      "duration": 4.6
+    },
+    {
+      "text": "if their risk analysis says that each",
+      "start": 1281.36,
+      "duration": 4.48
+    },
+    {
+      "text": "reactor they've got will have a big",
+      "start": 1283.64,
+      "duration": 4.68
+    },
+    {
+      "text": "accident no more than once in every",
+      "start": 1285.84,
+      "duration": 5.92
+    },
+    {
+      "text": "100,000 years and a smaller accident",
+      "start": 1288.32,
+      "duration": 7.284
+    },
+    {
+      "text": "once in every 10,000 years.",
+      "start": 1291.76,
+      "duration": 5.12
+    },
+    {
+      "text": ">> [music]",
+      "start": 1295.604,
+      "duration": 3.476
+    },
+    {
+      "text": ">> But, it's really hard to know how much",
+      "start": 1296.88,
+      "duration": 4.72
+    },
+    {
+      "text": "we can trust these numbers. If we look",
+      "start": 1299.08,
+      "duration": 5.2
+    },
+    {
+      "text": "historically, we know that these serious",
+      "start": 1301.6,
+      "duration": 5.2
+    },
+    {
+      "text": "accidents have happened. And Spencer",
+      "start": 1304.28,
+      "duration": 4.36
+    },
+    {
+      "text": "knows that it can be really hard to",
+      "start": 1306.8,
+      "duration": 4.16
+    },
+    {
+      "text": "recover once trust is broken.",
+      "start": 1308.64,
+      "duration": 4.04
+    },
+    {
+      "text": ">> in safety culture.",
+      "start": 1310.96,
+      "duration": 4.88
+    },
+    {
+      "text": "Um just like in in a relationship, um",
+      "start": 1312.68,
+      "duration": 4.64
+    },
+    {
+      "text": "you have to be",
+      "start": 1315.84,
+      "duration": 4.04
+    },
+    {
+      "text": "open about the possibility that things",
+      "start": 1317.32,
+      "duration": 5.16
+    },
+    {
+      "text": "could go wrong, right? Like you're with",
+      "start": 1319.88,
+      "duration": 4.28
+    },
+    {
+      "text": "your girlfriend, your wife and she says,",
+      "start": 1322.48,
+      "duration": 4.16
+    },
+    {
+      "text": "you know, promise me that you'll never",
+      "start": 1324.16,
+      "duration": 3.68
+    },
+    {
+      "text": "you'll never hurt me and you'll never do",
+      "start": 1326.64,
+      "duration": 2.56
+    },
+    {
+      "text": "anything wrong. And of course, the",
+      "start": 1327.84,
+      "duration": 3.52
+    },
+    {
+      "text": "easiest thing to say is that",
+      "start": 1329.2,
+      "duration": 3.84
+    },
+    {
+      "text": "you promise, right? It's It's",
+      "start": 1331.36,
+      "duration": 3.44
+    },
+    {
+      "text": "impossible. You love her and you could",
+      "start": 1333.04,
+      "duration": 4.24
+    },
+    {
+      "text": "never do that. And then maybe you start",
+      "start": 1334.8,
+      "duration": 3.84
+    },
+    {
+      "text": "putting yourself in situations you",
+      "start": 1337.28,
+      "duration": 2.84
+    },
+    {
+      "text": "shouldn't and then before you know it,",
+      "start": 1338.64,
+      "duration": 2.44
+    },
+    {
+      "text": "well,",
+      "start": 1340.12,
+      "duration": 2.72
+    },
+    {
+      "text": "you know, you're in trouble.",
+      "start": 1341.08,
+      "duration": 3.64
+    },
+    {
+      "text": "And it's very difficult to maybe to",
+      "start": 1342.84,
+      "duration": 3.52
+    },
+    {
+      "text": "regain trust after that.",
+      "start": 1344.72,
+      "duration": 3.56
+    },
+    {
+      "text": ">> It's true. Once you've cheated on",
+      "start": 1346.36,
+      "duration": 3.6
+    },
+    {
+      "text": "someone, it's really hard for them to",
+      "start": 1348.28,
+      "duration": 4.32
+    },
+    {
+      "text": "trust nuclear power. After the break,",
+      "start": 1349.96,
+      "duration": 5.0
+    },
+    {
+      "text": "we're looking at the health risks. What",
+      "start": 1352.6,
+      "duration": 5.52
+    },
+    {
+      "text": "happens if something does go wrong? Like",
+      "start": 1354.96,
+      "duration": 5.24
+    },
+    {
+      "text": "what are your chances of getting cancer",
+      "start": 1358.12,
+      "duration": 7.08
+    },
+    {
+      "text": "and even dying from radiation exposure?",
+      "start": 1360.2,
+      "duration": 5.0
+    },
+    {
+      "text": "Welcome back. So, we've talked about how",
+      "start": 1371.48,
+      "duration": 4.68
+    },
+    {
+      "text": "nuclear power can go wrong, but what",
+      "start": 1373.48,
+      "duration": 4.64
+    },
+    {
+      "text": "does that mean for the people who live",
+      "start": 1376.16,
+      "duration": 5.48
+    },
+    {
+      "text": "nearby? Yes, if you live near a nuclear",
+      "start": 1378.12,
+      "duration": 5.84
+    },
+    {
+      "text": "power station during a meltdown and",
+      "start": 1381.64,
+      "duration": 4.56
+    },
+    {
+      "text": "radioactive particles start escaping",
+      "start": 1383.96,
+      "duration": 7.32
+    },
+    {
+      "text": "into the air, how worried should you be?",
+      "start": 1386.2,
+      "duration": 7.0
+    },
+    {
+      "text": "Now, the biggest [music] concern is",
+      "start": 1391.28,
+      "duration": 4.0
+    },
+    {
+      "text": "cancer. And that's because as we",
+      "start": 1393.2,
+      "duration": 4.16
+    },
+    {
+      "text": "mentioned, the radiation released during",
+      "start": 1395.28,
+      "duration": 4.68
+    },
+    {
+      "text": "a meltdown can break [music] apart DNA,",
+      "start": 1397.36,
+      "duration": 5.92
+    },
+    {
+      "text": "which could turn a cell cancerous.",
+      "start": 1399.96,
+      "duration": 4.72
+    },
+    {
+      "text": "Now, this is different from the",
+      "start": 1403.28,
+      "duration": 3.4
+    },
+    {
+      "text": "radiation that your phone or microwave",
+      "start": 1404.68,
+      "duration": 4.96
+    },
+    {
+      "text": "emits. Radiation from a nuclear meltdown",
+      "start": 1406.68,
+      "duration": 5.84
+    },
+    {
+      "text": "is much more dangerous. And the feeling",
+      "start": 1409.64,
+      "duration": 6.0
+    },
+    {
+      "text": "is the stakes are high.",
+      "start": 1412.52,
+      "duration": 5.04
+    },
+    {
+      "text": ">> Radiation from any source can [music]",
+      "start": 1415.64,
+      "duration": 6.0
+    },
+    {
+      "text": "attack the thyroid, the skin, the lungs,",
+      "start": 1417.56,
+      "duration": 6.52
+    },
+    {
+      "text": "the spleen, the liver,",
+      "start": 1421.64,
+      "duration": 3.64
+    },
+    {
+      "text": "the kidneys, [music]",
+      "start": 1424.08,
+      "duration": 4.2
+    },
+    {
+      "text": "the bone, the muscle, the reproductive",
+      "start": 1425.28,
+      "duration": 3.72
+    },
+    {
+      "text": "organs.",
+      "start": 1428.28,
+      "duration": 2.48
+    },
+    {
+      "text": ">> But here's the question that really",
+      "start": 1429.0,
+      "duration": 4.04
+    },
+    {
+      "text": "matters. How much does your risk of",
+      "start": 1430.76,
+      "duration": 4.88
+    },
+    {
+      "text": "cancer rise if you live near Chernobyl",
+      "start": 1433.04,
+      "duration": 5.04
+    },
+    {
+      "text": "or Fukushima or the next nuclear",
+      "start": 1435.64,
+      "duration": 5.56
+    },
+    {
+      "text": "meltdown site?",
+      "start": 1438.08,
+      "duration": 3.12
+    },
+    {
+      "text": "One way we can [music] try to predict",
+      "start": 1441.64,
+      "duration": 3.56
+    },
+    {
+      "text": "the dangers of a meltdown is to follow",
+      "start": 1443.12,
+      "duration": 4.12
+    },
+    {
+      "text": "people who lived around the site of one",
+      "start": 1445.2,
+      "duration": 4.986
+    },
+    {
+      "text": "to see if their rates of cancer rise.",
+      "start": 1447.24,
+      "duration": 2.96
+    },
+    {
+      "text": ">> [music]",
+      "start": 1450.186,
+      "duration": 2.974
+    },
+    {
+      "text": ">> And scientists did exactly that in",
+      "start": 1450.2,
+      "duration": 4.571
+    },
+    {
+      "text": "Chernobyl.",
+      "start": 1453.16,
+      "duration": 1.84
+    },
+    {
+      "text": ">> [snorts]",
+      "start": 1454.771,
+      "duration": 3.029
+    },
+    {
+      "text": ">> The Chernobyl meltdown remains the worst",
+      "start": 1455.0,
+      "duration": 6.08
+    },
+    {
+      "text": "nuclear accident in history. And yet,",
+      "start": 1457.8,
+      "duration": 5.12
+    },
+    {
+      "text": "when scientists looked at the rates of",
+      "start": 1461.08,
+      "duration": 4.08
+    },
+    {
+      "text": "cancer in hundreds of thousands of",
+      "start": 1462.92,
+      "duration": 4.76
+    },
+    {
+      "text": "people living in the affected areas,",
+      "start": 1465.16,
+      "duration": 5.48
+    },
+    {
+      "text": "they found only one type of cancer",
+      "start": 1467.68,
+      "duration": 6.84
+    },
+    {
+      "text": "spiked. Thyroid cancer. More than 6,000",
+      "start": 1470.64,
+      "duration": 5.8
+    },
+    {
+      "text": "people exposed to radiation from",
+      "start": 1474.52,
+      "duration": 3.96
+    },
+    {
+      "text": "Chernobyl were diagnosed with thyroid",
+      "start": 1476.44,
+      "duration": 4.72
+    },
+    {
+      "text": "cancer. But still, when you look at the",
+      "start": 1478.48,
+      "duration": 5.04
+    },
+    {
+      "text": "bigger cancer picture, a report from the",
+      "start": 1481.16,
+      "duration": 6.4
+    },
+    {
+      "text": "United Nations said, quote, \"There is no",
+      "start": 1483.52,
+      "duration": 6.52
+    },
+    {
+      "text": "scientific evidence of increases in",
+      "start": 1487.56,
+      "duration": 5.68
+    },
+    {
+      "text": "overall cancer.\" End quote. And another",
+      "start": 1490.04,
+      "duration": 4.72
+    },
+    {
+      "text": "report from the National Academy of",
+      "start": 1493.24,
+      "duration": 4.28
+    },
+    {
+      "text": "Sciences found the same thing.",
+      "start": 1494.76,
+      "duration": 6.44
+    },
+    {
+      "text": "So, why is thyroid cancer spiking? Well,",
+      "start": 1497.52,
+      "duration": 6.16
+    },
+    {
+      "text": "because a lot of radioactive iodine gets",
+      "start": 1501.2,
+      "duration": 4.88
+    },
+    {
+      "text": "released from a nuclear meltdown, and",
+      "start": 1503.68,
+      "duration": 5.04
+    },
+    {
+      "text": "the thyroid needs iodine. It'll absorb",
+      "start": 1506.08,
+      "duration": 5.88
+    },
+    {
+      "text": "it whether it's radioactive or not.",
+      "start": 1508.72,
+      "duration": 5.76
+    },
+    {
+      "text": "But, there's more to the story because",
+      "start": 1511.96,
+      "duration": 4.52
+    },
+    {
+      "text": "many scientists actually think that",
+      "start": 1514.48,
+      "duration": 4.68
+    },
+    {
+      "text": "thyroid cancer isn't the only cancer",
+      "start": 1516.48,
+      "duration": 4.92
+    },
+    {
+      "text": "risk after a meltdown.",
+      "start": 1519.16,
+      "duration": 5.12
+    },
+    {
+      "text": "Scientists like Jonathan Samet.",
+      "start": 1521.4,
+      "duration": 5.24
+    },
+    {
+      "text": "And we can trust him because he told us",
+      "start": 1524.28,
+      "duration": 4.32
+    },
+    {
+      "text": ">> I promise not to create any alternative",
+      "start": 1526.64,
+      "duration": 2.802
+    },
+    {
+      "text": "facts.",
+      "start": 1528.6,
+      "duration": 2.12
+    },
+    {
+      "text": ">> [laughter]",
+      "start": 1529.442,
+      "duration": 3.518
+    },
+    {
+      "text": ">> That would be great. Also, because he's",
+      "start": 1530.72,
+      "duration": 3.44
+    },
+    {
+      "text": "the chair of the Department of",
+      "start": 1532.96,
+      "duration": 3.0
+    },
+    {
+      "text": "Preventative Medicine at the University",
+      "start": 1534.16,
+      "duration": 4.32
+    },
+    {
+      "text": "of Southern California in Los Angeles,",
+      "start": 1535.96,
+      "duration": 4.92
+    },
+    {
+      "text": "and he's done a ton of research on the",
+      "start": 1538.48,
+      "duration": 5.48
+    },
+    {
+      "text": "health effects of nuclear radiation.",
+      "start": 1540.88,
+      "duration": 5.12
+    },
+    {
+      "text": "Jonathan thinks that the reason that",
+      "start": 1543.96,
+      "duration": 4.16
+    },
+    {
+      "text": "more cancers aren't showing up in these",
+      "start": 1546.0,
+      "duration": 3.76
+    },
+    {
+      "text": "large studies, which are called",
+      "start": 1548.12,
+      "duration": 4.2
+    },
+    {
+      "text": "epidemiological studies, is because he",
+      "start": 1549.76,
+      "duration": 4.64
+    },
+    {
+      "text": "thinks the risk of cancer from a",
+      "start": 1552.32,
+      "duration": 3.48
+    },
+    {
+      "text": "meltdown",
+      "start": 1554.4,
+      "duration": 3.12
+    },
+    {
+      "text": "is kind of small.",
+      "start": 1555.8,
+      "duration": 2.64
+    },
+    {
+      "text": "Well,",
+      "start": 1557.52,
+      "duration": 3.2
+    },
+    {
+      "text": ">> it's small enough that it's unlikely to",
+      "start": 1558.44,
+      "duration": 3.52
+    },
+    {
+      "text": "be",
+      "start": 1560.72,
+      "duration": 4.16
+    },
+    {
+      "text": "detected by conventional epidemiological",
+      "start": 1561.96,
+      "duration": 3.92
+    },
+    {
+      "text": "studies.",
+      "start": 1564.88,
+      "duration": 3.12
+    },
+    {
+      "text": ">> So, what Jonathan means here is that",
+      "start": 1565.88,
+      "duration": 5.16
+    },
+    {
+      "text": "yes, the cancer risk is small, but that",
+      "start": 1568.0,
+      "duration": 5.36
+    },
+    {
+      "text": "doesn't mean it's nonexistent. You can",
+      "start": 1571.04,
+      "duration": 4.2
+    },
+    {
+      "text": "think about it like this.",
+      "start": 1573.36,
+      "duration": 3.72
+    },
+    {
+      "text": "Take leukemia.",
+      "start": 1575.24,
+      "duration": 3.88
+    },
+    {
+      "text": "Before the Chernobyl accident in the",
+      "start": 1577.08,
+      "duration": 4.92
+    },
+    {
+      "text": "region, roughly two in every 100,000",
+      "start": 1579.12,
+      "duration": 5.92
+    },
+    {
+      "text": "people were diagnosed with it each year.",
+      "start": 1582.0,
+      "duration": 6.28
+    },
+    {
+      "text": "So, even if the risk of leukemia rose by",
+      "start": 1585.04,
+      "duration": 6.68
+    },
+    {
+      "text": "like 10% because of Chernobyl, we might",
+      "start": 1588.28,
+      "duration": 5.8
+    },
+    {
+      "text": "not detect it because these types of",
+      "start": 1591.72,
+      "duration": 4.64
+    },
+    {
+      "text": "studies just aren't sensitive enough to",
+      "start": 1594.08,
+      "duration": 3.88
+    },
+    {
+      "text": "pick up on it.",
+      "start": 1596.36,
+      "duration": 4.04
+    },
+    {
+      "text": "So, what does Jonathan think these",
+      "start": 1597.96,
+      "duration": 4.76
+    },
+    {
+      "text": "studies aren't picking up on?",
+      "start": 1600.4,
+      "duration": 4.48
+    },
+    {
+      "text": "Well, to help figure this out, he looks",
+      "start": 1602.72,
+      "duration": 3.88
+    },
+    {
+      "text": "at other ways that people have been",
+      "start": 1604.88,
+      "duration": 4.44
+    },
+    {
+      "text": "exposed to radiation, including nuclear",
+      "start": 1606.6,
+      "duration": 4.8
+    },
+    {
+      "text": "bomb survivors, people who've had a lot",
+      "start": 1609.32,
+      "duration": 4.48
+    },
+    {
+      "text": "of x-rays, as well as animal studies",
+      "start": 1611.4,
+      "duration": 4.88
+    },
+    {
+      "text": "where animals get exposed to radiation.",
+      "start": 1613.8,
+      "duration": 3.96
+    },
+    {
+      "text": "And from this, he believes that",
+      "start": 1616.28,
+      "duration": 3.84
+    },
+    {
+      "text": "radiation can cause more cancers than",
+      "start": 1617.76,
+      "duration": 4.68
+    },
+    {
+      "text": "the large epidemiological studies can",
+      "start": 1620.12,
+      "duration": 3.08
+    },
+    {
+      "text": "show.",
+      "start": 1622.44,
+      "duration": 2.24
+    },
+    {
+      "text": ">> I think these are",
+      "start": 1623.2,
+      "duration": 3.08
+    },
+    {
+      "text": "helpful estimates, and and they're based",
+      "start": 1624.68,
+      "duration": 4.28
+    },
+    {
+      "text": "on a pretty robust body of science at",
+      "start": 1626.28,
+      "duration": 3.64
+    },
+    {
+      "text": "this point.",
+      "start": 1628.96,
+      "duration": 3.32
+    },
+    {
+      "text": ">> From all this work, Jonathan says that",
+      "start": 1629.92,
+      "duration": 4.36
+    },
+    {
+      "text": "we know that the more radiation you're",
+      "start": 1632.28,
+      "duration": 4.56
+    },
+    {
+      "text": "exposed to, the higher your risk of all",
+      "start": 1634.28,
+      "duration": 4.72
+    },
+    {
+      "text": "kinds of cancers.",
+      "start": 1636.84,
+      "duration": 2.84
+    },
+    {
+      "text": "But,",
+      "start": 1639.0,
+      "duration": 3.08
+    },
+    {
+      "text": ">> as you go to lower and lower levels,",
+      "start": 1639.68,
+      "duration": 4.8
+    },
+    {
+      "text": "there's increasing uncertainty.",
+      "start": 1642.08,
+      "duration": 4.56
+    },
+    {
+      "text": ">> Despite the uncertainty, it seems like",
+      "start": 1644.48,
+      "duration": 4.56
+    },
+    {
+      "text": "the risk of getting cancer based on the",
+      "start": 1646.64,
+      "duration": 5.48
+    },
+    {
+      "text": "meltdowns we've had so far has been",
+      "start": 1649.04,
+      "duration": 6.24
+    },
+    {
+      "text": "surprisingly small. Well, it surprised",
+      "start": 1652.12,
+      "duration": 6.72
+    },
+    {
+      "text": "me. If I lived in Fukushima, what is the",
+      "start": 1655.28,
+      "duration": 6.48
+    },
+    {
+      "text": "likelihood that I will get thyroid",
+      "start": 1658.84,
+      "duration": 3.96
+    },
+    {
+      "text": "cancer?",
+      "start": 1661.76,
+      "duration": 1.96
+    },
+    {
+      "text": ">> Well,",
+      "start": 1662.8,
+      "duration": 2.64
+    },
+    {
+      "text": "you know, it's not a it's not a question",
+      "start": 1663.72,
+      "duration": 3.12
+    },
+    {
+      "text": "for which we",
+      "start": 1665.44,
+      "duration": 5.28
+    },
+    {
+      "text": "yet have the answer, but assuming what",
+      "start": 1666.84,
+      "duration": 7.44
+    },
+    {
+      "text": "we know about doses delivered to the",
+      "start": 1670.72,
+      "duration": 5.44
+    },
+    {
+      "text": "population, then I'm just going to use",
+      "start": 1674.28,
+      "duration": 3.32
+    },
+    {
+      "text": "the word relatively low have been",
+      "start": 1676.16,
+      "duration": 4.04
+    },
+    {
+      "text": ">> you say you said relatively low, was it?",
+      "start": 1677.6,
+      "duration": 4.8
+    },
+    {
+      "text": ">> I said I said relatively low, but I I",
+      "start": 1680.2,
+      "duration": 4.08
+    },
+    {
+      "text": "don't think we have, you know, in a",
+      "start": 1682.4,
+      "duration": 3.0
+    },
+    {
+      "text": "sense,",
+      "start": 1684.28,
+      "duration": 4.28
+    },
+    {
+      "text": "a vocabulary. So, some one person says",
+      "start": 1685.4,
+      "duration": 4.84
+    },
+    {
+      "text": "minimal risk, perhaps that's somebody",
+      "start": 1688.56,
+      "duration": 3.44
+    },
+    {
+      "text": "else's unacceptable risk.",
+      "start": 1690.24,
+      "duration": 3.76
+    },
+    {
+      "text": ">> Jonathan recently wrote a report which",
+      "start": 1692.0,
+      "duration": 3.8
+    },
+    {
+      "text": "brought together estimates of how many",
+      "start": 1694.0,
+      "duration": 4.0
+    },
+    {
+      "text": "more people will die from cancer as a",
+      "start": 1695.8,
+      "duration": 4.2
+    },
+    {
+      "text": "result of Fukushima.",
+      "start": 1698.0,
+      "duration": 3.56
+    },
+    {
+      "text": "And the calculations are saying that",
+      "start": 1700.0,
+      "duration": 4.0
+    },
+    {
+      "text": "there would be roughly a thousand extra",
+      "start": 1701.56,
+      "duration": 5.4
+    },
+    {
+      "text": "cancer deaths, and perhaps some thousand",
+      "start": 1704.0,
+      "duration": 6.2
+    },
+    {
+      "text": "more non-fatal cancers. Keep in mind,",
+      "start": 1706.96,
+      "duration": 5.16
+    },
+    {
+      "text": "the research was considering the health",
+      "start": 1710.2,
+      "duration": 4.48
+    },
+    {
+      "text": "of some 1 million people in the area",
+      "start": 1712.12,
+      "duration": 5.04
+    },
+    {
+      "text": "that were exposed to radiation.",
+      "start": 1714.68,
+      "duration": 4.08
+    },
+    {
+      "text": "But, Jonathan said that we shouldn't",
+      "start": 1717.16,
+      "duration": 3.44
+    },
+    {
+      "text": "take these numbers as gospel. They're",
+      "start": 1718.76,
+      "duration": 3.76
+    },
+    {
+      "text": "estimates, and it's just too soon to",
+      "start": 1720.6,
+      "duration": 4.4
+    },
+    {
+      "text": "tell.",
+      "start": 1722.52,
+      "duration": 2.48
+    },
+    {
+      "text": "Conclusion. [music]",
+      "start": 1725.72,
+      "duration": 2.68
+    },
+    {
+      "text": "The risk of cancer from a nuclear",
+      "start": 1726.72,
+      "duration": 4.52
+    },
+    {
+      "text": "meltdown isn't clear-cut.",
+      "start": 1728.4,
+      "duration": 4.76
+    },
+    {
+      "text": "And because the risk is actually",
+      "start": 1731.24,
+      "duration": 4.24
+    },
+    {
+      "text": "relatively low, it often [music] can't",
+      "start": 1733.16,
+      "duration": 5.48
+    },
+    {
+      "text": "be picked up in big population studies.",
+      "start": 1735.48,
+      "duration": 5.48
+    },
+    {
+      "text": "Still, the number of estimated cancer",
+      "start": 1738.64,
+      "duration": 6.28
+    },
+    {
+      "text": "deaths from Fukushima is around 1,000.",
+      "start": 1740.96,
+      "duration": 7.08
+    },
+    {
+      "text": "So, even when everything is going fine",
+      "start": 1744.92,
+      "duration": 6.0
+    },
+    {
+      "text": "at a plant, no meltdown, what about the",
+      "start": 1748.04,
+      "duration": 6.0
+    },
+    {
+      "text": "health of the workers?",
+      "start": 1750.92,
+      "duration": 5.2
+    },
+    {
+      "text": "Well, when we were at the plant, we met",
+      "start": 1754.04,
+      "duration": 4.84
+    },
+    {
+      "text": "a man named Seth who scans anyone who",
+      "start": 1756.12,
+      "duration": 4.16
+    },
+    {
+      "text": "works with radiation.",
+      "start": 1758.88,
+      "duration": 2.72
+    },
+    {
+      "text": ">> The radiation workers, we call them rad",
+      "start": 1760.28,
+      "duration": 1.92
+    },
+    {
+      "text": "workers.",
+      "start": 1761.6,
+      "duration": 2.64
+    },
+    {
+      "text": ">> Seth oversees the machines that are used",
+      "start": 1762.2,
+      "duration": 4.88
+    },
+    {
+      "text": "to scan rad workers and us to make sure",
+      "start": 1764.24,
+      "duration": 4.6
+    },
+    {
+      "text": "that they don't have radiation on them",
+      "start": 1767.08,
+      "duration": 2.72
+    },
+    {
+      "text": "when they leave.",
+      "start": 1768.84,
+      "duration": 3.08
+    },
+    {
+      "text": ">> Seth, what's that What's that container",
+      "start": 1769.8,
+      "duration": 3.52
+    },
+    {
+      "text": "there?",
+      "start": 1771.92,
+      "duration": 3.84
+    },
+    {
+      "text": ">> So, you the big phone booth-looking",
+      "start": 1773.32,
+      "duration": 4.84
+    },
+    {
+      "text": "thing? That's a portal a personal",
+      "start": 1775.76,
+      "duration": 2.84
+    },
+    {
+      "text": "container",
+      "start": 1778.16,
+      "duration": 2.48
+    },
+    {
+      "text": ">> A portal? For what?",
+      "start": 1778.6,
+      "duration": 3.68
+    },
+    {
+      "text": ">> To the other side. A personal",
+      "start": 1780.64,
+      "duration": 4.44
+    },
+    {
+      "text": "contamination monitor. So, you're going",
+      "start": 1782.28,
+      "duration": 4.2
+    },
+    {
+      "text": "to step into one of those and it's",
+      "start": 1785.08,
+      "duration": 3.2
+    },
+    {
+      "text": "basically going to check your whole body",
+      "start": 1786.48,
+      "duration": 3.0
+    },
+    {
+      "text": "for contamination.",
+      "start": 1788.28,
+      "duration": 3.36
+    },
+    {
+      "text": ">> And Seth said that all of these checks",
+      "start": 1789.48,
+      "duration": 4.84
+    },
+    {
+      "text": "made him feel safe to be at work.",
+      "start": 1791.64,
+      "duration": 4.04
+    },
+    {
+      "text": ">> What does your family think? Do they",
+      "start": 1794.32,
+      "duration": 2.96
+    },
+    {
+      "text": "worry about you working here?",
+      "start": 1795.68,
+      "duration": 3.76
+    },
+    {
+      "text": ">> No, my wife actually works here, too.",
+      "start": 1797.28,
+      "duration": 3.0
+    },
+    {
+      "text": ">> Did you meet here?",
+      "start": 1799.44,
+      "duration": 1.44
+    },
+    {
+      "text": ">> I did.",
+      "start": 1800.28,
+      "duration": 2.32
+    },
+    {
+      "text": ">> So, she So, she doesn't worry?",
+      "start": 1800.88,
+      "duration": 2.76
+    },
+    {
+      "text": ">> No.",
+      "start": 1802.6,
+      "duration": 3.4
+    },
+    {
+      "text": ">> So, should they be worried?",
+      "start": 1803.64,
+      "duration": 4.64
+    },
+    {
+      "text": "Well, under normal working conditions,",
+      "start": 1806.0,
+      "duration": 4.8
+    },
+    {
+      "text": "rad workers are often exposed to very,",
+      "start": 1808.28,
+      "duration": 5.36
+    },
+    {
+      "text": "very low doses of radiation, if any, and",
+      "start": 1810.8,
+      "duration": 5.08
+    },
+    {
+      "text": "that happens over years and years and",
+      "start": 1813.64,
+      "duration": 5.08
+    },
+    {
+      "text": "years, which makes it very difficult to",
+      "start": 1815.88,
+      "duration": 5.48
+    },
+    {
+      "text": "study their risk of cancer. And the",
+      "start": 1818.72,
+      "duration": 4.8
+    },
+    {
+      "text": "frustrating thing is that different",
+      "start": 1821.36,
+      "duration": 5.68
+    },
+    {
+      "text": "studies find different things. A 2015",
+      "start": 1823.52,
+      "duration": 6.36
+    },
+    {
+      "text": "study of more than 300,000 workers in",
+      "start": 1827.04,
+      "duration": 4.88
+    },
+    {
+      "text": "the US, the UK, and France who were",
+      "start": 1829.88,
+      "duration": 5.08
+    },
+    {
+      "text": "followed for 30 years found that nuclear",
+      "start": 1831.92,
+      "duration": 5.44
+    },
+    {
+      "text": "workers did have a slightly increased",
+      "start": 1834.96,
+      "duration": 5.6
+    },
+    {
+      "text": "risk of cancer. But, other studies",
+      "start": 1837.36,
+      "duration": 5.68
+    },
+    {
+      "text": "haven't found that. It's all pretty",
+      "start": 1840.56,
+      "duration": 3.88
+    },
+    {
+      "text": "unclear.",
+      "start": 1843.04,
+      "duration": 3.6
+    },
+    {
+      "text": "But either way, the risks to radiation",
+      "start": 1844.44,
+      "duration": 5.64
+    },
+    {
+      "text": "workers under ideal conditions does seem",
+      "start": 1846.64,
+      "duration": 5.066
+    },
+    {
+      "text": "low.",
+      "start": 1850.08,
+      "duration": 3.28
+    },
+    {
+      "text": ">> [music]",
+      "start": 1851.706,
+      "duration": 3.814
+    },
+    {
+      "text": ">> And there's one final concern when it",
+      "start": 1853.36,
+      "duration": 5.04
+    },
+    {
+      "text": "comes to nuclear power, and that's the",
+      "start": 1855.52,
+      "duration": 6.8
+    },
+    {
+      "text": "waste issue. Radioactive [music] waste.",
+      "start": 1858.4,
+      "duration": 7.56
+    },
+    {
+      "text": "The 99 reactors in the US pump out 2200",
+      "start": 1862.32,
+      "duration": 5.92
+    },
+    {
+      "text": "metric [music] tons of spent fuel each",
+      "start": 1865.96,
+      "duration": 4.8
+    },
+    {
+      "text": "year. It's all sitting on site with",
+      "start": 1868.24,
+      "duration": 5.12
+    },
+    {
+      "text": "really nowhere else to go.",
+      "start": 1870.76,
+      "duration": 7.24
+    },
+    {
+      "text": "2200 metric tons. That's like 323 male",
+      "start": 1873.36,
+      "duration": 7.2
+    },
+    {
+      "text": "African elephants worth of nuclear waste",
+      "start": 1878.0,
+      "duration": 4.16
+    },
+    {
+      "text": "sitting around.",
+      "start": 1880.56,
+      "duration": 4.32
+    },
+    {
+      "text": "And Jack Cadogan from Palo Verde doesn't",
+      "start": 1882.16,
+      "duration": 4.92
+    },
+    {
+      "text": "mince words about this nuclear waste",
+      "start": 1884.88,
+      "duration": 4.92
+    },
+    {
+      "text": "issue. He says, \"There's no way around",
+      "start": 1887.08,
+      "duration": 3.12
+    },
+    {
+      "text": "it.\"",
+      "start": 1889.8,
+      "duration": 2.56
+    },
+    {
+      "text": ">> It's just inherent in nuclear power. So",
+      "start": 1890.2,
+      "duration": 3.64
+    },
+    {
+      "text": "when we when we sign up for nuclear",
+      "start": 1892.36,
+      "duration": 2.52
+    },
+    {
+      "text": "power,",
+      "start": 1893.84,
+      "duration": 2.8
+    },
+    {
+      "text": "we have to split atoms. And when you",
+      "start": 1894.88,
+      "duration": 3.24
+    },
+    {
+      "text": "split atoms,",
+      "start": 1896.64,
+      "duration": 3.56
+    },
+    {
+      "text": "part of what is produced is radioactive",
+      "start": 1898.12,
+      "duration": 3.28
+    },
+    {
+      "text": "fragments.",
+      "start": 1900.2,
+      "duration": 3.8
+    },
+    {
+      "text": "The pieces that that break basically up.",
+      "start": 1901.4,
+      "duration": 4.92
+    },
+    {
+      "text": "And those have to be dealt with.",
+      "start": 1904.0,
+      "duration": 4.8
+    },
+    {
+      "text": ">> Right now across the US, what happens to",
+      "start": 1906.32,
+      "duration": 5.64
+    },
+    {
+      "text": "that waste is this. First, it gets taken",
+      "start": 1908.8,
+      "duration": 5.32
+    },
+    {
+      "text": "out of the reactor core and then left in",
+      "start": 1911.96,
+      "duration": 4.52
+    },
+    {
+      "text": "a big pool of water for at least 5",
+      "start": 1914.12,
+      "duration": 3.52
+    },
+    {
+      "text": "years.",
+      "start": 1916.48,
+      "duration": 3.2
+    },
+    {
+      "text": "And then the waste is moved to concrete",
+      "start": 1917.64,
+      "duration": 5.36
+    },
+    {
+      "text": "casks, and at that point Jack is pretty",
+      "start": 1919.68,
+      "duration": 4.6
+    },
+    {
+      "text": "optimistic about it.",
+      "start": 1923.0,
+      "duration": 3.56
+    },
+    {
+      "text": ">> The fuel is fairly benign inside. It's",
+      "start": 1924.28,
+      "duration": 4.36
+    },
+    {
+      "text": "very low energy, but uh",
+      "start": 1926.56,
+      "duration": 3.64
+    },
+    {
+      "text": ">> You couldn't like have a bath in the",
+      "start": 1928.64,
+      "duration": 4.942
+    },
+    {
+      "text": "waste in that waste. Like it's not safe.",
+      "start": 1930.2,
+      "duration": 5.402
+    },
+    {
+      "text": ">> [laughter]",
+      "start": 1933.582,
+      "duration": 2.02
+    },
+    {
+      "text": ">> I would recommend not having a bath in",
+      "start": 1938.8,
+      "duration": 4.0
+    },
+    {
+      "text": "anything that has to do with uh nuclear",
+      "start": 1941.04,
+      "duration": 3.52
+    },
+    {
+      "text": "waste. That's correct.",
+      "start": 1942.8,
+      "duration": 4.12
+    },
+    {
+      "text": ">> The stuff in these casks is still",
+      "start": 1944.56,
+      "duration": 5.28
+    },
+    {
+      "text": "dangerous. Even after a decade, it is",
+      "start": 1946.92,
+      "duration": 5.96
+    },
+    {
+      "text": "still a thousand times more radioactive",
+      "start": 1949.84,
+      "duration": 5.36
+    },
+    {
+      "text": "than natural uranium. And it will take",
+      "start": 1952.88,
+      "duration": 5.6
+    },
+    {
+      "text": "over a hundred thousand years to go back",
+      "start": 1955.2,
+      "duration": 5.4
+    },
+    {
+      "text": "to its natural level.",
+      "start": 1958.48,
+      "duration": 6.52
+    },
+    {
+      "text": "So, what do we do with all this waste?",
+      "start": 1960.6,
+      "duration": 7.56
+    },
+    {
+      "text": "Well, one idea is to dig a deep hole",
+      "start": 1965.0,
+      "duration": 7.0
+    },
+    {
+      "text": "into stable rocks and then shove it in",
+      "start": 1968.16,
+      "duration": 4.722
+    },
+    {
+      "text": "there.",
+      "start": 1972.0,
+      "duration": 1.08
+    },
+    {
+      "text": ">> [snorts]",
+      "start": 1972.882,
+      "duration": 2.078
+    },
+    {
+      "text": ">> You may have heard about a proposal like",
+      "start": 1973.08,
+      "duration": 4.08
+    },
+    {
+      "text": "this in places like Yucca Mountain in",
+      "start": 1974.96,
+      "duration": 4.48
+    },
+    {
+      "text": "the US and another site is currently",
+      "start": 1977.16,
+      "duration": 5.24
+    },
+    {
+      "text": "being built in Finland. So, a bunch of",
+      "start": 1979.44,
+      "duration": 5.56
+    },
+    {
+      "text": "radioactive waste in a big hole, it's",
+      "start": 1982.4,
+      "duration": 5.52
+    },
+    {
+      "text": "far from a perfect solution. Like, it's",
+      "start": 1985.0,
+      "duration": 4.96
+    },
+    {
+      "text": "possible that the waste could leak and",
+      "start": 1987.92,
+      "duration": 4.48
+    },
+    {
+      "text": "over time slip into cracks and up into",
+      "start": 1989.96,
+      "duration": 3.84
+    },
+    {
+      "text": "the soil.",
+      "start": 1992.4,
+      "duration": 3.52
+    },
+    {
+      "text": "But still, a report from the National",
+      "start": 1993.8,
+      "duration": 4.92
+    },
+    {
+      "text": "Academy of Sciences said this dig a hole",
+      "start": 1995.92,
+      "duration": 5.68
+    },
+    {
+      "text": "option was, quote, \"the only",
+      "start": 1998.72,
+      "duration": 4.96
+    },
+    {
+      "text": "scientifically credible long-term",
+      "start": 2001.6,
+      "duration": 5.32
+    },
+    {
+      "text": "solution.\" End quote. And they also said",
+      "start": 2003.68,
+      "duration": 5.52
+    },
+    {
+      "text": "that if done right, storing waste this",
+      "start": 2006.92,
+      "duration": 5.4
+    },
+    {
+      "text": "way could be safe and secure.",
+      "start": 2009.2,
+      "duration": 5.08
+    },
+    {
+      "text": "And here's something else to think",
+      "start": 2012.32,
+      "duration": 5.2
+    },
+    {
+      "text": "about. That nuclear team in Finland told",
+      "start": 2014.28,
+      "duration": 5.16
+    },
+    {
+      "text": "us that they were having these big",
+      "start": 2017.52,
+      "duration": 4.44
+    },
+    {
+      "text": "existential thoughts like, \"Do you put a",
+      "start": 2019.44,
+      "duration": 5.0
+    },
+    {
+      "text": "sign up? Don't go here for future",
+      "start": 2021.96,
+      "duration": 5.08
+    },
+    {
+      "text": "generations of Finns to find?",
+      "start": 2024.44,
+      "duration": 5.2
+    },
+    {
+      "text": "Or do you just cover it up and hope that",
+      "start": 2027.04,
+      "duration": 5.44
+    },
+    {
+      "text": "for thousands of years no one goes a",
+      "start": 2029.64,
+      "duration": 5.52
+    },
+    {
+      "text": "digging?\"",
+      "start": 2032.48,
+      "duration": 2.68
+    },
+    {
+      "text": "Conclusion.",
+      "start": 2035.48,
+      "duration": 1.2
+    },
+    {
+      "text": ">> [music]",
+      "start": 2036.418,
+      "duration": 3.382
+    },
+    {
+      "text": ">> Nuclear power creates radioactive waste.",
+      "start": 2036.68,
+      "duration": 5.08
+    },
+    {
+      "text": "And once you have that waste, one of the",
+      "start": 2039.8,
+      "duration": 3.88
+    },
+    {
+      "text": "best solutions that engineers have come",
+      "start": 2041.76,
+      "duration": 5.04
+    },
+    {
+      "text": "up with is to dig a big hole and shove",
+      "start": 2043.68,
+      "duration": 5.44
+    },
+    {
+      "text": "it underground.",
+      "start": 2046.8,
+      "duration": 4.64
+    },
+    {
+      "text": "So, when it comes to science versus",
+      "start": 2049.12,
+      "duration": 7.08
+    },
+    {
+      "text": "nuclear power, does it stack up?",
+      "start": 2051.44,
+      "duration": 7.12
+    },
+    {
+      "text": "First up, while there are lots of safety",
+      "start": 2056.2,
+      "duration": 4.88
+    },
+    {
+      "text": "mechanisms at nuclear power facilities,",
+      "start": 2058.56,
+      "duration": 5.16
+    },
+    {
+      "text": "there will always be risks and there",
+      "start": 2061.08,
+      "duration": 4.559
+    },
+    {
+      "text": "will probably be another serious",
+      "start": 2063.72,
+      "duration": 4.36
+    },
+    {
+      "text": "accident in the future. If we look at",
+      "start": 2065.639,
+      "duration": 3.961
+    },
+    {
+      "text": "the regulations and their risk",
+      "start": 2068.08,
+      "duration": 3.52
+    },
+    {
+      "text": "assessments, it would seem that one",
+      "start": 2069.6,
+      "duration": 4.4
+    },
+    {
+      "text": "nuclear reactor core in the US might run",
+      "start": 2071.6,
+      "duration": 5.36
+    },
+    {
+      "text": "into some serious trouble once every 100",
+      "start": 2074.0,
+      "duration": 5.76
+    },
+    {
+      "text": "years. But, it's hard to know how much",
+      "start": 2076.96,
+      "duration": 5.679
+    },
+    {
+      "text": "we can trust those figures. Next, when a",
+      "start": 2079.76,
+      "duration": 4.72
+    },
+    {
+      "text": "meltdown happens and it releases",
+      "start": 2082.639,
+      "duration": 4.681
+    },
+    {
+      "text": "radioactivity into the environment, how",
+      "start": 2084.48,
+      "duration": 4.96
+    },
+    {
+      "text": "dangerous is it?",
+      "start": 2087.32,
+      "duration": 5.16
+    },
+    {
+      "text": "Truth is, we don't really know.",
+      "start": 2089.44,
+      "duration": 5.479
+    },
+    {
+      "text": "But, it is predicted that roughly 1,000",
+      "start": 2092.48,
+      "duration": 4.72
+    },
+    {
+      "text": "people will die from cancer as a result",
+      "start": 2094.919,
+      "duration": 3.841
+    },
+    {
+      "text": "of Fukushima.",
+      "start": 2097.2,
+      "duration": 4.56
+    },
+    {
+      "text": "And finally, the waste problem.",
+      "start": 2098.76,
+      "duration": 4.92
+    },
+    {
+      "text": "If we go with nuclear power, we're going",
+      "start": 2101.76,
+      "duration": 3.72
+    },
+    {
+      "text": "to make radioactive waste. And the",
+      "start": 2103.68,
+      "duration": 3.76
+    },
+    {
+      "text": "long-term solution that scientists are",
+      "start": 2105.48,
+      "duration": 5.8
+    },
+    {
+      "text": "considering is to shove it down a hole.",
+      "start": 2107.44,
+      "duration": 6.44
+    },
+    {
+      "text": "So, that's nuclear power. It's such a",
+      "start": 2111.28,
+      "duration": 5.36
+    },
+    {
+      "text": "radioactive topic and at its core, this",
+      "start": 2113.88,
+      "duration": 5.8
+    },
+    {
+      "text": "science is really difficult. But, that's",
+      "start": 2116.64,
+      "duration": 5.32
+    },
+    {
+      "text": "nothing to have a meltdown about.",
+      "start": 2119.68,
+      "duration": 5.64
+    },
+    {
+      "text": "And I'm glad you spent the time with us.",
+      "start": 2121.96,
+      "duration": 5.32
+    },
+    {
+      "text": "It's like a It's like a spent fuel rod",
+      "start": 2125.32,
+      "duration": 4.109
+    },
+    {
+      "text": "spent time with us.",
+      "start": 2127.28,
+      "duration": 4.169
+    },
+    {
+      "text": ">> [music]",
+      "start": 2129.429,
+      "duration": 2.02
+    },
+    {
+      "text": ">> That's Science Versus Nuclear Power.",
+      "start": 2131.88,
+      "duration": 3.96
+    },
+    {
+      "text": "This episode has been produced by",
+      "start": 2137.6,
+      "duration": 3.48
+    },
+    {
+      "text": "Heather Rogers, Ben Kibrick, Shruti",
+      "start": 2139.08,
+      "duration": 4.48
+    },
+    {
+      "text": "Ravindran, and me. Caitlin Sorry is our",
+      "start": 2141.08,
+      "duration": 4.56
+    },
+    {
+      "text": "senior producer. We're edited by Annie",
+      "start": 2143.56,
+      "duration": 4.16
+    },
+    {
+      "text": "Roth Strasser. Fact-checking by Ben",
+      "start": 2145.64,
+      "duration": 4.08
+    },
+    {
+      "text": "Kibrick and Heather Rogers. Original",
+      "start": 2147.72,
+      "duration": 4.56
+    },
+    {
+      "text": "music and mixing by Bobby Lord. Extra",
+      "start": 2149.72,
+      "duration": 4.84
+    },
+    {
+      "text": "thanks to Leo Rogers, Joseph LaBelle",
+      "start": 2152.28,
+      "duration": 4.92
+    },
+    {
+      "text": "Wilson, as well as Steven Bagatsky,",
+      "start": 2154.56,
+      "duration": 5.64
+    },
+    {
+      "text": "Professor Mark Jacobson, U C Heinonen,",
+      "start": 2157.2,
+      "duration": 6.64
+    },
+    {
+      "text": "and Dr. Eric Grant. And next week, we're",
+      "start": 2160.2,
+      "duration": 6.44
+    },
+    {
+      "text": "tackling artificial sweeteners.",
+      "start": 2163.84,
+      "duration": 4.89
+    },
+    {
+      "text": "Could they be making us fat?",
+      "start": 2166.64,
+      "duration": 2.48
+    },
+    {
+      "text": ">> [music]",
+      "start": 2168.73,
+      "duration": 1.91
+    },
+    {
+      "text": ">> How long have you been having 6 to 10",
+      "start": 2169.12,
+      "duration": 3.6
+    },
+    {
+      "text": "Diet Cokes a day for?",
+      "start": 2170.64,
+      "duration": 4.2
+    },
+    {
+      "text": ">> Probably 15 years. I literally think of",
+      "start": 2172.72,
+      "duration": 3.36
+    },
+    {
+      "text": "them as little batteries. Do you know",
+      "start": 2174.84,
+      "duration": 2.48
+    },
+    {
+      "text": "what I mean? Just like not having",
+      "start": 2176.08,
+      "duration": 2.4
+    },
+    {
+      "text": "batteries.",
+      "start": 2177.32,
+      "duration": 3.32
+    },
+    {
+      "text": ">> And heads up, next week is actually our",
+      "start": 2178.48,
+      "duration": 4.72
+    },
+    {
+      "text": "last week of the season. I know, it's",
+      "start": 2180.64,
+      "duration": 4.88
+    },
+    {
+      "text": "crazy, right? But, don't worry, we'll",
+      "start": 2183.2,
+      "duration": 4.28
+    },
+    {
+      "text": "still be around. We're setting up a",
+      "start": 2185.52,
+      "duration": 3.8
+    },
+    {
+      "text": "mailing list so we can send you fun",
+      "start": 2187.48,
+      "duration": 3.52
+    },
+    {
+      "text": "science stories that we get excited",
+      "start": 2189.32,
+      "duration": 3.56
+    },
+    {
+      "text": "about. You can sign up at",
+      "start": 2191.0,
+      "duration": 4.88
+    },
+    {
+      "text": "gimletmedia.com/newsletter.",
+      "start": 2192.88,
+      "duration": 3.0
+    },
+    {
+      "text": "I'm Wendy Zukerman. Fact you [music]",
+      "start": 2196.76,
+      "duration": 4.2
+    },
+    {
+      "text": "next time.",
+      "start": 2198.28,
+      "duration": 2.68
+    },
+    {
+      "text": ">> Check.",
+      "start": 2207.6,
+      "duration": 1.44
+    },
+    {
+      "text": ">> Go for it.",
+      "start": 2207.88,
+      "duration": 4.56
+    },
+    {
+      "text": ">> Science versus",
+      "start": 2209.04,
+      "duration": 4.16
+    },
+    {
+      "text": ">> You don't think we should sing it",
+      "start": 2212.44,
+      "duration": 2.16
+    },
+    {
+      "text": "together to",
+      "start": 2213.2,
+      "duration": 3.16
+    },
+    {
+      "text": "line them up or you'll be fine?",
+      "start": 2214.6,
+      "duration": 3.255
+    },
+    {
+      "text": ">> I'll get it. Science",
+      "start": 2216.36,
+      "duration": 3.515
+    },
+    {
+      "text": ">> [clears throat]",
+      "start": 2217.855,
+      "duration": 2.02
+    },
+    {
+      "text": ">> Science versus",
+      "start": 2220.36,
+      "duration": 5.68
+    },
+    {
+      "text": "Science What's the first note?",
+      "start": 2223.92,
+      "duration": 4.52
+    },
+    {
+      "text": ">> Science",
+      "start": 2226.04,
+      "duration": 3.605
+    },
+    {
+      "text": ">> Oh, is that Science",
+      "start": 2228.44,
+      "duration": 2.4
+    },
+    {
+      "text": ">> [singing]",
+      "start": 2229.645,
+      "duration": 2.275
+    },
+    {
+      "text": ">> versus",
+      "start": 2230.84,
+      "duration": 2.16
+    },
+    {
+      "text": "That's it?",
+      "start": 2231.92,
+      "duration": 2.965
+    },
+    {
+      "text": "Science versus",
+      "start": 2233.0,
+      "duration": 3.905
+    },
+    {
+      "text": ">> [laughter]",
+      "start": 2234.885,
+      "duration": 2.02
+    },
+    {
+      "text": "[clears throat]",
+      "start": 2237.505,
+      "duration": 3.095
+    },
+    {
+      "text": ">> Science",
+      "start": 2238.16,
+      "duration": 2.44
+    },
+    {
+      "text": "Science",
+      "start": 2240.8,
+      "duration": 2.88
+    }
+  ],
+  "audio_verified": false
+}

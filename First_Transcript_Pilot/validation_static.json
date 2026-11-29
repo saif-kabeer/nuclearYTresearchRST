@@ -1,0 +1,17 @@
+{
+  "syntax_check": "PASS",
+  "exact_transcript_check": "PASS",
+  "code_path_check": "PASS",
+  "offset_check": "PASS",
+  "raw_copy_sha256": "FEF8D6413A0FFB0EEE8EF3E0C3BC65AF312E1CC44303638C24EA89BEF0532FE5",
+  "transcript_characters": 408,
+  "spans": 3,
+  "code_assignments": 7,
+  "expected_counts": {
+    "Rationalization": 1,
+    "Water and resource use": 3,
+    "Statistics and quantitative comparisons": 3
+  },
+  "application_import": "Not asserted by this script; see validation report",
+  "offset_convention": "Zero-based UTF-16, end exclusive, in raw transcript with only final line break removed. Not MAXQDA paragraph offsets."
+}

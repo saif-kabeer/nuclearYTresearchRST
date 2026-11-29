@@ -1,0 +1,1615 @@
+YouTube transcript
+Video ID: F0KPBqC--bw
+Language: en
+Captions: authored or unspecified
+
+[0:00] There are QR codes provided both for the Q&A portion of the
+[0:04] session and for our live polling questions.
+[0:07] For those of you in the session room, please take a moment to
+[0:10] scan the QR code displayed on the screen to your device so you
+[0:14] can participate in the Q&A and the live polling during this
+[0:18] session.
+[0:19] For those of you joining virtually, you will find there
+[0:22] is a box to the right of your screen with tabs for electronic
+[0:26] Q&A, live polling and feedback.
+[0:30] We are starting off this morning with two live polling questions
+[0:33] to reflect on the past year and how effectively we have
+[0:36] leveraged risk informed decision making both at the NRC and in
+[0:40] your organization's.
+[0:41] Please go to the Polls tab on the virtual conference platform
+[0:46] or I guess then we need to bring up the first two live polling
+[0:50] questions.
+[0:58] Oh perfect, perfect.
+[1:01] So please go to the Polls tab on the Virtual Conference platform
+[1:07] or text the code shown on the screen.
+[1:11] We'll look at those results in just a few minutes.
+[1:14] If you did not already see it, I recommend viewing our B Risk
+[1:18] Smart in Rand video playing out in the foyer area.
+[1:22] It illustrates the B Risk Smart steps, highlighting its
+[1:25] usefulness as an intuitive tool that the agency is using for
+[1:29] decision making across the breadth of NR CS activities.
+[1:33] I want to give a shout out to the creative team Andres Rowe,
+[1:37] Zachary Helgart and Delon Atkinson and also to those that
+[1:41] supported its development including Jeffrey Miller,
+[1:44] Maribel Shoemaker and the NMSS Be Risk Smart team as well as a
+[1:48] thanks to the Rick team, Lorna Kipper and the Rick AV team.
+[1:53] I am ceaselessly impressed with the creativity and innovation
+[1:57] our new folks bring to the agency.
+[1:59] Be Risk Smart is a vital tool for the staff to integrate risk
+[2:03] insights into NRC decisions and the agency culture.
+[2:11] We could go back to the title slide.
+[2:14] I am honored to be chairing today's session.
+[2:17] Over the past two days, the importance of risk informed
+[2:20] decision making has been a key topic in a number of sessions.
+[2:24] It was featured during the chairs and the Edo plenary
+[2:27] presentations as a topic of several questions during the
+[2:30] regional session yesterday afternoon.
+[2:37] As you can see from the agenda, we will have brief presentations
+[2:40] from the panelists followed by a round table panel discussion and
+[2:44] then transition to the Q&A.
+[2:45] S Let me introduce our distinguished panel members and
+[2:48] then we'll check in on the results from the live polling
+[2:51] questions.
+[2:52] The first speaker is Mr.
+[2:54] Mike Franovich.
+[2:55] Mr.
+[2:55] Franovich joined the NRC in 1990 as a general Engineer in the
+[2:59] Office of Nuclear Reactor Regulation, or NRR.
+[3:02] Since joining the NRC, he has held positions of increasing
+[3:06] responsibility, including Project Manager and NRR, Nuclear
+[3:09] Engineer and the Office of Nuclear Material Safety and
+[3:12] Safeguards, Resident Inspector and McGuire Nuclear Station and
+[3:16] Senior Reliability and Risk Analyst in NRR, Chief
+[3:18] Probabilistic Risk Assessment and Operational Support and
+[3:22] Maintenance Branch and NRR, an Executive Technical Assistant in
+[3:25] the Office of the Executive Director for Operations,
+[3:28] Assistant for Reactors for former Commissioner Ostendorf
+[3:31] and Chief of the Programmatic Oversight Regional Support
+[3:35] Branch and NMSS.
+[3:36] He was also the Deputy Director of the Japan Lessons Learned
+[3:40] Division in NRR and Deputy Director in the Division of
+[3:43] Safety Systems, Risk Assessment and Advanced Reactors and our
+[3:46] Office of New Reactors.
+[3:48] In January 2018, he assumed his current position as Director in
+[3:52] the Division of Risk Assessment in NRR.
+[3:55] Mr.
+[3:55] Franovich received a bachelor's degree in nuclear engineering
+[3:58] from the University of Florida and a Master's degree in
+[4:01] Reliability Engineering from the University of Maryland.
+[4:04] He's a graduate of NR CS SES Candidate Development Program.
+[4:09] Our second presenter today will be Mr.
+[4:11] Doug True.
+[4:12] Mr.
+[4:12] True is Any Eyes Chief Nuclear Officer and Senior Vice
+[4:15] President of Generation and Suppliers.
+[4:18] Mr.
+[4:19] True is a veteran of the nuclear industry with more than 35 years
+[4:22] of experience in nuclear regulatory policy and
+[4:25] implementation, playing a substantial role in US policies
+[4:29] and regulatory activities ranging from industry response
+[4:32] to challenges like Fukushima and 9:11 to major contributions to
+[4:36] the formation and implementation of risk informed regulation.
+[4:40] Prior to joining NEI, he served as Executive Vice President of
+[4:44] the Power Services Group at Jensen Hughes.
+[4:46] In this position, he was responsible for one of the
+[4:49] largest specialty engineering organizations in the nuclear
+[4:53] industry, covering a broad range of analysis, testing, design,
+[4:56] and research consulting services.
+[4:59] Mr.
+[4:59] True previously served on the NEI Board of Directors and has
+[5:03] been a contributor to NEI Electric Power Research
+[5:06] Institute, Institute of Nuclear Power Operations, and federal
+[5:09] government guidance on a broad spectrum of technical and
+[5:12] regulatory issues.
+[5:14] Mr.
+[5:14] True earned a Bachelor's of Science in Chemical Engineering
+[5:17] from the University of California, Berkeley.
+[5:20] Our third presenter is Mr.
+[5:22] Cody Schnoffer.
+[5:24] Mr.
+[5:24] Schnoffer serves as Division Manager, Safety Risk Management
+[5:28] Division, the Flight Standards Service at the Federal Aviation
+[5:31] Administration.
+[5:33] Mr.
+[5:33] Schnoffer began his career at the Federal Aviation
+[5:36] Administration in 2014 as a Flight Test Engineer in the
+[5:40] Aircraft Certification Service responsible for testing and
+[5:43] certification of new aircraft models.
+[5:46] He transferred to the Flight Standards Service, where he
+[5:49] preserved in progressively more reliant, responsible positions,
+[5:53] including Manager of Evaluation Programs and Manager of Systems
+[5:57] Assessments.
+[5:58] In his current position, he leads his team responsible for
+[6:01] implementing a safety management system within flight standards,
+[6:05] developing the flight standards workforce safety management
+[6:08] system competency, and supporting the identification,
+[6:11] mitigation, and monitoring of risk.
+[6:14] Before joining the FAA, Mr.
+[6:16] Schnoffer began his career in flight test with the US Navy and
+[6:20] recently completed his time as an officer in the US Navy
+[6:24] Reserve.
+[6:25] He's a graduate of the United States Naval Test Pilot School.
+[6:28] He holds dual master's degrees in Aerospace Engineering and
+[6:32] Engineering Management from the Florida Institute of Technology
+[6:35] and a Bachelor's degree in Aerospace Engineering from Emery
+[6:39] Riddle Aeronautical University.
+[6:42] Our final presenter today will be Mr.
+[6:44] Mark Foy.
+[6:45] Mr.
+[6:46] Foy was appointed Chief Executive and Chief Nuclear
+[6:49] Inspector of the United Kingdom's Office for Nuclear
+[6:53] Regulation, or ONR, on June 1st of 2021, having been O and Rs
+[6:57] Chief Nuclear Inspector since 2017.
+[7:01] He is an Executive Board Member of the ONR and is the Regulatory
+[7:05] Head of the organization, providing independent and
+[7:08] authoritative expert advice on nuclear safety, security and
+[7:12] safeguards to the ONR Board, Ministers and Parliament.
+[7:16] Mr.
+[7:16] Foy has 35 years of experience of the UK's civil and defense
+[7:20] nuclear industry combined with extensive international
+[7:23] experience, having undertaken various senior roles within the
+[7:27] international regulatory community.
+[7:29] He provides authoritative leadership and insight on
+[7:32] nuclear safety and its regulation.
+[7:35] Mr.
+[7:35] Foy is a Chartered Fellow of EU KS Nuclear Institute and has an
+[7:38] honors degree in Mechanical Engineering.
+[7:41] I look forward to hearing from each of our panelists.
+[7:44] Please join me in a welcoming round of applause for them as we
+[7:47] bring up the results of the first live polling.
+[7:49] And I'm going to apologize.
+[7:57] I have to look.
+[8:05] So looking back over the past year, it looks like we've made
+[8:09] progress but still have some work to do to both fully
+[8:12] leverage risk informed decision making and to communicate our
+[8:16] successes and raise awareness of how risk Insights are enhancing
+[8:20] the NR CS decision making process.
+[8:23] I'm pleased to see the progress we are making incorporating B
+[8:27] Risk smart into agency culture and I look forward to the
+[8:30] journey Continuing.
+[8:32] Looking outside of the NRC, could you please bring up the
+[8:35] results of the second live polling question?
+[8:43] And it looks like the trends are about the same.
+[8:46] There is still some road to travel on the journey to create
+[8:49] a risk informed culture.
+[8:50] Broadly, I look forward to hearing from today's panelists
+[8:54] about their journey and the lessons learned along the way.
+[8:58] With that, let me welcome our first speaker, Mr.
+[9:01] Mike Franovich.
+[9:06] Thank you, Michelle.
+[9:08] Good morning folks.
+[9:09] Hope everyone's had their coffee and tea or whatever your
+[9:12] beverage is.
+[9:13] Welcome to day three of the Rick.
+[9:15] I know it's been a long week, but I hopefully we have a good
+[9:19] conversation today.
+[9:20] We are doing a little different style panel, a few formal
+[9:23] remarks perhaps from each of the speakers.
+[9:26] So we will not go into great depth, but I do have a few
+[9:29] thoughts to share with you all if I can advance the slides.
+[9:36] OK.
+[9:37] Let me first of all the title of our our session is has the
+[9:42] keyword in a trust.
+[9:44] So if we go back and think about trust in decision making and
+[9:48] it's something the Chairman mentioned in his opening remarks
+[9:52] on the first day of the Rick and risk informed decision making as
+[9:56] sort of the four pillars of a culture and organization that
+[10:00] he's striving for.
+[10:01] I go back and I think of Stephen Covey's work, the late Stephen
+[10:06] Covey on the speed of trust and Stephen Covey had a great
+[10:09] insights about collaboration and one of his quotes was
+[10:13] collaboration is the foundation of the standard of living we
+[10:17] enjoy today.
+[10:18] Trust is the glue.
+[10:19] Now that was a statement over 10 years ago, 12 years ago, and
+[10:24] it'd be interesting to see if Stephen Covey, what he would
+[10:28] think today with our challenges before us as a society.
+[10:32] But I think those insights are very pertinent to the type of
+[10:35] work that we are doing today.
+[10:37] And in his approach, one of the key steps toward building
+[10:42] informed trust is to have straight talk.
+[10:46] And so in our panel discussion today, I think we're going to be
+[10:49] striving for that as a a outcome.
+[10:52] And so I will be a little bit more direct, perhaps a little
+[10:56] less unvarnished before I go into details about what we've
+[11:01] done over the last year.
+[11:02] I do need to set the stage a little bit from an NRC
+[11:05] perspective.
+[11:06] Some of you are familiar with this and some of you are not.
+[11:08] So those of you that are new, I want to spend a few minutes
+[11:11] about things that happened about four to five years ago that
+[11:14] shape what we're doing today.
+[11:16] They were several shaping factors affecting what we do
+[11:20] today, but two in particular that were were quite, quite
+[11:24] specific.
+[11:25] One was targeted toward the Office of Nuclear Reactor
+[11:28] Regulation in about 2017 to come up with what's called a rhythm
+[11:32] action plan, an action directed by the Commission.
+[11:36] And NRR at that time was an office focused on the operating
+[11:40] fleet.
+[11:41] And so we did develop an action plan to try and build upon the
+[11:45] successes that we had in the past, but also deal with the
+[11:48] challenges to bake in rhythm into our culture.
+[11:53] We did accomplish that work.
+[11:54] One of the key outcomes was to do more integrated work as a
+[11:59] team.
+[11:59] Integrated review teams was a key take away and to
+[12:03] institutionalized some of our practices and more durable
+[12:07] guidance.
+[12:08] With that said, at a broader level, agency level, there was a
+[12:12] transformation effort also going on and there were many
+[12:16] directives and a commitment by our leadership to do more in the
+[12:20] way of becoming a modern risk informed regulator and rhythm
+[12:24] and risk concepts were baked in there.
+[12:27] One of the outcomes of that effort was to be risk smart
+[12:31] effort.
+[12:32] And I need to give acknowledgement to Marilla
+[12:34] Gavriles who I don't believe is in the room but online today
+[12:38] about all her work to develop with the outstanding team, the
+[12:42] practices that we use today in the B risk smart framework.
+[12:46] But that framework cross cuts more than nuclear safety.
+[12:50] It goes into the things that Andrea Vail spoke to yesterday
+[12:54] during the Edo plenary about other areas where we can use
+[12:57] risk.
+[12:58] So these two actions going on the agency are driving some of
+[13:03] the things that you see today.
+[13:05] And So what I'm going to share is a few successes.
+[13:08] In particular, I wanted to set the stage.
+[13:10] So first be Risk Smart.
+[13:12] Of course, I've mentioned that I'm encouraged we have shared
+[13:16] this activity and the guidance would be Risk Smart with our
+[13:19] stakeholders.
+[13:21] And I've actually seen some of our stakeholders use it in the
+[13:24] dialogue with the agency.
+[13:25] It's so it makes a more productive dialogue when we're
+[13:29] using a similar framework, Digital Inc, there's been a long
+[13:33] road to the treatment of common cause failures and much progress
+[13:37] has been made in the deterministic area.
+[13:41] However, there was a huge breakthrough over a year ago
+[13:44] when the Commission revised the policy to allow for alternative
+[13:49] path using risk insights in the risk approach.
+[13:52] We're making progress in that area with branch technical
+[13:56] position 719 that is now integrating the thoughts of our
+[14:00] risk framework that we use in regulatory guide 1174.
+[14:04] And so we're on track to deliver revision 9 of that branch
+[14:07] technical position.
+[14:09] The commission's had some urgency and they said get it
+[14:11] done in a year and we are delivering.
+[14:15] Turning the topic a little bit to the new reactor fleet, we do,
+[14:20] we have been using Risk Insights for the light water SMR effort
+[14:24] and but could we do a better job?
+[14:27] And so we did have an opportunity with the new scale
+[14:31] US 460 standard design application that came in to
+[14:34] apply Risk Insights on the front end of the review, but targeted
+[14:39] more to shape the level of review and our resource
+[14:42] estimates.
+[14:43] So we did that very early on and that and that's an ongoing
+[14:47] dialogue because there were refinements in that design and
+[14:51] we need to hear the insights from the vendor about the
+[14:54] trade-offs and how they were leveraging risk in in refining
+[14:58] that design to help make it more deployable and to improve its
+[15:02] safety posture, accident tolerant fuel, increased
+[15:05] enrichment rulemaking.
+[15:07] There was a wonderful session on this yesterday.
+[15:10] I won't go into to detail about it, but I can tell you that some
+[15:14] areas that have had more traditional defense in depth
+[15:17] look such as the treatment of the main control room, operator
+[15:21] standards for dose and emergency response, we are taking a very
+[15:25] hard look at using more risk informed approaches in that
+[15:29] area.
+[15:30] And so we've had three productive workshops actually in
+[15:33] exchanges with the industry to see and in a lot of
+[15:36] brainstorming how we can bring these concepts together just
+[15:40] like we did with the branch technical position 719 and
+[15:43] Digital Inc.
+[15:44] There's some similarities in thinking there risk informed
+[15:48] process of process for evaluations, the the right
+[15:52] process.
+[15:53] There's an example of how we're trying to capitalize on other
+[15:56] programs that we've already approved for licensees or
+[16:00] processes like integrated decision making panels that
+[16:03] licensees use.
+[16:04] This is to drive efficiency in our process.
+[16:06] And I'm I'm pleased to say not only have we approved the first
+[16:11] one some time ago, but we have several applications in progress
+[16:15] in using, exercising this process.
+[16:17] And lastly, I'll note spar Dash, the NRC has its own PRA models
+[16:21] as you know for all the operating plants.
+[16:24] We also have some for the new reactor designs.
+[16:27] In fact, our latest SPAR model is for the new scale US 460
+[16:31] design.
+[16:32] This gives us our independent capability to do some
+[16:35] assessments and also not to burden our applicants with some
+[16:38] questions that we can handle internally.
+[16:41] But we created a dashboard to help promulgate or put out more
+[16:46] information to the non PRA practitioners.
+[16:49] That's a huge audience for us where we can actually help
+[16:53] enable sharing of risk insights.
+[16:55] So those are some of the things I wanted to to know and we can
+[16:58] talk more in the Q&A about it.
+[17:01] So I mentioned that the NRR had a rhythm action plan about five
+[17:06] years ago, but that was focused on the at that time as an office
+[17:10] was before we merged with the new reactor office.
+[17:14] And one of the learnings we had is to integrate better, we
+[17:19] needed to probably think more about how we can use the NRR
+[17:23] rhythm plan and the practices that were in the new reactor
+[17:27] office and make more decisions in a conversational dialogue way
+[17:31] where we're actually talking about the five principles of
+[17:35] risk informed decision making as the NRC defines it at that time.
+[17:40] We're also living under direction from the Commission
+[17:44] and SRM 1936, better known as the new scale block valve SRM to
+[17:48] actually apply risk principles in our decision making.
+[17:52] So here is a tool that we're actually piloting on the nu
+[17:56] scale review activity and on what you see in the left side.
+[18:00] And its objective is really to to enhance the dialogue with
+[18:04] amongst the reviewers on the team to lay out the five
+[18:07] principles and actually have folks write down their thoughts.
+[18:12] Where are we on these principles?
+[18:14] Are we OK?
+[18:16] Are there concerns or are there some red flags that we really
+[18:19] need to focus on?
+[18:21] Putting pen to paper or typing out your thoughts is very
+[18:25] helpful in backing up the conversations to say where
+[18:29] should we focus?
+[18:31] How can we mitigate some of these issues in in our exchanges
+[18:35] with the the applicant?
+[18:37] Ideally, what we could do with this type of approach is roll up
+[18:42] the issues and put it into more of a project risk approach where
+[18:46] we map out the actual project risks and conformity with the
+[18:51] rhythm principles.
+[18:52] And that's what you see on the right side.
+[18:54] This is a management tool to help us focus on things that
+[18:57] might be in the red zone, that need much more attention.
+[19:01] They may be critical path, there may be safety, technical issues
+[19:04] that need to be resolved.
+[19:06] And so this is another way to try to reduce the volume of
+[19:10] information to something that's very more useful for the
+[19:13] management team and the review team working together.
+[19:17] And then lastly I'll go to let me go to the next slide.
+[19:23] So mission excellence in being a modern risk informed regulator.
+[19:29] It is a marathon, it is a continuous journey and we are
+[19:33] committed to increased rhythm in our activities, recognize there
+[19:37] are places where we are still need to do more work.
+[19:42] I think you see that in the polling results.
+[19:45] That's not lost upon me.
+[19:47] The positive change management and building on the successes,
+[19:51] having the difficult conversations about areas that
+[19:53] may not be working to the degree that we would like them to work
+[19:57] are is very important.
+[19:59] Also over time, things that you assume are working well or
+[20:03] institutionalized may not be working as well as you think.
+[20:08] So we have an effort called Rhythm Two Point O that we're
+[20:11] just starting to take a closer look.
+[20:14] How well are we implementing these?
+[20:17] Integrated review teams.
+[20:19] Some places it's called a core team, some places it's called
+[20:23] interdisciplinary review team.
+[20:25] But the bottom line how are we functioning as a team and
+[20:29] integrating and using risk insights and the other
+[20:32] principles it To us it's a conversation.
+[20:35] It's important to create an environment where we can
+[20:39] actually have critical thinking to bring the tire team views
+[20:44] together and to make timely decisions.
+[20:48] At some point, you do have to make your decision and move on.
+[20:51] But it's important that all our our folks have a voice and a
+[20:55] seat at the table and that they their views are heard and that
+[20:58] we learn from each other.
+[21:00] So we're making better decisions at the end of the day.
+[21:03] And with that, I will turn it over to Doug.
+[21:11] Great.
+[21:12] Thanks, Mike.
+[21:14] And there's certainly a lot going on these days in the risk
+[21:17] informed decision making area.
+[21:20] I want to reflect a little bit on kind of the journey we've
+[21:24] been on and then it's kind of where we're heading to bring
+[21:27] that into this conversation.
+[21:30] And so my talk has described this evolving role of risk
+[21:34] informed decision making.
+[21:36] I'm going to start with the current operating fleet and the
+[21:41] progress that we've made over the last frankly 40 years of
+[21:45] evaluating risk of the operating fleets.
+[21:49] This curve I think we first made back in 2005 shows the internal
+[21:54] events, the average internal events core damage frequency for
+[21:59] the operating fleet over from since 1992 when the original PR
+[22:03] as were done to today.
+[22:06] We recently had a pre update this and for the first time we
+[22:10] began to see the influence of flex in the results.
+[22:14] We got another factor of 2 decrease in the overall internal
+[22:18] events core damage frequency from the implementation of flex.
+[22:24] Flex, you would note is was really oriented towards
+[22:27] protecting against the Black Swan kind of external hazards,
+[22:31] but implementation of that and some of the features that were
+[22:35] included in that had a direct impact on internal events.
+[22:40] We don't have a curve for for the other hazards because we
+[22:43] haven't done the studies consistently over that time.
+[22:47] We're looking at whether we can do something similar for FIRE
+[22:50] because I think there's a very similar trend Since we started
+[22:53] on working on fire in the early 2000s.
+[22:56] We broke this into a sort of time periods that when you go
+[22:59] and look at a a plant using PRA that was designed using
+[23:02] deterministic methods, there are a lot of insights that come out.
+[23:06] Those insights at some plants led to relatively high core
+[23:09] damage frequencies that were addressed by those by those
+[23:13] companies and that led to that early phase of sort of steep
+[23:16] reduction in the average.
+[23:18] As we moved past the initial IPS, we went into the
+[23:22] maintenance rule and the sort of early phases of risk informed
+[23:26] decision making justifying longer Aots and things utilities
+[23:30] began to look at.
+[23:31] How do we understand what this means?
+[23:33] How does our performance tie into this?
+[23:35] And we saw another period of downward trend as we got into
+[23:39] the early 2000s, it became more about operational efficiency.
+[23:44] The ROP was was moving forward a lot of focus on how do I
+[23:48] establish more margin in the STP process and provide ROP margin.
+[23:54] And so we saw another reduction and then most recently the
+[23:58] implementation of Flex in the mid teens of 10 years ago or so
+[24:03] showed another drop in the in the risk that that drop's pretty
+[24:08] precipitous there in over a one year.
+[24:11] That's because the the updates of the PR as that occurred all
+[24:15] happened to occur in the in the in that kind of time frame.
+[24:19] So we see a significant drop rather than a smooth kind of a
+[24:22] drop we saw in some of the other time frames.
+[24:25] But I think the industry, I think the NRC for focusing on
+[24:29] risk and having us use this as a metric.
+[24:33] You know our regulatory dialogue really deserve a lot of credit
+[24:37] for reducing the overall risk by over a factor of 20 using risk
+[24:42] informed methods that came about in a in a process where we had
+[24:47] largely deterministic methods that we had used to set the
+[24:51] design basis for the facilities.
+[24:53] We brought PRA along, looked at those results and we made
+[24:57] adjustments and we called that risk informed.
+[25:01] As we look forward to the new new reactors that are coming,
+[25:04] we're sort of flipping the roles of those.
+[25:07] And we're starting with APRA having a much more prominent
+[25:11] role in understanding what the, what the important scenarios
+[25:15] are, what equipment's going to be important and then adding
+[25:19] defence and depth and safety margins in this sort of
+[25:22] traditional deterministic considerations.
+[25:25] On top of that, that turns the process around a little bit and
+[25:29] puts us into and frankly a new era of risk informed decision
+[25:33] making.
+[25:36] The next slide is an eye chart.
+[25:37] I'm not going to walk through it, it's in the, you can
+[25:40] download it if you'd like.
+[25:42] The main message of this is that we've had 30 years of of using
+[25:47] PRA for light water reactors.
+[25:49] We're quite comfortable with that.
+[25:51] We've seen great strides in improving the safety of our
+[25:54] reactors.
+[25:56] The challenge as we move to Indian reactors is that a lot of
+[25:59] what we depended upon as sort of the basis for how we make
+[26:03] decisions for the current fleet large lightweight reactors
+[26:06] doesn't totally apply As we go forward.
+[26:09] The contributors are different the the, the data that underlies
+[26:13] it is less is less deep and we just have a lot of new factors
+[26:18] we need to bring into the decision making process.
+[26:23] So as we turn this corner and move in the direction of the new
+[26:27] plants that are coming, we need to take that into account as we
+[26:31] move forward.
+[26:32] This is not an argument against moving in this direction.
+[26:34] It's just we need to do this with our eyes wide open and
+[26:38] understanding the strengths and limitations of PRA because
+[26:42] that's what's gotten us that reduction of a factor of 20 in
+[26:45] internal events risk which isn't highly notable but we did that
+[26:49] with our eyes wide open understanding the the tools and
+[26:53] what they were telling us.
+[26:56] So risk informed decision making and then using use of PRA for
+[27:00] the operating fleet has been a really valuable regulatory tool
+[27:05] and operational tool for the industry.
+[27:08] It's helped us focus on safety, risk, informing improved safety
+[27:12] by focusing on what's important to risk.
+[27:15] You focus on the things that are important to the residual that's
+[27:19] leftover after you've designed and regulated this plant and
+[27:23] that makes the plant safer.
+[27:25] It also helps us improve efficiency because we're not
+[27:28] wasting resources on things that are less valuable.
+[27:31] We're entering into an era here with the operating fleet where
+[27:35] we're undertaking a lot of the more ambitious applications of
+[27:39] 5069 risk informed completion times where we're taking PRA to
+[27:44] a kind of a new level on the plants.
+[27:47] I think there's a lot of opportunity for the industry and
+[27:51] the NRC to become more an understanding of those
+[27:54] approaches.
+[27:56] I think we have a lot of training to do on both sides to
+[27:59] to become become comfortable with that.
+[28:02] And I think there's more opportunity to see that focus on
+[28:06] what's important and lead us to greater reductions and risk and
+[28:10] improvements in safety as we as we what we know today though it
+[28:15] will change as we move to advanced reactors.
+[28:18] And I think it's important that we move into that phase with an
+[28:22] understanding of the strengths of PRA, which are many.
+[28:25] They're very, it's a very valuable tool, but also it's
+[28:28] limitations.
+[28:28] And as we enter into this era, we do that and don't let our
+[28:32] technical hubris for thinking we know more than we know influence
+[28:37] where we end up because we need to, we need to use this tool
+[28:41] within its limits and and make sure that we apply our risk
+[28:45] informed overall risk informed thinking process that Mike laid
+[28:49] out the five principles in a in a consistent manner.
+[28:53] With that I'll turn it over to Cody.
+[29:07] OK.
+[29:08] Thanks Doug.
+[29:09] Good morning, everyone.
+[29:12] My slide is a little bit less technical, a bit more
+[29:16] perspective and context.
+[29:19] OK.
+[29:19] I might be asking yourself why is somebody from the FAA here,
+[29:21] right.
+[29:21] So completely different industries, but the, the
+[29:25] framework and the thought process is exactly the same.
+[29:29] In fact, as we look to grow our risk informed capabilities both
+[29:34] internally to the agency and in the industry we oversee, we we
+[29:39] often look at the nuclear industry.
+[29:44] The right the risk tolerance of the general public is very
+[29:47] similar.
+[29:49] The ability to keep pace with the growing industry is another
+[29:53] challenge that both the NRC and the FAA have in common and
+[29:57] there's a lot of lessons learned we can get from each other.
+[30:00] So just a couple thoughts for context, I am a member of the
+[30:04] flight standards service within the FAA that's relevant in the
+[30:08] sense that we are the second largest component of the FAA
+[30:11] outside of the air traffic controllers.
+[30:14] So they're about half of the FAA you take them out.
+[30:16] We're the next biggest part of the organization.
+[30:19] We are in the aviation safety world.
+[30:21] We are responsible for oversight of air carriers, airmen,
+[30:25] mechanics, all of those things.
+[30:29] So we have embraced as I say on the slide there, a risk informed
+[30:36] decision making.
+[30:39] When I say embrace, what I really mean is we are scaling up
+[30:44] How we do this risk informed thought process has always been
+[30:48] a part of aviation.
+[30:49] It goes back to kind of the earliest days of aviation
+[30:52] training.
+[30:52] If somebody's going out to get their private pilot's licence
+[30:55] right now, the first thing they'll do with their
+[30:57] instructors, they'll walk around the airplane, look at
+[30:59] everything, examine the various parts, they'll look at the
+[31:02] weather, they'll plan their flight and then they'll make a
+[31:04] decision based on those factors on do we fly, do we not fly?
+[31:07] So that's something inherent in our industry and the way we
+[31:11] operate and now it's really about taking that and being able
+[31:15] to scale that up to the the larger organizational enterprise
+[31:18] type issues.
+[31:22] I already mentioned the the growing industry, but if you
+[31:25] have even a passing knowledge of the changes going on the
+[31:29] aviation industry, they're huge, right.
+[31:32] We've got commercial Space Flight.
+[31:33] We've got Urban Air.
+[31:35] Mobility is a big growth area.
+[31:37] Drones, unmanned systems have been for the last 10 years or so
+[31:41] a a booming industry with a lot of value and a lot of ability to
+[31:45] actually do things safer, right.
+[31:47] The the idea in the drone world of taking a drone, having that
+[31:50] fly in a grid pattern over a field is inherently safer than
+[31:54] having somebody in a crop duster.
+[31:57] They're able to do it lower, more control, but it's
+[32:00] different.
+[32:00] And that's the part that as a regulator we're trying to keep
+[32:03] pace with is understanding those changes.
+[32:06] And like Doug said, it's really about being able to apply our
+[32:09] resources to those areas of highest risk.
+[32:14] Just a couple other notes, yeah, it's an administrator level
+[32:18] strategic objective to we call it risk based decision making.
+[32:21] I actually like the term risk informed a little bit better.
+[32:23] I think it better encapsulates what we're really after.
+[32:28] We have looked into our rule making our certification both to
+[32:31] apply to the areas of highest risk but also look at how do we
+[32:34] do our regulations with a changing industry and what's the
+[32:37] best way to do that.
+[32:38] It's looking at things like performance based regulations,
+[32:42] understanding that it's about attaining a certain level of
+[32:45] safety rather than very prescriptive in how you attain
+[32:48] that and then our oversight.
+[32:50] So there's a a couple things there that shows spelled out SAS
+[32:54] R, PAP, BSRP and ASAP.
+[32:55] So what those are just various programs we have as an agency to
+[32:59] collect data and to use that data to make those risk informed
+[33:02] decisions.
+[33:02] So SAS, SAS is our safety assurance system.
+[33:06] We look across all the operators from the big carriers that
+[33:10] you're familiar with down to the little mom and pop crop dusting
+[33:13] shops, collect that information and look for those systemic
+[33:17] trends of what's working well and what isn't.
+[33:21] Our pad is just another tool that's a risk based ability to
+[33:25] target our resources.
+[33:26] So we have this data about an operator.
+[33:29] We as a government agency have a finite number of folks.
+[33:33] So how do we best apply those resources to make sure we're
+[33:36] looking at those areas of highest risk while also keeping
+[33:40] an eye on those smaller operators.
+[33:42] Those might not be the ones that jump out, but they operate a lot
+[33:45] more and it's a different level of risk we actually talk about
+[33:48] as a safety continuum.
+[33:50] So at one end you have the commercial flights, the the one
+[33:53] I I flew here yesterday.
+[33:55] So right that world is a huge part.
+[33:58] That's what the public really looks at.
+[34:00] But how do we scale that safety and how do we scale our
+[34:04] regulations down to, you know, that 1617 year old student pilot
+[34:08] who is about to do their first solo flight and then the last
+[34:13] two.
+[34:13] Those are big.
+[34:15] I don't have a a fancy chart like that, but big game changers
+[34:17] in the aviation industry are actually voluntary reporting.
+[34:21] One of the biggest drivers we saw coming out of the the 1970s
+[34:25] and 1980s was by taking a less adversarial oversight approach
+[34:29] and a more open non reprisal type approach we're able to get
+[34:34] more information of things that weren't going well, right times
+[34:38] when someone didn't follow a procedure or times when things
+[34:42] didn't always go according to plan.
+[34:45] Previously in the industry that was the kind of thing you kept
+[34:48] very quiet, you didn't share.
+[34:50] We have made 180° turn with our industry.
+[34:52] We were very open.
+[34:54] Most of the information that is reported, it'll be de identified
+[34:56] but is available to the general public.
+[34:58] NASA does a great job of putting out the information on aviation
+[35:03] safety incidents and we've really reoriented that to let's
+[35:07] share the information.
+[35:08] As a regulator, we're not going to see everything.
+[35:10] So let's work together to identify those areas of highest
+[35:13] risk.
+[35:14] And with that, I will turn it over to Mark.
+[35:19] Thank you, Cody.
+[35:20] Good morning everyone.
+[35:21] It's a privilege to be here this morning to share with you our
+[35:25] journey on risk informed targeted regulation in the
+[35:28] United Kingdom as EU KS nuclear regulator.
+[35:31] ONR has considered itself a risk informed regulator for many
+[35:34] years, actually over many decades.
+[35:36] So it's not new to us.
+[35:38] Operating within a performance based goal setting regime allows
+[35:41] us to regulate on a sampling basis, which we do seek to
+[35:44] undertake in a targeted and proportionate way.
+[35:47] In relation to risk, our legal and regulatory framework is
+[35:50] clear that licensees and duty holders are the ones that are
+[35:54] required to manage and control the risks that their activities
+[35:57] actually give rise to.
+[36:02] Over the last few years, stakeholder feedback and
+[36:05] internal assurance reviews within our own organization have
+[36:08] highlighted potential challenges with our application of a risk
+[36:11] informed approach.
+[36:12] It's been a revealing insight for us.
+[36:14] Hence we've embarked on right our risk Informed Targeted
+[36:18] engagement initiative just over a year ago.
+[36:22] The range of considerations associated with the risk
+[36:25] informed approach and for the UK this includes the health and
+[36:28] safety law within UK requires risk to be reduced so far as is
+[36:31] reasonably practicable.
+[36:33] Consequently, risk has always been a factor in ONR and in its
+[36:37] decision making, but we've not been consistent in how we deploy
+[36:41] our resources and focus our rectory attention.
+[36:45] A key factor also is that the level of knowledge and
+[36:48] experience of REC inspectors within the Office for Nuclear
+[36:51] Regulation has changed over years.
+[36:53] Our demographic is changing and our inspectorate now has less
+[36:57] experience.
+[36:59] In addition, we need to look at the environment.
+[37:02] A resource now needs to be deployed across the existing
+[37:05] facilities, some of which are seeking lifetime extensions.
+[37:08] But we're now also having new areas that we've got to regulate
+[37:12] in an increasingly ambitious nuclear sector.
+[37:15] So that's a broader portfolio for our regulation, which is
+[37:19] reflecting the UK strategic priorities.
+[37:23] Our right approach will allow us to prioritise consistently
+[37:27] across our safety, security safeguards and transport
+[37:30] regulatory purposes, but also enable individual inspectors to
+[37:34] properly target their retention and allocation of time meeting
+[37:38] the demands of the sector.
+[37:40] But regulating effectively right will ensure we target effort
+[37:44] primarily on those activities that give rise to the more
+[37:48] serious risks, whether hazards or the vulnerabilities are least
+[37:53] well controlled or where ongoing compliance with the law needs to
+[37:57] be established.
+[37:59] It also considers how we behave as a regulator, how we interact
+[38:03] and collaborate with each other within the organization so that
+[38:07] our overall approach and decisions across each one of our
+[38:11] purposes or areas of focus is consistently risk informed.
+[38:16] Key is deploying our highly skilled and experienced but
+[38:19] limited regulatory staff in an efficient manner.
+[38:22] Importantly our inspectors as part of the right initiative
+[38:26] will be supported throughout with effective coaching and
+[38:30] tools to help them use risk insights effectively when
+[38:33] deciding how we utilise our resource right requires anything
+[38:37] that we will do as a regulatory body to be anchored in one or
+[38:41] more of three underpinning pillars of risk informed
+[38:45] regulation regardless of whether it's about nuclear safety
+[38:48] security or safeguards transport or indeed industrial safety
+[38:52] which we regulate.
+[38:55] Those are what we term of five regulatory purpose and they've
+[38:58] been, they've been considered separately in the organization
+[39:01] up until now.
+[39:04] The three pillars are in relation to the potential for
+[39:07] harm.
+[39:08] Secondly, how well the hazard and risk is actually controlled,
+[39:12] the robustness of the engineering, human factors,
+[39:15] contributions and the organizational maturity of the
+[39:18] duty holder.
+[39:20] It will also consider intelligence LED decisions
+[39:23] utilizing the experience we have as a regulator on the licensee's
+[39:27] previous performance.
+[39:29] The approach will consider the different ways risk can manifest
+[39:33] across the industry that we regulate and it will be
+[39:36] evidenced.
+[39:36] And we will consider that evidence in risk assessments,
+[39:40] safety cases, security plans and safeguard cases as well,
+[39:43] prioritising our strategies, plans and resource deployment,
+[39:47] balancing those competing requirements across a diverse
+[39:51] nuclear state in the United Kingdom while it's still in
+[39:54] June.
+[39:55] We regulate activities in a way that support those that we
+[39:58] regulate, not only to comply, but also meet their own
+[40:01] ambitions.
+[40:05] We will be publishing our right guidance document in early
+[40:08] October.
+[40:09] This has been developed, as I say, over the last 12 months,
+[40:12] but we also recognise it's not just about guidance, it's a
+[40:15] cultural implementation in the organization and that is a much
+[40:18] longer agenda than just publishing the document next
+[40:21] month.
+[40:23] That cultural challenge of embedding this in the fabric of
+[40:27] ONR and the mindset of our inspectors is a significant one
+[40:30] and will require ongoing commitment across our leadership
+[40:33] and at all levels in the organization.
+[40:37] But as part of that implementation, we'll be looking
+[40:40] to embed right coaches in the organization, provide structured
+[40:43] training and coaching, which I've already identified.
+[40:46] But we're going to develop risk profiles for the sites that we
+[40:50] regulate that will consider all aspects of the purposes, also
+[40:54] enhancing our processes and guidance.
+[40:57] But again, another important factor is establishing metrics
+[41:01] to monitor and measure the impact of the approach on the
+[41:04] organization and its success.
+[41:06] So just to conclude, risk informed regulation must be
+[41:10] adopted to guide our decision making.
+[41:13] As I was said before, it improves safety.
+[41:15] It promotes efficiency while still ensuring effective
+[41:18] regulation of the nuclear industry.
+[41:21] We have to bone the regulatory work appropriately.
+[41:24] We cannot consider everything nausea would be expected to.
+[41:30] A risk informed approach avoids undue burden on industry and
+[41:33] regulatory bodies.
+[41:34] It allows for time review of submissions and targeted
+[41:38] regulatory scrutiny and approvals while also enabling
+[41:41] appropriately informed regulatory tension and decisions
+[41:44] that demonstrate assure, safe and secure operations.
+[41:48] Thank you.
+[41:51] Thank you.
+[41:52] Thank you, Mark and thank you to all of our panelists.
+[41:55] I'd appreciate if we could bring up the third live polling
+[41:59] question on the screen.
+[42:02] Here we go.
+[42:03] So to respond again please go to the Polls tab on the virtual
+[42:06] conference platform or text the code shown on the screen.
+[42:11] Our response options are somewhat limited in the live
+[42:14] polling format, but I look forward to your thoughts on what
+[42:17] is most needed to support a culture that embraces risk
+[42:20] informed decision making.
+[42:22] We've heard some great ideas from the panelists and I look
+[42:25] forward to engaging more directly on this question in our
+[42:27] panel discussion.
+[42:29] This question is intended to gain some insights from you, our
+[42:32] audience today on the focus areas and tools that you believe
+[42:36] would be most beneficial.
+[42:37] Hopefully everyone is able to go ahead and weigh in.
+[42:41] Looks like our results are coming up and I see a lot of
+[42:46] support for the positive change management initiatives.
+[42:52] I think that's certainly you know trying to move our culture,
+[42:58] that's a critical element.
+[43:01] I hope the panel can reflect on those results and incorporate
+[43:06] them into our panel discussion and I guess we can move right
+[43:10] into it.
+[43:10] So my first question, for the panel to make risk informed
+[43:14] decision making truly a part of organizational culture, you have
+[43:19] to bring all of the people in your organization along on the
+[43:23] journey.
+[43:24] What best practices have you identified to build
+[43:27] organizational support for risk informed decision making?
+[43:31] I think, Mark, you just were mentioning the steps you guys
+[43:34] are taking if you'd like to go ahead and start.
+[43:36] Yeah, thank you.
+[43:38] I think it's a reinforcement of what I was just saying a second
+[43:41] ago.
+[43:42] Senior leaders in the organization have to be strong
+[43:45] advocates and visible within the organization, supportive of a
+[43:49] risk informed approach.
+[43:51] It's no point your leadership offering different views,
+[43:54] perhaps undermining that approach.
+[43:57] And they then work with their own teams to make sure that the
+[44:00] teams beneath them understand why a risk informed approach is
+[44:03] important.
+[44:04] And then that should hopefully cascade and manifest itself
+[44:07] throughout the organization.
+[44:10] That's one of the learning curves for us in the UK.
+[44:14] Some of the feedback we have got from stakeholder surveys that
+[44:18] we've undertaken has given us some questions around our
+[44:21] proportionality in relation to targeting our effort.
+[44:24] And when we've actually peeled back the cover, the feedback has
+[44:28] been that the senior leadership and the management are espousing
+[44:31] the risk for informed approach.
+[44:33] But it's not always put into practice at lower levels in the
+[44:36] organization.
+[44:37] So it needs to be identified.
+[44:39] All those areas are try and understand why that's the case,
+[44:42] but then work with them to get them onto the same page of
+[44:46] adopting that risk informed approach.
+[44:50] Thank you.
+[44:52] So more broadly to the panel, I think that really raises what is
+[44:55] the role of leadership in driving risk informed decision
+[44:59] making within your organizations.
+[45:06] Any takers?
+[45:11] I'll take a a whack at it.
+[45:15] So I I think Mark is definitely right on when he says it's got
+[45:20] to be a top down driven and then that cascading is really
+[45:24] important in an organization as complex as ours and sometimes
+[45:28] compartmentalised.
+[45:30] There are significant disconnects sometimes between
+[45:33] maybe not the intent of that message but the words being used
+[45:36] that it's not readily apparent that we're all saying the same
+[45:40] thing.
+[45:41] One of the the greatest benefits we have in our agency is we have
+[45:45] a very dedicated, a very mission focused workforce.
+[45:50] You could ask anyone that works for the FAA and they will tell
+[45:53] you our mission is to ensure the safest, most efficient aerospace
+[45:56] system in the world.
+[45:57] They don't need to think about it.
+[45:58] They are ready to do that.
+[46:00] Where that becomes a hindrance sometimes though, is we have
+[46:04] established the safest aerospace system in the world.
+[46:08] So the question becomes, why would we do things differently,
+[46:12] right?
+[46:12] If I change the way I do my day-to-day job, am I maintaining
+[46:16] that level of safety?
+[46:18] And that is where the role of leaders is really important to
+[46:21] help.
+[46:24] First off, acknowledge that that's a huge driver and it's an
+[46:26] important part of it.
+[46:27] But to really tie our messaging into that larger mission and we
+[46:32] have quite honestly, this is a growth area for us as leaders.
+[46:36] We haven't always done a great job of making that connection
+[46:40] for our folks of yes, absolutely what we did got us to this point
+[46:45] here is why we need to change.
+[46:47] So that Y is a huge part of it.
+[46:50] And really for us, it's the changing industry, it's the new
+[46:53] technologies and we need to be able to do things differently to
+[46:56] keep that level of safety we've already attained.
+[46:58] So it's the, the book titles what got you here won't get you
+[47:03] there.
+[47:04] So that's really part of the mindset for us of to continue
+[47:06] being the safest in the in the world.
+[47:08] We need to do something different.
+[47:10] And like Mark said, that definitely has to be driven top
+[47:13] down, has to be a consistent message throughout the
+[47:15] organization.
+[47:16] Thanks so much.
+[47:17] Cody, Mike or Doug, any additional thoughts you'd like
+[47:20] to add?
+[47:21] I think I'll throw in something.
+[47:22] I think there's sometimes a misconception that safety and
+[47:26] compliance and risk or different things and I'm not sure
+[47:31] leadership, this is something that came to me late in my
+[47:35] career is unless your leadership always makes that makes that
+[47:40] connection that actually they're just two sides of the same coin.
+[47:45] That risk is giving you an indication of what the residual
+[47:49] risk is after you've complied and after you've demonstrated
+[47:54] you are meeting requirements.
+[47:57] Understanding that residual is valuable on both sides.
+[48:01] It helps you understand if there's a non compliance, how
+[48:04] big a deal was it was it big or little.
+[48:06] If it helps you understand if I want to reduce that residual,
+[48:09] what are the contributors to that and what additional things
+[48:13] could I do.
+[48:14] And I think too often we've allowed this idea that they're
+[48:18] kind of different ways to do safety be pervasive in the in
+[48:22] the organization and and actually they're totally
+[48:26] connected and we couldn't do PRA without the deterministic basis
+[48:30] or a deterministic basis and we couldn't do, we wouldn't be sure
+[48:35] we were safe as we found when we did the IPS, we wouldn't be sure
+[48:39] we were safe without having that understanding of where that
+[48:43] residual risk resides.
+[48:45] So I think think doing a better job what I what I found in
+[48:49] trying to communicate this is to connect those and then that
+[48:54] helps explain why being risk informed improves safety because
+[48:58] you're looking at what that residual is at the end of the
+[49:02] day.
+[49:07] So a lot of great, great thoughts, a lot to work with
+[49:11] commitment from leadership is that that's essential
+[49:15] proclamations, statements, objectives.
+[49:18] It doesn't translate into change.
+[49:20] It doesn't happen by osmosis.
+[49:23] It requires this continuous dialogue and engagement with
+[49:27] leaders at all levels.
+[49:29] And so very much what Mark was saying, it's that reinforcement
+[49:33] of that expectation that we hold each, each of us accountable to
+[49:38] that commitment.
+[49:39] And that's just not senior leaders.
+[49:41] Again, it's throughout an entire organization, but on the ground
+[49:45] level, there's also a different perspective that we have to and
+[49:50] then we've been very sensitive to and that is that we don't
+[49:54] create a mindset of its risk versus the traditional
+[49:58] engineering.
+[49:58] They they are blended together and respecting that the
+[50:03] traditional engineering approaches are reflected in the
+[50:08] risk assessments.
+[50:10] This is something that that is a little bit of a mystique about
+[50:14] risk, that it's somehow a statistical, just a statistical
+[50:18] approach and it's it's far more than that.
+[50:21] If you look at the information that undergirds risk
+[50:25] assessments, a lot of the engineering analysis done for
+[50:29] the plants are part of that suite of information that is
+[50:33] reflected in the results.
+[50:35] And the other part I would say is that the conversation piece
+[50:39] is there.
+[50:41] What we've learned and we conducted what were called risk
+[50:45] cafes to actually outreach to the various communities about
+[50:50] how they perceived risk, how they felt about what the
+[50:54] messages were coming down regarding applying risk and
+[50:58] tools guidance were very important to develop but also a
+[51:02] reflection that risk is more than a quantitative effort,
+[51:06] which is very important, but they're also qualitative aspects
+[51:10] to it, which is part of traditional engineering.
+[51:14] So bringing those together and making sure that folks are heard
+[51:18] is was one of the key takeaways for us organizationally.
+[51:26] Thanks.
+[51:26] I really appreciate the insights from from the panel that was
+[51:30] very, very informative.
+[51:32] And you know next I'd sort of like to hone in on an area that
+[51:36] has had a lot of discussion at the this week's Rick for the
+[51:39] development of advanced reactors and new designs within the
+[51:43] nuclear industry.
+[51:44] There has been a focus on international collaboration and
+[51:47] seeking more uniformity in regulatory requirements across
+[51:50] different countries.
+[51:54] Do you have any insights on how those trends may benefit from or
+[51:59] impact risk informed decision making, Doug or certainly Mark,
+[52:05] thank you.
+[52:06] Given that we've just signed the agreement with the CNSC and the
+[52:09] NRCI think it would be quite appropriate for me to comment.
+[52:13] I think international collaboration and the benefits
+[52:17] of it are really clear in terms of improved efficiencies, but
+[52:21] also in terms of learning and sharing across the various
+[52:25] collaborative parties.
+[52:28] And you end up then, I believe, having more timely evaluations
+[52:31] of new technologies.
+[52:33] But the cooperation at the moment is very much centred on
+[52:35] light water reactors.
+[52:36] I think one of the speakers said earlier about advanced nuclear
+[52:39] technologies.
+[52:40] They are less well defined.
+[52:42] There's lots of claims on their performance and the levels of
+[52:46] safety that needs examination and I think that collaboration
+[52:49] of course international boundaries is essential to get a
+[52:53] consistent but certain picture for the industry about how the
+[52:56] technologies will be received.
+[52:58] That shift towards passive safety systems, new and novel
+[53:01] technologies and such side will lead a shift in the emphasis on
+[53:05] the analysis, validation and verification that will be
+[53:08] required beyond those in traditional engineering
+[53:11] substantiations today.
+[53:18] Appreciate it Mark because another vantage point is when
+[53:22] you look at the themes of the Rick regarding adaptiveness and
+[53:27] the demands on looking at advanced reactors, new reactors
+[53:32] and and sustaining the light water fleet.
+[53:37] You quickly realize to meet all these expectations in a timely
+[53:41] manner is you don't have all the resources you would like to have
+[53:45] something that Cody mentioned specifically about about how you
+[53:49] do resource management.
+[53:51] And so the international collaboration affords us that
+[53:55] opportunity in these pockets of expertise that are needed to
+[53:59] actually take take the opportunity there to to reach
+[54:02] out and learn from each other and not just learn, but there
+[54:06] are organizationally at times potential for blind spots.
+[54:11] So having another regulator working with them sometimes does
+[54:15] reveal things that may have been missed and we've had a few
+[54:19] examples of that.
+[54:20] So it's a, it's a more efficient way if it's done on a, on a, a
+[54:24] scale like we talked about with the trilateral agreement and
+[54:28] then also just targeting which sets of experts you could
+[54:32] leverage to really get those additional insights because
+[54:35] there are some some areas of expertise you simply cannot go
+[54:39] out and hire suddenly and have an instant transformation to not
+[54:43] only have the knowledge but experience that goes with it.
+[54:47] So it is a, it is a very optimized kind of way of doing
+[54:51] work.
+[54:55] I'll just jump in briefly to say I think that the way that the
+[54:59] this trilateral arrangement has been set up is is smart.
+[55:03] I think that a lot of people talk about harmonization and
+[55:07] regulation and worldwide think that's a you know Nirvana maybe
+[55:11] but I don't see it's being very particularly practical.
+[55:14] I think the collaborating and and using the resources and and
+[55:19] reducing the amount of re review on it focused is a much better
+[55:24] way to proceed.
+[55:25] And and I think that that Mark and and the NRC and CNSC really
+[55:29] deserve to be congratulated for a thoughtful approach to move it
+[55:34] down that road.
+[55:35] Someday we may get some more true harmonization with a
+[55:39] lowercase H, but but I think that this, this collaboration
+[55:43] thing is, is really good and I think the risk and bringing risk
+[55:48] and forming into that will be I think learning experience for
+[55:52] everybody.
+[55:55] Just one additional point in top of what Doug has said there, I
+[55:59] think the view of myself of Chair Hanson and President Jamal
+[56:03] is that from small acorns you grow large oak trees.
+[56:07] So this initial collaboration was between the US and Canada.
+[56:11] It now involves the UK.
+[56:12] The intention in the future is the collaboration go beyond
+[56:15] those three parties and involve other regulators and indeed
+[56:18] other vendors of technologies as well.
+[56:23] Thank you all and I I think you know that the benefits of of
+[56:27] that cooperation you know go way beyond just the initial projects
+[56:31] that we work on.
+[56:32] But really building that community is so important for
+[56:36] us.
+[56:37] We we've talked a lot about you know some successes of
+[56:41] implementation of risk informed decision making and the
+[56:45] importance of leaders.
+[56:46] I think there's also a real importance to those first
+[56:51] followers in an organization and having that sort of building
+[56:55] momentum but they're always do seem to be some pockets of
+[57:00] resistance.
+[57:01] And so reflecting on the, you know the how risk informed
+[57:06] decision making the journey within your own organizations,
+[57:12] what activities have your organizations taken to try and
+[57:17] reach those sort of folks who aren't convinced, what do you
+[57:22] think?
+[57:23] So I'll go first on this one.
+[57:27] Kind of similar to my earlier comments about the the strength
+[57:32] of our mission focus that does lend itself to those pockets of
+[57:37] resistance.
+[57:38] And I wish I could sit here and say we had it all figured out
+[57:41] and here's the answers and you follow, you know, nice step by
+[57:44] step and everyone will get on board.
+[57:47] I can't.
+[57:47] It is a growth area for us.
+[57:50] But I also think those pockets of resistance can be looked as
+[57:55] an advantage in some ways if you work with those folks in the
+[58:00] right way.
+[58:02] I am a big fan of diversity, particularly diversity of
+[58:05] thought.
+[58:07] I saw a Ted talk recently, they talked about it from a economic
+[58:12] standpoint.
+[58:13] They've proven statistically that you get better decisions
+[58:16] the more diverse thought you have in the room, right, People
+[58:18] coming from different perspectives.
+[58:20] So those pockets of resistance, there are reasons that they
+[58:24] resist.
+[58:25] There are reasons that they see it different and being able to
+[58:27] leverage that.
+[58:27] And we use the term joint design within the agency, bringing them
+[58:31] in to help understand what their concerns are and try to make a
+[58:35] better product, whether that is a regulation, whether that is
+[58:39] our risk informed decision making.
+[58:41] That's a a cultural thought we have.
+[58:44] I think the other important part of trying to approach kind of
+[58:48] quote UN quote pockets of resistance is really knowing
+[58:51] your workforce.
+[58:52] For us, we've got a huge array of backgrounds that come into
+[58:57] the agency, right.
+[58:59] We've got air traffic controllers, we've got
+[59:01] engineers, flight standards, we're mostly pilots and
+[59:03] mechanics and they all have their own set of cultural norms,
+[59:05] their own things that they bring with them, their own way of
+[59:08] looking at the world.
+[59:10] So part of it as leaders is understanding that if I'm going
+[59:13] to talk to engineers or I'm going to talk to pilots, it's a
+[59:16] very different conversation, right?
+[59:18] The pilot mechanic world tends to be very process driven,
+[59:22] process oriented.
+[59:24] What's my checklist?
+[59:24] What steps do I follow?
+[59:27] I know this is safe.
+[59:28] So trying to do that differently, there is a lot of
+[59:32] concern where our engineering workforce tends to be a little
+[59:37] more open to doing that.
+[59:38] The the flip side of the coin for them is they're all very
+[59:42] smart and they have their own way of doing it.
+[59:44] So trying to get consensus around this is the way
+[59:46] collectively we're going to do it.
+[59:49] So those are just a a a couple of thoughts, things to keep in
+[59:52] mind.
+[59:52] Like I said, I don't have all the answers, but I would just
+[59:55] say reorient that and rather than look at it as pockets of
+[59:58] resistance, those are pockets of information that you need to tap
+[1:00:01] into.
+[1:00:04] So initially similar to Cody, there the opportunity to bring
+[1:00:08] mixed groups of individuals together within your
+[1:00:12] organization and have discussions look to dispel myths
+[1:00:15] that people may have about adopting a risk informed
+[1:00:19] approach.
+[1:00:20] But also as Cody has said, try and understand the diverse
+[1:00:22] views.
+[1:00:23] Some of them will be important and will be valuable.
+[1:00:25] So you need to listen and hear what is being said, but also the
+[1:00:29] importance of using peer influence to get that mind
+[1:00:32] mindset changed.
+[1:00:34] But also you could work with your staff to empower them to
+[1:00:37] support what good looks like in terms of risk informed decision
+[1:00:41] making and use them as conduits into your organization.
+[1:00:45] But what I would say is ultimately you're going to have
+[1:00:48] to tackle the issue head on where risk informed approaches
+[1:00:50] aren't being adopted and that is what you have decided as an
+[1:00:53] organization.
+[1:00:55] It's in some instances views being expressed well.
+[1:00:59] We've always done it this way.
+[1:01:01] We're going to continue doing it this way and that shouldn't
+[1:01:04] always prevail at all.
+[1:01:05] You have to have a growth mindset and be a learning
+[1:01:07] organization.
+[1:01:12] So I had just a few thoughts.
+[1:01:14] So we outreach was very important for us in our Rhythm
+[1:01:18] Action plan as well as in the B Risk smart framework.
+[1:01:22] One take away we had was in order to be have a more
+[1:01:27] inclusive approach.
+[1:01:29] There's a perception that training is is important but
+[1:01:34] it's more of being told what to do and in a one way
+[1:01:39] communication and that a more complimentary approach would be
+[1:01:44] to have forums where you have open discussion.
+[1:01:49] And we have sponsored several forums internally in the NRC as
+[1:01:54] well as we had one last fall externally to hear from not just
+[1:01:59] the nuclear sector but we also had the FAA.
+[1:02:02] We had NASA because risk and risk management permeates so
+[1:02:06] many high tech industries.
+[1:02:09] But to hear the different strategies and approaches and
+[1:02:12] not just PRA folks talking to each other because there's
+[1:02:16] actually a larger community that you need to have the
+[1:02:19] conversation with, that is just one constituency.
+[1:02:23] And so we found forums are we usually get very high attendance
+[1:02:27] and forums when you have something more of a dialogue and
+[1:02:31] perspective exchange that that seems to be a very healthy
+[1:02:35] approach to to getting an airing of views and getting more buy in
+[1:02:39] into a an approach that's that people can see their work is
+[1:02:43] reflected in the ultimate decisions that are made.
+[1:02:49] Thanks Mike and noting the time I think we can shift into some
+[1:02:53] of our audience Q&A and you know Mike this first question is
+[1:02:57] really for you and sort of builds upon the discussion we
+[1:03:01] were just having risk informed decision making requires some
+[1:03:04] amount of evidence, experience and expertise to be effectively
+[1:03:08] implemented.
+[1:03:10] How do you view the dichotomy between new and dynamic nature
+[1:03:14] of the advanced reactor industry and the desire to have enough
+[1:03:18] information to implement risk informed decision making?
+[1:03:28] I could go back to Doug had actually I think his framework
+[1:03:33] laid out a number of areas where if you don't have enough
+[1:03:37] operating experience, how do you build the bridge to address that
+[1:03:42] gap.
+[1:03:43] What I like to say in the new reactors and maybe a little in
+[1:03:46] advanced reactors, I work mostly in the new reactors which in the
+[1:03:50] NRC lingo is more of the light water advanced designs, advanced
+[1:03:54] passive designs, water cooled SMRS.
+[1:03:57] So you can have a risk assessment that's aspirational
+[1:04:00] from a design PRA standpoint, but understand that it's
+[1:04:03] aspirational.
+[1:04:05] In other words, it can be built on information from operating
+[1:04:08] experience that is available and it can have uncertainty
+[1:04:12] associated with that's reflected in the risk assessment based on
+[1:04:15] the data that's available.
+[1:04:18] On the other hand, what's the story behind making those
+[1:04:21] estimates come true?
+[1:04:23] Their estimates, their design?
+[1:04:27] PRA S are used to help provide insights not only with the
+[1:04:31] vendor itself, but also the regulator.
+[1:04:34] But there has to be a story, a framework that surrounds the
+[1:04:38] making those target estimates come true because the programs
+[1:04:43] are not going to be like the traditional plants have today
+[1:04:46] and that's what a lot of data are built around those
+[1:04:50] traditional programs.
+[1:04:51] So if you're using more non safety related equipment that we
+[1:04:55] course we have policies and programs and approaches that
+[1:04:58] address that.
+[1:04:59] But what is the proposal from the applicant that will help
+[1:05:03] sustain that more aspirational target values?
+[1:05:07] And so it takes a a very comprehensive type of approach
+[1:05:11] that looks at things, everything from product development to
+[1:05:16] qualification to testing, initial tests and then the
+[1:05:20] controlling measures on availability, reliability and
+[1:05:23] quality in a different way than the traditional traditional
+[1:05:28] fleet has actually experienced.
+[1:05:30] So it's the story that's behind the estimates in part.
+[1:05:38] Thanks so much, Mike.
+[1:05:40] Our next question from the audience is really looking back
+[1:05:45] a a little bit.
+[1:05:47] So Doug, regarding your portrayal of risk over time, how
+[1:05:51] is industry managing factors that would tend to increase risk
+[1:05:56] over time such as aging structure systems and components
+[1:06:00] or license operator demographics for example, replacement of
+[1:06:05] experienced operators with inexperienced new operators
+[1:06:09] within the current fleet?
+[1:06:13] Well, I mean obviously there are AG management programs that are
+[1:06:18] put in place as the plants age to monitor those passive systems
+[1:06:23] that aren't being tested and and and refurbished through the
+[1:06:28] course of the life of the plant and and monitoring that and as
+[1:06:32] as plants update their PR as periodically they they look to
+[1:06:37] information they've learned to feed that back into the process.
+[1:06:43] I think the human side of things is a is a trickier one.
+[1:06:47] I think that you know we have methods for assessing human
+[1:06:52] performance and translating that into the PRA use.
+[1:06:58] Every operator that comes in is well trained and I think that is
+[1:07:03] a foundation for those methods And I don't know that we have
+[1:07:07] seen evidence that that there are gaps in that training that
+[1:07:12] would cause us to think that performance is as degraded.
+[1:07:17] Certainly experience in the in the moment is beneficial, but
+[1:07:21] that's not really kind of the way that the the risk assessment
+[1:07:25] is is founded.
+[1:07:26] It's more based on the what are the expectations for the
+[1:07:29] knowledge and training and procedures for the operator.
+[1:07:34] Thanks.
+[1:07:36] We have a question for you, Cody.
+[1:07:39] You talked about the shift in oversight approach at FAA from
+[1:07:43] one of reprisal to open exchange of information.
+[1:07:47] How did you effectively lead this cultural change within FAA
+[1:07:51] to address concerns regarding reducing independent oversight?
+[1:08:00] Yeah, that's a, that's a great question.
+[1:08:04] It was not an easy process.
+[1:08:06] It was not a quick process.
+[1:08:07] I came into the agency in 2014.
+[1:08:11] Here we are 10 years later and we're still on that journey.
+[1:08:17] One of the right one of the biggest concerns culturally was
+[1:08:20] that here's how we've always done it.
+[1:08:23] Why would this be any better?
+[1:08:25] And it's really about one, reorienting the conversation to
+[1:08:32] why now?
+[1:08:33] Why do we need to do something different, but also getting
+[1:08:37] enough traction so you can start seeing results from that to be
+[1:08:40] able to right.
+[1:08:41] It goes from in theory this will be better because to based on
+[1:08:46] this data we are showing an increase particularly what does
+[1:08:52] resonate with our workforce is it's not about doing less
+[1:08:57] oversight.
+[1:08:58] It's about as an individual inspector, you may be doing the
+[1:09:01] same amount of oversight you've always done, but it's about
+[1:09:05] targeting it appropriately because we don't, it's not that
+[1:09:09] we don't have as many inspectors as we used to, it's that the the
+[1:09:13] industry has grown significantly and trying to keep pace as a as
+[1:09:17] a federal organization, we just can't operate the way we always
+[1:09:21] have.
+[1:09:22] So the big thing to help with the cultural shift was really
+[1:09:25] getting enough of that in practice and showing that we
+[1:09:28] were making improvements that we were safer.
+[1:09:30] The other thing that really helped with that is from an
+[1:09:34] enforcement standpoint, if someone's not complying, to go
+[1:09:38] through that process is a very long process, right.
+[1:09:41] It involves legal, It involves the courts.
+[1:09:44] So that could drag out for years where the idea behind the
+[1:09:48] compliance philosophy is OK, here is something that's not
+[1:09:51] compliant.
+[1:09:52] What is your plan to get back on track to get back into
+[1:09:55] compliance?
+[1:09:56] And while it's not quite voluntary, it is a lot more
+[1:10:00] flexible, a lot more cooperative and how do we get there?
+[1:10:04] So rather than in the enforcement days, a lot of I'm
+[1:10:08] going to appeal this.
+[1:10:10] So I'm not going to change anything until the appeal goes
+[1:10:12] through.
+[1:10:13] We're able to more rapidly make changes, to make changes with
+[1:10:17] our operators to get them back into compliance.
+[1:10:20] Thank you, Mark.
+[1:10:22] Yeah, Just on that theme and that open exchange of
+[1:10:25] information that the comment I'll make in a second stands
+[1:10:28] fast for the question earlier on around advanced Nuka Technology
+[1:10:31] and advanced Nuka Technologies and the maturity of the designs
+[1:10:35] and aspirations that Mike was highlighting.
+[1:10:37] But also in relation to ageing and the impacts on risk
+[1:10:40] management, There should be an open exchange of information
+[1:10:44] between the industry and regulators as a matter of
+[1:10:47] course.
+[1:10:47] There shouldn't be any hindrance to that at all in the United
+[1:10:50] Kingdom as a regulator on.
+[1:10:52] I spoke on a panel yesterday about the enabling regulatory
+[1:10:55] approach that we adopt in the United Kingdom and that's about
+[1:10:58] working with the industry.
+[1:11:00] I don't shy away from using the terms of cooperation and
+[1:11:03] collaboration to achieve the outcomes.
+[1:11:06] At the end of the day, those outcomes have got to be achieved
+[1:11:09] safely and securely, but you can work together in achieving
+[1:11:12] those.
+[1:11:12] So that exchange of information has got to happen.
+[1:11:15] There shouldn't be any surprises and you should be working on
+[1:11:19] considering the challenges together in a mutually
+[1:11:21] respectful relationship.
+[1:11:23] That's what's got to pervade.
+[1:11:25] Otherwise my view is you're not succeeding in working
+[1:11:28] effectively and efficiently either as an industry or as a
+[1:11:32] regulator in coming together.
+[1:11:38] Just a a last thought just reflecting on Cody and Mark's
+[1:11:42] comment, We as some of you know live through a transformation
+[1:11:47] whole changing episode in the history of our agency thanks to
+[1:11:51] Congress and looking at a different way of doing our
+[1:11:55] inspection program in the reactor oversight process.
+[1:11:59] And the key take away there is a a collaborative stakeholder
+[1:12:04] approach not just with industry actually was a fascinating
+[1:12:08] approach to some of you still recall, may recall we used the
+[1:12:13] Federal Advisory committee that also included some of the non
+[1:12:18] government organizations that had a more I would say more
+[1:12:22] focused concern about safety.
+[1:12:25] And they were included on the actual FACA panel that helped
+[1:12:29] roll out, develop and roll out our oversight process which is
+[1:12:34] actually technically a voluntary program.
+[1:12:38] And that because there was buy in, we were able to obtain a
+[1:12:42] process that help with free flow of exchange of information, a
+[1:12:46] whole suite of new performance indicators, but also to help
+[1:12:50] stabilize what at that time was views largely as an
+[1:12:54] inconsistently applied enforcement approach, compliance
+[1:12:58] based approach.
+[1:12:59] So that we have lessons from the past that we can leverage moving
+[1:13:03] forward in that sort of more open exchange and have a more
+[1:13:07] stakeholder, all stakeholder viewpoint approach to these
+[1:13:11] newer technologies.
+[1:13:14] Thanks Mike.
+[1:13:14] And I'll we'll just keep the mic moving here 'cause this next
+[1:13:18] question is directed to you, but I I'm sure others on our panel
+[1:13:23] will want to also weigh in the question, how do we best bring
+[1:13:27] together the range of probabilistic and qualitative
+[1:13:30] risk insights to help decision making, particularly where the
+[1:13:34] probabilistic element is less mature.
+[1:13:41] OK, well, it's certainly not one magic formula.
+[1:13:46] It's case by case.
+[1:13:47] In my my opinion.
+[1:13:49] You do have to look in from our perspective from the rhythm
+[1:13:53] principles, how much margins defence in depth, perhaps taking
+[1:13:58] more of a performance based approach in terms of trying to
+[1:14:02] to come up with the ultimate outcome.
+[1:14:06] So if you're don't have that much information available to
+[1:14:10] support the the quantitative piece, they are compensatory
+[1:14:14] type of approaches you can take if you're going to learn more to
+[1:14:18] newer technology trying to leverage more of a of a a
+[1:14:22] probabilistic quantitative approach.
+[1:14:25] This is goes back to the topic of uncertainties.
+[1:14:28] So looking at margins and things like that.
+[1:14:30] So they are offsets that you'd have to have on a case by case
+[1:14:34] kind of evaluation, but looking at those sort of pillars does
+[1:14:38] help make more sound decision at the end of the day.
+[1:14:44] That's another thing I'd add is that the if we're, if you're
+[1:14:48] talking about a situation where there is PR information and may
+[1:14:52] not be perfect, other qualitative considerations,
+[1:14:55] there's a lot more in the PRA model than just the number that
+[1:14:58] comes out of it.
+[1:14:59] A lot of times we like to boil this down to oh it's X point, Y
+[1:15:04] times and 10 to the minus and whatever and say that's good or
+[1:15:08] bad.
+[1:15:09] And the models actually can give you a lot more context for
+[1:15:13] helping make the decision.
+[1:15:15] Understanding the scenarios that are involved, understanding the
+[1:15:19] connected system or human actions that are involved.
+[1:15:22] And actually using that can help you interpret some of the
+[1:15:26] qualitative information in a better way.
+[1:15:28] Not using the numbers, but understanding how the the
+[1:15:32] qualitative considerations actually fit into the bigger
+[1:15:36] safety picture.
+[1:15:37] Because VRA gives the integrated view of the plant that we don't
+[1:15:42] get through most other technically stovepipe sort of
+[1:15:46] oriented views that we take the nuclear safety.
+[1:15:50] So I think digging in a little bit beyond just the the number
+[1:15:54] that comes out of any risk assessment is is essential and I
+[1:15:58] think we need to to do that in those cases.
+[1:16:02] Thank you.
+[1:16:05] Well let me I I have to to tell you Cody while our industries
+[1:16:09] are very different the the ability to gain insights from
+[1:16:14] another regulator is just sparking a lot of questions
+[1:16:17] here.
+[1:16:18] So I'm going to sort of consolidate a couple, but these
+[1:16:21] are focused for you Cody.
+[1:16:24] The the 1st is really about you know is there a cautionary tale
+[1:16:29] in over reliance on risk in regulatory decision making.
+[1:16:34] The there's some examples most recently I think the 737 Max it
+[1:16:39] was a high profile story in the news but we're interested in you
+[1:16:45] know your thoughts on the role of the FAA and the risk based
+[1:16:50] oversight that FAA performs.
+[1:17:00] So as I gather my thoughts on that, I think there is there is
+[1:17:05] an assumption in that question that the the certification of
+[1:17:11] any particular aircraft or certification of a new operator
+[1:17:16] is done solely based on risk.
+[1:17:19] It it's not really where the risk informed piece comes in is
+[1:17:24] in our we can we call it continual operational safety.
+[1:17:30] So something is feel that it is out there and now it is how do
+[1:17:35] we best manage our resources to look at those things, to look
+[1:17:39] for emerging issues to like to say be preventative.
+[1:17:44] But a lot of our oversight really is driven based on data.
+[1:17:48] So it's a little bit more reactionary that is one of our
+[1:17:51] goals to grow into more proactive than maybe even
+[1:17:53] predictive as the data systems mature.
+[1:17:56] But from a certification standpoint that's actually one
+[1:17:59] of the areas we've identified as highest risk.
+[1:18:02] So whether it is a new private jet, a large transport carrier,
+[1:18:10] a helicopter for emergency medical services, those
+[1:18:15] regulations are set based on achieving safety in the Nas and
+[1:18:22] complying with those.
+[1:18:25] It it we don't pick and choose so to speak it is an across the
+[1:18:29] board you need to comply with all of these type of
+[1:18:32] regulations.
+[1:18:34] So I I think it's less about sorry, can you repeat the
+[1:18:39] question again and make sure I address it appropriately.
+[1:18:44] I think that question was really you know how it was a you know
+[1:18:49] are there any cautionary thoughts about over reliance on
+[1:18:54] risk and how it's applied in in your programs.
+[1:18:59] Yeah.
+[1:18:59] So, so if I kind of decouple that now to the world where we
+[1:19:02] really do focus on that risk based approach, are there any
+[1:19:05] cautionary tales?
+[1:19:07] I think the biggest thing would be kind of to the previous
+[1:19:10] question if we were to disregard some of those qualitative things
+[1:19:14] like we have some inspectors who have 20 years of experience at
+[1:19:17] an operator or in the industry now 20 years experience in the
+[1:19:21] agency, that's 40 years of experience.
+[1:19:23] And if we try to boil it down to right, this is the number.
+[1:19:27] The number says go look here and not rely on their experience.
+[1:19:34] I heard somebody say once kind of that gut reaction that
+[1:19:38] instinct isn't is actually one of the most data-driven things
+[1:19:42] we as humans do.
+[1:19:43] It's usually unconscious.
+[1:19:44] There's something in our experience that's raising that
+[1:19:47] concern.
+[1:19:48] So by being able to take advantage of that experience as
+[1:19:51] we're doing oversight to look at things that we may not have been
+[1:19:54] driven towards with the numbers.
+[1:19:57] So I don't know that's a cautionary tale, but that would
+[1:20:01] be the concern for me as if we stopped relying on that and went
+[1:20:06] strictly to hear what the numbers say cool might be.
+[1:20:10] I was just going to build on what Cody said and also what
+[1:20:13] some of you may not be aware of.
+[1:20:16] There's a great deal of exchange of information going on amongst
+[1:20:21] the FAA, NASA and NRC.
+[1:20:23] Actually through the National Academy of Sciences and there
+[1:20:28] was a mandate to actually help update their risk manual and
+[1:20:33] techniques and methods.
+[1:20:35] So there's a been a healthy exchange and set of
+[1:20:38] recommendations that came out of the National Academies that
+[1:20:42] actually there's actually a board of experts of consultants
+[1:20:46] that are assisting and providing perspectives to the FAA to help
+[1:20:50] build upon their experiences and the recommendation.
+[1:20:53] So some I see one or two out out there that are are we like with
+[1:20:57] me on the on the board of consultants to to assist but
+[1:21:01] these exchanges help under you know we understand that what for
+[1:21:05] example one take away I learned is there's a lot of data FAA
+[1:21:09] collects.
+[1:21:11] It has tremendous banks of information on pilot performance
+[1:21:15] software issues but perhaps areas of the techniques used in
+[1:21:19] risk assessment are a little different And whereas in the
+[1:21:23] nuclear industry maybe we have, we have a lot of data but
+[1:21:28] perhaps not so much in the operator or human performance
+[1:21:32] area.
+[1:21:32] So it's been a very eye opening experience but there is a very
+[1:21:36] good exchange going on.
+[1:21:38] So the the take away for us is the learnings amongst the
+[1:21:42] different agencies that have very similar types of regulatory
+[1:21:46] functions.
+[1:21:49] Just a couple of short comments from myself.
+[1:21:51] What we're asking our regulators, our inspectors to do
+[1:21:54] is to make a judgement at the end of the day.
+[1:21:56] And I think most of us on the panel have said risk informed
+[1:22:01] decision making.
+[1:22:02] So it is risk informed.
+[1:22:03] We have to take a holistic view the risk analysis else to inform
+[1:22:07] where you target your effort, but you have to look at the
+[1:22:11] overall design on what is contributing in that aspect.
+[1:22:14] So it's about being risk informed, not overly driven.
+[1:22:20] Thank you.
+[1:22:20] And in our last couple of minutes here, I think this
+[1:22:24] question is a, it's a little bit of a shift, but I would really
+[1:22:28] love hearing from all of the panel members if you'd like to.
+[1:22:33] So the question is really about what would be your suggestions
+[1:22:37] for moving an organization forward once a decision is made
+[1:22:40] that not everyone agrees with?
+[1:22:45] Just an easy one to wrap us up here, Send it to the boss.
+[1:22:58] The corrections?
+[1:22:59] No, I think from my perspective, you've got to keep working on
+[1:23:02] it.
+[1:23:03] If there is a disagreement, there will be a reason why there
+[1:23:05] is a disagreement.
+[1:23:06] But at the end of the day, you've got to make a decision
+[1:23:09] and joking aside, the ultimate decision maker in my
+[1:23:12] organization is me.
+[1:23:13] So we have a a framework arrangements for trying to deal
+[1:23:17] with any particular conflict in a regulatory decision.
+[1:23:22] But as I say, if you can't come to an agreement and it will mean
+[1:23:25] that potentially someone is upset at the end of the day,
+[1:23:29] you've got to make a decision.
+[1:23:30] It's the best interest of you as a regulator, but also the
+[1:23:33] investor.
+[1:23:33] Will you regulate?
+[1:23:37] Cody, do you have any thoughts from FA as experience?
+[1:23:42] Well, I think Mark's answer was fantastic.
+[1:23:44] I I think I mentioned earlier, I think there's a lot of space, A
+[1:23:50] lot that can be learned from incorporating those dissenting
+[1:23:55] voices and revising or reconsidering certain things.
+[1:24:00] But at some point, a decision has been made and an industry
+[1:24:05] that changes as quickly as ours doing nothing is a decision, but
+[1:24:10] it's not necessarily an intentional decision.
+[1:24:14] So that's the one we want to avoid.
+[1:24:16] There are reasons to do things differently, reasons to change
+[1:24:18] and those should be informed.
+[1:24:21] But once the decision is is made there is that need to go
+[1:24:24] forward.
+[1:24:25] It does need to be that top down driven approach, especially our
+[1:24:29] organization.
+[1:24:31] We are so diverse that if it is not that unified message, those
+[1:24:35] pockets of resistance continue to exist, they continue to be a
+[1:24:40] part of it.
+[1:24:41] So I think the other thing is transparency I think is really
+[1:24:45] important being able to show right we are getting better,
+[1:24:49] this is achieving the intended result.
+[1:24:52] That's something as a an organization we necessarily
+[1:24:56] haven't always been great at.
+[1:24:58] Traditionally it's right.
+[1:24:59] We put a regulation in place to prevent this thing and as long
+[1:25:03] as that thing doesn't happen again, we assume everything's
+[1:25:06] working great.
+[1:25:07] So that is a growth area for us is really trying to understand
+[1:25:10] why we make a decision, why we change course and establishing
+[1:25:13] some kind of criteria with which we can evaluate ourselves.
+[1:25:16] So being transparent with that what's going well where there
+[1:25:19] are growth areas I think is a is a huge part of getting people to
+[1:25:22] come along.
+[1:25:23] But at the end of the day like Mark said that is the the role
+[1:25:27] of leaders in an organization to set the direction to make
+[1:25:30] informed decisions.
+[1:25:32] But then to drive the change.
+[1:25:33] Cody, Jack, you you lead a a different diverse set of yeah
+[1:25:39] individual.
+[1:25:40] Yeah, I mean every leader is faced with this with you're
+[1:25:43] talking about making a regulatory decision in the risk
+[1:25:46] in foreign environment or personnel decisions or anything
+[1:25:50] else.
+[1:25:51] I think that the, you know, I think Mark and and Cody have hit
+[1:25:55] on on the main issues that you got to understand where the
+[1:26:00] person's coming from or a set of people ventilate that, contrast
+[1:26:04] it to what the other position is.
+[1:26:07] And ultimately we need to make a decision and there needs to be a
+[1:26:12] process to make sure the decision maker seize that
+[1:26:15] information and can can make the ultimately make the decision.
+[1:26:20] I think that needs to be done in a in a timely manner so that we
+[1:26:24] can move on.
+[1:26:25] And you know Cody's talked several times about the rate of
+[1:26:28] change that they've been in.
+[1:26:30] We're at the beginning, we're in an inflection point right now
+[1:26:33] for this industry and I think we're going to be confronted
+[1:26:37] with more of this.
+[1:26:38] We're going to have to be able to process through these quickly
+[1:26:42] and ultimately it is going to come down to management having
+[1:26:46] to to make that call.
+[1:26:51] Be quick, own the decision, be clear about who the decision
+[1:26:55] maker is.
+[1:26:55] It's something that's baked in an RB risk smart framework.
+[1:26:59] Be clear up front, be inclusive of the folks views, listen
+[1:27:04] carefully.
+[1:27:06] There may be a lot of emotion tied behind that conversation.
+[1:27:10] If you don't listen carefully and set aside the the perhaps
+[1:27:14] more emotional response that can happen from time to time.
+[1:27:18] You may be missing out on some insight there and setting
+[1:27:21] yourself up for failure.
+[1:27:23] The other factor is that while decisions need to be made
+[1:27:28] timely, there's also feedback and operating experience.
+[1:27:32] They're not immutable to change if something significant does
+[1:27:38] arise.
+[1:27:39] We have processes, we have monitoring, we have expectations
+[1:27:43] to react in the moment to emergent issues.
+[1:27:47] This is something we have learned time and time again in
+[1:27:50] the nuclear sector.
+[1:27:52] And so re emphasizing that yes, there will be oversight and
+[1:27:56] monitoring to make sure that the outcome of that decision is
+[1:28:00] still correct and maintained appropriately.
+[1:28:03] So I just want to throw that in there.
+[1:28:06] Those are really fantastic answers.
+[1:28:08] I really appreciate all of the input from the panel.
+[1:28:11] What a great way to draw to a close for our audience.
+[1:28:16] You are invited to scan the QR code and share any thoughts or
+[1:28:20] insights she may have pertaining to this session or the
+[1:28:23] conference in general.
+[1:28:25] I'd like to thank each of the panelists for sharing your time
+[1:28:28] with us today.
+[1:28:29] I want to thank all of our audience members for
+[1:28:31] participating in the live polling questions and for the
+[1:28:34] insightful and thought provoking questions provided during the Q
+[1:28:37] and AI.
+[1:28:38] Would also like to thank the session coordinators Chin Pan,
+[1:28:41] Daniel Ju and Daniel Silverstein for their exceptional support in
+[1:28:45] preparing for this session.
+[1:28:46] And just a note for those of you in the room, if you have follow
+[1:28:50] up questions that you would like to talk with any of the
+[1:28:53] panelists, please move to the exits of panelists will be right
+[1:28:56] outside the ballroom shortly so we can make way for the next
+[1:29:00] session.
+[1:29:00] And with that I would like to just give a round of applause to
+[1:29:03] all of our panel members.
+[1:29:05] Thank you again so much.

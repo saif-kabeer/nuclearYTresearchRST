@@ -1,0 +1,1143 @@
+Thank you very much for the opportunity
+to be here
+explaining our research.
+And what I'm about to tell you
+is uh
+not only the the facts that we have
+found through our research for me
+is a deeply
+personal issue
+because
+uh yes, I started as a computational
+biologist and you know, life
+is complicated. I end up working in tech
+uh
+not very far from here actually in San
+Mateo. Work for Silicon Valley
+companies.
+And then one day I decide to change my
+career.
+Uh next one, please.
+Because something happened uh that
+people who were in Bay Area at the
+moment
+probably remember very well.
+Which is the day the sky turned orange.
+Uh
+Can you raise your hand if you were here
+and you remember?
+Yes, a few here.
+Uh
+This was in September year of the
+pandemic.
+And for me
+uh it marked an an inflection point in
+in my career. I was working in
+commercial tech.
+And uh
+I see this I open the door
+and I freeze. My my brain doesn't know
+how to interpret this.
+But that day I realized that uh
+climate change
+was
+getting
+real. It was uh
+I have never believed it's not real, but
+it was getting more
+immediate and I knew I had to do
+something.
+And as a data scientist, I sat down and
+I tried to think, what is the most
+meaningful thing that I can do as a
+person
+against this? What is the act that could
+save
+uh could avoid the largest amount of uh
+carbon in the atmosphere?
+And I realized that single act that I
+could do was advocate to keep Diablo
+Canyon, our last nuclear power plant,
+open for longer because
+nuclear power doesn't cause you to
+emissions.
+Well, very few
+in comparison with natural gas and coal.
+And even if we don't have coal in
+California, we do import electricity
+produced with coal from places like
+Utah.
+So, keeping Diablo Canyon online
+uh will save about 7 million tons of
+CO2.
+And I started to become an activist and
+that led me to start thinking, well,
+what is the actual contribution of
+nuclear power?
+And
+people complain that it's too expensive.
+Is it really too expensive?
+And my research
+Okay.
+So,
+when I try to quantify this, and this is
+what our group does.
+What does it mean in terms of lives, in
+terms of money, in terms of carbon, in
+terms of grid stability?
+So, we can start by creating a baseline.
+Chernobyl.
+This week it's going to be 40 years of
+that
+accident, that catastrophe.
+And
+uh the
+estimates of fatalities vary a lot. So,
+people who died directly as a
+consequence of the explosion were about
+50 people. And there's some controversy,
+but
+often the
+highest estimate of fatalities is about
+5,000 people. So, please keep these
+numbers in mind.
+And uh
+we decided
+to compare
+this number of dead people to
+business as usual. What would have
+happened if instead of a nuclear power
+plant, Chernobyl would have been a coal
+plant that would have had no accident
+and it would have continued to
+create, produce electricity for say 40,
+45 years.
+So, let's compare the worst nuclear
+accident in history
+to
+uh just business as usual a coal uh
+plant.
+Same location, same grid
+uh and uh
+uh the simulation that we did was uh
+compared the plant for Chernobyl, but
+just replace generation of uh
+not uh
+of uh
+reactors by
+a
+n
+natural gas plants.
+So, we found
+that depending on the emissions factors
+that you
+that you use because emission now
+is between 30,000 to 105,000
+dead people.
+Just because of air pollution.
+It has particulate matters that creates
+uh respiratory illness
+and uh cardiovascular illness.
+So, as one, just one, a single
+a coal plant
+will have killed more people than the
+worst nuclear catastrophe in human
+history.
+And that should give us pause because we
+hear a lot about Chernobyl incident and
+right now in Europe they're having
+debates and commemorations, but
+where is all the public debate about
+these fears?
+We're not commemorating all the dead
+people because of coal. It's just
+something that happens quietly in the
+background. Yes, we improve our
+environmental regulations, but we're not
+really acknowledging this and comparing
+apples to apples.
+Just because
+there is a a a narrative that
+singles out nuclear for being insecure
+and for risky and taking these things
+out of proportion without actually
+comparing to what we're doing every
+single day and we have been doing for
+centuries at this point.
+But it's not only nuc it's not only
+victims of air pollution, you know.
+Uh burning coal also creates
+uh heavy metals because these heavy
+metals coexist with the coal and when
+the lighter parts are burned, this gets
+stored in the coal ash.
+So, we estimate that as that single uh
+plant will have created 1,500 tons of
+lead, 6 tons of mercury, 63 tons of
+cadmium.
+And unlike radioactivity, heavy metals
+are there forever. They do not decay.
+So, this is missing from
+the the discussion discussion about
+nuclear power.
+We're not counting these environmental
+effects. We're not counting these
+effects on human health.
+And when you start
+trying to account for this
+is nuclear really that expensive?
+And some people will tell you,
+especially here in California, there are
+a lot of people who tell you, well, we
+just need to use less electricity.
+And the answer is like not really. And
+this is where it gets personal again for
+me.
+I was born and raised in Venezuela and I
+was there when the electric crisis
+started.
+And
+energy poverty is not something that you
+should be accepting. This is something
+that shapes you as a person, that
+affects you.
+That has
+serious consequences.
+Because
+if you're a a parent
+and you have a choice
+between your kid
+who was born premature and is in a
+incubator dying today because power goes
+off or maybe dying in 60 years
+because of lung cancer because of air
+pollution, clearly as bad as coal is
+coal is better than having no
+electricity. Electricity
+represents many times the difference
+between life and death. Between this
+baby dying.
+Between vaccinations vaccines being
+refrigerated and not spoiling.
+With a surgery not going wrong.
+So, the true choice that we have is not
+nuclear versus
+uh fossil fuels versus
+elec versus lack of electricity because
+nobody
+is going to choose not having
+electricity. Even those countries that
+tell you they are super green, they are
+doing whatever possible
+measure
+to fight climate change
+countries like Germany
+rather than not having electricity, they
+are burning more coal.
+They say, oh, this is just temporary.
+This is an emergency.
+But we have collected the data, we have
+run the numbers and we can tell you a
+different story.
+In Germany, they decided immediately
+after the Fukushima incident
+to completely get rid of nuclear power.
+And they start doing this
+right after the accident.
+And
+when eight reactors shut down
+and they finish in 2023
+when the last three reactors were
+out of line.
+Nuclear power used to be nearly 25%
+of
+German electricity
+and now it's 0%.
+And they like to present the narrative
+that it has been
+replaced by
+renewables. But when you
+have a low carbon electricity source
+and you replace that with another
+low carbon electricity source rather
+than replacing something like coal or
+natural gas
+you're not walking. You're just moving
+but you're on a treadmill.
+And yes, they have made a lot of
+progress with renewables but if they had
+kept their nuclear power plants going
+for longer
+they might have
+ridden completely off coal
+instead of having
+a lot of coal in the grid as it is now.
+Our analysis found that when you compare
+on an hourly basis
+the lot the lost
+generation capacity from nuclear was
+replaced 98% of time
+by coal and 2% by natural gas in the
+period from 2015 to 2023.
+Which is when we have hourly data
+available.
+And
+having this coal
+working when should have been replaced
+because
+coal is what we call a dispatchable
+electricity source which means that you
+can regulate very well
+how much it costs.
+So
+megawatt hour per megawatt hour every
+single megawatt hour that nuclear was
+generating that was not there
+has to be replaced by natural gas or
+coal.
+So if it would have been there
+that's coal or natural gas that would
+not have been burned.
+And this means 730 million tons of CO2
+additional [clears throat]
+means 57 billion euros
+of that will have that had to be paid
+because of the carbon
+emissions um
+trading system that they have in the
+European Union.
+And it's nearly
+1400 euros
+per German household.
+So
+giving up nuclear power has a cost that
+again this is not being quantified
+in a lot of in most of the analysis that
+people are doing. And
+initially as I said I was computational
+biologist, system biologist. So I tried
+to think in a systems way. Not only what
+is the cost of this particular plant but
+what happens when you start to consider
+the positive externalities you're having
+here.
+You're having here less dead people,
+less sick people
+having to pay less
+because of uh
+carbon emissions certificates when
+you're in Europe.
+So these are costs that are currently
+not being considered.
+And in terms again of human health
+we found out that
+burning this extra coal led to
+19,000
+extra deaths.
+So compare that again
+to the deaths of caused by
+the worst case scenario of the Chernobyl
+catastrophe.
+Shutting down nuclear power in Germany
+has killed statistically speaking more
+people than the worst nuclear accident
+in the history of humanity.
+Let's put things in context. And again
+this is not something that is considered
+when people say that nuclear is too
+expensive. What is the true value of a
+human life?
+And ironically even if Germany has done
+a lot of efforts to
+really promote
+renewables
+just this decision
+has caused Germany to be
+uh
+burning more fossil fuels and locked in
+a situation where France that hasn't had
+such a renewable
+uh intensive policy
+has a much lower carbon intensity just
+because they rely mostly on nuclear
+power.
+And that's something that's not often
+heard. When you see the press you see
+all the attention Germany's doing this
+and Germany's doing that in renewables
+and France that has been doing much
+better for much longer
+mostly gets ignored.
+And
+you know
+when we talk about these issues
+a lot
+is lost
+because people and the press go with
+what is shiny. You remember a couple of
+years ago when there was a lot of public
+controversy because of Taylor Swift
+using her jet and she's killing the
+planet. Raise your hand if you remember
+that.
+Okay. Yeah.
+So I tried to put that in context.
+If we assume
+that all her yearly emissions from this
+are one unit and I decide to call that
+one Swifty
+what is
+in terms of
+Swifties
+the cost of shutting down the last three
+nuclear power plants that Germany shut
+down in 2023?
+And
+it turns out that it was
+it turns out that it was
+4,000 times approximately.
+Rounding [clears throat] up.
+So it was not one Swifty.
+It was 4,000 Swifties.
+So did you see 4,000 times more
+attention to German energy policy than
+to Taylor Swift?
+We didn't.
+So even
+at the level that people who
+professionally
+deliver information to society to make
+informed choices
+people were not paying attention to real
+issues and were distracted by the new
+shiny thing.
+So because this can be tracked directly
+to the policies of Angela Merkel
+Dr. Angela Merkel, sorry.
+We can make an unit equivalence which
+one Merkel equal equals four kill
+Swifties.
+Which leads us to this.
+But this didn't have only
+uh
+economic
+high level consequences. This also had
+very serious social consequences.
+Because Germany has been a very
+um
+>> [clears throat]
+>> very industry intensive country.
+Germany traditionally has been the
+manufacturing powerhouse of Europe.
+And when electricity prices goes up
+that affects the bottom line of many of
+every single industry that manufactures
+anything physical.
+When you're working in software man,
+it's not that important but when you're
+when you are
+um smelting steel aluminum when you're
+creating uh
+steel
+when you're creating manufactured
+products, when you're creating cars
+electricity is a very important
+component of all this.
+When you're doing manufacturing
+chemicals or pharmaceuticals
+this really matters. And the high
+electricity prices that happened in
+Germany as consequence of not having
+lost 25% of their electricity generation
+had uh very serious consequences.
+And this is not me speaking. This is
+the literature speaking, economists
+speaking, uh the industry sector in
+Germany speaking.
+And this led to factories shutting down
+and these were
+very good, high quality, highly paid,
+unionized jobs
+that were lost.
+And when people
+lose their jobs because
+of uh
+political decisions
+that could have been avoided
+they often end up going to the extreme
+and we should not be surprised
+that extreme right parties
+parties like uh
+AFD now are polling around 25%.
+And you know
+for me as an immigrant
+and as a gay man
+this is not abstract.
+Because these kind of parties tend not
+to be very friendly towards people like
+me.
+So again
+the wrong energy policy has
+very serious consequences that go way
+beyond a higher electricity bill.
+Sometimes
+they can't
+change lives completely.
+And I want to talk about Sweden where
+they also decide to retire
+uh nuclear power plants,
+but at the same time, unlike Germany,
+they managed to increase their wind
+power generation enough
+that it mostly balanced and they
+actually came up with a little bit more
+of electricity generation.
+Sweden is divided in four electricity
+zones.
+And uh
+before
+This is a a rough description of
+what are the electricity zones.
+And these zones are based on the
+transmission lines. They're bottlenecks
+that
+cause uh
+each region to be considered their own.
+And they shut down
+two nuclear power plants, Ringhals 1 and
+Ringhals 2,
+uh between 2019 and 2020.
+And before
+shutting down these plants, we did this
+analysis,
+uh this correlation analysis.
+All electricity zones in Sweden were
+pretty much the same. They had very
+similar behavior. And after shutting
+down these nuclear power plants, you can
+see that zone 1 and 2
+uh remain pretty much in sync, and 3 and
+4
+as well.
+But the correlation of 1 and 4 and 1 and
+3 and and 2 and your 2
+goes out disappears.
+So, the prices were the same nearly in
+all electricity zones. But after
+shutting down the nuclear power plants,
+this
+uh synchrony disappear.
+And why is that?
+Uh because after shutting down nuclear
+power plants, the volatility of the
+prices increase. And we found out that
+what happens is
+when you have nuclear power
+and you have wind,
+you can use hydropower to stabilize
+prices.
+But when nuclear power disappears,
+and you had a high variability source of
+electricity like wind,
+you have to use more uh
+hydropower to stabilize prices, and that
+really shrinks your capacity
+of stabilization.
+So,
+we found out that nuclear, even when you
+don't decrease the electricity
+generation,
+and you increase carbon emissions like
+in Germany,
+nuclear still is important in
+stabilizing prices.
+And we're working on trying to quantify
+this
+uh the level of kilowatt hour, like how
+many cents per kilowatt hour
+can prices go down or stabilize if
+nuclear power is added or not removed
+from a grid.
+And
+we're not there yet, but we know that
+the effect is there.
+And again, this stabilization of prices
+is not something that's traditionally
+considered
+in terms of the economics of nuclear.
+And let's go now to Finland where
+instead of
+shutting down
+nuclear power, they finally complete
+Olkiluoto 3, one of the largest nuclear
+power plants in the world.
+And we decide to analyze the data.
+And we saw
+that
+coal use decreased 70%. [snorts]
+And
+if you will have taken
+the emission reduction that happened in
+Finland
+and
+traded that in the European
+emissions market,
+you will have found you will have had at
+least around 350 million euros.
+Again,
+this is value that's not considered
+uh when people do economic analysis of
+nuclear power. And this is a real
+world example
+of before and after. The data is there.
+You can repeat the analysis.
+Uh if you're interested in that, I will
+very I will be very happy to uh help you
+to replicate our results.
+We're in the process of publishing this.
+And that's got us thinking.
+So, what happens
+if you try to create a methodology to
+account for this value? Well, the first
+step will be to consider what size is
+your nuclear power plant. Is it an SMR?
+Is it a large plant?
+And then the context of the grid.
+In a place like Finland, it's replacing
+some coal and some natural gas. In some
+other places like Bangladesh where in a
+few months Rooppur should go online, it
+will replace mostly coal.
+And natural gas
+uh is about 50% less CO2 emissions than
+coal.
+So, you know the size of your nuclear
+power plant, you
+know
+what fuel it will
+uh replace on the grid, and then
+you take what is the price of the carbon
+ton
+on the market. What's you're going to be
+your estimate if it's this country or
+this grid is on a emissions market, and
+then you can have
+an amount
+that
+will tell you uh this is the revenue
+that could be gained
+if we will
+allow nuclear power to participate in
+carbon exchange.
+And we did this table for multiple
+nuclear power plants around the world.
+And in some cases, in like in large
+plants in places where
+a lot of coal is used,
+you could see revenue for more than a
+billion dollars depending on the price
+of a carbon ton
+every year, not only lifetime of the
+plant.
+And again, this is something that's not
+present in most analysis
+the economics of nuclear power.
+And this really does make a difference
+because the actual cost
+of nuclear,
+building the plant is not really the
+main problem. The main problem is
+getting the money to build the plant and
+then paying the interest of that. But if
+you have extra revenue from carbon
+credits, you can pay that debt much
+faster.
+And save almost 70% in capital cost
+according to our calculations.
+Of course, this all depends on again
+which
+the context of your grid and what is the
+price of the carbon ton
+in
+the exchange that you're considering.
+But
+when you have this kind of situation,
+this makes you think, well,
+nuclear power may be too expensive to be
+uh used in places like Bangladesh or in
+Africa. But if the cost of capital
+decreases that much,
+maybe it is an opportunity for countries
+that currently have lots of people
+without access to electricity to
+leapfrog. And 40 years ago, it would
+have been considered outrageous
+that I told you, "Hey, Africans are
+going to have more mobile phones than
+Americans and Europeans
+at the beginning of 21st century."
+People would have laughed at you. But
+they did that leapfrog.
+That kind of situation is possible. I'm
+not telling you that it's going to
+happen. What I'm telling you it could
+happen.
+And finally,
+this this beautiful picture that you
+have here is a
+paper factory in Switzerland, Cartiera
+Serta,
+where a lot of the heat
+comes from a nearby nuclear
+power plant.
+So, the heat from nuclear power, the
+excess heat, can be also used in
+industrial applications. And again, this
+is not considered in the economics of
+nuclear power.
+So,
+now we have all this data, this
+information
+that tells us that nuclear power saves
+lives.
+If it avoids people going to hospital,
+that's a decrease in medical costs.
+Stabilizes electricity prices.
+That's also uh
+not being considered.
+It can be used in industrial
+applications the heat.
+And uh
+uh it if you allow nuclear to
+participate in carbon exchanges, it
+could even help
+uh
+most of a lot of countries around the
+world to leapfrog and this
+fossil fuel stage and decrease
+emissions. So, when you consider all
+this,
+is nuclear power really that expensive?
+And personally, I think that
+one problem that nuclear power has
+is that we are constantly just talking
+about uh safety and accidents, and we
+start conversations basically by being
+ashamed yeah no it wasn't too bad right
+I'm telling you
+all the good things all the benefits
+that happen
+when you considered all these aspects.
+And uh
+now we have the full picture
+let's
+try to use it and
+uh
+nuclear and renewables are
+a great combo
+that we need to finally decarbonize our
+economy. Thank you very much.
+Okay so
+so Guido's the performer I'm the
+academic
+but he's also an academic.
+So my presentation won't won't be quite
+as colorful but hopefully it'll be as
+content rich. So the
+the uh the focus of our research
+uh is is really in the collection of
+several strands of things many of us
+have been working on.
+So just my background is primarily
+academics and then working for a number
+of years running R&D groups at large
+financial institutions.
+So I've uh now I started in the quantum
+physics many years ago I switched to
+quantum finance and now I can come back
+around to at least some some aspect of
+of quantum as we start thinking about
+the risk. But the thing that's uh really
+interesting about this work is that we
+are able to now gather enough data to do
+a much deeper dive into the economics of
+energy and that's really what you should
+take away from these presentations. Now
+one of the things
+that I'm going to discuss in my
+presentation is the fact that
+uh we now can collect data particularly
+in local language uh
+resources that that complement a lot of
+the English resources to get a clearer
+picture of nuclear around the world. And
+so that's that's one of the things that
+I don't hear often enough. Often we're
+focused more on the the US only and
+unfortunately in recent years US has
+been exceptional in the wrong direction
+for nuclear.
+And there are other countries that are
+moving in the right direction and we
+want to see everybody moving in that
+direction. The other thing that we're
+asking for is collaborators.
+So one of the things that we hope you
+take away from this presentation is if
+you have research or efforts that
+complement what we're doing we would
+love to to work with you because this is
+a a massive project to pull all the
+strings together. Now Guido's talked
+about several countries and the focus is
+on those countries and those and that's
+fantastic anecdotal evidence but this is
+part of a larger effort to to
+characterize everything that's going on
+globally.
+Now I'm going to talk about uh
+mostly cost work and and I'm going to
+frame this a bit in a little more of an
+economic uh methodological
+uh context. Uh and I'm not going to
+answer all the questions cuz I don't
+have all the answers. Now I wanted Guido
+to start because he he shows a lot of
+very interesting anecdotes. I do like to
+start when I give this presentation uh
+the
+something that's not often talked about
+with respect to something like solar is
+just the amount of space I lost my
+slides the amount of space the footprint
+that it takes to generate the same
+amount of of energy.
+Now you should not walk away saying that
+we're anti-solar we're not although I
+don't think I've talked to Guido
+specifically about that. But uh we like
+renewables
+it's just that we think that we need to
+be more careful about the portfolio of
+energy sources and to the extent that we
+don't we're just setting ourselves up
+for all kinds of problems which Guido
+has aptly demonstrated empirically in
+those countries that went down that
+path. And so you can see the difference
+here between nuclear and solar with
+respect to the
+the footprint and one of the things
+that's near and dear to my heart is
+biodiversity.
+We don't talk about that a lot. These
+big solar
+groups where they just they just set it
+out that destroys biodiversity. You
+don't have the same context with with
+nuclear. So that's just one minor
+example of a of a component that's not
+talked about enough.
+Now I'm not going to have time to go
+through all of my slides feel free to
+download them send me email again we
+want to we want to find collaborators.
+But I do want to talk a little bit about
+a problem that I see in the
+macroeconomic literature as a framing.
+So this is a little more of the academic
+side. So if you look at a typical
+macroeconomic production function
+we
+uh we often talk about
+capital and labor
+and then technology is the force
+multiplier.
+There's a few economists in recent years
+that have said no no this is not the
+right way to think about
+macroeconomics. We really need to be
+thinking about energy
+as more of a biophysical that's kind of
+the the term that's that's currently
+used as a biophysical component. Now the
+reason why this matters is that often
+setting up base load energy production
+doesn't work if you only rely on private
+capital markets. And that's because if
+you want to reduce the cost of energy
+you're going in a direction that's not
+necessarily profitable for all that
+private capital. But if you think about
+the development of modern economics and
+modern economies what's happened is
+we've been able to use capital at the
+government level to set the stage say
+with infrastructure and other aspects in
+our economies that then lead to
+opportunities for private capital to
+fund what's going on.
+Now we we are in the middle of somewhat
+of a nuclear renaissance where we have a
+lot of private venture capital going to
+new kinds of reactors but that's not
+enough to improve the production or
+expand the production of nuclear. So I
+just I I I like to start with this at
+least in my academic uh
+uh presentations.
+And so our view is we want to be
+pursuing abundance with nuclear energy
+because it leads to and and Guido's
+already uh
+talked about many of these points but it
+leads to economic growth.
+You know we think you can reduce the
+cost of energy by 90 to 95% uh once you
+have functioning reactors you can reach
+your climate goals
+and not only do you have zero emissions
+but now you have the energy to do carbon
+capture a lot more efficiently something
+I talked about enough.
+Grid stability and resilience that's you
+even if you've got renewables on the
+grid I've always had to have base load
+uh firm and and we want it to be clean
+energy. And then there's all these
+components that Guido's aptly emphasized
+around human welfare clean water clean
+air energy security energy
+affordability.
+And this can complement other
+renewables. One of the things to to
+think about is it's you can't produce
+the components for renewables with the
+energy you generate from renewables. You
+have to have higher power density energy
+sources and right now a lot of these PV
+cells say for solar are being generated
+with coal or natural gas.
+And it would be better to do that with
+nuclear and then then it it it bridges
+the use of uh
+of those types of components.
+The other thing to take away is a lot of
+the things that a modern economy runs on
+go beyond just electricity. You know we
+talk a lot about energy for electricity
+but that actually accounts for about 35%
+of the energy that we we consume as a
+society. The rest of it goes into very
+high power density type uh efforts
+focused on say concrete uh or cement
+production plastics fertilizers
+uh
+a whole range of things and this
+requires that type of of energy and it's
+something not talked about enough.
+So if we think about the constraints and
+the tradeoffs in an economic context
+nuclear ends up being a much better
+choice than some people would lead you
+to believe.
+Now there's a measure which I'm not
+going to have time yeah I won't have
+time to go into
+called uh levelized cost of of energy or
+sometimes levelized cost of electricity
+if we're just focused on electricity and
+LCOE does not really account for the
+whole range of these benefits nor does
+it account for the risk calculus that
+enters into these these calculations.
+And this is something that has to change
+because often I'll hear people say
+uh
+el on an LCOE basis solar is the best
+choice.
+And when you start putting in all these
+other pieces that particular conclusion
+is actually hard to draw.
+I'm not going to have time this is just
+showing that uh from from our
+perspective we just don't have enough
+nuclear as a as a percentage of the
+overall energy portfolio.
+And I I I do want to emphasize we are
+talking about a portfolio of energy
+sources. This is not about saying let's
+all go to 100% nuclear next next year we
+couldn't do that. But uh you can see
+that in in at least the US and the world
+you know China's one that that is uh
+building a lot more nuclear but they
+still are consuming a lot of coal. So
+there's a lot of energy demand even
+there.
+And so this ends up
+uh
+forcing us to think about these
+tradeoffs. You know so when we think
+about our energy choices we have to
+think about security and that's even
+more important today if I've got supply
+chain issues around fossil fuels then
+I've got to I've got to think more
+carefully about that component which is
+often not going into these calculations.
+It really needs to be affordable. If
+energy prices are going up so much that
+creates more inequality in our
+economies. I want it to be sustainable
+and I want it to be scalable and
+economic. Now this tetralemma as they
+say these four things are hard to get
+with most energy sources. You typically
+can get one you can get two sometimes
+three but often just one.
+Whereas with nuclear I get all of these.
+So it's it's it's very valuable thing to
+understand that we have this interesting
+energy source that solves a dilemma or
+tetralemma that's affecting us on a
+regular basis.
+And then the other thing to think about
+is we really should be pushing more of
+the portfolio concept around energy
+sources and not just with respect to
+types of energy but even in within an
+energy class such as nuclear we want to
+be thinking about uh
+I think
+I've got this somewhere.
+Yeah, we want to be thinking about all
+the different types of nuclear that we
+can generate.
+So there's a lot of a lot of discussion
+around SMR small modular reactors.
+But there's a lot of other interesting
+things to think about. One of my
+colleagues here
+Professor Multiuso Kinoshita here in the
+front row here has been working on
+molten salt reactors and that's an area
+of development that has stagnated for
+political reasons not for technical
+reasons. One of the reasons why we we
+haven't spent more time on molten salt
+reactors is that historically the focus
+has been on building nuclear power
+plants that can do energy and can be
+weaponized.
+You can't easily weaponize molten salt
+reactors and so this is these these are
+the types of problems that we need to
+recognize and overcome.
+I'm going to go back just here at the
+end.
+So we're working on this research
+program that we'd love to get more
+more participants anybody interested in
+this in this type of work that allows us
+to bring
+into
+a detailed or bring into a clearer
+picture of the costs and the benefits of
+nuclear. And I'm going to end here just
+with some of the stuff that we've done
+recently on the cost side.
+Sorry, I just don't have the time to to
+go through all the detail but we have
+looked across several countries and
+noticeably
+outside the United States and a lot of
+countries that the people often don't
+have data on and what we find is the
+picture is much more uniform than you
+would expect.
+Now the United States recently
+built two reactors in Atlanta called
+Vogal and the cost there was well north
+of
+12 13,000 dollars per kilowatt
+of capacity. You can see in China,
+India, South Korea, Japan,
+France, UK is a little bit on the high
+side
+and again you got to take the
+the the detailed numbers with the grain
+of salt because you have exchange rates
+this is all normalized back to dollars
+but you can see we're in the two to
+three thousand
+dollar per kilowatt of capacity
+and the operating cost which I think is
+on the next
+slide
+Yeah, the operating cost
+is about three to four cents you know
+the UK is a little bit on the high side
+10 cents per kilowatt hour of energy.
+Now if we could get more of these
+reactors running even if they're
+expensive
+in the United States
+I ran through it before but Diablo
+Canyon is about six cents per kilowatt
+hour
+of energy generated. We could definitely
+make a
+a big dent in the affordability question
+around energy and this cascades into a
+whole range of things. We can build
+desalination plants solve our water
+problems. We we can extend things like
+health care more broadly and solve some
+of the issues in in countries like
+Africa and South Asia.
+So I'm going to end there and you know
+again
+please
+contact us I'll put this up here at the
+end here.
+Cuz we'd love to we'd love to work with
+whomever is interested in this space and
+we brought the we brought together a lot
+of different research and that's
+something that we're we're quite
+interested in.
+So I know we we don't have a lot of time
+but
+we wanted to have a few minutes here for
+for
+some Q&A.
+>> [applause]
+>> All right.
+Okay, yeah.
+All right.
+Yeah, my name's Charles Peterson and I
+work with the Barakah plant and people
+don't recognize that came in on time on
+budget
+because we did the procurement a
+different way. You didn't touch on the
+problems there but if you're doing cost
+plus you can see that everybody profits
+by the highest possible cost. If you're
+doing fixed price
+Yeah.
+Yeah, sorry this is like a two-hour
+presentation I didn't get into a lot of
+that but so just for for those I guess
+online and for the video
+the point is the
+the Barakah plant in UAE was on time at
+budget and had a much different
+procurement process
+that was not
+I guess you'd say fixed cost plus.
+Yeah. It was 94% fixed cost.
+Okay, wow.
+94% fixed cost. And and and both sides
+made more profit.

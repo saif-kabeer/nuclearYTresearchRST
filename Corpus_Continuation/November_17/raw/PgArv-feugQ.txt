@@ -1,0 +1,1677 @@
+YouTube transcript
+Video ID: PgArv-feugQ
+Language: en
+Captions: auto-generated
+
+[0:10] Welcome to another episode of the
+[0:12] Nuclear Investing Podcast. I'm so
+[0:14] excited today to welcome Nick Smith of
+[0:16] Raven Flint to do something a little
+[0:18] different. Usually, we don't spend too
+[0:20] much time showcasing individuals or
+[0:22] their company and today I want to do
+[0:24] exactly that. So, Nick, welcome to the
+[0:26] show. Honored to have you here. Brendan,
+[0:29] thanks for having me. Really excited to
+[0:31] be here.
+[0:32] >> We spent a lot of time well, we we spent
+[0:34] some time in Austin a week or so ago
+[0:36] during South by Southwest getting you
+[0:38] introduced to some cacao and some
+[0:41] matcha.
+[0:42] >> Yes, we did.
+[0:43] >> Some good food. I I don't know if you
+[0:45] have that teed up for for our recording
+[0:47] today. [laughter]
+[0:50] >> Yeah, I I really love Austin. Had a
+[0:52] great time there. Um that's kind of my
+[0:55] second time going to the South by
+[0:56] Southwest event and um every time I come
+[0:59] down there I'm just more impressed with
+[1:01] what Texas is doing in nuclear. Um it's
+[1:05] really exciting. You could just you can
+[1:06] feel the energy uh feel the state kind
+[1:10] of pulling the right types of companies
+[1:11] in setting up things. So um yeah, love
+[1:16] coming down to Austin.
+[1:17] >> Seems like a good headquarters for you
+[1:19] guys. You don't have to you don't have
+[1:20] to comment. [laughter] You don't have to
+[1:22] comment.
+[1:23] Nick, I was fascinated by your
+[1:26] background and your story and the
+[1:28] evolution getting to Raven Flint. And so
+[1:31] again, I usually don't I usually spend
+[1:33] about 30 seconds on background and we
+[1:35] might spend 20 or 30 minutes on yours
+[1:37] and permission to do so. Okay. I don't
+[1:40] want to be duplicative, so feel free to
+[1:42] point us. It sounds like there's on the
+[1:44] Titans of Nuclear podcast some
+[1:46] interesting background about your time
+[1:48] with the New York Jets. And I do want to
+[1:50] talk about your origin story all the way
+[1:52] back to being a a professional football
+[1:54] player which you know you're welcome to
+[1:56] talk about that because I think it's
+[1:57] really interesting. And so let's start
+[2:00] with the journey of Nick and then we'll
+[2:03] get to the journey and path forward for
+[2:05] Raven Flint. So I'll let you take it
+[2:07] from wherever you want to start.
+[2:09] >> Yeah. You know um so I I I did spend
+[2:13] some time playing football. um played at
+[2:15] San Diego State and you I thought I was
+[2:18] going to be a professional football
+[2:19] player uh coming out of college. Uh was
+[2:23] undrafted free agent with the Jets and
+[2:25] um you know a lot of I talked about that
+[2:28] background on the new uh Titans of
+[2:30] Nuclear but I guess maybe the the more
+[2:35] interesting longer term kind of my
+[2:38] identity now I would say is in this
+[2:40] nuclear engineering field. Um, and that
+[2:43] really comes from starting out at
+[2:46] Southern Company, uh, in electric power
+[2:49] quality. So, you know, a lot of people
+[2:52] maybe don't think about this, but for
+[2:53] big industrial customers, they have
+[2:55] contracts with the utility to, you know,
+[2:58] provide service and there's there's
+[3:00] penalties and fines if they don't. Um,
+[3:03] and so my first job kind of as an
+[3:06] electrical engineer was going out and
+[3:07] troubleshooting, you know, what happened
+[3:09] if they lost service. Was it something,
+[3:11] you know, Southern Company, Alabama
+[3:13] Power had done or was it something that
+[3:15] changed at the industrial customer? Um,
+[3:19] and really, you know, learned quickly
+[3:22] and kind of came to the conclusion, we
+[3:24] can't do a US industrial electric grid
+[3:28] with just wind and solar. um we got to
+[3:31] have rotating steam generation you know
+[3:34] rotating electrical uh generator to push
+[3:38] some electrons down the wire and um I
+[3:41] kind of in parallel I read uh backlo's
+[3:45] book energy at the crossroads that was a
+[3:47] really influential one for me he kind of
+[3:50] lays out this plan to use natural gas in
+[3:53] the near term to sort of transition to
+[3:56] nuclear um and I you know I was just
+[4:01] blown away by the idea that there could
+[4:03] be more than one type of nuclear
+[4:04] reactor. There's more than one design.
+[4:06] Um and sort of came became obsessed at
+[4:10] that point. Um went back to school, did
+[4:13] a masters in nuclear engineering at NC
+[4:15] State. Um and then ended up founding
+[4:19] sort of the advanced reactor R&D group
+[4:21] at Southern Company. Um that was a right
+[4:25] in the middle of the Vogal three and
+[4:27] four cost overruns and so uh
+[4:29] >> oh
+[4:29] >> wasn't the most yeah
+[4:32] wasn't the most pro- nuclear time at the
+[4:34] company. I remember bringing up to my
+[4:37] manager at the time. I was like, "Hey,
+[4:38] if we if we thought about like some of
+[4:40] these alternative, you know, molten
+[4:42] salt, high temperature gas, there's like
+[4:44] different reactor concepts." They were
+[4:46] like, "No, you're not allowed to talk
+[4:47] about that right now." Um, you know, the
+[4:50] Vogle project's not going great. And so,
+[4:53] I didn't really didn't pay attention to
+[4:54] that. Kept pushing the message and and
+[4:56] asking questions and and ended up
+[4:58] turning into a new organization um at
+[5:02] that point. So
+[5:04] sort of moved in 2019, I guess I took a
+[5:08] job at INL as the deputy director for
+[5:10] the National Reactor Innovation Center.
+[5:13] Um, and this was after about 5 years of
+[5:16] working on molten salt reactors with
+[5:18] Southern Company, moved my family across
+[5:21] the country, left Birmingham, moved to
+[5:22] Idaho Falls. That was a big change. Um,
+[5:26] you I told my wife to dress warm cuz
+[5:28] we're moving in October. and she wore a
+[5:32] yoga pants and a hoodie to Idaho Falls
+[5:34] and it was negative one degrees outside.
+[5:37] So, had to go do some shopping once we
+[5:40] got there. But, um, yeah, Idaho Idaho
+[5:43] Falls has been a great place to live,
+[5:44] great place to raise a family. Um, a lot
+[5:47] of really smart people at INL at the
+[5:50] lab. Uh and so yeah, couple years into
+[5:55] my stint at INL, I took the role as the
+[5:59] project director for the molten chloride
+[6:01] reactor experiment. So this is a
+[6:05] southern companyled project with terror
+[6:07] power to develop this new type of vast
+[6:11] spectrum liquid fuel reactor. Um and so
+[6:15] DOE had allocated 750 kilograms of
+[6:19] highlyenriched uranium metal and we had
+[6:22] to chemically convert that into uh
+[6:25] uranium triricchloride fuel salt. So
+[6:28] started out we did a 20 g batch and it
+[6:31] worked perfectly almost too good because
+[6:34] we had a lot of confidence going into
+[6:36] the proposal and started the project and
+[6:39] sort of found all the wrong ways to do
+[6:41] it from there. um you know, scaling up a
+[6:45] new process is there's always challenges
+[6:47] and surprises and so spent about four
+[6:50] years working through that. Um got it
+[6:54] got the process scaled up to where we
+[6:56] could do 20 kilograms per batch as as
+[6:59] much as we would we would be allowed to
+[7:01] do from a crit safety standpoint. Um,
+[7:04] and as we're handing that over to
+[7:06] operations to kind of turn the crank and
+[7:08] and run the batches,
+[7:10] you know, my interest in starting my own
+[7:12] company was really just it was loud. I I
+[7:16] it was something that was really
+[7:18] speaking to me. I, you know, I watched a
+[7:21] lot of companies start up in the
+[7:23] advanced reactor space, saw, you know,
+[7:25] friends having a lot of success there.
+[7:28] um and really started thinking seriously
+[7:32] about what kind of company would I want
+[7:34] to start? What would what would the
+[7:35] right market be? What would what would
+[7:37] this company do? Um
+[7:40] I guess 20 2025 February time frame. Um
+[7:46] had the unique opportunity to go to
+[7:48] Japan and see you know Fukushima. got to
+[7:51] tour the Rasho fuel reprocessing and
+[7:55] enrichment facilities and it just it had
+[7:58] a huge impact on me. Um especially
+[8:01] touring the centerfuges with sort of the
+[8:04] their lead engineer was there and I
+[8:07] don't know if he was answering more
+[8:08] questions than he should but I'm you
+[8:10] know I'm like a kid in a candy shop. I'm
+[8:12] like what kind of bearings you guys use?
+[8:13] How do you do how do you do your seals
+[8:14] here? And he's he's giving me like
+[8:16] details and I'm eating it up. Uh, and I
+[8:19] left that kind of thinking, okay, this
+[8:21] is this is doable. I know we need, hey,
+[8:24] Lou, this is like a bottleneck. Maybe I
+[8:27] maybe I could start a company doing
+[8:28] enrichment. Um, and you sort of pull on
+[8:32] that thread and you realize, okay, even
+[8:33] if someone handed me a cascade of center
+[8:36] just today, I could not fill that with
+[8:39] UF6. There's a it's sold out. Um, and
+[8:43] it's actually not going to get better
+[8:45] going forward. It's I mean we're going
+[8:47] to have a more constrained market in the
+[8:49] upcoming years. Um you know there's six
+[8:53] conversion plants in the world that I'm
+[8:55] aware of. Two of them are in China, got
+[8:58] one in Russia. Um and then you have
+[9:01] KingCo in Canada and Toronto in France
+[9:04] and then you have the Convertine
+[9:06] facility in Metropolis, Illinois. And um
+[9:10] you know the there's really three of
+[9:12] those that we want to be buying from,
+[9:13] right? We want to want to use US supply.
+[9:16] We want to use the Canadian supply and
+[9:18] the French. But um there's 2024 law that
+[9:23] was passed banning Russian uranium. Um
+[9:27] and it just the market opportunity for a
+[9:29] company doing conversion was
+[9:32] totally obvious to me at that point.
+[9:33] It's like this is the this is the thing.
+[9:36] So that's fascinating. The the
+[9:39] bottlenecks are so fascinating. I would
+[9:41] I want to come back. Well, let let's
+[9:44] jump I want to hit I want to wrap up
+[9:46] your story be before we jump to the fuel
+[9:50] cycle because I'm jumping ahead. First
+[9:53] of all, the book but the book is energy
+[9:56] at the crossroads.
+[9:57] >> Yes.
+[9:58] >> Which reminds me a lot when you were
+[9:59] telling me about that. It reminds me a
+[10:02] lot of I did an an energy commerce
+[10:05] program at Texas Tech and it's very oil
+[10:08] and gas focused and also just energy in
+[10:11] general. And I can't remember the name
+[10:14] of the book. It might be the same book
+[10:16] because it talked about how nuclear was
+[10:19] the ultimate goal and natural gas was
+[10:21] the logical bridge to nuclear. And so we
+[10:23] learned that this was a while ago. I'm
+[10:25] not going to date myself. It was a while
+[10:27] ago. And it, you know, it seemed it's
+[10:30] like, okay, yeah, that makes sense. And
+[10:33] it also was like, yeah, I mean, nuclear
+[10:34] is interesting. What is nuclear? You
+[10:36] know, to a college student, which is a
+[10:37] big part of the campaign that you and I
+[10:39] and everyone in the industry need to
+[10:41] pursue is like, what is nuclear? And
+[10:44] here we are living this world where now
+[10:47] everyone's saying, yeah, natural gas is
+[10:49] the British nuclear. And it's funny
+[10:51] because that was obvious a while ago,
+[10:54] you know, 10, 20 years ago. That was an
+[10:56] obvious thing. And here we are still
+[10:57] living in the same situation. And so I
+[11:00] mean I guess we should talk a little bit
+[11:01] about what may seem obvious and may seem
+[11:03] not is why it's taken nuclear so long to
+[11:06] get there and why this time is
+[11:07] different. I think you and I should
+[11:08] unpack that a little bit.
+[11:11] >> That is a that's a great thing to
+[11:12] unpack. Um you know I I come from oil
+[11:17] and gas background with my family. My
+[11:19] dad worked for Chevron his whole career
+[11:21] and so um you know the oil company was
+[11:24] not a bad thing to my family growing up
+[11:27] but I know there's a lot of people that
+[11:29] uh they really wanted wind and solar
+[11:32] 100% wind and solar batteries be the
+[11:34] right answer like anything to make that
+[11:37] happen and I think everyone's sort of
+[11:41] realized after lots of lots of
+[11:43] investment trying so hard to make it the
+[11:46] right answer that it just it just
+[11:48] doesn't perk. There's not enough energy
+[11:50] return on your energy invested there.
+[11:54] Um, and so it's this willingness to
+[11:58] reconsider nuclear. I mean, people in
+[12:00] the 70s that would have been the most
+[12:02] vehement anti-nuke, you know, green
+[12:06] environmentalists,
+[12:07] those people are now looking at nuclear
+[12:10] as, well, yeah, if we want to actually
+[12:13] solve the problem and stop like putting
+[12:15] carbon dioxide into the atmosphere,
+[12:17] here's this, you know, super powerful,
+[12:20] objectively the most powerful energy
+[12:22] source we've ever figured out how to
+[12:24] utilize. Um, we can't ignore it, right?
+[12:27] It can't nuclear can't be the bad guy if
+[12:30] we really are serious about um you
+[12:33] controlling carbon emissions and
+[12:36] that that transition that's like last 10
+[12:38] years really that I think people have
+[12:41] come to that conclusion. It wasn't
+[12:42] wasn't obvious before that. Yeah, the
+[12:45] the EROI I'm just I'm just quickly
+[12:48] searching here for getting a a succinct
+[12:50] summary from Chat GPT and so we're I'm
+[12:55] not sourcing these from any official
+[12:57] source other than a quick chat GBT
+[12:58] search but let's talk about that real
+[13:00] quick energy return on investment I mean
+[13:03] most people don't know what that means
+[13:04] and how it's being well I won't even go
+[13:06] through the formula it what you're ex
+[13:08] what you say is exactly right how much
+[13:10] energy do you get out of the energy that
+[13:12] you put in
+[13:14] and it's a mult multiple essentially,
+[13:15] right? You put X amount of energy in,
+[13:16] you get X amount of energy out. I'm
+[13:18] going to read these off because this is
+[13:20] super interesting. Highest ROI nuclear
+[13:24] at 60 to 75.
+[13:27] Conventional oil is historical. This is
+[13:29] a wide range 50 to 100.
+[13:32] Coal is 30 to 50. Nat gas 25 to 35. So
+[13:36] about let's call it half that of
+[13:38] nuclear. Wind and wind is 15 to 25. It
+[13:42] says shale oil 10 to 20 because there's
+[13:44] a lot more energy that goes into shale
+[13:46] oil and then solar is 8 to 15 for
+[13:49] utility scale rooftop 5 to 10. This is
+[13:53] fascinating. So uh we just just from
+[13:56] this quick search it looks like nuclear
+[13:57] is essentially 2x that of nat gas which
+[14:00] is our best and most logical bridge
+[14:03] fuel. And it's interesting to see coal
+[14:06] is is slotted a little higher than that
+[14:08] gas but that doesn't wait for emissions.
+[14:10] So, I mean, I guess that's the that's
+[14:13] the rationale behind because people say
+[14:15] like, "What what can we realistically
+[14:16] use for base load?" Coal's a pretty good
+[14:18] base load energy source, right? It's
+[14:19] just not it's a it's a it's rated really
+[14:22] poorly on the emissions side evidenced
+[14:24] by China and India.
+[14:27] >> Yeah. It's the whole Yeah. coal, ash,
+[14:29] and um heavy metals and carbon dioxide
+[14:32] part that's not not as good. But does it
+[14:35] have hydro on there? Like a
+[14:36] hydroelectric dam?
+[14:37] >> No. No. Normally those have like
+[14:39] incredibly high energy return.
+[14:42] >> Good catch. Hydro belongs at the very
+[14:44] top, very highest. Hydro is like 80 to
+[14:46] 150. So we had nuclear at 60 to 75.
+[14:49] Hydro, you're right. Hydro is the top.
+[14:51] >> Hydro's pretty pretty easy. It's the
+[14:53] Yeah, we're just probably not going to
+[14:55] dam up any more rivers um in the near
+[14:58] future.
+[14:59] >> That's the issue. It's just not scalable
+[15:01] because you have the same with
+[15:02] geothermal. like you you create a chart
+[15:04] and you say like hey what are the what's
+[15:06] the what are the criteria what are the
+[15:08] characteristics of high quality base
+[15:10] load power and it's like what about
+[15:12] geothermal what about hydro sure they're
+[15:14] just it's very it's it's much trickier
+[15:16] to scale
+[15:17] >> yeah um no I love that energy return
+[15:20] energy [clears throat] return on energy
+[15:22] invested metric because I think
+[15:24] financial markets can sometimes get
+[15:28] you can get a warped view depending on
+[15:30] tax credits or you know surplus plus
+[15:34] coming from another, you know,
+[15:35] tangential piece of technology. Um, but
+[15:39] when you really just distill it down to
+[15:41] like how many kilowatt hours you getting
+[15:44] out for the number that you put in or
+[15:46] watt hours, whatever metric you want to
+[15:48] use, um, you humans are humans are bad
+[15:52] at making decisions when there's like
+[15:54] multiple axises, axes of, uh,
+[15:57] importance. We we're really good at
+[15:59] deciding on something if there's a
+[16:01] single criteria like is this more or
+[16:04] less money? Is this more or less power?
+[16:07] As soon as you start trying to layer in
+[16:09] multiple things like I don't know it
+[16:12] it's cheaper but it you know it has more
+[16:15] environmental emissions but it also
+[16:17] takes longer and you it's hard to make a
+[16:20] a clean decision on that.
+[16:22] >> Yep. Well, and it's it's so let's talk
+[16:25] about let's talk about the cost side of
+[16:26] this because we're talking about the
+[16:28] production. It's like okay, you put X
+[16:29] amount of energy in, you get X amount of
+[16:30] energy out. And then I've heard several
+[16:32] times recently this idiot index talked
+[16:34] about. I don't know if you've heard have
+[16:35] you heard of the idiot index?
+[16:37] >> I have not heard that.
+[16:38] >> This is this really interesting. So it's
+[16:40] the market price divided by the marginal
+[16:43] cost of production. Okay. What does that
+[16:45] mean? what are the raw material costs
+[16:48] input that that it what is the cost of
+[16:50] the raw materials to make something and
+[16:52] then versus the market price to make it.
+[16:54] Okay, so you say like what does it take
+[16:55] to build a nuclear power plant and you
+[16:58] were to break down the the cost of the
+[16:59] raw materials and then what does it
+[17:01] actually take to get the thing producing
+[17:03] like Vogal Vogal 3 and four and nuclear
+[17:06] has the like the one of the the highest
+[17:08] most absurd idiot indexes and the idiot
+[17:10] index the higher you get it just means
+[17:12] that you are further and further away
+[17:15] from what the raw materials cost to
+[17:17] create the finished product which you
+[17:19] know in a way it kind of makes you an
+[17:21] idiot I guess if that number gets too
+[17:22] high and So solar, so solar is like the
+[17:26] let's call it the least efficient of all
+[17:27] from a
+[17:29] from a EOI standpoint, what we just
+[17:32] talked about. And it's also one of the
+[17:34] most efficient on this idiot index
+[17:36] because solar's gotten so cheap, like
+[17:38] it's come so so low down the cost curve.
+[17:40] So there's our problem. We have the the
+[17:42] highest ROI and the highest idiot index
+[17:45] [laughter]
+[17:45] and so we have we have to do this
+[17:47] faster, cheaper, more efficiently. And
+[17:50] so let's talk about that a little bit. I
+[17:51] mean, what what do you think about the
+[17:52] the idiot index and how how nuclear
+[17:54] scores there
+[17:55] >> is this this is one of Elon's tenants,
+[17:58] right? Is the minimize the idiot index.
+[18:01] >> Yeah. Exactly. Exactly.
+[18:03] >> Yeah. No, I mean I think it makes a lot
+[18:06] of sense to try and get as close as
+[18:08] possible to the raw material cost
+[18:11] because it the idea is that if it's a
+[18:13] high idiot index, you've just you've got
+[18:16] a lot of bureaucracy and paperwork and
+[18:18] maybe you know not required by the laws
+[18:22] of physics things going on that are
+[18:26] keeping you from building this cheaper
+[18:28] and if you can get
+[18:30] >> get this dead weight out of the way. Um
+[18:33] yeah, nuclear is in a transition point
+[18:36] in that regard. I think
+[18:37] >> early days I mean you can look at the
+[18:40] the price to build the plants in the 60s
+[18:42] and 70s way cheaper than you know like
+[18:46] Vogle 3 and 4 for example. Um and the
+[18:49] price the price to do the construction
+[18:52] changed dramatically after
+[18:54] >> really Three Mile Island and Chernobyl,
+[18:57] right? the the regulation, the um
+[19:01] traceability on materials and you know
+[19:04] your components and quality assurance
+[19:06] and all that just it went asmmptoic
+[19:09] after that because people were people
+[19:11] were scared. Um,
+[19:13] >> yeah. Do you think advanced nuclear is
+[19:16] do you think it's more complicated or
+[19:18] less complicated than an AP-1000? And
+[19:20] the reason I ask, let me give you a
+[19:21] little more context.
+[19:23] You you we have to do it cheaper, right?
+[19:25] So, we have to make the idiot index go
+[19:26] down. So, presumably it needs to get
+[19:28] less complicated. And so like my the
+[19:31] angle of my question is like is advanced
+[19:33] nuclear actually going to make nuclear
+[19:36] cheaper or is it just going to make it
+[19:39] safer and and faster to deploy? Because
+[19:43] all those things have to exist. Like for
+[19:45] for nuclear to compete in the
+[19:47] marketplace, sure it's it's higher value
+[19:50] power, but it's also significantly
+[19:51] higher cost power. Like it needs to
+[19:53] check all the boxes. It needs to be
+[19:55] safer. It needs to be faster to deploy.
+[19:57] And it needs to be not necessarily
+[19:58] cheaper, but it needs to be manageable
+[20:00] from a cost standpoint. So yeah, I'm
+[20:02] curious to get your thoughts on that.
+[20:03] It's like in a way advanced nuclear is
+[20:06] it's like this new this this new thing,
+[20:08] you know, it's this this sexy new thing.
+[20:10] It's like, well, what does that mean?
+[20:11] And are we actually going to be able to
+[20:12] do it cheaper than traditional nuclear
+[20:15] that has this this ridiculous idiot
+[20:17] index?
+[20:18] >> Yeah. So I think that lightwater reactor
+[20:22] technology is the most obvious direct
+[20:26] route to a functional nuclear power
+[20:28] plant. I mean that's it's the shortest
+[20:30] path to getting something working and we
+[20:33] already have the benefit of the nuclear
+[20:35] navy. Um, but I think by putting
+[20:38] lightwater reactors, you know, on land
+[20:42] instead of, you know, in the ocean as
+[20:44] the nuclear Navy program sort of
+[20:46] originally designed them for. Um, there
+[20:50] was unrealized design risk and that has
+[20:53] come with sort of retrofits, additional
+[20:56] safety systems. You know, we learned
+[20:59] that it's not necessarily the the
+[21:01] double-ended guillotine loca that's the
+[21:05] the accident that you got to be worried
+[21:06] about. It's, you know, maybe the slow
+[21:08] leak and that there's got to be safety
+[21:09] systems to look for that and, you know,
+[21:12] redundancy and backup and multiple
+[21:14] layers of containment. And so going
+[21:17] through the process of learning, okay,
+[21:20] the the easiest thing to do like put
+[21:23] uranium oxide in water and it boils the
+[21:25] water like pretty straightforward.
+[21:28] That one comes with some you know down
+[21:31] the line safety systems that you got to
+[21:34] add and those start those cost money.
+[21:36] That's really what it boils down to. Um,
+[21:39] I think the promise for advanced
+[21:40] reactors is not that they're safer, it's
+[21:42] that they're cheaper to implement safely
+[21:45] because of things like passive physics
+[21:49] where you know the the core is going to
+[21:52] respond just by its nature of expanding
+[21:55] or boeing or uh the materials
+[21:58] construction can handle high
+[22:00] temperatures and so it can just reject
+[22:03] the atmosphere passively with natural
+[22:05] draft cooling. Um, these things
+[22:08] eliminate a set of, you know,
+[22:12] compressors and valves and another set
+[22:14] of piping and another set of
+[22:16] instrumentation that's got to be
+[22:17] monitored and, you know, maintained and
+[22:20] that you've got to make sure it's
+[22:22] functional. It's like if it passively
+[22:25] fails into a safe configuration,
+[22:28] I save all that money on all that safety
+[22:30] equipment. Um and and because of way
+[22:34] because of the starting point with
+[22:35] lightwater reactors, I think we we got a
+[22:38] lot farther down the technology
+[22:39] development road
+[22:41] than we needed to maybe with terrestrial
+[22:44] use of the reactors. And and that's
+[22:46] where, you know, some of the advanced
+[22:48] LWRs have come back and had clever and
+[22:51] innovative ways to, you know, do a
+[22:54] better job if you're not going to be on
+[22:56] a submarine or on a aircraft carrier,
+[22:58] for example. Right.
+[23:00] >> Yeah.
+[23:01] The subs are fascinating because don't
+[23:03] they they never refuel, right? Like they
+[23:05] use highly highly enriched uranium which
+[23:07] which we're not allowed to use for our
+[23:09] lightwater reactors on the surface like
+[23:11] non-military use. But don't they never
+[23:13] refuel for 30 years or something?
+[23:16] >> I I think that's right. There's, you
+[23:17] know, a lot of uh classified
+[23:20] information. Our our nuclear navy
+[23:23] technology is pretty pretty protected
+[23:25] stuff. But yeah, that's my understanding
+[23:28] is they, you know, they use highly
+[23:29] enriched uranium and they only have to
+[23:32] refuel every few decades. They can stay
+[23:35] at sea underwater undetected for years
+[23:38] at a time if they need to, which is
+[23:40] pretty cool.
+[23:40] >> Pretty robust. I bet it's pretty
+[23:42] expensive fuel, huh?
+[23:45] >> I imagine it's Yeah, probably. So,
+[23:49] >> cool.
+[23:51] >> Oh, go ahead. Go ahead. It's just the
+[23:53] military doesn't really when you're in a
+[23:55] wartime scenario, right? You want the
+[23:56] thing that's going to absolutely work in
+[23:58] a lot of these cases. So,
+[24:00] >> for sure.
+[24:02] >> Hey, anything else? I want to talk about
+[24:04] the fuel cycle and Raven Flint. Anything
+[24:06] about the story of Nick that we missed
+[24:08] before we move on?
+[24:09] >> You know, I'm I'm sure there is. I
+[24:13] I um
+[24:16] I'm excited to be running a company. Um,
+[24:18] I guess maybe the one thing I didn't
+[24:20] touch on is the transition coming from
+[24:24] large southern company, you know, 26,000
+[24:26] employees, working at INL, 6,000
+[24:29] employees to joining a startup. Um, and
+[24:33] then starting my own company. It's a
+[24:35] very different experience. Um, and
+[24:39] it almost feels like going from being
+[24:41] like a inside dog to an outside dog.
+[24:44] It's like,
+[24:45] >> yeah,
+[24:46] >> there's no you can go wherever you want.
+[24:48] Um,
+[24:50] >> uh,
+[24:51] >> roaming free.
+[24:52] >> It's been a really fun and cool
+[24:54] experience. Um, learned a lot. Uh,
+[24:59] yeah. And, you know, we're growing the
+[25:00] company, so maybe that's the transition
+[25:02] to talk about what we're doing there.
+[25:04] >> Yeah, man. Real quick, I love to ask
+[25:06] founders that are especially being
+[25:08] nimble, what what what they found to be
+[25:11] really useful tools on their tech stack.
+[25:13] like you just stood up a company and
+[25:15] it's like okay you went from presumably
+[25:17] very slow antiquated systems and very
+[25:20] high resistance to change
+[25:23] to hey we're going to do this as fast
+[25:25] and efficient as possible and I know you
+[25:28] have a really good partner who's a a a
+[25:30] total rockstar stud on the operation
+[25:33] side and so curious like one two three
+[25:36] tools what have you guys found I know we
+[25:38] we talked a little bit about this when
+[25:40] we connected what have you found to be
+[25:42] game changers for you guys on this on
+[25:43] the stack. So,
+[25:44] >> I'm totally like a tool nerd. I love
+[25:48] trying out different tools and seeing
+[25:50] how they work and I'm like a little bit
+[25:52] of a, you know, elitist on these kinds
+[25:54] of things. Um, Notion
+[25:58] for like storing kind of like wiki type
+[26:01] information for, you know, the company,
+[26:04] human readable stuff. Love Notion. Huge
+[26:07] fan. Um, Claude Code. Wow. complete game
+[26:12] changer for you know getting technical
+[26:15] work done organizing things making
+[26:17] things consistent like you can feel it
+[26:20] the the change is dramatic um and then
+[26:25] you know we're using Fusion 360 for um
+[26:29] CAD you know modeling things and those
+[26:33] three there's some synergy there the
+[26:36] ability to script in Fusion you know the
+[26:38] ability to link and and read from
+[26:41] notion. Like that's a pretty pretty
+[26:45] strong combo. I feel like that's a
+[26:46] unique thing that we're doing that um I
+[26:49] don't know if it feels good because you
+[26:51] can switch and use the things you like
+[26:54] um without you know thousands of people
+[26:56] that have to be trained and and switch
+[26:58] over the whole organization alongside.
+[27:01] Right.
+[27:02] I was listening to a a panel during
+[27:06] South by Southwest and they were talking
+[27:08] about how the companies formed in 2026
+[27:11] are just by default going to be much
+[27:13] more efficient and successful than the
+[27:15] companies formed in 2018
+[27:18] 2021. But you think about unwinding all
+[27:20] the tools like if if you implement
+[27:23] suboptimal tools and you grow your
+[27:24] organization and like the bigger your
+[27:26] organization grows, the harder it is to
+[27:27] to manage changed and people don't want
+[27:30] to change. And it's like, okay,
+[27:31] unwinding that. So, you're in a really
+[27:33] fortunate position that you're entering
+[27:35] with these tools and from day one
+[27:36] implementing and using these tools. And
+[27:38] it sounds like you're using these tools
+[27:40] to tell you which tools to use as well.
+[27:42] You know, it's like let's just
+[27:44] constantly make things better, faster.
+[27:46] >> Yeah. The the technical baggage that
+[27:49] comes along with having sort of a legacy
+[27:50] as a company is a it's a real thing. I
+[27:53] mean, and I read an article about how
+[27:56] like a huge portion of our financial
+[27:58] system is it still runs on cobalt code,
+[28:02] which like nobody uses anymore, and that
+[28:04] that's, you know, something that's going
+[28:06] to have to be worked on, transitioned,
+[28:07] and I'm sure everyone would love to have
+[28:10] it in some modern language, but there's
+[28:12] some effort there, right?
+[28:14] >> Awesome. Well, let's transition to the
+[28:16] fuel cycle. I'm going to show on the
+[28:18] screen here for those watching on
+[28:20] Spotify or YouTube just a visual. And
+[28:23] we've shown this before in a previous
+[28:25] episode with Dr. Regis Matsy where we
+[28:27] talked through nuclear waste in the fuel
+[28:29] cycle. This is a good visual of what
+[28:32] happens from the extraction of uranium
+[28:34] coming out of the ground on the mining
+[28:36] side ultimately to fuel getting
+[28:39] fabricated and used in reactors and then
+[28:41] storing that spent fuel and disposing of
+[28:44] that spent fuel. So Nick, I'm going to
+[28:46] hand this to you to talk about. We don't
+[28:48] have to walk through this whole process.
+[28:50] We can, you know, if you want a little
+[28:51] bit more of an explanation on the fuel
+[28:53] cycle, again, you can reference the
+[28:55] episode with Dr. Regis Matsy where we
+[28:57] went through a more thorough
+[28:59] presentation. So, let's let's assume
+[29:02] there's an understanding of mining where
+[29:04] uranium is extracted through various
+[29:06] methods, milling, and getting to the
+[29:08] conversion and enrichment side. I want
+[29:11] to focus there and I want to get you
+[29:13] alluded to earlier you you made a
+[29:15] decision you you took a zoomed out view
+[29:17] of where are there gaps in the industry
+[29:20] and you were able to identify that
+[29:22] there's not much conversion capacity at
+[29:24] all in the world I think you said
+[29:26] there's six large facilities and they're
+[29:28] not in the US and so give us a give us a
+[29:32] quick quick summary what is conversion
+[29:35] why is it a critical piece of the
+[29:36] process and then we'll pivot to what
+[29:39] made you hone in on conversion instead
+[29:41] of doing enrichment for example.
+[29:45] >> Awesome. Yeah, I love that you have
+[29:47] conversion on here actually because a
+[29:49] lot of fuel cycle diagrams they almost
+[29:53] skip that. There's an I I don't know if
+[29:56] people just don't think about it but
+[29:58] going from the mine to that enrichment
+[30:00] step uh you're going from uranium oxide
+[30:03] to hexaflloride and it doesn't just
+[30:05] happen on the truck to the enrichment
+[30:08] facility. there's there's a chemical
+[30:10] plant there that's got to take in the
+[30:12] min uranium. Um and it's, you know,
+[30:16] concentrated in that milling step there.
+[30:19] So, you know, we're really we're we're
+[30:22] zoomed in. We're focused exclusively on
+[30:24] that conversion step. Um and there's
+[30:28] been a lot of uh a lot of time since the
+[30:33] first set of plants that really provide
+[30:35] UF6 around the world were first
+[30:37] developed. I mean the the US facility
+[30:41] that they do 8 12 million kilograms of
+[30:45] uranium a year. I think they're scaling
+[30:46] up to 10 million kilograms a year. That
+[30:49] plant was built in 1958.
+[30:52] Um, and you think about 1958 chemical
+[30:56] plant that's that's before we landed on
+[30:58] the moon. That's before computers were
+[31:01] used in chemical plants that we're still
+[31:04] using leaded gasoline, lead paint, and
+[31:07] as best as building materials back then.
+[31:09] Um,
+[31:11] there's there's opportunities for
+[31:13] improvement there. I think people are
+[31:15] realizing that. Um, when we first
+[31:18] started the company, you my my
+[31:20] philosophy on this kind of thing is
+[31:22] first copy, learn what the state of the
+[31:24] art is, and then you can innovate. Um
+[31:28] and that conversion step right now is is
+[31:31] really historically been mind uranium
+[31:34] oxides that all get reduced to U2 with
+[31:38] hydrogen and then you use anhydra
+[31:42] hydrogen fluoride to convert that to
+[31:45] uranium tetraflloride UF4 and then you
+[31:49] use florine gas so elemental florine to
+[31:53] push it to uranium hexafflloride.
+[31:56] Um, and when we first started digging in
+[31:58] on this, you realize pretty quickly
+[32:01] about a third of the cost of the plant
+[32:04] is that that last step that florine cell
+[32:07] generation.
+[32:09] Um, to give you some context there, to
+[32:12] make F2, to make florine gas, you got to
+[32:16] take hydrophoric, not acid, but HF, um,
+[32:21] and put it in electrolyte and then run
+[32:23] electricity through it. And so it's it's
+[32:25] breaking the H and the F apart,
+[32:27] separating them, and they want to
+[32:30] energetically recombine and have, you
+[32:33] know, a hydrofuloric acid essentially
+[32:37] energetic event. I'll say a lot of
+[32:39] maintenance goes into that. Multiple
+[32:41] layers of safety. You the the electrodes
+[32:45] have to be replaced pretty routinely. Um
+[32:48] when you do any kind of work either
+[32:50] replacing the the vessels that this
+[32:52] electrolyte lives in or replacing those
+[32:54] electrolytes
+[32:55] the electrodes uh they've got like a two
+[32:59] to four week kind of passivation period.
+[33:02] They have to kind of be exposed to these
+[33:05] uh harsh chemicals and build up a layer
+[33:07] before they're able to be used reliably.
+[33:10] And so, you know, if you need whatever
+[33:13] amount of hine gas you need, you've sort
+[33:15] of got to build like one and a half
+[33:17] times as much capacity because you've
+[33:20] almost always got a few cells that are
+[33:22] being maintained, a few that are, you
+[33:24] know, they're down for another one
+[33:26] reason or another. Um, and so you've got
+[33:29] to have this sort of like overbuild on
+[33:31] them. And that was really where we saw
+[33:34] the opportunity for improvements, like
+[33:36] how do we get out of that? Like what
+[33:37] what's the art of the possible? How can
+[33:40] we get to UF6? And the one requirement
+[33:42] is don't use florine gas. Um so I think
+[33:46] there's there's a few ways to do it. We
+[33:49] got some trade secret chemistry that um
+[33:53] we've sort of really zoomed in on and
+[33:56] put as kind of our our preferred route.
+[33:59] Um we're in the process of demonstrating
+[34:01] that in an integrated demon integrated
+[34:04] demo. um you the individual pieces
+[34:08] there's not really like a debate over
+[34:10] whether these reactions go they're
+[34:13] thermodynamics is thermodynamics but
+[34:16] integration of a chemical plant and
+[34:18] different pieces of it is always more
+[34:20] tricky than uh it seems at face value so
+[34:25] you know in the US the mining piece I
+[34:27] think we've [sighs] we've let that go
+[34:30] for a while just because it was easy
+[34:31] enough to offshore it um you glob
+[34:34] globalization.
+[34:37] A lot of things were offshored as a a
+[34:39] function of globalization. We're seeing
+[34:41] more of that come back. Um love seeing
+[34:44] Encore Energy and um UEC in Wyoming and
+[34:51] uh energy fuels in Utah. Like there's a
+[34:54] lot of mining happening uh which is
+[34:56] exciting. you know that that type of
+[35:00] chemistry doing the mining piece and
+[35:01] then the milling
+[35:03] I won't say it's easy but it's
+[35:05] definitely less hazardous than the
+[35:06] conversion chemistry like
+[35:10] the
+[35:11] we did the elephant toothpaste
+[35:13] experiment with my kids a couple weeks
+[35:15] ago right you mix uh yeast and soap and
+[35:18] hydrogen peroxide and you get a big you
+[35:20] know stream of this foam that put some
+[35:22] food coloring in it you it's the same
+[35:25] kind of chemicals you're using for that
+[35:27] mining a milling piece now. Like it's
+[35:30] it's about as scary as elephant
+[35:32] toothpaste. The conversion plant is very
+[35:35] different. The hydrogen fluoride is one
+[35:38] of the more deadly substances that
+[35:39] anybody will ever work with. Um florine
+[35:42] gas, I mean that is the top right corner
+[35:44] of the periodic table. It will react
+[35:46] with everything. um you know stuff that
+[35:49] you can normally you can run a lot of
+[35:52] stuff and ground glass lab wear and
+[35:55] it'll work just fine. Uh HF will etch
+[35:58] that glass. It'll it'll destroy the
+[36:00] container that it's in unless you're
+[36:02] using some pretty specialized nickel
+[36:03] alloys. And so the barrier to entry is
+[36:07] uh it's steep. You you can't play around
+[36:10] with it. Um and it comes with a lot of
+[36:13] uh very serious safety protocols that
+[36:15] you got to follow serious engineering um
+[36:17] design controls and um redundancy um to
+[36:22] make sure that people are safe and on
+[36:24] top of that you know exclusion zone from
+[36:26] a chemical standpoint right
+[36:28] >> yeah man so is conversion
+[36:33] I want to classify this somehow because
+[36:35] people think of
+[36:38] nuclear as being potentially radioactive
+[36:43] and then you think of okay well that
+[36:44] that's the that's once you get to the
+[36:47] reactor right like that that there's
+[36:49] going to be there's going to be some
+[36:51] issue and you're going to have this
+[36:52] radioactive waste but then on the
+[36:55] conversion process it sounds like that's
+[36:57] also potentially what would be the right
+[36:59] word toxic
+[37:01] like dangerous toxic like what's the
+[37:03] right way to qualify the conversion risk
+[37:06] >> with that process
+[37:07] >> hazard hazardous chemistry is what I
+[37:09] would call
+[37:10] Yeah. Um,
+[37:12] >> that's interesting.
+[37:14] >> It's not the radiation that is the
+[37:16] hazard. Um, natural uranium, uranium is
+[37:20] as common in Earth's crust as lead. It's
+[37:23] everywhere, right? It's in seawater.
+[37:25] It's in bricks and concrete and you
+[37:28] you're exposed to a background field of
+[37:31] radiation all day every day whether you
+[37:34] realize it or not from
+[37:36] uranium decay products and then you know
+[37:38] solar radiation. Um
+[37:41] and so that that natural uranium there's
+[37:44] you know requirements for material
+[37:47] control and accountability. there's
+[37:49] radiation surveying that's got to be
+[37:50] done and radiation protection just
+[37:52] because you know you do have
+[37:54] concentrated uranium coming from the
+[37:56] mine but um yeah in in order of like
+[38:00] difficulty and hazard to the worker the
+[38:03] radiation is not where uh the real risk
+[38:06] is the risk is in handling these you
+[38:09] know chemicals like HF and florine gas
+[38:12] that
+[38:14] >> um
+[38:16] >> let's let's equate it though. What's
+[38:19] another industry that we can compare
+[38:20] this to where there is this little known
+[38:24] about process that carries with it this
+[38:27] hazardous risk whether it's dealing with
+[38:29] the guy I mean is it pharmaceuticals
+[38:32] is it some sort of manufacturing like I
+[38:35] would actually love to draw a parallel
+[38:36] it's like hey general public we're
+[38:39] already doing this with this thing you
+[38:41] don't realize it but we're already doing
+[38:42] it for this thing and it's working
+[38:43] efficiently and when it works
+[38:45] efficiently you don't even know about it
+[38:46] and that's the same thing we're going to
+[38:47] do with conversion.
+[38:49] >> Yeah. I mean there's we deal with
+[38:53] chemical risks all the time. I mean
+[38:55] every water treatment plant in the world
+[38:58] is dealing with chlorine gas and you
+[39:02] that that'll kill you dead too. Um
+[39:05] we we had think about polyurethane right
+[39:09] think about the Bo Paul accident in
+[39:12] India where um you know this this
+[39:16] chemist chemical leak led to hundreds
+[39:19] thousands of people dying from just a
+[39:21] plume uh while they were sleeping. And
+[39:24] it didn't stop us from using
+[39:26] polyurethane. It stopped us from, you
+[39:29] know, working without safety systems in
+[39:32] place, working with parts of the plant
+[39:33] down, having more reviews. Um,
+[39:37] you you look at like the chemicals
+[39:39] needed to make these uh ion exchange
+[39:42] resins, right? Like these are used in a
+[39:43] lot of different places. That stuff is
+[39:46] very toxic, can cause cancer. You get
+[39:48] all kinds of organic chemicals that are
+[39:51] very active. Um, but we do it safely. We
+[39:54] do it in a way where we know, you know,
+[39:56] where things are and, you know, we
+[39:59] destroy them uh before they get to the
+[40:01] environment. Um,
+[40:04] you know, florine in and of itself, like
+[40:06] anytime you're seeing people work with
+[40:08] florine, it's coming from most likely HF
+[40:10] or like ammonia by fluoride, Gortex,
+[40:14] Teflon, you know, anything that's PTFE
+[40:18] lined, all like waterproof liners most
+[40:20] of the time come from this florine
+[40:23] chemistry. Um, and it's it's safe once
+[40:26] it's in place, but the process of
+[40:28] building these things when think about
+[40:30] oil and gas, right? Like an oil
+[40:33] refinery, they've got, you know, super
+[40:36] flammable, explosive, high temperature.
+[40:39] Um, but we we keep it sealed. We keep it
+[40:43] separated from things that it's going to
+[40:44] react with. We we've learned how to do
+[40:47] this safely. We've learned how to add
+[40:49] layers of protection. Um, and so there,
+[40:53] yeah, I mean, I think there's there's
+[40:55] hazardous things in our everyday life.
+[40:58] We've decided as a society that it
+[41:01] actually is better, you know, it's safer
+[41:04] to have these things. We need
+[41:06] electricity, right? Like
+[41:07] >> we need
+[41:09] >> uh fertilizer, but the process to make
+[41:11] fertilizer kind of hazardous process to
+[41:14] make steel
+[41:15] >> kind of hazardous, but we need steel.
+[41:17] Um,
+[41:18] >> yeah. Uh, those are good comparisons.
+[41:20] I'm curious before we move on to Raven
+[41:23] Flint, where do you think there's room
+[41:26] for more innovation in that fuel cycle?
+[41:28] So, we looked at mining and milling and
+[41:30] then conversion and then enrichment,
+[41:32] which you talked about, you zoomed out
+[41:33] and said like where where is there need?
+[41:36] I'm curious where you where you expect
+[41:38] in the next decade we're gonna look back
+[41:40] and say, man, this really changed how we
+[41:42] were doing it in 2026
+[41:45] versus like we just need to keep getting
+[41:48] faster at extracting uranium, mining
+[41:51] uranium from the earth in the same way
+[41:52] we're doing it now.
+[41:55] >> Yeah, definitely think there's areas
+[41:56] that have maybe lower hanging fruit than
+[41:59] others. But, you know, I I'm a
+[42:01] technologist like and I I'm a techno
+[42:04] optimist in that regard. I believe the
+[42:06] world's going to be better and it's
+[42:07] going to be better because of
+[42:09] technology. There's there's things we
+[42:11] haven't discovered, clever ways to do
+[42:14] every single piece of the fuel cycle.
+[42:17] you know, more efficient mining
+[42:18] techniques, milling, ways to improve the
+[42:21] conversion chemistry, ways to improve on
+[42:24] enrichment, you know, make it cheaper,
+[42:27] safer, uh, less capital intensive, um,
+[42:31] take less time.
+[42:33] You know, mining is an area we haven't
+[42:35] done for a while in the US. We've sort
+[42:37] of, I think in 2024, we imported 92% of
+[42:41] our uranium
+[42:42] >> from Kazakhstan and Canada and other
+[42:45] countries, right? foreign source. Yeah.
+[42:48] Um,
+[42:49] >> and it's not that it's, you know, I
+[42:52] don't think technology innovation is the
+[42:55] problem there. I think
+[42:57] >> the cost to start a new mine and, you
+[42:59] know, put up the entire remediation sum
+[43:02] of funds needed up front and get through
+[43:04] all the NEPA and, you know, federal and
+[43:07] state regulations associated with that.
+[43:10] it had had become uh too burdensome for
+[43:15] us to do this domestically and there
+[43:17] wasn't any real protection against
+[43:20] everybody just buying it from foreign
+[43:22] sources. Um
+[43:23] >> yeah,
+[43:24] >> I think it's there's a similar thread
+[43:27] for uh conversion where it's like I'd
+[43:30] rather not do it here, you know, got to
+[43:33] deal with these hazardous chemicals, you
+[43:35] know, might as well just let some other
+[43:37] country do it. you know, we'll just
+[43:39] outsource it, right? And
+[43:40] >> yeah,
+[43:42] >> eventually 70 years later, you find
+[43:44] yourself with one facility that, you
+[43:47] know, that's that's your only bet.
+[43:49] That's the only short of that, we end up
+[43:52] without the ability to domestically
+[43:54] produce fuel for 20% of our power
+[43:57] generation. And
+[44:00] that that's a real national security
+[44:02] risk, right?
+[44:03] >> Yeah.
+[44:05] How much I I forgot to ask you this
+[44:07] earlier and I wanted to when we were
+[44:08] talking about advanced nuclear and
+[44:10] making it faster, cheaper, safer.
+[44:13] How big of a game changer do you think
+[44:15] that atmospheric pressure is for reactor
+[44:17] designs versus pressurized water
+[44:19] reactors? Because that's a big part of
+[44:21] my what I've heard from multiple sources
+[44:24] and understanding is we can't currently
+[44:26] manufacture these reactor vessels here.
+[44:28] And there's many countries that can't.
+[44:30] And if we we use these advanced
+[44:32] reactors, not only can we manufacture
+[44:34] them in mass as SMRs or micro reactors
+[44:37] or or whatever you want to call them,
+[44:39] but it's also something that we can
+[44:41] build the infrastructure to do here
+[44:43] because the reactor vessels are, you
+[44:45] know, the walls are an inch or two thick
+[44:46] versus 12 or 18 inches thick. It's like
+[44:49] how big of a deal is that the
+[44:51] atmospheric pressure component versus
+[44:53] these high pressure reactors?
+[44:56] >> You know, I think you got to look at it
+[44:57] in terms of temperature and pressure.
+[45:00] Um, and what you you want high
+[45:03] temperature. High temperature gets you
+[45:05] to a better carno thermodynamic
+[45:08] efficiency. Um, you it opens up options
+[45:11] like dry cooling. If you've got a really
+[45:13] high temperature uh for your process,
+[45:16] then it's easier to reject heat to
+[45:19] atmosphere than say if you know your
+[45:22] high point of your temperature, your
+[45:23] peak temperature is not super high, you
+[45:25] got to cool it down with water. Um, and
+[45:28] so once you start talking about going to
+[45:30] high temperatures, going to these like
+[45:32] 600, 700, 800 C type processes,
+[45:36] >> which will be Rick Nick, real quick,
+[45:38] molten salt, high temperature gas,
+[45:39] anything else that can get that hot.
+[45:42] >> Um, those are the two that I I really
+[45:45] think of. Um,
+[45:46] >> sorry, go ahead.
+[45:48] >> Those are the those are the main ones.
+[45:50] When you talk about like the break point
+[45:52] in my mind is can you realistically
+[45:55] think about making um thermmochemical
+[45:59] hydrogen. Can you crack water into
+[46:01] hydrogen oxygen with just temperature?
+[46:04] That's really where the like turning
+[46:06] point is in temperature for and that's
+[46:07] around 900 C. If you've got a catalyst
+[46:11] maybe you can do it 800 C. Um
+[46:15] this gets you out of you know using
+[46:17] methane to make your hydrogen for your
+[46:19] economy. Um, that's a really big deal.
+[46:22] So, I I don't think sodium fast reactors
+[46:26] typically get there. You know, the the
+[46:28] sodium coolant doesn't doesn't like to
+[46:30] get that hot, but molten salt probably
+[46:32] gets you there. Definitely high
+[46:34] temperature gas reactor gets you there.
+[46:36] Light water reactor once you get to
+[46:39] those types of temperatures, there's so
+[46:41] much pressure. Um, and at these
+[46:44] temperatures, like even steel and nickel
+[46:46] alloys, they don't have a ton of
+[46:48] strength. So you can think about like
+[46:50] you super strong pipe wall at 3 400 C
+[46:54] and then once you start getting into
+[46:56] that 67 800 C the stuff's got the
+[46:59] strength of like wood and so you got to
+[47:02] have a real thick piece of metal to hold
+[47:06] this massive pressure back um and not
+[47:09] have it break. So and that translates
+[47:13] into cost at the end of the day.
+[47:15] Do you need a foot of steel for this,
+[47:17] you know, pressure vessel or can you
+[47:20] build this thing out of, you know,
+[47:22] schedule 40, schedule 80 piping and
+[47:24] >> yeah,
+[47:25] >> you use more standardized materials. Um,
+[47:28] >> well, those those higher temperature
+[47:30] designs, the the non-lightwater designs,
+[47:33] do they use significantly less water as
+[47:35] well? Someone asked me this question
+[47:36] recently because I didn't realize the
+[47:38] mag like the amount of water that an
+[47:40] AP-1000 uses. I mean, I think it's like
+[47:43] 55 million gallons a day or something.
+[47:45] Like there's because there's a lot of
+[47:46] there and don't quote me on this number
+[47:48] there. There's a lot of some large
+[47:50] amount of water. Okay. There's a lot of
+[47:53] water that that just gets evaporated
+[47:55] into the atmosphere. So, I'm curious on
+[47:57] the advanced reactors, too. Is that
+[47:58] another I know we've gotten way off of
+[48:00] conversion. Sorry, you have a lot of
+[48:03] great.
+[48:04] >> Is there another is that another benefit
+[48:05] of the advanced reactors? Like, hey,
+[48:07] your water usage is much lower. It is,
+[48:10] but it's not an obvious like linkage
+[48:13] there because you start thinking
+[48:14] advanced reactor, why does that lead to
+[48:16] less water? Well, it really does come
+[48:18] from the high temperature piece. So, as
+[48:21] you go to high temperature, you you can
+[48:24] think about getting away from like a
+[48:26] traditional ranking steam cycle and go
+[48:29] to something like a braen gas cycle. And
+[48:33] now your working temperature range is
+[48:36] between I don't I'm going to make this
+[48:37] up like between 400 C and 800C
+[48:41] um with something like super critical
+[48:43] CO2. And so the bottoming like to get
+[48:46] back to the bottom temperature range,
+[48:48] you don't need a bunch of water to cool
+[48:51] it all the way to like you know 60. you
+[48:54] just need maybe like air heat exchangers
+[48:58] that there's enough of a thermal
+[49:00] gradient that you can you don't need
+[49:02] water you can just use radiators
+[49:04] basically. Um and so that's that's the
+[49:08] story that's the theory on like how does
+[49:10] advanced nuclear, you know, eliminate
+[49:13] the need for water and it really is it's
+[49:16] a function of being able to go to these
+[49:17] high temperatures. That's how you get
+[49:19] the benefit.
+[49:21] >> Gotcha. That that's super helpful. Well,
+[49:24] let's go. Now, I'm going to move and
+[49:26] showcase this my background here. This
+[49:28] this cool this cool logo.
+[49:30] >> The Raven, man.
+[49:31] >> And then and then we'll we'll talk about
+[49:33] yours, which is yours is even cooler
+[49:35] than mine. I I wanted to give you a
+[49:37] shout out here and use the Raven. So,
+[49:39] first of all, Raven Flint, talk us
+[49:42] through the name. Talk us through the
+[49:43] founding. Talk us through what you guys
+[49:45] are up to.
+[49:47] >> Yeah. So, the names um um names are
+[49:50] always interesting, right? is you want
+[49:52] something that you got the website and
+[49:54] there's not like uh someone that's going
+[49:56] to confuse the name with some
+[49:59] >> uh phrase that's you know not good or
+[50:02] it's going to get mixed up with another
+[50:04] industry. Um
+[50:07] man, there's a lot of companies out
+[50:08] there. There's a lot of branding these
+[50:10] days and so finding a company name that
+[50:13] isn't just trampled on by software
+[50:16] startup here and you know financial
+[50:18] institute there and whatever else like I
+[50:21] tried every permutation of color and
+[50:23] animal and mineral and you know lots of
+[50:27] different things. Um Raven Flint is Old
+[50:31] Norse for obsidian. So, I'm a bit of a
+[50:35] rock hound in my my free time. I like to
+[50:38] go out and kind of hunt for cool rocks.
+[50:41] Uh Idaho is great for that. It's the gym
+[50:43] state. And uh you know, we have some
+[50:46] places here where you can actually find
+[50:47] Obsidian. Um and so actually looked at
+[50:52] Obsidian as a name. There's like 40
+[50:53] Obsidian companies. Um
+[50:56] >> but yeah, Raven Flint is another is the
+[50:59] Viking phrase for Obsidian. And so
+[51:02] thought that was really cool. You know,
+[51:04] we got the Raven as the
+[51:07] >> Could be a Viking. The founder could be
+[51:08] a Viking, too. You kind of look like a
+[51:10] Viking.
+[51:11] >> You You're telling me that you look like
+[51:14] Leaf Ericson's direct descendant. You
+[51:16] know, you got the the blonde hair. This
+[51:19] guy conquered Iceland back in the damn.
+[51:21] [clears throat]
+[51:22] >> Yeah, maybe we're related somehow from
+[51:24] from way back in the day.
+[51:25] >> I feel like it's probably it's probably
+[51:27] possible, man. Yeah,
+[51:29] >> we would have definitely been different
+[51:31] positions on the football team.
+[51:33] [laughter]
+[51:34] >> I might have been the the punter or
+[51:36] something, you know.
+[51:38] >> I don't know if I I don't know if I'm
+[51:39] I'm sophisticated enough to be a
+[51:41] quarterback. Maybe like a maybe a
+[51:43] quarterback or a a free safety or a an
+[51:48] outside receiver. Not Not quite the
+[51:50] build for a slot receiver. I don't know.
+[51:52] I want to be taking on the the
+[51:53] linebackers.
+[51:54] >> I don't know. I I would stand next to
+[51:57] you in the shield wall, man. I would
+[51:59] trust that the the shield was going to
+[52:01] be there, buddy.
+[52:03] I appreciate it. Cole, tell us a little
+[52:05] bit more about what you guys are up to.
+[52:08] And I mean, you you clearly have a ton
+[52:11] of experience and background here and
+[52:14] making that jump out of ENL into go
+[52:17] founding your own company. So what is it
+[52:19] ultimately that that got you excited
+[52:21] about founding Raven Flint and what
+[52:23] approach are you guys taking that that
+[52:25] may be a bit novel relative to the
+[52:27] traditional technology?
+[52:29] >> Yeah. So you it's really kind of the
+[52:32] perfect storm of my background and the
+[52:36] opportunity and conversion. I mean
+[52:39] you're looking at you're looking at
+[52:41] uranium haly chemistry to put florine on
+[52:44] uranium. That's you've got the florine,
+[52:47] chlorine, bromine, iodine. Those are the
+[52:49] the hallogens. Uh I've spent the last 12
+[52:52] years working on molten salt, you know,
+[52:55] uranium fluoride fuel or uranium
+[52:57] chloride fuel. A lot of similarities
+[52:59] between those two. And so, you know,
+[53:02] start digging in on, okay, what's the
+[53:04] chemistry look like here? That's you
+[53:07] know, we've done similar things. high
+[53:08] temperature, you know, sticking allergen
+[53:12] atoms to uranium is a thing we do and
+[53:16] have the have the contacts and
+[53:19] relationships with folks that that do
+[53:22] this kind of stuff that have deep
+[53:23] experience at INL, at Oakidge, at Los
+[53:27] Alamos National Lab, at, you know,
+[53:30] different universities where they've
+[53:31] been, you know, excited about molten
+[53:33] salt working on this um And there's kind
+[53:38] of a natural uh synergy between molten
+[53:42] salt chemistry and the type of chemistry
+[53:44] you have to do to uh convert uranium and
+[53:48] prepare it for centrifuges. So um we are
+[53:54] we're just now closing our we closed our
+[53:57] preede fund raise. This is you know all
+[54:00] safe notes. um you know is sort of a a
+[54:04] little bit of get get people familiar
+[54:06] with what we're trying to do and maybe
+[54:08] do a little bit of education and then
+[54:10] yeah I think once people realize like oh
+[54:13] there's a bottleneck here someone has to
+[54:15] do it this guy seems to have a
+[54:17] background building you know chemical
+[54:20] plant type things with this exact you
+[54:22] know uranium chemistry um we've been
+[54:25] lucky to to be able to pull in a lot of
+[54:27] uh great partners in that way Um, also
+[54:31] helps to have my COO co-founder Josh is
+[54:34] uh, man, he's just like the perfect
+[54:37] blend of skill set like finance
+[54:39] background, Stanford graduate, Navy, um,
+[54:44] it's yeah, he has he has all the right
+[54:48] skills and then sort of the network and
+[54:50] background too from his previous
+[54:51] company. So that's been it just feels
+[54:54] like a shortcut through everything. Um,
+[54:58] we're hiring right now and building up
+[55:01] the team. I guess near-term things that
+[55:04] are happening. So, as soon as we get off
+[55:06] this podcast, I'm going to touring.
+[55:08] There's four different warehouse spaces
+[55:10] in Idaho Falls here that we're looking
+[55:12] at signing a lease on. We're buying some
+[55:15] fun, expensive science equipment to put
+[55:18] in the facility. Um,
+[55:21] you know, we've got a couple offer
+[55:22] letters out for folks. We got folks
+[55:24] flying in for interviews. Uh actually
+[55:27] I'm in New York next week or the week
+[55:28] after. Um actually come visit Idaho
+[55:30] Falls and see what it's like to live
+[55:32] here and work here. Um,
+[55:35] and really the goal is by middle of this
+[55:37] summer to have an end toend integrated
+[55:40] demo of, you know, uranium oxide yellow
+[55:44] cake U308 coming in and filling up a,
+[55:48] you know, 1 kg UF6 cylinder on the other
+[55:52] side using our chemistry route. So, I
+[55:56] think I mentioned earlier like we we've
+[55:59] proved out individual steps, but we
+[56:01] haven't we haven't woven it all together
+[56:04] and really started to like find the
+[56:06] integration risks and trip over the
+[56:08] things that are not obvious when you're
+[56:11] just looking at it on paper or you're
+[56:13] looking at discrete experiments. Um, and
+[56:17] so working fast and hard to get that
+[56:20] done by this summer with the expectation
+[56:22] of having a class three cost estimates.
+[56:26] We've got I would call it a class 4 cost
+[56:28] estimate to build the plant right now.
+[56:30] Um and then doing sort of our proper
+[56:33] priced initial fundraising round in the
+[56:37] fall this year. Um that is intended to
+[56:41] get us enough money to build what we're
+[56:44] calling torch the the pilot plant for
+[56:47] uranium conversion. So um we are we're
+[56:51] in the INL Enrich uh launchpad program.
+[56:55] So working with some great folks at INL
+[56:58] and the INRIC team um helping us sort
+[57:02] through like DOE, you know, site on
+[57:05] piece of land on the INL site, getting
+[57:07] power, getting through like all the
+[57:09] regulatory hurdles and making sure that
+[57:12] um we take full advantage and benefit
+[57:15] from all of the experience and talent um
+[57:19] at the INL site. you know, in parallel,
+[57:22] we're we're working uh with Gain on Gain
+[57:26] voucher. Um I hope to have one in place
+[57:29] with uh Los Alamos National Lab and with
+[57:32] INL in the near future here. So um just
+[57:36] a lot of synergy there. And then we've
+[57:38] got some university partnerships that
+[57:40] we're really excited about. Um, so it's
+[57:43] sort of a multi-pronged approach to
+[57:45] collecting
+[57:47] mostly kinetics data and and figuring
+[57:50] out what we don't know. We don't know
+[57:52] when you get to practical reality
+[57:54] building and testing experiments. Um
+[57:59] I think the fact of the matter is that
+[58:02] you can do a lot on paper, you can do a
+[58:03] lot with CAD, but the only real
+[58:06] predictor of future success, the only
+[58:08] real um evidence of progress is
+[58:11] hardware. You've got to build it. Um and
+[58:17] that is our focus right now is you can
+[58:20] almost think of it like garage mentality
+[58:22] of buy the parts. Why didn't you already
+[58:25] buy it? Build it. why isn't it already
+[58:27] built? Test it. Um, and and get reps as
+[58:31] quickly as possible there.
+[58:33] >> Sounds like you're going to be building
+[58:34] a Starbase equivalent like what Elon's
+[58:37] done in Brownsville. You're you're going
+[58:38] to be bringing people to Idaho Falls,
+[58:40] convincing them they should move there.
+[58:42] Man, I I mean, I I can imagine there's
+[58:44] there's very few places where you have
+[58:46] the resource in your backyard that you
+[58:49] could get in Idaho Falls. I
+[58:51] >> think it is a it is a really special
+[58:53] place. Um,
+[58:54] >> yeah,
+[58:55] >> there's just there's so much more on the
+[58:58] site than I think most people realize.
+[59:00] For a long time, you know, nuclear was
+[59:03] not as widely as accepted as it is now.
+[59:06] And so, I think they intentionally kept
+[59:08] a low profile and didn't talk about all
+[59:10] the incredible things that have happened
+[59:13] there. But I mean the the whole world
+[59:16] like you trace the DNA of every reactor
+[59:18] on the planet back to Idaho Falls and
+[59:22] you know the National Reactor Testing
+[59:23] Station, the 52 reactors that were built
+[59:26] out there. Um, and then the experience
+[59:30] base at INO is it's like nothing else
+[59:34] because you've got people that it's like
+[59:36] if you are obsessed with nuclear and you
+[59:38] really want to build a power nuclear
+[59:41] power plant, this is where you go to do
+[59:43] the like hardcore R&D,
+[59:46] you know, that there's more nuclear
+[59:48] material out on that desert than most
+[59:49] countries have, right? Uh, the world's
+[59:52] most powerful test reactor. Um for a
+[59:55] long time it was the Navy's you know
+[59:57] Navy operator nuclear training ground.
+[59:59] Um there's still you know sort of the
+[1:00:03] the west half of the the site is Navy
+[1:00:06] and uh DOW
+[1:00:09] you know nuclear things. So um
+[1:00:14] yeah I think it makes a lot of sense for
+[1:00:15] us to be in Idaho Falls right now and
+[1:00:17] and you know getting through the wickets
+[1:00:20] of standing up the technology. Um,
+[1:00:23] I will say, you know, the commercial
+[1:00:26] conversion plant that we plan to build
+[1:00:28] after Torch,
+[1:00:30] there's a lot of uh state incentives and
+[1:00:33] and reasons to come to Texas. Um, I
+[1:00:37] guess I saw something yesterday that was
+[1:00:39] Louisiana has announced a uh federal
+[1:00:43] grants program to bring people there.
+[1:00:45] They specifically called out uranium
+[1:00:47] conversion. Um, being originally from
+[1:00:50] Alabama, I know they've got a strong
+[1:00:52] economic development presence.
+[1:00:54] Obviously, like a lot of companies are
+[1:00:56] going to Tennessee. Um, very bullish on
+[1:00:59] nuclear.
+[1:01:01] Uh, state of Washington is another
+[1:01:03] example. State of Utah. Um, it's a Yeah,
+[1:01:09] it's it's a good sign to see so much
+[1:01:12] federal support and state level support
+[1:01:15] for doing this. I
+[1:01:17] >> Yeah.
+[1:01:18] I think it makes the the tripling of
+[1:01:21] nuclear that people talk about like that
+[1:01:23] that's how that's what it should look
+[1:01:25] like. These are the symptoms of a an
+[1:01:27] economy that is tripling their nuclear
+[1:01:29] reaction capacity.
+[1:01:30] >> Yeah. The new goal is quadruple. That
+[1:01:32] the new Trump goal is quadruple. We were
+[1:01:34] at triple. Now we're at quadruple.
+[1:01:35] Either way, we're up up and to the
+[1:01:37] right.
+[1:01:39] >> Yeah, man. You just we we showed a list
+[1:01:41] from the ANS of the top 10 states for
+[1:01:43] nuclear that they published and you just
+[1:01:45] rattled off a bunch of the the top
+[1:01:47] states on the list. So, and they're all
+[1:01:49] over the country. So, Nick, a few final
+[1:01:52] things. First of all, you're hiring. So,
+[1:01:55] we want to know if someone wants to come
+[1:01:57] work for Raven Flint in any capacity,
+[1:02:00] how do they get a hold of you? We'll put
+[1:02:01] it on the screen here for those of you
+[1:02:03] watching. Who do they reach out to if
+[1:02:04] they want to come work for you guys?
+[1:02:06] >> Yes. Um there's multiple ways. We've got
+[1:02:09] some active job postings on LinkedIn
+[1:02:11] right now. Um you know, definitely
+[1:02:14] hiring engineers and uh technicians that
+[1:02:17] have got experience building uh process
+[1:02:20] systems, you know, experimental
+[1:02:22] hardware. Um email address would be
+[1:02:25] careers at raven-fint.com.
+[1:02:28] So uh that's one of the ways you can get
+[1:02:31] in touch with us. Uh yeah, looking for
+[1:02:35] really over some mechanical engineers,
+[1:02:37] some chemical engineers, some
+[1:02:39] electricals. Um building that that first
+[1:02:42] core group that's going to be uh we're
+[1:02:45] going to be working really close
+[1:02:46] together. It's going to be a real
+[1:02:47] tight-knit uh team by the end of this.
+[1:02:50] So,
+[1:02:50] >> you're looking for an in-house podcast
+[1:02:52] guy by chance?
+[1:02:54] >> Hey, man. Yeah. [laughter] This is uh
+[1:02:58] Hey, Dick. What if what if listeners
+[1:03:00] want to invest? So, you mentioned you're
+[1:03:01] doing a price round coming soon and what
+[1:03:04] if people are are interested in taking a
+[1:03:06] look at that and investing in you guys?
+[1:03:08] What's the best path there?
+[1:03:10] >> Definitely reach out through LinkedIn
+[1:03:13] and um you know, Josh and I have been uh
+[1:03:17] talking to a lot of folks. We're
+[1:03:18] planning to put together kind of our our
+[1:03:21] proper price round this fall. And so, um
+[1:03:25] we want to have a relationship with the
+[1:03:28] folks that are investing in the company.
+[1:03:29] It's it's not uh it's not something you
+[1:03:33] want to go lightly into. It's it's not
+[1:03:35] for everybody. We're really looking for
+[1:03:36] the right types of investors that
+[1:03:40] understand the vision that are it's
+[1:03:43] important to us that we can be
+[1:03:44] completely palms up and transparent. And
+[1:03:47] that comes with, you know, construction
+[1:03:50] realities, experimental development
+[1:03:52] realities. And um it it's not a startup
+[1:03:56] that's in software. uh you know this is
+[1:03:59] hard tech and so we're really looking
+[1:04:01] for the right types of investors for
+[1:04:02] that that um a lot of times have
+[1:04:05] experience in nuclear helps. So
+[1:04:08] >> awesome. Well, careers at
+[1:04:09] raven-flint.com
+[1:04:11] and we'll flash that on the screen. If
+[1:04:13] you want to work, stay tuned for the
+[1:04:16] investment opportunity and reach out
+[1:04:17] directly to Josh or Nick on LinkedIn. On
+[1:04:20] that front, Nick, I love to ask people
+[1:04:23] that are busy, high caliber, keeping
+[1:04:26] their mind sharp regularly or having to,
+[1:04:29] what is something unrelated to nuclear,
+[1:04:32] by the way, what is something that you
+[1:04:34] do regularly to keep your mind and body
+[1:04:36] sharp as you're building this out? I've
+[1:04:39] got to get a workout in. And even if
+[1:04:40] it's something like short, you go for a
+[1:04:43] walk or get some push-ups in between
+[1:04:46] calls, but getting the heart rate up,
+[1:04:48] getting the blood flowing. Um, that's
+[1:04:52] that's kind of my my one thing that
+[1:04:54] every day I'll make sure I'll do
+[1:04:56] something right. Um,
+[1:05:00] I I really like picking up something
+[1:05:01] heavy, getting in the gym, doing, you
+[1:05:03] know, some squats, some bench press.
+[1:05:05] That's actually my favorite, but it's
+[1:05:08] not always possible with travel and busy
+[1:05:10] schedule. Um, but yeah, man. 10
+[1:05:13] push-ups, 10 sit-ups, 10 body squats.
+[1:05:16] You can always do that.
+[1:05:18] >> Get a little blood flowing. Take you
+[1:05:19] back to your football days.
+[1:05:22] >> The mind and body work together, you
+[1:05:24] know.
+[1:05:24] >> Yeah. No, it's I had to reframe it for
+[1:05:26] myself because I was like, I don't have
+[1:05:27] time. I don't have time. I don't have
+[1:05:28] time. And I realized my brain was taking
+[1:05:31] too much of my calories each day and
+[1:05:33] that I I wasn't giving enough to my
+[1:05:34] body. So, and I I reframed it as the
+[1:05:38] workout is a part of the work. It's like
+[1:05:41] it's actually a part of the work day.
+[1:05:43] It's not just this thing that I get to
+[1:05:45] do if I have time. And it's a blessing
+[1:05:47] to my brain, too, because it actually
+[1:05:49] helps it it helps my cognitive abilities
+[1:05:52] when I work out. So,
+[1:05:54] >> definitely agree with that.
+[1:05:57] >> Awesome, man. Well, this has been a lot
+[1:05:58] of fun. I want to give you the
+[1:05:59] opportunity as you've just launched this
+[1:06:01] and you're in this exciting growth
+[1:06:03] phase. I want to give you the
+[1:06:05] opportunity to give special shout out to
+[1:06:07] anyone in particular that's been along
+[1:06:09] for the journey before we wrap.
+[1:06:12] >> Definitely. There's been so much hope. I
+[1:06:14] gota I got to say Alto Atomics uh you
+[1:06:17] know the support that they've given us
+[1:06:19] early on. You know Yaser is a good
+[1:06:22] friend of mine. I just think that that
+[1:06:24] company's such a class act. Um you know
+[1:06:28] our our friends and the VC community
+[1:06:31] that have connected us. Pete Matias
+[1:06:34] Revly um really went out of his way did
+[1:06:37] a lot for us there. Want to thank you
+[1:06:39] Brennan for hosting this and inviting me
+[1:06:42] today. Um yeah Mark Heinman and fire to
+[1:06:46] vision uh the folks at INL the the folks
+[1:06:50] at DOE that are working on the DPA
+[1:06:52] consortium. I know that's like hurting
+[1:06:55] cats right now. It's a lot going on
+[1:06:57] there, but um I think that's a really
+[1:07:00] important piece of the story is, you
+[1:07:01] know, showing that there's federal
+[1:07:03] support and that there's a path to, you
+[1:07:06] know, this fully developed nuclear
+[1:07:08] economy. Um
+[1:07:10] yeah,
+[1:07:12] those are there's so many people I'm
+[1:07:14] missing. my my mom and dad. Uh my wife
+[1:07:17] Amanda, she's uh she's done more than
+[1:07:21] anyone should ever have to do to get
+[1:07:23] this off the ground to help me be able
+[1:07:25] to focus on it. Um you know, it's
+[1:07:28] incredibly supportive. Even when you it
+[1:07:31] gets hard, she's the one that's like
+[1:07:33] it's just a matter of time. Um it's like
+[1:07:35] it's like eating clean and going on a
+[1:07:38] diet. It's just going to work because
+[1:07:39] you're doing all the right things. So,
+[1:07:41] um yeah.
+[1:07:44] You got some thicker yoga pants now,
+[1:07:46] huh? Than when you first showed up in
+[1:07:49] Idaho.
+[1:07:50] >> Definitely.
+[1:07:51] >> Awesome, Nick. Well, this is a lot of
+[1:07:53] fun. I can't wait to watch things unfold
+[1:07:55] for you guys and look forward to
+[1:07:57] hopefully in in a year or so, whenever
+[1:07:58] it is, having you back on and we can see
+[1:08:00] how things have progressed.
+[1:08:02] >> Don't tell me of a good time. Uh this is
+[1:08:04] great. Thank you so much.
+[1:08:06] >> Awesome, man. Thank you for joining
+[1:08:08] another episode of the Nuclear Investing
+[1:08:10] Podcast. Be sure to like, subscribe, and
+[1:08:12] follow. And stay tuned to learn about
+[1:08:14] how to invest in nuclear energy.

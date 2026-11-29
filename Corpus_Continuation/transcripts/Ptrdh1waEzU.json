@@ -1,0 +1,137 @@
+{
+  "video_id": "Ptrdh1waEzU",
+  "shortlist_no": "9",
+  "source_url": "https://www.youtube.com/watch?v=Ptrdh1waEzU",
+  "attempted_at": "2026-11-09T04:22:00.043665+00:00",
+  "language": "English (auto-generated)",
+  "language_code": "en",
+  "is_generated": true,
+  "segments": [
+    {
+      "text": "You ever wonder what makes nuclear power",
+      "start": 0.08,
+      "duration": 3.44
+    },
+    {
+      "text": "plants so safe? Well, they have passive",
+      "start": 1.68,
+      "duration": 3.599
+    },
+    {
+      "text": "safety system. The International Atomic",
+      "start": 3.52,
+      "duration": 3.839
+    },
+    {
+      "text": "Energy Association defines them as",
+      "start": 5.279,
+      "duration": 4.001
+    },
+    {
+      "text": "having no moving working fluid, no",
+      "start": 7.359,
+      "duration": 3.601
+    },
+    {
+      "text": "moving mechanical part, no signal",
+      "start": 9.28,
+      "duration": 4.16
+    },
+    {
+      "text": "inputs, and no external power. Category",
+      "start": 10.96,
+      "duration": 4.4
+    },
+    {
+      "text": "A contains all four of those attributes",
+      "start": 13.44,
+      "duration": 4.16
+    },
+    {
+      "text": "such as accidentresistant nuclear fuel",
+      "start": 15.36,
+      "duration": 4.48
+    },
+    {
+      "text": "cladding that safely contains all of",
+      "start": 17.6,
+      "duration": 5.2
+    },
+    {
+      "text": "those nasty fision products. Category B",
+      "start": 19.84,
+      "duration": 5.439
+    },
+    {
+      "text": "includes two through four. An example is",
+      "start": 22.8,
+      "duration": 3.92
+    },
+    {
+      "text": "pressurizer surge line that",
+      "start": 25.279,
+      "duration": 3.121
+    },
+    {
+      "text": "automatically controls reactor coolant",
+      "start": 26.72,
+      "duration": 4.0
+    },
+    {
+      "text": "pressure. Category C includes three and",
+      "start": 28.4,
+      "duration": 3.999
+    },
+    {
+      "text": "four and that includes the safety",
+      "start": 30.72,
+      "duration": 4.08
+    },
+    {
+      "text": "injection accumulator pressurized tanks",
+      "start": 32.399,
+      "duration": 4.32
+    },
+    {
+      "text": "that automatically inject water during a",
+      "start": 34.8,
+      "duration": 3.36
+    },
+    {
+      "text": "loss of coolant accident. Note that the",
+      "start": 36.719,
+      "duration": 3.36
+    },
+    {
+      "text": "safety injection pumps are considered",
+      "start": 38.16,
+      "duration": 4.0
+    },
+    {
+      "text": "active safety as they require power to",
+      "start": 40.079,
+      "duration": 5.201
+    },
+    {
+      "text": "operate. Category D is just number four.",
+      "start": 42.16,
+      "duration": 5.68
+    },
+    {
+      "text": "An example is the reactor trip or scram",
+      "start": 45.28,
+      "duration": 4.56
+    },
+    {
+      "text": "system, which automatically safely shuts",
+      "start": 47.84,
+      "duration": 6.08
+    },
+    {
+      "text": "down the reactor upon a loss of off-site",
+      "start": 49.84,
+      "duration": 4.08
+    }
+  ],
+  "audio_verified": false
+}

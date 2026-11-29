@@ -1,0 +1,2518 @@
+YouTube transcript
+Video ID: p204Uz6xsK8
+Language: en
+Captions: auto-generated
+
+[0:13] so before we start and before i
+[0:15] introduce the panelists may i start by a
+[0:17] brief introduction
+[0:19] and say that obviously
+[0:21] the nuclear industry appears to be
+[0:23] firmly back on in terms of agenda um
+[0:27] after a period of significant
+[0:28] contraction brought about by the
+[0:30] fukushima disaster in 2011
+[0:33] but now obviously it is becoming or
+[0:36] looking like an increasingly attractive
+[0:38] option
+[0:39] for companies and countries to begin to
+[0:42] start looking at the development of the
+[0:44] sector once again
+[0:46] basically driven by a lot of new
+[0:48] technology
+[0:49] and new promises in terms of what the
+[0:52] cost of nuclear might be both in terms
+[0:54] of nuclear uh both in terms of project
+[0:56] development and indeed operational costs
+[0:59] which we shall discuss in detail as we
+[1:02] go through this
+[1:03] clearly smrs
+[1:05] small modular reactors
+[1:07] plays a key role in this but also we
+[1:10] will be looking at other nuclear
+[1:12] technologies um particularly the
+[1:15] maritime sector uh during the discussion
+[1:18] which i think will be of interest
+[1:19] particularly here in singapore in
+[1:21] addition to the nuclear sector's
+[1:24] possibilities within the power sector
+[1:26] there are lots of questions around how
+[1:29] nuclear will develop within the context
+[1:31] of the net zero agenda going forwards
+[1:33] there are lots of issues that still need
+[1:35] to be resolved in terms of regulatory
+[1:37] issues in terms of safety concerns and
+[1:40] socialization of nuclear all of which we
+[1:42] hope to discuss today
+[1:45] so without further ado um it gives me
+[1:47] great pleasure to introduce our first
+[1:50] speaker today
+[1:51] um paul and paul is um from rolls-royce
+[1:56] and is a chartered engineer and a fellow
+[1:58] in the institute of engineering and
+[2:00] technology and institute of mechanical
+[2:02] engineers
+[2:03] and paul has been involved in smrs uh
+[2:07] for quite some time now and we'll
+[2:09] actually start our conversation today
+[2:12] talking specifically about rolls-royce
+[2:15] uh and where the smr design program is
+[2:18] moving to both in the uk and some of
+[2:21] their um aspirations in terms of
+[2:24] building out their business globally so
+[2:26] paul if i can ask you to put on your
+[2:28] camera um put on your microphone and uh
+[2:31] over to you sir
+[2:33] okay yeah uh yes thanks peter thanks uh
+[2:36] thanks for introduction and inviting me
+[2:38] along
+[2:39] this afternoon
+[2:40] um
+[2:41] so as you say i'm i'm a head of
+[2:43] engineering and at rolls-royce i've been
+[2:46] with the smr program for around about
+[2:48] two and a half years now working largely
+[2:50] in the manufacturing
+[2:52] arena
+[2:53] and now i've moved across to what is a
+[2:56] similar job but broader
+[2:57] to pick up as head of engineering so
+[3:00] that's a little bit about me
+[3:02] um but again for today
+[3:04] thanks thanks again for inviting me
+[3:06] along and for i think posing a really
+[3:07] great question can nuclear contribute to
+[3:10] carbon net zero
+[3:12] well i think the simple answer is yes it
+[3:14] can and and i'll try and explain why i
+[3:16] believe rolls-royce smr can make this
+[3:18] happen so
+[3:22] um what i'll do is um
+[3:25] introduce the rolls-royce smr business
+[3:27] we're a new business so i'll take you
+[3:28] through a little bit of that i'll look
+[3:30] at the market we're targeting i'll
+[3:32] outline our product and i'll consider
+[3:34] the future and what the future could
+[3:36] look like and there's a bit of an
+[3:37] economic theme
+[3:39] running throughout that
+[3:41] before i launched into that you probably
+[3:43] see from the sketch on the screen here
+[3:46] rolls-royce smr is not simply a nuclear
+[3:48] reactor design it's a civil nuclear
+[3:50] power station and that's a really
+[3:52] important message to get across and i'll
+[3:54] i'll i'll pick up on that as we work
+[3:58] through so uh
+[4:01] this is this is rolls royce smr we we're
+[4:04] not starting a fresh our team in smr is
+[4:06] a fantastic heritage rolls royce has a
+[4:09] long association with the design and
+[4:11] manufacturing operation of nuclear power
+[4:13] plant
+[4:14] and we've drawn on that heritage and
+[4:16] embedded it within smr so it really
+[4:18] makes us match fit
+[4:20] um and that's important given the
+[4:22] growing interest as you've already
+[4:23] touched on peace the growing interest to
+[4:26] get product to market um so that's great
+[4:29] so we launched
+[4:30] uh as roswell's sml limited in november
+[4:32] last year
+[4:34] uh but that was really the culmination
+[4:36] of a huge amount of effort i've already
+[4:37] touched on that we started
+[4:39] really to look at smr in in seriousness
+[4:43] around about 2015
+[4:45] um and before that and rolls-royce had
+[4:48] actually done some work in the in the
+[4:50] early 1980s looking at smr so although
+[4:53] we're a new business
+[4:54] uh rolls royce's ambition for smr
+[4:57] started some time ago
+[4:58] and we and we built on that
+[5:01] um but the other people on the screen
+[5:03] are important so rolls-royce is joined
+[5:05] by others who've got really similar
+[5:06] ambitions so we've got bnf resources
+[5:09] we've got the qatar investment authority
+[5:12] and we've got constellation energy so
+[5:14] the four shareholders that form up the
+[5:17] business and these
+[5:18] together with uk government grant
+[5:20] funding enable that 660 million us
+[5:24] dollars
+[5:25] program that we're now into uh so circa
+[5:29] half a billion uk
+[5:30] pounds and that takes us through to
+[5:34] uh the end of the regulatory process and
+[5:36] the final concept design so it's not the
+[5:39] whole amount but it's a big chunk of it
+[5:42] and that's what we that's what we're
+[5:43] currently working on
+[5:46] before i move on it's probably worth
+[5:47] saying a little bit about constellation
+[5:49] uh if you're not aware um they're a uf
+[5:53] utility they're the number one
+[5:55] generator of carbon free energy in the
+[5:57] us
+[5:58] the the largest commercial operator of
+[6:01] nuclear assets globally
+[6:03] and they achieve some of the highest
+[6:04] operational performance standards in the
+[6:06] nuclear industry so
+[6:08] constellation bring a really rich depth
+[6:10] of operational knowledge and
+[6:12] understanding and really complement the
+[6:14] rolls-royce capabilities that we've got
+[6:16] in the team so i think that
+[6:18] shared a blend of experience really
+[6:21] differentiates rolls-royce smr from
+[6:23] other organizations and
+[6:25] similar developers of react to small
+[6:27] reactor systems it's something we're
+[6:29] really really proud of and intend to
+[6:31] build on
+[6:35] um
+[6:36] again reinforcing i think it's a really
+[6:38] great time to be talking about nuclear
+[6:40] um
+[6:41] and a completely new way of delivering
+[6:44] clean energy using our rolls royce smr i
+[6:47] think whichever way
+[6:48] you look at future predictions of energy
+[6:50] consumption
+[6:52] under all scenarios fundamentally we're
+[6:54] going to need more electricity either on
+[6:56] grid or off grid and i'll touch on that
+[6:58] later
+[6:59] that groin demands
+[7:01] emitters and the fact
+[7:03] many nuclear stations are either
+[7:05] reaching the end of their life or are
+[7:07] already decommissioned means that that
+[7:08] demand for new sources of electricity
+[7:11] that's
+[7:12] clean and low-cost and importantly
+[7:14] dependable will become increasingly
+[7:17] prominent over the over the next years
+[7:19] ahead
+[7:20] and we certainly believe
+[7:22] our smr is a product that can address
+[7:24] these needs and provide a means to help
+[7:26] establish
+[7:28] and maintain a high quality clean
+[7:30] and affordable energy solution and i'll
+[7:32] i'll walk you through that
+[7:37] so
+[7:39] what are we doing in smo what why are we
+[7:41] different why are we taking a different
+[7:43] approach
+[7:44] when we kicked off in 2015 we we looked
+[7:46] at the market and
+[7:48] it was clear very quickly that
+[7:51] really all the utilities want safe
+[7:53] low-cost clean energy that can produce
+[7:55] that and sold at a profit that's largely
+[7:58] dictated by the levelized cost of
+[8:00] electricity equation
+[8:03] so consequently we we recognized that we
+[8:06] needed to control all elements within
+[8:08] this equation basically trying to
+[8:10] minimize everything on on the top and
+[8:12] maximizing everything on the the bottom
+[8:15] of the quotient and then around that all
+[8:17] the peripheral
+[8:18] dependencies and drivers that sit out
+[8:21] like this equation that kind of thing
+[8:22] that like the regulatory aspects that
+[8:24] market the public perception the
+[8:27] infrastructure and so on
+[8:29] we simply categorize that as external
+[8:31] risks and opportunities that that we
+[8:33] need to understand and we need to manage
+[8:35] and that's that's the way we started to
+[8:37] tackle it
+[8:38] we also we also did a deep dive on other
+[8:41] civil smr programs and found that
+[8:44] primarily their focus
+[8:46] looks at the reactor the fuel cycle and
+[8:49] control systems
+[8:50] with very little effort on other things
+[8:54] but conversely when we took a look at
+[8:56] the critical risk that civil power
+[8:58] station programs normally
+[9:01] encounter it kind of related to the
+[9:03] other things
+[9:05] um in particular risks associated with
+[9:08] civil engineering with the manufacturing
+[9:10] supply chain
+[9:12] are really not much done around the
+[9:14] digital technology so now that digital
+[9:16] ecosystem can massively help
+[9:19] drive out cost and
+[9:21] improve productivity
+[9:22] so we concluded that these other things
+[9:25] are really where rolls-royce smr needs
+[9:27] to
+[9:28] take its attention and focus its efforts
+[9:30] and innovation on funding
+[9:33] so fundamentally
+[9:34] our approach is different because our
+[9:36] goal is to bring a product swiftly to
+[9:38] market
+[9:40] that meets customer needs it's safe and
+[9:42] it's commercially viable
+[9:45] it's affordable it must be cost
+[9:47] competitive
+[9:49] it's deliverable it must be deployable
+[9:51] with confidence and pace and to do that
+[9:54] we need to avoid complexity and
+[9:56] associated build risks
+[9:58] it needs to be scalable so we can
+[10:00] manufacture it and we can build a global
+[10:03] fleet of stations and maximize the
+[10:05] standardization efficiencies that we can
+[10:07] that we can drive in
+[10:09] and really really importantly it needs
+[10:11] to be investable
+[10:12] it needs to be able to attract private
+[10:14] capital that's not tethered to these
+[10:16] large multi-billion dollar loans that we
+[10:18] typically see in civil nuclear so the
+[10:20] cost of borrowing is minimized
+[10:23] uh and there's a swift return on
+[10:25] investment
+[10:26] and if i take a very simplistic
+[10:28] engineer's view of life if i take an
+[10:30] engineer's perspective this largely
+[10:31] equates to delivering to cost to quality
+[10:34] and on time so
+[10:36] basic stuff from my perspective there
+[10:42] so we took all those those needs and
+[10:44] opportunities and drivers and this is
+[10:46] the specification we've arrived at
+[10:49] um rolls-royce smr is a 470 megawatt
+[10:51] electric
+[10:52] fully integrated nuclear power station
+[10:56] at its heart we're using a well-proven
+[10:58] nuclear technology it's a generation
+[11:00] three plus pressurized water reactor
+[11:03] design and we're using conventional low
+[11:04] enriched fuel that simplifies that whole
+[11:07] supply chain and the regulatory process
+[11:10] and this configuration is something
+[11:12] rolls-royce understands and we know how
+[11:14] to design and we know how to build it
+[11:16] and that's really important
+[11:18] in terms of keeping costs low
+[11:21] i think furthermore if we take that 470
+[11:24] megawatts what that means is the
+[11:26] secondary systems that balance the plan
+[11:28] becomes something that's easily sourced
+[11:30] and we we can go by that today there's
+[11:33] already commercially available
+[11:35] uh solutions there for multiple
+[11:37] suppliers and those discussions are very
+[11:38] much
+[11:39] in an advanced state
+[11:41] so that
+[11:42] that cost quality and on-time delivery
+[11:45] is then achieved by using modularization
+[11:47] standardization and modern
+[11:49] high-performance manufacturing methods
+[11:51] and techniques
+[11:53] and by driving
+[11:55] as much of that into
+[11:57] a factory environment i'll i'll come on
+[12:00] to that later but taking it into a
+[12:02] factory environment that's where you can
+[12:03] really maximize productivity and de-risk
+[12:06] traditional delivery constraints
+[12:10] so
+[12:11] the other key thing i touched on our
+[12:13] product needs to be scalable it is
+[12:15] because we do it in all that way and it
+[12:17] must need a customer demand
+[12:19] irrespective of where the factories are
+[12:21] located and we've got a solution for
+[12:23] that
+[12:24] um and as you can see there from the
+[12:26] slide we could do quite a lot with our
+[12:28] smr yeah we can do the domestic stuff we
+[12:30] can put stuff on grid but equally we can
+[12:33] start to look at sustainable fuels and
+[12:35] other things and
+[12:36] i say i'll touch on that later i'll
+[12:38] unpick more of this on the remaining few
+[12:40] slides
+[12:45] uh
+[12:46] so what's it look like um
+[12:48] a bit of an overview of the power
+[12:50] station um
+[12:52] the primary rat plant sits within that
+[12:54] containment vessel located within the
+[12:56] reactor island to give it a bit of scale
+[12:59] containment vessels about 40 meters high
+[13:01] it's about 30 meters diameter
+[13:04] and that's where the nuclear reactor
+[13:05] sits and that's where the hot water is
+[13:07] generated and we use that to make steam
+[13:11] steam then passes to high and low
+[13:13] pressure turbines in this turbine island
+[13:16] um and that's where we generate
+[13:17] electricity and then any residual stream
+[13:21] we we condense and send it back to the
+[13:23] steam generator feed system so we we
+[13:25] conserve water in that way
+[13:28] and then the cooling water island that's
+[13:29] used to manage the heat balance across
+[13:31] the plant
+[13:32] um
+[13:33] as you would expect there's a whole load
+[13:35] of uh other
+[13:37] systems around the patch
+[13:39] that uh look at functional and safety
+[13:42] aspects um
+[13:45] and to ensure that the opera operating
+[13:47] range and plant keeps under control so
+[13:49] that we're efficient and we're safe
+[13:52] i think another important aspect of
+[13:53] characterization is that we use modular
+[13:56] cooling towers
+[13:58] to give maximum flexibility for site
+[14:00] locations so we don't need to be part or
+[14:03] next to the sea we don't need to be
+[14:05] near a big river i clearly do need water
+[14:08] but by using cooling towers we don't
+[14:11] discharge surplus hot water into the sea
+[14:13] or rivers so we protect the ecosystem in
+[14:15] that way
+[14:17] also that that hot water we can
+[14:19] repurpose
+[14:20] and we could use it for other other
+[14:22] applications such as domestic heating or
+[14:24] agricultural heating needs so
+[14:26] we're trying to consider that as part of
+[14:28] the design
+[14:30] um i've talked about standardization
+[14:33] already but as you would expect not all
+[14:35] power stations look located with the
+[14:38] same geology and seismic withstanding
+[14:40] risks so we deal with that using a a
+[14:43] seismic bearing so we we tune us a
+[14:46] seismic bearing uh to the indoor
+[14:49] individual site conditions
+[14:51] what that means is that we put the
+[14:52] bearing down to suit the site and then
+[14:54] everything above it we can
+[14:56] standardize everything above it is
+[14:59] identical across the whole fleet and
+[15:01] again that's about driving costs out and
+[15:04] deliberate performance in
+[15:07] um another important aspect you can see
+[15:09] here is that perimeter burn
+[15:11] it's really important that dominant
+[15:13] earth work around this around the
+[15:15] station you can see
+[15:17] that provides a resilience against
+[15:20] external threats such as natural
+[15:21] disasters or infiltration or terrorism
+[15:25] and similarly the facets on the roof
+[15:26] shroud are designed to deflect and
+[15:28] disrupt missiles and debris that could
+[15:31] actually accidentally impact the site so
+[15:34] you start to see
+[15:36] safety engineering and economics drive
+[15:38] everything we do but nevertheless we've
+[15:41] looked
+[15:42] we've looked with the architects how to
+[15:44] create power station that's deliberately
+[15:46] iconic
+[15:47] and sympathetic with a landscape
+[15:50] and now that combines to reinforce that
+[15:53] the rolls-royce smr is a new approach to
+[15:56] delivering nuclear power
+[15:58] it's affordable but it looks good as
+[16:00] well
+[16:01] it's sympathetic with with the
+[16:02] environment
+[16:06] um a bit on the manufacturing piece
+[16:08] really important um
+[16:11] our commoditized design approach for
+[16:13] manufacturing is economic because as
+[16:16] i've already mentioned we aim to build a
+[16:17] fleet of stations in the uk and globally
+[16:20] and that's really an important piece of
+[16:22] the jigsaw that makes our factory build
+[16:25] power station factory built power
+[16:27] station repeatable and cost effective
+[16:30] we manufacture in a control factory
+[16:32] environment off-site using advanced flow
+[16:35] lines quality
+[16:36] and testing regimes
+[16:38] we use industrial digital digital
+[16:40] technologies and with it we then install
+[16:42] and commission these in high value these
+[16:45] high value commodities in a controlled
+[16:47] environment at site in a weatherproof
+[16:50] site factory
+[16:52] that whole process is coordinated and
+[16:54] verified using the digital twin that
+[16:56] brings together a controlled
+[16:59] digital record of the configuration of
+[17:02] the power station and that's used not
+[17:03] just for the
+[17:04] build of manufacturing operations but
+[17:06] that digital twin then
+[17:08] carries on with the power station
+[17:10] through life it's a really important way
+[17:12] of ensuring the things working as we
+[17:15] expect and we've got the right rent
+[17:17] things like maintenance regimes and that
+[17:19] that kind of thing again building any
+[17:21] efficiencies as we go through life
+[17:24] so what we're trying to do here is bring
+[17:26] a very much a rolls-royce approach to
+[17:28] making quality products
+[17:30] we're bringing that approach to a 21st
+[17:33] century civil nuclear power station
+[17:35] and that's a paradigm shift from the
+[17:37] traditional civil nuclear approach
+[17:40] so all this
+[17:42] together with our managed the site work
+[17:44] is our unique selling point and it's
+[17:46] what makes
+[17:47] the end-to-end economics all that up
+[17:51] before i move on i it's worth saying a
+[17:53] bit more about the site factory um
+[17:57] i think a concern with any civil
+[17:59] construction site is is the local impact
+[18:01] on the environment things like the dust
+[18:03] the light the noise and so on and
+[18:06] the other key element is is weather
+[18:08] and that can really hinder progress due
+[18:10] to wind and rain and ice and other
+[18:12] outages
+[18:14] the program costs for this this these
+[18:17] kind of outages are massive and if you
+[18:18] just take a uk sort of location that can
+[18:22] easily add up to hundreds and hundreds
+[18:25] of lost days to the program
+[18:28] um so we thought about that
+[18:30] and we've used a solution that draws on
+[18:32] our experience of building and
+[18:33] maintaining submarines basically we
+[18:36] create a temporary structure and we run
+[18:38] it as an enclosed fully serviced factory
+[18:41] so all around much better for staff
+[18:45] staff welfare health and safety
+[18:47] quality and the environment so we're
+[18:50] really trying to control that whole
+[18:52] approach to how we put this thing
+[18:53] together
+[18:57] um
+[18:58] i guess just to label the point um
+[19:01] as i've said
+[19:02] we're not simply a nuclear reactor
+[19:04] designer that's trying to sell a react
+[19:06] to concept what we're doing at rolls
+[19:08] royce smr is delivering a fully
+[19:10] integrated
+[19:11] turnkey nuclear power station and we do
+[19:14] that under a single contract
+[19:16] we provide the component designs the
+[19:18] system engineering the plant integration
+[19:21] we manage the logistics and the supply
+[19:23] chain
+[19:24] as i've already said we're building
+[19:26] factories we transport to site we
+[19:28] assemble it at site we start it up and
+[19:30] we commission it and then we hand it
+[19:32] over to the customer so it's a full
+[19:34] turnkey solution
+[19:35] and then the customer operates it over
+[19:38] its lifetime for whatever what's needed
+[19:39] whether it's ongoing or off-grid
+[19:41] power
+[19:43] but uh in my my new job i've i've got a
+[19:46] i've got a big element of ensuring we've
+[19:49] got engineering talent so i have no
+[19:51] apologies here but i'll do a bit plug
+[19:53] for rolls-royce smr
+[19:55] um
+[19:56] it's not just about clean and affordable
+[19:58] energy
+[19:59] the program
+[20:00] also creates a wealth of job and career
+[20:03] opportunities for all the community
+[20:05] communities we operate within so
+[20:07] if there's anybody wanted to is
+[20:09] interested and keen to come and join us
+[20:11] at smr come have a chat please go and
+[20:14] have a look at their website so
+[20:15] apologies for the plug but i had to get
+[20:17] it in there
+[20:19] and then just a few closing slides um
+[20:23] i think rsmr is too elegant a solution
+[20:25] to simply use for base load on grid
+[20:28] power that's often trotted out as the
+[20:30] purpose of nuclear i think i think we
+[20:32] can be cleverer than that and i think
+[20:34] it's important to take a much wider look
+[20:36] at potential opportunities and there's a
+[20:38] few sensible ones on this slide here
+[20:40] a few sensible and practical uh
+[20:43] industrial applications and ideas
+[20:46] we very much see our smr as a product
+[20:48] that can sit within this global
+[20:51] industrial arena um
+[20:53] and i think it's important we start to
+[20:55] look at that kind of way we look at
+[20:56] nuclear that way
+[21:00] um
+[21:01] just a quick one on timeline this is the
+[21:03] current timeline that we're working
+[21:05] within final concept design completes uh
+[21:08] middle of next year
+[21:09] uh we expect
+[21:11] uk regulatory approval to complete uh
+[21:13] quarter three 2026 we're already into
+[21:15] that approval process we started
+[21:18] discussions with the regulator as part
+[21:20] of
+[21:22] the phase of the program a few weeks ago
+[21:24] so that's already in hand
+[21:27] already going well
+[21:28] and we're driving very hard to be on
+[21:30] grid by the end of the decade
+[21:32] and there's some people trying to bring
+[21:33] us even further left than that but we'll
+[21:35] see we'll see what we can do
+[21:39] and then
+[21:40] final slide um
+[21:43] i think great strides are underway
+[21:46] um to increase wind and solar and and
+[21:48] clearly that must continue uh we're a
+[21:50] big advocate for that but
+[21:52] there are short falls and i'm sure
+[21:54] others will discuss that later and
+[21:56] there's probably a few questions around
+[21:58] that so i'll not dwell on that but i
+[22:00] think either way affordable and
+[22:02] investable
+[22:03] always-on low-carbon power is needed
+[22:06] and this can be backed by by rolls-royce
+[22:09] smr
+[22:10] um so i think i'll stop there peter if
+[22:12] that's if that's okay i'll just leave
+[22:14] you with this vision of what the future
+[22:16] could look like and uh yeah welcome the
+[22:19] discussion later on
+[22:21] thanks very much
+[22:23] many thanks paul that was a great
+[22:25] presentation and as you say it's
+[22:26] probably raised a lot of questions so
+[22:29] may i remind the audience that we will
+[22:30] be taking q a so do please put q a down
+[22:34] i mean clearly a lot of questions around
+[22:36] pace and scale of development and how
+[22:39] how the market is going to accept um
+[22:42] smrs going forwards both
+[22:44] in europe and the uk where obviously
+[22:46] things are beginning to start kicking
+[22:47] off but also from an international
+[22:49] perspective so we'll come back and talk
+[22:51] about that later on i'm sure paul so
+[22:53] thank you very much
+[22:54] okay thank you um uh what i'd like to do
+[22:57] now is introduce our second speaker
+[22:59] claire turgoose who who will further
+[23:01] expand on paul's comments i'm sure
+[23:04] um claire is actually an analyst at
+[23:07] sizewell's c project in the uk
+[23:10] where her role specifically relates to
+[23:12] making the case for new nuclear in the
+[23:15] uk
+[23:16] and engaging with the government and
+[23:18] investors to develop it the financing
+[23:20] and business frameworks for the size
+[23:23] well see project so we couldn't really
+[23:25] ask for someone better to follow paul
+[23:28] in terms of taking some of the story of
+[23:30] rolls royce and what they're trying to
+[23:32] develop
+[23:33] and put it into the perspective of where
+[23:35] markets are going to go and certainly
+[23:36] where the uk is likely to go in terms of
+[23:39] the nuclear sector going forward
+[23:41] claire is also a member of the nuclear
+[23:43] institute young generation network
+[23:45] committee and is a very active member of
+[23:47] the nuclear institute uh so welcome
+[23:50] claire um
+[23:51] we're looking forward to uh hearing what
+[23:53] you have to say so over to you thank you
+[23:56] thanks peter um so hi everyone um as
+[23:59] peter said i
+[24:01] currently work on the size will see
+[24:02] project
+[24:03] i've been doing this role now for about
+[24:05] two and a half years and prior to that i
+[24:07] worked within the
+[24:09] energy industry
+[24:10] so i'm a strong advocate for nuclear
+[24:12] power and the role that it can play in
+[24:14] helping us tackle climate change and
+[24:16] supporting the uk and countries around
+[24:18] the world and getting to net zero and
+[24:20] phasing out fossil fuels um as part of
+[24:23] my role um on the committee for the
+[24:26] nuclear institute young generation
+[24:27] network
+[24:28] i do a lot of work looking at how we can
+[24:30] advocate and ex and communicate
+[24:33] externally as an industry about the
+[24:35] benefits of nuclear power and the
+[24:36] technology um this is something that
+[24:38] perhaps historically the industry hasn't
+[24:41] been as good at doing um we're very good
+[24:42] at talking internally and talking to
+[24:44] ourselves but
+[24:45] not as good at doing that external
+[24:47] facing um
+[24:48] role way with promoting the technologies
+[24:50] and so that's something that i've done a
+[24:51] lot within the the young generation
+[24:53] network and we're really starting to see
+[24:54] a change
+[24:56] in the narrative and the perception of
+[24:58] nuclear particularly within the uk and
+[25:00] with recent
+[25:01] government announcements around the
+[25:03] energy strategy which is starting to put
+[25:05] nuclear very much at the center
+[25:06] alongside renewables and and seeing
+[25:08] these technologies working together in
+[25:10] order to get to net zero um so i thought
+[25:13] i would talk to you today a little bit
+[25:14] about the case for nuclear um initially
+[25:17] and then as uh peter mentioned my my
+[25:20] main role is within the cycle c project
+[25:23] um so i'll give an overview of where we
+[25:24] are with that project um it's a really
+[25:26] key year for us as well um and then i'll
+[25:29] touch on the end a little bit about the
+[25:31] proposed financing model for size or c
+[25:34] and the new nuclear within the uk
+[25:38] um so in terms of the case for nuclear
+[25:40] we know that energy security is very
+[25:43] high on the agenda at the moment across
+[25:45] europe and across the the world and so
+[25:48] it's a really important time to discuss
+[25:51] opportunities to invest in clean
+[25:52] infrastructure such as
+[25:54] new nuclear power plants um within the
+[25:57] uk we have a target to achieve net zero
+[26:00] by 2050 and these sorts of targets are
+[26:02] really being seen across countries um in
+[26:05] all parts of the world
+[26:06] and so there's this really big push to
+[26:08] phase out fossil fuels but maintain a
+[26:10] supply
+[26:11] an energy mix that is secure
+[26:13] and that doesn't um put an
+[26:17] unnecessarily high costs on the consumer
+[26:19] um so it's balancing all of these things
+[26:21] as we transition to net zero that's the
+[26:23] key challenge for governments but also
+[26:25] industry
+[26:27] so nuclear power is a proven technology
+[26:30] it provides zero carbon non-weather
+[26:33] dependent electricity
+[26:35] and in the current geopolitical climate
+[26:37] it also has the benefit of being a
+[26:39] technology that
+[26:40] a country can have a high level of
+[26:43] control and security over as well
+[26:46] um so within the uk
+[26:48] the context is that around 20 of our
+[26:51] power comes from nuclear at the moment
+[26:53] and has done for decades um however
+[26:58] around um the mass the majority of that
+[27:00] nuclear power is going to come off grid
+[27:03] um in the next decade so by the 2030s
+[27:06] that's with the exception of size well b
+[27:09] and then hinckley point c which is a
+[27:11] twin project to to sizewell which is
+[27:13] currently under construction in somerset
+[27:16] um so that poses a really big
+[27:19] gap or sort of challenge for the uk as
+[27:21] we're looking to transition to net zero
+[27:23] because
+[27:24] not only do we know we're going to need
+[27:25] to replace the fossil fuels on the
+[27:27] system
+[27:28] we also know that our demand for energy
+[27:30] will increase as we look to electrify
+[27:32] other sectors such as transport and
+[27:34] industry and so there's an even bigger
+[27:36] need for
+[27:37] power
+[27:38] but we also know that our existing
+[27:40] nuclear beat is largely going to come
+[27:41] offline um so there's a really big drive
+[27:44] to build more of all forms of low carbon
+[27:46] power and to do this as quickly as
+[27:48] possible in order to meet our targets
+[27:50] and maintain a secure
+[27:52] supply
+[27:54] so the uk government very much
+[27:56] recognizes the role that nuclear can
+[27:58] play in this
+[27:59] a couple of the commitments that we've
+[28:01] seen so
+[28:02] last year the government committed to
+[28:04] bringing at least one more
+[28:06] gigawatt scale nuclear power plant
+[28:09] to
+[28:10] final investment decision
+[28:12] by the end of this parliament subject to
+[28:14] value for money and ensuring
+[28:16] that it's at a fair cost to the consumer
+[28:19] um so that is one commitment as a
+[28:21] follow-on from hinkley point c that
+[28:23] we've seen from the the government
+[28:25] and in the energy security strategy
+[28:27] which came out a couple of weeks ago
+[28:30] we also saw as i mentioned nuclear being
+[28:32] very much central to the government's
+[28:34] plans to deliver net zero alongside
+[28:37] offshore wind
+[28:38] and many other forms of low carbon
+[28:40] technology
+[28:41] um so that's great and it's a real
+[28:44] development of the narrative that we've
+[28:46] seen from government over the last few
+[28:48] years i think certainly when i initially
+[28:50] joined the project and joined the
+[28:51] industry um the focus on nuclear was was
+[28:54] far less so actually seeing this the
+[28:56] strategy from the government recently
+[28:57] which puts nuclear at the center um is
+[28:59] really fantastic and really great for
+[29:01] the industry and our um necessary
+[29:03] commitments within the uk
+[29:05] um
+[29:06] so that's the the context for a bit
+[29:08] quite uk focused but gives an overall
+[29:10] feel for the the case for nuclear as
+[29:12] well i hope um so i'll talk a little bit
+[29:14] about size well now um so as i mentioned
+[29:17] i have been our list in the team for the
+[29:18] last couple of years um i am within the
+[29:22] financing and economic regulation team
+[29:24] which is a little bit of a mouthful but
+[29:26] essentially it's the team that initially
+[29:28] was making the case for the project to
+[29:30] to government and to investors and is
+[29:32] now having conversations with these
+[29:34] different parties to support the
+[29:36] development of the the financing
+[29:37] framework for sizewell
+[29:41] and so it's a big year for us on the
+[29:43] project
+[29:44] we have submitted our development
+[29:46] consent order and our full planning
+[29:49] application and that was following
+[29:51] around eight years of consultation with
+[29:53] local stakeholders with the community
+[29:57] that is now with the secretary of state
+[29:59] within the uk to review um and so our
+[30:01] planning team are quite busy uh
+[30:04] responding to some of the questions that
+[30:06] are coming from the secretary of state
+[30:07] and from the government about that
+[30:09] planning application but we think this
+[30:10] should be a final push
+[30:12] um and we're expecting a decision and
+[30:15] the grant of the development consent
+[30:16] order around the middle of this year
+[30:19] alongside that planning work we are also
+[30:23] engaging with the investment community
+[30:26] and looking to
+[30:28] make the case for nuclear as a green
+[30:30] investment opportunity within
+[30:32] the industry and within the finance
+[30:34] community um and we're having really
+[30:37] positive conversations with them
+[30:39] at the sort of broader level of the case
+[30:40] for nuclear but also in the detail of
+[30:42] the financing model and working with
+[30:43] government and investors to develop this
+[30:45] in a way that works for
+[30:47] all of the different parties involved um
+[30:50] so that leads me on really to the
+[30:52] financing model
+[30:53] for size or c
+[30:55] and this month we heard really
+[30:58] great news that the
+[31:00] legislation for a regulated asset base
+[31:03] financing model for new nuclear in the
+[31:05] uk has now been passed into law
+[31:08] um so the regulated asset-based
+[31:10] financing model
+[31:11] is the model that we're proposing to use
+[31:13] at size we'll see and essentially it
+[31:16] will provide returns to investors
+[31:19] throughout the construction period of
+[31:21] the nuclear power plant and as we know
+[31:23] for nuclear that's a relatively long
+[31:25] construction period it's around 10 to 12
+[31:27] years for hinckley and syswell
+[31:30] and so receiving those returns
+[31:32] throughout construction um provides
+[31:34] investors with greater certainty and it
+[31:36] lowers the cost of capital um and so
+[31:38] lowering the cost of capital therefore
+[31:40] reduces the overall cost to the consumer
+[31:43] um and so this investment model having
+[31:45] passed through
+[31:47] parliament with i should say it had
+[31:48] really strong cross-party support from
+[31:50] conservatives and labor
+[31:53] and then it also went to the house of
+[31:55] lords this is the process for the
+[31:57] passing legislation in the uk um with
+[32:00] very minimal amendments um to then
+[32:02] become law in quite a short period of
+[32:04] time
+[32:05] as these bills go
+[32:07] and so we would look to um attract
+[32:09] private finance to the size or c project
+[32:11] via the regulated asset asset-based
+[32:13] model um the regulated asset-based model
+[32:16] is
+[32:17] new for new nuclear um but isn't a new
+[32:19] model and so in the uk it's something
+[32:21] that has been used um to finance around
+[32:24] 180 billion of uk infrastructure already
+[32:28] that's things like the networks
+[32:30] our finance center abroad model and also
+[32:33] thames tideway tunnel which is a project
+[32:36] in london in the uk
+[32:38] so not
+[32:40] a new financing model but a new way to
+[32:43] to finance nuclear um and size will see
+[32:46] particularly is able to access this as a
+[32:48] second of a kind project replicating
+[32:50] hinckley point c and having that greater
+[32:52] certainty and reduced risk around the
+[32:54] the project itself
+[32:56] um so that's a bit of an overview really
+[32:58] of the the case for nuclear size we'll
+[33:00] see and where we are and the proposed
+[33:02] financing model and where we are with
+[33:04] that um so i'm yeah i'm very happy to
+[33:06] take any any questions at the end
+[33:09] and look forward to hearing from our
+[33:11] other speakers
+[33:13] claire thanks very much just before
+[33:14] going on to mikhail let me just come
+[33:16] back to this regulated asset based model
+[33:18] because here i am sitting in singapore
+[33:20] and obviously we have a a regional
+[33:23] audience here that are beginning to
+[33:24] start looking at nuclear but you know
+[33:26] wondering for god's sake how we go about
+[33:28] financing that given the fact that
+[33:30] obviously we have no regulations or
+[33:32] anything in place yet um you know the
+[33:34] regulated asset-based model
+[33:37] could prove to be the foundation of
+[33:39] something in this part of the world as
+[33:41] well
+[33:42] so given the fact that it's at the early
+[33:43] stage of development in the uk obviously
+[33:46] the europeans are looking at something
+[33:47] similar
+[33:48] and now that will probably be
+[33:50] accelerated because of the geopolitical
+[33:52] crisis around ukraine and russia of
+[33:54] course um
+[33:56] where do you think this regulated
+[33:58] asset-based model will go do you think
+[34:00] it's going to become
+[34:01] part of a standardized structure going
+[34:04] forwards that other governments and
+[34:06] other jurisdictions will take on to
+[34:08] themselves to develop in a similar way
+[34:12] i think it's certainly something that
+[34:13] other governments can look at and see
+[34:15] how the uk is financing new nuclear um
+[34:18] the regulated asset-based model is very
+[34:20] much a proven
+[34:21] model for financing infrastructure
+[34:23] so like i said it's been used for a
+[34:25] number of different projects across the
+[34:26] uk
+[34:27] for the nuclear industry
+[34:30] size we'll see as a project is the first
+[34:32] opportunity to build a second of a kind
+[34:34] gigawatt scale nuclear project in the uk
+[34:36] so hinckley point c was the first of a
+[34:38] kind and size wilson will be a near
+[34:40] identical replica and it's through this
+[34:42] replication and the reduction of risk
+[34:44] that we're able to access
+[34:47] and make a regulated asset based model
+[34:49] attractive to the the private investment
+[34:51] community um the investment community
+[34:53] that we're going out to is not only in
+[34:55] the uk it is institutional investors
+[34:57] from around the world so certainly if um
+[35:00] through this uk project we're able to
+[35:02] attract this investment um from these
+[35:05] different investors then that sets a
+[35:07] precedent for them in terms of getting
+[35:08] comfortable with investing in new
+[35:10] nuclear via this model um and so is
+[35:12] something that they may well be
+[35:13] interested in doing for other countries
+[35:16] okay thank you and i'm sure we'll get
+[35:18] back to that and without further ado i'm
+[35:20] sure mikhail is going to talk about it
+[35:21] next so let me introduce mikhail
+[35:24] mikhail beau
+[35:25] i've known for some years and some of
+[35:27] you might know him if you've been in
+[35:29] singapore i mean mikhail was based here
+[35:32] working in the maritime sector
+[35:34] he's now in london but actually the carl
+[35:37] is originally a norwegian
+[35:39] by birth
+[35:40] and has a lot of experience in shipping
+[35:43] and finance and technology
+[35:45] and is the chairman and ceo of a company
+[35:47] called core power which is very much
+[35:50] focused on looking at nuclear from a
+[35:52] very different angle around the maritime
+[35:54] sector and where obviously the nuclear
+[35:56] sector can be developed even beyond smrs
+[36:01] and the technologies that may be
+[36:03] introduced accordingly so without
+[36:05] further ado mikhail uh i'm sure you're
+[36:07] going to pick up from claire and her
+[36:09] comments about the rab model
+[36:11] and how that may also play into where
+[36:14] you see industry development from from a
+[36:16] maritime sector point of view over to
+[36:18] you sir
+[36:20] thank you very much peter i'm going to
+[36:23] have another go at sharing this screen
+[36:26] and see if we can get that up and
+[36:28] running before um
+[36:32] i did see the slide also yep that's it
+[36:35] that's up and running is it up and
+[36:37] running i just need to go to slideshow
+[36:42] excellent very good look thank you very
+[36:44] much peter and
+[36:46] thank you but to paul and claire for for
+[36:48] excellent presentations so far it's a
+[36:49] pleasure to uh to be speaking here this
+[36:52] morning in london afternoon in singapore
+[36:54] um
+[36:56] i'm going to spend the next 20 minutes
+[36:57] just you know take taking this a little
+[36:59] step further and the first thing i'd
+[37:01] like to say is that
+[37:03] i think what
+[37:05] we have really under the banner of this
+[37:08] of this um webinar you know answering
+[37:11] the question can nuclear contribute
+[37:14] to net zero but i actually think the
+[37:16] answer is um
+[37:18] or rather the question could be asked
+[37:20] differently you know what else we can
+[37:23] contribute to net
+[37:24] zero we have
+[37:26] an immense need for resilient power i
+[37:30] mean if we don't have resilience if we
+[37:32] don't have you know the durability of of
+[37:35] electric power not just for homes and
+[37:38] the heating and cooling but also for
+[37:40] industry and for critical infrastructure
+[37:43] then you know we can't move away from
+[37:46] fossil fuels that's the the long and
+[37:49] short of it you know intermittent power
+[37:51] however much we think solar and wind and
+[37:53] geothermal etc is going to be providing
+[37:57] energy in the future we have to have
+[38:00] resilient and durable power that we can
+[38:02] rely on we can't have blackouts in in
+[38:05] advanced communities so as a result i
+[38:07] think what we need to do is we need to
+[38:08] think about nuclear really as a um
+[38:12] as a broader thing than what it has been
+[38:14] so far conventional nuclear as we know
+[38:17] it today was you know started in the
+[38:19] 1940s developed you know as commercial
+[38:21] power stations uh in in the 1950s most
+[38:25] of what we have today was built in the
+[38:26] 70s and 80s don't forget fukushima was
+[38:29] completed in 1971
+[38:31] it's quite an old system and still what
+[38:33] we're building today is the conventional
+[38:36] nuclear reactor technologies that we've
+[38:38] had for so long they're very good they
+[38:40] function beautifully and i think paul
+[38:42] demonstrates what rolls royce can do
+[38:44] with that technology in a modern setting
+[38:46] and it's absolutely fantastic but what
+[38:48] we really need is we need you know
+[38:50] technological diversity so that we can
+[38:52] use nuclear for more than just
+[38:55] um more than just
+[38:58] grid power
+[38:59] as again as as paul said you know we can
+[39:01] we can do things with hydrogen
+[39:03] production we can do things with water
+[39:05] desalination we can power small areas
+[39:07] with this we believe however that there
+[39:09] is a
+[39:10] there is a a really good combination in
+[39:14] advanced nuclear technologies new
+[39:16] technologies that are different from the
+[39:18] types that we see today combined with
+[39:22] the maritime space and the reason why we
+[39:24] think the maritime space and the
+[39:25] marathon industries are particularly
+[39:27] interesting for nuclear is because
+[39:30] it is really um nuclearism is an
+[39:33] industry that's looking for a way to
+[39:36] become a mass market technology and in
+[39:40] order to do so it needs to go from being
+[39:42] a project to being a product
+[39:45] and
+[39:46] the sharing industry environment if you
+[39:49] have if you like the oldest
+[39:52] facility the ultimate
+[39:54] manufacturing capabilities
+[39:57] through
+[39:58] shelves are
+[39:59] probably the most efficient way to
+[40:01] construct you know repeat versions of
+[40:04] complex machinery and fast turn around
+[40:08] and economically
+[40:14] we have a situation where we can
+[40:16] construct somewhere and deploy somewhere
+[40:19] else without having to stand up a new
+[40:23] project and where this needs to be
+[40:26] this is
+[40:27] part of the technological diversity that
+[40:29] we'd like to see happening another
+[40:31] replacement of um of of of conventional
+[40:35] nuclear technology that's being deployed
+[40:37] in large power stations etc
+[40:40] um in order for the maritime industry
+[40:42] really to uh to embrace nuclear and for
+[40:45] nuclear to use the marathon industry as
+[40:47] a vehicle forward we have to we have to
+[40:49] meet three key criteria one is we have
+[40:53] to be able to
+[40:54] create long fuel cycles this idea that
+[40:58] we need to refuel conventional reactors
+[41:00] every say 18 months 24 months every
+[41:03] couple of years basically means that we
+[41:05] have um
+[41:07] no further real movement in the issue of
+[41:10] uh one of the most unpopular things that
+[41:12] we have which is nuclear waste nuclear
+[41:14] waste isn't really a problem it's
+[41:16] perceived as being a problem but
+[41:18] you know we we we have to move into an
+[41:21] era where we
+[41:23] we're running much longer fuel cycles
+[41:25] than what we are today we're looking at
+[41:27] anything between 10 and 20 years
+[41:30] potentially up to 30 years depending on
+[41:32] on the different type of applications
+[41:34] that i used here that solves an awful
+[41:36] lot of issues around
+[41:38] non-proliferation
+[41:40] i just disturbed you for a minute you're
+[41:42] still on your introductory slide are you
+[41:44] meant to be moving
+[41:47] i on uh why isn't it moving on okay so
+[41:50] if i do you're maybe not on your
+[41:52] slideshow there we go thank you okay so
+[41:54] yeah i apologize um
+[41:57] so these three criteria is long fuel
+[41:59] cycles the second one which i think is
+[42:00] probably the most important one is that
+[42:02] we need to be able to operate with
+[42:04] machines that have no pressure and or
+[42:07] only ambient pressure and this enables
+[42:09] us to move to what's
+[42:11] essentially very small emergency
+[42:13] planning zones i'll get back to that
+[42:15] later on but it means that we can put
+[42:17] nuclear technologies close to people in
+[42:20] ports close to coastlines et cetera
+[42:23] without having large um emerged
+[42:25] accounting zones around them and that
+[42:27] idea that we can build them in shipyards
+[42:29] through modular design and construction
+[42:30] means that we can make them affordable
+[42:32] and a mass-assembled product or rather
+[42:34] than a project it becomes a product and
+[42:37] i think that's
+[42:38] those are some of the key issues that we
+[42:40] have here
+[42:42] just check peter did that move on to the
+[42:44] next slide
+[42:46] yes that's fine
+[42:48] very good okay so in terms of marathon
+[42:50] applications there are several
+[42:52] interesting target markets that we can
+[42:54] look at then so we're really looking at
+[42:57] everything from
+[42:58] nuclear electric propulsion of ships um
+[43:01] which isn't necessarily going to work
+[43:03] for all types of ships but it's going to
+[43:05] work for some of the largest ships out
+[43:07] there don't forget in the shipping
+[43:08] industry we've got about 20 of the ships
+[43:11] have a fleet of a hundred thousand ships
+[43:13] about twenty thousand out of a hundred
+[43:15] thousand ships consuming about eighty
+[43:17] percent of all marine fuels so basically
+[43:20] providing eighty percent of all the
+[43:21] pollution so a small number of ships
+[43:24] solves the pollution issues from
+[43:26] shipping um so nuclear electric
+[43:28] propulsion is a very interesting uh
+[43:30] market which we're
+[43:32] which we're getting a lot of support
+[43:33] from and the other one of course is
+[43:35] floating power stations this idea that
+[43:37] you can have power barges you can have
+[43:39] spas like the one that's shown a picture
+[43:41] there's basically a floating power
+[43:42] station of of 1.2 gigawatt electric that
+[43:46] can be um constructed in the shipyard
+[43:49] and moved into position where it's
+[43:50] needed this would be in the territorial
+[43:52] waters of you know advanced nations with
+[43:54] um
+[43:56] with solid nuclear regulators marathon
+[43:57] regulators the united states united
+[43:59] kingdom france et cetera et cetera could
+[44:01] have these uh potentially singapore as
+[44:02] well could have these you know in their
+[44:05] waters being really a a power station
+[44:08] that's immune to tsunamis to uh
+[44:11] storm surges to to hurricanes and
+[44:13] cyclones etc um and again with no i'm
+[44:17] with no pressure on board requiring a
+[44:19] very small
+[44:20] emergency planning zone around it we
+[44:22] believe this is something that we can
+[44:24] provide anything from about five to ten
+[44:26] megawatts for small countries like tonga
+[44:29] up to you know several gigawatts um for
+[44:32] large nations that require and also to
+[44:34] pass so coastal communities is really
+[44:36] where this fits in um island states in
+[44:38] the pacific mediterranean caribbean
+[44:40] again we can provide that kind of small
+[44:43] compact floating power solution for grid
+[44:47] for water desalination and potentially
+[44:49] also for some localized hydrogen
+[44:51] production that's completely resilient
+[44:53] to um to to
+[44:56] you know to the environment um
+[44:58] floating data centers mini grid
+[45:00] infrastructure and of course light
+[45:01] industry also potential solutions for
+[45:03] this we're working on
+[45:06] several of the signs with some of the
+[45:07] big vendors out there one of the most
+[45:09] exciting ones that we're involved in at
+[45:12] the moment is a molten salt reactor in
+[45:15] particular this is a molten chloride
+[45:17] fast reactor it's the first ever
+[45:20] fast spectrum molten salt tractor that's
+[45:22] been built and we've got a program now
+[45:25] running with an organization in the
+[45:27] united states called terrapower
+[45:30] southern company one of the big
+[45:31] utilities in the united states iran or
+[45:33] the french national nuclear fuels
+[45:35] company and of course with backing from
+[45:36] the us government from the u.s
+[45:37] department of energy but this is now
+[45:39] being built at idaho national laboratory
+[45:42] the first of the small test reactors
+[45:44] will be finished in 2025 that's really
+[45:46] an experimental reactor to prove the
+[45:48] neutronics of this and then we're
+[45:50] expecting demonstration programs to
+[45:52] start then post 2026. the nice thing
+[45:55] about the molten correct fast tractor is
+[45:56] that it does things differently it's a
+[45:58] liquid fueled reactor as ambient
+[46:01] pressure only and it has an exceptional
+[46:04] fuel efficiency this idea that we can
+[46:06] run a very long fuel cycle with a liquid
+[46:09] fuel circulating naturally around the
+[46:11] reactor means that we're effectively
+[46:13] running a fuel efficiency equivalent to
+[46:15] consuming one gram of fuel per megawatt
+[46:19] day uh which leaves the tiniest little
+[46:22] waste footprint that you can imagine so
+[46:24] this is really
+[46:25] new types of nuclear engine technology
+[46:29] we're looking at this really from
+[46:32] a compact modular design with 180
+[46:35] megawatt thermal that can be run down at
+[46:37] an electric rating of anything from 20
+[46:39] megawatts or large ships for example you
+[46:41] could run it for 30 plus years or you
+[46:44] can run it up to its full maximum
+[46:46] potential which is looking at around 70
+[46:49] to 72 megawatt electric um on one of
+[46:52] these equals because you can scale that
+[46:53] up to several hundred megawatts it could
+[46:55] be
+[46:56] um
+[46:58] the nice thing about molten chloride
+[47:00] fast track in terms of the fuel
+[47:01] efficiency also means that waste
+[47:02] management is really not um
+[47:04] not not
+[47:06] the way that we think about waste
+[47:08] management in nuclear today we think
+[47:09] that the spent fuels management for
+[47:12] something like the multiple red fast
+[47:13] tractor is really a sales argument for
+[47:16] the solution and not something that
+[47:18] pulls away from it um we've got this
+[47:22] potential also in this reactor which is
+[47:24] one of the three reasons why the where
+[47:26] the french are involved in this that we
+[47:28] can use spent nuclear fuel so existing
+[47:31] nuclear waste can be burnt up in a fast
+[47:34] spectrum reactor particularly then in a
+[47:36] fast spectrum molten salt reactor we've
+[47:39] got a very efficient way of gradually
+[47:41] depleting that nuclear waste that sits
+[47:44] stored around the world that people are
+[47:46] concerned about if we can turn that
+[47:48] waste to energy
+[47:50] system around we've effectively got i
+[47:53] think
+[47:54] what will um
+[47:55] what will be a closing of that fuel
+[47:58] cycle in nuclear which is which is going
+[48:00] to be a very positive thing
+[48:01] i mentioned earlier about nuclear
+[48:03] propulsion so if you take one of the
+[48:04] largest container ships in the world
+[48:07] the one that was stuck in the sewers
+[48:08] canal that you will all will have seen
+[48:10] that ever given she's a 20 000 teu a 10
+[48:14] 040 foot container vessel that
+[48:17] there's about over 400 meters long we've
+[48:19] done a concept study with one of the big
+[48:22] japanese shipyards recently where we
+[48:24] demonstrated how one of these reactors
+[48:26] will run that ship for a full 30 years
+[48:28] on a single fuel load and leave 1.3 tons
+[48:32] at 1300 kilos of final residue waste
+[48:36] which is no larger than what i'm showing
+[48:38] here which is the dishwasher
+[48:40] take that into account you know from it
+[48:42] from the shipping industry point of view
+[48:44] the
+[48:45] the the industry is now tearing itself
+[48:47] apart trying to figure out how it's
+[48:49] going to decarbonize move away from the
+[48:51] large diesel engine which means that the
+[48:53] industry has to move away from its
+[48:55] current waste footprint which is 1.1
+[48:59] billion tons
+[49:01] of carbon emissions per year of which
+[49:04] about 10
+[49:05] is still with us after 120 000 years so
+[49:08] talking about long-term waste storage
+[49:10] here is
+[49:11] an issue that we have already from
+[49:13] fossil fuels there is a solution that
+[49:15] can change that dramatically by having
+[49:17] true zero emissions on these larger
+[49:20] ships we think that changes the value
+[49:21] chain for industrial components for for
+[49:25] durable consumer goods and for consumers
+[49:27] around the world
+[49:29] this thing with the emergency planning
+[49:30] zone i think is terribly important
+[49:31] because you know the issue of having an
+[49:33] emergency planning zone for large
+[49:35] reactors which can be up to 80
+[49:37] kilometers um on the largest power
+[49:40] stages maybe clear can answer some
+[49:41] questions later on about what the size
+[49:43] is when size well and the same thing for
+[49:46] some of the smaller modular reactors
+[49:48] you're looking at a very large area
+[49:50] around the reactor that has to be an
+[49:52] emergency planning zone you have to be
+[49:54] prepared for what would happen in the
+[49:56] event of an accident with the reactor
+[49:58] the formation of a plume from a
+[49:59] pressurized system that would
+[50:00] potentially spread radio isotopes into
+[50:03] the environment if you have a
+[50:04] non-pressurized
+[50:06] reactor
+[50:07] we're really looking at an emergency
+[50:10] planning so that could be
+[50:12] it could be measured in meters um
+[50:14] ideally what we're looking at i think
+[50:16] you need to advance your slides again
+[50:19] yeah sorry apologies i'm using the wrong
+[50:22] using the wrong screen um
+[50:24] emergency planning zone um of meters
+[50:27] rather than kilometers which means that
+[50:29] we have a um
+[50:32] we have the potential to have that ep z
+[50:34] if you like on the actual vessel itself
+[50:36] and not stretching outside which means
+[50:38] that you can move up and down rivers you
+[50:39] can have them near to the coast you can
+[50:41] have these sitting near
+[50:43] coastal communities and small island
+[50:44] states etc we think that matters a lot
+[50:47] and i think it matters a lot for
+[50:48] singapore as well one of the key things
+[50:50] about nuclear and singapore is the idea
+[50:52] that you have a small nation
+[50:54] very high population about 5.5 million
+[50:56] people and a large
+[50:58] emergency planning zone of anything
+[51:01] between 50 and 80 kilometers in
+[51:02] singapore covers a very large portion of
+[51:04] the country so here is a potential
+[51:06] solution for uh countries like singapore
+[51:09] where you need to be able to contain
+[51:10] this in a very very small area
+[51:13] um that large container ship that i
+[51:15] talked about earlier is the one that
+[51:19] we
+[51:19] did that the sign of in in japan
+[51:22] and um is now in the process of of
+[51:24] getting uh moving from concept design to
+[51:27] basic design and
+[51:29] it does special things in the sense that
+[51:31] we can get a very high speed on this
+[51:35] vessel which shortens trips around the
+[51:37] world she's true zero emissions so she
+[51:39] is effectively not emitting any thing
+[51:42] during her lifetime of course there's a
+[51:44] carbon footprint in the manufacturing of
+[51:46] vessel and reactors and fuel and et
+[51:48] cetera cetera but it is very very small
+[51:50] um
+[51:51] the
+[51:52] the special thing about being able to do
+[51:54] this is that you've effectively got a
+[51:56] vessel that can go faster carry more
+[51:59] cargo and do it for longer than ships
+[52:02] today
+[52:03] and
+[52:03] it's immune to carbon pricing
+[52:06] um every single tonne of bunker fuel
+[52:09] used on a vessel is about 3.2 tonnes of
+[52:12] carbon dioxide and we're now looking at
+[52:15] a new carbon taxation regime being
+[52:18] introduced into shipping and tree over
+[52:19] the next few years of anything between
+[52:22] 100 and 300 dollars per tonne of carbon
+[52:25] if we take a middle point there at about
+[52:26] 150
+[52:28] each one of these vessels would have
+[52:30] carbon taxation cost of 750 million
+[52:35] dollars over a lifetime on that ship you
+[52:37] can add that to the operational expense
+[52:38] of the vessel which gets passed on to
+[52:40] the consumers and that becomes expensive
+[52:43] container shipping so we believe that
+[52:45] the way that the um the these new types
+[52:49] of reactors can make these ships more
+[52:50] competitive is basically by having them
+[52:53] completely immune to carbon taxation
+[52:55] being able to carry more cargo faster
+[52:58] and for longer it puts competitiveness
+[53:00] back into this industry and last thing
+[53:02] i'd like to say about these ships is
+[53:03] that we can also whilst they're in ports
+[53:06] provide power in those ports so you can
+[53:09] do what's called reverse cold ironing
+[53:10] you're effectively you know diverting
+[53:12] the electric power from the nuclear
+[53:14] plant on board away from the propulsion
+[53:16] system and on to the port so you're now
+[53:19] powering the gantry cranes and the
+[53:21] loaders and discharges that are
+[53:22] functioning that port and helping to
+[53:24] decarbonize port communities around the
+[53:26] world that we believe is a very popular
+[53:28] thing
+[53:30] right
+[53:32] um
+[53:35] it does have floating power we've we've
+[53:37] designed this uh we've designed um this
+[53:40] uh this large floating power station
+[53:42] that i showed you earlier on it's
+[53:43] effectively a
+[53:44] a four reactor system with molten salt
+[53:46] reactors on board providing anything up
+[53:48] to a 1.2 gigahertz electric so you've
+[53:51] now got basically floating power that
+[53:53] you can plug hydrogen production plants
+[53:55] ammonia production plants or plugged it
+[53:58] straight into the grid the nice thing
+[53:59] about of course this type of reactor
+[54:02] technology as well is that you get high
+[54:04] temperature heat as well as electricity
+[54:06] so you get that additional efficiency
+[54:08] combination of um
+[54:11] of of high temperature heat and
+[54:13] electricity to get more efficient
+[54:15] hydrogen production ammonia production
+[54:17] methanol production synthetic fuels
+[54:19] production as you go along um we've
+[54:22] recently also released
+[54:24] a report which is called the future of
+[54:26] water and we believe that floating
+[54:29] um sort of advanced nuclear floating
+[54:32] water desalination plants again
+[54:34] constructed in shipyards move to where
+[54:36] they needed to be can be the solution
+[54:38] for a lot of
+[54:41] small countries and areas where water
+[54:44] stress is becoming a major issue um
+[54:47] demand for what desalination is forecast
+[54:50] to get to close to 300 million sorry 300
+[54:53] million cubic meters per day by 2050 and
+[54:56] continue on from there and really the
+[54:59] only way that we're going to be able to
+[55:00] keep up with this is to desalinate more
+[55:03] water and to do that without a carbon
+[55:05] footprint we are going to have to use
+[55:07] nuclear technologies to do so
+[55:09] constructing those shipyards putting
+[55:11] them on on flexible movable systems that
+[55:15] sit out at sea surrounded by all of the
+[55:17] water that it needs to desalinate as
+[55:19] well as the ultimates if you like
+[55:21] heatsink and coolant that we need around
+[55:23] these is the ultimate way to do this uh
+[55:26] nations like tonga and fiji and the
+[55:28] caribbean etc can look to this
+[55:30] technology as being one that is immune
+[55:32] to the to the kind of disastrous
+[55:35] tsunamis and cyclones and hurricanes
+[55:38] that eventually come through and
+[55:38] devastate those countries electric power
+[55:41] and uh desalinated water a fantastic way
+[55:44] forward for this um
+[55:47] the way that um the coupon gets involved
+[55:49] in this is that you know we are we're
+[55:51] partnering with large organizations to
+[55:53] build reactor technology we are
+[55:54] specialists on the maritime side not on
+[55:57] the nuclear side so that's where we
+[55:58] partner with companies like terrapin
+[56:00] southern company and others and our
+[56:02] mission is really to build and fulfill
+[56:04] these markets so we co-fund uh the
+[56:07] reactor development we're investors in
+[56:09] the multiple and fast tracker and a
+[56:11] couple of others we contribute that
+[56:13] marine engineering to those
+[56:15] organizations so that they can make
+[56:18] these reactors marine ready through if
+[56:21] you like early designs through
+[56:22] demonstration and into um
+[56:25] into into the final
+[56:27] you know production stage we develop um
+[56:30] the the entire power
+[56:33] package around it so that nuclear
+[56:34] electric power package that's
+[56:36] appropriate for
+[56:37] marine environment is important to this
+[56:40] and of course we are deeply involved in
+[56:42] the work in modernizing regulations for
+[56:45] this no regulations currently exist that
+[56:48] are valid really for floating nuclear
+[56:50] power plants or transportable nuclear
+[56:51] power plants we're deeply involved with
+[56:53] the international atomic energy agency
+[56:54] and various regulators around the world
+[56:56] to make sure that those rules and
+[56:58] regulations are set out correctly and of
+[57:00] course then being engaged with industry
+[57:02] and we're backed by shipping industry
+[57:04] investors you know get 42 shareholders
+[57:07] in core power all from the shipping
+[57:08] industry and then and that's you know
+[57:11] there's a more and more of those coming
+[57:13] through so maritime is getting behind
+[57:14] this and eventually of course our aim is
+[57:16] to fulfill these markets and make sure
+[57:18] that you know these solutions um get put
+[57:21] out and create solutions not just for
+[57:24] countries but for industry and and heavy
+[57:26] transport um at the end of the day we've
+[57:29] got a market here which is extremely
+[57:31] high barriers to entry it's fully
+[57:33] unsaturated and it's imminently scalable
+[57:36] we think this is going to be
+[57:38] a phenomenal way forward for new nuclear
+[57:41] you know to go hand in hand with
+[57:43] renewables and the unconventional uk and
+[57:46] with that i'd uh i'll finish my my
+[57:49] presentation and thank you very much for
+[57:50] listening
+[57:53] thanks mikael and uh can i ask the
+[57:55] panelists to turn their cameras on now
+[57:57] please thank you
+[57:58] and maybe we should start um as the
+[58:00] panelists put on their regularly uh on
+[58:02] on their cameras
+[58:04] with the point that you started you just
+[58:06] started to talk about me carl which is
+[58:09] and and the headline i think there are
+[58:12] no regulations okay and and you know
+[58:14] from that point of view
+[58:16] to actually go about developing this
+[58:18] business in terms of pace and scale
+[58:20] whether we're actually talking about
+[58:22] smrs and on grid energy
+[58:24] versus some of these more you know
+[58:26] exotic types of development
+[58:29] there's a long way to go so i i guess
+[58:31] i've got a question
+[58:33] representing both the imeke and the
+[58:35] energy institute
+[58:36] around yes it does look like nuclear is
+[58:39] very much back on
+[58:42] yes there is an appetite to get things
+[58:44] moving
+[58:45] but boy you know how quickly do we need
+[58:48] to get governments and standards and
+[58:49] everything up and running before we can
+[58:52] truly develop markets
+[58:54] uh and regulations
+[58:56] uh and a true business around this so
+[58:58] a fundamental question i i think really
+[59:00] to claire and paul initially
+[59:02] um is you know having started this in
+[59:04] the uk
+[59:05] is how do we go about
+[59:08] accelerating the reality around
+[59:10] regulatory development that is required
+[59:13] around all of this stuff
+[59:15] paul maybe you'd like to kick off right
+[59:18] okay yeah that's a great question so
+[59:21] from
+[59:22] hopefully i've tried to sort of outline
+[59:24] from a rolls-royce smr perspective
+[59:27] we've deliberately tried to mitigate the
+[59:30] risk of having problems going through
+[59:32] the regulatory process by the kind of
+[59:34] plant we've designed so that's that's
+[59:36] the way we we're attempting to minimize
+[59:39] the time scale essentially that's what
+[59:40] we're talking about here so
+[59:42] as i touched on we've already started
+[59:44] that that formal regulatory process
+[59:47] we're underway with that we've we'll
+[59:49] come out that 2026. we're not expecting
+[59:52] any any curveballs um
+[59:56] and and that means we'll be good to go
+[59:57] uh in terms of how quickly can we start
+[1:00:00] to make these things yeah if somebody
+[1:00:02] wants to give us an order we can we can
+[1:00:05] start
+[1:00:06] we can start making product
+[1:00:08] realistically uh sometime in 2024 we'll
+[1:00:12] have the design mature enough to start
+[1:00:15] making the long lead items then
+[1:00:17] and that's certainly what we're driving
+[1:00:19] to do so
+[1:00:20] hopefully that
+[1:00:21] yeah gives a view from my perspective
+[1:00:24] claire do you want to follow on
+[1:00:27] i think that would add to that that one
+[1:00:29] of the sort of key strengths of the
+[1:00:30] nuclear industry which has existed for
+[1:00:32] the decades particularly within the uk
+[1:00:34] is that it has these really strong
+[1:00:36] stringent levels of regulation and
+[1:00:38] safety in place um and so this is
+[1:00:40] something that as we look to develop new
+[1:00:42] technologies and and build out other
+[1:00:44] forms of low-carbon power links to to
+[1:00:47] nuclear we can build on um but certainly
+[1:00:49] there are some there's a really strong
+[1:00:51] kind of baseline there that the the
+[1:00:53] existing industry can build on with
+[1:00:56] sizewell as a next of a kind project to
+[1:00:59] to hinckley point c one of the key
+[1:01:02] savings of doing something again and
+[1:01:04] replicating it is that for hinkley point
+[1:01:06] c the reactor design
+[1:01:09] went through the uk process to
+[1:01:12] receive approval and so size we'll see
+[1:01:14] is starting from a point of already
+[1:01:16] having this design approved within the
+[1:01:18] uk um and so that's saving a significant
+[1:01:21] amount of time and a significant amount
+[1:01:22] of money by just being able to replicate
+[1:01:24] and take this fleet approach um so
+[1:01:27] certainly there's a there's a balance
+[1:01:29] between um the benefits of doing
+[1:01:31] something and replicating it and then
+[1:01:33] also bringing forward um the the new
+[1:01:35] technologies that we need when we talk
+[1:01:37] about linking things like hydrogen or
+[1:01:40] direct air capture and other
+[1:01:41] technologies to to nuclear in the future
+[1:01:43] then these are industries that are you
+[1:01:46] know the low-carbon hydrogen industry
+[1:01:47] for example is something that
+[1:01:49] needs to develop and is a really key
+[1:01:52] focus of the the uk government and so
+[1:01:55] we're hoping that um with the role of
+[1:01:58] industry coming in to support initial
+[1:02:00] innovation in in the hydrogen economy
+[1:02:02] and strong support from government then
+[1:02:04] that's something that can come together
+[1:02:05] with those net zero targets to really
+[1:02:07] drive this through um within a timeline
+[1:02:10] that will allow us to to tackle climate
+[1:02:12] change
+[1:02:13] so just before we pass on to mikhail for
+[1:02:15] some comment you know another issue
+[1:02:17] around this pace and scale is of course
+[1:02:18] competition um and the fact that you
+[1:02:21] know it's not just the uk doing this
+[1:02:22] other countries you know you've got edf
+[1:02:25] you've got jihi hitachi and you know
+[1:02:27] looking to the east
+[1:02:28] china
+[1:02:29] all all looking at similar technological
+[1:02:32] developments but a lot of these
+[1:02:34] technologies will only work once they're
+[1:02:36] scaled up and there's a really
+[1:02:38] material market to develop around these
+[1:02:40] sort of technologies so
+[1:02:42] so again
+[1:02:44] on the one hand everybody's looking at
+[1:02:45] it but how does one get to that point
+[1:02:48] where one create can start creating
+[1:02:50] those
+[1:02:51] material markets which are required in
+[1:02:54] order to get the costs down and the
+[1:02:56] technologies up uh in terms of
+[1:02:58] full-scale development
+[1:02:59] um
+[1:03:00] claire paul just before i pass on to
+[1:03:02] mikhail because i think he will want to
+[1:03:04] answer this from his perspective as well
+[1:03:06] but let me let me just
+[1:03:08] pose that question to you first again
+[1:03:10] quickly
+[1:03:12] yeah of course i mean as we know
+[1:03:13] competition has a key role to play
+[1:03:15] within any industry and driving our
+[1:03:17] innovation and reducing costs to the
+[1:03:19] consumers
+[1:03:20] but there is also within the nuclear
+[1:03:22] industry a really strong culture of
+[1:03:24] sharing lessons and speaking to each
+[1:03:26] other across different projects around
+[1:03:28] the world and it's through this um sort
+[1:03:30] of wider nuclear industry collaboration
+[1:03:32] that we're able to achieve the really
+[1:03:33] sort of strong levels of safety reduce
+[1:03:36] costs and do things better over time so
+[1:03:38] with each development we're learning
+[1:03:40] from what we've done in the past and
+[1:03:41] we're able to take those learnings and
+[1:03:44] build things quicker and
+[1:03:46] at a lower cost and so that's one of the
+[1:03:48] key ways the nuclear industry can
+[1:03:50] support the government in getting to net
+[1:03:52] zero
+[1:03:53] thanks paul
+[1:03:54] yeah i think yeah
+[1:03:56] that's that's correct and i i was just
+[1:03:58] gonna i was thinking as claire was
+[1:03:59] talking earlier that you know the uk
+[1:04:01] regulatory process is a gold standard of
+[1:04:04] how to do things and
+[1:04:05] smr are trying to apply
+[1:04:08] the way the office of nuclear regulation
+[1:04:10] was set up in terms of going through
+[1:04:12] generic design assessment we're trying
+[1:04:13] to actually use it probably
+[1:04:15] in the right way for the first time
+[1:04:17] where we're bringing the regulator along
+[1:04:18] with us so that's that's certainly an
+[1:04:20] aspect where you're trying to speed
+[1:04:22] things up i think in terms of the market
+[1:04:24] the market's huge you know rolls-royce
+[1:04:27] smr alone
+[1:04:28] can't can't feed that mark it's massive
+[1:04:31] and so competition's great you know as
+[1:04:34] you've mentioned there's a number of
+[1:04:36] players
+[1:04:38] arguably competitors but they're not
+[1:04:40] really competitive because they're
+[1:04:42] in our opinion the massive
+[1:04:44] the market is so massive that to
+[1:04:47] touching on claire's point you know we
+[1:04:49] will work together with our in quote
+[1:04:52] competitors because that's the way the
+[1:04:54] nuclear industry operates and that's how
+[1:04:56] we'll carry on operating i think it's a
+[1:04:58] really important aspect thanks paul and
+[1:05:00] now over to mikhail i mean obviously
+[1:05:02] looking at it from a very different
+[1:05:03] angle in terms of the maritime industry
+[1:05:06] you know clearly standards and making
+[1:05:08] sure that there is some sort of common
+[1:05:10] view as to how some of these newer
+[1:05:12] technologies will emerge is going to be
+[1:05:14] important so over to you for some
+[1:05:16] comment around this mike
+[1:05:18] thanks peter look i think there's three
+[1:05:21] questions in there isn't it one is pace
+[1:05:22] and scale do we have time to do all this
+[1:05:24] stuff before it's too late and i think
+[1:05:26] the answer has to be well the most
+[1:05:28] important thing is to do the right thing
+[1:05:30] and to do it right not to think so much
+[1:05:32] about the time scale of it you know
+[1:05:34] whether this is technology that is here
+[1:05:36] within five years six years 10 years or
+[1:05:38] 20 years is not really the main point
+[1:05:41] this is technology that can take us
+[1:05:42] hundreds of years into the future and
+[1:05:44] there's more to this uh more to the
+[1:05:46] future of you know the next generation
+[1:05:48] than the next 10 years so um i don't
+[1:05:50] think we should be too scared about the
+[1:05:51] timing of things i think on the
+[1:05:52] regulatory side which is the second
+[1:05:54] question when i said there's no
+[1:05:55] regulation in place of course there is
+[1:05:56] regulation in place for this it's just
+[1:05:58] that
+[1:06:00] there's no no real specific up-to-date
+[1:06:03] rules for how you do things with nuclear
+[1:06:05] in the maritime space the
+[1:06:07] uh for maritime propulsion there are
+[1:06:10] rules that were written back in the 70s
+[1:06:12] and passed at the international marines
+[1:06:13] organization in 1981
+[1:06:15] and that is so last chapter eight safety
+[1:06:17] of life at sea convention chapter eight
+[1:06:19] which has nuclear code for exactly how
+[1:06:21] you construct how you operate and how
+[1:06:23] you decommission nuclear vessels
+[1:06:25] it's out of date it's it's old it's um
+[1:06:29] not referencing the 40 years of
+[1:06:31] advancement in nuclear safety and
+[1:06:33] security as the international atomic
+[1:06:35] energy agency it doesn't even take into
+[1:06:37] account properly the advancement we have
+[1:06:39] in maritime safety so there is an
+[1:06:41] enormous amount of effort being made to
+[1:06:43] [Music]
+[1:06:44] if you like find out exactly how we
+[1:06:47] modernize those rules and the uk again
+[1:06:49] is taking the lead on this so the uk
+[1:06:50] marathon coast guard agency part of the
+[1:06:52] department of transport is now passing
+[1:06:54] that code into law this year this autumn
+[1:06:57] in fact and uh with the view to then
+[1:07:00] bringing a modernization program to the
+[1:07:02] international mountain organization
+[1:07:03] together with uh you know friendly
+[1:07:05] nations uh department nations like the
+[1:07:07] united states of france etc so that's
+[1:07:09] happening on the floating nuclear power
+[1:07:11] station side it's not like we need a
+[1:07:13] huge amount of international rules and
+[1:07:15] regulations to do so because countries
+[1:07:17] can decide how they want to do it here
+[1:07:18] in the uk the owner and the hsc can
+[1:07:21] regulate if you like what happens in the
+[1:07:22] uk waters same thing happens in other
+[1:07:24] countries but at the iaea there are now
+[1:07:28] committees having worked for a number of
+[1:07:30] years in getting to the point where the
+[1:07:32] documentation is now being produced as
+[1:07:35] guidance for nations on how to deal with
+[1:07:38] security safeguarding
+[1:07:40] nuclear safety of course and um
+[1:07:43] and and
+[1:07:44] um
+[1:07:46] sort of transportation of some of these
+[1:07:48] systems the last question um that you
+[1:07:51] asked is how do we get scale in this
+[1:07:53] well i mean i think i'm trying to answer
+[1:07:55] that a little bit in in in my
+[1:07:57] presentation when we're talking about
+[1:07:59] you know going from project to product
+[1:08:01] if we can create products again you know
+[1:08:04] we have to think small here we can't
+[1:08:06] think big power stations um because
+[1:08:08] they're too big to be products but we
+[1:08:10] think small we think about small modular
+[1:08:12] reactors in different sizes different um
+[1:08:15] you know shapes and different types of
+[1:08:17] of energy um
+[1:08:19] systems that that are in them we are
+[1:08:23] we could potentially
+[1:08:24] move to mass assembly we can move to
+[1:08:26] mass deployment because you can do you
+[1:08:29] know things in a certain place i think
+[1:08:30] rolls-royce is demonstrating this with
+[1:08:32] their small modular reactor and the
+[1:08:33] factory built one but if you can do this
+[1:08:34] in shipyard and you can put it on the
+[1:08:36] maritime asset you can move it anywhere
+[1:08:38] in the world where it's allowed to be
+[1:08:39] where it's wanted and where there's
+[1:08:41] desire desire for this kind kind of
+[1:08:43] power that's how you get scale i mean we
+[1:08:45] could do you know theoretically an
+[1:08:47] unlimited amount of reactors and systems
+[1:08:50] that are deployable at sea through the
+[1:08:52] shipyard um your specific shipyards that
+[1:08:56] have to obviously gear up to to do this
+[1:08:58] in in the west and the east and wherever
+[1:09:00] it is it doesn't really matter whether
+[1:09:01] it's and it happens in asia
+[1:09:04] america the atlantic you know this is
+[1:09:06] the way it's good i think that's the
+[1:09:08] that's the way you get real scaling
+[1:09:10] okay so i i would say yes but okay and
+[1:09:14] it raises another question um or two
+[1:09:16] questions one of which one of our
+[1:09:18] questions um one of the uh audiences
+[1:09:22] asked around obviously security but let
+[1:09:24] me also broad that question out you know
+[1:09:26] the whole issue of advocacy and
+[1:09:30] socialization
+[1:09:31] of these new technologies into society
+[1:09:35] into the market
+[1:09:37] remains a significant barrier for the
+[1:09:39] nuclear industry in general
+[1:09:41] so again given the fact that regulations
+[1:09:43] are beginning to develop
+[1:09:45] what needs to be developed around the
+[1:09:47] advocacy socialization side
+[1:09:50] to really begin to start bending the
+[1:09:53] needle
+[1:09:54] in favor of nuclear and the nuclear
+[1:09:56] sector as a technology claire would you
+[1:09:58] like to kick off
+[1:10:00] yeah so i think
+[1:10:02] if we start with the uk
+[1:10:04] we probably have seen a really strong
+[1:10:06] move in favor of nuclear and it's now
+[1:10:09] something that the government is firmly
+[1:10:11] stood behind
+[1:10:12] um there's a number of reasons for that
+[1:10:16] recognition that nuclear is a proven
+[1:10:18] scalable technology that can produce
+[1:10:20] vast amounts of low carbon power and
+[1:10:22] support the sorts of targets that we
+[1:10:23] have is a key one
+[1:10:26] more recently
+[1:10:28] because we're seeing this this increased
+[1:10:30] focus on energy security um around the
+[1:10:33] world then it's increasingly something
+[1:10:35] that
+[1:10:36] countries are looking at how they can
+[1:10:38] have that homegrown
+[1:10:40] energy supply that supports
+[1:10:43] renewables other forms of technology and
+[1:10:45] helps to reduce reliance on russian gas
+[1:10:48] and energy sources and so that is you
+[1:10:51] know it's not something that anyone
+[1:10:52] could have predicted or anyone would
+[1:10:54] have wished for but it is something that
+[1:10:56] has really changed the the way that
+[1:10:59] governments around the world are
+[1:11:00] thinking about nuclear um
+[1:11:02] a country such as as germany which we
+[1:11:05] know is a very good example of one or
+[1:11:07] part it's not a good example but it is
+[1:11:08] an example of a country that
+[1:11:10] has taken quite a hard stand against
+[1:11:12] nuclear
+[1:11:13] is actually reconsidering the role of
+[1:11:15] its existing nuclear fleets and its its
+[1:11:17] phase-out plan um and that's the sort of
+[1:11:20] most extreme example so many other
+[1:11:22] countries that were perhaps more um
+[1:11:25] just not considering this but um
+[1:11:27] didn't have a strong sort of
+[1:11:28] anti-nuclear stance are also now
+[1:11:31] thinking about the role that it can play
+[1:11:32] in their energy mix in providing that
+[1:11:34] secure
+[1:11:36] homegrown source of supply so
+[1:11:39] that's something that that's that's a
+[1:11:41] strong geopolitical driver um something
+[1:11:44] that we within the the nuclear industry
+[1:11:46] can do and look to do is just ensure
+[1:11:47] that we're providing
+[1:11:49] the information the facts that people
+[1:11:50] need about the way that the industry
+[1:11:52] runs and the way that
+[1:11:54] nuclea has contributed for decades to
+[1:11:56] the the world's energy and the uk's
+[1:11:58] energy supplier also kind of created
+[1:11:59] really key roles
+[1:12:02] thanks claire mika
+[1:12:07] i think peter the
+[1:12:09] misunderstanding about how people feel
+[1:12:12] about nuclear around the world is one
+[1:12:14] that's often propagated by um
+[1:12:17] you know certain types of media we're
+[1:12:19] finding that younger generations are
+[1:12:21] massively in favor of nuclear not just
+[1:12:24] here in the uk and the us and across
+[1:12:26] europe but also we find this in in in
+[1:12:29] singapore and we find this in japan and
+[1:12:31] we find this in korea and we find this
+[1:12:33] all over the world there is this
+[1:12:35] strange illusion that somehow nuclear is
+[1:12:38] unpopular because it's been painted as
+[1:12:40] something dangerous when people start to
+[1:12:42] realize that you know nuclear weapons
+[1:12:44] and nuclear energy are two entirely
+[1:12:46] different things it's different from a
+[1:12:48] teaspoon and a cannon if you like both
+[1:12:50] made of steel but really not really the
+[1:12:52] same thing then you know
+[1:12:54] we start to see this breaking apart i
+[1:12:57] think support for nuclear as a an
+[1:13:00] efficient proven safe
+[1:13:03] always on green technology that doesn't
+[1:13:06] spoil the environment that doesn't ruin
+[1:13:09] nature it doesn't have hundreds of
+[1:13:10] thousands of kilometers of ocean filled
+[1:13:12] with with with the you know carbon fiber
+[1:13:15] blades
+[1:13:16] or nature covered in solar panels
+[1:13:18] there's just as much opposition to that
+[1:13:19] as you find to anything else um
+[1:13:22] you know it becomes a real thing right i
+[1:13:23] mean we can't argue with physics peter
+[1:13:25] you know physics and physics you know it
+[1:13:27] shows us the energy density we get from
+[1:13:29] nuclear and the safety record of this
+[1:13:31] industry which is second to none i mean
+[1:13:33] really is one that has lot it's been
+[1:13:36] largely misunderstood and i think young
+[1:13:37] people are starting to understand that
+[1:13:39] and we see a shift towards supporting
+[1:13:41] nuclear not just
+[1:13:43] from nations and governments i think
+[1:13:44] treating german like one thing it's a
+[1:13:46] mistake you know it's really the green
+[1:13:48] lobby that's uh that that's done this
+[1:13:50] and it's a lot of germans who are
+[1:13:51] perfectly in favor and nuclear would
+[1:13:53] like to see this happen i think young
+[1:13:54] people all over the world agree this is
+[1:13:56] the way forward
+[1:13:57] paul um particularly uh interested in
+[1:14:00] your comments around security um you
+[1:14:02] know because again as these assets
+[1:14:04] expand into different markets and you
+[1:14:06] know become effectively mass produced
+[1:14:09] the security issue is a real issue and
+[1:14:11] it needs to be dealt with and it needs
+[1:14:12] to be in some way
+[1:14:15] managed
+[1:14:16] going forwards both on a national and
+[1:14:19] potentially international global scale
+[1:14:21] and certainly as one of our questions
+[1:14:23] asked in the terms of shipping you know
+[1:14:25] if we do have nuclear vessels going
+[1:14:27] around from country to country it needs
+[1:14:29] to be addressed at a global level um
+[1:14:32] in in order to get the assurance that we
+[1:14:34] need so how how do we deal with those
+[1:14:36] issues quicktime given the fact that we
+[1:14:39] obviously want to see the nuclear sector
+[1:14:40] develop as quickly as possible
+[1:14:43] yes so
+[1:14:44] i touched on some of the features we put
+[1:14:47] into the power station that try and deal
+[1:14:49] with that we also got a
+[1:14:51] a very uh
+[1:14:52] safe plan so probabilities are very very
+[1:14:55] low of severe accidents
+[1:14:58] well beyond where the industry has been
+[1:15:00] in the past and i think
+[1:15:01] i think touching on what claire and
+[1:15:03] michael have said quite rightly the
+[1:15:06] perceived risk of nuclear
+[1:15:08] in the population is just totally
+[1:15:10] disproportionate
+[1:15:12] to what the real risk is and and we've
+[1:15:14] not done a great job and claire touched
+[1:15:16] on this right at the start in the
+[1:15:18] nuclear industry have
+[1:15:19] done a rubbish job of promoting itself
+[1:15:22] and we need to stand up and say that we
+[1:15:24] are actually really really good
+[1:15:26] you know the the
+[1:15:28] deaths due to nuclear are
+[1:15:30] phenomenally small compared with you
+[1:15:34] know if you think
+[1:15:35] the
+[1:15:36] right now will produces what 4 trillion
+[1:15:38] u.s dollars worth of coal gas and oil
+[1:15:41] the resultant air pollution associated
+[1:15:44] with that contributes to
+[1:15:47] what whichever way you look at it
+[1:15:49] millions of deaths per year nothing like
+[1:15:52] nuclear absolutely we're not in the same
+[1:15:55] league and yet people don't recognize
+[1:15:57] that they don't understand that and we
+[1:15:59] we need to explain it and you know give
+[1:16:01] them the give people the data to work it
+[1:16:03] through and and and touch on that i mean
+[1:16:06] interesting i saw one of the comments
+[1:16:08] talking about boron
+[1:16:10] uh chemistry and that's an important
+[1:16:13] aspect of the way we're trying in smr to
+[1:16:16] to reduce that that perceived risk um
+[1:16:20] we're removing boring from our primary
+[1:16:22] chemistry that reduces uh tritiated
+[1:16:25] water
+[1:16:26] means we've got zero discharges of
+[1:16:28] tritiated water from our plant that's a
+[1:16:30] massive benefit to the environment and
+[1:16:33] starts to sell the message that
+[1:16:36] nuclear
+[1:16:37] is safe and it's getting safer
+[1:16:40] we're actually engineering safer
+[1:16:42] solutions and that's really important
+[1:16:45] okay so moving that on and and you
+[1:16:47] mentioned paul uh in your presentation
+[1:16:50] uh you know
+[1:16:51] with regard to smrs the issue of
+[1:16:54] off-grid versus on-grid
+[1:16:56] now obviously these are two
+[1:16:57] fundamentally different markets in terms
+[1:16:59] of the way they're administered the way
+[1:17:02] they're managed so to a certain extent i
+[1:17:04] can go along with security being sorted
+[1:17:06] out on grid you know with national
+[1:17:09] utilities companies and infrastructure
+[1:17:10] companies dealing with this
+[1:17:12] off-grid when we begin to start seeing
+[1:17:15] these types of developments going into
+[1:17:19] places god knows where you know in terms
+[1:17:21] of where they're at
+[1:17:23] how does that side of it get managed
+[1:17:25] because again those are really at the
+[1:17:28] nascent stage of development when it
+[1:17:30] comes to
+[1:17:31] any sort of regulatory framework that
+[1:17:33] has been developed in the past so to me
+[1:17:36] there is a differentiation between
+[1:17:38] standards around the bigger industry and
+[1:17:40] standards around
+[1:17:42] what might happen off-grid
+[1:17:44] uh paul uh would you like to comment on
+[1:17:46] that yeah i mean
+[1:17:48] clearly the controls have got to be in
+[1:17:50] place and and the security has got to be
+[1:17:52] solid and certainly within our plant we
+[1:17:54] take that on board and put a number of
+[1:17:56] uh features into the design that tries
+[1:17:59] to deal with that clearly there's a
+[1:18:00] there's a a
+[1:18:03] a resource burden associated with that
+[1:18:05] if that's the right word that needs to
+[1:18:07] be included into the reactor design
+[1:18:10] you don't sell or locate power stations
+[1:18:13] in regions that are clearly a high risk
+[1:18:15] so that needs to be part of the whole
+[1:18:18] discussion with who you sell
+[1:18:20] product to um
+[1:18:22] um it's a challenge i'm not saying i've
+[1:18:24] got a simple answer to it peter
+[1:18:26] but i think it's something that can be
+[1:18:28] worked through and and managed and
+[1:18:30] handled
+[1:18:31] and and
+[1:18:32] looking at it from an asian perspective
+[1:18:34] or from a climactic perspective a
+[1:18:37] question is being asked around obviously
+[1:18:40] you know
+[1:18:40] smrs and how they work may vary somewhat
+[1:18:43] dependent on you know temperature
+[1:18:45] dependent on climate aspects dependent
+[1:18:48] on
+[1:18:48] a number of issues related to the
+[1:18:51] environment
+[1:18:52] are those things that one needs to worry
+[1:18:54] about or are
+[1:18:56] are we able to see a cookie-cutter
+[1:18:58] approach to if you like the next
+[1:19:00] generation of nuclear development
+[1:19:04] in terms of our smr it's it's it's it's
+[1:19:06] a global product um we don't perceive
+[1:19:09] any the the the only thing i didn't
+[1:19:11] really touch on we've got a 50 hertz
+[1:19:13] design you know there's a big market for
+[1:19:15] 60 hertz so we can develop our design to
+[1:19:18] do that and we're always starting to
+[1:19:20] kick that off with constellation um but
+[1:19:22] no it's it's it's a global product
+[1:19:25] given the restrictions we talked about
+[1:19:26] already in terms of
+[1:19:28] security and making sure we don't put
+[1:19:31] them in in places that are a challenge
+[1:19:33] to to look after i don't think there's a
+[1:19:34] great great problem from an smr
+[1:19:37] rolls-royce smr perspective
+[1:19:39] very good so i we're nearing the end so
+[1:19:42] i'm going to ask my final question and
+[1:19:44] and come to the issue of money okay and
+[1:19:47] investors
+[1:19:48] sitting here in singapore obviously a
+[1:19:50] financial center in this region
+[1:19:52] but you know and i'll start with claire
+[1:19:54] again if i may
+[1:19:56] um why should investors be interested in
+[1:20:00] investing in nuclear right
+[1:20:02] now
+[1:20:04] so investors are increasingly thinking
+[1:20:08] about esg um the environmental social
+[1:20:11] and governance impacts of their
+[1:20:13] investment opportunities um and that's a
+[1:20:15] big trend that we're seeing both in
+[1:20:17] terms of how they're being regulated and
+[1:20:19] their certain sort of requirements on
+[1:20:21] them to to report in line with this but
+[1:20:23] also just to shift globally towards
+[1:20:25] recognizing that
+[1:20:26] the long-term investments that take into
+[1:20:29] account these these factors are
+[1:20:30] typically the ones that are performing
+[1:20:32] better and are having a more positive
+[1:20:33] impact on society so the reason
+[1:20:37] investors should be be interested in
+[1:20:38] nuclear is the same reason anyone else
+[1:20:41] really should support nuclear it's the
+[1:20:42] role that it can play in reducing the
+[1:20:45] carbon impact of our energy systems um
+[1:20:48] it's the role that it can play in
+[1:20:49] supporting renewables on a on the energy
+[1:20:52] mix
+[1:20:52] and it's also because they these are
+[1:20:54] projects that have huge uh social
+[1:20:56] impacts um so they create thousands of
+[1:20:58] jobs and they create
+[1:21:00] careers for people in the local areas
+[1:21:03] that actually take them through the full
+[1:21:05] the full cycle of a nuclear power plant
+[1:21:06] and allow them to build these long-term
+[1:21:08] sustainable careers
+[1:21:10] and this is something that in the way
+[1:21:12] that we
+[1:21:13] talked about needing to sort of educate
+[1:21:15] the public or
+[1:21:16] the wider sort of perception of nuclear
+[1:21:19] it's you know investors are just the
+[1:21:20] same um so nuclear isn't a an asset
+[1:21:23] class that they will be as familiar with
+[1:21:25] um compared to for example renewables
+[1:21:28] but it is one that we should seek to get
+[1:21:30] them familiar with so that we can get
+[1:21:31] this access to this private finance to
+[1:21:33] support the the industry um and support
+[1:21:36] the the wider
+[1:21:37] net zero ambitions that different
+[1:21:39] countries have
+[1:21:40] thanks claire and mikhail i mean
+[1:21:42] obviously you're right at the center of
+[1:21:44] this you're an investor yourself
+[1:21:46] uh what's your pitch to investors that
+[1:21:49] you want to bring on board right now
+[1:21:52] in terms of saying this is the right
+[1:21:54] time to be getting involved in my
+[1:21:56] business
+[1:21:58] it's very simple peter
+[1:22:01] the
+[1:22:02] in terms of the marathon industry the
+[1:22:04] maritime industry has for the last 30
+[1:22:06] years become extremely
+[1:22:08] central to global trade but it's losing
+[1:22:10] its competitiveness it's losing its
+[1:22:12] technological edge and it's gradually
+[1:22:15] being suffocated by the need to move
+[1:22:17] away from fossil fuels and the addition
+[1:22:20] of carbon taxes it needs a solution it
+[1:22:23] needs deep disruption this is the most
+[1:22:26] impactful disruptive technology
+[1:22:29] that can completely change the
+[1:22:31] competitive landscape in global trade
+[1:22:34] that is a good pitch and we use it to
+[1:22:36] great effect with a lot of investors i
+[1:22:38] think generally speaking though we have
+[1:22:40] to look at a broader range of things
+[1:22:42] here and one of them is access for
+[1:22:45] people to be able to invest in nuclear i
+[1:22:47] mean you may be clear can answer to this
+[1:22:49] but you know is there really a mechanism
+[1:22:52] for people to put their money into
+[1:22:53] something they believe in if i wanted as
+[1:22:55] a private investor or as an
+[1:22:56] institutional investor or as a corporate
+[1:22:58] investor wanted to invest in nuclear you
+[1:23:00] know i know for a fact that i would
+[1:23:02] struggle to find where i would put my
+[1:23:05] money i can buy shares and stock lists
+[1:23:07] and companies that are involved in
+[1:23:09] nuclear but how can i really do this i
+[1:23:11] know that at roswell's smr opening up
+[1:23:13] for us has come in the rab the regulated
+[1:23:16] asset-based program that's come in the
+[1:23:17] uk is going to enable that but it's very
+[1:23:19] specific in localized areas but if
+[1:23:21] you're looking at global industries
+[1:23:23] you're looking at you know
+[1:23:24] transportation heavy industry around
+[1:23:25] that around the world you have to be
+[1:23:27] able to provide that kind of that kind
+[1:23:29] of if you like a commercial path to this
+[1:23:32] happening and i think you know
+[1:23:33] organizations like us is is
+[1:23:35] specializes in that we we've got you
+[1:23:38] know the ability to put that money to
+[1:23:40] work in disruptive technology and that's
+[1:23:42] quite unique
+[1:23:45] all
+[1:23:46] yeah so um i touched on investibility as
+[1:23:49] part of the presentation and it it's got
+[1:23:52] to work economically so it's got it it's
+[1:23:54] got to satisfy sort of the investment
+[1:23:57] side of things definitely
+[1:23:59] and we do that in the in the way i've
+[1:24:00] said so uh you know scalability are we
+[1:24:04] and and having a standardized product it
+[1:24:06] gives confidence to the markets and so
+[1:24:08] that builds the investability we're also
+[1:24:10] working
+[1:24:12] with with the the financial houses to
+[1:24:14] work out is there a better way of
+[1:24:18] pulling together and pulling investors
+[1:24:20] together to to to develop
+[1:24:22] our smr but potentially other smrs as
+[1:24:25] well
+[1:24:26] i think from uh if we took a government
+[1:24:29] stance say why why should government
+[1:24:31] invest and claire's already you know
+[1:24:33] alluded to it you know if we if we look
+[1:24:35] at the figures for rolls-royce smr we're
+[1:24:36] predicting
+[1:24:38] potentially 40 000 jobs in the uk alone
+[1:24:41] to do this it's a massive job creation
+[1:24:44] scheme and that's why governments are
+[1:24:45] interested and that's why governments
+[1:24:47] worldwide should be interested largely
+[1:24:49] their job is to make sure that people
+[1:24:51] get good employment and certainly the
+[1:24:52] nuclear industry is a fantastic career
+[1:24:55] you know i'm sure claire would agree and
+[1:24:57] certainly i've spent many years
+[1:24:59] you know there's so many opportunities
+[1:25:01] to have a great career um great tech if
+[1:25:04] you're an engineer it's it's a superb
+[1:25:06] place so there's a whole range of
+[1:25:07] reasons both from my you know
+[1:25:11] uh satisfying sort of local economics
+[1:25:13] but equally the the wider
+[1:25:16] global economics of why this is
+[1:25:17] important and we need it you know but
+[1:25:19] for all the reasons we said we've got an
+[1:25:22] enormous global challenge
+[1:25:24] and we need to fix this and nuclear is
+[1:25:26] definitely a way of tackling it
+[1:25:29] thanks very thanks for that and and just
+[1:25:31] a final question on waste that has come
+[1:25:33] in
+[1:25:34] obviously one of the the final issues
+[1:25:36] here is around waste how the nuclear
+[1:25:39] industry will handle waste i think
+[1:25:41] mikhail touched on the fact that there's
+[1:25:43] not much waste in you know some of his
+[1:25:45] advanced technologies but clearly the
+[1:25:47] whole issue of the circular economy
+[1:25:49] and the circularity of the nuclear
+[1:25:51] industry is an issue because every you
+[1:25:54] know waste
+[1:25:56] or amount of waste will be sort of
+[1:25:58] negative in terms of the environmental
+[1:26:00] footprint going forward so views in
+[1:26:02] terms of how
+[1:26:04] that circular economy element will
+[1:26:06] develop within the nucleus sector going
+[1:26:08] forwards mikhail would you like to kick
+[1:26:10] off
+[1:26:11] i will um very simply about this i think
+[1:26:13] if all energy industries are held to the
+[1:26:17] same standards as nuclear is then you'd
+[1:26:20] have a much more level playing field on
+[1:26:23] this you'd have an area where you're
+[1:26:25] looking at what happens to fossil fuels
+[1:26:27] what happens to renewables what happens
+[1:26:29] to all of the solar panels and batteries
+[1:26:31] et cetera et cetera if you take a full
+[1:26:33] life cycle approach to how that's that's
+[1:26:35] done sort of welterweight birth to earth
+[1:26:37] whatever wouldn't look at it and then
+[1:26:38] you put them alongside each other you'll
+[1:26:39] find that the nuclear industry actually
+[1:26:41] is the only industry that manages this
+[1:26:44] weights waste responsibly and the fact
+[1:26:47] that we can now take the next step
+[1:26:48] forward from that and create if you like
+[1:26:51] systems to start to use that nuclear
+[1:26:53] waste it's really waste beta it's unused
+[1:26:56] fuel you know the way that nuclear works
+[1:26:58] today is equivalent to filling up your
+[1:27:00] car with petrol driving two kilometers
+[1:27:03] and then emptying the tank and then
+[1:27:04] filling it again driving another two
+[1:27:06] kilometers and emptying the tank and
+[1:27:07] storing that unused fuel somewhere that
+[1:27:10] reprocessing that constant sort of
+[1:27:12] recycling of that fuel and using the
+[1:27:14] final waste product namely plutonium
+[1:27:17] into these into these uh new reactor
+[1:27:20] systems that goes to the fuel cycle it's
+[1:27:22] cleared the way forward and then we have
+[1:27:24] to ask what happens to solar panels what
+[1:27:26] happens to the blades of wind tiles what
+[1:27:27] happens to all of the smoke that goes in
+[1:27:30] the air and the toxic sludge that comes
+[1:27:32] from coal and gas and oil methane slip
+[1:27:34] all these things you know i i think to
+[1:27:37] single out the nuclear industry for
+[1:27:38] waste is it's just one of those one of
+[1:27:41] those
+[1:27:42] almost like um conspiracy theories
+[1:27:44] that's been that's been propagated and
+[1:27:46] everyone's talking about it because they
+[1:27:47] can't think of anything else and talk
+[1:27:48] about them look at it really and you
+[1:27:50] you've got the answer staring in the
+[1:27:51] face
+[1:27:52] thanks for that nicole any other
+[1:27:54] comments or uh
+[1:27:56] anything you'd like to say or uh shall
+[1:27:58] we wind up there with slightly over time
+[1:28:00] now
+[1:28:01] yeah i mean i i agree with with what
+[1:28:04] michael said and um waste is a really
+[1:28:07] common question that we get so when we
+[1:28:08] speak to investors there's quite a good
+[1:28:10] understanding that nuclear is low carbon
+[1:28:13] it produces a vast amount of power on a
+[1:28:14] relatively small footprint and that's a
+[1:28:16] really positive thing um but waste is
+[1:28:19] perhaps one of the questions that these
+[1:28:20] funds that are looking to to invest for
+[1:28:22] impact would would still question
+[1:28:24] because of the environmental impact on
+[1:28:25] that
+[1:28:26] but like we said it's i would almost say
+[1:28:28] the nuclear has a nuclear industry is a
+[1:28:30] really positive story on waste because
+[1:28:32] we are an industry that um know how to
+[1:28:34] manage our waste and have done for
+[1:28:36] decades and it's something that's fully
+[1:28:37] costed in and really considered before
+[1:28:39] you're even able to go ahead with with
+[1:28:41] building a power plant um
+[1:28:44] it is about just putting the facts out
+[1:28:46] there again and allowing people to draw
+[1:28:47] their own conclusions on it but but one
+[1:28:49] quite nice um
+[1:28:51] fact if you like on on waste is that the
+[1:28:54] the waste that is the you know the waste
+[1:28:56] that people are talking about that more
+[1:28:57] radioactive um waste and the spent fuel
+[1:29:00] um it's actually a relatively small
+[1:29:02] proportion and so if you take an
+[1:29:04] american citizen so somebody who
+[1:29:06] probably has a more more energy
+[1:29:08] intensive lifestyle than others around
+[1:29:09] the world
+[1:29:11] the amount of waste that's produced that
+[1:29:13] would be produced by nuclear power if
+[1:29:15] nuclear power was used to power
+[1:29:16] everything that they do throughout their
+[1:29:17] entire lifetime um would
+[1:29:19] fit back into a coke can at the end so
+[1:29:22] that just gives an idea for scale um on
+[1:29:24] top of the fact that you know we're in
+[1:29:26] industry that you know what we're doing
+[1:29:27] with the waste and have managed it
+[1:29:29] safely for for decades
+[1:29:32] thank you for that and claire paul
+[1:29:34] mikhail we've come to the end i'm afraid
+[1:29:37] we're we're overdue for completing
+[1:29:39] um thank you all for your wonderful uh
+[1:29:43] comments and the conversation that
+[1:29:44] followed uh we've covered a lot of
+[1:29:47] ground today clearly there's a lot of
+[1:29:48] complexity around of all of these issues
+[1:29:51] pace of scale you know we didn't really
+[1:29:53] go into the design or the technical side
+[1:29:56] of the nuclear uh smrs in any great
+[1:29:59] detail so i think there's plenty of
+[1:30:01] scope for follow-on opportunities for
+[1:30:03] discussion
+[1:30:04] um in in the months to come given given
+[1:30:07] the interest uh but you fund managers
+[1:30:10] out there in singapore
+[1:30:11] make sure you start thinking about
+[1:30:13] putting a nuclear fund together i think
+[1:30:15] now is the time to do it the timing is
+[1:30:17] right listen to michael i'm sure he's
+[1:30:19] got it firmly in place
+[1:30:22] thank you all very much and uh good
+[1:30:24] evening good morning wherever you are
+[1:30:26] we'll see you again

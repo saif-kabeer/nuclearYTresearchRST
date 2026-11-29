@@ -1,0 +1,234 @@
+YouTube transcript
+Video ID: aDUvCLAp0uU
+Language: en-GB
+Captions: authored or unspecified
+
+[0:00] Nuclear power used to be a conversation stopper. Luckily, we now all agree that it’s the fastest,
+[0:07] safest, and most reliable way to get off fossil fuels. If it wasn’t for this little
+[0:12] issue with the radioactive waste. Do you get superpowers if you roll around in it? If you
+[0:17] came here to answer that question, you’ve got the wrong channel. But we’ll talk about the next
+[0:22] best thing to superpowers: numbers. How much nuclear waste is there, how dangerous is it,
+[0:29] what can we do with it, and what the heck is a ray cat? That’s what we’ll talk about today.
+[0:35] This video was made
+[0:40] possible by squarespace, that’s a platform on which you can create your own website
+[0:45] with just a few clicks. Whether you want to set up a blog for your travels, or need a
+[0:50] landing page for your new quantum computing start up, you can do it on squarespace. And
+[0:56] it’s not just that they have a great selection of templates that will get you started, you can
+[1:01] also use this platform to set up and manage an email list, add buttons to accept donations,
+[1:07] and keep track of who is visiting your website. So go check out squarespace dot com for a free
+[1:14] trial. And when you’re ready to launch, go to squarespace dot com slash sabine to save
+[1:20] 10 percent off your first purchase of a website or domain. Now let’s talk about nuclear waste.
+[1:27] Almost all existing nuclear power plants run with uranium. The uranium is formed into small
+[1:33] pellets which are then sealed into metal tubes called rods. A bundle of such rods
+[1:39] forms the core of a reactor. In the reactor, they fuel rods exposed to neutron radiation,
+[1:45] which starts a controlled chain reaction. This generates heat
+[1:49] which evaporates water which spins turbines which creates electricity. As a theoretical
+[1:55] physicist I’d say it kind of works like a water mill, just a little more dangerous.
+[2:00] The fission processes that generate the energy in a nuclear power plant create a
+[2:05] lot of new atomic nuclei, many of which are radioactive. In the course of time
+[2:10] the number of atomic nuclei in the fuel rods that can still be split declines,
+[2:15] and the power generation becomes less and less efficient. Eventually,
+[2:20] the fuel rods must be replaced. How often this must be done depends on the reactor,
+[2:25] but typically it’s every 3-8 years. Think of fuel rods like world leaders but a bit more reliable.
+[2:32] This process of energy generation at a nuclear power plant leaves behind
+[2:37] radioactive waste that must be safely discarded of. It can roughly be distinguished into three
+[2:44] categories: lightly contaminated waste, intermediate level, and high-level waste,
+[2:49] though there’s no international agreement on the exact classification.
+[2:54] Going by volume, most of the waste is lightly contaminated and won’t radiate for long. This is
+[3:01] stuff such as tools, equipment, building material, shielding, clothing and so on. This makes up about
+[3:08] 90 percent of all nuclear waste. 7 percent is intermediate and about 3 percent of it is the
+[3:14] high-level waste that we’re concerned with here, that’s primarily what’s left from the fuel rods.
+[3:20] It’s really very similar to wealth distribution - the highest three percent are the most toxic.
+[3:26] The main components of the high level waste are Strontium-90 and cesium-137, which each
+[3:34] have half-lives of about thirty years. And then there’s plutonium-239 that has a half-life of 24
+[3:42] thousand years. It’s the plutonium with its long half-life that is the major problem
+[3:47] because it means this high-level waste remains harmful for about a hundred thousand years.
+[3:52] In this figure you see how the radiotoxicity of the high-level waste,
+[3:57] that’s the green line, compares to that of naturally occurring uranium,
+[4:02] that’s the straight horizontal line. As you see, spent fuel starts out about a
+[4:08] ten-thousand times more radiotoxic than uranium in its natural form and takes a few hundred
+[4:13] thousand years to decay back to that level. Even Keith Richards won’t be alive at that point.
+[4:19] Just how deadly is this stuff? Well, depends on how much of it you’re exposed
+[4:24] to and in which way. The uranium in the unused fuel rods isn’t all that
+[4:30] highly radioactive. There’s a handy website here which lets you calculate
+[4:34] just how high the radiation dose would be if you’d touch it, inhale it, or eat it.
+[4:40] If you happen to eat 1 gram of an unused nuclear fuel rod,
+[4:44] that’d give you about 1 point 3 milli Sievert. This is about the maximum recommended annual
+[4:51] dose. The fresh nuclear waste from the used rods is, as we just saw, a ten-thousand
+[4:57] times more radioactive. Eating a gram of it would probably kill you in a couple of weeks.
+[5:02] So please do not eat used nuclear fuel rods. It’s not healthy and also probably not all that tasty.
+[5:09] How much of this stuff do we have lying around?
+[5:13] According to a 2018 report by the International Atomic Energy Agency, we have globally about 400
+[5:21] thousand metric tons of spent nuclear fuel. That’s the *total amount of the nuclear
+[5:26] waste ever produced since the first nuclear power plant. The amount increases each year by about 12
+[5:32] thousand tons. Most nuclear waste producers are currently located in Europe and the Americas.
+[5:39] 12 thousand metric tons a year sounds like a lot, but let’s put this number into perspective.
+[5:45] The total amount of hazardous waste created globally each year by industrial production
+[5:51] is a few hundred million tons. That’s about 20 thousand times as much as nuclear waste.
+[5:58] Another useful comparison. A 1 Giga Watt power plant can supply electricity to about a million
+[6:05] people in the developed world. If you do this with nuclear power, it produces about three
+[6:10] cubic meters of high-level waste per year. If you do it with coal, that produces approximately 300
+[6:18] thousand tons of ash and more than 6 million tons of carbon dioxide every year. Just the ash of one
+[6:26] plant in one year is more than the high-level nuclear waste ever produced globally. And the
+[6:33] ash of coal plants by the way is also radioactive. Yeah, that’s right, coal ash is radioactive. Not
+[6:40] as radioactive as used fuel rods and not as long-lived, but you shouldn’t eat it either.
+[6:45] Why is there so little waste produced by nuclear power plants?
+[6:50] It’s because the energy density of uranium is dramatically higher than that of fossil
+[6:55] fuels. This is why nuclear fuel rods last years, whereas you constantly have to shovel new coal.
+[7:02] Okay, so for one thing we see that when you put the numbers into context,
+[7:06] nuclear power plants produce very little waste. Also, in contrast to other waste that for the most
+[7:13] part you don’t even know what it is before they tell you it’s in your drinking water,
+[7:17] radioactive waste is easy to detect. Afraid of radioactivity? Buy a Geiger
+[7:24] counter. Afraid of chemical pollution? Well, I guess you could move to the moon.
+[7:29] But what happens to the nuclear waste? When the used fuel rods are takEn out of the reactor core,
+[7:35] they are first stored in a pool of water at the reactor side. They sit there for a few
+[7:41] years to cool down and let some of the nucleotides with short half-life decay.
+[7:45] It’s the same physical principle that’s also behind twitter suspensions. After a few years,
+[7:50] the spent fuel is moved to a dry cask storage container at the power plant
+[7:55] site. These are temporary storage solutions. They are canisters made of concrete steel,
+[8:02] filled with inert gas such as helium or nitrogen. Each might weigh more than 100 tons.
+[8:09] These encased rods still emit roughly one hundredth of a milli Sievert per hour. So
+[8:15] if you sit next to them for 100 hours you’ve got your annual dose. You shouldn’t exactly
+[8:21] use them as dining table, but dry cask storage is safe enough if you know what
+[8:26] you’re looking at. The problem is keeping an eye on those things for a hundred thousand years.
+[8:32] Of the near 400,000 tons of existing spent fuel, 47 percent are currently in the cooling pools,
+[8:39] that’s called “wet storage”. 20 percent are in the canisters, that’s called “dry storage”,
+[8:44] and the remaining 33 percent have been reprocessed -- more on that later).
+[8:50] This highly radioactive waste has to be transported sometimes,
+[8:54] for which there are special containers and train carriages. In a 1984 test,
+[9:00] a train was crashed into one of these containers, filled with non radioactive stuff, at over 100
+[9:07] miles per hour. It was quite a scene. After the crash, the pressure inside the container was
+[9:13] almost unchanged from before the collision. If the test containers had actually held nuclear waste,
+[9:19] nothing would have happened to it, but everyone on the train would have been dead.
+[9:24] The small nuclear reactors by the way that are currently rather fashionable and that
+[9:29] we talked about in this earlier video create more waste per energy. According
+[9:34] to a recent study from researchers at Stanford University, the currently planned small modular
+[9:40] reactors will increase the total volume of nuclear waste by a factor of two to thirty,
+[9:46] depending on design. Most of this is low or intermediate level waste coming from
+[9:52] the need of more construction material per fuel. They also found that the high-level
+[9:57] waste that those small reactors create is more radiotoxic than that of conventional
+[10:02] nuclear power plants because the smaller size leads to somewhat different fission reactions.
+[10:08] Okay, so we can seal the stuff up into concrete and move it around,
+[10:12] but what do we do with it eventually? We could shoot it into space,
+[10:17] but given that every once in a while a rocket blows up in the atmosphere or fall back down,
+[10:21] it may not be such a great idea. It also wouldn’t be fair to aliens. I mean suppose a spaceship
+[10:27] comes by *our solar systems and everyone is very excited, but it turns out to be a nuclear waste,
+[10:33] that’d be really disappointing. We don’t want to disappoint aliens do we.
+[10:38] So we keep the stuff down here, but where?
+[10:41] At the moment, no long-term storage facility exists. It’s a difficult task
+[10:47] because it’d have to survive independent of human maintenance for hundreds of thousands of years.
+[10:53] The best storage solution for nuclear waste that engineers have come up with
+[10:57] is geological repositories. They’re caves, basically, located inside stable geological
+[11:04] formations that are expected to remain stable for at least a few millions of years.
+[11:10] In the 1980’s, the USA tried to create the first such facility at Yucca Mountain in
+[11:16] Nevada. It was supposed to open in 1998, but it didn’t work out as planned. To this day
+[11:22] nothing’s been stored there. That’s partly due to government hang-ups on safe radiation levels
+[11:28] but mostly because it turned out people don’t like having nuclear waste in their vicinity.
+[11:32] Finland is currently building the world’s first deep geological repository. It’s
+[11:38] scheduled to be opened next year. The Onkalo spent nuclear fuel repository
+[11:43] is located near the Olkiluoto Nuclear Power Plant on the west coast of Finland.
+[11:47] It’s basically a lot of tunnels, about 400 meters under the ground. In them,
+[11:53] thousands of corrosion-resistant copper canisters will be buried
+[11:57] and the holes will be plugged with bentonite, which is a water-absorbing
+[12:02] clay. Each tunnel will then be filled with more bentonite and sealed with concrete.
+[12:07] The Fins have created a computer model of the whole tunnel network to forecast how
+[12:13] groundwater will move through cracks and fractures and the effects that this may
+[12:17] have on people living on the surface. There’s really a lot of planning and
+[12:22] engineering that went into this, it’s not like they just dump the stuff in a cave.
+[12:28] People often ask me, but would you want to live near a nuclear waste site. Guys,
+[12:34] I’ve grown up next to chemical industry, I made an internship in the chemical industry,
+[12:38] today I live near the largest chemical production site in the world. Every once in a while,
+[12:45] something blows up there and we’re all asked to close the windows and pray that the shit
+[12:50] dilutes quickly. If I had to pick one of the two, I’d pick nuclear waste storage any time.
+[12:56] But most people don’t like to have plutonium in their backyard, and I have some understanding for
+[13:02] that. So how do we keep the stuff locked up safely for 100 thousand years? That’s quite a challenge.
+[13:10] Even written language has only existed for about 5 thousand 500 years. God knows what language
+[13:17] people will read in a hundred thousand years. If they’re still people and they still read.
+[13:22] This question was studied in 1981 by the Human Interference Task Force,
+[13:28] that was commissioned by the US Department of Energy. Their task was to find a way to warn
+[13:35] people of the future of the nuclear waste that was planned to be deposited at Yucca Mountain.
+[13:40] It was a team of engineers, anthropologists, nuclear physicists, behavioral scientists,
+[13:46] philosophers, and semioticians, that’s folks who study signs.
+[13:50] They came up with some general rules, including that, whatever the warning message,
+[13:56] it should be read top to bottom and should repeat the message in several different ways,
+[14:01] so basically like a story book for children.
+[14:04] The semiotician Thomas Sebeok had the idea that “if the site can be rendered repulsively
+[14:10] malodorous for a lengthy period, that would be, at least provisionally, a deterrent against
+[14:16] casual exploration.” He proposed creating a mythology where the actual ‘truth’ would be
+[14:23] entrusted exclusively an ‘atomic priesthood’ and other people are told scary stories.
+[14:29] And this weren’t even the craziest ideas. A book from 1984 collected contributions
+[14:35] from scientists who suggested, among other things,
+[14:38] that the exact location of the waste be forgotten and instead “only information about
+[14:44] the existence of nuclear waste repositories and about methods of measuring radiation be
+[14:49] preserved”. Others proposed that “animals can be bred that will react with discoloration of
+[14:56] the skin when exposed”. They called them “ray cats” and proposed that we creation proverbs
+[15:03] and myths that would tell people if your cat changes color, you’re near a dangerous place.
+[15:08] I really love it how they assumed that
+[15:11] in a 100 thousand years everyone alive would be a complete idiot.
+[15:15] In 1993, Sandia National Laboratories published a report with ideas to protect another deep
+[15:21] repository in New Mexico. They came up with the idea of a “physical language”
+[15:27] that maybe would be understandable by future civilizations. Examples of that would be thorns,
+[15:34] spikes and other sharp shapes that may induce uneasiness or fear. They also proposed to draw
+[15:41] human faces expressing horror though they might think it’s an early Munch.
+[15:46] In the end they mostly concluded that the best thing might be to just make sure that the
+[15:52] storage is only accessible with advanced technical equipment. The idea is that a civilization who has
+[15:59] the technology necessary to drill into the nuclear waste should also know what radioactivity is.
+[16:05] So, we’ve talked about just hiding our waste underground. But how about… recycling it?
+[16:12] Almost all spent nuclear fuel (97%) actually can be reused. This recycling requires extracting the
+[16:19] plutonium and uranium from the used fuel rods, and mixing it with “fresh” uranium.
+[16:25] This is currently done for example in, La Hague in France, and a few other places,
+[16:30] like in the UK and in India. In La Hague they’ve been recycling fuel
+[16:36] rods since 1976 with a capacity of about 1,700 tons per year.
+[16:41] They extract plutonium, which is then used to create a mixed oxide fuel, MOX for short. This
+[16:48] type of fuel can be used in the most common type of reactors, the light-water reactors,
+[16:53] like the uranium fuel rods. The French use some part of this MOX fuel themselves and sell some
+[16:59] of it to other countries. What this reuse does is basically to allow you to get more energy out of
+[17:05] the original uranium. It doesn’t avoid waste, but it reduces the amount of waste per energy
+[17:11] produced. However, it currently doesn’t make economic sense to reuse this fuel a second time.
+[17:17] Why isn’t this done in more places? Because it’s expensive. In 1996,
+[17:23] the US National Research Council estimated that reprocessing all
+[17:27] the existing used nuclear fuel in the US would cost more than 100 billion dollars.
+[17:33] In 2007 the Council declared that research and development of such technology should be halted,
+[17:39] because the money could be better spent on next-generation reactors.
+[17:44] Since there isn’t much of this waste to begin with, and what
+[17:48] there is can be stored underground, this decision makes economic sense.
+[17:52] However, the question of whether it makes economic sense depends on how much energy one can still
+[17:59] get out of the used fuel rods, and there’s been quite some research on that in the past decades.
+[18:04] For example, Russia is currently testing a different way of reprocessing spent fuel.
+[18:11] It’s called REMIX and they say it can be used up 5 times. It’s still in the testing phase though.
+[18:18] Another way to reduce nuclear waste is to use a pressurized heavy water reactor. That the water
+[18:24] is “heavy” doesn’t mean it likes its muffins too much, it means that the hydrogen in the water is
+[18:30] replaced with deuterium, so that’s hydrogen with an additional neutron in the nucleus.
+[18:35] Pressurized heavy water reactors are currently the second most common reactors in use and they
+[18:42] already have the potential of reusing their own nuclear waste. They can run on natural,
+[18:48] un-enriched uranium, on a mix of uranium and plutonium oxides,
+[18:52] this includes plutonium from dismantled nuclear weapons,
+[18:56] and also on thorium and plutonium. This fuel can be recycled and reused in a number of ways.
+[19:04] Then there are the so-called fast reactors, fast because they use “fast” neutrons. If they produce
+[19:11] more plutonium than they consume, they are called fast breeder reactors. The good thing about fast
+[19:17] reactors is that they destroy the nuclear waste with the longest half-life. Most of the remaining
+[19:24] waste decays to harmless in a few centuries rather than hundreds of millennia. You can feed
+[19:30] used fuels from the other reactors into those fast rectors. This isn’t new technology, but it hasn’t
+[19:37] been used as much as it could have been. Canada is currently building two of those fast reactors.
+[19:42] There are many ways to reuse, reprocess and cycle around radioactive stuff from
+[19:48] one power plant to another. The whole topic gets very confusing very quickly
+[19:53] and I know you didn’t come here for a two-hour lecture. Let me therefore just
+[19:57] show you a summary figure from a report to which I leave you a link in the info below.
+[20:03] This is the amount of conditioned high-level waste in cubic meters per tera watt hour of
+[20:08] created energy. That it’s conditioned means it’s been prepared for disposal. The most common type
+[20:15] of running nuclear fission plants is presently scenario 1a. Scenario 1b is with one round of
+[20:22] recycling. The scenario 1d is if you take the spent fuel from the most common light water
+[20:27] reactors and stuff it into a heavy water reactor. The ones on the right are various advanced nuclear
+[20:33] fuel cycles that are possible with current technology but are not presently used.
+[20:38] The bottom line is that we could significantly reduce the amount of nuclear waste if we’d used
+[20:45] some of the modern technology, and final deposits sites are under development.
+[20:51] Personally, I think that the whole topic of nuclear waste is totally overblown. Burying the
+[20:56] stuff underground seems a perfectly fine solution to me. There are good reasons to object to nuclear
+[21:03] power, and I went through those in my earlier video. But nuclear waste isn’t one of them.
+[21:08] If you like science without the gobbledygook, we have a newsletter that you can subscribe
+[21:12] to on my website sabinehossenfelder dot com slash newsletter. You can support us
+[21:18] on Patreon, or right here on YouTube, by clicking on the join button below.
+[21:23] Special thanks to our Patreon supporters, especially those of you in tier four and higher,
+[21:29] this channel would not be possible without your help. We now also have a gift store
+[21:34] with posters and mugs and t-shirts, go check it out, every little bit helps.
+[21:39] Thanks for watching, see you next week.

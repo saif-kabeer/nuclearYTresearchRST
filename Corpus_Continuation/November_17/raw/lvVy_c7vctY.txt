@@ -1,0 +1,409 @@
+YouTube transcript
+Video ID: lvVy_c7vctY
+Language: en
+Captions: auto-generated
+
+[0:00] This is the most exciting topic for
+[0:02] nuclear reactors. Nuclear safety
+[0:04] systems. Let's jump right in. Well,
+[0:06] before we jump into the systems, I'm
+[0:08] going to be talking about how a nuclear
+[0:09] reactor works.
+[0:11] All right, so it all starts here with
+[0:13] nuclear fuel. This fuel is made out of
+[0:15] uranium and sometimes natural uranium
+[0:18] depending on the type of reactor you're
+[0:20] using. This fuel it produces heat inside
+[0:23] the reactor core. A nuclear reactor's
+[0:25] core is basically a device which takes
+[0:28] the fuel, uses it to produce lots of
+[0:31] heat, heat up water, okay? Once the
+[0:33] water is really, really hot, it
+[0:35] basically turns into steam. Steam is
+[0:38] used to spin turbines and turbine
+[0:40] creates electricity. It's like a kettle,
+[0:42] but it's way more advanced and let's
+[0:44] jump right into it. When it comes to
+[0:45] nuclear power safety or safety systems,
+[0:47] there are the three principles which are
+[0:49] the three C's, which is control, cool,
+[0:52] and contain. Control the reactor, cool
+[0:55] the fuel,
+[0:56] and contain the radioactivity.
+[0:58] These systems are maintained, they're
+[1:00] regularly inspected, and also upgraded
+[1:03] if required. And remember, this is to
+[1:05] make sure all reactor safety systems
+[1:08] exceed standards set by regular
+[1:11] regulating authorities. Okay, let's jump
+[1:12] into the first C, which is controlling
+[1:14] the reactor. Friends, when you're
+[1:15] driving a nuclear power reactor, it's
+[1:17] kind of like driving a car. You got to
+[1:19] keep the reactor in control. Okay, so
+[1:21] unlike other energy systems which are
+[1:23] like solar or wind, nuclear power is a
+[1:25] bit different. Nuclear reactors are
+[1:28] running at 100% full power
+[1:31] most of the time. What's different about
+[1:33] reactors is that at any time these
+[1:35] reactors need to be able to be shut down
+[1:38] within seconds. So, imagine driving a
+[1:39] car well at 100 km an hour and within
+[1:42] seconds you need to go from 100 to zero.
+[1:45] Yes, that's what nuclear reactors can
+[1:47] do. Friends, power is the game here and
+[1:49] when it comes to power levels, they're
+[1:51] adjusted by two things. One are adjuster
+[1:53] rods. These rods are made out of
+[1:55] cadmium, which is a neutron absorbing
+[1:57] material. And these These adjuster rods
+[2:00] are adjusting the radioactivity and the
+[2:03] flux inside of nuclear reactor. The
+[2:05] second thing are vertical cylindrical
+[2:06] channels located throughout the reactor.
+[2:09] This is specifically in CANDU reactors
+[2:11] because CANDU reactors use heavy water,
+[2:14] a type of rare water that's found in
+[2:16] nature,
+[2:17] but it's used in a nuclear power reactor
+[2:19] as a moderator, moderator and coolant.
+[2:21] So, as heavy water is used inside a
+[2:24] CANDU, the cylindrical channels use
+[2:27] light water.
+[2:28] Crazy. You can use light water in a
+[2:31] nuclear reactor kind of as a brake pad,
+[2:33] as a means of moderating the reaction.
+[2:36] So, adjuster rods and the cylindrical
+[2:39] channels for
+[2:40] that have light water are used to
+[2:42] control the reaction. And throughout the
+[2:43] reactor, there are various sensitive
+[2:45] sensors which are sensing temperature,
+[2:48] pressure, and reactor power levels at
+[2:50] all times. Next are shutdown systems.
+[2:53] So, I talked about these sensors which
+[2:55] are sensing the pressure, the
+[2:57] temperatures, and reactor power levels.
+[2:59] Well, shutdown systems are systems that
+[3:02] initiate automatically if the sensors
+[3:05] sense something that's off. I'll talk a
+[3:07] little bit more about them. Shutdown
+[3:08] systems in a CANDU reactor are two
+[3:11] systems which are independent of each
+[3:14] other, so they don't depend on each
+[3:16] other, but they're very fast acting. And
+[3:18] both of them are able to shut down the
+[3:20] reactor within seconds. Primary shutdown
+[3:23] mechanism are shut shut off rods. Okay,
+[3:25] shut off rods are kind of like adjuster
+[3:28] rods, but a lot larger and way more of
+[3:31] them located throughout a reactor. So,
+[3:33] shut off rods are spring-loaded and also
+[3:36] made out of a material called cadmium.
+[3:38] Like I said, this material is used to
+[3:40] absorb neutrons. If anything irregular
+[3:42] is detected, shut off rods drop
+[3:44] immediately and shut the reactor down
+[3:47] within seconds. The second system is not
+[3:48] physical like the rods. It's a
+[3:50] liquid-based system. It's called
+[3:52] gadolinium nitrate. There's valves
+[3:53] located throughout the reactor, which
+[3:55] open up and release this liquid inside
+[3:57] the reactor. The liquid acts just like
+[3:59] cadmium, which absorbs neutrons. And so,
+[4:02] in reactor control language, this is
+[4:04] called a poison, because it poisons the
+[4:06] reactor and shuts it down immediately.
+[4:08] Both methods, whether it's the shut-off
+[4:09] rods or the chemical poison, is meant to
+[4:12] do the same thing. It's meant to stop
+[4:13] the nuclear chain reaction. And what's
+[4:15] interesting about both of these systems
+[4:16] is that they can be deployed
+[4:18] automatically. So, if the reactor senses
+[4:21] that it needs to be shut down, it will
+[4:22] automatically deploy them without even
+[4:24] an operator intervening. The second
+[4:26] thing is that these systems can work
+[4:28] without power, right? So, even if a
+[4:31] reactor station loses power, they can
+[4:33] still come online. And secondly is that
+[4:36] they can also be used manually. So, if
+[4:38] an operator wants to initiate or
+[4:41] activate any of these systems while in
+[4:43] the control room, they just boom, turn
+[4:45] them on and the reactor shut down. Let's
+[4:47] talk about the second C, which is
+[4:49] cooling the fuel. Friends, the fuel is
+[4:52] where the action happens. Remember,
+[4:54] these fuel bundles are operating at a
+[4:56] surface temperature of around 1,000° C.
+[5:00] They are hot. So, when you shut down the
+[5:01] reactor, the reactor shut down, there's
+[5:04] no more chain reaction happening, but
+[5:06] these bundles are still really hot.
+[5:07] They're they're releasing heat. They're
+[5:09] releasing something called decay heat,
+[5:12] which is a very, very small fraction of
+[5:15] the heat which is produced while the
+[5:17] reactor's operating. So, it's important
+[5:18] to make sure that these bundles are kept
+[5:20] nice and cool, especially when the
+[5:22] reactor shut down. And this is where
+[5:24] three systems are involved. One is the
+[5:26] heat transport system. Second is the
+[5:28] steam system, and the third is the
+[5:30] condenser cooling system. Let's start
+[5:32] with the heat transport system. All
+[5:34] right, so the heat transport system is
+[5:35] kind of like the arteries of a nuclear
+[5:37] power reactor. So, if the reactor itself
+[5:39] is seen as the core, the the arteries
+[5:42] are removing the heat from the reactor
+[5:45] core. The heat transport system carries
+[5:48] the heat from the reactor core
+[5:50] to steam steam generators. And the
+[5:52] system is mostly made out of large
+[5:54] pipes, and these pipes are inspected on
+[5:57] a regular basis for any cracks. They're
+[5:59] inspected for any degradation that's
+[6:01] happening over time. And these
+[6:02] inspections are very robust and happen
+[6:05] over time. Remember, the arteries or
+[6:07] these pipes are taking heavy water. So,
+[6:09] the heat is removed through water. The
+[6:11] water is boiled up kind of like a kettle
+[6:14] and is removed from these pipes in
+[6:16] various systems called the heat
+[6:18] transport system. The second system is
+[6:20] called the steam system, and this system
+[6:22] is very separate from the heat transport
+[6:24] system. The steam system uses a
+[6:27] different source of water altogether.
+[6:29] These two systems do not mix. So,
+[6:31] there's regular light water that's used
+[6:33] by the steam system, which takes the hot
+[6:36] water from the primary system
+[6:39] and you and boils it and uses it,
+[6:41] converts it to steam, which is then used
+[6:43] to spin steam's turbines. So, this
+[6:46] high-temperature steam is used to spin
+[6:48] these turbines. Ultimately, the heat
+[6:50] from the reactor core is used by steam
+[6:52] generators to
+[6:54] create steam, and the steam goes off to
+[6:56] spin turbines. And the third is a
+[6:57] condenser cooling system, which is a
+[6:59] system which uses a cool water source,
+[7:02] like lakes or rivers or oceans, a large
+[7:05] body of water which comes in and cools
+[7:08] the hot steam and condenses it. Steam
+[7:11] which is interacting with this lake
+[7:12] water or water external water is not
+[7:15] contaminated by the reactor. It's very
+[7:17] It's a very separate system. Okay, let's
+[7:19] talk about an accident scenario here,
+[7:20] friends. An accident scenario could be a
+[7:22] pipe break in the nuclear power reactor.
+[7:25] If a pipe or critical pipe break happens
+[7:27] in a nuclear power reactor, what
+[7:29] happens? Well, there is a system called
+[7:32] ECI, emergency coolant injection. Yes,
+[7:35] this system uses a large reservoir of
+[7:39] external water and uses it to pump that
+[7:42] water back into the reactor core,
+[7:45] which continuously cools the core. This
+[7:47] system will make sure that the water is
+[7:50] keeping the reactor core, and also
+[7:52] circulating that water continuously
+[7:54] until the repairs are made. Let's talk
+[7:56] about backup power in a nuclear power
+[7:58] reactor. So, backup power is a really
+[8:00] important part of the nuclear safety
+[8:02] systems. And the reason why is because
+[8:04] when a nuclear reactors are operating,
+[8:06] they're producing lots of electricity to
+[8:08] the grid. However, they're also
+[8:10] consuming electricity from the grid.
+[8:12] This electricity is used to power pumps,
+[8:15] and important pieces of equipment. If
+[8:17] you have a multi-unit station, meaning
+[8:19] you have multiple reactor units in one
+[8:22] station,
+[8:23] that's even better because the station
+[8:25] can depend on other units for power as
+[8:28] well. So, the first source of power,
+[8:29] like I said, is the on-site power. It's
+[8:32] the power power produced by the reactors
+[8:34] themselves. The second source are
+[8:36] standby diesel generators. Diesel
+[8:38] generators are these massive generators,
+[8:41] which are powered by diesel, okay? And
+[8:43] they come online as soon as they detect
+[8:45] some sort of a loss in power. This
+[8:47] usually comes from a loss in power of
+[8:49] the grid, okay? These diesel generators
+[8:51] come online, and they start producing
+[8:53] electricity to to power pumps, which
+[8:57] ultimately cool down the reactor. What's
+[8:59] most important is to actually remove the
+[9:01] decay heat, which is produced by this
+[9:03] fuel. The third is the emergency power
+[9:06] generators. Friends, this is the backup
+[9:09] to the backup. Emergency power
+[9:11] generators are also used as a last
+[9:13] resort, and then you will have also have
+[9:15] emergency batteries on site as well. So,
+[9:18] with backup power in mind, let's talk
+[9:20] about another accident scenario, which
+[9:22] is the Fukushima scenario. This is when
+[9:27] the backup power is gone, and you also
+[9:30] have the standby power generators, which
+[9:32] are also gone, okay? They've been
+[9:34] flooded. You don't have access to the
+[9:36] emergency power generators either
+[9:38] because the tsunami has destroyed all
+[9:40] the roads. What happens? So, this is
+[9:43] what happened during the Fukushima
+[9:44] accident where the decay heat was not
+[9:47] being able to remove. The The The heat
+[9:49] produced by the fuel could not be
+[9:51] removed. So, what do you do in that
+[9:53] scenario? Well, when it comes to CANDU
+[9:55] nuclear power reactors, they can handle
+[9:57] this scenario pretty well. So, CANDU
+[9:59] reactors have this special safety
+[10:01] feature which is called thermal
+[10:02] siphoning. Because of the design of the
+[10:04] CANDU reactor, it can use something
+[10:07] called thermal siphon which is
+[10:09] natural circulation of water
+[10:12] because of the fuel channel arrangement
+[10:15] in the design. Because a CANDU reactor
+[10:17] has a really unique arrangement with
+[10:20] various fuel channels instead of one
+[10:23] large pressure vessel,
+[10:24] it can use a natural circulation of
+[10:27] water. And this is where natural
+[10:28] convection takes place where cooler
+[10:31] heavy water displaces the hotter water
+[10:33] in the channels. It keeps the
+[10:35] circulation going. The steam generators,
+[10:37] they also act like a heat sink and and
+[10:40] help to dissipate the heat. So,
+[10:42] ultimately, it's all about management of
+[10:45] temperatures in a nuclear power reactor.
+[10:47] Let's talk about the third C which is
+[10:49] containment, containment of radiation.
+[10:51] So, friends,
+[10:52] at the heart of a nuclear power reactor
+[10:54] is the fuel. Like I said, it's these
+[10:56] fuel bundles, okay? But within the fuel
+[10:58] bundles or fuel rods, depending on where
+[11:00] you're What reactor type you're talking
+[11:01] about, you have these tiny ceramic fuel
+[11:05] pellets, okay? Which are made out of
+[11:07] ceramic naturally occurring uranium.
+[11:10] These pellets themselves are the first
+[11:12] containment layer. These pellets are
+[11:13] hardened, they're very heat resistant,
+[11:15] and they contain all the nuclear
+[11:17] byproducts. The second containment for
+[11:19] radiation is the bundles themselves.
+[11:21] Now, these pellets are loaded within the
+[11:24] bundles, okay? In these rods, okay? And
+[11:28] these bundles are made up of a a special
+[11:30] alloy called Zircaloy. Zircaloy is very
+[11:33] unique because it's heat resistant, it's
+[11:35] resistant to corrosion, it's extremely
+[11:38] strong and durable. This is the second
+[11:40] form of containment for radiation. The
+[11:43] third level of containment is the fuel
+[11:45] channels, okay? These This fuel is
+[11:48] loaded up loaded up into channels, which
+[11:50] kind of act as the pressure vessel of a
+[11:53] nuclear power reactor, okay? So, in
+[11:55] CANDUs, there's, you know, hundreds of
+[11:58] these fuel channels located throughout
+[11:59] the reactor, and they hold the fuel, and
+[12:02] these fuel channels are located inside
+[12:05] almost like a reactor tank, okay? And
+[12:07] this tank is called a calandria, okay?
+[12:10] This calandria holds all of these
+[12:12] vessels and is filled with water. The
+[12:14] calandria is the heart of a nuclear
+[12:16] power reactor, okay? And friends, the
+[12:18] calandria is surrounded by a reinforced
+[12:21] a concrete very heavy concrete
+[12:23] reinforced um vault, okay? That is
+[12:27] another containment layer. And the
+[12:29] fourth containment or fifth containment
+[12:31] layer is the containment building
+[12:33] itself. This containment building is
+[12:34] designed to protect the reactor both
+[12:36] from outside and from the inside. And
+[12:39] the reactor containment is made out of
+[12:41] meters and meters of concrete, and the
+[12:44] reactor dome or the containment is
+[12:46] designed with the strongest proportions
+[12:49] in mind. Nuclear power plants are also
+[12:51] situated within exclusion zone. So,
+[12:53] within 1 km, they have an exclusion zone
+[12:56] where you won't find housing or
+[12:57] residential spaces, and lastly, you talk
+[13:00] about the high efficiency filters, okay?
+[13:03] So, power plants are equipped with high
+[13:05] efficiency filters, which are utilized
+[13:09] throughout the facility, and this makes
+[13:10] sure that the radioactivity is contained
+[13:13] at all times. By law, nuclear operators
+[13:17] or nuclear power facilities have to
+[13:18] report any releases to the environment
+[13:21] that take place. All of these
+[13:23] environmental releases are heavily
+[13:24] monitored and measured. So, friends,
+[13:26] when a nuclear power reactor is
+[13:28] operating normally, these releases are
+[13:31] so minor that you can be living next to
+[13:33] a power plant for more than a year and
+[13:35] have bananas worth of radiation dose.
+[13:38] All right, so friends, let's talk about
+[13:39] the last accident scenario, which is a
+[13:41] steam release. Another unlikely scenario
+[13:44] when it comes to nuclear power plant is
+[13:45] a is a steam release. So, unlike
+[13:49] radiation or some sort of an explosion,
+[13:52] you don't have to really worry about
+[13:53] those as much as steam release. This is
+[13:56] very unlikely. However, the high
+[13:59] temperatures from steam can be lethal.
+[14:01] So, safety systems are deployed to
+[14:03] protect the containment from internal
+[14:06] pressures that are caused in case of a
+[14:07] steam release. And this is different for
+[14:09] every station. So, for example, for a
+[14:11] single unit station,
+[14:12] uh so a lot of some CANDUs are single
+[14:14] unit,
+[14:15] uh
+[14:16] the internal pressure is lowered by
+[14:18] dousing tanks, which are located on top
+[14:20] of the reactor unit.
+[14:21] On multi-unit stations, there is a
+[14:24] vacuum building. Yeah, it's a designated
+[14:26] building. It's huge. And all of the
+[14:28] reactor units are connected to it.
+[14:30] All the steam and hot gases which are
+[14:32] released go to that vacuum building,
+[14:35] which in itself has a dousing tank. This
+[14:37] way, the react the pressures inside the
+[14:40] reactor units can be lowered very
+[14:42] safely. All right, friends, so that is
+[14:44] an overview of some of the safety
+[14:46] systems in a nuclear reactor. Hope you
+[14:48] enjoyed this video, and if you have any
+[14:50] questions, please tell me in the
+[14:52] comments below. Till then, take care.
+[14:53] Bye.

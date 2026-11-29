@@ -1,0 +1,56 @@
+[
+  {
+    "video_id": "6vRduf9uVPw",
+    "source_label": "Anthropocene Institute clip",
+    "cue_start_range": "0:17 to 0:36",
+    "quote": "“a stable source of energy”",
+    "codes": "Low-carbon electricity; Reliability; Rationalization",
+    "interpretation": "The answer uses stable nuclear supply to explain why coal or gas generation can be avoided. The causal link is the warrant for the climate claim.",
+    "source_url": "https://www.youtube.com/watch?v=6vRduf9uVPw&t=17s"
+  },
+  {
+    "video_id": "QK_0UVYfBY4",
+    "source_label": "MIT Open Learning laboratory clip",
+    "cue_start_range": "0:36 to 0:52",
+    "quote": "“This is a zirconium steam oxidation facility.”",
+    "codes": "Safety and health; Empirical observations and experiments",
+    "interpretation": "The passage describes alloy testing in steam under accident-like conditions. It identifies an experimental procedure without claiming an unreported result.",
+    "source_url": "https://www.youtube.com/watch?v=QK_0UVYfBY4&t=36s"
+  },
+  {
+    "video_id": "EKszV0ipCnk",
+    "source_label": "Mark Z. Jacobson channel",
+    "cue_start_range": "0:12 to 0:23",
+    "quote": "“First, new nuclear takes 12 to 23 years between planning and operation versus 1 to 5 years for new wind or solar.”",
+    "codes": "Economic viability; Low-carbon electricity; Statistics and quantitative comparisons; Rationalization",
+    "interpretation": "The numerical construction-time comparison is used to argue that new nuclear misses the stated climate-action window.",
+    "source_url": "https://www.youtube.com/watch?v=EKszV0ipCnk&t=12s"
+  },
+  {
+    "video_id": "oxwopcYI5hc",
+    "source_label": "World Society of Sustainable Energy Technologies clip",
+    "cue_start_range": "0:31 to 0:56",
+    "quote": "“It's not even I would say a sustainable energy source”",
+    "codes": "Low-carbon electricity; Unsustainable; Rationalization",
+    "interpretation": "The answer acknowledges carbon-free operation but explicitly rejects sustainability because of other unresolved effects. This warrants a position code.",
+    "source_url": "https://www.youtube.com/watch?v=oxwopcYI5hc&t=31s"
+  },
+  {
+    "video_id": "Fc29y3tyP4M",
+    "source_label": "First American Nuclear interview",
+    "cue_start_range": "0:03 to 0:58",
+    "quote": "“poor communication on the part of technical people could have such an impact on my family”",
+    "codes": "Safety and health; Mythopoesis; Rationalization",
+    "interpretation": "A childhood memory of family fear during Three Mile Island supports a lesson about clear communication and trust. Childhood memory is not coded as professional scientific experience.",
+    "source_url": "https://www.youtube.com/watch?v=Fc29y3tyP4M&t=3s"
+  },
+  {
+    "video_id": "c-AmonqiOEs",
+    "source_label": "Nuclear Energy Information Service discussion",
+    "cue_start_range": "2:48 to 3:37",
+    "quote": "“That's the fastest turnaround I have ever seen in my many years of analyzing environmental review.”",
+    "codes": "Professional experience; Standards of evidence and disciplinary boundaries; Rationalization",
+    "interpretation": "Experience reading environmental reviews is invoked to question the assessment process. The speaker's allegations are retained as claims, not treated as established findings.",
+    "source_url": "https://www.youtube.com/watch?v=c-AmonqiOEs&t=168s"
+  }
+]

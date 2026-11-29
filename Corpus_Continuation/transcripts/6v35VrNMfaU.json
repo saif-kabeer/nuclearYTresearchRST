@@ -1,0 +1,747 @@
+{
+  "video_id": "6v35VrNMfaU",
+  "shortlist_no": "51",
+  "source_url": "https://www.youtube.com/watch?v=6v35VrNMfaU",
+  "attempted_at": "2026-11-09T04:23:34.217161+00:00",
+  "language": "English",
+  "language_code": "en",
+  "is_generated": false,
+  "segments": [
+    {
+      "text": "what you're watching right now is a simulation \nof a molten salt nuclear reactor. In this video  ",
+      "start": 0.08,
+      "duration": 4.64
+    },
+    {
+      "text": "you'll learn why these reactors don't risk \nmeltdowns why they are much cheaper to build,  ",
+      "start": 4.72,
+      "duration": 4.56
+    },
+    {
+      "text": "run, and scale. Also I'll show you some unique \nuseful properties they have i want to show you  ",
+      "start": 9.28,
+      "duration": 5.12
+    },
+    {
+      "text": "why the future of green energy should be taken \nwith a grain of salt.. - and a containment  ",
+      "start": 14.4,
+      "duration": 4.24
+    },
+    {
+      "text": "structure. I will show you this with the help of \nthese simulations, that reflect actual physics  ",
+      "start": 18.64,
+      "duration": 5.12
+    },
+    {
+      "text": "i will also include clips from an interview with a \nprofessor in nuclear physics Professor Hans Fynbo.",
+      "start": 23.76,
+      "duration": 10.88
+    },
+    {
+      "text": "Let's get up to speed and understand the \nsimulation this video is part of a series  ",
+      "start": 34.64,
+      "duration": 4.48
+    },
+    {
+      "text": "called Vision of Vision so watch that from the \nstart if you want to make sure you understand  ",
+      "start": 39.12,
+      "duration": 5.04
+    },
+    {
+      "text": "everything a neutron is visualized as a small \nblack circle a fast neutron has a white dot in  ",
+      "start": 44.16,
+      "duration": 5.92
+    },
+    {
+      "text": "the middle water is depicted as a blue box you can \nslow down the neutron but also absorb the neutron  ",
+      "start": 50.08,
+      "duration": 5.76
+    },
+    {
+      "text": "with some probability water can also heat up and \ncompletely evaporate when they evaporated they  ",
+      "start": 55.84,
+      "duration": 5.52
+    },
+    {
+      "text": "can no longer absorb or slow neutrons graphite \nmoderators depicted as a white rectangle with  ",
+      "start": 61.36,
+      "duration": 6.24
+    },
+    {
+      "text": "a black border can absorb some kinetic energy \nand slow down the neutron control rods absorbs  ",
+      "start": 67.6,
+      "duration": 6.16
+    },
+    {
+      "text": "neutrons depicted as a black rectangle they \ncan move up and down to control the reactivity  ",
+      "start": 73.76,
+      "duration": 5.28
+    },
+    {
+      "text": "of the reactor a fissile uranium nuclei is \nvisualized as a blue circle waste material  ",
+      "start": 79.04,
+      "duration": 7.36
+    },
+    {
+      "text": "and non-file nuclei is colored as a light gray \ncircle they don't interact with the neutron but  ",
+      "start": 86.4,
+      "duration": 5.6
+    },
+    {
+      "text": "they will send out delayed neutrons from time \nto time neutrons must be slowed down in order  ",
+      "start": 92.0,
+      "duration": 6.4
+    },
+    {
+      "text": "to interact with the file nuclei otherwise \nthe fission cross-section is much too low  ",
+      "start": 98.4,
+      "duration": 5.28
+    },
+    {
+      "text": "when a slow neutron interacts with the file \nnuclei it will undergo fission releasing three  ",
+      "start": 104.24,
+      "duration": 5.04
+    },
+    {
+      "text": "fast prompt neutrons and a lot of energy with \nsome probability the waste material will turn  ",
+      "start": 109.28,
+      "duration": 6.32
+    },
+    {
+      "text": "into xenon sometime after fission typically as \nblack xenon is a poison for the reactor that  ",
+      "start": 115.6,
+      "duration": 5.76
+    },
+    {
+      "text": "strongly absorbs neutrons let's start by resetting \nthe water's temperature what I haven't shown you  ",
+      "start": 121.36,
+      "duration": 6.8
+    },
+    {
+      "text": "before in my simulation but only told you is the \nimportant step to move hot water out of the core  ",
+      "start": 128.16,
+      "duration": 5.68
+    },
+    {
+      "text": "and into the power generating steam turbine so \nthe idea is we have some kind of heat exchanger  ",
+      "start": 133.84,
+      "duration": 6.56
+    },
+    {
+      "text": "over here that will power a turbine with the \nhot water so now with the water running around  ",
+      "start": 140.4,
+      "duration": 5.84
+    },
+    {
+      "text": "this is a slightly better image so now we're \nlooking at a nuclear reactor and specifically  ",
+      "start": 146.24,
+      "duration": 4.8
+    },
+    {
+      "text": "the type graphite and moderate water cooled \nnuclear reactor please note though most nuclear  ",
+      "start": 151.04,
+      "duration": 5.52
+    },
+    {
+      "text": "reactors the conventional ones are of the type \nlightwater reactors and they do not use these  ",
+      "start": 156.56,
+      "duration": 5.28
+    },
+    {
+      "text": "graphite moderators only the water all right so \nnow we up to speed again of course this is still  ",
+      "start": 161.84,
+      "duration": 5.92
+    },
+    {
+      "text": "just a normal nuclear reactor and not a molten \nsalt one so let's start changing this into one.",
+      "start": 167.76,
+      "duration": 9.2
+    },
+    {
+      "text": "The first step we need to do is to replace the \ncoolant in simulation with the salt and this  ",
+      "start": 176.96,
+      "duration": 5.2
+    },
+    {
+      "text": "is typically chloride or fluoride based salts \ni'll depict the salt with gray instead of this  ",
+      "start": 182.16,
+      "duration": 4.96
+    },
+    {
+      "text": "blue water color why do we want to do this salt \ncan absorb much more heat without evaporating  ",
+      "start": 187.12,
+      "duration": 6.16
+    },
+    {
+      "text": "this means we can build our nuclear reactor much \ncheaper without expensive high pressure systems  ",
+      "start": 193.28,
+      "duration": 5.36
+    },
+    {
+      "text": "normally used in common conventional light water \nreactors it's also more effective than water and  ",
+      "start": 198.64,
+      "duration": 5.76
+    },
+    {
+      "text": "also more energy dense and salt does not absorb \nneutrons and salt does not slow down neutrons  ",
+      "start": 204.4,
+      "duration": 6.88
+    },
+    {
+      "text": "that is salt does not moderate the neutrons and \nof course still the salt's job is to move heat  ",
+      "start": 211.28,
+      "duration": 5.36
+    },
+    {
+      "text": "into the power generating turbine so this is \nstill the same professor Fynbo explained the  ",
+      "start": 216.64,
+      "duration": 4.64
+    },
+    {
+      "text": "first benefit in a bit more detail so let's hear \nit from him reactors that we have today most of  ",
+      "start": 221.28,
+      "duration": 5.84
+    },
+    {
+      "text": "we have around 450 reactors in the world today i \nthink about 80% of them are lightwater reactors so  ",
+      "start": 227.12,
+      "duration": 5.28
+    },
+    {
+      "text": "that means that the heat that is generated by the \nfission is absorbed by the water and that water is  ",
+      "start": 232.4,
+      "duration": 4.88
+    },
+    {
+      "text": "used to make steam and then electricity but but \nthat requires that that all this is happening in  ",
+      "start": 237.28,
+      "duration": 4.88
+    },
+    {
+      "text": "the tank under high pressure because otherwise the \nwater will become steam at much lower temperature  ",
+      "start": 242.16,
+      "duration": 4.8
+    },
+    {
+      "text": "so you you raise the the pressure quite high this \na technological challenge to make these pressure  ",
+      "start": 246.96,
+      "duration": 4.72
+    },
+    {
+      "text": "tanks also safety issues you you've talked about \n3m island what happens when these issues are not  ",
+      "start": 251.68,
+      "duration": 5.2
+    },
+    {
+      "text": "controlled some happens with valves and some \nproperties there. When you have a liquid then  ",
+      "start": 256.88,
+      "duration": 5.12
+    },
+    {
+      "text": "they can be much warmer without becoming a gas so \nthat means that you you avoid having this um need  ",
+      "start": 262.0,
+      "duration": 6.56
+    },
+    {
+      "text": "for a high pressure tank in which the the whole \nthing is happening that's one advantage let's put  ",
+      "start": 268.56,
+      "duration": 5.76
+    },
+    {
+      "text": "molten salt instead of water in the simulation \nfrom before currently it might seem like not a  ",
+      "start": 274.32,
+      "duration": 5.68
+    },
+    {
+      "text": "lot has changed since not all of the benefits are \ncaptured by the simple simulation but you'll soon  ",
+      "start": 280.0,
+      "duration": 5.36
+    },
+    {
+      "text": "see some more advantages not all molten salt \nreactors use graphite some of the type of fast  ",
+      "start": 285.36,
+      "duration": 6.32
+    },
+    {
+      "text": "fission molten salt reactors but this topic is \nfor our next video so today I'll only show you  ",
+      "start": 291.68,
+      "duration": 5.2
+    },
+    {
+      "text": "molten salt reactors that operate with graphite \nand as a result slow neutrons all right so that's  ",
+      "start": 296.88,
+      "duration": 7.2
+    },
+    {
+      "text": "a molten salt reactor for you we're not done here \nyet because some molten salt reactors has another  ",
+      "start": 304.08,
+      "duration": 5.84
+    },
+    {
+      "text": "very cool trick up sleeve we can dissolve the \nnuclear fuel into the salt and let it circulate  ",
+      "start": 309.92,
+      "duration": 5.6
+    },
+    {
+      "text": "around the coolant salt no longer are small fuel \npillars stuck in place instead they will move  ",
+      "start": 315.52,
+      "duration": 5.76
+    },
+    {
+      "text": "around with the coolant this is called a liquid \nfuel and molten salt reactors are currently the  ",
+      "start": 321.28,
+      "duration": 4.96
+    },
+    {
+      "text": "only reactors which can use liquid fuel instead of \nsolid fuel as the conventional one used where the  ",
+      "start": 326.24,
+      "duration": 5.52
+    },
+    {
+      "text": "fuel is stuck in place so what are the benefits of \nthis design while the file fuel reaches a steady  ",
+      "start": 331.76,
+      "duration": 5.52
+    },
+    {
+      "text": "state I want to say a massive thanks to my patrons \nand Ko-Fi supporters you make this possible  ",
+      "start": 337.28,
+      "duration": 5.52
+    },
+    {
+      "text": "consider supporting these videos so I can continue \nmaking them in the future also consider signing  ",
+      "start": 342.8,
+      "duration": 4.96
+    },
+    {
+      "text": "up as a free tier on Patreon and Ko-Fi so I can \nreach you if needed this video was sponsored by  ",
+      "start": 347.76,
+      "duration": 5.76
+    },
+    {
+      "text": "Oprah browser oprah browser has all of the modern \nfeatures you need like the floating music player  ",
+      "start": 353.52,
+      "duration": 5.68
+    },
+    {
+      "text": "i can play or skip songs without interrupting my \nworkflow the nicely integrated split screen makes  ",
+      "start": 359.2,
+      "duration": 6.08
+    },
+    {
+      "text": "it easy to multitask or compare data from multiple \nsources when you have multiple tabs open it can be  ",
+      "start": 365.28,
+      "duration": 6.08
+    },
+    {
+      "text": "easy to get lost but with Or's tap traces the \nshade of the tab will indicate which one you  ",
+      "start": 371.36,
+      "duration": 6.0
+    },
+    {
+      "text": "recently visited that's some of the smart features \nof Ora if you want to give it a go download it now  ",
+      "start": 377.36,
+      "duration": 5.76
+    },
+    {
+      "text": "the link is in the description back to the video \nlet's find out why molten salt reactors and the  ",
+      "start": 383.12,
+      "duration": 6.16
+    },
+    {
+      "text": "liquid fuel is so beneficial the first clear \nbenefit is the enhanced safety of the molten  ",
+      "start": 389.28,
+      "duration": 5.04
+    },
+    {
+      "text": "salt reactors if we compare molten salt reactor \nwith light water reactors or graphite moderated  ",
+      "start": 394.32,
+      "duration": 5.52
+    },
+    {
+      "text": "lightwater reactors these reactors are being held \ncool with active cooling constantly pumping water  ",
+      "start": 399.84,
+      "duration": 5.44
+    },
+    {
+      "text": "through the reactor core to remove heat to keep \nthe car much cooler than it naturally wants to  ",
+      "start": 405.28,
+      "duration": 4.96
+    },
+    {
+      "text": "be let's remove the water's ability to lose heat \nin the simulation which mirrors the event loss of  ",
+      "start": 410.24,
+      "duration": 6.56
+    },
+    {
+      "text": "coolant accident the water no longer removes heat \neffectively and the temperature will rise to the  ",
+      "start": 416.8,
+      "duration": 5.68
+    },
+    {
+      "text": "temperature the coolant water kept the core from \nthis leads to dangerous instabilities even with  ",
+      "start": 422.48,
+      "duration": 5.2
+    },
+    {
+      "text": "all of the control rods in the decay heat and \nthe problems I explained in this video for the  ",
+      "start": 427.68,
+      "duration": 5.12
+    },
+    {
+      "text": "3M island and the Fukushima accident this just \na very very dangerous state for a water cooled  ",
+      "start": 432.8,
+      "duration": 5.6
+    },
+    {
+      "text": "reactor to be in and in the worst cases it will \nlead to meltdowns for the molten nuclear reactor  ",
+      "start": 438.4,
+      "duration": 6.8
+    },
+    {
+      "text": "the story is different we run the simulation \nagain and also turn off the ability for the  ",
+      "start": 445.2,
+      "duration": 4.32
+    },
+    {
+      "text": "molten salt to cool off this reactor relies on a \npassive safety system which if we compare that to  ",
+      "start": 449.52,
+      "duration": 6.24
+    },
+    {
+      "text": "a car is the idea if something goes wrong the car \nshould automatically break instead of accelerate  ",
+      "start": 455.76,
+      "duration": 5.92
+    },
+    {
+      "text": "in the event of a loss of coolant accident the \ntemperature will rise yes but the reactor can  ",
+      "start": 461.68,
+      "duration": 5.04
+    },
+    {
+      "text": "store much more heat energy and the high boiling \npoint of the salt ensures that no steam will  ",
+      "start": 466.72,
+      "duration": 4.88
+    },
+    {
+      "text": "form the salt has a large negative temperature \ncoefficient due to Doppler broadening meaning it  ",
+      "start": 471.6,
+      "duration": 5.92
+    },
+    {
+      "text": "will become much harder to fish the hotter the \nsalt is because the fuel's ability to absorb  ",
+      "start": 477.52,
+      "duration": 4.56
+    },
+    {
+      "text": "neutrons decreases with temperature professor \nHabs Fynbo explained this in a bit more detail  ",
+      "start": 482.08,
+      "duration": 6.4
+    },
+    {
+      "text": "there's also the advantage that the the nuclear \nmaterial cannot melt because it's already melted  ",
+      "start": 488.48,
+      "duration": 5.76
+    },
+    {
+      "text": "so so if you talk about uh some of the other \naccidents that you've covered then if somehow  ",
+      "start": 494.24,
+      "duration": 5.6
+    },
+    {
+      "text": "for example in Chernobyl the moderation was \ngraphite so the the reaction kept going even  ",
+      "start": 499.84,
+      "duration": 4.56
+    },
+    {
+      "text": "if the water was evaporated away because it \nbecame warm and then there was a meltdown of  ",
+      "start": 504.4,
+      "duration": 4.48
+    },
+    {
+      "text": "the of the material this cannot happen here \nbecause the material is already on the liquid  ",
+      "start": 508.88,
+      "duration": 4.64
+    },
+    {
+      "text": "form and then there's also some feedback things \nthat makes it self-regulating if the reaction rate  ",
+      "start": 513.52,
+      "duration": 5.28
+    },
+    {
+      "text": "becomes higher then the the salt becomes warmer \nand then the material is moving around faster and  ",
+      "start": 518.8,
+      "duration": 5.76
+    },
+    {
+      "text": "then the reaction rate naturally reduces there's \nkind of a negative feedback mechanism when you  ",
+      "start": 524.56,
+      "duration": 5.2
+    },
+    {
+      "text": "have this kind of salt liquid form of the fish \nmaterial that makes it intrinsically more safe  ",
+      "start": 529.76,
+      "duration": 5.76
+    },
+    {
+      "text": "there's also other things you can you can close it \ndown when if you want to stop it you can sort of  ",
+      "start": 535.52,
+      "duration": 4.8
+    },
+    {
+      "text": "let this liquid go into a specially designed \ntank so you can make sure that if it becomes  ",
+      "start": 540.32,
+      "duration": 4.4
+    },
+    {
+      "text": "too warm a certain block can melt and then the \nmaterial can go into a tank where the heat can  ",
+      "start": 544.72,
+      "duration": 5.12
+    },
+    {
+      "text": "be dissipated in a in a more controlled manner \nas you heard from the professor a final passive  ",
+      "start": 549.84,
+      "duration": 5.04
+    },
+    {
+      "text": "safety system for these reactors is the fuel \nplug it will melt at some certain temperature  ",
+      "start": 554.88,
+      "duration": 5.6
+    },
+    {
+      "text": "and release the fuel and the coolant into some \ntanks to let them cool off naturally imagine if  ",
+      "start": 560.48,
+      "duration": 5.44
+    },
+    {
+      "text": "your microwave just ejected its lasagna the \nmoment it started to overheat pretty useful",
+      "start": 565.92,
+      "duration": 5.92
+    },
+    {
+      "text": "in a conventional light water reactor whenever \nyou want to access anything in the loop you must  ",
+      "start": 577.12,
+      "duration": 4.64
+    },
+    {
+      "text": "shut it down for weeks with molten salt reactors \nyou can just open up while it's running and apply  ",
+      "start": 581.76,
+      "duration": 4.72
+    },
+    {
+      "text": "whatever operation you wish if we use the car \nanalogy again this is like popping the hood while  ",
+      "start": 586.48,
+      "duration": 5.04
+    },
+    {
+      "text": "driving to change the oil except here it actually \nworks one example could be to look on the strong  ",
+      "start": 591.52,
+      "duration": 6.08
+    },
+    {
+      "text": "son poison of the reactor the issue with the Xenon \nas we talked about in the Chernobyl video due to  ",
+      "start": 597.6,
+      "duration": 5.28
+    },
+    {
+      "text": "the extremely high neutron cross-section it makes \nthe reactor unstable and difficult to control for  ",
+      "start": 602.88,
+      "duration": 5.28
+    },
+    {
+      "text": "molten salt reactors we can just remove it out \nof the system anytime we see it in the loop and  ",
+      "start": 608.16,
+      "duration": 4.32
+    },
+    {
+      "text": "here is another thing we can do in my simulation \nI just magically popped in enrich file uranium 235  ",
+      "start": 612.48,
+      "duration": 6.0
+    },
+    {
+      "text": "whenever I needed it which is of course not the \ncase for actual Reactors for conventional light  ",
+      "start": 618.48,
+      "duration": 4.64
+    },
+    {
+      "text": "water reactors this operation is extremely \nexpensive but with Molten Salt Reactors not  ",
+      "start": 623.12,
+      "duration": 4.48
+    },
+    {
+      "text": "so much we can put in new fuel whenever we need it \nand remove old fish and waste products to keep the  ",
+      "start": 627.6,
+      "duration": 5.28
+    },
+    {
+      "text": "enrichment percent constant and at a safe level \nall while the reactor is running here comes yet  ",
+      "start": 632.88,
+      "duration": 5.28
+    },
+    {
+      "text": "another thing if you watch my video about thorium \nnuclear fuel where you want to breed and use the  ",
+      "start": 638.16,
+      "duration": 4.72
+    },
+    {
+      "text": "thorium fuel cycle well in a conventional nuclear \nreactor there's a huge problem before thorium  ",
+      "start": 642.88,
+      "duration": 5.28
+    },
+    {
+      "text": "turns into file uranium there is a middle step \nwith a long halflife of 28 days where the element  ",
+      "start": 648.16,
+      "duration": 5.76
+    },
+    {
+      "text": "is Protactinium a sort of radioactive puberty if \nthis pot absorbs a neutron then it won't become  ",
+      "start": 653.92,
+      "duration": 6.64
+    },
+    {
+      "text": "file uranium and we can't accomplish our goal \nof breeding cheap and safer nuclear fuel these  ",
+      "start": 660.56,
+      "duration": 6.48
+    },
+    {
+      "text": "conventional light water lets the Protactinium \nsit in a high neutron environment at some point  ",
+      "start": 667.04,
+      "duration": 5.84
+    },
+    {
+      "text": "we'll reach a steady state and will destroy just \nas much file fuel as we create with the molten  ",
+      "start": 672.88,
+      "duration": 5.76
+    },
+    {
+      "text": "salt reactor we can use a chemical separation \ntechnique that looks for Protactinium and then  ",
+      "start": 678.64,
+      "duration": 5.36
+    },
+    {
+      "text": "separates this out of the nuclear core whenever \nwe see it we can then store the Protactinium  ",
+      "start": 684.0,
+      "duration": 4.96
+    },
+    {
+      "text": "elsewhere without neutron radiation and let it \ntransmute into the uranium fuel and then put it  ",
+      "start": 688.96,
+      "duration": 5.6
+    },
+    {
+      "text": "back when we need it a smart way of shielding the \nProtactinium right now these chemical separation  ",
+      "start": 694.56,
+      "duration": 5.04
+    },
+    {
+      "text": "techniques aren't perfect and in still need \nof development but if we got there then there  ",
+      "start": 699.6,
+      "duration": 4.64
+    },
+    {
+      "text": "is a problem of nuclear weapons production as \nthe professor explains some of these fission  ",
+      "start": 704.24,
+      "duration": 5.36
+    },
+    {
+      "text": "products that come out when you when you fish in \nthe heavy elements some of them have high neutron  ",
+      "start": 709.6,
+      "duration": 4.48
+    },
+    {
+      "text": "absorption so they eat many of the neutrons \nand you would normally you cannot take them  ",
+      "start": 714.08,
+      "duration": 3.92
+    },
+    {
+      "text": "out of the of the solid fuel rods that you have \nin traditional reactors because they're sitting  ",
+      "start": 718.0,
+      "duration": 4.08
+    },
+    {
+      "text": "in there if you have a modern solid reactor you \ncould you could think of how can I as the reactor  ",
+      "start": 722.08,
+      "duration": 4.08
+    },
+    {
+      "text": "is running dynamically remove all these unwanted \nelements so there's a chemistry problem there how  ",
+      "start": 726.16,
+      "duration": 5.28
+    },
+    {
+      "text": "how can I do that in a control so there's some \ndevelopment needed there as well but but then  ",
+      "start": 731.44,
+      "duration": 4.32
+    },
+    {
+      "text": "when we come to these molten salt reactors that \nthen you could argue are they then more or less  ",
+      "start": 735.76,
+      "duration": 4.32
+    },
+    {
+      "text": "prone for proliferation issues that you could say \nokay if you can do this online chemical processing  ",
+      "start": 740.08,
+      "duration": 5.68
+    },
+    {
+      "text": "all the time then you can see then you can \nalso extract this file material all the time so  ",
+      "start": 745.76,
+      "duration": 4.08
+    },
+    {
+      "text": "therefore you you would have to have some scheme \nof of looking into how this is dealt with i don't  ",
+      "start": 749.84,
+      "duration": 4.88
+    },
+    {
+      "text": "think you can argue that molten salt reactors are \nmuch better in terms of avoiding the weapons use  ",
+      "start": 754.72,
+      "duration": 7.76
+    },
+    {
+      "text": "so molten salt reactors amazing potential safer \nsmarter the question isn't can we build them we  ",
+      "start": 763.92,
+      "duration": 6.32
+    },
+    {
+      "text": "already have the question is why aren't we \nshould probably also mention there are some  ",
+      "start": 770.24,
+      "duration": 4.32
+    },
+    {
+      "text": "challenges as why why they are not everywhere \ntoday because you have to you have to have  ",
+      "start": 774.56,
+      "duration": 3.76
+    },
+    {
+      "text": "materials that can handle these hot Salts and \nyou also need to have a whole supply chain of  ",
+      "start": 778.32,
+      "duration": 4.48
+    },
+    {
+      "text": "fuel in this form that doesn't exist today in \nthe same way that it does for solid state fuels  ",
+      "start": 782.8,
+      "duration": 5.36
+    },
+    {
+      "text": "I mean there we have factories and supply chains \nand all these things are in base what to do with  ",
+      "start": 788.16,
+      "duration": 4.72
+    },
+    {
+      "text": "the fuel afterwards we have technologies for \nhow to putting them into casks and and so on  ",
+      "start": 792.88,
+      "duration": 5.6
+    },
+    {
+      "text": "i also want to mention the Molten Salt Reactors \nhave never been used in an industrial scale so  ",
+      "start": 798.48,
+      "duration": 4.8
+    },
+    {
+      "text": "not enough resources has been allocated to the \ntechnology and so it isn't cost effective yet.",
+      "start": 803.28,
+      "duration": 16.16
+    }
+  ],
+  "audio_verified": false
+}

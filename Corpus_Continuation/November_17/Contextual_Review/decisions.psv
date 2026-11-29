@@ -1,0 +1,127 @@
+# shortlist|first cue|last cue|codes|case-specific rationale
+134|0:02|0:16|SEC SAFE|Names extreme weather and offsite-power loss as external contributors to reactor safety risk.
+134|0:20|1:25|SEC SAFE RAT|Contrasts incremental wind loading with a flood-wall threshold to justify attention to cliff-edge failures. Heights are illustrative.
+134|1:29|2:35|SEC SAFE EXP RAT|Invokes the speaker's risk-analysis practice and explains why a generating station can depend on grid power during an emergency despite diesel backup.
+134|2:39|4:28|SEC SAFE RAT|Distinguishes weather hazards from the wider external-event category and links changes in frequency and severity to risk analysis. Rain percentages are hypothetical.
+136|0:04|0:25|PUB AUTH RAT|Cites the Joint Review Panel's specific 2011 assessment as the procedural basis for continued validity, subject to the project remaining within the reviewed scope.
+143|0:09#2|0:42|ECON RAT|Presents AI as a means of reducing reactor design delays through better information flow while retaining human involvement. No measured acceleration is supplied.
+149|0:04|0:20|CARB SAFE RAT|Frames nuclear power as a response to climate change with long-run protection of people and environment as a parallel requirement.
+149|0:31|0:47|WASTE EMP EXP|Describes firsthand corrosion research on both sides of a used-fuel container to estimate service life. Results are absent.
+149|0:51|1:16|SAFE EMP EXP RAT|Describes replicating core conditions to study deformation and fracture, then connects component-life estimates to preventive replacement.
+151|0:00|0:16|WASTE REL RAT|Rejects the dump label as a way of describing managed waste and connects the issue to a claim about dependable electricity. Clean is left generic here.
+151|0:16|0:32|WASTE NUM RAT|Uses the approximate footprint and height of a football-field stack to make the national spent-fuel inventory tangible.
+151|0:36|0:41|WASTE SAFE NUM RAT|Uses asserted decades of past management to support the claim of safety.
+153|0:00|0:38|WASTE RAT|Rebuts longevity as a uniquely nuclear objection by comparing disposal and persistence of nondecaying hazardous metals.
+153|0:39|0:56|WASTE SAFE ECON RAT|Argues that licensing and containment criteria limit impacts and describes the repository as safe and economical. Sustainability is asserted for disposal, with no overall nuclear stance code.
+156|0:22|0:41|BIO|Peterson frames the site as protected sagebrush habitat. Area and date supply background, with no evidence of impact yet.
+156|0:47|1:22|BIO EMP NUM RAT|McPherson describes annual sampling across media, independent analysis and reported similarity to natural conditions to support the site-impact claim.
+156|1:24|2:05|BIO EMP RAT|Wildlife surveys and external observations are used to substantiate the reported absence of impact at this lab site. Generalization to commercial reactors is unwarranted.
+157|0:00|0:26|CARB AUTH|Invokes Auchincloss's statement to support fossil replacement as a route to net zero. Distinguish attributed remarks from Hayes's elaboration.
+157|0:27|1:21|LAND CARB NUM RAT|Compares land and upstream material needs under an equal-energy substitution, then acknowledges solar and nuclear operational greenhouse-gas similarity. Caption area referents need audio and visual checking.
+157|1:23|2:12|CARB LAND NUM RAT|Expands the comparison beyond power to industrial heat and transport, using shares of fossil use as a warrant for the land and material argument.
+157|2:14|2:32|CARB NUM AUTH RAT|Appeals to successive administrations to warrant a fivefold expansion for net zero.
+157|2:32|2:54|LAND SUST RAT|Separates renewability from environmental impact through the biofuel example and explicitly evaluates nuclear as sustainable on a small-footprint basis.
+160|0:07|0:17|CARB|The answer calls on future energy systems to account for carbon. The recorded reply does not develop the nuclear and renewable complementarity promised by the title.
+162|0:00|0:09|CARB RAT|Defends low emissions within a lifecycle boundary including mining, construction, operation and decommissioning.
+162|0:11|0:14|CARB RAT|Makes zero emissions conditional on electrification of the upstream and downstream processes. It is a condition on emissions, with no overall sustainability position.
+165|1:33|2:07|SAFE RAT|Connects controlling criticality to preventing overheating and core damage.
+165|2:13|2:35|SAFE UNC RAT|Explains passive drainage in a molten-salt design, then identifies corrosion as a commercialization limitation.
+165|2:42|2:52|SAFE RAT|Explains beam-driven subcritical operation and why turning the beam off limits runaway fission.
+165|2:56|3:33|SAFE NUM|Attributes design specifications and claimed operating lifetime to Ampera. They are proposed specifications.
+165|3:38|4:34|ECON UNC RAT|Separates a missing company explanation from the speaker's neutron-source inference and assesses the investment in light of a suspected yield shortfall.
+165|4:38|5:07|ECON NUM UNC|Distinguishes a startup's target date and likely output scale from the speaker's qualified assessment of feasibility.
+165|5:12|5:18|WASTE RAT|Frames radioactive waste consumption as an additional use for the design.
+165|5:31|5:42|SAFE ECON UNC RAT|Safety promise is explicitly separated from uncertainty about size and cost.
+166|0:00|0:14|SAFE EMP RAT MYTH|Recounts the reported object blockage and Fermi 1 meltdown as a warning that supports exclusion of foreign material. Caption spelling needs audio check.
+166|0:16|0:41|SAFE EXP RAT|Uses descriptions of present-day worker procedures, barriers and paired closeout inspections to show how the hazard is managed.
+175|0:00|0:18|SAFE JUST UNC|Raises a recognizable repository-warning problem across generations, then explicitly speculates about future detectors. Opening speaker turn needs verification.
+175|0:21|0:33|SAFE WASTE RAT|Distinguishes decay of reported fission products from the uranium framing. Recognizer garbles names in this cue range.
+175|0:38|0:54|JUST SAFE RAT|Proposes pictograms and instructs potential visitors to use local radiological controls. The imagined visitors illustrate a communication design problem.
+178|0:22|0:45|CARB WASTE SAFE NUM RAT|Narrator sets a projected national power share and generation benefit against interim spent-fuel risks.
+178|0:47|1:19|WASTE SAFE BIO NUM RAT|Connects isolation depth and timescale to decay and to preventing exposure pathways for ecosystems and people.
+178|1:24|2:04|WASTE EMP RAT|Uses mapped fractures and specific engineered barriers to explain water and microbe control. Copper durability is explicitly Posiva's claim.
+178|2:08|2:49|WASTE JUST AUTH RAT|Narrator invokes experts to explain contrasting siting outcomes through engagement, municipal veto rights and local benefits.
+178|2:52|3:08|WASTE JUST RAT|Contrasts access to political veto points with US repository opposition. Keep the senator's opposition distinct from the narrator's explanation.
+184|0:13|0:35|RAT|Argues that fear produces siting opposition and influences voting and political decisions.
+184|0:38|1:32|SAFE ECON RAT|Links quality assurance and a low build rate to costs and schedule, then describes the lack of research and learning as a reinforcing mechanism.
+184|1:32|2:22|CARB ECON UNC RAT|Identifies possible industrial and transport uses for low-carbon power and makes adoption depend on research and financing. Policy expectation is qualified.
+189|0:21|0:43|WASTE SAFE NUM RAT|Grades the waste stream by level and uses shares and decay estimates to distinguish disposal risks.
+189|0:45|1:06|WASTE NUM RAT|Compares estimated waste output at equal power and explains the difference through fuel concentration. Audio should resolve the malformed caption unit.
+189|1:06|1:30|WASTE SAFE NUM UNC|Separates early activity reduction from long times to reach an ore baseline and acknowledges longer-lived elements.
+189|1:30|1:39|WASTE LAND NUM RAT|Uses a numerical recycling claim to justify reduced disposal volume. By a fifth versus to a fifth merits source checking.
+189|1:41|2:14|WASTE SAFE RAT|Explains cooling, shielding and geological isolation before qualifying deployment with the continuing long-term planning burden.
+199|0:01|0:25|WASTE JUST AUTH RAT|Reporter contrasts legacy storage with a government-scientist proposal and frames local support as part of siting.
+199|0:28|0:43#1|JUST ECON RAT|An interviewee ties early engagement to local economic benefit. Identity remains unconfirmed.
+199|0:43#2|0:58|WASTE SAFE RAT|Reporter explains transport and engineered isolation mechanisms for the proposed site.
+199|1:00|1:16|WASTE JUST RAT|Identifies community assent as a condition for the planned repository rather than an engineering property.
+199|1:25|1:46|WASTE SAFE ECON RAT|A resident's purported geological concern and alternative-site comparison are distinguished from the reporter's setup. Speaker turn within segment requires audiovisual checking.
+199|1:50|2:18|WASTE JUST SAFE RAT|Report juxtaposes Finnish precedent, continued consultation and an agency representative's confidence in disposal technology. Do not infer shared stance across voices.
+200|0:00|0:10|WASTE SAFE ECON AUTH RAT|Uses a claimed National Academies position to warrant geological salt disposal for safety and cost.
+200|0:10|0:15|WASTE EXP|Invokes firsthand work at WIPP. Preserve the speaker's linkage without equating transuranic waste with commercial spent fuel.
+200|0:17|0:30|WASTE STD RAT|Frames Yucca Mountain opposition as public fear transmitted through political decisions and contrasts that explanation with scientific grounds.
+201|0:20|0:50|CARB WASTE SAFE RAT|Student presenter credits nuclear for climate mitigation while identifying waste and exposure concerns. Keep separate from verified scientist comparisons.
+201|1:05|1:37|WASTE JUST RAT|Links public opposition to the shelving of the Nevada site and distinguishes proposed interim storage from a permanent endpoint.
+201|1:42|2:32|WASTE SAFE JUST RAT|Explains the regulatory steps and where the public can raise concerns. This is procedural reporting, not an appeal for acceptance based on prestige.
+201|2:38|3:02|WASTE PUB RAT|Identifies draft safety and environmental analyses as the basis for the proposed licensing decision. The caption describes plans at the time of recording.
+202|0:00|0:19|WASTE SAFE UNC RAT|Treats risk tolerability as a benefits-versus-risk communication problem and expressly concedes residual risk.
+203|0:00|0:14|WASTE RAT|Explains transuranic waste by separating the physical appearance of discarded materials from plutonium contamination. Caption ends mid-thought.
+210|0:12|0:30|WASTE SAFE RAT|Concedes long hazard duration and justifies storage while presenting reuse as a way to reduce material treated as waste.
+210|0:32|0:53|WASTE SAFE RAT|Explains why cooling pools are used initially and why the fuel later moves to dry casks.
+210|0:56|1:31|WASTE SAFE EMP RAT|Contrasts political resistance to Yucca Mountain with reported environmental monitoring at a salt site. Treat the no-detection statement as the presenter's claim.
+210|1:33#2|2:10|WASTE LAND SEC RAT|Describes fuel recovery as reducing permanent waste and extending domestic supply, with policy as an asserted constraint.
+210|2:10|2:33|LAND REL NUM RAT|Uses land area per equal output, lifespan and claimed dependable production to justify the nuclear comparison.
+210|2:36|3:20|LAND BIO UNC RAT|Extends the accounting to water withdrawal, fish intake and thermal-discharge effects, with explicitly mixed possible effects on organisms.
+211|0:00|0:24|WASTE NUM RAT|Warrants claimed higher radioactive material from coal by throughput and trace radionuclides. Preserve differing waste categories and unknown denominator.
+211|0:27|0:38|WASTE SAFE CARB RAT|Contrasts asserted containment of spent fuel with the coal comparison and ends by invoking greenhouse gas production.
+216|0:08|0:46|WASTE ECON SAFE UNC RAT|Rejects launch disposal through legal, cost and release pathways. Hundreds of rockets is an illustrative scale assertion without an identified model.
+216|0:49|0:57|WASTE SAFE AUTH|Appeals to a broad scientific consensus for geological disposal relative to space launch.
+217|0:49|1:19|UNC EMP|Defines an inventory gap and introduces the observation mission designed to address it. General mixed-origin radioactive-waste context.
+217|1:25|2:24|EMP NUM UNC AUTH|Describes sonar and camera observations, attributes estimates to CNRS via coverage and explicitly leaves the leaked material unidentified. Mixed waste origin.
+217|2:29|2:49|EMP UNC|Distinguishes observed container deterioration from pending measurement of radiological release.
+217|2:55|3:23|WASTE UNC RAT|Explicitly distinguishes laboratory and industrial material from power-plant waste. Half-life speculation must remain attributed.
+217|3:28|3:47|BIO UNC RAT|Discusses dilution versus bioaccumulation as conditional pathways. Mixed waste origin requires separate eligibility review.
+220|0:09|0:24|REL CARB RAT|Uses firm supply to explain a complementary role alongside intermittent generation. Last phrase is garbled.
+220|0:26|0:38|ECON JUST MORAL RAT|Justifies the clean energy transition through the distribution of long-lasting, well-paid jobs.
+220|0:41|0:56|SEC RAT|Links domestic and allied supply to lower exposure to disruptions.
+220|1:27|2:01|SAFE RAT|Compares full-lifecycle worker and public risks and appeals to an unspecified body of studies. Study names are absent.
+220|2:08|3:00|SAFE RAT|Uses cross-industry learning and layered emergency cooling as the explanation for confidence in future performance.
+220|3:08|3:32|SAFE RAT|Connects operating experience to advanced fuels and explains passive systems using gravity and convection.
+224|0:08|0:25|WASTE ECON RAT|Identifies needed recycling infrastructure and compares two named facility precedents, with stronger protection as a design objective.
+224|0:27|0:49|ECON WASTE NUM UNC RAT|Explicitly labels the cost bracket as a personal estimate and connects the expenditure to recovering energy from fuel otherwise sent to a repository.
+229|0:00|0:30|ECON CARB STD RAT|Justifies affordability as a scale condition for decarbonization and defines the LCOE comparison boundary.
+229|0:30|0:49|ECON UNC RAT|Contrasts trends and projected prices with a caveat about variability. The described figure and projection basis are not identified by captions.
+229|0:51|1:31|ECON SAFE RAT|Contrasts learning and standardization with small supply chains and regulation while recognizing the purpose of safety rules.
+229|1:33|2:20|ECON CARB NUM UNC RAT|Compares build times and ranges while flagging unreliable coal data, then relates lead times to climate planning.
+229|2:20|2:34|ECON NUM RAT|Uses comparative operating lifetimes to qualify a decision based solely on construction time.
+249|1:09|1:44|REL ECON RAT|Paterson contrasts grid integration costs with a claimed fleet effect through parallel builds and supply chains.
+249|1:46|2:50|ECON REL STD RAT|Uses the train-versus-bicycle analogy to challenge asset-cost comparisons that ignore delivered system reliability. Analogy supports a mechanism, with no narrative stance code.
+249|3:32|4:03|BIO LAND JUST RAT|Contrasts reported habitat disturbance with repowering coal sites and potential community benefit.
+249|4:06|4:45|ECON NUM RAT|Uses a projected Canadian SMR construction time to dispute schedule objections in Australia. It is projected and transported between contexts.
+249|4:50|5:26|REL LAND RAT|Claims siting and weather vulnerability of alternatives affect the infrastructure comparison.
+263|0:18|0:59|SAFE SEC AUTH RAT|Lyman uses the IAEA director's assessment and historical design comparison to explain wartime vulnerability despite modifications.
+263|1:22|2:30|SAFE SEC UNC RAT|Qualifies accident possibility and traces attack, barrier weakness, cooling failure and offsite-power loss to potential radiological release.
+263|2:47|3:49|SAFE SEC UNC RAT|Distinguishes inspector presence as deterrence from legal authority and explains restricted access and observation limits.
+281|0:00|0:43|PUB AUTH SAFE NUM RAT|Invokes a UN lifecycle assessment for comparative cancer claims and attributes the difference to upstream chemical requirements.
+281|0:45|1:14|CARB LAND RAT|Generalizes from claimed emissions, mining and land metrics to a comparative environmental judgment.
+281|1:17|1:49|SAFE ECON PUB AUTH RAT|Uses lifecycle authority to frame cost and schedule as trade-offs with health and environmental performance. The scope of the speaker's broad claim needs checking against the report.
+282|0:00|0:12|SAFE|Explains emergency shutdown controls and cover. The button claim is bounded to this procedure.
+282|0:24|0:34|SAFE NUM RAT|Links rod insertion to interruption of fission and gives a shutdown time. No claim about removing decay heat.
+284|0:00|0:20|SAFE|Replayed witness segment describes deteriorating confinement and its replacement. Attribute to inserted video, separate from Folse's correction.
+284|0:22|0:51|SAFE NUM UNC STD RAT|Folse disputes uranium as the principal hazard using isotope half-lives, acknowledges residual isotopes and justifies a relative safety judgment without asserting permanence.
+295|0:06|0:28|SAFE STD RAT|Challenges the source video's visual evidence by disputing that the shown units are nuclear. Verify the visual cue before treating the claim as corroborated.
+297|0:00|0:10|CARB NUM RAT|Estimates reactor scale for electricity and limits the estimate to the grid.
+297|0:10|0:39|CARB NUM UNC RAT|Expands the boundary to industrial heat and supplies a revised approximate estimate. The source gives no formal model.
+215|1:55|2:44#1|LAND REL SAFE SEC RAT|Separates cooling-water generation outages from the safety question posed by operating previously licensed plants longer in a changed climate.
+215|3:30|4:07|EMP NUM STD RAT|Uses different observed regional and site-scale warming rates to challenge global averages as suitable local exposure measures.
+215|4:11|4:35|SAFE SEC RAT|Distinguishes adaptation at initial design from the mismatch between original design assumptions and lifetime extension.
+215|7:01|8:10|MOD NUM UNC STD SEC RAT|Qualifies global warming estimates with site differences and shows how the extreme-temperature projection alters the relevance of mean temperatures to local safety evaluation.
+215|8:13|9:39|SEC MOD PUB NUM UNC RAT|Compares IPCC scenario figures with a named study extrapolation and explains the unresolved ice-sheet processes behind divergent sea-level results.
+215|9:44|10:10|SEC LAND SAFE RAT|Identifies a coastal-design mismatch and explains why seawalls alone would omit cooling-water and effluent discharge constraints.
+215|11:17|12:08|SAFE SEC NUM RAT|Uses proportions of hazard categories affected by climate change to argue for broad hazard reassessment.
+215|12:11|13:07|SEC SAFE RAT|Uses mapped regional trends to show why heat and drought exposure should be considered at the site level.
+135|21:00|21:42|WASTE SAFE RAT|Distinguishes geological isolation from elimination and frames contact with the biosphere as a long-term hazard.
+135|21:44|22:18|WASTE RAT|Uses a claimed difference in materials to contrast wastes from reactor fuel and solar installations. The isotope and element distinction merits audio checking.
+135|35:22|36:11|RAT|Traces a civil enrichment program to dual-use capability without equating capacity with weapons acquisition. Record proliferation as a separate memo because the current codebook has no dedicated code.
+135|39:48|40:15|UNC RAT MYTH|Uses a training and return narrative to illustrate the longer-term capability pathway while explicitly qualifying weapons-program intent.
+135|40:17|40:48|RAT|Offers overlapping civilian and military institutional mandates as a distinct mechanism. Claims about national agencies and budgets remain attributed to the speaker.
+

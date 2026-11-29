@@ -1,0 +1,1008 @@
+YouTube transcript
+Video ID: 0msIffLz2U0
+Language: en
+Captions: auto-generated
+
+[0:00] our next speaker uh he's here today with
+[0:03] us adity verma
+[0:05] she is a research scientist at the
+[0:08] university of michigan and a visiting
+[0:10] scholar at the harvard kennedy school
+[0:11] belfor centers project on managing the
+[0:14] atom
+[0:15] but she's also an incoming upcoming
+[0:17] assistant professor in the department of
+[0:19] nuclear engineering and radiological
+[0:20] sciences at the university of michigan
+[0:24] idt is broadly interested in how nuclear
+[0:27] technology
+[0:28] specifically and complex system more
+[0:30] broadly
+[0:32] and their institutional infrastructures
+[0:33] can be designed in more just equitable
+[0:36] and participatory ways that are
+[0:38] epistemically inclusive
+[0:40] of both lay and expert perspectives
+[0:43] aditi holds a phd in nuclear science and
+[0:45] engineering and also an undergraduate in
+[0:47] nuclear science and engineering
+[0:49] from mit
+[0:54] all our speakers today have
+[0:57] received the legacy lord award but adity
+[0:59] and i look forward forward to receiving
+[1:01] that award many years from now
+[1:04] thank you for coming editing
+[1:06] the floor is yours
+[1:09] [Applause]
+[1:13] thank you sebastian uh i it seems i have
+[1:16] big
+[1:17] shoes to fill relative to who i am
+[1:21] sharing
+[1:22] the the floor with as it were
+[1:25] um
+[1:26] let's see
+[1:27] get myself situated
+[1:32] all right so
+[1:35] oh do you want do you want this all
+[1:37] right
+[1:47] all right so hello everyone it's a
+[1:49] pleasure to be here in person with all
+[1:52] of you i think this is one of my first
+[1:55] in-person uh covered conference post
+[1:57] covet or wherever we are now in this
+[1:59] world
+[2:00] conferences um thank you sebastian for
+[2:02] organizing this session
+[2:04] uh it's a pleasure to be on this panel
+[2:06] with aman and ed
+[2:08] uh i wish that we could have
+[2:11] sort of an interaction interactive
+[2:13] discussion uh across the three of us and
+[2:15] maybe
+[2:16] maybe we'll have time for that yet
+[2:19] so i really want to talk about today
+[2:22] about sort of a different set of
+[2:24] considerations i want to talk about
+[2:26] equity
+[2:27] environmental justice and governance
+[2:29] constraints on the expansion of nuclear
+[2:31] energy
+[2:33] and
+[2:34] uh you know sort of contrary to what
+[2:37] ramana has been
+[2:39] telling us uh i agree with many of the
+[2:41] points that he makes and perhaps i'll
+[2:43] come back to this at the end if i have
+[2:45] time
+[2:46] uh sort of contrary to many of the
+[2:48] points that ramana just made
+[2:51] there is
+[2:52] nevertheless this growing uh enthusiasm
+[2:56] about the role
+[2:58] for nuclear energy in our low carbon
+[3:01] energy future and many
+[3:03] policy makers and technology developers
+[3:06] are starting to think of nuclear energy
+[3:09] as potentially a critical contributor to
+[3:11] our low carbon energy systems
+[3:15] and many technology developers are
+[3:17] working with a growing sense of urgency
+[3:19] to develop some of these new nuclear
+[3:21] energy technologies
+[3:23] but
+[3:24] what i think is often overlooked is that
+[3:27] the previous generation of nuclear
+[3:29] technologies
+[3:30] actually created a range of inequities
+[3:33] and environmental justice issues
+[3:35] and they really also remain mired in
+[3:38] governance challenges which have to be
+[3:40] resolved
+[3:41] if these technologies are to play a part
+[3:44] in our energy future and so i really
+[3:45] want to reflect on those equity
+[3:48] environmental justice and governance
+[3:50] issues
+[3:50] and then if i have some time at the end
+[3:52] i'll come back and address some of the
+[3:53] things that zamana said as well
+[3:56] so
+[3:57] is this clear or should i take off my
+[3:58] mask i see some of you wearing
+[4:01] awesome if you are not can i take it off
+[4:03] all right
+[4:05] okay i i don't want to offend or but
+[4:08] anyone at risk i've been tested
+[4:10] so in my work i really seek to
+[4:12] understand these issues of equity
+[4:15] and environmental justice and governance
+[4:17] from a design perspective i study how
+[4:19] designers
+[4:20] make decisions in the early foundational
+[4:23] stages of design
+[4:25] and as you can see here since the
+[4:26] mid-1980s there have been 136
+[4:30] reactor design projects that have been
+[4:32] active around the world and the
+[4:34] designers of these reactors have been
+[4:36] working in a variety of settings really
+[4:38] national labs universities large
+[4:40] companies startups sometimes
+[4:43] combinations of all of these entities
+[4:45] and they've been designing really a
+[4:47] range of reactors both large and small
+[4:51] that are based on a number of
+[4:52] technologies and ramana mentioned some
+[4:54] of them just now in his remarks
+[4:56] and my dissertation work actually was a
+[4:58] study of contemporary french and
+[5:00] american reactor design practices across
+[5:02] 27 american and five french reactor
+[5:05] design projects and i'll come back to
+[5:07] why that matters
+[5:08] so
+[5:09] nuclear reactor design in most
+[5:11] engineering textbooks is described as an
+[5:14] analytical process of identifying the
+[5:17] big design problem breaking it up into
+[5:20] its constituent paths and solving those
+[5:23] parts analytically
+[5:24] but for those of you perhaps there are
+[5:26] some of you in the room who've designed
+[5:28] things design is also fundamentally a
+[5:31] social
+[5:32] endeavor
+[5:33] who designs how they frame design
+[5:36] problems what tools they design with
+[5:39] what values and perspectives
+[5:42] they bring to the table
+[5:43] all of those things matter and it is
+[5:46] possible to systematically
+[5:49] explore these questions to improve
+[5:51] design practice improve design pedagogy
+[5:54] and also improve policy making
+[5:57] and indeed there is a tradition of
+[5:59] studying design in this way and if you
+[6:01] have copious free time over the summer i
+[6:04] i recommend these uh books to you
+[6:06] there's really a tradition of studying
+[6:08] design uh in this way in the sociology
+[6:11] and history of technology uh fields as
+[6:14] well as uh the design research
+[6:16] scholarship and in my work i tend to
+[6:17] draw on these
+[6:19] different bodies of work and contribute
+[6:20] to them
+[6:22] but really so what can studying design
+[6:25] a technology design tell us about
+[6:27] governance equity and environmental
+[6:29] justice constraints
+[6:31] so
+[6:31] typically when a new technology is
+[6:34] created
+[6:36] those who develop or assess the
+[6:38] technology
+[6:39] carry out a range of technical
+[6:42] economic
+[6:44] and even strategic assessments depending
+[6:46] on what the technology is and these are
+[6:48] certainly very important frames of
+[6:51] analysis
+[6:52] but an unfortunate consequence of
+[6:55] relying solely on these techno-economic
+[6:58] strategic assessments
+[7:00] is that they often strip technologies of
+[7:04] the historical the social the
+[7:06] environmental the cultural context in
+[7:10] which they are created
+[7:12] and as a result
+[7:14] inequities can sometimes intentionally
+[7:17] or unintentionally become embedded in
+[7:20] these technologies
+[7:21] and even propagated to future
+[7:23] generations
+[7:25] but uh there are systematic ways to
+[7:27] uncover those inequities preemptively
+[7:30] but also repetitively
+[7:33] by asking really a different set of
+[7:35] questions
+[7:37] and these are really questions about
+[7:40] who gets to be a designer
+[7:42] who do we design for and with
+[7:45] how do we scope and frame design
+[7:48] problems
+[7:49] what values are embedded in the
+[7:52] technologies that we are designing uh
+[7:54] how are the different sites of
+[7:56] development of these technologies
+[7:58] impacted
+[8:00] by the development of those technologies
+[8:02] and finally how do we make decisions
+[8:04] about the governance
+[8:05] of these technologies
+[8:08] now
+[8:11] the very notion
+[8:13] of what technology is is of course quite
+[8:16] nuanced because technologies can span
+[8:19] many scales from the underlying
+[8:23] physical or scientific concept that
+[8:25] underpins the technology to a simple
+[8:27] artifact that might be based on it to
+[8:30] a complex system
+[8:33] to a socio-technical system and then an
+[8:35] entire industrial
+[8:37] sector or ecosystem if you will
+[8:41] and so we really should wherever
+[8:43] possible ask the questions that i've
+[8:45] just laid out across these different
+[8:47] technological skills
+[8:50] and we're starting to do that now in in
+[8:52] many sectors i think
+[8:56] so it's especially important to ask
+[8:58] those questions uh across these
+[9:01] different technological scales in the
+[9:03] context of nuclear
+[9:04] uh technology development because there
+[9:06] is a significant
+[9:09] design paradigm shift underway in the
+[9:12] nuclear sector if you will so nuclear
+[9:14] reactors have long been designed as
+[9:17] these large gigawatt scale
+[9:20] light water reactors that were grid
+[9:22] scale sources of power and ramana was
+[9:24] telling us about these you know these
+[9:26] other reactors which particularly in the
+[9:28] recent past have been prone to cost uh
+[9:31] and and sort of time overruns in their
+[9:32] construction
+[9:34] but now uh we are starting to see
+[9:38] a shift in the design paradigm if you
+[9:40] will to these smaller small modular uh
+[9:44] even micro and nano reactors which are
+[9:46] intended is off the grid uh
+[9:49] community scale sources of heat and
+[9:51] electricity and as ramana rightly
+[9:53] pointed out many of these
+[9:55] or really all of these at this moment in
+[9:57] time are paper reactors they are yet to
+[9:59] be built
+[10:00] so
+[10:02] nevertheless these new reactor
+[10:04] technologies that are under development
+[10:06] they signal a shift in our design
+[10:08] paradigm
+[10:09] and if that design paradigm is
+[10:12] recognized uh or if
+[10:14] we want it to be sort of if we want that
+[10:17] design paradigm
+[10:19] to sort of be the
+[10:21] dominant one our
+[10:23] design practices and the ethical
+[10:25] underpinnings of our field also have to
+[10:27] change along with the changes in the
+[10:30] technological designs themselves
+[10:33] and so
+[10:34] i'd like us to revisit some of these
+[10:36] questions in the context of reactor
+[10:38] design
+[10:39] and
+[10:40] much of what i'm about to say may sound
+[10:42] like an indictment but it is
+[10:45] spoken in in a spirit of constructive
+[10:48] critique
+[10:49] um
+[10:50] so
+[10:51] from the 1950s to the early 2000s there
+[10:54] were really two main reactor design
+[10:57] companies in the us and the lead design
+[11:00] the lead designers of these reactors in
+[11:03] these companies were really men who rose
+[11:05] through the ranks of these companies
+[11:08] over the trajectories of their careers
+[11:11] but now
+[11:12] with the emergence of many university
+[11:14] and even startup based reactor design
+[11:17] teams the lead designers are often
+[11:19] younger
+[11:20] sometimes fresh out of graduate school
+[11:23] but they are still predominantly men and
+[11:26] they're still predominantly white and
+[11:28] many of these are my colleagues and
+[11:31] friends and i don't mean to malign them
+[11:32] but it's just a statement of fact
+[11:35] now
+[11:36] the making of design decisions by this
+[11:39] narrow demographic
+[11:41] is now a problem because the reactors
+[11:44] that are being now designed
+[11:46] they're not being designed by large
+[11:48] companies for other large companies that
+[11:50] are electric utilities they're actually
+[11:52] being designed for communities or to be
+[11:54] cited in and around communities often
+[11:57] communities of color
+[11:58] and those community perspectives are
+[12:00] actually needed but missing uh from the
+[12:03] design process
+[12:05] and increasingly uh designers including
+[12:08] ones that i often talk to they recognize
+[12:10] this as being a problem
+[12:13] so
+[12:14] one such example of a community whose
+[12:17] perspective
+[12:18] is missing from the design process
+[12:21] is this one it's
+[12:22] in fact one of many surprisingly perhaps
+[12:26] that are interested in nuclear energy
+[12:29] and i think this is in some ways
+[12:32] surprising because these are communities
+[12:33] that have lived adjacent to nuclear
+[12:36] facilities to doe facilities uh for many
+[12:39] years
+[12:39] and
+[12:40] and they are aware of the risks and
+[12:42] benefits perhaps more than many other
+[12:44] communities so it's
+[12:45] it's a it's surprising and in fact i
+[12:47] think it's it's sort of a form of
+[12:49] paternalism to say that you should not
+[12:51] want nuclear energy i think these
+[12:52] communities should
+[12:53] be given the opportunity to decide um
+[12:56] having been informed anyway that was a
+[12:57] bit of a digression now there are many
+[13:00] such communities including this one
+[13:02] that are interested in nuclear energy
+[13:04] and this is the community of galena uh
+[13:07] in alaska this is a predominantly
+[13:09] northern indigenous community that's
+[13:11] located
+[13:12] 270 miles west of fairbanks and in
+[13:16] galena electricity is produced via
+[13:19] diesel generation
+[13:21] and it's expensive and carbon intensive
+[13:24] and the diesel that is used to generate
+[13:26] this electricity is shipped to galena
+[13:28] during a very narrow seasonal window and
+[13:31] so there really is an energy security
+[13:32] problem if you will in galena on a
+[13:34] community scale
+[13:36] so galena as a community has expressed
+[13:39] interest in nuclear energy since 2004
+[13:42] and its residents want to have a say in
+[13:44] the technology
+[13:46] design and the facility design and
+[13:48] development process
+[13:50] but as i've been saying uh the
+[13:52] perspectives of communities like galena
+[13:54] are not currently represented
+[13:57] in the design process of nuclear or for
+[13:59] that matter any energy technologies and
+[14:02] this is sort of a glaring
+[14:04] problem that we should be trying to
+[14:06] solve and that i
+[14:07] it's sort of it's the work that i hope
+[14:09] to do in the future
+[14:11] uh so
+[14:12] now
+[14:13] you know when reactor designers set out
+[14:16] to design a new system
+[14:19] instead of thinking about
+[14:21] what energy problem they're trying to
+[14:22] solve and whose energy problems are
+[14:24] trying to solve
+[14:26] instead of doing that when setting out
+[14:28] to design a new system reactor designers
+[14:31] especially those who've been working in
+[14:33] large companies
+[14:35] they tend to start their design work
+[14:39] with sort of the immediate selection of
+[14:41] a type of technology and a type of
+[14:43] reactor design
+[14:45] and then they go on to develop that
+[14:46] design further and this is generally
+[14:48] because the companies where a lot of
+[14:50] this design work has been done until the
+[14:51] recent past they have multi-decadal
+[14:53] histories of design
+[14:55] and they have these vast design archives
+[14:57] and it's easy to sort of take something
+[14:59] off the shelf and develop it further and
+[15:01] i think i've sort of made it quite
+[15:03] obvious why that is problematic and i've
+[15:05] seen this repeatedly across the design
+[15:07] projects that i've studied in my work
+[15:10] now
+[15:11] low carbon energy sources of the future
+[15:14] if they are to be designed equitably and
+[15:16] as you can guess i think they have to be
+[15:18] designed equitably because
+[15:20] now we're talking about community scale
+[15:22] sources of heat and electricity
+[15:24] these low carbon uh energy sources of
+[15:27] the future they really have to be
+[15:28] designed with the perspectives of the
+[15:31] host communities in mind and that isn't
+[15:34] happening yet it's not happening in the
+[15:36] nuclear world it's really it's not
+[15:37] happening anywhere
+[15:40] now another set of issues uh or
+[15:42] questions have to do with how the sites
+[15:44] of development are impacted
+[15:47] and we really have to be cognizant of um
+[15:51] not just where of the sites where the
+[15:53] technology is built but also the sites
+[15:56] from which resources are extracted from
+[16:00] for developing or building the
+[16:01] technology
+[16:03] and and really understand how those
+[16:04] sites are impacted so
+[16:06] historically uranium mines nuclear waste
+[16:09] disposal sites and even large research
+[16:11] facilities
+[16:13] such as the national labs in the u.s
+[16:16] they've been cited on indigenous lands
+[16:18] with little to no compensation for these
+[16:21] communities
+[16:22] often force displacements and in many
+[16:25] cases
+[16:26] disproportionate health burdens that
+[16:28] have been born by these communities so
+[16:31] these are examples of past harms that
+[16:34] really have to be repaired if if we are
+[16:37] to have some sort of future and
+[16:39] sebastian actually has done very
+[16:41] important work in this regard in in the
+[16:43] area of nuclear weapons testing so i'm
+[16:44] doing a plug for your wonderful book
+[16:46] which i hope you brought me a copy of
+[16:50] now a next question uh to ask here
+[16:55] is about how we make decisions about the
+[16:58] governance of these technologies i'm
+[17:00] just going through the list of questions
+[17:02] that i laid out in the beginning
+[17:06] how do we make decisions about the
+[17:07] governance of these technologies and
+[17:10] what are the underlying
+[17:13] epistemological
+[17:14] foundations or the analytical cultures
+[17:17] if you will
+[17:19] that undergird these governance
+[17:21] decisions and so here
+[17:24] the notion of an analytical monoculture
+[17:28] is particularly helpful and this is an
+[17:30] idea that i borrow from the sociology of
+[17:33] science
+[17:34] studies
+[17:35] so let me step back and and explain what
+[17:38] i mean by that so analytical
+[17:41] monocultures are created when
+[17:44] expert behavior and analysis
+[17:48] comes to be structured by an identical
+[17:51] set of norms and conceptual grids
+[17:54] and analytical monocultures are
+[17:56] especially dangerous under conditions of
+[17:59] uncertainty
+[18:00] when there are high correlations in
+[18:03] emergent errors that can lead to
+[18:05] system-wide instability and complex
+[18:08] technologies including nuclear reactors
+[18:11] but there are many other examples of
+[18:13] sort of complex socio-technical systems
+[18:16] are exactly the types of technologies
+[18:19] in which you do not want these
+[18:21] analytical monocultures to exist and you
+[18:24] do not want analytical monocultures to
+[18:26] inform
+[18:27] how those technologies are operated and
+[18:29] governed
+[18:31] so
+[18:32] these ideas about the need for avoiding
+[18:35] analytical monocultures and creating
+[18:39] epistemic plurality if you will
+[18:42] are really echoed in studies of law and
+[18:45] more broadly the political science
+[18:48] literature
+[18:49] that calls for a plurality of
+[18:52] institutional forms and their normative
+[18:54] underpinnings but these ideas have
+[18:57] unfortunately found little to no
+[19:00] traction within academic
+[19:02] and practitioner science and engineering
+[19:05] yet another
+[19:06] personal mission of mind for the future
+[19:10] so
+[19:12] in the in the nuclear world the
+[19:14] beginnings of the
+[19:16] analytical monoculture of nuclear safety
+[19:19] can really be traced to the 1970s when
+[19:23] psychometric studies of risk such as the
+[19:26] one on
+[19:27] the right oops what just happened
+[19:31] all right let me see if i can
+[19:36] okay so in the nuclear world the
+[19:39] beginnings of the analytical monoculture
+[19:42] uh can really be traced to the 1970s
+[19:45] when these psychometric studies of risk
+[19:48] they found that the public's ways of
+[19:50] thinking about risk and safety were
+[19:53] often
+[19:54] affective and they overweighted
+[19:56] consequence and neglected probability
+[20:00] and building on these findings this
+[20:02] author chauncey star and many others who
+[20:05] came after him
+[20:06] they effectively proposed two parts
+[20:09] forward for the development of nuclear
+[20:12] energy technologies specifically but
+[20:14] complex technologies broadly
+[20:17] they said that the designs of these
+[20:19] technologies would either have to be
+[20:20] significantly safer
+[20:23] in order for these technologies to
+[20:24] secure social license if you will
+[20:28] or that experts
+[20:30] in these different fields could continue
+[20:32] on with their practices and choices but
+[20:35] in but they would have to educate the
+[20:37] public um about the benefits of these
+[20:39] technologies
+[20:40] very paternalistic
+[20:42] nuclear engineering and many other forms
+[20:45] of engineering unfortunately adopted the
+[20:47] latter approach
+[20:48] and and they created
+[20:50] these analytical monocultures of risk
+[20:53] and safety surrounding these
+[20:55] technologies
+[20:57] and
+[20:58] eventually both academic and
+[21:00] practitioner nuclear engineers
+[21:02] increasingly sort of solidified this
+[21:05] analytical monoculture
+[21:07] they built these quantitative
+[21:09] conceptualizations of risk
+[21:11] they devalued the public's often more
+[21:15] nuanced and complicated understandings
+[21:17] of risk which were hard to quantify
+[21:21] and this monoculture of safety was built
+[21:24] into the very tools that nuclear
+[21:26] engineers use
+[21:28] to think about and evaluate safety and i
+[21:31] don't know if those of you in this room
+[21:32] are familiar with these tools but i'm
+[21:34] referring to probabilistic risk
+[21:35] assessments
+[21:36] so increasingly these probabilistic risk
+[21:40] assessments have come to be used not
+[21:42] just by the designers of reactors but
+[21:45] also by
+[21:47] nuclear safety regulators who are
+[21:49] charged with the governance of these
+[21:50] technologies
+[21:52] and slowly over time the nuclear sector
+[21:54] as a whole has come to view the public's
+[21:57] ways of thinking about risk as
+[21:59] illegitimate and irrational
+[22:03] and these mono cultures of safety have
+[22:05] in fact been
+[22:07] institutionalized on both a regional and
+[22:10] international scale in what is often
+[22:12] referred to as this global nuclear
+[22:14] safety regime which includes a complex
+[22:17] web of intergovernmental organizations
+[22:20] treaties and conventions that sometimes
+[22:22] have overlapping mandates and so in my
+[22:24] work i i really examined this
+[22:27] monoculture of safety and
+[22:30] being a nuclear engineer of the work
+[22:32] this work for me really began with a
+[22:33] sort of hunch
+[22:35] that are implicit and uncodified ways of
+[22:38] thinking about risk and safety as
+[22:40] engineers and as designers are much more
+[22:42] nuanced and complicated than these
+[22:45] simplistic stories that we've been
+[22:46] telling ourselves and which we keep
+[22:47] perpetuating through our policies our
+[22:50] practices and pedagogy
+[22:52] now analytical monocultures are
+[22:55] especially problematic because they
+[22:56] prevent us from learning uh effectively
+[22:59] from incidents and accidents
+[23:01] uh as they have uh in the past in the
+[23:04] nuclear sector how long do i have left
+[23:06] you're doing good
+[23:08] you have
+[23:11] almost 10 minutes nine minutes okay
+[23:13] now
+[23:15] for those who work
+[23:18] close to or with the technology that has
+[23:20] caused or experienced an accident
+[23:24] an accident is catastrophic not just
+[23:27] because of the direct damages but it
+[23:29] that it causes which are obviously very
+[23:31] serious uh but also because of the ways
+[23:34] in which accidents destabilize the world
+[23:37] views and the practices of those who are
+[23:40] closest to a technology
+[23:42] and for these individuals and
+[23:44] communities of experts
+[23:46] accident analyses are often a sort of a
+[23:50] closure mechanism
+[23:52] even if the problems that are that are
+[23:54] inherent in the technology that cause
+[23:56] the accident even if those problems
+[23:57] can't be solved in a real sense these
+[24:00] post-accident analyses are often ways to
+[24:02] solve those problems rhetorically
+[24:04] and there's a large body of work within
+[24:07] the sociology of science and technology
+[24:09] studies that talks about how accidents
+[24:12] are investigated and
+[24:14] i'll see a little bit about that so
+[24:15] within this within this body of work
+[24:17] there's sort of a general consensus
+[24:21] that numerous tensions are revealed uh
+[24:24] in this process of accident
+[24:25] investigation and i'll quickly touch on
+[24:28] uh three important ones so a first set
+[24:31] of tensions has to do with localizing
+[24:35] the causes of an accident to a
+[24:37] particular site or technology
+[24:40] versus diffusing them outwards towards
+[24:42] human interactions and organizational
+[24:44] cultures
+[24:46] a second tension has to do with
+[24:48] ascribing agency and responsibility for
+[24:51] an accident
+[24:52] to human and organizational factors uh
+[24:55] versus technological factors
+[24:58] and a third tension is between the need
+[25:01] to follow protocol
+[25:03] and exercise protocol defying judgment
+[25:06] and improvisation as an accident is
+[25:08] unfolding
+[25:09] now i'm laying out all of this because
+[25:11] each of these tensions really emerged in
+[25:13] the analyses that were published after
+[25:15] the three major nuclear accidents that
+[25:17] we've seen chernobyl three mile island
+[25:19] and fukushima
+[25:20] and
+[25:21] these tensions made it possible to have
+[25:23] a multiplicity of interpretations
+[25:27] about the causes of the accident
+[25:29] but also multiple ways of thinking about
+[25:32] what it meant for these systems uh to be
+[25:34] safe
+[25:36] and
+[25:37] i won't go too much into the details of
+[25:41] of what i found here in in my work but
+[25:44] in fact i do find that even in design
+[25:47] contexts in in settings where
+[25:50] there were individuals who were
+[25:52] designing reactors in the immediate
+[25:53] aftermath of these accidents there was
+[25:56] indeed
+[25:58] this multiplicity of views and ways of
+[26:00] thinking about what it meant for these
+[26:02] systems to be safe and so i found that
+[26:05] the designers conceptualizations of risk
+[26:08] were in fact contingent on the design
+[26:10] setting and their own backgrounds uh
+[26:13] designers as they were making some of
+[26:15] these most significant design choices
+[26:17] were in fact uh thinking about risk
+[26:19] qualitatively and affectively just like
+[26:21] the public and these qualitative and
+[26:24] affective conceptualizations of risk
+[26:26] often led them to new design ideas
+[26:29] and
+[26:30] these diverse ways in which designers
+[26:33] actually think about risk bear striking
+[26:35] similarities
+[26:37] to the views of publics and non-experts
+[26:39] that are reported in this literature and
+[26:41] risk perception that i was just talking
+[26:43] about so all of this really suggests
+[26:45] that um as engineers there's a need for
+[26:48] us and perhaps there is no us in this
+[26:50] room as ours is just me
+[26:52] there's a need for engineers to break
+[26:54] away from these analytical monocultures
+[26:57] that we've created
+[26:58] surrounding design um specifically but
+[27:01] also the governance of our technologies
+[27:03] broadly
+[27:04] and this dominant narrative of risk the
+[27:07] analytical monoculture that i've been
+[27:08] talking about
+[27:10] within engineering pedagogy and practice
+[27:12] and policy
+[27:13] is actually an inaccurate
+[27:16] portrayal of how experts think about
+[27:18] risk
+[27:19] and it's not only led to an antagonizing
+[27:23] expert public divide
+[27:26] but it's also led to an
+[27:28] ineffective governance of our
+[27:30] technologies
+[27:31] so
+[27:32] i've really been talking about nuclear
+[27:35] technologies for now
+[27:37] who knows how long i've lost track of
+[27:39] the time
+[27:40] um
+[27:41] but i want to conclude by saying that
+[27:43] these are important questions for us to
+[27:45] be asking certainly in the context of
+[27:47] nuclear energy technologies but really
+[27:50] all
+[27:51] energy technologies that we hope will
+[27:53] play a role in our low carbon energy
+[27:56] futures we really have to resolve these
+[28:01] really massive equity environmental
+[28:03] justice and governance challenges that
+[28:05] has yet to remain unsolved
+[28:08] and i think
+[28:10] a meaningful consideration and
+[28:13] resolution
+[28:14] of these issues and challenges really
+[28:16] requires that those of us who invent
+[28:18] these technologies and those of us who
+[28:20] design them
+[28:21] we
+[28:22] we need to look beyond the
+[28:24] scientific and engineering
+[28:27] details
+[28:28] of the technologies we design and we
+[28:30] need to look beyond that aspect of our
+[28:32] work which certainly is very important
+[28:35] but we need to contextualize our work um
+[28:37] and we need to develop a more
+[28:39] nuanced uh more complete and more
+[28:42] responsible
+[28:44] conceptualization
+[28:45] of our practices our technologies and
+[28:48] our own
+[28:50] roles in the world at large and in
+[28:52] society so
+[28:54] i will stop talking with that
+[28:57] [Applause]
+[29:04] thank you so much adity for for a
+[29:06] wonderful talk
+[29:09] and
+[29:10] i'm gonna open the floor for questions
+[29:13] yes
+[29:14] free and so um i'll pass you on the
+[29:17] microphone and
+[29:18] uh if you can
+[29:20] still use i'll use this yeah so so
+[29:22] ramana perhaps oh sure yeah thank you
+[29:27] hey thanks so much for the talk um yeah
+[29:29] so as someone who's not an expert in
+[29:31] this uh industry i always thought that
+[29:33] it was kind of one size fits all when it
+[29:35] comes to whatever kind of energy
+[29:37] technology you're gonna provide to a
+[29:40] community so i was wondering um how our
+[29:43] designs of these um nuclear reactors
+[29:46] will change if we are in if we're having
+[29:49] a conversation with the communities that
+[29:50] we're building them for like how
+[29:52] what kinds of things might they want to
+[29:54] be customized about the technology that
+[29:56] they're going to get
+[29:58] yeah and these are actually questions
+[29:59] that
+[30:00] i'm starting to explore with some of
+[30:02] these communities to understand what
+[30:04] they would want to customize not just
+[30:05] about nuclear but really energy any
+[30:07] energy technologies
+[30:08] and
+[30:09] some of these customizations if you will
+[30:12] have to do with safety what safety
+[30:14] systems are built around that technology
+[30:16] or system
+[30:18] what is its land use what is its water
+[30:20] use how often will it have to be
+[30:22] maintained how many people are going to
+[30:23] work at that facility what jobs does it
+[30:25] create what really what is its role in
+[30:28] the local socio-economic
+[30:30] system um
+[30:32] and and i think those questions and
+[30:33] considerations also vary across
+[30:35] communities so
+[30:36] you know i
+[30:38] i certainly see there is some merit in
+[30:41] some degree of standardization if you
+[30:43] will it it leads
+[30:45] or perhaps it will lead to some lowering
+[30:47] of course i know ramana is very
+[30:48] skeptical about that
+[30:50] but i think even beyond that certain
+[30:52] minimum level of standardization that we
+[30:54] might achieve there are other
+[30:56] specificities that we can layer on uh to
+[30:58] the facility or to the system itself
+[31:01] that
+[31:02] are able to be responsive um
+[31:05] to community um
+[31:08] preferences and expectations so
+[31:11] yeah
+[31:13] thank you
+[31:14] going beyond the nuclear industry
+[31:16] perhaps uh a layman's rephrasing of
+[31:20] intellectual analytical monoculture
+[31:22] would be group think
+[31:24] and we've we've seen this in two
+[31:26] disasters the clearest one i can think
+[31:28] of is the challenger disaster where the
+[31:31] organization wanted to say well it just
+[31:34] happened
+[31:35] and only feinman who was
+[31:37] clever enough to demonstrate
+[31:40] that it was a cold weather problem that
+[31:42] they had not anticipated and they
+[31:45] used the
+[31:47] testing until destruction of the whole
+[31:50] rocket to determine the weakness the
+[31:52] other
+[31:53] is more recent the 737 max where again
+[31:57] the organizational pressures pushed
+[32:00] aside any
+[32:02] critical thing
+[32:03] critical thinking that was voiced
+[32:05] effectively yeah absolutely i completely
+[32:08] i completely agree uh and if you're
+[32:10] interested in the challenger case it's a
+[32:12] fascinating book by associate sociology
+[32:15] she's a sociologist called dianne vaughn
+[32:18] it's called the challenger launch
+[32:19] decision it is just
+[32:21] impeccably researched it's a very sick
+[32:24] book but i i recommend it if these are
+[32:26] things that you would interested in
+[32:29] yes
+[32:30] a very interesting talk i want to thank
+[32:32] you and i want to thank this question of
+[32:33] bringing the other examples i was
+[32:35] wondering if you would comment on things
+[32:37] like other large
+[32:39] complex engineered systems that probably
+[32:42] could benefit from this kind of look and
+[32:44] i was thinking about the us health care
+[32:46] industry or health care system which is
+[32:49] if you think about it is complex has
+[32:52] many providers has a technological
+[32:54] component a financial component do you
+[32:56] think this kind of approach to
+[32:58] methodology
+[32:59] might benefit
+[33:01] industries like that
+[33:03] i you know i
+[33:05] i think it could
+[33:07] i must recognize the limits of my own
+[33:09] expertise in extrapolating too much we
+[33:12] you know i think the health care system
+[33:13] is is is so interesting in that
+[33:16] there is clearly an even more
+[33:19] a much greater social component uh it's
+[33:21] a much more diffused system
+[33:25] and i think
+[33:28] i think that in some sense
+[33:30] this
+[33:31] this sort of paradox of
+[33:34] group think and authority and one right
+[33:37] decision versus
+[33:38] um
+[33:40] multiple different perspectives of
+[33:42] thinking about the same problem
+[33:46] i i think those tensions
+[33:48] they're certainly evident
+[33:50] but in some sense that that sector and
+[33:53] even our individual interactions in the
+[33:55] context of receiving health care and
+[33:57] delivering health care
+[33:58] are extremely regulated and so i wonder
+[34:01] if for some of these insights to inform
+[34:04] work in the healthcare sector i'm i'm
+[34:06] just wondering out loud you know i i i
+[34:08] don't know what sort of institutional
+[34:10] changes would have to be made
+[34:12] um
+[34:14] to enable
+[34:15] this type of thinking but certainly that
+[34:18] has been a lot of um sort of pushback
+[34:21] from
+[34:22] uh you know people such as ourselves you
+[34:24] know we're all experts in some regard
+[34:26] but also lay persons in other in other
+[34:28] regards and there's been this huge
+[34:30] movement um
+[34:32] uh towards sort of people and patients
+[34:35] owning their own data being able to make
+[34:37] decisions about how to use that data who
+[34:39] has access to it how it's interpreted
+[34:41] um
+[34:43] and so i think we're headed in that
+[34:44] direction uh
+[34:46] but yes you're absolutely right i'm just
+[34:48] sort of yammering on and agreeing with
+[34:50] you effectively
+[34:54] we have time for one more question
+[34:56] there's one in the room yes
+[35:03] uh
+[35:04] i will ask you to stretch your limits a
+[35:06] little bit more
+[35:08] in
+[35:09] do you have any comments of
+[35:12] how analytical
+[35:14] culture could be there in the peer
+[35:16] review
+[35:17] a culture in which we function as a
+[35:21] science
+[35:22] uh
+[35:23] is that
+[35:24] part of the culprit or is there a way we
+[35:27] can change our systems so that this kind
+[35:30] of group thinking could reduce we can
+[35:32] bring in some uh something else do you
+[35:35] have any comments on that yeah that's a
+[35:37] fascinating context in which to think
+[35:39] about it i mean i in some sense i think
+[35:44] i think it does exist right because
+[35:45] there are gatekeepers
+[35:47] in terms of who decides what is
+[35:48] legitimate knowledge what is a question
+[35:50] worth asking what is an important
+[35:52] question what is not important
+[35:54] and
+[35:55] people
+[35:56] the people who make those decisions are
+[35:59] effectively then determine what type of
+[36:02] work
+[36:03] receives visibility whereas other
+[36:05] workers sort of banish to the low impact
+[36:07] journals if you will in unpublished
+[36:09] dissertations
+[36:10] um
+[36:12] you know i don't i don't i think we need
+[36:15] uh we needed perhaps a different way of
+[36:17] of um
+[36:20] vetting each other's work that is
+[36:22] perhaps i i think that we need to take
+[36:24] back some of the take back some of our
+[36:27] autonomy that we've seeded to the
+[36:28] journals
+[36:29] i think the way in which the sort of
+[36:32] scientific publication system functions
+[36:34] is uh
+[36:36] problematic
+[36:37] i don't have an immediate solution
+[36:40] except to say that i wonder if there is
+[36:42] a wikipedia-esque way to vet scholarly
+[36:46] work uh perhaps there is perhaps there
+[36:48] isn't but i just wonder you know if uh
+[36:50] certainly for any particular paper that
+[36:52] is written um
+[36:54] wow this is so far from the subject of
+[36:56] this panel for any particular paper that
+[36:59] is written that's very sort of esoteric
+[37:01] and specific there are probably a very
+[37:03] small number of people who are able to
+[37:04] review that entire paper but probably a
+[37:06] much larger number of people who can
+[37:08] review parts of it and speak to its
+[37:10] validity and rigor and all of that and i
+[37:12] wonder if there is a way to sort of
+[37:14] disaggregate our review process
+[37:16] um
+[37:17] in that way which is why i sort of bring
+[37:19] up the wikipedia analogy but yes let us
+[37:22] return to nuclear technology and climate
+[37:25] change with the next week however thank
+[37:27] you these were great questions

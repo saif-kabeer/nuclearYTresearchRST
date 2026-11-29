@@ -1,0 +1,781 @@
+YouTube transcript
+Video ID: byQRoLQqXFc
+Language: en
+Captions: auto-generated
+
+[0:04] Good afternoon, everyone, and welcome to
+[0:08] today's IES webinar, systemic risk,
+[0:11] polycrisis, and the nuclear industry.
+[0:14] Today, we're joined by Nick King,
+[0:15] principal environmental consultant in
+[0:17] the Atkins Réalis nuclear business,
+[0:20] where he provides technical services,
+[0:21] including radioactive waste management
+[0:23] and dose assessment to UK and
+[0:25] international clients in different
+[0:27] stages of the nuclear life cycle.
+[0:29] Nick is also active in the academic and
+[0:31] think tank sectors as an independent
+[0:33] visiting researcher
+[0:35] with interest in systemic risk and
+[0:36] energy transition.
+[0:38] Today, Nick will discuss the findings of
+[0:40] the paper systemic risk and polycrisis,
+[0:42] potential for novel risks to impact
+[0:45] the nuclear industry now and in the
+[0:47] future, which was published in May in
+[0:48] the Nuclear Future journal.
+[0:51] As always, there will be a chance for
+[0:52] questions at the end of the
+[0:53] presentation. So, please do submit these
+[0:56] in the Q&A function, which you'll see,
+[0:59] um, at bottom of your screen.
+[1:01] You can submit these at any point during
+[1:02] the presentation, and then I will ask
+[1:04] these on your behalf at the end.
+[1:07] Thank you for joining us, and I will now
+[1:08] hand over to Nick.
+[1:11] >> Okay, thank you very much. Um, I'm just
+[1:13] going to come off my, um, my video just
+[1:14] to preserve bandwidth, but I'll come on,
+[1:16] uh, back at the end when we do the Q&A
+[1:18] session.
+[1:21] Okay, well, um, hello and welcome to
+[1:24] this, um, IES webinar.
+[1:26] Um, as mentioned, the subject today is
+[1:28] systemic risk, polycrisis, and the
+[1:30] nuclear industry.
+[1:31] Uh, so, without any further ado, let's
+[1:33] make a start.
+[1:36] Um, so, I'll start with just a very
+[1:37] brief introduction just to just to, uh,
+[1:39] follow on from the one you just heard.
+[1:40] So, I'm a principal consultant in the
+[1:42] Atkins Réalis decommissioning
+[1:44] environment team.
+[1:46] Uh, I'm a geoscientist by background and
+[1:47] I've worked on the client side and in
+[1:49] consulting in nuclear and environment.
+[1:51] Um, I've also got some links to academia
+[1:54] and think tanks, which is, uh, part of
+[1:56] the reason for
+[1:58] uh the subject matter you're hearing
+[1:59] today.
+[2:02] So, today's presentation is all about
+[2:04] introducing some key concepts, building
+[2:06] a robust case for how they may apply to
+[2:08] nuclear, and what our proposed response
+[2:11] is at Atkins Réalis.
+[2:15] I'll start with some key definitions,
+[2:16] move to the link with the nuclear
+[2:17] industry with some supporting examples,
+[2:20] and then outline our next steps.
+[2:25] So, the first thing to do is to
+[2:26] introduce and define the concept which
+[2:28] is at the heart of today's subject
+[2:30] matter, namely systemic risk.
+[2:34] In its simplest form, systemic risk
+[2:35] describes those risks which arise from
+[2:37] the unique behaviors, functions, and
+[2:39] interactions that occur within complex
+[2:42] systems.
+[2:43] And complex systems are defined as
+[2:45] systems which comprise a large number of
+[2:47] deeply networked and interacting nodes,
+[2:51] and which produce characteristic
+[2:52] nonlinear dynamic and unpredictable
+[2:54] behaviors.
+[2:56] And these types of systems are very
+[2:57] varied, and they show up in natural and
+[2:59] human contexts, and there's many
+[3:01] familiar examples from everyday life.
+[3:04] On the slide, I've just shown some key
+[3:05] examples. On the left is a visual
+[3:07] representation of the internet and all
+[3:09] its interconnections.
+[3:11] And at the top right is the climatic
+[3:12] system, and at the bottom right is an
+[3:14] ecosystem.
+[3:16] And systemic risk arises from the
+[3:18] interconnections within complex systems,
+[3:21] which allow effects to spread from
+[3:22] points of origin to generate wider
+[3:25] effects.
+[3:26] And polycrisis is a closely related
+[3:28] concept that describes the potential for
+[3:30] multiple effects and crises to interact
+[3:33] and escalate to generate more severe
+[3:35] disruptions within a given system.
+[3:41] So, key trend of recent decades has been
+[3:43] a steady increase in the speed of
+[3:45] operation, efficiency,
+[3:47] interconnectedness, complexity, and
+[3:50] sheer magnitude of societies at global
+[3:52] scale.
+[3:54] Or put another way, things have gotten
+[3:55] bigger, faster, more complex, and much
+[3:57] more interconnected really quickly,
+[3:59] which is something that can be observed
+[4:02] in day-to-day life.
+[4:04] The image on the slide shows a series of
+[4:05] graphs which capture this acceleration
+[4:07] trend across a number of parameters.
+[4:10] On each graph, there's a vertical dotted
+[4:12] vertical line which marks the year 1950.
+[4:15] And for each one of these examples, you
+[4:16] can see the line goes near vertical
+[4:18] after
+[4:19] after that across a range of different
+[4:21] of human activity.
+[4:24] So, this kind of grand and ongoing
+[4:25] complexification of human societies is
+[4:27] commonly framed as a story of of
+[4:29] progress and growth.
+[4:31] And whilst that is true, it's also the
+[4:33] conditions under which systemic risk may
+[4:35] start to develop and become more
+[4:37] prevalent.
+[4:41] In deeply interconnected modern
+[4:42] societies, most people have become
+[4:44] wholly reliant on a large number of
+[4:46] extensively interlinked subsystems to
+[4:48] acquire, process, distribute, and make
+[4:51] use of essential commodities. And this
+[4:53] might include energy, food,
+[4:56] water, and material goods,
+[4:58] which in turn rely on agriculture, power
+[5:00] grids, water systems, supply chains, and
+[5:03] others, along with the natural systems
+[5:04] they link to,
+[5:05] to name but a few.
+[5:07] So, the global system of large complex
+[5:09] societies is therefore dependent on the
+[5:12] continuous and smooth functioning and
+[5:13] operation
+[5:15] of a great many interacting subsystems.
+[5:21] So, in the context of systemic risk,
+[5:24] there are a number of hazard vectors
+[5:26] which have the potential to to drive
+[5:28] disruptions and crises within key
+[5:30] societal systems,
+[5:32] and therefore may act as the drivers for
+[5:34] systemic risk.
+[5:37] So, vectors in this context refers to
+[5:38] the source of risk, and the analogy is
+[5:41] maybe infectious diseases such as
+[5:43] mosquitoes being the vector for the
+[5:45] spread of malaria.
+[5:47] And the table in the slide lists out
+[5:48] some of the most significant potential
+[5:50] hazard drivers, some of which are wholly
+[5:52] within the human and technological
+[5:53] spheres,
+[5:55] and some which relate to the impacts
+[5:56] we're having on natural systems.
+[5:58] And most of these should look pretty
+[5:59] familiar to all of us here in the call.
+[6:01] There are some big hitters being such as
+[6:02] climate change, the rapid evolution of
+[6:05] AI, growing geopolitical rivalries, and
+[6:07] biodiversity loss.
+[6:09] And although climate change rightly
+[6:10] receives much attention given its scope
+[6:12] to impact lots of other systems, uh
+[6:15] several others on this list are arguably
+[6:16] just as significant.
+[6:22] So, a key set of phenomena associated
+[6:24] with systemic risk and polycrisis are
+[6:26] cascading effects, where effects in one
+[6:28] part of a system affects others through
+[6:30] Indian interconnections
+[6:32] uh that define the system.
+[6:34] So, these
+[6:36] an effect may happen, which then affects
+[6:38] another, and so on in a sort of falling
+[6:40] dominoes dynamic.
+[6:42] And this produces layers of effects with
+[6:44] successive orders of effects spreading
+[6:46] from one or more initiating events.
+[6:49] And the number of cascading effects and
+[6:51] the nature of their interactions is
+[6:52] limited only by the complexity of the
+[6:54] system in question and the extent of its
+[6:56] internal and external networks.
+[6:59] And um Nth-order effects shown on the
+[7:01] slide refers to the phenomena occurring
+[7:03] many steps downstream of an initial
+[7:05] disruptive event.
+[7:11] Okay, so so far I've thrown a lot of
+[7:13] concepts and jargon at you, which
+[7:14] hopefully hasn't been too much so far.
+[7:16] But the best way to bring a new idea to
+[7:18] life is with some real-world examples,
+[7:20] which is what this this slide presents.
+[7:23] So, the two examples both cover events
+[7:25] in which systemic risks were realized,
+[7:27] and extensive cascading effects
+[7:29] subsequently occurred.
+[7:31] So, these events had the potential to
+[7:32] become larger and more serious, but
+[7:34] interventions managed to stop their
+[7:35] spiraling out of control.
+[7:37] So, we might label them as near
+[7:39] polycrisis events.
+[7:41] The first is the 1970s energy crisis.
+[7:44] Systemic risk originated from heavy
+[7:46] reliance on oil and also concentrated
+[7:48] production.
+[7:50] And the cascade cascading effects
+[7:51] started from big reductions in exports
+[7:54] and production,
+[7:55] which occurred due to conflicts and
+[7:57] political turmoil that happened mostly
+[7:58] in the Middle East.
+[8:00] And the cascading effects were global
+[8:01] energy shortages, price rises, and major
+[8:03] economic downturn.
+[8:05] All of this may sound start to sound
+[8:07] slightly familiar,
+[8:08] but this was halted by big reductions in
+[8:10] energy usage around the world.
+[8:13] And the second example is the late 2000s
+[8:14] financial crisis. So, systemic risk
+[8:17] arose risk arose from extreme
+[8:19] financialization of the global economy,
+[8:22] along with an increasing prevalence of
+[8:23] risky lending.
+[8:24] And the cascading effect started from
+[8:26] defaults on loans in major financial
+[8:28] institutions,
+[8:30] and that caused waves of bankruptcies
+[8:31] and collapses, and that was halted only
+[8:33] by massive government bailouts.
+[8:39] So, everything we've covered so far has
+[8:41] been about setting the scene in terms of
+[8:42] what systemic risk is,
+[8:45] but I'll now move on to link this to
+[8:47] nuclear.
+[8:48] So, to do this, we firstly need to
+[8:49] define the global nuclear industry as a
+[8:52] coherent system in its own right.
+[8:54] So, this nuclear system, as we label it,
+[8:57] is the aggregate of all the nuclear
+[8:58] installations distributed around the
+[8:59] world
+[9:01] that comprises reactors, reprocessing
+[9:03] and waste facilities, military and
+[9:05] research establishments,
+[9:07] along with all the supporting
+[9:08] infrastructure needed to enable all of
+[9:10] that, which includes mines, factories,
+[9:14] supply chains, and all the other things
+[9:15] it requires to operate as listed there
+[9:18] on the slide.
+[9:23] And it's because the nuclear system is
+[9:24] embedded within and connected to and
+[9:26] reliant on multiple other systems, such
+[9:28] as
+[9:29] the ones I just showed you, like power,
+[9:31] water, data, governance, and many
+[9:32] others,
+[9:34] that it has exposure to systemic risk.
+[9:37] And the diagram in the slide illustrates
+[9:38] the different routes and mechanisms by
+[9:40] which external events may impact on the
+[9:42] nuclear system.
+[9:44] So, a crisis event may directly impact a
+[9:46] given nuclear site. For example, an
+[9:48] extreme weather event such as a severe
+[9:50] storm
+[9:51] could directly damage infrastructure on
+[9:52] a site.
+[9:55] But the exposure to systemic risk
+[9:56] introduces a range of other routes and
+[9:58] mechanisms for impacts to occur to a
+[10:00] nuclear site.
+[10:02] So, using that same example of extreme
+[10:04] weather, this could also impact a site
+[10:06] by disrupting its supporting systems,
+[10:08] such as damage to the power grid and to
+[10:10] local transport infrastructure.
+[10:12] And this could mean the reactor has to
+[10:13] be shut down and at the same time can't
+[10:15] be reached, even if there was no actual
+[10:17] direct damage to the site itself.
+[10:20] So, there is therefore scope for sites
+[10:21] to be impacted by external events both
+[10:23] directly and indirectly, with system
+[10:26] systemic risk being the ones that can
+[10:27] operate through multiple, indirect, and
+[10:29] potentially novel routes.
+[10:34] So, the interaction between the nuclear
+[10:36] system and systemic risk has additional
+[10:38] dimensions due to the particular nature
+[10:40] of nuclear technology.
+[10:42] So, nuclear has both strengths and
+[10:44] resiliencies to systemic risk, along
+[10:46] with particular vulnerabilities and
+[10:47] exposures.
+[10:49] So, nuclear infrastructure is is high
+[10:50] integrity and often over-engineered
+[10:53] and is subject to detail risk assessment
+[10:55] and emergency planning, so has good
+[10:57] existing resilience to external and
+[10:59] disruptive threats.
+[11:01] On the other hand, it does have
+[11:02] particular vulnerabilities cuz it's
+[11:03] highly complex and it's reliant on
+[11:05] specialized systems
+[11:07] and non-fungible components and people.
+[11:11] And also, it hosts high hazards that in
+[11:13] many cases require constant supervision
+[11:15] and intervention to keep safe.
+[11:21] So, we now shift the emphasis slightly
+[11:23] over the next few slides to how we may
+[11:24] assess and visualize different types of
+[11:26] events that could credibly impact the
+[11:28] nuclear system.
+[11:30] As before, it's best to illustrate this
+[11:31] with some examples. So, I've got two
+[11:33] high-level and hypothetical example
+[11:35] scenarios of how this could all play
+[11:37] out. Which apply the cascading sequence
+[11:39] I showed in the previous slide.
+[11:42] So, in this first scenario, we imagine a
+[11:43] conflict between two states that have
+[11:45] nuclear sites.
+[11:47] The first-order effect of this conflict
+[11:48] is that hybrid cyber and kinetic attacks
+[11:51] occur to critical infrastructure.
+[11:53] And this leads to a second-order effect
+[11:55] of failures in these systems.
+[11:57] So, the impacts to nuclear sites are
+[11:58] that access to power and water are lost,
+[12:00] and the reactors have to be tripped or
+[12:02] shut down as power can neither be
+[12:04] exported nor systems operated safely.
+[12:08] The key impact, however, is the backup
+[12:10] generator fuel tanks cannot be topped
+[12:12] off as supply chains become inoperable.
+[12:14] And in this instance, there could be a
+[12:15] mixture of commercial and safety
+[12:16] impacts. And the key vulnerability
+[12:18] highlighted here is the loss of critical
+[12:20] fuel supplies.
+[12:24] The second scenario depicts the
+[12:26] occurrence of a a global pandemic, but
+[12:28] in this instance more severe than
+[12:30] COVID-19.
+[12:31] So, the first-order effect is that
+[12:32] social lockdowns are introduced, but
+[12:34] these are more comprehensive than we saw
+[12:35] during COVID-19.
+[12:37] And the second-order effect is that key
+[12:39] functions like manufacturing and supply
+[12:41] chains are much reduced or cease
+[12:42] functioning.
+[12:43] So, the key vulnerability here is that
+[12:45] staff and supplies may struggle to
+[12:47] actually reach the sites.
+[12:52] So, on this slide, what we have here is
+[12:55] a full cascades map.
+[12:57] And what this does is presents a full
+[12:59] range of credible events event types on
+[13:01] the left, and then the successive orders
+[13:03] of different types of consequences uh on
+[13:05] the right.
+[13:07] So, this setup would allow you to map
+[13:09] logical causal flows and event sequences
+[13:11] for multiple events simultaneously.
+[13:14] And to use this, you'd uh identify one
+[13:16] or more initiating event types that
+[13:17] you're interested in, and that could
+[13:19] potentially include the two highlighted
+[13:20] examples, which were the uh the events
+[13:22] described in the uh
+[13:24] the scenarios I just gave.
+[13:26] And then you would then link these up
+[13:27] with credible downstream effects in a
+[13:30] causal chain.
+[13:31] So using underpinning underpinning
+[13:33] evidence, you could build up a robust
+[13:34] narrative from this which stakeholders
+[13:36] could then follow and understand.
+[13:39] Essentially, you could tell a story of a
+[13:41] of a sequence of events with this
+[13:42] diagram.
+[13:44] You could build up a large number of
+[13:45] permutations using this, but any given
+[13:48] chain of events could be readily
+[13:49] traceable. So this approach could have
+[13:51] considerable utility for understanding
+[13:53] systemic risk.
+[13:58] So this slide follows on from the
+[13:59] cascades map by listing out some of the
+[14:01] potential impacts that could emerge from
+[14:03] the local perspective of individual
+[14:05] nuclear sites.
+[14:06] So the cascades mapping we just saw
+[14:08] describes how events may play out at the
+[14:10] large scale such as for a whole country.
+[14:12] And these could result in things such as
+[14:14] power grid blackouts. The impacts seen
+[14:16] here are effectively translations of how
+[14:17] those big scale events may apply for a
+[14:19] given nuclear site or operator.
+[14:22] So in the case of a power grid failure
+[14:23] at regional or national scale, this
+[14:25] would manifest as an operator not being
+[14:27] able to export power or being able to
+[14:29] draw power for onsite uses. uses.
+[14:31] So most of these impacts shown here
+[14:32] could be broadly described in terms of
+[14:34] sites being islanded,
+[14:36] meaning that they could be partially or
+[14:37] fully cut off from access to critical
+[14:40] supplies, commodities, or people.
+[14:46] So this slide shows what the what the
+[14:48] impacts we saw in the last slide could
+[14:49] mean in practical terms for an affected
+[14:51] site.
+[14:52] At one end, you could have interruption
+[14:53] to generation and therefore business
+[14:55] continuity.
+[14:57] For example, if a reactor had to be
+[14:58] throttled down or shut down in response
+[15:00] to external events,
+[15:01] this would produce mostly financial
+[15:03] impacts.
+[15:04] But at the other end of the scale,
+[15:06] loss of critical functionality such as
+[15:08] personnel availability could have
+[15:09] nuclear safety implications such as
+[15:11] difficulties in managing a shutdown
+[15:13] reactor.
+[15:14] So there are of course many shades of
+[15:15] impact between these two extremes, and
+[15:17] that is where value could really be
+[15:18] added by identifying the categories of
+[15:20] impact that could emerge from different
+[15:22] types of events.
+[15:23] And this could allow potential
+[15:24] vulnerabilities to be identified,
+[15:27] which could then be the basis for
+[15:28] resilience building at nuclear sites.
+[15:34] So this slide provides a bit of a
+[15:35] wrap-up to this section by highlighting
+[15:37] that although this could all seem a bit
+[15:39] potentially far-fetched or pessimistic,
+[15:41] the real world has been doing a great
+[15:43] deal of heavy lifting recently in
+[15:44] showing how these types of events do
+[15:46] increasingly occur.
+[15:48] So climate impact is becoming
+[15:49] increasingly prevalent as seen as in
+[15:51] Europe this summer.
+[15:53] And conflict has impacted nuclear sites
+[15:55] in both Ukraine and the Middle East in
+[15:56] ways that have not really been seen
+[15:57] before now.
+[15:59] So this alone demonstrates that we might
+[16:00] be entering new territory territory in
+[16:02] terms of novel risks.
+[16:07] So we now move on to the final part
+[16:09] where I outline the work um we've done
+[16:11] along with a look ahead to where we want
+[16:12] to take this concept.
+[16:14] So this slide summarizes the focus of
+[16:16] our efforts to date, which is emphasized
+[16:18] idea development, thought leadership,
+[16:20] and outreach.
+[16:22] So me and me and a colleague published a
+[16:23] paper with the Nuclear Institute journal
+[16:25] earlier this year um along with a
+[16:27] summary article with Nuclear Engineering
+[16:29] International,
+[16:30] and presented an earlier version of this
+[16:32] concept at an IAEA conference uh last
+[16:35] year.
+[16:36] And this presentation is of course part
+[16:37] of course part of this
+[16:39] ongoing outreach, and the intent is to
+[16:40] continue letting people know about about
+[16:42] this and how it continues to evolve.
+[16:47] But this slide describes our vision for
+[16:49] where things will go beyond just concept
+[16:51] development and thought leadership.
+[16:54] So the nuclear industry in the UK and
+[16:55] beyond has both an opportunity and a
+[16:56] responsibility to respond to everything
+[16:58] I've described here.
+[17:00] The opportunity is for nuclear to get
+[17:01] ahead of the curve of a changing world
+[17:02] and to build resilience now to ensure it
+[17:04] continues to have a role in the energy
+[17:06] mix.
+[17:07] The responsibility is for the industry
+[17:08] to recognize the risks and hazards it
+[17:10] may be facing and to act accordingly to
+[17:12] keep people in the environment safe.
+[17:14] A key part of this will be developing
+[17:15] approaches and tools so that different
+[17:17] stakeholders can assess and understand
+[17:19] systemic risks.
+[17:21] But given the complexity and
+[17:22] difficulties in identifying large-scale
+[17:24] risks, bespoke approaches and digital
+[17:25] tools will likely be needed.
+[17:28] And the cascades and impact mapping I
+[17:30] showed you in this presentation are
+[17:31] templates for the types of tools that
+[17:32] might become suitable.
+[17:35] These will be made highly interactive
+[17:36] and flexible to allow them to be applied
+[17:37] to many types of risks and also
+[17:39] different concepts around the world.
+[17:41] And the place you want to get to is
+[17:42] engagement to help operators identify,
+[17:44] understand, and assess credible systemic
+[17:46] risks and help them build up their
+[17:47] resilience.
+[17:52] So to wrap up with some conclusions,
+[17:54] this is in many ways quite a difficult
+[17:55] subject to cover. So I'm keen to
+[17:57] emphasize positive messages about what
+[17:58] this means for the future.
+[18:00] There is a growing body of evidence that
+[18:01] we're shifting to a different global
+[18:03] risk environment
+[18:04] defined by more volatile conditions.
+[18:08] The current risk assessments used by
+[18:09] nuclear operators in different nations
+[18:10] have proven pretty effective
+[18:12] for the pre- for a previous era when
+[18:14] global conditions were a bit more
+[18:16] stable.
+[18:16] But given the direction of travel for
+[18:17] the world, they may need to be
+[18:18] revisited.
+[18:20] And risk assessment is inherently an
+[18:21] iterative and responsive process.
+[18:23] So it must respond in light to in light
+[18:25] of recent and foreseeable changes.
+[18:28] So getting ahead of the curve with
+[18:28] managing the risk these risks to help
+[18:31] protect people in the environment.
+[18:34] But recognizing these novel risks is the
+[18:35] first step. So I hope this presentation
+[18:38] uh has given a decent enough
+[18:39] introduction to that and also some food
+[18:41] for thought.
+[18:44] So I'll stop there. I hope this hasn't
+[18:45] been uh too too heavy uh a subject, but
+[18:48] uh I'll be very happy to take some
+[18:49] questions now. So thank you.
+[18:54] >> Thank you, Nick. That was really
+[18:55] interesting.
+[18:57] Um
+[18:57] yeah, I'll give everyone a couple of
+[18:59] minutes to submit any questions that
+[19:00] they might have.
+[19:02] Um and we open the Q&A. I don't think
+[19:05] anything has come through as yet, but as
+[19:06] I say, we'll just wait a minute or two
+[19:08] in case anyone does have anything they'd
+[19:10] like to ask.
+[19:39] I don't think anyone has any questions
+[19:41] for you.
+[19:41] >> Yeah, everyone's stood in silence. Fair
+[19:43] enough.
+[19:44] Well, um if anyone's got any questions
+[19:46] that do occur to them later on, I'll be
+[19:48] more than happy to um if you're happy to
+[19:50] sort of message me independently, I'd be
+[19:51] more than happy to answer that way as
+[19:52] well.
+[19:53] >> Thank you. That's a very kind offer. Oh,
+[19:55] we have had one come through.
+[19:57] Um how about using new space technology
+[20:00] advancement to assist nuclear?
+[20:05] >> Um
+[20:07] what
+[20:08] I'm not sure I fully understand what
+[20:10] technologies that's referring to.
+[20:13] >> It doesn't specify. It just says new
+[20:15] space technology advancement.
+[20:18] >> Um
+[20:19] I guess things like GIS and earth
+[20:22] observation are all kind of part of the
+[20:24] picture of of understanding kind of how
+[20:26] um
+[20:27] you know, things like wildfires are
+[20:31] spreading spatially. Um so yeah, these
+[20:33] are kind of all, I guess all part of the
+[20:35] picture of how how we understand how
+[20:37] risks are evolving.
+[20:39] Um
+[20:40] I guess something really important to to
+[20:42] emphasize with this is that it's it is
+[20:44] evolving quickly. Uh systemic risks, as
+[20:46] I said, are sort of very interconnected.
+[20:49] So, things are
+[20:51] are changing in sort of way in ways that
+[20:53] are so fast that we're struggling to
+[20:54] keep up. Um so, this you know, this
+[20:57] summer
+[20:58] in Europe is is, you know, it's going to
+[21:01] be one I think is we'll conclude that
+[21:03] this is going to be one of the hottest
+[21:04] ever with implications across, you know,
+[21:08] uh wildfires,
+[21:10] water availability and things like that.
+[21:11] So, any technology, I guess, that helps
+[21:13] us understand how these risks are
+[21:15] moving, how you know, they're moving
+[21:16] very quickly, and how they're evolving
+[21:18] would uh would help us build out the
+[21:20] resiliency that I uh that I've
+[21:21] emphasized in this.
+[21:23] So, um yes, I think space technologies
+[21:26] probably do have a role to play, but uh
+[21:28] it's a good question cuz I'm not sure
+[21:29] I'm not sure exactly which ones are
+[21:31] being referred to there, but I imagine
+[21:32] they would have a would have a role in
+[21:34] theory.
+[21:35] >> Yes. Thank you, Nick.
+[21:37] Uh should nuclear stress tests be
+[21:40] reviewed from a systemic polycystic risk
+[21:43] perspective?
+[21:46] >> Yes, that that's a good question. So,
+[21:49] stress testing is basically where you
+[21:51] you you try out different scenarios to
+[21:53] see how
+[21:54] nuclear technology and nuclear
+[21:56] infrastructure responds to different
+[21:57] kind of scenario. So, that that links
+[21:59] very clearly to what I was uh what I was
+[22:01] talking about there.
+[22:02] And an example of where that was applied
+[22:04] was after the Fukushima disaster. So,
+[22:07] all of the
+[22:09] sites around the world were stress
+[22:10] tested to see how they'd stand up to
+[22:12] equivalent kind of incidents uh in terms
+[22:15] of their ability to withstand floods,
+[22:18] um
+[22:19] tsunamis, that sort of thing. So,
+[22:22] stress testing would be very much
+[22:23] something we'd be looking to do.
+[22:26] And with these with these cascade maps
+[22:28] that I showed you,
+[22:29] that's how we'd we'd build credible
+[22:31] scenarios for the different types of
+[22:32] things that could be becoming more more
+[22:34] credible, more likely.
+[22:36] Um and that would kind of flush out
+[22:39] where there might be vulnerabilities in
+[22:41] nuclear first in nuclear infrastructure,
+[22:42] so where they might have
+[22:44] vulnerabilities in their ability to
+[22:46] withstand extreme weather, uh to be cut
+[22:48] off from supplies, that sort of thing.
+[22:50] That's where we target to build
+[22:51] resilience. So, yes, stress testing is
+[22:53] really a it's at the heart of what we're
+[22:55] proposing here.
+[22:57] >> Thank you.
+[22:58] Um is there a way to model these
+[23:01] systemic risks and predict the areas
+[23:04] that are most vulnerable?
+[23:08] >> That's a good question. So,
+[23:11] systemic risks are by their very nature
+[23:13] very difficult to to quantify, to model,
+[23:16] because they're so unpredictable.
+[23:18] There's so many moving parts. There's,
+[23:20] you know,
+[23:21] what could what could happen? You're
+[23:22] almost, you know, you could just let
+[23:24] your imagination run wild.
+[23:27] Um so, what what we're proposing to do
+[23:29] here is trying to use tools to narrow
+[23:31] down uh credible scenarios.
+[23:34] Um and rather than model kind of all the
+[23:36] ways that it could play out, it's more
+[23:38] trying to pin down how these scenarios
+[23:41] may look for an individual site.
+[23:43] So, rather than trying sort of model all
+[23:46] the ways that societies might evolve and
+[23:48] how catastrophes might play out, it's
+[23:51] more
+[23:52] there's lots of different things that
+[23:52] can happen, but how would that look from
+[23:55] the perspective of a of a nuclear site?
+[23:58] And that way, we can identify what the
+[23:59] resilient the sort of the um the
+[24:01] vulnerabilities are, and therefore
+[24:03] target resilience building.
+[24:06] So, that that links to what I was saying
+[24:07] about how
+[24:09] um sites, one of the key vulnerabilities
+[24:11] may be becoming islanded from the kind
+[24:13] of support systems that they rely on.
+[24:15] So, there are loads of different
+[24:16] scenarios that could result in that, and
+[24:20] it would be a sort of a an impossible
+[24:22] task to model all of those. But, rather
+[24:24] than say, you know, there could be there
+[24:26] could be a war, there could be a
+[24:27] pandemic, we could say
+[24:29] a range of different events would look
+[24:32] the same from the perspective of a
+[24:33] nuclear site, as in your supply chains
+[24:35] may fail,
+[24:36] you may struggle to get power or
+[24:38] supplies to the site.
+[24:40] And that's where we um
+[24:42] we target the resilience building from
+[24:43] that.
+[24:45] So, I guess the that was a very long way
+[24:47] of saying, yes, you could model it, but
+[24:48] that's probably too big of an ask to do.
+[24:51] So, we're focusing more on rather than
+[24:53] model all the different possibilities,
+[24:55] try and focus on how does this look from
+[24:57] the perspective of a given nuclear site
+[25:00] and what are the vulnerabilities that we
+[25:02] identify from being cut off from your
+[25:04] people,
+[25:05] power,
+[25:06] water, etc.
+[25:08] >> Perfect. Thank you.
+[25:10] Uh comment rather than a question.
+[25:12] >> Mhm.
+[25:12] >> Say thank you, Nick. Fantastic
+[25:13] presentation.
+[25:15] >> I did enjoy it.
+[25:17] >> Um I
+[25:18] think that's it. And if there's any
+[25:21] other last-minute questions to come
+[25:22] through,
+[25:24] but I think
+[25:26] that might be a good spot to close.
+[25:28] Um
+[25:29] thank you once again, Nick, for a
+[25:30] fantastic presentation.
+[25:32] Um and that is it from us today. So,
+[25:35] thank you everyone for logging in. Um I
+[25:37] hope you found that beneficial and
+[25:39] informative. Um don't forget to record
+[25:42] your attendance at this webinar on your
+[25:44] I S C P D tool if you are a member.
+[25:46] Um you can do that by logging in to the
+[25:48] members' area.
+[25:50] This webinar has been recorded and it
+[25:52] will be made available on the I S
+[25:53] YouTube channel in the coming days. So,
+[25:56] thank you, Nick. Thank you everyone for
+[25:57] attending and thank you for being here
+[25:59] this afternoon.
+[26:00] Goodbye.
+[26:01] >> Thank you very much.

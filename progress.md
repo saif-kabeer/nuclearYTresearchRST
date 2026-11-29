@@ -1,0 +1,91 @@
+# Nuclear sustainability research continuation
+
+Updated 29 November 2026, Asia/Dhaka.
+
+The working MAXQDA project contains 280 unique documents and 6,074 assignments, including the earlier keyword indexing. Batches 01–11 have been imported and verified. Full caption review covers 100 transcripts, leaving 180 English transcripts for review. Speaker eligibility, speaker attribution, audio checks, the 20 unresolved source records and the final disciplinary comparison remain open.
+
+On 18 November, batch 11 added 407 assignments across records 230 and 262 from 88 passages and 445 code decisions. Verification confirmed all planned code and text ranges with zero whitespace trimming. See [batch verification](Corpus_Continuation/November_17/Contextual_Review_11/Import_Verification.json) and [transcript progress](Corpus_Continuation/November_17/Contextual_Review_Status.csv). The earlier import updates below preserve the sequence of work.
+
+On 29 November, the original research materials and continuation files were assembled for version control. The working project is `Corpus_Continuation/November_17/Nuclear_Sustainability_Continuation.mqda`. The original November 17 progress log is preserved in `progress_original_20261117.md`.
+
+## Collection and analysis
+
+The new [300-record status table](Corpus_Continuation/November_17/corpus_status.csv) supersedes the prior browser batch status table for collection. The old queue contained 175 uncollected IDs and three held IDs. All 178 were retried through YouTube. The 163 saved tracks include 158 newly collected English tracks, two other newly collected language tracks, and three repeat exports of held tracks. The three historical held files remain in place. There are now 280 records with English transcript material, five tracks held for language or recognition checks, and 15 records without a saved transcript. [Remaining source issues](Corpus_Continuation/November_17/unresolved_sources.csv)
+
+The [methods and preliminary findings](Corpus_Continuation/November_17/Methods_and_Preliminary_Findings.md) follow the four questions in the original introduction. The [passage ledger](Corpus_Continuation/November_17/contextual_passages.csv) records 23 contextual passages across seven videos, with 49 existing-code assignments and three analytic memo rows. The new batch contains 28 of those assignments across three newly collected transcripts. Reassessments of four already imported clips are in the ledger. The provisional speaker grouping uses independent profiles and records attribution limits separately. No full-sample disciplinary conclusion is established.
+
+## MAXQDA
+
+The source project at `D:/RST research/Nuclear_Sustainability_Practice 2.mqda` had 1,711 assignments on opening the continuation copy. The bulk import stalled in the workspace copy and MAXQDA stopped returning accessibility state. The last committed file state still shows 122 unique research documents and 1,711 assignments. The [structured import file](Corpus_Continuation/November_17/New_English_Transcripts.rtf) contains 158 new English transcript documents and 28 contextual assignments. It excludes the 122 previously imported transcripts. Import confirmation is pending. [Smaller import batches](Corpus_Continuation/November_17/Import_Batches/README.md) provide a retry path once MAXQDA responds. Automatic approval review rejected closing the app because the running import could contain unsaved work. The original project hash was verified unchanged.
+
+## Outstanding evidence
+
+Recover or transcribe the 15 unresolved sources, and validate or translate the five held language tracks as applicable. Conduct full-content eligibility and speaker-level checks, then verify the audio where captions and attribution are uncertain. Extend contextual coding consistently across the eligible sample and verify representation across the three disciplines at the unique-speaker level. Decide consistently how to handle practitioners, communicators, interdisciplinary researchers and reused clips. Resolve the proliferation codebook decision and review the caption discrepancies documented in the methods draft. No supervisor communication was sent.
+
+## Prior handoff
+
+The [10 November handoff](HANDOFF_CURRENT.md) records the prior imports and the older progress report. The original framing and codebook are in `D:/RST research/HANDOFF.md`.
+
+## Import retry
+
+Windows continued to report the continuation copy as unresponsive. The approved close attempt timed out, and Windows recovery did not reopen MAXQDA. No new assignments were confirmed in the native project. The [REFI-QDA exchange project](Corpus_Continuation/November_17/Nuclear_Sustainability_New_Transcripts_Coded.qdpx) provides an alternate import route for the 158 new English transcripts. It contains 28 existing-code assignments on 11 reviewed selections across three of the new transcripts. The archive, document identities, code references and selection text were checked locally. Import behavior in MAXQDA is pending.
+
+## Import confirmed
+
+MAXQDA imported the REFI-QDA batch and merged it into the workspace continuation copy. The saved project contains 280 unique documents and 1,739 assignments, including 28 newly applied contextual assignments on 11 reviewed passages across three new transcripts. All 158 new document names and per-document assignment counts matched the prepared inventory. Further contextual coding remains pending.
+
+## Contextual coding batch
+
+Reviewed full available captions for 36 further shortlist records and selected sections from two longer records. Applied 406 contextual assignments derived from 125 passages in 37 existing MAXQDA documents. One reviewed clip was left unassigned because its substantive comparison depends on an untranscribed visual. The [passage ledger](Corpus_Continuation/November_17/Contextual_Review/Contextual_Assignments.csv) records code, cue range, exact caption text and claim-specific rationale. The [coverage log](Corpus_Continuation/November_17/Contextual_Review/Review_Coverage.csv) records what was reviewed.
+
+MAXQDA Teamwork transferred the codes to existing documents. An additional pass restored missing text in eight documents where overlapping assignments were consolidated on conversion. A read-only comparison of the backup and the saved continuation project verified coverage of the planned non-whitespace characters for all 198 document/code pairs, 280 unique documents and 2,145 total assignments. Earlier assignments were retained. This is a transcript-based contextual pass. Audio, speaker turns, eligibility and full-corpus coding remain open.
+
+## Contextual coding continued on 18 November
+
+Batch 02 reviewed 24 additional full available caption tracks and recorded 148 passages with 511 code decisions. Coalescing overlapping selections produced 500 native assignments. The completed transfer was verified against the prior state and the prepared ranges. The saved project reached 280 unique documents and 2,645 assignments. The evidence is in `Corpus_Continuation/November_17/Contextual_Review_02/Import_Verification.json`.
+
+Batch 03 reviewed eight additional full available caption tracks, including the longer Hossenfelder waste and cost discussions. Its 113 passages and 433 code decisions produced 428 native selections. MAXQDA Teamwork applied them to the existing documents. The saved continuation project now has 280 unique documents and 3,073 assignments. A read-only comparison verified all 428 additions, retained prior assignments, and exact planned text coverage. The evidence and ledger are in `Corpus_Continuation/November_17/Contextual_Review_03/`. MAXQDA created the pre-import backup `C:/Users/USER/OneDrive/Documents/MAXQDA/Backup/Nuclear_Sustainability_Continuation_backup-20261118-102429.mqbac`.
+
+Current work is extending contextual review to the remaining transcripts and completing earlier selected-section reviews. The full corpus remains unfinished. Original keyword-derived assignments remain distinguishable from the subsequent passage review ledgers. Caption review alone does not establish speaker eligibility, audio accuracy or disciplinary attribution.
+
+## Fourth contextual batch verified
+
+Batch 04 added 483 contextual assignments from 120 passages across nine existing documents, including eight newly reviewed caption tracks. The remaining sections of record 215 were read, completing that transcript's caption review across batches 01 and 04. The saved continuation project now contains 280 unique documents and 3,556 assignments. Read-only verification confirmed every new assignment against the native batch and every planned text range, with no missing substantive characters. Earlier assignments were retained. `Corpus_Continuation/November_17/Contextual_Review_04/Import_Verification.json` records the result. The pre-import backup is `C:/Users/USER/OneDrive/Documents/MAXQDA/Backup/Nuclear_Sustainability_Continuation_backup-20261118-103313.mqbac`.
+
+The coding ledger explicitly distinguishes reactor hosts, quoted original animations, narrators, scientists, utility staff and community representatives where captions support that distinction. Full-caption review of records 248 and 159 has also been completed, with decisions being prepared in batch 05. Those batch 05 codes have not yet been imported.
+
+## Fifth contextual batch verified
+
+Batch 05 reviewed six full available caption tracks and applied 496 assignments from 111 passages to existing documents. The saved continuation project has 280 unique documents and 4,052 assignments. Read-only verification confirmed every transferred native assignment, retained earlier assignments and complete planned text coverage. The evidence is in `Corpus_Continuation/November_17/Contextual_Review_05/Import_Verification.json`. MAXQDA created the pre-import backup `C:/Users/USER/OneDrive/Documents/MAXQDA/Backup/Nuclear_Sustainability_Continuation_backup-20261118-104341.mqbac`.
+
+A consolidated `Corpus_Continuation/November_17/Contextual_Review_Status.csv` now records all 300 shortlist IDs, their native document names and assignment counts, caption-review scope and import state. This scope log is separate from eligibility and audio verification. Batch 06 has been prepared for records 148, 132 and the remaining sections of 135. All three available caption tracks have been read, completing the two historical selected-section records across successive batches. Batch 06 contains 81 passages, 386 decision rows and 372 coalesced native selections. Its import is pending.
+
+## Sixth contextual batch verified
+
+Batch 06 applied 372 additional native assignments from 81 passages and 386 code-decision rows across three existing documents. Ramana's complete 70-minute available caption track was read, with additional passages coded outside the previously assessed selections. The saved continuation project contains 280 unique documents and 4,424 assignments. Read-only verification confirms all 372 transferred selections and all planned text coverage, with earlier assignments retained. The pre-import backup is `C:/Users/USER/OneDrive/Documents/MAXQDA/Backup/Nuclear_Sustainability_Continuation_backup-20261118-105041.mqbac`. The evidence is in `Corpus_Continuation/November_17/Contextual_Review_06/Import_Verification.json`.
+
+Batch 07 reviewed the full available captions of records 214, 243 and 274. It contains 68 contextual passages, 328 code-decision rows and 324 coalesced selections. The FT film's sustainability position is coded only on the passage linking an explicit sustainability goal to rejection across economic and environmental criteria, with the later acceptance of existing reactors' temporary transition role preserved in the rationale. This avoids treating the whole multi-speaker film as one position.
+
+## Seventh contextual batch verified
+
+MAXQDA Teamwork applied all 324 batch 07 selections to the existing documents. The saved continuation project contains 280 unique documents and 4,748 assignments. Read-only verification confirms exact agreement with the native batch, complete planned text coverage and retention of earlier assignments. Evidence: `Corpus_Continuation/November_17/Contextual_Review_07/Import_Verification.json`. Pre-import backup: `C:/Users/USER/OneDrive/Documents/MAXQDA/Backup/Nuclear_Sustainability_Continuation_backup-20261118-154327.mqbac`.
+
+There are now 92 full available caption reviews with coding imported. Batch 08 additionally reviews the full available captions of records 240 and 294, including the entire safety-margin seminar and its questions. Its 53 passages produce 231 code decisions/native selections. At this entry its native conversion/import is in progress, not yet confirmed. Raw wording and source cue starts are retained; duplicate timestamps use occurrence numbers. Coding preserves speaker changes and explicit knowledge limits, and excludes overall sustainability judgments when only a particular safety or economic condition is discussed.
+
+## Eighth contextual batch verified
+
+Batch 08 applied 231 assignments from 53 contextual passages in two existing documents. The continuation project now has 280 unique documents and 4,979 assignments. `Corpus_Continuation/November_17/Contextual_Review_08/Import_Verification.json` confirms every native assignment and planned text range, with earlier assignments retained and no whitespace trimming. Pre-import backup: `C:/Users/USER/OneDrive/Documents/MAXQDA/Backup/Nuclear_Sustainability_Continuation_backup-20261118-154821.mqbac`.
+
+Full available captions of records 158 and 164 have also been read, including all questions in the net-zero lecture. Batch 09 decisions distinguish the host from Dewan and Jackson, and preserve a cost-specific 'not sustainable' statement without treating it as overall opposition. The net-zero lecture's concluding green-credentials argument across carbon, land and ecosystems receives a passage-specific positive sustainability position. Prepared batch 09 has not yet been imported at this entry.
+
+## Ninth contextual batch verified
+
+Batch 09 applied 366 native assignments from 83 passages and 369 code-decision rows across records 158 and 164. The project has 280 unique documents and 5,345 assignments. Read-only verification in `Corpus_Continuation/November_17/Contextual_Review_09/Import_Verification.json` confirms every addition and planned text range, with previous assignments retained. Pre-import backup: `C:/Users/USER/OneDrive/Documents/MAXQDA/Backup/Nuclear_Sustainability_Continuation_backup-20261118-155450.mqbac`.
+
+Batch 10 is prepared after reading all available captions of records 129 and 296, including the full tripling/fuel-cycle panel and the entire data-center interview. It records 68 contextual passages, 324 code decisions and 322 coalesced native selections. Import is pending. The panel's conflicting enrichment-capacity assessments remain separate, with raw caption errors in SWU/HALEU/TRISO terminology flagged rather than repaired. The interview's annual-volume versus real-time matching argument and effects on other electricity consumers are coded in context. Neither source receives an overall sustainability position merely from general support or investment conditions.
+
+## Tenth contextual batch verified
+
+Batch 10 applied all 322 native selections in MAXQDA. `Corpus_Continuation/November_17/Contextual_Review_10/Import_Verification.json` confirms every added selection and planned text range, with all earlier assignments retained. The project has 280 unique documents and 5,667 assignments. Pre-import backup: `C:/Users/USER/OneDrive/Documents/MAXQDA/Backup/Nuclear_Sustainability_Continuation_backup-20261118-160253.mqbac`.
+
+Batch 11 reviews full available captions of records 262 and 230: the entire Four Corners documentary and the complete SMR explainer. Its 88 contextual passages and 445 code-decision rows produce 407 coalesced native selections. Native import is in progress, not confirmed at this entry. The documentary's politician, academic, industry, community and journalist voices are distinguished in rationales. The explainer's overall positive sustainability description coexists with objections to relying on SMRs for near-term climate cuts; its explicitly constructed optimistic/pessimistic scenarios are coded as scenarios rather than forecasts. No whole-document position is assigned to the documentary.

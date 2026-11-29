@@ -1,0 +1,943 @@
+YouTube transcript
+Video ID: kbX8tGzK16U
+Language: en
+Captions: auto-generated
+
+[0:00] welcome everybody to an event organized
+[0:03] by the american nuclear society's
+[0:06] risk informed performance-based
+[0:10] principles and policy committee we call
+[0:13] it
+[0:14] rp3c name is prasad kadambi
+[0:18] and i am chair of rp3c
+[0:21] the purpose of rp3c is to help modernize
+[0:24] ans standards modernization
+[0:28] has come to mean that risk-informed and
+[0:31] performance-based methods
+[0:33] are employed to overcome the
+[0:35] difficulties that we all
+[0:37] have encountered with purely
+[0:40] deterministic
+[0:41] and prescriptive approaches and methods
+[0:46] we've been calling these approaches and
+[0:48] methods ripb
+[0:50] for short the nuclear energy
+[0:53] innovation and modernization act
+[0:55] specifically mentions rappb
+[0:59] if you look around you will find it hard
+[1:03] to find any place other than ans outside
+[1:06] of nrc of course
+[1:07] that has as much information and
+[1:10] guidance
+[1:11] on ripb
+[1:14] overall there's a lot of guidance
+[1:17] available on ripv but
+[1:19] most people have not had reason to
+[1:21] become familiar
+[1:22] with the information this is primarily
+[1:26] because the conventional approaches
+[1:28] still dominate most things we do
+[1:32] including standards development
+[1:35] rp3c has been having these community of
+[1:38] practice events
+[1:40] regarding ripv and the associated
+[1:43] methods
+[1:44] such as systems engineering to enable
+[1:48] practitioners to share their knowledge
+[1:51] and experience
+[1:53] we've been scheduling these sessions for
+[1:56] the last
+[1:56] friday of each month
+[2:02] this month uh i'm hosting the
+[2:06] the session and uh
+[2:09] what i want to talk about is really
+[2:12] my own personal views
+[2:15] and i don't uh represent
+[2:18] either the committee rp3c or the ans
+[2:24] what i would like is a technical
+[2:27] feedback
+[2:28] discussion and you know exchange
+[2:32] of views next slide
+[2:40] so the the question i pose is
+[2:44] does ripv handle safety margins
+[2:47] differently than conventional approaches
+[2:52] i offer a structuralist
+[2:55] perspective of this
+[2:58] and for people who have been around you
+[3:01] may recognize this term
+[3:04] going back 20 years during the
+[3:06] discussions of acrs
+[3:10] i'll address safety margin in different
+[3:12] contexts
+[3:15] but most importantly i'll go back to the
+[3:18] nrc
+[3:19] initiatives with commission
+[3:22] direction 20 years ago which
+[3:26] turned out to be critical for licensing
+[3:29] the advanced
+[3:30] reactors in a technology inclusive
+[3:32] manner
+[3:34] so i'll also describe a document
+[3:39] in which i had a role nurik dr0303
+[3:43] and also try to touch on
+[3:46] what rp3c is doing
+[3:49] to modernize ans standards
+[3:53] next slide
+[3:58] so this uh slide essentially was
+[4:02] presented by stu
+[4:03] mcgruder of nrc staff who made
+[4:06] the community of practice presentation
+[4:10] last month in april
+[4:15] and he offered this in the context
+[4:18] of how the staff
+[4:21] reviews
+[4:25] applications for advanced reactor
+[4:28] licensing
+[4:30] and how they use
+[4:33] the ripb methods and
+[4:36] what in the regulation makes that
+[4:38] possible
+[4:41] this uh excerpt clearly describes what
+[4:45] nrc will be looking for
+[4:47] in an application with within the
+[4:51] licensing process
+[4:53] stu highlighted the need to include
+[4:57] determination of safety margins margins
+[5:00] of safety as
+[5:01] a technology inclusive factor
+[5:04] for evaluating applications
+[5:08] now 10 cfr 5034a
+[5:12] applies to psars and therefore
+[5:16] it can be seen as a minimum set of
+[5:19] technical information
+[5:21] to be provided in an application
+[5:26] the assessment of risk is clearly
+[5:29] a performance objective to be part of
+[5:33] the
+[5:33] licensing also it has to address normal
+[5:38] operations and transients over the
+[5:40] life of the facility and all of that
+[5:44] should be considered
+[5:46] defense in depth is touched on as
+[5:50] the prevention of
+[5:53] accidents and the mitigation
+[5:56] of consequences of accidents
+[6:00] next slide
+[6:05] so taking a closer look at the rest of
+[6:08] 5034 a shows
+[6:12] in my view a hierarchical
+[6:15] structure so the
+[6:19] requirement in 5034
+[6:22] a4 is the result
+[6:25] of implementing uh a you know a
+[6:29] sort of a higher up uh feature
+[6:32] of 50 34 and
+[6:35] that is 50 34 82
+[6:40] i i call it higher up in the sense of uh
+[6:44] there is a relationship
+[6:48] in which uh you know the lower levels
+[6:52] are uh
+[6:55] contribute to fulfilling the performance
+[6:58] objectives at the higher level and so
+[7:02] 5034 a4 which has the
+[7:05] uh the
+[7:09] features that we talked about in the
+[7:11] previous slide
+[7:13] uh essentially addresses
+[7:17] the uh the fact that
+[7:20] uh design and operating characteristics
+[7:23] have to be considered unusually novel
+[7:26] design features have to be described
+[7:29] and principal safety considerations have
+[7:32] to be
+[7:33] presented so
+[7:36] i view the principle safety
+[7:39] considerations
+[7:40] aspect of this as as being essentially
+[7:43] what we
+[7:44] these days call a safety case
+[7:48] and that has a sort of superior position
+[7:51] in my view to uh
+[7:54] the principal design criteria which
+[7:57] appears in 10 cfr 5034
+[8:00] a 3. so principal
+[8:04] safety considerations is really
+[8:07] where it becomes amenable to use
+[8:12] the guidance on performance-based
+[8:14] regulation you write br 0303
+[8:17] in a in a more explicit manner or formal
+[8:20] manner
+[8:21] next slide
+[8:26] so in in terms of what does a designer
+[8:29] do
+[8:29] the performance expectations associated
+[8:32] with the design uh i
+[8:36] i i would expect that the designer will
+[8:39] want to
+[8:40] address the key regulatory expectations
+[8:44] and those would be you know based on
+[8:47] analysis and evaluation of the design
+[8:50] and that includes
+[8:52] functional analysis that covers
+[8:55] design and operational phases uh
+[8:59] it would be based on modeling and
+[9:03] simulation uh
+[9:06] quite a bit uh the performance
+[9:10] uh uh uh relative to
+[9:13] risk uh you know would would have to be
+[9:16] uh considered and uh you know uh
+[9:20] these days the way i look at it is that
+[9:23] design and operation uh are to be
+[9:27] considered
+[9:28] in a continuum but finally
+[9:31] you know we end up with uh being able
+[9:34] to identify and determine
+[9:37] the margins of safety
+[9:41] next slide
+[9:48] so i'd like to uh spend
+[9:51] a bit of time looking at the uh the
+[9:54] concepts of uh
+[9:55] safety margin and margins in general you
+[9:58] know the common language
+[9:59] understandings the easiest to go to
+[10:02] would probably be profit margins
+[10:05] you know which are a
+[10:08] difference between the sale price and
+[10:11] the and the cost of manufacture
+[10:13] but as we all know these things start
+[10:16] off simple
+[10:17] but can become uh very complicated
+[10:19] quickly
+[10:20] uh for example uh if you think about
+[10:24] uh the posted speed limit uh uh
+[10:27] on on our roads uh you know it's
+[10:30] generally posted at about 55 miles an
+[10:33] hour
+[10:34] but uh if you're traveling at 56 or 57
+[10:39] uh would you really get uh
+[10:42] penalized for it uh highly unlikely
+[10:47] but what is involved is that there is
+[10:52] a margin for enforcement
+[10:56] of the speed limit and generally these
+[10:59] days that's
+[11:00] about 10 miles an hour so if you go at
+[11:02] 65 miles an hour you can
+[11:04] expect to you know get a ticket
+[11:08] similarly uh it can get uh complicated
+[11:12] when uh you know if you don't consider
+[11:14] margins
+[11:15] and look at uh an issue
+[11:19] that is uh frequently faced uh
+[11:22] especially in the past when the
+[11:24] regulatory
+[11:25] regime was more strictly compliance
+[11:28] oriented
+[11:30] strict compliance with a requirement
+[11:34] versus conformance with performance
+[11:37] objectives the thing is as we were
+[11:40] developing the guidance for
+[11:42] performance-based regulation
+[11:44] it was industry input that
+[11:48] spoke to us about the perverse
+[11:52] incentives within the regulatory
+[11:55] practice
+[11:56] that sometimes contributed to loss
+[12:00] of safety margins
+[12:03] and and so there was uh expressed
+[12:06] a need to make sure that uh
+[12:10] you know the
+[12:13] the focus should be more on achieving
+[12:16] the performance objective
+[12:18] rather than literal compliance with some
+[12:22] set of words
+[12:26] and of course with within standards what
+[12:29] we have found in ans
+[12:31] is that uh it's it's really quite
+[12:33] difficult to incorporate
+[12:35] conformity assessment in
+[12:39] ans standards next slide
+[12:46] so if we get a little bit more into the
+[12:50] technical aspects of safety margins i
+[12:53] tend to view this
+[12:54] in the context of the way things are
+[12:57] done
+[12:58] in asme versus
+[13:01] how uh you know the the nature of the
+[13:04] problems we deal with
+[13:05] in a s um
+[13:09] so when you're dealing with mechanical
+[13:12] components that's the focus of the asme
+[13:15] standards
+[13:16] you know generally it can be brought to
+[13:19] the consideration
+[13:21] of a strength variable
+[13:24] uh and related to a load variable
+[13:28] and you consider the difference as the
+[13:32] the safety margin next slide
+[13:38] uh if we look at the sort of issues that
+[13:41] we face in the ans
+[13:43] standards uh you know what
+[13:47] what we find is we're looking at
+[13:50] uh for example things like uh
+[13:53] transients uh reactor transients in
+[13:56] which
+[13:57] um you know there is a a a an initiating
+[14:02] event and
+[14:03] uh you know there's a uh uh trajectory
+[14:07] uh for the transient uh and
+[14:10] uh you know what we are concerned about
+[14:14] is
+[14:14] what happens at uh the extreme points of
+[14:18] the
+[14:18] the transient and in this picture
+[14:22] what uh is shown is uh
+[14:25] you know there's a probability
+[14:27] distribution
+[14:28] uh related to the
+[14:31] variables you know
+[14:36] in the transient and of course in terms
+[14:39] of
+[14:40] the margin that probability distribution
+[14:45] needs to be compared with uh a
+[14:49] probability distribution associated with
+[14:52] uh with the failure
+[14:54] and uh it has to include consideration
+[14:56] of uh
+[14:58] the uncertainty and the variability of
+[15:02] the the parameters involved
+[15:05] so uh you know this is the sort of thing
+[15:09] that that makes margins uh
+[15:12] quite uh complicated uh in in
+[15:16] some of the work that we do
+[15:19] next slide
+[15:24] so uh the uh
+[15:29] a if a more sophisticated way of
+[15:32] depicting margins was developed as part
+[15:36] of the research that we did
+[15:38] in the performance-based
+[15:41] approaches area i want to give credit
+[15:46] to bob youngblood who has worked with me
+[15:51] over many years and you know whose work
+[15:54] i
+[15:54] use liberally in this presentation also
+[15:59] but you know he uh
+[16:02] and i worked on this concept of
+[16:05] the receiver operating characteristics
+[16:10] which is a way to to show
+[16:13] how decisions are made under uncertainty
+[16:17] but also ambiguity so
+[16:21] you know this is how practical
+[16:24] decisions have to be made where
+[16:28] uh you have to consider margins
+[16:31] and this technique allows you
+[16:34] to to sort of
+[16:38] just pictorially represent
+[16:43] where you have abundant margin and
+[16:46] where you might just have some margin
+[16:49] but uh
+[16:50] you know and you know you don't know
+[16:52] whether that's uh
+[16:53] enough for what uh uh what needs to be
+[16:56] done so uh you know that that's where
+[16:59] the evaluation
+[17:00] comes in next slide
+[17:04] now this is getting a little more
+[17:08] into the details of how margins uh
+[17:12] can be uh quite significant in in the
+[17:15] in the work that that is done in react
+[17:18] to safety
+[17:20] uh this uh shows that
+[17:23] uh you know there are uh conditions
+[17:25] where
+[17:26] uh the level of detail and the
+[17:30] consideration
+[17:31] of margins can become really quite uh
+[17:34] quite significant
+[17:36] this this picture depicts uh
+[17:39] you know a set of events
+[17:43] uh related to the large break loka
+[17:48] that um that
+[17:51] goes into the recirculation phase
+[17:55] and uh it's something that's associated
+[17:59] with what has been called the generic
+[18:01] issue 191
+[18:03] on debris accumulation uh
+[18:06] so the yellow part the design basis
+[18:11] is where adequate cooling in the
+[18:14] recirculation mode
+[18:16] uh occurs now in in terms of
+[18:19] uh uh how the modeling on it is used
+[18:23] you know it's the area where uh
+[18:26] related to margins you would uh
+[18:29] rigorously
+[18:30] validate the the margins there
+[18:34] but uh if if you start considering
+[18:38] a you know lower frequencies
+[18:41] of the sequence uh where
+[18:45] you you think about plugging and
+[18:48] you know get into the area of beyond
+[18:51] design basis
+[18:54] region of the sequence then uh it it's
+[18:57] just not
+[18:58] practical to validate the models uh
+[19:01] so you have to deal with the fact that
+[19:03] the margins
+[19:05] uh uh you you may be able to estimate
+[19:08] but
+[19:09] you probably will have less confidence
+[19:13] in the magnitude of the margin so
+[19:16] uh and this is a type of analysis
+[19:20] i expect is very much a part of
+[19:24] the framework that has been developed
+[19:27] for the
+[19:28] licensing modernization uh project
+[19:31] so you know this is all coming together
+[19:35] in a way that is a consistent
+[19:38] set of methods um
+[19:43] you know in terms of how
+[19:46] the safety margins are used
+[19:49] for advanced reactors next slide
+[19:57] so uh if if
+[20:00] you're able to determine the margins
+[20:03] in in a satisfactory way then uh
+[20:07] what becomes possible is that
+[20:10] uh you know you you have
+[20:14] a the possibility of a sort of
+[20:17] negotiating
+[20:19] between the allocation of margins for
+[20:22] different
+[20:23] uses so this is where when people
+[20:26] say that there should be flexibility
+[20:29] in the regulatory regime you're really
+[20:33] talking
+[20:34] about how the margins are allocated in
+[20:37] such a way that
+[20:39] the licensee has the ability to
+[20:43] uh to use the margin you know for
+[20:46] their uh for for their purposes as much
+[20:50] as
+[20:50] the regulator has uh the need to
+[20:54] use the margin to make sure that uh you
+[20:57] know
+[20:58] uh safety limits will
+[21:01] will be observed
+[21:04] next slide
+[21:09] so uh you know all this can
+[21:12] come together uh in order to uh
+[21:16] uh to address the the needs of
+[21:20] uh defense in in depth and
+[21:23] the way this picture uh addresses
+[21:27] defense in depth is to
+[21:28] say that uh you know you can view the
+[21:31] layers of defense
+[21:33] as like uh you know slabs of swiss
+[21:37] cheese with holes in it
+[21:38] and uh you you you will
+[21:42] be able to determine vulnerabilities
+[21:47] when uh you know the layers of defense
+[21:51] uh uh you know uh somehow
+[21:54] uh come together such that uh you know
+[21:58] an
+[21:58] event will uh bypass all the
+[22:01] the layers of defense that uh you have
+[22:04] designed into it
+[22:06] so uh you know this is one way of
+[22:09] looking at
+[22:10] uh the the layers of defense that
+[22:14] is proposed in the licensing a
+[22:16] modernization project
+[22:18] is uh you know a search for
+[22:20] vulnerabilities in this
+[22:22] in this way next slide
+[22:27] so now let's move into you know
+[22:30] what were the commission initiatives
+[22:33] that really
+[22:34] made in my mind a lot of these things uh
+[22:37] possible over the last 20 years
+[22:41] now we pay attention to what the
+[22:44] commission says
+[22:46] so that we can get the staff to focus
+[22:49] on what matters in in some of these
+[22:53] cases
+[22:54] you know the staff has a tendency to
+[22:59] uh to
+[23:02] practice the regulation
+[23:06] uh in the way that it has happened in
+[23:09] the past
+[23:09] but in my mind you know what the
+[23:13] commission
+[23:13] did 20 years ago was was quite
+[23:16] revolutionary
+[23:18] and it was all part of what they call
+[23:20] the strategic assessment and
+[23:22] re-based lining as part of that there
+[23:25] was
+[23:26] a direction setting issue 12 and
+[23:30] some commission issued
+[23:34] as a result of that i've identified
+[23:38] these references over there
+[23:41] but the sum total
+[23:44] of all this was really reflected in what
+[23:46] i think
+[23:47] of as one of the most important
+[23:49] documents around and that is
+[23:52] uh the white paper on risk informed
+[23:54] performance based regulation
+[23:56] that's the srm to seki 98 144.
+[24:01] now this was issued in 1999
+[24:04] and yet when i look at it you know
+[24:08] part 52 10 cfr part 52 was issued
+[24:12] after this and 10 cfr part 52 doesn't
+[24:17] really uh refer to the
+[24:20] the white paper or uh the risk and form
+[24:24] performance based in
+[24:25] in any substantive way it
+[24:28] it goes back to part 50 for the
+[24:30] technical requirements
+[24:33] also you know you have 10 cfr 5069 that
+[24:37] was issued
+[24:39] again in the early 2000s and i look at
+[24:43] it
+[24:43] as a partial realization of dsi 12
+[24:47] but you know it i i don't think
+[24:51] implemented the performance based
+[24:53] approach
+[24:54] in which case if it had done it then
+[24:59] we would be able to focus special
+[25:02] treatment
+[25:03] on what actually matters
+[25:07] so uh you know the fact is that uh
+[25:11] rule makings you know need to be
+[25:14] uh brought uh a
+[25:18] need to be used as occasions to remind
+[25:21] the the staff about commission direction
+[25:26] but one thing i'd like to recognize is
+[25:28] that uh
+[25:30] the work of dsi 12 is very much
+[25:33] reflected
+[25:34] in the reactor oversight program
+[25:37] but that was implemented without any
+[25:40] rule making
+[25:41] so you know it's just
+[25:44] the fact that the the staff
+[25:48] uh it does you know do
+[25:51] some of these things in my mind
+[25:54] correctly
+[25:55] but sometimes when they don't
+[25:58] we as stakeholders you know need to play
+[26:01] a role also
+[26:02] so next slide
+[26:07] so let's take a look at the white paper
+[26:10] in a little more details
+[26:12] the the white paper offers i think a
+[26:15] formal basis
+[26:20] by for
+[26:23] doing the uh for implementing
+[26:26] risk-informed performance-based
+[26:27] approaches
+[26:28] uh for uh new reactors
+[26:31] uh you know for uh advanced reactors
+[26:35] uh and what it also does
+[26:39] is offer a basis for
+[26:43] an applicant to uh assert
+[26:46] that uh you know there's a formal basis
+[26:50] for
+[26:51] uh meeting and conforming with
+[26:54] commission expectations you know and and
+[26:58] this could be done in the
+[27:02] in an analogous way to uh what
+[27:06] the way we use the commission
+[27:09] safety goal policy statement or the
+[27:12] advanced reactive policy statement
+[27:15] or the severe accident policy statement
+[27:19] so uh the the the the point is that
+[27:23] uh in the ana standards program
+[27:26] we are trying to do these things whereas
+[27:29] it appears that uh
+[27:31] industry is not uh finding much value
+[27:35] in the the white paper definitions next
+[27:38] slide
+[27:44] or let's see is that the next one
+[27:48] yeah i think that's the next one okay so
+[27:51] um
+[27:53] the uh you know
+[27:57] success for ritv methods then
+[28:00] is to accomplish what actually matters
+[28:04] so the risk information is used uh
+[28:07] as a as a way of grading
+[28:11] uh the uh uh the activities
+[28:15] and the performance-based approach
+[28:18] provides the sound basis to show that
+[28:21] performance objectives are being
+[28:24] achieved
+[28:25] and this is done as i say as i said
+[28:29] earlier
+[28:30] in the reactor oversight process quite
+[28:33] well
+[28:33] and that's very successful another point
+[28:37] about
+[28:37] the ripv approaches is that unnecessary
+[28:41] regulatory burdens can be revealed
+[28:44] and perverse incentives can be revealed
+[28:47] and you know system responses can be
+[28:50] optimized
+[28:51] and um you know just
+[28:55] inspection and tests can more directly
+[28:57] support
+[28:58] safety objectives next slide
+[29:04] so in in terms of uh where
+[29:07] newark bro3o3 could be very helpful
+[29:10] is that it it could
+[29:15] be used to propose alternatives in which
+[29:19] you know we can look at
+[29:24] how much prescription prescriptive
+[29:27] versus performance based
+[29:29] you know uh how much do you need to rely
+[29:32] on
+[29:33] prescriptive methods in
+[29:36] in order to achieve the the safety uh
+[29:39] objective and in general
+[29:42] the more margin you have the less
+[29:45] prescriptive
+[29:47] you can be and of course between
+[29:50] deterministic and risk and form you know
+[29:53] depending on the
+[29:54] magnitude and confidence in the margin
+[29:57] you can adjust the the approach
+[30:01] uh i i think it is also very helpful
+[30:04] to be able to do a cost benefit analysis
+[30:08] in a more uh transparent way
+[30:12] and uh this this could be very useful
+[30:15] in applying a systems engineering
+[30:19] approach and apply it again
+[30:22] all the way from design to operation to
+[30:26] decommissioning
+[30:28] so i i i i think one other thing is that
+[30:33] you know the current regulatory
+[30:35] framework offers a lot of flexibility
+[30:38] but uh you know you need something like
+[30:42] uh the performance based approach
+[30:45] formally applied
+[30:46] in order to really take advantage of
+[30:50] that flexibility
+[30:51] but all the time i go back to what
+[30:55] one of the important aspects of what the
+[30:57] commission said in the late 1990s
+[31:01] was this you know this document a yellow
+[31:04] announcement in which
+[31:06] the commission made the distinction
+[31:08] between
+[31:09] safety and compliance and said that
+[31:12] you know the uh the emphasis should be
+[31:16] on on safety next slide
+[31:22] so again eurek bro 303 offers
+[31:26] in terms of structured approach
+[31:29] something called the
+[31:31] objectives hierarchy in which uh
+[31:34] you have the ability to
+[31:38] consider you know where
+[31:41] more prescriptive approaches
+[31:45] would would be appropriate and where it
+[31:48] is
+[31:48] possible to use more performance based
+[31:52] approaches next slide
+[31:58] so in terms of where we are with newark
+[32:00] vro 303
+[32:02] uh you know there are a number of
+[32:06] documents available that uh
+[32:09] elaborate on some of the
+[32:12] basic concepts in there and um
+[32:16] you know i've shown those over here
+[32:20] uh just as for reference
+[32:24] and uh i also want to point out that uh
+[32:28] you know there are standards the
+[32:31] uh both ans and asme that are uh
+[32:34] you know using uh this uh this guidance
+[32:39] and uh you know we have
+[32:42] uh uh uh
+[32:45] taken a role in the part 53 rule making
+[32:48] to suggest that uh you know there should
+[32:51] be
+[32:52] a role uh for new red bro 303 and that
+[32:56] also next slide
+[33:03] so in ans standards
+[33:07] some of the things we are trying to do
+[33:09] is uh
+[33:11] you know uh rp3c is developing a
+[33:14] guidance document
+[33:16] and uh in it uh uh
+[33:19] you know what we are uh incorporating
+[33:23] is uh at a high level
+[33:26] uh some of the lessons that come out of
+[33:29] all this work that was done
+[33:31] with risk and from performance based
+[33:34] approaches
+[33:35] and make it available to the working
+[33:37] groups that are actually developing
+[33:39] standards
+[33:41] another thing that could be done is
+[33:44] uh something that came out of nrc
+[33:47] standards forum last year
+[33:50] and uh uh what we suggested there
+[33:53] was that uh you know the the way margins
+[33:57] are dealt with
+[33:58] in some of these standards uh is is very
+[34:01] inefficient and leads to um
+[34:04] you know basically uh uh very expensive
+[34:08] applications
+[34:09] so uh you know if we consider
+[34:13] margins as a one one of the ways of
+[34:16] uh harmonizing standards
+[34:20] it could result in a more efficient way
+[34:22] of
+[34:24] using consensus standards
+[34:29] then in ans we are actively working i've
+[34:33] identified three
+[34:34] standards here 30.1 30.2 30.3
+[34:38] and i would add 20.2
+[34:42] to that where i think we are
+[34:45] attempting to really show how all these
+[34:48] things can
+[34:49] can come together next slide
+[34:55] so in in summary uh it's
+[34:58] my view that the formal consideration of
+[35:02] safety margins
+[35:04] is well suited for meeting the
+[35:07] commission's
+[35:08] expectations relative to regulatory
+[35:11] reform
+[35:13] tncfr part 5034
+[35:17] can be viewed as a hierarchical
+[35:19] construct
+[35:21] and the determination of margins of
+[35:24] safety during normal operations and
+[35:26] transient conditions
+[35:28] can really be the
+[35:31] focus of a safety case
+[35:35] in order to meet the licensing
+[35:38] requirements
+[35:40] incorporating defense and depth in a
+[35:43] technology
+[35:44] inclusive manner appears uh
+[35:47] inevitably to involve performance based
+[35:50] approaches
+[35:52] and a formal way of doing that would be
+[35:55] muric bro303
+[35:59] and considering that eurek br0303 is the
+[36:03] only
+[36:04] nrc approved document that treats
+[36:07] safety margins formally in nuclear
+[36:09] technology at this time
+[36:12] i think it is important to see how much
+[36:14] benefit this guidance
+[36:16] may offer within the nuclear
+[36:20] licensing process
+[36:23] so that is my presentation
+[36:26] and uh i
+[36:29] would like to see if there are any
+[36:31] questions i see that uh
+[36:33] [Music]
+[36:34] uh tim has
+[36:38] offered a reference for the
+[36:40] structuralist versus
+[36:42] rationalist view thank you very much tim
+[36:45] we'll make sure that that's part of the
+[36:47] record of this
+[36:48] session and tom
+[36:52] nicholson thanks tom for joining us
+[36:55] uh please comment on the new usnrc
+[37:01] smart be smart be risk smart initiating
+[37:05] okay well uh tom
+[37:08] i guess i don't know enough about that
+[37:11] uh
+[37:12] to comment on it right now would you
+[37:14] like to tell us something about
+[37:16] uh uh uh how that
+[37:19] is relevant to what we are talking about
+[37:21] today
+[37:22] yes i'd be more than happy to comment um
+[37:25] the nrc is involved in creating
+[37:28] initiatives for transformation and one
+[37:32] of the things we want to do
+[37:33] is across the board not just for
+[37:36] licensing actions but for all actions
+[37:38] to be risk smart
+[37:41] and the issue basically comes down to
+[37:44] getting
+[37:45] risk and form insights into the work we
+[37:48] do
+[37:48] whether it be in research and licensing
+[37:51] and
+[37:52] nuclear power plant protection so it's
+[37:56] follows similar to the risk and form
+[37:58] approach that you were talking in the
+[38:00] past which focused
+[38:02] on safety margins and on on safety
+[38:05] considerations but now
+[38:07] we're looking across the board
+[38:08] environmental reviews
+[38:10] safety reviews security reviews
+[38:14] uh all kinds of issues so it's
+[38:16] formulating a whole
+[38:18] new thought pattern for the nrc staff
+[38:21] and this guidance that i've provided to
+[38:23] you on the website
+[38:25] talks about the new guidance on how the
+[38:27] nrc staff can
+[38:29] develop risk insights and when they
+[38:32] uh approach a problem so if you go to
+[38:36] that site that i gave you
+[38:38] both the documents and discussion are
+[38:40] there and it certainly applies to what
+[38:42] you're doing
+[38:43] thank you thanks tom yeah i
+[38:46] i will take a look at that uh
+[38:50] and uh i see if we can
+[38:53] uh you know in some way use it for our
+[38:55] standards
+[38:57] work also and of course i know you're
+[38:59] involved with uh
+[39:00] standards development and perhaps you
+[39:03] can
+[39:03] help us you know understand that a
+[39:06] little bit
+[39:07] more on how it is useful for standards
+[39:10] yeah be more than happy too okay great
+[39:14] there's a question about red guy 1.203
+[39:18] uh the evaluation model development and
+[39:22] assessment
+[39:23] uh praveen 7th
+[39:26] would you like to explain i'm not very
+[39:29] familiar with 1.203 so
+[39:36] yeah the this is praying song uh yeah so
+[39:40] my question is like say regard 1.283
+[39:42] provides a
+[39:43] kind of guidance on our development of
+[39:46] evaluation models
+[39:48] uh a kind of a path on how to
+[39:51] increase the confidence level in your
+[39:53] evaluations and analysis
+[39:55] through uh uh structured
+[39:59] uh assessments and validations and
+[40:02] development of mathematical models so um
+[40:07] i'm just wondering like where uh
+[40:11] this uh ripp process like a risk inform
+[40:14] process so
+[40:15] are we kind of uh uh
+[40:20] looking at it as alternative to develop
+[40:22] a better understanding
+[40:24] and uh being like to develop a better
+[40:27] confidence in analysis well i
+[40:31] my response would be that what we are
+[40:33] looking for
+[40:34] is a better way of making decisions
+[40:38] about safety and i'm suggesting that
+[40:42] rather than get into some of these
+[40:45] processes of
+[40:46] model development and validation now
+[40:49] where so much is done about
+[40:52] the validation but the end point of it
+[40:56] i think always has to be
+[41:00] how confident are you
+[41:03] about the margins that you estimate
+[41:07] so this is the magnitude and confidence
+[41:10] of the margins which will feed
+[41:14] really the decision-making process
+[41:17] so i i think something like this red
+[41:19] guide 1203
+[41:21] will probably be a good basis for the
+[41:25] process
+[41:26] involved in estimating
+[41:29] the the variables associated with
+[41:32] specific
+[41:33] safety decisions i think
+[41:36] you know just off the top of my head
+[41:39] that's the way i see it but
+[41:41] that is the reason why i you know i
+[41:44] think
+[41:44] modeling and simulation is such an
+[41:47] important part because we are talking
+[41:49] about advanced reactors where
+[41:52] uh we don't really have much operating
+[41:55] experience
+[41:56] uh but you know our ability to
+[42:00] model these days is just so good that
+[42:03] you know we should be able to make
+[42:05] better use of it
+[42:06] to estimate the margins and then
+[42:10] prove it as part of the licensing
+[42:14] process which is you know you can
+[42:16] build a facility and have license
+[42:19] conditions that are based on
+[42:22] demonstrating that the
+[42:26] the predicted margins are being realized
+[42:31] and i think that would be a perfectly uh
+[42:35] you know sound way of making the the
+[42:37] kinds of decisions that uh
+[42:39] licensees and nrc
+[42:43] would find beneficial so let's see
+[42:46] there's
+[42:47] there's another question tim rizzovicky
+[42:50] uh sorry tim i always screw up the name
+[42:53] uh but the the question is what level of
+[42:56] review was done for new rig bro303
+[42:59] yeah that that's a good question and i
+[43:01] think people
+[43:02] uh you know don't
+[43:05] know that much about the background
+[43:07] because this thing got sort of
+[43:09] hidden in in the weeds but uh
+[43:12] basically the uh that uh
+[43:16] guidance document was uh developed
+[43:19] to resolve the issue uh that
+[43:22] uh the the commission
+[43:26] asked of the staff to
+[43:30] develop a guidance documents for
+[43:32] performance-based
+[43:34] regulation and i was the
+[43:37] the main lead on that and uh
+[43:40] you know we went through a public uh
+[43:44] process of inviting uh industry
+[43:48] participation
+[43:49] in providing you know comments that we
+[43:54] included in developing the guidance and
+[43:57] then
+[43:57] took uh the guidance to acrs
+[44:01] for review the acrs
+[44:04] approved it and we sent it up to the
+[44:08] commission and essentially said
+[44:11] that we we have accomplished uh
+[44:14] the what the commission asked the staff
+[44:17] to do in terms of developing guidance
+[44:20] for performance-based approach so
+[44:23] uh you know to to that extent uh
+[44:27] it has gone through the entire process
+[44:30] but of course you know in terms of ogc
+[44:34] the general counsel does not necessarily
+[44:37] have a role
+[44:38] in the technical review and approval
+[44:41] of something like this
+[44:44] this guidance document so i
+[44:47] i believe i did have ogc input in it
+[44:51] while i was going through it i know that
+[44:53] i worked with
+[44:55] a person on the ogc staff
+[44:59] but there was no real need for a
+[45:02] formal ogc you know
+[45:07] approval there
+[45:11] any other questions you can open up and
+[45:14] use the
+[45:17] the voice system to ask if you wish
+[45:24] okay since i don't see that there are
+[45:27] any questions
+[45:28] i really want to thank everybody
+[45:31] for participating in this
+[45:35] session i hope you found it helpful if
+[45:38] you have any
+[45:39] comments uh you know i would love to
+[45:42] hear from you
+[45:44] and uh uh of course please uh
+[45:48] consider joining our effort in uh
+[45:51] rp3c to bring uh
+[45:54] you know more of these practices uh into
+[45:57] the mainstream

@@ -1,0 +1,1536 @@
+YouTube transcript
+Video ID: VsPW30Ltyt4
+Language: en
+Captions: auto-generated
+
+[0:01] good morning um i'd like to welcome
+[0:03] everyone to this uh panel discussion on
+[0:05] nuclear energy as part of the future
+[0:08] energy festival hosted by the energy
+[0:10] futures lab the
+[0:12] imperials global energy institute
+[0:15] my name is mike block and i'm the
+[0:17] director of the center for nuclear
+[0:18] energy
+[0:20] and i work in various areas of nuclear
+[0:22] ex technology and have done so for the
+[0:25] last
+[0:26] almost 20 years
+[0:27] so we've put together a panel covering a
+[0:30] range of nuclear-related expertise at
+[0:32] various points in their career or
+[0:34] studies
+[0:35] and i'm very pleased to say we have
+[0:38] catherine davis a reader in mechanical
+[0:40] engineering with a focus on structural
+[0:43] safety of nuclear reactors
+[0:45] tom griffiths a phd student studying the
+[0:47] economics of nuclear fusion
+[0:50] mercedes baxter tinney a phd student
+[0:52] studying nuclear waste materials and
+[0:54] last but not least maria bickley an
+[0:56] undergraduate in mechanical engineering
+[0:58] studying nuclear
+[1:02] so we want this discussion to be as
+[1:03] interactive as possible so please get
+[1:05] involved by putting your questions in
+[1:07] the q a box on the right hand side of
+[1:09] the screen
+[1:11] this session is being recorded and will
+[1:13] be made available and available on the
+[1:15] energy futures lab youtube channel in
+[1:17] due course if you would not like your
+[1:19] name to be on the recording you can
+[1:21] submit your questions anonymously
+[1:23] the event will last no longer than our
+[1:25] try not to overrun
+[1:28] so just a few
+[1:30] words from me before we start the title
+[1:32] of this panel is where next for nuclear
+[1:34] and that's a very important
+[1:36] question to ask at this point in time
+[1:39] cop 26 has agreed a need to reach net
+[1:42] zero by 2050
+[1:44] by far the greatest contributors to co2
+[1:46] emissions are the industrialized nations
+[1:49] currently heavily reliant on fossil
+[1:51] fuels
+[1:53] attempts to agree transition to
+[1:54] low-carbon electricity have been
+[1:56] difficult and arguably unsuccessful
+[1:58] note the phasing down rather than
+[2:00] phasing out of fossil fuels agreed to
+[2:02] cop 26.
+[2:04] many if not all of these countries have
+[2:06] embarked on substantial installation of
+[2:08] renewables
+[2:10] despite this it has not resulted in an
+[2:12] emissions trajectory consistent with the
+[2:14] net zero by 2050 target
+[2:17] the clearest perhaps but not the only
+[2:19] example
+[2:20] of this is in germany huge renewable
+[2:22] capacity but still relies on fossil
+[2:25] fuels and has co2 emissions worse than
+[2:27] for instance the uk
+[2:29] plainly in and of itself installing
+[2:31] renewables does not get us to net zero
+[2:36] the reason for this is well known its
+[2:38] intermittency those opposed to nuclear
+[2:41] maintain that a better cheaper solution
+[2:43] to intermittency exists as a combination
+[2:45] of demand management and storage
+[2:48] however neither of these technologies
+[2:50] have been developed at scale and rely
+[2:52] upon hoping that the necessary
+[2:54] technologies around the corner
+[2:56] there is a risk in this position
+[2:58] the current solution to intermittency is
+[3:00] fossil fuel
+[3:02] as such and paradoxically perhaps the
+[3:04] true cost of a renewable grid
+[3:06] is currently determined in large part by
+[3:09] the cost of fossil fuel
+[3:11] gas and coal have historically been
+[3:13] cheap of course so renewables look cheap
+[3:16] nuclear on the other hand provides
+[3:18] reliable low carbon electricity and is a
+[3:21] well understood technology that has
+[3:22] produced most of the world's carbon free
+[3:24] electricity for decades
+[3:26] currently there are 420 reactors in
+[3:28] operation
+[3:30] nuclear power plants lend themselves to
+[3:32] cogeneration and deep decarbonization
+[3:34] all produce steam as waste
+[3:36] which can be used for district heating
+[3:38] and green hydrogen production which also
+[3:41] makes them very suitable for matching
+[3:43] with intermittent renewables
+[3:46] at face value however nuclear is very
+[3:48] expensive
+[3:49] and this is perhaps the most significant
+[3:51] reason why the expansion of nuclear has
+[3:53] been limited at least in the west with
+[3:56] the notable exception of france
+[3:58] there are large upfront costs and
+[4:00] unfavorable funding mechanisms
+[4:02] essentially political decisions
+[4:04] particularly in the eu
+[4:06] this contrasts with expansion of nuclear
+[4:08] in china and russia
+[4:10] in the uk our existing agr fleet are
+[4:12] reaching the end of their life there is
+[4:14] an epr under construction of tinkering
+[4:16] point c and plans for an identical
+[4:18] reactor at size well these have all been
+[4:20] criticized for their cost
+[4:22] there are also political and ideological
+[4:24] factors countries such as germany
+[4:26] austria belgium are shutting down their
+[4:28] reactors
+[4:29] cost of course is relative
+[4:31] recent events have shown what happens
+[4:33] when gas prices rise
+[4:35] as they are likely to continue to do so
+[4:38] or there are concerns over security
+[4:40] supply
+[4:41] these concerns are very much behind
+[4:43] recent uk decisions to fund the
+[4:45] development of smrs there are recent new
+[4:47] build agreements in poland ukraine
+[4:49] turkey and elsewhere
+[4:51] there are other issues of course waste
+[4:53] safety build time i'm sure that these
+[4:55] will be picked up in the q a
+[4:58] with that we'll move on and and i'll ask
+[5:00] panel members to briefly introduce
+[5:02] themselves and what they do
+[5:04] so
+[5:05] uh first i'll i'll ask catherine if you
+[5:07] can introduce yourself
+[5:11] hi i'm catherine davis i'm a regional
+[5:14] structural integrity of alloys in the
+[5:16] department of mechanical engineering at
+[5:18] imperial college
+[5:19] and i work on assessing the safety of
+[5:22] nuclear reactor components
+[5:24] and components such as reactive pressure
+[5:27] vessels and historically advanced gas
+[5:30] core reactors pressurized body
+[5:32] components and steam piping
+[5:34] and what we do effectively is through
+[5:36] the development of advanced experimental
+[5:38] testing and modeling techniques we're
+[5:41] able to support plant operators with a
+[5:43] development of component lifetime
+[5:45] assessment codes of course this enables
+[5:48] them to deliver safety cases to ensure
+[5:50] the safe operation of nuclear plant
+[5:52] components with appropriate levels of
+[5:54] conservatism
+[5:56] and and of course we do this by
+[5:58] developing a fundamental understanding
+[6:00] of materials potential damage mechanisms
+[6:03] so we achieve this by developing in the
+[6:06] laboratory plant representative testing
+[6:08] techniques for materials for example for
+[6:11] the advanced gas core reactors
+[6:12] historically we've what we've done is
+[6:15] through things like derived laws to
+[6:17] determine
+[6:18] the initiation times of any potential
+[6:20] cracks that could be there and how they
+[6:22] would grow and if of course this ensures
+[6:25] that cracks don't grow to any unsafe
+[6:27] levels during operation
+[6:30] also we work closely with
+[6:32] non-destructive valuation
+[6:34] and
+[6:35] to develop techniques to inspect
+[6:37] components and damage for damage and of
+[6:40] course we develop structural health
+[6:41] monitoring tools
+[6:43] and furthermore we develop and validate
+[6:45] motors to simulate the components
+[6:47] behavior during operation to predict the
+[6:50] remaining lifetimes of such components
+[6:52] and considering a range of damage
+[6:53] mechanisms and these models can be used
+[6:56] to perform what-if scenarios to ensure
+[6:59] the impact of for example any postulated
+[7:02] and defects and components are fully
+[7:04] understood even though it's highly
+[7:06] unlikely that the majority of these
+[7:07] components would be actually present in
+[7:09] components and but therefore we can
+[7:11] ensure that there'll be no adverse
+[7:13] consequences to them in the likely event
+[7:16] if they did exist
+[7:17] and so the experimental and modern
+[7:19] techniques we develop also provide tools
+[7:22] to enhance the design of components for
+[7:24] new nuclear fusion as well as nuclear
+[7:26] fusion reactors
+[7:28] and
+[7:28] these tools will support the
+[7:30] optimization of designs and to ensure
+[7:33] safety and also um with intent of
+[7:36] reducing cost in future
+[7:40] okay thank you katrin uh tom could i ask
+[7:43] you to can you give a brief introduction
+[7:46] yeah sure thanks mike uh yeah hi
+[7:48] everyone i'm tom um i'm a second year
+[7:50] phd student here at imperial as well in
+[7:52] the department of mechanical engineering
+[7:55] i actually have a background in geology
+[7:58] and made kind of a transition during um
+[8:01] during my undergrad or after my
+[8:02] undergrad to a masters in nuclear
+[8:04] engineering and
+[8:06] i did that at bristol and yeah now i'm
+[8:08] doing a phd and video as i said before
+[8:10] i'm looking at nuclear fusion um
+[8:14] and specifically looking at how fusion
+[8:16] can be used in a in a commercial way so
+[8:19] lots of
+[8:20] phds or lots of research at the moment
+[8:22] in nuclear fusion is is based on on r d
+[8:25] i'm looking at plasma physics and
+[8:27] engineering concepts that need to be
+[8:29] um understood in order to to make fusion
+[8:32] viable for the grid but some aspects
+[8:34] that haven't been so
+[8:36] deeply looked into and are needed for
+[8:38] commercialization are
+[8:40] things like
+[8:41] um the economics of it so you know how
+[8:44] how much will fusion cost
+[8:46] and how does that compare to other
+[8:47] technologies
+[8:49] and obviously as an unrealized
+[8:50] technology there's lots of uncertainty
+[8:52] in that and a lot of my research is
+[8:54] looking at how you can
+[8:55] understand that uncertainty and how we
+[8:58] can
+[8:59] make it more of a
+[9:00] kind of a
+[9:01] viable option for investors to go for
+[9:04] in the future
+[9:06] and maybe not just as an electricity
+[9:08] resource as well
+[9:10] as obviously lots of other um
+[9:12] sectors that fusion can be can be useful
+[9:14] for
+[9:15] um
+[9:16] actually energy consumption the
+[9:18] electricity side of the sector only
+[9:20] covers about a third of the world's
+[9:22] energy consumption so there's lots of
+[9:24] other areas that need to be decarbonized
+[9:26] um if there's a hydrogen economy for
+[9:27] example as it's been mentioned before
+[9:29] the fusion could be a good candidate for
+[9:31] that um due to the higher thermal
+[9:32] capacities of the reactors that are
+[9:34] going to be used but again there's lots
+[9:36] of different um reactors that are kind
+[9:38] of looking to leapfrog those in the
+[9:41] public sector um from the private sector
+[9:43] and yeah that a lot of research needs to
+[9:46] be done to see whether or not those can
+[9:47] be used in
+[9:48] in certain applications um and yeah
+[9:51] that's what my research will be looking
+[9:52] at
+[9:54] okay thanks tom mercedes did you want to
+[9:58] uh yes thanks uh hi everyone i'm
+[10:00] mercedes i'm a third year phd student at
+[10:03] imperial in the materials department i
+[10:05] did my undergraduate degree a master's
+[10:07] degree in engineering specialising in
+[10:10] civil uh towards the end
+[10:12] i'm now based in the materials
+[10:13] department also in the civil department
+[10:15] i'm looking at
+[10:17] encapsulating waste
+[10:19] so a lot of the waste from past nuclear
+[10:22] plants especially the actually original
+[10:24] civil nuclear plant which was uh based
+[10:26] up in the north at near cellar field
+[10:28] called caldeval
+[10:30] um they will a special type of react
+[10:32] called magnox reactors and i'm looking
+[10:34] at using that waste that has been stored
+[10:37] for 60 or more years now
+[10:39] in a cement uh to try and reduce waste
+[10:41] volume and there are lots of different
+[10:43] people looking at different types of
+[10:44] cement that it could be encapsulated in
+[10:46] or could be used as an encapsulant
+[10:49] i'm currently looking at a new type of
+[10:50] cement which uses it and silica
+[10:53] so normal cements have a calcium based
+[10:56] metal
+[10:57] calcium oxide usually and silica and
+[10:59] that when they react together they can
+[11:01] form that strong cement that we use
+[11:03] everywhere uh what i'm looking to do is
+[11:05] see whether magnesium can be a
+[11:06] substitute for calcium obviously for
+[11:09] those of you who know the periodic table
+[11:11] they're in the same
+[11:12] group so they should have similar
+[11:13] properties so it's looking and seeing
+[11:15] whether that's a viable alternative
+[11:18] okay
+[11:19] thank you mercedes and and finally maria
+[11:24] hi everyone um my name is maria i'm in
+[11:27] my third year of my undergraduate degree
+[11:30] at imperial college for my first two
+[11:33] years
+[11:35] i
+[11:36] only learnt about
+[11:38] mechanical engineering but fortunately
+[11:40] imperial offers a course which does
+[11:42] mechanical with nuclear engineering um
+[11:45] so i'm on that track
+[11:47] right now i've currently um
+[11:50] been learning about nuclear engineering
+[11:52] for the past seven weeks
+[11:57] and i found that really interesting um
+[12:01] one
+[12:02] particular
+[12:04] project i'm doing
+[12:06] for mike is um
+[12:08] the scaling of nuclear thermal hydraulic
+[12:11] rigs um which has been very interesting
+[12:15] um so that involves looking at
+[12:18] uh small prototypes and small models for
+[12:20] nuclear um
+[12:22] rigs and finding different ways and
+[12:25] approaches to scale it up
+[12:27] um
+[12:28] and we do this for purposes of safety
+[12:31] cost and
+[12:33] mostly inefficient allocation of
+[12:35] resources um so it's i've learned a lot
+[12:39] i think in a very small amount of time
+[12:42] and it's been really encouraging um
+[12:45] just beginning to decide um on a career
+[12:48] in the nuclear engine industry um
+[12:51] especially um after the recent news with
+[12:53] cop 26
+[12:55] um and everything so
+[12:57] that's been really exciting
+[12:59] okay
+[13:00] thank you maria yeah um right so that's
+[13:03] that's us i think now we we uh we head
+[13:06] into the uh the the questions if i'm
+[13:09] from if i'm right the q a uh session so
+[13:13] um i'm looking down the the
+[13:16] question so far um
+[13:18] uh pl please do like a question uh if
+[13:21] you're if you're if you want to um
+[13:23] emphasize your interest in a particular
+[13:26] question at the moment um
+[13:28] uh we haven't got any but that's we we
+[13:31] we've got a couple of questions on the
+[13:33] on the q a first one is what about
+[13:36] batteries dsr hydrogen interconnectors
+[13:39] etc for non-fossil fuel flexibility
+[13:43] um
+[13:44] i don't know if any uh on the panel want
+[13:46] to take that i'm happy to give it a
+[13:49] first a first go i think it's a it's a
+[13:52] very good question
+[13:53] um
+[13:54] i think i think
+[13:56] clearly batteries have have a role to
+[13:58] play in the energy system uh and so do
+[14:01] other uh um potential
+[14:04] fuels if you like like hydrogen and and
+[14:06] and and the use of interconnectors is
+[14:08] already there in balancing the grid i
+[14:11] think the the the issue is one of scale
+[14:14] for batteries there are no grid scale
+[14:16] batteries there's some very large
+[14:18] batteries but
+[14:19] uh they're they're they're they they
+[14:22] are simply not in a uh
+[14:25] at the technological nor cost level to
+[14:27] make any contribution to
+[14:30] grid level storage of the kind that that
+[14:33] is needed for a a few days of low
+[14:36] hydrogen is a very good good point and i
+[14:38] think hydrogen is a promising vector
+[14:41] however again for storage hydrogen has
+[14:43] surprisingly low energy density
+[14:45] so
+[14:46] again it's it's not necessarily
+[14:49] um
+[14:50] what you use for grid level energy
+[14:53] storage but of course it is a vector for
+[14:56] a number of fuels uh that could be used
+[14:59] either uh fuel cells or or indeed
+[15:03] synthetic
+[15:04] uh derivations of hydrogen uh green
+[15:07] ammonia and so on so uh and and as i say
+[15:10] interconnectors are all very good
+[15:12] but you can get
+[15:14] quite regularly um
+[15:16] continental
+[15:17] uh size loads
+[15:19] as we as we're actually seeing right now
+[15:21] so if you look at germany's wind
+[15:23] production
+[15:24] it is down at about ten percent of what
+[15:26] it should be as is ours um uh because
+[15:29] it's a continental low um so so and and
+[15:32] again it shouldn't it's not an issue
+[15:34] that there is one technology that wins
+[15:36] it's really about a a a combination of
+[15:39] technologies i think is the future i
+[15:41] don't know if anyone else wants to
+[15:43] um
+[15:45] say more
+[15:47] on that
+[15:49] no i was just going to say we're going
+[15:50] to say mike that batteries etc and you
+[15:53] know that's not it's not the solution
+[15:55] it's just part of the solution and it's
+[15:58] not just one technology we need to look
+[15:59] at the sort of full range and have them
+[16:01] all working together
+[16:03] yeah
+[16:06] okay um the next question we have is are
+[16:10] smrs the future of
+[16:12] of of nuclear um
+[16:15] uh i know this isn't uh
+[16:18] tom tom's a fusion guy but he is looking
+[16:21] at small fusion i i'm going to ask tom
+[16:24] to to i suggest tom sort of says what he
+[16:27] thinks about whether smrs are the future
+[16:29] of nuclear he may be really really
+[16:31] annoyed with me right now but go ahead
+[16:33] no no no that's fine like can't take the
+[16:35] question um so yeah smr's obviously the
+[16:38] i think a lot of um issues you are
+[16:40] currently seeing in the news especially
+[16:41] in the uk around
+[16:43] large large-scale fission plants such as
+[16:46] one that hitly point c and star as well
+[16:48] are that basically they're not um
+[16:50] you can't create like an industrial
+[16:52] supply chain to
+[16:53] to manufacture them you can't go to um
+[16:56] and manufacture get a manufacturing
+[16:58] process together to produce the same
+[16:59] part for each iteration of a new plant
+[17:02] so with smrs the idea being them that
+[17:06] they're modular is that you have to
+[17:07] obviously
+[17:08] intermittently replace certain
+[17:10] components due to
+[17:11] um yeah just the the lifespan of them or
+[17:14] when you're
+[17:16] when you're manufacturing new ones and
+[17:18] in in there being a modular part of it
+[17:20] it means that you can introduce that
+[17:22] kind of
+[17:23] um
+[17:24] that
+[17:25] that infrastructure with with
+[17:27] manufacturers and if you can do that
+[17:29] then you can bring down the cost and
+[17:31] it's just a simple kind of economies of
+[17:32] scale thing
+[17:33] um and as i said yeah with the with the
+[17:35] current reactors that are in place um
+[17:38] you can't do that because every new
+[17:40] reactor or every reactor that's being
+[17:41] built is a completely new design
+[17:43] um so recently there was you might have
+[17:46] seen in the news that there's been some
+[17:47] investment from the government um into
+[17:50] rolls-royce to procure some small
+[17:52] modular reactors for the uk
+[17:54] um currently rolls always um they're not
+[17:56] involved in i don't believe in in any
+[17:58] civil nuclear um
+[18:01] side of the energy industry
+[18:03] for the uk but this would be a new step
+[18:05] for them i think probably a part of mike
+[18:07] would be able to expand on this part of
+[18:09] the reason that they would have been
+[18:10] selected to do that by the government
+[18:12] and would have put their hand up for it
+[18:13] is that they have experience in making
+[18:15] small modular reactors and that's um
+[18:18] that's a massive advantage um in terms
+[18:21] of fusion
+[18:22] um again lots of reactors that are being
+[18:25] designed by private companies at the
+[18:26] moment are looking towards
+[18:28] a much more modular design and again
+[18:30] that lends itself purely to the fact
+[18:32] that
+[18:33] you can have that manufacturing
+[18:35] capability where you can
+[18:37] introduce economies of scale and bring
+[18:39] down the cost when you make more of
+[18:41] something naturally the costs come down
+[18:44] okay thanks tom next time right we are
+[18:46] getting a few uh questions
+[18:49] uh in
+[18:50] um
+[18:51] right i'm trying to balance this with um
+[18:58] let me
+[18:59] try and balance this with a question
+[19:02] that's got a few likes um
+[19:05] an imperial report
+[19:07] showed the cost of nuclear would need to
+[19:09] halve to compete with renewables
+[19:12] how likely is that
+[19:14] um
+[19:16] mercedes you i mean i know you're you're
+[19:18] a waste person but uh you do a lot of
+[19:20] outreach any any um any thoughts on that
+[19:24] um i mean it's not just about the cost
+[19:27] so with nuclear and a lot of what i've
+[19:29] seen from outreach is people aren't are
+[19:32] opposed to nuclear because of the
+[19:34] considerations with regards to safety
+[19:36] and all the negative conceptions of what
+[19:39] nuclear entails so i think before we
+[19:42] start talking about costs and things
+[19:43] like that we actually need to look at
+[19:45] outreach and how
+[19:47] people are aware of what nuclear is and
+[19:49] how safe it how safe it is and debunking
+[19:53] all those myths that people have
+[19:55] um from past incidents and things like
+[19:57] that and showing that nuclear is a safe
+[19:59] thing that can be around in the uk i
+[20:01] think that's probably the first thing
+[20:03] and this may not be a popular opinion
+[20:05] but i think the other thing is also time
+[20:07] frame so obviously one of the big things
+[20:09] is time frame um this is you know people
+[20:12] who are going to be putting nuclear
+[20:14] power plants into play in the uk are
+[20:17] generally going to be like especially
+[20:19] big power plants are going to be
+[20:21] government you know okayed and whilst
+[20:24] they take the government has about four
+[20:27] or five years in power and then it could
+[20:29] potentially change power plants at the
+[20:30] moment takes so much longer to be built
+[20:32] i mean there's one being built uh the
+[20:34] french are building a couple and they've
+[20:36] taken over five years some of them are
+[20:38] almost at 10 years now so no government
+[20:40] is going to want to start that without
+[20:42] being able to have it finished and then
+[20:44] enjoyed um
+[20:46] enjoying the rewards from that so i
+[20:47] think that's something else that needs
+[20:48] to be looked at um obviously the cost is
+[20:51] absolutely massive and
+[20:53] one of the things obviously is that
+[20:54] that's privatized um
+[20:57] so
+[20:57] actually maybe looking at other ways to
+[21:00] fund it uh whether that be through the
+[21:01] government and looking at ways to bring
+[21:02] the costs down are important and i think
+[21:04] that will also come if we could reduce
+[21:06] the time frame that it needs to be built
+[21:08] and things like that so i think there
+[21:09] are kind of lots of different aspects to
+[21:11] actually looking at promoting nuclear um
+[21:14] cost being one of them but there are
+[21:15] there are a lot more there is a lot more
+[21:17] to be considered
+[21:19] okay
+[21:21] um thanks we've got lots of questions
+[21:22] coming in and and uh
+[21:25] and and uh so i i'm gonna have to pick
+[21:27] and choose so i'm i'm looking at some of
+[21:30] um
+[21:33] these uh let me let me choose one so um
+[21:38] one is
+[21:39] the
+[21:40] possibility of integration between
+[21:44] all types of energy resources
+[21:47] let me let me let me
+[21:50] answer that one if i can
+[21:53] if i can be so bold
+[21:55] what do you think about the possibility
+[21:56] of the development of renewable energy
+[21:58] and electricity without ignoring of
+[22:00] nuclear and other traditional energy
+[22:02] well i think the answer as we've said
+[22:03] before is is that it's not one
+[22:06] solution for things i think um
+[22:09] that integration is an issue but as we
+[22:12] look forward and i think i'm picking up
+[22:14] another question here that i think also
+[22:17] falls into this
+[22:19] which is the the question um of
+[22:23] uh sorry i've i've sort of trying to
+[22:26] find it now um of
+[22:28] of uh having to do deep decarbonization
+[22:32] which involves decarbonization
+[22:33] decarbonizing heating and and
+[22:36] manufacturing
+[22:38] and i think um this actually plays quite
+[22:40] well there's an issue that is usually
+[22:43] claimed nuclear reactors as they supply
+[22:45] base load but can't follow or or load
+[22:48] follow i think i think that in the
+[22:50] future
+[22:52] uh with with vectors such as the
+[22:54] production of hydrogen or district
+[22:55] heating then then um
+[22:58] uh
+[22:59] then then there is a route to nuclear
+[23:01] producing its base load most effectively
+[23:03] i should also say that it's a bit of a
+[23:06] myth that that nuclear can't load follow
+[23:08] france has eighty percent nuclear and it
+[23:10] load follows
+[23:12] so it's not ideal for a nuclear reactor
+[23:14] there's no reason it shouldn't
+[23:16] right um
+[23:17] okay s and another one thought for
+[23:20] mercedes i i think uh if i can uh
+[23:24] question from yvette if nuclear power
+[23:25] has become widespread throughout the
+[23:26] world what would be the implications of
+[23:28] storage of large volumes of nuclear
+[23:31] waste
+[23:33] um so i'm looking at intermediate level
+[23:36] waste so that's the decommissioning of
+[23:38] plants uh also the waste that's kind of
+[23:41] around the nuclear fuels
+[23:43] so obviously there is a lot of that
+[23:45] waste and
+[23:47] um one of the easiest things to do in
+[23:49] terms of looking at waste encapsulation
+[23:51] is actually just everybody to have very
+[23:52] similar
+[23:54] nuclear power plants so we're getting
+[23:55] very similar waste so one of the big
+[23:57] problems or one of the problems that we
+[23:59] will face in the future or is currently
+[24:00] being faced is the fact that a lot of
+[24:02] the waste is different so we started out
+[24:04] with magnox reactors so they're
+[24:06] magnesium non-axe or non-oxidizing that
+[24:08] was the cladding around the fuel and
+[24:10] that's all been stored for a very long
+[24:12] time and actually probably should have
+[24:13] been dealt with at the time um
+[24:16] 60 years ago they weren't worried about
+[24:17] the waste and what they were going to do
+[24:19] with the waste um and that's now become
+[24:21] a larger problem uh for now um for us to
+[24:24] deal with um obviously with that we've
+[24:27] realized that actually we need to look
+[24:28] at how we're going to deal with the
+[24:29] waste as we're building the plants it's
+[24:31] not something that we can think about 30
+[24:32] years after we've built it it's
+[24:34] something we need to consider when we're
+[24:35] starting that production
+[24:37] um
+[24:39] so that's one thing so trying to build
+[24:40] something very similar so we're having
+[24:42] similar waste we can can encapsulate
+[24:44] obviously all uh
+[24:47] long-term storage long-term storage will
+[24:49] be for intermediate level waste and
+[24:51] high-level waste
+[24:52] so
+[24:53] things like that will go underground so
+[24:55] we need to find somewhere underground
+[24:56] that we can store that that obviously
+[24:58] won't impact the surface other than
+[25:00] we'll have to have a way to get down
+[25:01] there and also we need to think about
+[25:03] where we're building that obviously the
+[25:04] uk is very good in terms of where we
+[25:07] could build
+[25:08] an underground storage
+[25:09] uh facility because we don't we don't
+[25:11] lie on any fault lines so the us and
+[25:15] other parts of like japan and places
+[25:16] like that where they have fault lines
+[25:18] they have to be really considerable
+[25:19] where they would be storing their waste
+[25:21] because they have to make sure that it's
+[25:22] going to be safe for a really long
+[25:24] period of time
+[25:25] we're quite lucky in the fact that we
+[25:27] don't have any issues like that um we
+[25:29] could build it basically anywhere that
+[25:30] would take it um so we should be fine in
+[25:33] terms of building that geological
+[25:35] disposal facility um obviously it's just
+[25:38] making sure we're keeping that waste
+[25:39] volume to a minimum and also we're
+[25:41] making sure it's safe for a long period
+[25:42] of time we're storing it safely securely
+[25:45] okay thank you and it's it's it's it's
+[25:48] also important to note that that
+[25:51] when people say large volumes of nuclear
+[25:53] waste
+[25:54] compared to the waste due to almost
+[25:56] anything else
+[25:58] it's really small it's tiny
+[26:00] um most of the nuclear's work nuclear
+[26:02] waste could fit in a the cube not much
+[26:05] bigger than a few houses um
+[26:07] a high level waste so so it has to be
+[26:10] born in mind but nevertheless it's a
+[26:12] factor but i have a question the the one
+[26:14] for maria i think
+[26:16] if if you wouldn't mind it's um
+[26:18] moving forward i think i think i asked
+[26:20] this because you're you're sort of
+[26:22] comparatively new into this so have a
+[26:24] probably a better better view of this
+[26:27] moving forward in the panel's opinion
+[26:29] how can we change the public perception
+[26:32] to become more positive on nuclear as a
+[26:34] stop gap solution for the current energy
+[26:37] transition
+[26:38] because right now even with modern
+[26:40] advancements the public is still stuck
+[26:43] in a cold war mindset
+[26:47] yeah i think that's a really good point
+[26:49] especially when now i'm applying for
+[26:52] jobs um and internships and a lot of
+[26:54] people's reaction
+[26:56] um
+[26:57] to applying for jobs in the nuclear
+[26:58] industry is um exactly that um
+[27:02] just the negative perception of nuclear
+[27:05] energy um
+[27:07] i honestly think it just it literally
+[27:10] boils down to
+[27:12] um i know mercedes was saying that she
+[27:14] does a lot of outreach but i think it
+[27:16] boils
+[27:17] down to educating people properly
+[27:20] because a lot of these
+[27:22] a lot of these um opinions that people
+[27:24] have are
+[27:26] misconceptions um
+[27:29] people
+[27:30] look at nuclear and
+[27:32] look at recent
+[27:34] incidents which were extremely
+[27:35] unfortunate but i think um
+[27:39] after learning about nuclear for a while
+[27:41] you can really see how
+[27:45] the level of safety requirements in
+[27:47] designing those reactors um and how
+[27:50] specific they are
+[27:51] um and so i i i genuinely think it just
+[27:55] it really just comes down to educating
+[27:57] people and making sure that
+[28:00] they
+[28:01] understand um
+[28:03] the effort that goes into the safety
+[28:05] design
+[28:06] yeah
+[28:07] okay
+[28:08] um
+[28:10] catherine you i mean we left that on
+[28:12] safety design you work very much on the
+[28:14] safety do you think people's
+[28:17] mind is
+[28:19] very much focused on safety as being a
+[28:21] big issue
+[28:23] um probably some sort of public um think
+[28:26] about safety in a um in a sort of
+[28:28] negative way but of course when you're
+[28:31] working in the field you know how much
+[28:34] um
+[28:35] research is actually done to ensure
+[28:37] safety yeah um
+[28:40] so i guess people don't necessarily see
+[28:42] all the work that's done in that field
+[28:44] on safety that's not necessarily um
+[28:47] done to the same extent in other fields
+[28:49] and so i guess they only see some sort
+[28:51] of one negative aspect not all the
+[28:53] positivity and behind the safety aspects
+[28:56] of of nuclear okay great
+[28:59] right i have one for you tom if we can
+[29:01] move over
+[29:02] most of what we've been talking about
+[29:04] has been has been fishing we've got a
+[29:06] fusion one um tom what is the time frame
+[29:09] for nuclear fusion they want to achieve
+[29:12] a queue above one two to actually
+[29:14] produce electricity
+[29:16] uh
+[29:16] and it's a plasma is several years away
+[29:18] etc demo even further away do you
+[29:21] believe the breakthrough will come from
+[29:22] public effort or private initiatives
+[29:25] this is your
+[29:26] uh
+[29:27] thing so tom
+[29:28] yeah uh it really depends
+[29:32] yeah um well okay so yeah i'm uh that's
+[29:35] a there's a lot morning on this on the
+[29:37] on this answer then um it depends who
+[29:39] you ask so i'll deflect it in that way
+[29:41] um basically
+[29:43] um
+[29:44] there's been a lot of um
+[29:48] in in this year alone i think i've seen
+[29:50] more kind of
+[29:51] um kind of news articles from stuff like
+[29:54] bloomberg based around like a fusion is
+[29:56] fusion just around the corner than than
+[29:59] i've ever seen um and i think that's
+[30:01] because
+[30:01] a lot of private sector companies that
+[30:04] have um that have been kind of keeping
+[30:06] their reactor um designs secret have not
+[30:10] been unveiling the research that they've
+[30:11] actually been doing
+[30:13] um
+[30:14] recently there was um there was a
+[30:17] um
+[30:18] an experiment that happened at nif which
+[30:19] is the that one of the
+[30:21] laser facilities in the u.s i think and
+[30:24] that achieved um
+[30:26] that they submitted results for for a
+[30:28] queue that was to um coming towards
+[30:31] towards one i think
+[30:32] um
+[30:33] before that i think that the only fusion
+[30:36] experiment that has that has tried to to
+[30:38] get like two that is submitted results
+[30:40] for for um for an experiment they did
+[30:42] towards q was was for jet and i think
+[30:44] that was in like the late 80s or
+[30:45] something and that actually had a queue
+[30:47] of 0.67
+[30:48] and so in terms of when
+[30:51] um when we will get fusion ignition
+[30:54] um lots of companies and especially
+[30:56] private ones and they kind of you can
+[30:58] kind of answer this question in one
+[31:00] almost in one go
+[31:02] um
+[31:02] have you know they've got they've
+[31:04] received private investment predicated
+[31:06] on the fact that they will receive that
+[31:08] they will achieve commercial fusion by a
+[31:10] certain date
+[31:11] so a company that sponsors me talker mac
+[31:13] energy they have um they're based in
+[31:15] oxford um they have
+[31:18] a road map that says that their
+[31:20] um their reactor will be producing
+[31:23] electricity by 2030 so that's nine years
+[31:26] um there's an argument to be made that
+[31:27] certain private companies have to be
+[31:29] optimistic in a lot of their time scales
+[31:31] in order to receive investment in the
+[31:33] first place
+[31:34] but there's a real race now so there's
+[31:37] lots of companies that are doing various
+[31:39] um various different ways of doing
+[31:41] fusion as well so tokamak energy who
+[31:43] sponsor me are looking at talking max so
+[31:45] that's um that's superheating a plasma
+[31:48] of fuel and containing it magnetically
+[31:51] in a kind of donut tourist shape
+[31:53] um but then you have other methods that
+[31:55] are being used as well there's a there's
+[31:56] something called inertial confinement
+[31:58] which is where you have a small ball of
+[32:00] fuel
+[32:02] and you fire very high powered lasers at
+[32:04] that and that's what was that was what
+[32:06] was being done at nif
+[32:08] and that's how you achieve fusion in
+[32:10] that way you achieve that high
+[32:12] temperature through those lasers and
+[32:14] then there's also other other methods
+[32:16] which kind of use a combination of both
+[32:18] inertial inertia magneto confinement
+[32:21] methods
+[32:22] a company that's doing that is general
+[32:24] fusion um they are canadian company
+[32:26] which have then since said that they're
+[32:28] going to build their latest reactive
+[32:30] facility in the uk so the uk is like a
+[32:32] really big hub for fusion at the moment
+[32:34] there's a lot of exciting stuff going on
+[32:36] in that in that respect
+[32:37] um and yeah so i think we've covered q q
+[32:41] on there then the
+[32:43] the the time scale some some say 2030
+[32:46] in terms of who's going to do it first
+[32:47] between private and public
+[32:49] um if you're going to ask me i think it
+[32:52] would definitely be a private one that
+[32:54] probably produces electricity first
+[32:56] eta
+[32:57] which is the private investment or the
+[33:00] private enterprise going on in the south
+[33:02] of france um
+[33:04] it will definitely do lots of important
+[33:06] fusion experiments so look at six
+[33:09] different designs of breeder blankets
+[33:10] which are
+[33:11] obviously really integral parts of of
+[33:14] fusion reactors
+[33:15] but it won't produce electricity for the
+[33:17] grid and and the reactor that um that
+[33:19] will do that is demo and
+[33:21] that's the the next iteration of of the
+[33:24] public
+[33:25] um publicly funded fusion realm this
+[33:27] there's a in the uk though
+[33:29] public fusion um there's step they just
+[33:32] announced um a new
+[33:34] a new um kind of pathway for the uk for
+[33:38] fusion in that regard um and that
+[33:40] follows like a similar quite a similar
+[33:41] design to tokamak energy's spherical
+[33:44] reactor
+[33:45] um and again i think they're looking to
+[33:46] produce commercial fusion somewhere in
+[33:48] the in the in the 2040s
+[33:50] so it depends who you ask
+[33:52] i think i covered everything there might
+[33:54] remind you yeah i think i think i think
+[33:56] i think you did with some very big error
+[33:58] bounds on that as as i think it's true
+[34:01] to say fusion has always carried that uh
+[34:04] slightly unfortunate tag but there's a
+[34:06] lot of developments in there this is
+[34:08] very true um right i have a of um a
+[34:12] couple of questions probably one that um
+[34:14] that that uh
+[34:16] uh the energies okay so this is a a
+[34:19] question that i i sort of alluded to in
+[34:21] the introduction
+[34:22] it's from anonymous it's it's the energy
+[34:25] system needs to be net zero by 2035
+[34:28] um okay if i accept that uh given how
+[34:31] long it takes to build a nuclear plant
+[34:33] would we not be better off looking at
+[34:36] other sources that can be rolled out
+[34:37] more quickly i think let me let me
+[34:40] answer this one um
+[34:42] firstly given given how long it takes to
+[34:45] build a nuclear power plant it doesn't
+[34:48] always take that long
+[34:50] size world b was a pwr and we built that
+[34:53] in four and a bit years
+[34:55] in the in the in the early 90s
+[34:58] uh i i agree you can't deny that the
+[35:01] epr's being built have been delayed uh
+[35:04] however there's no intrinsic reason and
+[35:06] we have to remember that france went
+[35:08] from nothing
+[35:09] to 80 nuclear in 20 years so
+[35:13] you know to a degree um
+[35:17] we you know
+[35:18] that's not saying that uh that
+[35:21] that
+[35:22] it is easy to do but that it is doable
+[35:26] is is just
+[35:28] undoubtedly doesn't quite get us there
+[35:30] by 2035 but but there's no doubt that
+[35:33] uh given the right
+[35:35] uh
+[35:36] i feel like funding and the right
+[35:39] approach and again i indicate i point to
+[35:41] france in this one that in a couple of
+[35:44] decades you can you can essentially
+[35:47] make your grid nuclear now we're not
+[35:49] asking that we're asking for nuclear to
+[35:51] provide a
+[35:52] significant amount yeah this is about
+[35:55] working with renewables
+[35:57] um the alternative as as as the question
+[36:00] said would we not be better off looking
+[36:02] at other sources that can be rolled out
+[36:04] more quickly the question is
+[36:06] um
+[36:08] what sources
+[36:10] there are there are no other obvious
+[36:12] sources if they can be
+[36:14] they have to exist before they can be
+[36:16] rolled out so so that's my that's my
+[36:19] response to to
+[36:20] to that so so thank you for
+[36:23] indulging me um
+[36:25] let me see uh do we we have a we have a
+[36:29] a uh a number of questions on on smrs
+[36:33] that i want to just sort of get through
+[36:35] so uh and i'll answer them very quickly
+[36:38] so there's whether smrs can fit into the
+[36:40] uk power system the base load or peak
+[36:43] lopping that in general they can they
+[36:45] have less inertia so they're easier to
+[36:47] load follow another question was are the
+[36:51] are the uk smr's
+[36:53] rolls royce smr are they the same as the
+[36:55] sub reactors no
+[36:57] they're both pwrs the subs reactor and
+[37:00] the the the smr other than that they
+[37:03] have nothing in common okay they're very
+[37:06] very different
+[37:07] uh
+[37:08] third question can it can can they go
+[37:10] into an aircraft i like this one um
+[37:12] uh
+[37:14] in the 1950s it was uh the the us did
+[37:16] put a molten salt reactor in an aircraft
+[37:19] okay
+[37:20] it was it was it was a dumb idea
+[37:23] okay but it didn't drive the aircraft
+[37:25] they just made sure that they put they
+[37:28] put a molten salt reactor in an airplane
+[37:30] flew it around
+[37:31] okay so so
+[37:33] nobody really knows why but if you go to
+[37:34] idaho to the ebr one the first
+[37:37] functioning reactor in 1951 sitting
+[37:39] outside of there is a molten salt
+[37:41] reactor that they put in an airplane uh
+[37:43] and the lesson there was don't do it
+[37:45] uh okay so that that's hopefully that's
+[37:47] put to bed some of the smr stuff um let
+[37:50] me let me um
+[37:52] have a look see what we have
+[37:55] um
+[37:58] uh okay so
+[38:00] again there's a few more questions on on
+[38:03] on if you like the time so if we need to
+[38:07] switch to electric vehicles from 2030
+[38:10] about this time to build nuclear plants
+[38:12] and again you know
+[38:14] i wouldn't have started from here i'd
+[38:16] have carried on building size well bees
+[38:18] frankly in the 1990s we are where we are
+[38:21] uh um and so and so there is uh um i
+[38:25] think again this is about a a a grid
+[38:29] that is mixed
+[38:30] using the right sources so we don't have
+[38:33] to build an entire grid of nuclear
+[38:35] nobody's suggesting that but the the
+[38:38] benefits in terms of security and cost
+[38:40] of some base load or at least something
+[38:42] that can fill in uh address the
+[38:45] intermittency is has been made more
+[38:47] clear over the last uh recently than it
+[38:50] ever has been and it will be
+[38:52] increasingly clear
+[38:53] okay let me let me go uh back some
+[38:56] questions instead of uh um
+[38:58] talking about
+[39:00] things okay um
+[39:03] this is a good one uh leonardo with uh
+[39:06] nuclear safety regulations have been
+[39:08] linked to the increasing cost of nuclear
+[39:10] energy not the only factor i know are
+[39:12] these safety regs too burdensome is
+[39:15] there scope for more flexibility
+[39:17] loosening or do we just need to accept
+[39:19] these very high standards catering you
+[39:22] knew i was coming to you on this one
+[39:24] sorry can you repeat that sorry
+[39:28] okay nuclear safety regulations have
+[39:30] been linked to the increasing yes clear
+[39:32] energy not the only factor
+[39:34] yeah sorry just seeing it and yeah so
+[39:38] historically we have put huge
+[39:40] conservatisms in the designs of
+[39:43] components and of course the plants the
+[39:45] things we've got a lot of them have gone
+[39:46] now were designed some decades ago
+[39:49] um
+[39:50] but
+[39:51] we've learned a lot in the process and
+[39:53] we've learned from past operation and we
+[39:56] have sort of
+[39:58] completely got um new modeling tools and
+[40:02] we've got
+[40:03] a lot more experimental tools so moving
+[40:06] forward to the future we can um sort of
+[40:09] optimize designs a bit more which will
+[40:11] reduce cost and to some degree resist
+[40:14] reduce conservatism but of course we
+[40:16] don't want to compromise any standards
+[40:18] in that
+[40:20] okay yeah good good that's that's a very
+[40:23] in important point it's um
+[40:26] it's uh
+[40:29] what one of those things that again if i
+[40:31] just mention smr sorry about this uh one
+[40:34] of the one of the proposed uh advantage
+[40:37] of smrs is that you're building many of
+[40:39] the same thing
+[40:41] and and and that gives you experience of
+[40:43] running the same thing
+[40:45] um and that that that plays into that uh
+[40:49] reduction of conservatism because it is
+[40:51] it is very true that that there are some
+[40:55] fairly extreme costs associated with
+[40:59] with uh the safety regulations
+[41:01] um but some would some would some would
+[41:03] point out that given given uh what can
+[41:06] happen that's entirely reasonable
+[41:09] um
+[41:11] okay
+[41:12] i had a
+[41:13] uh another one um
+[41:17] this this
+[41:20] really following on would the
+[41:22] international community need to set and
+[41:24] regulate standards for the safety of
+[41:26] nuclear plants and ensure that these are
+[41:28] respected worldwide
+[41:31] um
+[41:32] does anybody want to
+[41:34] um
+[41:36] answer that
+[41:37] maria
+[41:40] so i'm putting you on the spot here
+[41:43] um
+[41:43] [Music]
+[41:47] sorry i'm just rereading the question
+[41:48] yeah the internationally said and
+[41:51] regulated standards
+[41:54] um
+[41:58] i think
+[42:01] after um a discussion i had i think a
+[42:04] couple of weeks ago
+[42:06] um
+[42:07] with mike and one of his colleagues
+[42:09] it's weather
+[42:12] in terms of
+[42:14] the international community
+[42:16] i think
+[42:18] when it comes to nuclear one problem
+[42:21] that engineers and scientists face
+[42:23] is
+[42:25] the politics behind it
+[42:27] so
+[42:30] in my opinion in my opinion it's whether
+[42:33] or not
+[42:34] it's very much based on the i think the
+[42:38] international community coming together
+[42:40] and
+[42:41] setting standards is
+[42:45] quite a politicized
+[42:48] um
+[42:51] problem
+[42:52] i'd like to say
+[42:53] um
+[42:56] from my understanding most of the time
+[42:59] the engineers and scientists
+[43:02] are the ones that specialize in advising
+[43:05] so
+[43:07] i mean there are there are organizations
+[43:09] that try to regulate
+[43:11] regulate this like the iaee i believe
+[43:14] but
+[43:16] i think
+[43:17] in terms of the international community
+[43:19] coming together
+[43:20] um that's very much based on
+[43:23] the
+[43:25] the politics
+[43:27] okay
+[43:29] that was that was quite an unfair
+[43:31] question but but uh in the last my last
+[43:34] intro to nuclear energy lecture
+[43:36] uh was about uh safety regulations so i
+[43:40] just want to tell much of that might
+[43:42] have got it
+[43:44] okay um
+[43:46] right uh we have a another question
+[43:51] um
+[43:52] arising so one
+[43:55] this is this this is uh synthesis of
+[43:57] questions but one method of countering
+[43:59] the intermittence of wind and solar is
+[44:01] to over build them by a factor of two or
+[44:04] so
+[44:05] with the current price difference and
+[44:07] other issues can nuclear compete with
+[44:09] this
+[44:12] anybody want to take that
+[44:14] um
+[44:15] i'll sort of safely wasn't it um there's
+[44:18] his data's available for use uh of how
+[44:22] much wind's been available and for sort
+[44:25] of years um that's freely available and
+[44:28] of course if you're looking to win for
+[44:29] example or solar there are times when
+[44:32] none is available so it doesn't really
+[44:34] matter if you plaster the country with
+[44:36] um sort of wind turbines for example and
+[44:39] the weather's usually very similar
+[44:41] across the uk
+[44:42] and apart from some small differences of
+[44:44] course so if there's very little wind it
+[44:46] doesn't matter if you double the
+[44:47] capacity and you're still going to get
+[44:50] insufficient energy
+[44:53] yeah it's it's it's
+[44:55] i think that's the issue and i think i
+[44:57] think often one of the discussions on
+[44:59] the intermittency issue is about the
+[45:01] lengths the time scale of the
+[45:03] intermittency so the short time scale
+[45:05] intermittencies and maybe batteries and
+[45:07] other sources can help with that and
+[45:09] there are quite long term
+[45:11] intermittencies you know the seasonal
+[45:13] intermittencies uh and then there are
+[45:15] the really annoying bits in the middle
+[45:17] the four day low
+[45:18] we're sort of in one now and if you look
+[45:20] at germany it's currently uh its wind is
+[45:23] is is about
+[45:25] 15 of capacity solar is at about 10 of
+[45:29] capacity
+[45:31] you if you build twice as much
+[45:33] or so
+[45:34] that hasn't changed the game so so
+[45:38] yes to a degree
+[45:39] but again it's it's uh i think i think
+[45:42] where the difficult position is if
+[45:44] somebody wants to
+[45:45] say
+[45:46] this technology is the answer and if
+[45:48] somebody says this technology is the
+[45:50] answer
+[45:51] that that
+[45:52] you know i think it's a mixture of
+[45:54] technologies that
+[45:55] that um that do that
+[45:58] okay
+[45:59] um
+[46:01] okay so uh where are we uh we we're not
+[46:05] far from the end so i want to
+[46:07] pick up
+[46:09] uh
+[46:09] [Music]
+[46:11] future i'm just scrolling up and down um
+[46:16] okay uh
+[46:17] so
+[46:19] uh
+[46:19] mercedes one for you
+[46:22] um
+[46:24] what are the risks that come to mind
+[46:27] with the use of nuclear power
+[46:31] in general
+[46:34] i'm trying to think back to all the
+[46:35] different courses we've done so a lot of
+[46:37] the time when we're given courses
+[46:39] they're about safety or
+[46:42] policy making and things like that to do
+[46:44] with nuclear and i think something i've
+[46:46] probably taken away is that nuclear is a
+[46:48] lot more safe i didn't have a nuclear
+[46:50] background before starting and nuclear
+[46:52] is a lot safer than i ever thought it
+[46:54] was and a lot safer than i know a lot of
+[46:56] people that i talk to think it is people
+[46:58] have a really negative conception
+[47:01] um
+[47:02] of what nuclear is and what nuclear does
+[47:05] and i think that's the risk
+[47:07] um
+[47:08] with the use of nuclear power that there
+[47:10] will always be people that will be
+[47:11] opposed to it and therefore promoting
+[47:13] nuclear power
+[47:14] and increasing the size of the nuclear
+[47:16] power industry that that that we have
+[47:20] that is kind of one of the biggest risks
+[47:22] is actually getting the support behind
+[47:24] whether it's political but more
+[47:26] importantly public um
+[47:30] in terms of using nuclear power it is
+[47:33] very safe
+[47:35] and every time there's an incident or a
+[47:38] near-miss or something like that people
+[47:39] learn from it and improve the system and
+[47:42] make it safer
+[47:43] so for me that isn't kind of a risk
+[47:46] that comes to mind
+[47:48] um
+[47:50] i guess then it's things like long-term
+[47:51] waste storage and there isn't a lot of
+[47:53] waste but it's again
+[47:55] an opinion that people have that it's
+[47:56] really unsafe and it's going to destroy
+[47:58] the world and it's really not it's
+[48:00] everything's managed safely
+[48:01] and i think it's just making sure that
+[48:04] we make it clear that we can manage
+[48:06] everything safely and securely and we
+[48:09] are doing our the optimum we can to make
+[48:12] it so that nuclear is extremely viable
+[48:15] um at any scale and using any type of
+[48:18] type of nuclear power yes i think if i
+[48:21] could chip in
+[48:23] it's it's a fairly recent change but i
+[48:25] think i think
+[48:27] amongst the the concerns over over
+[48:29] global warming and emissions
+[48:31] uh and and also the toxicity of fossil
+[48:35] fuels and the toxicity of various other
+[48:37] things that
+[48:39] that that are normally appreciated in in
+[48:42] renewables
+[48:43] there's there's a there's a um
+[48:46] there's now i think an increasing
+[48:48] understanding that there is risk
+[48:51] and it's not just nuclear power is a
+[48:54] risk and everything else is fine we
+[48:56] plainly and now know the numbers that we
+[48:58] are taking risks by doing nothing and i
+[49:01] think that is
+[49:02] that in terms of this where next for
+[49:04] nuclear i think i think that um
+[49:08] the the the concerns over risk that are
+[49:11] normalized in nuclear and are part of
+[49:13] very much of the game i think uh that
+[49:16] will
+[49:17] that that is also now starting to be
+[49:20] applied to
+[49:21] to
+[49:22] not to to to to our current any energy
+[49:25] generation with a realization
+[49:27] um that
+[49:28] uh um you know there is always risk
+[49:32] and what wasn't perceived as a risk in
+[49:35] the past now is so thank thanks for that
+[49:39] um i have
+[49:40] uh
+[49:42] um
+[49:43] the let me just see uh
+[49:46] another question on a slightly different
+[49:49] one
+[49:50] um if i can if i can ask
+[49:53] um
+[49:55] maybe maybe this is one for tom what
+[49:57] what is the appetite for policy makers
+[50:00] and especially international investors
+[50:01] because i know that you're looking at
+[50:03] the economic side
+[50:04] but
+[50:05] um uh generally on our infusion but
+[50:07] let's look at fission as well including
+[50:09] public institutions such as the world
+[50:11] bank and so on as well as sovereign
+[50:13] wealth funds
+[50:15] on investments in nuclear energy if
+[50:17] you've got sort of
+[50:20] yeah sure
+[50:21] i can i can do my best to answer that
+[50:23] question so appetite for policy makers
+[50:26] um and especially international
+[50:27] investors so
+[50:28] um
+[50:30] if you're looking at
+[50:31] um future
+[50:33] that the future of nuclear energy
+[50:35] um
+[50:36] you only need to really look at the kind
+[50:38] of the
+[50:39] gas prices that have occurred within the
+[50:42] the last couple of months to see that
+[50:43] you need some other alternative in some
+[50:46] in some respects to of where people can
+[50:47] get their power from
+[50:49] um also obviously we know that the the
+[50:52] phase out of fossil fuels um
+[50:55] that have that have been talked about
+[50:57] and all the phase down um especially of
+[50:59] coal as well at the recent cop
+[51:02] so
+[51:02] um with
+[51:04] reactor was in fission with with the
+[51:07] introduction of kind of small modular
+[51:08] reactors that are looking like they're
+[51:10] going to take less time to build
+[51:12] um be
+[51:14] more um
+[51:15] available to fit into a kind of
+[51:16] decentralized energy grid where you
+[51:18] don't just have a big power plant
+[51:20] supplying energy and then distributing
+[51:22] it around to to the uk you can have it
+[51:24] in little pockets um and it's available
+[51:27] to to match demand that kind of appetite
+[51:30] will probably only grow but it but you
+[51:33] have to and a lot of things that a lot
+[51:34] of things that come into this is is that
+[51:36] that public perception and that's really
+[51:38] important
+[51:39] um i think
+[51:41] um we've talked about it previously
+[51:42] about how you can educate the general
+[51:44] public on the actual safety that go that
+[51:47] comes into nuclear power because of the
+[51:49] accidents that have happened in nuclear
+[51:51] in the past so the chernobyl fukushima
+[51:53] being two notable ones it's the most
+[51:55] probably the most regulated source of
+[51:57] energy that there that exists it's and
+[52:00] that's the reason part of it partly why
+[52:02] it's so expensive but it also makes it
+[52:04] some of the most safe we the uk
+[52:06] understands the most i probably arguably
+[52:08] have most countries about nuclear safety
+[52:11] about waste regulation
+[52:13] how you can treat waste
+[52:15] and so
+[52:17] as long as you kind of um you can combat
+[52:19] that negative public perception that
+[52:21] comes in i think that appetite and will
+[52:23] only grow and especially in some some
+[52:25] nations that maybe haven't got so much
+[52:27] of a base load of nuclear at the moment
+[52:28] but we'll probably look to have one in
+[52:30] the future um if they're phasing down on
+[52:33] their fossil fuel consumption especially
+[52:34] in places like like china
+[52:37] okay uh thanks tom uh we're we're
+[52:40] interacting last five minutes so so i've
+[52:42] been told i should be i should be
+[52:44] looking to wind up i've got a few
+[52:46] closing remarks i just wanted to come uh
+[52:49] i i i apologize if i haven't uh we
+[52:52] haven't answered all your questions it's
+[52:54] not the fault of the the panel or the
+[52:56] production team i'm i'm afraid we
+[52:59] haven't answered your questions it's
+[53:00] entirely my fault um i'm gonna pick uh
+[53:03] just a few
+[53:04] uh
+[53:05] uh closing ones because i think they're
+[53:07] quite interesting questions it's one
+[53:09] from uh uh shmuel um
+[53:12] how the development of nuclear energy
+[53:15] can support the resolution of social
+[53:18] problems
+[53:20] okay uh just just as one last one
+[53:23] anybody want to say anything to that
+[53:24] i've got a few thoughts
+[53:27] i always have
+[53:29] um one thing i would say is is is as
+[53:33] we've seen
+[53:34] if we don't address the intermittency
+[53:37] and the security of supply the first
+[53:39] people that struggle with the poorest
+[53:43] because rich people will pay more for
+[53:46] what is there
+[53:47] okay so
+[53:49] security of supply
+[53:51] is is an important thing
+[53:53] it's it's uh
+[53:55] when it comes to to social problems
+[53:57] that's a very it's a very good question
+[54:00] because if if the first thing that
+[54:02] happens as you see when there's an issue
+[54:04] of security of supply as we saw with gas
+[54:06] is the price goes through the roof
+[54:08] there's poor people who suffer so so
+[54:11] given that
+[54:12] one of the main social problems globally
+[54:14] is poverty
+[54:16] i think nuclear power does have a role
+[54:17] to play
+[54:19] um right so i think we're almost there i
+[54:21] i need to say a few things again
+[54:23] apologies if we haven't answered your
+[54:24] questions i will stay online
+[54:26] um the the future energy festival
+[54:29] continues uh
+[54:31] shortly with a series of uh lunchtime
+[54:33] lightning talks and demonstrations on a
+[54:35] variety of energy
+[54:37] related topics including redux flow
+[54:40] batteries structural power composites
+[54:42] and britain's energy under lockdown
+[54:44] please follow the link in the q a
+[54:46] to join the next session after lunch
+[54:49] we'll have another panel discussion this
+[54:50] time on designing future energy systems
+[54:54] that starts at 2pm and the link is also
+[54:56] in the chat
+[54:57] and you can find full details of all the
+[54:59] future energy festival events on the
+[55:01] energy futures lab website the details
+[55:04] are on the screen uh and i i hope we've
+[55:07] uh we we've addressed uh um as well as
+[55:10] we can uh your questions um and i i hope
+[55:14] you enjoyed it i know i did and and uh
+[55:17] i'd like to thank the other panel
+[55:18] members for for their contributions
+[55:22] okay
+[55:27] i think i'm a bit early
+[1:03:48] you

@@ -1,0 +1,4112 @@
+{
+  "video_id": "ke2xijcJYd0",
+  "shortlist_no": "14",
+  "source_url": "https://www.youtube.com/watch?v=ke2xijcJYd0",
+  "attempted_at": "2026-11-09T04:22:11.647872+00:00",
+  "language": "English (auto-generated)",
+  "language_code": "en",
+  "is_generated": true,
+  "segments": [
+    {
+      "text": "Today we're going to be looking at a",
+      "start": 0.0,
+      "duration": 3.6
+    },
+    {
+      "text": "video by Real Engineering. This one is",
+      "start": 1.04,
+      "duration": 5.04
+    },
+    {
+      "text": "called the economics of nuclear energy.",
+      "start": 3.6,
+      "duration": 3.72
+    },
+    {
+      "text": "For those of you who don't know me, I'm",
+      "start": 6.08,
+      "duration": 2.88
+    },
+    {
+      "text": "Tyler Foote, I'm a nuclear engineer with",
+      "start": 7.32,
+      "duration": 3.4
+    },
+    {
+      "text": "a little over 10 years of experience in",
+      "start": 8.96,
+      "duration": 4.04
+    },
+    {
+      "text": "the commercial nuclear power industry.",
+      "start": 10.72,
+      "duration": 3.76
+    },
+    {
+      "text": "From engineering to operations to",
+      "start": 13.0,
+      "duration": 3.32
+    },
+    {
+      "text": "emergency response. I don't claim to",
+      "start": 14.48,
+      "duration": 3.48
+    },
+    {
+      "text": "know everything there is nuclear, but I",
+      "start": 16.32,
+      "duration": 3.16
+    },
+    {
+      "text": "can certainly share some knowledge.",
+      "start": 17.96,
+      "duration": 2.4
+    },
+    {
+      "text": "Let's check it out.",
+      "start": 19.48,
+      "duration": 3.0
+    },
+    {
+      "text": "quest for clean and cheap energy,",
+      "start": 20.36,
+      "duration": 4.32
+    },
+    {
+      "text": "massive solar and wind farms have sprung",
+      "start": 22.48,
+      "duration": 4.88
+    },
+    {
+      "text": "up across the world. Investment in these",
+      "start": 24.68,
+      "duration": 6.2
+    },
+    {
+      "text": "renewable resources reached 273",
+      "start": 27.36,
+      "duration": 6.04
+    },
+    {
+      "text": "billion dollars in 2018. Include the",
+      "start": 30.88,
+      "duration": 4.56
+    },
+    {
+      "text": "eight previous years and that figure",
+      "start": 33.4,
+      "duration": 5.28
+    },
+    {
+      "text": "reaches 2.3 trillion dollars. This is",
+      "start": 35.44,
+      "duration": 5.76
+    },
+    {
+      "text": "positive news for most, but many have",
+      "start": 38.68,
+      "duration": 5.08
+    },
+    {
+      "text": "been left asking, why not nuclear?",
+      "start": 41.2,
+      "duration": 4.76
+    },
+    {
+      "text": "After a quick examination of countries",
+      "start": 43.76,
+      "duration": 4.68
+    },
+    {
+      "text": "carbon dioxide output per kilowatt hour",
+      "start": 45.96,
+      "duration": 4.72
+    },
+    {
+      "text": "of energy produced, it becomes clear",
+      "start": 48.44,
+      "duration": 4.24
+    },
+    {
+      "text": "that countries like France are currently",
+      "start": 50.68,
+      "duration": 4.4
+    },
+    {
+      "text": "doing better than countries like Germany",
+      "start": 52.68,
+      "duration": 4.76
+    },
+    {
+      "text": "in the quest to produce low carbon",
+      "start": 55.08,
+      "duration": 3.12
+    },
+    {
+      "text": "energy.",
+      "start": 57.44,
+      "duration": 3.56
+    },
+    {
+      "text": "That's right. Nuclear is extremely high",
+      "start": 58.2,
+      "duration": 6.08
+    },
+    {
+      "text": "volumes of energy and carbon free.",
+      "start": 61.0,
+      "duration": 6.0
+    },
+    {
+      "text": "France, with 61% of its electricity",
+      "start": 64.28,
+      "duration": 5.32
+    },
+    {
+      "text": "generation from nuclear, is producing",
+      "start": 67.0,
+      "duration": 5.24
+    },
+    {
+      "text": "just 32 grams of carbon dioxide for",
+      "start": 69.6,
+      "duration": 5.04
+    },
+    {
+      "text": "every kilowatt hour produced. Where",
+      "start": 72.24,
+      "duration": 4.44
+    },
+    {
+      "text": "Germany, a country that has invested",
+      "start": 74.64,
+      "duration": 4.04
+    },
+    {
+      "text": "billions into wind and is gradually",
+      "start": 76.68,
+      "duration": 3.92
+    },
+    {
+      "text": "closing down all its nuclear power",
+      "start": 78.68,
+      "duration": 3.92
+    },
+    {
+      "text": "plants and replacing them with natural",
+      "start": 80.6,
+      "duration": 4.64
+    },
+    {
+      "text": "gas plants and wind energy, is producing",
+      "start": 82.6,
+      "duration": 6.08
+    },
+    {
+      "text": "318 grams of carbon dioxide for every",
+      "start": 85.24,
+      "duration": 4.24
+    },
+    {
+      "text": "kilowatt hour.",
+      "start": 88.68,
+      "duration": 3.12
+    },
+    {
+      "text": "That's so disappointing.",
+      "start": 89.48,
+      "duration": 4.08
+    },
+    {
+      "text": "And this this video, I will add this",
+      "start": 91.8,
+      "duration": 4.12
+    },
+    {
+      "text": "video is a is a few years old. That's",
+      "start": 93.56,
+      "duration": 4.44
+    },
+    {
+      "text": "why it's still showing Germany having",
+      "start": 95.92,
+      "duration": 4.52
+    },
+    {
+      "text": "nuclear even though they don't anymore,",
+      "start": 98.0,
+      "duration": 3.64
+    },
+    {
+      "text": "which is",
+      "start": 100.44,
+      "duration": 2.6
+    },
+    {
+      "text": "very, very sad.",
+      "start": 101.64,
+      "duration": 3.48
+    },
+    {
+      "text": "advocate for nuclear energy over",
+      "start": 103.04,
+      "duration": 5.28
+    },
+    {
+      "text": "renewables. Wind itself releases less",
+      "start": 105.12,
+      "duration": 5.68
+    },
+    {
+      "text": "carbon dioxide for every kilowatt hour",
+      "start": 108.32,
+      "duration": 5.96
+    },
+    {
+      "text": "of energy it produces at about 11 grams,",
+      "start": 110.8,
+      "duration": 5.44
+    },
+    {
+      "text": "just under nuclear's is grams per",
+      "start": 114.28,
+      "duration": 4.4
+    },
+    {
+      "text": "kilowatt hour. But, because wind is",
+      "start": 116.24,
+      "duration": 4.4
+    },
+    {
+      "text": "intermittent, it needs to be propped up",
+      "start": 118.68,
+      "duration": 4.0
+    },
+    {
+      "text": "by some form of power production that",
+      "start": 120.64,
+      "duration": 3.68
+    },
+    {
+      "text": "can quickly ramp up and produce",
+      "start": 122.68,
+      "duration": 4.0
+    },
+    {
+      "text": "electricity when the wind falls. And",
+      "start": 124.32,
+      "duration": 4.64
+    },
+    {
+      "text": "natural gas is the perfect solution for",
+      "start": 126.68,
+      "duration": 4.6
+    },
+    {
+      "text": "that at a reasonable price.",
+      "start": 128.96,
+      "duration": 4.36
+    },
+    {
+      "text": "Yeah, you don't want an entire grid to",
+      "start": 131.28,
+      "duration": 5.08
+    },
+    {
+      "text": "be run on wind and solar. Lack of",
+      "start": 133.32,
+      "duration": 6.24
+    },
+    {
+      "text": "storage, intermittent, it's just a mess.",
+      "start": 136.36,
+      "duration": 4.36
+    },
+    {
+      "text": "The nice",
+      "start": 139.56,
+      "duration": 3.36
+    },
+    {
+      "text": "The advantages of wind and solar is an",
+      "start": 140.72,
+      "duration": 5.64
+    },
+    {
+      "text": "individual unit is small and relatively",
+      "start": 142.92,
+      "duration": 6.36
+    },
+    {
+      "text": "inexpensive, so they're they're modular.",
+      "start": 146.36,
+      "duration": 6.36
+    },
+    {
+      "text": "So, you can have them provide power to",
+      "start": 149.28,
+      "duration": 6.96
+    },
+    {
+      "text": "small areas, and you can also quickly,",
+      "start": 152.72,
+      "duration": 5.08
+    },
+    {
+      "text": "if you just need a little bit more",
+      "start": 156.24,
+      "duration": 4.0
+    },
+    {
+      "text": "power, you can build a few more",
+      "start": 157.8,
+      "duration": 4.48
+    },
+    {
+      "text": "megawatts of wind turbines, for",
+      "start": 160.24,
+      "duration": 4.48
+    },
+    {
+      "text": "instance. But, they don't last very long",
+      "start": 162.28,
+      "duration": 5.2
+    },
+    {
+      "text": "compared to nuclear. Best-case scenario,",
+      "start": 164.72,
+      "duration": 5.12
+    },
+    {
+      "text": "we're talking 20 years from like the",
+      "start": 167.48,
+      "duration": 4.12
+    },
+    {
+      "text": "best wind turbines, but those wind",
+      "start": 169.84,
+      "duration": 3.32
+    },
+    {
+      "text": "turbines are actually pretty expensive",
+      "start": 171.6,
+      "duration": 3.64
+    },
+    {
+      "text": "relative to the ones that the typical",
+      "start": 173.16,
+      "duration": 4.36
+    },
+    {
+      "text": "ones that last on the order of 10 years.",
+      "start": 175.24,
+      "duration": 4.76
+    },
+    {
+      "text": "So, I can see why the rise, and you",
+      "start": 177.52,
+      "duration": 4.8
+    },
+    {
+      "text": "mentioned earlier about all the",
+      "start": 180.0,
+      "duration": 3.88
+    },
+    {
+      "text": "additional investment. There's There's",
+      "start": 182.32,
+      "duration": 4.32
+    },
+    {
+      "text": "been a plenty of small solar and wind",
+      "start": 183.88,
+      "duration": 5.48
+    },
+    {
+      "text": "startups, just because there's I can see",
+      "start": 186.64,
+      "duration": 5.76
+    },
+    {
+      "text": "how they're They have that potential um",
+      "start": 189.36,
+      "duration": 6.48
+    },
+    {
+      "text": "attractiveness uh for investors. Albeit,",
+      "start": 192.4,
+      "duration": 4.8
+    },
+    {
+      "text": "you know, you have you have the risks",
+      "start": 195.84,
+      "duration": 4.16
+    },
+    {
+      "text": "associated with investing in a startup,",
+      "start": 197.2,
+      "duration": 6.12
+    },
+    {
+      "text": "but it's very It's a lot easier to uh",
+      "start": 200.0,
+      "duration": 5.44
+    },
+    {
+      "text": "pull those resources together.",
+      "start": 203.32,
+      "duration": 4.84
+    },
+    {
+      "text": "So, in reality, wind isn't competing",
+      "start": 205.44,
+      "duration": 5.079
+    },
+    {
+      "text": "against nuclear energy, at least not",
+      "start": 208.16,
+      "duration": 4.72
+    },
+    {
+      "text": "directly. It's competing with larger",
+      "start": 210.519,
+      "duration": 4.44
+    },
+    {
+      "text": "baseload power stations like natural",
+      "start": 212.88,
+      "duration": 4.4
+    },
+    {
+      "text": "gas. And to see why it's losing that",
+      "start": 214.959,
+      "duration": 4.28
+    },
+    {
+      "text": "battle, we need to dive into the world",
+      "start": 217.28,
+      "duration": 4.2
+    },
+    {
+      "text": "of economics to see why countries and",
+      "start": 219.239,
+      "duration": 5.401
+    },
+    {
+      "text": "investors are shunning nuclear energy.",
+      "start": 221.48,
+      "duration": 5.2
+    },
+    {
+      "text": "When choosing where to invest money in",
+      "start": 224.64,
+      "duration": 3.879
+    },
+    {
+      "text": "infrastructure, there are several",
+      "start": 226.68,
+      "duration": 4.04
+    },
+    {
+      "text": "factors you need to consider. Risk,",
+      "start": 228.519,
+      "duration": 4.041
+    },
+    {
+      "text": "potential gain, and the time it will",
+      "start": 230.72,
+      "duration": 4.08
+    },
+    {
+      "text": "take to get a return on investment are",
+      "start": 232.56,
+      "duration": 4.96
+    },
+    {
+      "text": "the most important. This is an extremely",
+      "start": 234.8,
+      "duration": 4.88
+    },
+    {
+      "text": "simplified example of a return on",
+      "start": 237.52,
+      "duration": 4.32
+    },
+    {
+      "text": "investment calculation for two power",
+      "start": 239.68,
+      "duration": 5.32
+    },
+    {
+      "text": "plants, a 1,000 MW nuclear power plant",
+      "start": 241.84,
+      "duration": 6.2
+    },
+    {
+      "text": "and a 1,000 MW natural gas power plant.",
+      "start": 245.0,
+      "duration": 7.16
+    },
+    {
+      "text": "One thing to point out is 1,000 MW is",
+      "start": 248.04,
+      "duration": 6.04
+    },
+    {
+      "text": "pretty common for nuclear, but it's less",
+      "start": 252.16,
+      "duration": 3.76
+    },
+    {
+      "text": "common for natural gas. It's not to say",
+      "start": 254.08,
+      "duration": 4.6
+    },
+    {
+      "text": "you couldn't you couldn't make one, but",
+      "start": 255.92,
+      "duration": 5.319
+    },
+    {
+      "text": "um typically nuclear nuclear power",
+      "start": 258.68,
+      "duration": 5.8
+    },
+    {
+      "text": "plants are are larger. Not to say there",
+      "start": 261.239,
+      "duration": 6.001
+    },
+    {
+      "text": "aren't 1,000 MW uh natural gas plants",
+      "start": 264.48,
+      "duration": 4.72
+    },
+    {
+      "text": "cuz there are. There have been more",
+      "start": 267.24,
+      "duration": 5.0
+    },
+    {
+      "text": "recently compared to historically, but",
+      "start": 269.2,
+      "duration": 4.44
+    },
+    {
+      "text": "another thing is you can also have",
+      "start": 272.24,
+      "duration": 3.0
+    },
+    {
+      "text": "nuclear power plants that are larger.",
+      "start": 273.64,
+      "duration": 4.48
+    },
+    {
+      "text": "The one that the one that I worked at",
+      "start": 275.24,
+      "duration": 6.24
+    },
+    {
+      "text": "had two unit had two reactors and each",
+      "start": 278.12,
+      "duration": 6.76
+    },
+    {
+      "text": "one of them produced 1,400 MW. So, there",
+      "start": 281.48,
+      "duration": 5.56
+    },
+    {
+      "text": "is a little bit of variation in size. A",
+      "start": 284.88,
+      "duration": 6.12
+    },
+    {
+      "text": "typical natural gas plant is tip- 600 to",
+      "start": 287.04,
+      "duration": 5.32
+    },
+    {
+      "text": "700 MW.",
+      "start": 291.0,
+      "duration": 3.0
+    },
+    {
+      "text": "This calculation is based on the",
+      "start": 292.36,
+      "duration": 3.8
+    },
+    {
+      "text": "wonderful video on the Illinois Energy",
+      "start": 294.0,
+      "duration": 4.2
+    },
+    {
+      "text": "Professor YouTube channel, which I will",
+      "start": 296.16,
+      "duration": 4.08
+    },
+    {
+      "text": "link in the description below. When",
+      "start": 298.2,
+      "duration": 3.88
+    },
+    {
+      "text": "making this kind of calculation, we've a",
+      "start": 300.24,
+      "duration": 3.88
+    },
+    {
+      "text": "few variables we need to consider. The",
+      "start": 302.08,
+      "duration": 4.2
+    },
+    {
+      "text": "cost of construction, the fuel cost, and",
+      "start": 304.12,
+      "duration": 4.04
+    },
+    {
+      "text": "the construction time are the biggest",
+      "start": 306.28,
+      "duration": 3.76
+    },
+    {
+      "text": "variables that differ between the two",
+      "start": 308.16,
+      "duration": 4.2
+    },
+    {
+      "text": "energy sources. The average cost of",
+      "start": 310.04,
+      "duration": 4.4
+    },
+    {
+      "text": "construction for a nuclear power plant",
+      "start": 312.36,
+      "duration": 4.44
+    },
+    {
+      "text": "is a difficult number to pin down.",
+      "start": 314.44,
+      "duration": 4.04
+    },
+    {
+      "text": "Those are the biggest, but one that I",
+      "start": 316.8,
+      "duration": 4.04
+    },
+    {
+      "text": "would probably add right below that is",
+      "start": 318.48,
+      "duration": 4.76
+    },
+    {
+      "text": "the cost of downtime. Nuclear power",
+      "start": 320.84,
+      "duration": 6.079
+    },
+    {
+      "text": "plants can run for 18 to 24 months. A",
+      "start": 323.24,
+      "duration": 5.92
+    },
+    {
+      "text": "metric called the capacity factor is",
+      "start": 326.919,
+      "duration": 5.441
+    },
+    {
+      "text": "used to describe like how often the unit",
+      "start": 329.16,
+      "duration": 6.64
+    },
+    {
+      "text": "is producing power. It's 92% some even",
+      "start": 332.36,
+      "duration": 7.04
+    },
+    {
+      "text": "higher for nuclear, but we're talking",
+      "start": 335.8,
+      "duration": 5.96
+    },
+    {
+      "text": "upper 40s to low 50s percent for a",
+      "start": 339.4,
+      "duration": 5.6
+    },
+    {
+      "text": "natural gas plant, so keep that in mind.",
+      "start": 341.76,
+      "duration": 5.6
+    },
+    {
+      "text": "The number varies widely from project to",
+      "start": 345.0,
+      "duration": 6.16
+    },
+    {
+      "text": "project, ranging from 5,500 per kilowatt",
+      "start": 347.36,
+      "duration": 7.48
+    },
+    {
+      "text": "to 8,100 per kilowatt. We will assume a",
+      "start": 351.16,
+      "duration": 6.32
+    },
+    {
+      "text": "lower price of 6,000 per kilowatt,",
+      "start": 354.84,
+      "duration": 5.0
+    },
+    {
+      "text": "resulting in a price tag of 6 billion",
+      "start": 357.48,
+      "duration": 4.8
+    },
+    {
+      "text": "for a 1,000 megawatt nuclear power",
+      "start": 359.84,
+      "duration": 3.08
+    },
+    {
+      "text": "plant.",
+      "start": 362.28,
+      "duration": 3.08
+    },
+    {
+      "text": "That's actually optimistic in",
+      "start": 362.92,
+      "duration": 4.52
+    },
+    {
+      "text": "in light of but I",
+      "start": 365.36,
+      "duration": 4.2
+    },
+    {
+      "text": "6 billion sure for like your for your",
+      "start": 367.44,
+      "duration": 4.36
+    },
+    {
+      "text": "base cost, but construction takes so",
+      "start": 369.56,
+      "duration": 5.2
+    },
+    {
+      "text": "long it's subject to cost overruns. We",
+      "start": 371.8,
+      "duration": 4.56
+    },
+    {
+      "text": "look at what happened with Vogal 3 and",
+      "start": 374.76,
+      "duration": 4.04
+    },
+    {
+      "text": "4, which when this video came out are",
+      "start": 376.36,
+      "duration": 5.2
+    },
+    {
+      "text": "still both under construction. Vogal 3",
+      "start": 378.8,
+      "duration": 4.28
+    },
+    {
+      "text": "is online now.",
+      "start": 381.56,
+      "duration": 3.44
+    },
+    {
+      "text": "Just good.",
+      "start": 383.08,
+      "duration": 4.28
+    },
+    {
+      "text": "Natural gas, on the other hand, is one",
+      "start": 385.0,
+      "duration": 4.4
+    },
+    {
+      "text": "of the cheapest types of power plants to",
+      "start": 387.36,
+      "duration": 5.72
+    },
+    {
+      "text": "construct with a cost of about $920",
+      "start": 389.4,
+      "duration": 6.56
+    },
+    {
+      "text": "per kilowatt. So, a 1,000 megawatt power",
+      "start": 393.08,
+      "duration": 6.12
+    },
+    {
+      "text": "plant would cost 0.92 billion. But,",
+      "start": 395.96,
+      "duration": 5.04
+    },
+    {
+      "text": "let's just round that up to 1 billion",
+      "start": 399.2,
+      "duration": 4.48
+    },
+    {
+      "text": "for simplicity's sake. Now, I know you",
+      "start": 401.0,
+      "duration": 5.16
+    },
+    {
+      "text": "already see the problem. Natural gas is",
+      "start": 403.68,
+      "duration": 4.239
+    },
+    {
+      "text": "just cheaper, and it's going to take the",
+      "start": 406.16,
+      "duration": 4.2
+    },
+    {
+      "text": "nuclear power plant longer to recoup",
+      "start": 407.919,
+      "duration": 5.041
+    },
+    {
+      "text": "that cost. This becomes even more of a",
+      "start": 410.36,
+      "duration": 4.96
+    },
+    {
+      "text": "hare and tortoise race as a result of",
+      "start": 412.96,
+      "duration": 4.64
+    },
+    {
+      "text": "the construction time of each. The",
+      "start": 415.32,
+      "duration": 4.16
+    },
+    {
+      "text": "average nuclear power plant takes 6",
+      "start": 417.6,
+      "duration": 4.2
+    },
+    {
+      "text": "years to construct, whereas your typical",
+      "start": 419.48,
+      "duration": 4.2
+    },
+    {
+      "text": "That's fast. I'd actually like to see 6",
+      "start": 421.8,
+      "duration": 3.88
+    },
+    {
+      "text": "years for nuclear.",
+      "start": 423.68,
+      "duration": 4.12
+    },
+    {
+      "text": "If we look at how long Vogal 3 and 4 did",
+      "start": 425.68,
+      "duration": 3.16
+    },
+    {
+      "text": "though,",
+      "start": 427.8,
+      "duration": 4.96
+    },
+    {
+      "text": "the uh plants in the UAE were shorter.",
+      "start": 428.84,
+      "duration": 6.76
+    },
+    {
+      "text": "The challenges are is it's been so long,",
+      "start": 432.76,
+      "duration": 4.52
+    },
+    {
+      "text": "and it's going to get faster. I mean, if",
+      "start": 435.6,
+      "duration": 3.48
+    },
+    {
+      "text": "it can it can hit six,",
+      "start": 437.28,
+      "duration": 4.52
+    },
+    {
+      "text": "but in the US, it's been so long since",
+      "start": 439.08,
+      "duration": 4.44
+    },
+    {
+      "text": "we built a nuclear power plant, a lot of",
+      "start": 441.8,
+      "duration": 5.44
+    },
+    {
+      "text": "it we kind of forgot how. So, uh this",
+      "start": 443.52,
+      "duration": 5.6
+    },
+    {
+      "text": "estimate right here might actually be",
+      "start": 447.24,
+      "duration": 4.0
+    },
+    {
+      "text": "favoring nuclear a little bit.",
+      "start": 449.12,
+      "duration": 4.2
+    },
+    {
+      "text": "Natural gas power plant takes about 2",
+      "start": 451.24,
+      "duration": 4.16
+    },
+    {
+      "text": "years to construct. This becomes a",
+      "start": 453.32,
+      "duration": 2.599
+    },
+    {
+      "text": "partic-",
+      "start": 455.4,
+      "duration": 2.88
+    },
+    {
+      "text": "That's fast. Though, that's that's fast,",
+      "start": 455.919,
+      "duration": 4.921
+    },
+    {
+      "text": "too, though, but I still think nuclear",
+      "start": 458.28,
+      "duration": 6.12
+    },
+    {
+      "text": "is going a little bit faster relative to",
+      "start": 460.84,
+      "duration": 6.76
+    },
+    {
+      "text": "natural gas than it can. Cuz natural gas",
+      "start": 464.4,
+      "duration": 6.0
+    },
+    {
+      "text": "they can take four, but nuclear can take",
+      "start": 467.6,
+      "duration": 5.84
+    },
+    {
+      "text": "15, so",
+      "start": 470.4,
+      "duration": 4.84
+    },
+    {
+      "text": "For the comparison, as long as we get",
+      "start": 473.44,
+      "duration": 3.96
+    },
+    {
+      "text": "the ratio sort of right, I still think",
+      "start": 475.24,
+      "duration": 3.8
+    },
+    {
+      "text": "his ratio's favoring nuclear a little",
+      "start": 477.4,
+      "duration": 2.08
+    },
+    {
+      "text": "bit.",
+      "start": 479.04,
+      "duration": 2.48
+    },
+    {
+      "text": "issue when borrowing and interest rates",
+      "start": 479.48,
+      "duration": 4.44
+    },
+    {
+      "text": "are involved. We are going to assume an",
+      "start": 481.52,
+      "duration": 5.4
+    },
+    {
+      "text": "interest rate of 3% and a repayment term",
+      "start": 483.92,
+      "duration": 5.96
+    },
+    {
+      "text": "of 25 years for both plants. And both",
+      "start": 486.92,
+      "duration": 6.2
+    },
+    {
+      "text": "will borrow in $1 billion increments.",
+      "start": 489.88,
+      "duration": 6.64
+    },
+    {
+      "text": "$1 billion on a 25-year repayment plan",
+      "start": 493.12,
+      "duration": 7.76
+    },
+    {
+      "text": "at a 3% interest rate equates to a $56.7",
+      "start": 496.52,
+      "duration": 7.2
+    },
+    {
+      "text": "million payment every year. Here, we",
+      "start": 500.88,
+      "duration": 4.84
+    },
+    {
+      "text": "will borrow an idea from the Illinois",
+      "start": 503.72,
+      "duration": 4.52
+    },
+    {
+      "text": "energy professor illustrate profit and",
+      "start": 505.72,
+      "duration": 5.68
+    },
+    {
+      "text": "loss with blocks. Below the x-axis,",
+      "start": 508.24,
+      "duration": 5.479
+    },
+    {
+      "text": "these blocks represent debt. Above the",
+      "start": 511.4,
+      "duration": 4.04
+    },
+    {
+      "text": "line, they represent profits.",
+      "start": 513.719,
+      "duration": 2.241
+    },
+    {
+      "text": "Okay.",
+      "start": 515.44,
+      "duration": 2.88
+    },
+    {
+      "text": "We will place nuclear's profit and loss",
+      "start": 515.96,
+      "duration": 3.92
+    },
+    {
+      "text": "on the left side of the graph and",
+      "start": 518.32,
+      "duration": 4.2
+    },
+    {
+      "text": "natural gas's on the right. Each full",
+      "start": 519.88,
+      "duration": 6.48
+    },
+    {
+      "text": "block unit, like this, represents $56.7",
+      "start": 522.52,
+      "duration": 5.4
+    },
+    {
+      "text": "million.",
+      "start": 526.36,
+      "duration": 4.32
+    },
+    {
+      "text": "This is a very simplistic explanation",
+      "start": 527.92,
+      "duration": 5.12
+    },
+    {
+      "text": "that I really that I really like where",
+      "start": 530.68,
+      "duration": 4.28
+    },
+    {
+      "text": "he's going with this. Just a good",
+      "start": 533.04,
+      "duration": 4.16
+    },
+    {
+      "text": "apples-to-apples comparison. Granted,",
+      "start": 534.96,
+      "duration": 4.32
+    },
+    {
+      "text": "there's a There's several underlying",
+      "start": 537.2,
+      "duration": 4.0
+    },
+    {
+      "text": "assumptions here, but I like the",
+      "start": 539.28,
+      "duration": 3.32
+    },
+    {
+      "text": "simplicity.",
+      "start": 541.2,
+      "duration": 3.32
+    },
+    {
+      "text": "These blocks can be partially filled to",
+      "start": 542.6,
+      "duration": 4.28
+    },
+    {
+      "text": "represent smaller fractions. We are",
+      "start": 544.52,
+      "duration": 4.4
+    },
+    {
+      "text": "using this to bring the vast quantities",
+      "start": 546.88,
+      "duration": 4.16
+    },
+    {
+      "text": "of money involved into a more human",
+      "start": 548.92,
+      "duration": 5.32
+    },
+    {
+      "text": "scale. Let's begin. In the first year of",
+      "start": 551.04,
+      "duration": 5.44
+    },
+    {
+      "text": "construction, both plants will generate",
+      "start": 554.24,
+      "duration": 4.68
+    },
+    {
+      "text": "one unit of loss as both borrowed $1",
+      "start": 556.48,
+      "duration": 4.64
+    },
+    {
+      "text": "billion. In the second year, the nuclear",
+      "start": 558.92,
+      "duration": 4.36
+    },
+    {
+      "text": "power plant borrows another billion, so",
+      "start": 561.12,
+      "duration": 3.92
+    },
+    {
+      "text": "it now owes the bank double the",
+      "start": 563.28,
+      "duration": 4.04
+    },
+    {
+      "text": "repayment. So, it now has a total of",
+      "start": 565.04,
+      "duration": 4.68
+    },
+    {
+      "text": "three units of loss. Natural gas does",
+      "start": 567.32,
+      "duration": 4.36
+    },
+    {
+      "text": "not borrow another billion, so it just",
+      "start": 569.72,
+      "duration": 4.0
+    },
+    {
+      "text": "needs to pay off the current one unit of",
+      "start": 571.68,
+      "duration": 5.04
+    },
+    {
+      "text": "debt owed yearly for a total of two.",
+      "start": 573.72,
+      "duration": 5.44
+    },
+    {
+      "text": "The natural gas plant is now complete.",
+      "start": 576.72,
+      "duration": 4.6
+    },
+    {
+      "text": "It took 2 years. It can now begin to",
+      "start": 579.16,
+      "duration": 4.44
+    },
+    {
+      "text": "generate revenue to turn that loss into",
+      "start": 581.32,
+      "duration": 4.32
+    },
+    {
+      "text": "a profit. Now, we need to calculate",
+      "start": 583.6,
+      "duration": 5.4
+    },
+    {
+      "text": "revenue. Both are 1,000 MW facilities,",
+      "start": 585.64,
+      "duration": 5.4
+    },
+    {
+      "text": "meaning if they both run for an hour,",
+      "start": 589.0,
+      "duration": 4.76
+    },
+    {
+      "text": "they will both generate 1,000 MW hours",
+      "start": 591.04,
+      "duration": 5.12
+    },
+    {
+      "text": "of energy. Calculating revenue from this",
+      "start": 593.76,
+      "duration": 4.72
+    },
+    {
+      "text": "number is not straightforward, as the",
+      "start": 596.16,
+      "duration": 5.04
+    },
+    {
+      "text": "energy marketplace is complex. Grid",
+      "start": 598.48,
+      "duration": 4.6
+    },
+    {
+      "text": "operators may buy a large per-",
+      "start": 601.2,
+      "duration": 5.08
+    },
+    {
+      "text": "especially complex in places like Texas,",
+      "start": 603.08,
+      "duration": 6.32
+    },
+    {
+      "text": "where with the deregulated market and",
+      "start": 606.28,
+      "duration": 5.88
+    },
+    {
+      "text": "ERCOT's kind of its own separate entity",
+      "start": 609.4,
+      "duration": 4.96
+    },
+    {
+      "text": "from the rest of the country. So,",
+      "start": 612.16,
+      "duration": 3.52
+    },
+    {
+      "text": "although",
+      "start": 614.36,
+      "duration": 3.92
+    },
+    {
+      "text": "if we're talking base load, a lot of",
+      "start": 615.68,
+      "duration": 4.92
+    },
+    {
+      "text": "those ramp-up numbers are at the margin.",
+      "start": 618.28,
+      "duration": 4.76
+    },
+    {
+      "text": "So, if they're both base load, you can",
+      "start": 620.6,
+      "duration": 5.36
+    },
+    {
+      "text": "at least compare it apples to apples,",
+      "start": 623.04,
+      "duration": 5.64
+    },
+    {
+      "text": "even though as in you can make a similar",
+      "start": 625.96,
+      "duration": 4.56
+    },
+    {
+      "text": "assumption about both.",
+      "start": 628.68,
+      "duration": 3.48
+    },
+    {
+      "text": "Though, I will say",
+      "start": 630.52,
+      "duration": 4.16
+    },
+    {
+      "text": "one of the key differences is nuclear",
+      "start": 632.16,
+      "duration": 7.2
+    },
+    {
+      "text": "does have right of way over natural gas,",
+      "start": 634.68,
+      "duration": 7.159
+    },
+    {
+      "text": "because it's typically in much larger",
+      "start": 639.36,
+      "duration": 6.64
+    },
+    {
+      "text": "quantities, and they do take longer to",
+      "start": 641.839,
+      "duration": 6.961
+    },
+    {
+      "text": "start up from a fully shut-down",
+      "start": 646.0,
+      "duration": 5.12
+    },
+    {
+      "text": "condition. Now, they're on a lot longer,",
+      "start": 648.8,
+      "duration": 7.32
+    },
+    {
+      "text": "but it's much better for grid stability",
+      "start": 651.12,
+      "duration": 8.44
+    },
+    {
+      "text": "to turn the nuclear plants on first.",
+      "start": 656.12,
+      "duration": 5.96
+    },
+    {
+      "text": "If nuclear's base load out in advance",
+      "start": 659.56,
+      "duration": 4.88
+    },
+    {
+      "text": "for a set price, as it can't turn itself",
+      "start": 662.08,
+      "duration": 5.16
+    },
+    {
+      "text": "off easily. It needs to continue",
+      "start": 664.44,
+      "duration": 4.88
+    },
+    {
+      "text": "It can turn itself off very easily. It",
+      "start": 667.24,
+      "duration": 4.599
+    },
+    {
+      "text": "can't turn itself back on very easily. I",
+      "start": 669.32,
+      "duration": 3.6
+    },
+    {
+      "text": "know what he I know that's what he",
+      "start": 671.839,
+      "duration": 3.761
+    },
+    {
+      "text": "meant, but just a clarification. You can",
+      "start": 672.92,
+      "duration": 4.28
+    },
+    {
+      "text": "shut down a nuclear plant less than 2",
+      "start": 675.6,
+      "duration": 3.12
+    },
+    {
+      "text": "seconds. Just press the reactor trip",
+      "start": 677.2,
+      "duration": 3.16
+    },
+    {
+      "text": "button.",
+      "start": 678.72,
+      "duration": 3.92
+    },
+    {
+      "text": "they run, and electricity prices drop in",
+      "start": 680.36,
+      "duration": 4.92
+    },
+    {
+      "text": "the middle of the night as demand falls.",
+      "start": 682.64,
+      "duration": 5.4
+    },
+    {
+      "text": "Energy prices constantly fluctuate. So,",
+      "start": 685.28,
+      "duration": 4.76
+    },
+    {
+      "text": "it makes sense for nuclear power plants",
+      "start": 688.04,
+      "duration": 4.16
+    },
+    {
+      "text": "and the grid operators to agree on a",
+      "start": 690.04,
+      "duration": 4.96
+    },
+    {
+      "text": "bulk price. Whereas, the natural gas",
+      "start": 692.2,
+      "duration": 5.12
+    },
+    {
+      "text": "plants can operate as peaking plants,",
+      "start": 695.0,
+      "duration": 4.24
+    },
+    {
+      "text": "shutting down during the night and only",
+      "start": 697.32,
+      "duration": 3.56
+    },
+    {
+      "text": "operating during the evening when",
+      "start": 699.24,
+      "duration": 4.08
+    },
+    {
+      "text": "electricity demand and prices are at",
+      "start": 700.88,
+      "duration": 3.4
+    },
+    {
+      "text": "their peak.",
+      "start": 703.32,
+      "duration": 3.24
+    },
+    {
+      "text": "They can operate as peaking plant plants",
+      "start": 704.28,
+      "duration": 5.4
+    },
+    {
+      "text": "much or or load follow plants is another",
+      "start": 706.56,
+      "duration": 5.8
+    },
+    {
+      "text": "way of referring to those more readily",
+      "start": 709.68,
+      "duration": 5.48
+    },
+    {
+      "text": "than nuclear, but compared to wind",
+      "start": 712.36,
+      "duration": 6.76
+    },
+    {
+      "text": "turbines and or solar, they don't have",
+      "start": 715.16,
+      "duration": 6.2
+    },
+    {
+      "text": "quite that level of flex flexi-",
+      "start": 719.12,
+      "duration": 4.84
+    },
+    {
+      "text": "flexibility. Granted, it's just be- and",
+      "start": 721.36,
+      "duration": 4.48
+    },
+    {
+      "text": "that's just because it's a large thermal",
+      "start": 723.96,
+      "duration": 4.56
+    },
+    {
+      "text": "cycle system. It still takes time to",
+      "start": 725.84,
+      "duration": 4.84
+    },
+    {
+      "text": "start up and shut down the secondary",
+      "start": 728.52,
+      "duration": 4.6
+    },
+    {
+      "text": "part of the plant. That is identical to",
+      "start": 730.68,
+      "duration": 4.88
+    },
+    {
+      "text": "nuclear, but it's not going to take you",
+      "start": 733.12,
+      "duration": 5.12
+    },
+    {
+      "text": "nearly as long to start the boiler, the",
+      "start": 735.56,
+      "duration": 4.88
+    },
+    {
+      "text": "boiler being their substitute for the",
+      "start": 738.24,
+      "duration": 3.04
+    },
+    {
+      "text": "reactor.",
+      "start": 740.44,
+      "duration": 2.96
+    },
+    {
+      "text": "allowing them to fetch a better price",
+      "start": 741.28,
+      "duration": 4.52
+    },
+    {
+      "text": "for their electricity, thereby losing",
+      "start": 743.4,
+      "duration": 4.64
+    },
+    {
+      "text": "less money on operation and maintenance",
+      "start": 745.8,
+      "duration": 4.24
+    },
+    {
+      "text": "of their plant and getting the maximum",
+      "start": 748.04,
+      "duration": 4.2
+    },
+    {
+      "text": "profit out of their fuel spent.",
+      "start": 750.04,
+      "duration": 4.4
+    },
+    {
+      "text": "I don't see how that reduces their cost.",
+      "start": 752.24,
+      "duration": 4.32
+    },
+    {
+      "text": "Maybe he's just talk- Okay, I think he",
+      "start": 754.44,
+      "duration": 4.44
+    },
+    {
+      "text": "may have he may have done a step ahead",
+      "start": 756.56,
+      "duration": 6.08
+    },
+    {
+      "text": "of just how of their revenue minus their",
+      "start": 758.88,
+      "duration": 5.48
+    },
+    {
+      "text": "cost cuz the costs aren't really going",
+      "start": 762.64,
+      "duration": 3.72
+    },
+    {
+      "text": "to change. And the cost of",
+      "start": 764.36,
+      "duration": 5.08
+    },
+    {
+      "text": "the secondary um the turbine",
+      "start": 766.36,
+      "duration": 5.0
+    },
+    {
+      "text": "and generator part of the plants are",
+      "start": 769.44,
+      "duration": 4.68
+    },
+    {
+      "text": "going to be roughly identical just",
+      "start": 771.36,
+      "duration": 5.88
+    },
+    {
+      "text": "because it's a very similar system. The",
+      "start": 774.12,
+      "duration": 4.76
+    },
+    {
+      "text": "nuclear plant that I worked at actually",
+      "start": 777.24,
+      "duration": 5.08
+    },
+    {
+      "text": "had a had a similar turbine to a natural",
+      "start": 778.88,
+      "duration": 5.4
+    },
+    {
+      "text": "gas plant that was",
+      "start": 782.32,
+      "duration": 3.28
+    },
+    {
+      "text": "a couple hundred miles away.",
+      "start": 784.28,
+      "duration": 4.0
+    },
+    {
+      "text": "in transmission costs as energy is lost",
+      "start": 785.6,
+      "duration": 5.2
+    },
+    {
+      "text": "to power lines, taxes, and all the other",
+      "start": 788.28,
+      "duration": 4.92
+    },
+    {
+      "text": "messy factors, and it becomes even more",
+      "start": 790.8,
+      "duration": 4.76
+    },
+    {
+      "text": "difficult to calculate earning figures.",
+      "start": 793.2,
+      "duration": 5.12
+    },
+    {
+      "text": "This calculation will be inaccurate. We",
+      "start": 795.56,
+      "duration": 4.72
+    },
+    {
+      "text": "will make a massive assumption and",
+      "start": 798.32,
+      "duration": 4.04
+    },
+    {
+      "text": "assume they will both earn the same",
+      "start": 800.28,
+      "duration": 5.64
+    },
+    {
+      "text": "amount at 525 million a year after all",
+      "start": 802.36,
+      "duration": 5.44
+    },
+    {
+      "text": "these deductions are made. so",
+      "start": 805.92,
+      "duration": 3.48
+    },
+    {
+      "text": "Well oh oh okay.",
+      "start": 807.8,
+      "duration": 2.72
+    },
+    {
+      "text": "In its third",
+      "start": 809.4,
+      "duration": 2.4
+    },
+    {
+      "text": "year the natural gas plant will have a",
+      "start": 810.52,
+      "duration": 3.64
+    },
+    {
+      "text": "revenue of nine and a quarter of these",
+      "start": 811.8,
+      "duration": 4.76
+    },
+    {
+      "text": "blocks. After our loan repayment that",
+      "start": 814.16,
+      "duration": 4.08
+    },
+    {
+      "text": "will be eight and a quarter blocks of",
+      "start": 816.56,
+      "duration": 4.4
+    },
+    {
+      "text": "profit. But there is another large",
+      "start": 818.24,
+      "duration": 4.6
+    },
+    {
+      "text": "deduction we need to consider that",
+      "start": 820.96,
+      "duration": 3.64
+    },
+    {
+      "text": "differs greatly between these power",
+      "start": 822.84,
+      "duration": 3.96
+    },
+    {
+      "text": "plants, fuel costs.",
+      "start": 824.6,
+      "duration": 5.16
+    },
+    {
+      "text": "Here nuclear has one big leg up. It's",
+      "start": 826.8,
+      "duration": 4.72
+    },
+    {
+      "text": "fuel is relatively cheap.",
+      "start": 829.76,
+      "duration": 2.12
+    },
+    {
+      "text": "Yes.",
+      "start": 831.52,
+      "duration": 2.0
+    },
+    {
+      "text": "Just by virtue of only need",
+      "start": 831.88,
+      "duration": 2.64
+    },
+    {
+      "text": "One thing I don't know if he's going to",
+      "start": 833.52,
+      "duration": 3.48
+    },
+    {
+      "text": "get to it later, but he did he mention",
+      "start": 834.52,
+      "duration": 4.04
+    },
+    {
+      "text": "the capacity factor at all? Because he",
+      "start": 837.0,
+      "duration": 3.28
+    },
+    {
+      "text": "said they produce the same amount which",
+      "start": 838.56,
+      "duration": 3.52
+    },
+    {
+      "text": "is just not true. Nuclear produces",
+      "start": 840.28,
+      "duration": 3.72
+    },
+    {
+      "text": "almost twice as much just based on",
+      "start": 842.08,
+      "duration": 4.6
+    },
+    {
+      "text": "capacity factor. You need to take that",
+      "start": 844.0,
+      "duration": 4.36
+    },
+    {
+      "text": "take that number that he calculated,",
+      "start": 846.68,
+      "duration": 4.32
+    },
+    {
+      "text": "multiply it by 92% for nuclear and about",
+      "start": 848.36,
+      "duration": 4.2
+    },
+    {
+      "text": "50 for natural gas.",
+      "start": 851.0,
+      "duration": 3.76
+    },
+    {
+      "text": "a very small amount in comparison to",
+      "start": 852.56,
+      "duration": 4.92
+    },
+    {
+      "text": "natural gas. A single uranium fuel",
+      "start": 854.76,
+      "duration": 5.32
+    },
+    {
+      "text": "pallet with a diameter of an AA battery",
+      "start": 857.48,
+      "duration": 4.4
+    },
+    {
+      "text": "has the potential to release the same",
+      "start": 860.08,
+      "duration": 4.12
+    },
+    {
+      "text": "amount of energy as one ton of coal or",
+      "start": 861.88,
+      "duration": 5.08
+    },
+    {
+      "text": "half a ton of natural gas. A little goes",
+      "start": 864.2,
+      "duration": 5.72
+    },
+    {
+      "text": "a long way. To run the 1,000 megawatt",
+      "start": 866.96,
+      "duration": 5.28
+    },
+    {
+      "text": "facility for an entire year you would",
+      "start": 869.92,
+      "duration": 4.68
+    },
+    {
+      "text": "need about 64 million dollars worth of",
+      "start": 872.24,
+      "duration": 6.0
+    },
+    {
+      "text": "fuel or 1.1 currency blocks.",
+      "start": 874.6,
+      "duration": 7.52
+    },
+    {
+      "text": "One interesting thing is on budget list",
+      "start": 878.24,
+      "duration": 7.28
+    },
+    {
+      "text": "you see at a nuclear plant because the",
+      "start": 882.12,
+      "duration": 6.64
+    },
+    {
+      "text": "reactor and fuel engineering supervisor",
+      "start": 885.52,
+      "duration": 5.52
+    },
+    {
+      "text": "actually has a very high budget bigger",
+      "start": 888.76,
+      "duration": 5.0
+    },
+    {
+      "text": "than some executives because his he's",
+      "start": 891.04,
+      "duration": 5.4
+    },
+    {
+      "text": "the guy that actually buys the fuels.",
+      "start": 893.76,
+      "duration": 6.92
+    },
+    {
+      "text": "So a low first level manager position",
+      "start": 896.44,
+      "duration": 7.12
+    },
+    {
+      "text": "can actually have a bigger",
+      "start": 900.68,
+      "duration": 4.4
+    },
+    {
+      "text": "his team can actually have a larger",
+      "start": 903.56,
+      "duration": 5.36
+    },
+    {
+      "text": "budget than a mid level executive budget",
+      "start": 905.08,
+      "duration": 5.24
+    },
+    {
+      "text": "cuz let's say that executive has a",
+      "start": 908.92,
+      "duration": 4.96
+    },
+    {
+      "text": "budget of of 10 million dollars. Well",
+      "start": 910.32,
+      "duration": 5.12
+    },
+    {
+      "text": "this guy has a budget of 80 million",
+      "start": 913.88,
+      "duration": 3.88
+    },
+    {
+      "text": "dollars for the fuel or something like",
+      "start": 915.44,
+      "duration": 4.04
+    },
+    {
+      "text": "that. It's it's kind of funny to see",
+      "start": 917.76,
+      "duration": 4.36
+    },
+    {
+      "text": "that on uh expense reporting.",
+      "start": 919.48,
+      "duration": 4.12
+    },
+    {
+      "text": "To produce the same amount of",
+      "start": 922.12,
+      "duration": 3.72
+    },
+    {
+      "text": "electricity, the natural gas facility",
+      "start": 923.6,
+      "duration": 5.2
+    },
+    {
+      "text": "would need about $450 million worth of",
+      "start": 925.84,
+      "duration": 6.04
+    },
+    {
+      "text": "fuel or 7.9 currency blocks. These",
+      "start": 928.8,
+      "duration": 5.6
+    },
+    {
+      "text": "prices will also fluctuate, but again,",
+      "start": 931.88,
+      "duration": 4.16
+    },
+    {
+      "text": "this calculation is simply for",
+      "start": 934.4,
+      "duration": 2.72
+    },
+    {
+      "text": "illustrative purp-",
+      "start": 936.04,
+      "duration": 3.32
+    },
+    {
+      "text": "Gas is pretty inexpensive compared to",
+      "start": 937.12,
+      "duration": 5.56
+    },
+    {
+      "text": "even coal, but the fuel cost of nuclear",
+      "start": 939.36,
+      "duration": 6.56
+    },
+    {
+      "text": "so good. And And this is just existing",
+      "start": 942.68,
+      "duration": 6.28
+    },
+    {
+      "text": "uranium 235. Throw in some more exotic",
+      "start": 945.92,
+      "duration": 5.44
+    },
+    {
+      "text": "fuels once those reactors are designed.",
+      "start": 948.96,
+      "duration": 4.36
+    },
+    {
+      "text": "So, if we design some even better stuff,",
+      "start": 951.36,
+      "duration": 4.56
+    },
+    {
+      "text": "there's even more potential like um",
+      "start": 953.32,
+      "duration": 5.52
+    },
+    {
+      "text": "thorium or breeder reactors where the",
+      "start": 955.92,
+      "duration": 5.36
+    },
+    {
+      "text": "reactor produces more fuel than it",
+      "start": 958.84,
+      "duration": 5.52
+    },
+    {
+      "text": "consumes. There's a lot of potential to",
+      "start": 961.28,
+      "duration": 5.32
+    },
+    {
+      "text": "There's a whole lot of potential there.",
+      "start": 964.36,
+      "duration": 4.52
+    },
+    {
+      "text": "this. So, once up and running, the",
+      "start": 966.6,
+      "duration": 4.48
+    },
+    {
+      "text": "nuclear power plant can produce more",
+      "start": 968.88,
+      "duration": 4.76
+    },
+    {
+      "text": "electricity for less money. Factoring",
+      "start": 971.08,
+      "duration": 4.76
+    },
+    {
+      "text": "that in, the natural gas plant will make",
+      "start": 973.64,
+      "duration": 5.8
+    },
+    {
+      "text": "$525 million of revenue. Deduct both",
+      "start": 975.84,
+      "duration": 5.76
+    },
+    {
+      "text": "loan payments and fuel costs, and we're",
+      "start": 979.44,
+      "duration": 4.4
+    },
+    {
+      "text": "left with about 1/3 of our currency",
+      "start": 981.6,
+      "duration": 3.96
+    },
+    {
+      "text": "units of profit.",
+      "start": 983.84,
+      "duration": 3.84
+    },
+    {
+      "text": "On to year three. The nuclear power",
+      "start": 985.56,
+      "duration": 4.48
+    },
+    {
+      "text": "plant borrows another billion, and so",
+      "start": 987.68,
+      "duration": 4.68
+    },
+    {
+      "text": "now owes three units of loan payments",
+      "start": 990.04,
+      "duration": 5.12
+    },
+    {
+      "text": "for a total of six in loss. The natural",
+      "start": 992.36,
+      "duration": 5.4
+    },
+    {
+      "text": "gas plant, however, makes 1/3 of a unit,",
+      "start": 995.16,
+      "duration": 4.92
+    },
+    {
+      "text": "which is removed from our loss. Year",
+      "start": 997.76,
+      "duration": 4.56
+    },
+    {
+      "text": "four. The nuclear power plant borrows",
+      "start": 1000.08,
+      "duration": 4.48
+    },
+    {
+      "text": "another billion and adds four units of",
+      "start": 1002.32,
+      "duration": 4.6
+    },
+    {
+      "text": "loss. The natural gas plant removes",
+      "start": 1004.56,
+      "duration": 5.56
+    },
+    {
+      "text": "another 1/3 of a block. Year five.",
+      "start": 1006.92,
+      "duration": 5.52
+    },
+    {
+      "text": "Nuclear borrows another billion and adds",
+      "start": 1010.12,
+      "duration": 3.0
+    },
+    {
+      "text": "five units of",
+      "start": 1012.44,
+      "duration": 2.16
+    },
+    {
+      "text": "Upfront cost for multiple years.",
+      "start": 1013.12,
+      "duration": 3.68
+    },
+    {
+      "text": "plant removes another 1/3 of a",
+      "start": 1014.6,
+      "duration": 4.08
+    },
+    {
+      "text": "So, one of the reasons why they even um",
+      "start": 1016.8,
+      "duration": 6.24
+    },
+    {
+      "text": "done did Vogal 3 is there was a subsidy,",
+      "start": 1018.68,
+      "duration": 8.279
+    },
+    {
+      "text": "a guaranteed rate of return. So, to help",
+      "start": 1023.04,
+      "duration": 6.56
+    },
+    {
+      "text": "um give nuclear that advantage cuz you",
+      "start": 1026.959,
+      "duration": 5.201
+    },
+    {
+      "text": "can see as an investor, you're looking",
+      "start": 1029.6,
+      "duration": 4.719
+    },
+    {
+      "text": "at this 5 years in and we're still this",
+      "start": 1032.16,
+      "duration": 4.56
+    },
+    {
+      "text": "much in a hole. That is",
+      "start": 1034.319,
+      "duration": 4.841
+    },
+    {
+      "text": "one of the one of the disadvantages of",
+      "start": 1036.72,
+      "duration": 3.92
+    },
+    {
+      "text": "nuclear for sure.",
+      "start": 1039.16,
+      "duration": 3.36
+    },
+    {
+      "text": "You just have to think long-term, which",
+      "start": 1040.64,
+      "duration": 5.24
+    },
+    {
+      "text": "is hard for people to do.",
+      "start": 1042.52,
+      "duration": 5.6
+    },
+    {
+      "text": "Year six, nuclear borrows its final",
+      "start": 1045.88,
+      "duration": 4.96
+    },
+    {
+      "text": "billion and adds six units of loss. The",
+      "start": 1048.12,
+      "duration": 5.2
+    },
+    {
+      "text": "natural gas plant removes another 1/3 of",
+      "start": 1050.84,
+      "duration": 5.12
+    },
+    {
+      "text": "a unit. Finally, the nuclear power plant",
+      "start": 1053.32,
+      "duration": 4.68
+    },
+    {
+      "text": "is finished and will begin generating",
+      "start": 1055.96,
+      "duration": 4.52
+    },
+    {
+      "text": "revenue in year seven. Deducting the",
+      "start": 1058.0,
+      "duration": 4.92
+    },
+    {
+      "text": "loan payments and fuel cost leaves us",
+      "start": 1060.48,
+      "duration": 5.24
+    },
+    {
+      "text": "with 2.2 units of profits. Even with the",
+      "start": 1062.92,
+      "duration": 5.0
+    },
+    {
+      "text": "huge loan repayments, which will be paid",
+      "start": 1065.72,
+      "duration": 4.88
+    },
+    {
+      "text": "off completely in 24 years, the nuclear",
+      "start": 1067.92,
+      "duration": 4.84
+    },
+    {
+      "text": "power plant is making far more profit",
+      "start": 1070.6,
+      "duration": 4.32
+    },
+    {
+      "text": "per year, but it has a long way to go in",
+      "start": 1072.76,
+      "duration": 5.32
+    },
+    {
+      "text": "reversing this loss. Year seven, year",
+      "start": 1074.92,
+      "duration": 5.24
+    },
+    {
+      "text": "eight, the natural gas plant has now",
+      "start": 1078.08,
+      "duration": 5.32
+    },
+    {
+      "text": "broken even. Year nine, year 10, year",
+      "start": 1080.16,
+      "duration": 8.2
+    },
+    {
+      "text": "11, year 12, year 13, year 14, year 15,",
+      "start": 1083.4,
+      "duration": 7.72
+    },
+    {
+      "text": "year 16. The nuclear power plant has now",
+      "start": 1088.36,
+      "duration": 5.68
+    },
+    {
+      "text": "broken even and even made a profit. Year",
+      "start": 1091.12,
+      "duration": 4.0
+    },
+    {
+      "text": "17,",
+      "start": 1094.04,
+      "duration": 2.96
+    },
+    {
+      "text": "Your 18, the nuclear overtakes.",
+      "start": 1095.12,
+      "duration": 5.28
+    },
+    {
+      "text": "year 20. Okay, you get the picture. Over",
+      "start": 1097.0,
+      "duration": 5.52
+    },
+    {
+      "text": "the long term, the nuclear power plant",
+      "start": 1100.4,
+      "duration": 4.4
+    },
+    {
+      "text": "is insanely profitable.",
+      "start": 1102.52,
+      "duration": 5.24
+    },
+    {
+      "text": "And another thing is nuclear power",
+      "start": 1104.8,
+      "duration": 6.88
+    },
+    {
+      "text": "plants can last for 60 years or more.",
+      "start": 1107.76,
+      "duration": 6.36
+    },
+    {
+      "text": "The base license is 40 years and they",
+      "start": 1111.68,
+      "duration": 4.88
+    },
+    {
+      "text": "can get a license extension to 60, some",
+      "start": 1114.12,
+      "duration": 4.28
+    },
+    {
+      "text": "even to 80. Now, it's going to require",
+      "start": 1116.56,
+      "duration": 4.84
+    },
+    {
+      "text": "some capital investment to to maintain",
+      "start": 1118.4,
+      "duration": 4.68
+    },
+    {
+      "text": "the facility, but it's going to be far",
+      "start": 1121.4,
+      "duration": 3.08
+    },
+    {
+      "text": "less than the cost of building a new",
+      "start": 1123.08,
+      "duration": 1.84
+    },
+    {
+      "text": "one.",
+      "start": 1124.48,
+      "duration": 2.52
+    },
+    {
+      "text": "Compare that to natural gas,",
+      "start": 1124.92,
+      "duration": 5.36
+    },
+    {
+      "text": "22 years. So, what's interesting is",
+      "start": 1127.0,
+      "duration": 5.64
+    },
+    {
+      "text": "nuclear um",
+      "start": 1130.28,
+      "duration": 4.04
+    },
+    {
+      "text": "begin to get much more profitable. Well,",
+      "start": 1132.64,
+      "duration": 2.44
+    },
+    {
+      "text": "now you're going to have to build",
+      "start": 1134.32,
+      "duration": 2.6
+    },
+    {
+      "text": "another natural gas plant, too. So,",
+      "start": 1135.08,
+      "duration": 3.48
+    },
+    {
+      "text": "that's one other thing to take into",
+      "start": 1136.92,
+      "duration": 4.32
+    },
+    {
+      "text": "consideration. And also the capacity",
+      "start": 1138.56,
+      "duration": 5.12
+    },
+    {
+      "text": "factor, which is going to multiply this",
+      "start": 1141.24,
+      "duration": 5.4
+    },
+    {
+      "text": "even more. So, nuclear that's going to",
+      "start": 1143.68,
+      "duration": 5.2
+    },
+    {
+      "text": "double nuclear's profits again relative",
+      "start": 1146.64,
+      "duration": 4.36
+    },
+    {
+      "text": "to natural gas on this calculation.",
+      "start": 1148.88,
+      "duration": 4.04
+    },
+    {
+      "text": "Unfortunately, this is based on the",
+      "start": 1151.0,
+      "duration": 4.12
+    },
+    {
+      "text": "generous assumption that would only take",
+      "start": 1152.92,
+      "duration": 4.52
+    },
+    {
+      "text": "6 years to build a nuclear power plant,",
+      "start": 1155.12,
+      "duration": 5.16
+    },
+    {
+      "text": "and we're not there yet. Vogal unit 3",
+      "start": 1157.44,
+      "duration": 5.88
+    },
+    {
+      "text": "began construction in 2013 and is now in",
+      "start": 1160.28,
+      "duration": 5.32
+    },
+    {
+      "text": "commercial power operations this year,",
+      "start": 1163.32,
+      "duration": 4.44
+    },
+    {
+      "text": "2023. So,",
+      "start": 1165.6,
+      "duration": 5.12
+    },
+    {
+      "text": "that's going to 10 years of that is",
+      "start": 1167.76,
+      "duration": 5.48
+    },
+    {
+      "text": "going to add up more. So, Vogal 3",
+      "start": 1170.72,
+      "duration": 4.08
+    },
+    {
+      "text": "illustrates the real disadvantage of",
+      "start": 1173.24,
+      "duration": 4.48
+    },
+    {
+      "text": "nuclear, prone to time and cost",
+      "start": 1174.8,
+      "duration": 6.28
+    },
+    {
+      "text": "overruns. And the total cost of Vogal 3",
+      "start": 1177.72,
+      "duration": 6.68
+    },
+    {
+      "text": "and 4 combined is now at about $30",
+      "start": 1181.08,
+      "duration": 4.28
+    },
+    {
+      "text": "billion",
+      "start": 1184.4,
+      "duration": 3.8
+    },
+    {
+      "text": "for the construction. So, this makes it",
+      "start": 1185.36,
+      "duration": 7.12
+    },
+    {
+      "text": "riskier for investors, a lot riskier.",
+      "start": 1188.2,
+      "duration": 6.68
+    },
+    {
+      "text": "So, that addition So, those additional",
+      "start": 1192.48,
+      "duration": 6.48
+    },
+    {
+      "text": "risks and all of that illiquidity",
+      "start": 1194.88,
+      "duration": 6.64
+    },
+    {
+      "text": "that that money tied up",
+      "start": 1198.96,
+      "duration": 4.76
+    },
+    {
+      "text": "before any profit, it's going to make",
+      "start": 1201.52,
+      "duration": 5.32
+    },
+    {
+      "text": "the investors demand higher returns. So,",
+      "start": 1203.72,
+      "duration": 6.08
+    },
+    {
+      "text": "this 3% loan rate, you're also going to",
+      "start": 1206.84,
+      "duration": 5.88
+    },
+    {
+      "text": "need to factor in the effective discount",
+      "start": 1209.8,
+      "duration": 5.12
+    },
+    {
+      "text": "rate for the investors. So, they're",
+      "start": 1212.72,
+      "duration": 5.0
+    },
+    {
+      "text": "going to want a bigger percentage, the",
+      "start": 1214.92,
+      "duration": 4.6
+    },
+    {
+      "text": "investors in the nuclear plant relative",
+      "start": 1217.72,
+      "duration": 3.72
+    },
+    {
+      "text": "to the investors in the coal plant. And",
+      "start": 1219.52,
+      "duration": 5.64
+    },
+    {
+      "text": "because of that, the net present value",
+      "start": 1221.44,
+      "duration": 7.4
+    },
+    {
+      "text": "can actually be lower for nuclear versus",
+      "start": 1225.16,
+      "duration": 6.6
+    },
+    {
+      "text": "natural gas. And net present value is",
+      "start": 1228.84,
+      "duration": 5.72
+    },
+    {
+      "text": "one of the big decisions for whether or",
+      "start": 1231.76,
+      "duration": 3.76
+    },
+    {
+      "text": "not to",
+      "start": 1234.56,
+      "duration": 3.8
+    },
+    {
+      "text": "undertake any large capital project. So,",
+      "start": 1235.52,
+      "duration": 4.52
+    },
+    {
+      "text": "for investors, you're going to have an",
+      "start": 1238.36,
+      "duration": 4.6
+    },
+    {
+      "text": "extremely good best-case scenario, but",
+      "start": 1240.04,
+      "duration": 5.2
+    },
+    {
+      "text": "there are downsides. And unfortunately,",
+      "start": 1242.96,
+      "duration": 5.0
+    },
+    {
+      "text": "there's all these political things as",
+      "start": 1245.24,
+      "duration": 5.24
+    },
+    {
+      "text": "well that so much can happen over the",
+      "start": 1247.96,
+      "duration": 6.0
+    },
+    {
+      "text": "course of 20 plus years. Most investors",
+      "start": 1250.48,
+      "duration": 5.72
+    },
+    {
+      "text": "don't think that long-term. It'd be",
+      "start": 1253.96,
+      "duration": 4.84
+    },
+    {
+      "text": "great if we did, and these times can be",
+      "start": 1256.2,
+      "duration": 4.92
+    },
+    {
+      "text": "shortened. These profits can be raised",
+      "start": 1258.8,
+      "duration": 4.76
+    },
+    {
+      "text": "even higher. I believe we can get there.",
+      "start": 1261.12,
+      "duration": 4.76
+    },
+    {
+      "text": "We most definitely can, but this is This",
+      "start": 1263.56,
+      "duration": 4.4
+    },
+    {
+      "text": "is prob- is the biggest hurdle.",
+      "start": 1265.88,
+      "duration": 4.32
+    },
+    {
+      "text": "The risk involved in reaching the profit",
+      "start": 1267.96,
+      "duration": 5.48
+    },
+    {
+      "text": "is huge. Politicians and investors alike",
+      "start": 1270.2,
+      "duration": 5.12
+    },
+    {
+      "text": "are hesitant to put their money on the",
+      "start": 1273.44,
+      "duration": 4.76
+    },
+    {
+      "text": "line when 6 years in there is 1.2",
+      "start": 1275.32,
+      "duration": 5.2
+    },
+    {
+      "text": "billion dollars of loan repayments made",
+      "start": 1278.2,
+      "duration": 4.68
+    },
+    {
+      "text": "with no revenue on the books. With the",
+      "start": 1280.52,
+      "duration": 4.76
+    },
+    {
+      "text": "first 6 years of loan repayments alone,",
+      "start": 1282.88,
+      "duration": 4.48
+    },
+    {
+      "text": "you could have built another natural gas",
+      "start": 1285.28,
+      "duration": 2.68
+    },
+    {
+      "text": "plant.",
+      "start": 1287.36,
+      "duration": 2.16
+    },
+    {
+      "text": "One of the reason why the playing field",
+      "start": 1287.96,
+      "duration": 3.96
+    },
+    {
+      "text": "needs to be leveled because there's a",
+      "start": 1289.52,
+      "duration": 4.76
+    },
+    {
+      "text": "lot of subsidies for natural gas, too,",
+      "start": 1291.92,
+      "duration": 4.4
+    },
+    {
+      "text": "and for renewables, but you don't see it",
+      "start": 1294.28,
+      "duration": 4.08
+    },
+    {
+      "text": "as much for for nuclear other than that",
+      "start": 1296.32,
+      "duration": 3.4
+    },
+    {
+      "text": "one case I just mentioned, at least",
+      "start": 1298.36,
+      "duration": 2.88
+    },
+    {
+      "text": "within the United States. That's",
+      "start": 1299.72,
+      "duration": 3.12
+    },
+    {
+      "text": "actually why France has so many cuz",
+      "start": 1301.24,
+      "duration": 4.0
+    },
+    {
+      "text": "they're heavily, heavily centralized and",
+      "start": 1302.84,
+      "duration": 3.2
+    },
+    {
+      "text": "subsidized.",
+      "start": 1305.24,
+      "duration": 2.96
+    },
+    {
+      "text": "That's insane. Did the company take out",
+      "start": 1306.04,
+      "duration": 3.68
+    },
+    {
+      "text": "another loan to pay for the loan",
+      "start": 1308.2,
+      "duration": 3.52
+    },
+    {
+      "text": "payments? Financing these things is",
+      "start": 1309.72,
+      "duration": 4.04
+    },
+    {
+      "text": "difficult. Getting that money from",
+      "start": 1311.72,
+      "duration": 4.28
+    },
+    {
+      "text": "politicians is hard, too, because most",
+      "start": 1313.76,
+      "duration": 4.08
+    },
+    {
+      "text": "politicians aren't going to think about",
+      "start": 1316.0,
+      "duration": 3.96
+    },
+    {
+      "text": "long-term energy strategy. Because",
+      "start": 1317.84,
+      "duration": 3.64
+    },
+    {
+      "text": "something that won't start producing",
+      "start": 1319.96,
+      "duration": 3.64
+    },
+    {
+      "text": "electricity for 6 years and won't turn a",
+      "start": 1321.48,
+      "duration": 5.16
+    },
+    {
+      "text": "profit for 16 is not in their interest.",
+      "start": 1323.6,
+      "duration": 4.6
+    },
+    {
+      "text": "They will need to be voted back into",
+      "start": 1326.64,
+      "duration": 3.8
+    },
+    {
+      "text": "office before then. Factor in that",
+      "start": 1328.2,
+      "duration": 4.12
+    },
+    {
+      "text": "nuclear power plants have a terrible",
+      "start": 1330.44,
+      "duration": 3.88
+    },
+    {
+      "text": "track record for running not only over",
+      "start": 1332.32,
+      "duration": 4.64
+    },
+    {
+      "text": "budget, but over time, resulting in an",
+      "start": 1334.32,
+      "duration": 4.84
+    },
+    {
+      "text": "even larger run into negative before",
+      "start": 1336.96,
+      "duration": 4.64
+    },
+    {
+      "text": "revenue begins, and nuclear energy just",
+      "start": 1339.16,
+      "duration": 4.8
+    },
+    {
+      "text": "becomes a really difficult investment to",
+      "start": 1341.6,
+      "duration": 4.36
+    },
+    {
+      "text": "justify. That's why they are falling out",
+      "start": 1343.96,
+      "duration": 3.92
+    },
+    {
+      "text": "of favor before even discussing the",
+      "start": 1345.96,
+      "duration": 3.52
+    },
+    {
+      "text": "safety issues.",
+      "start": 1347.88,
+      "duration": 3.44
+    },
+    {
+      "text": "So, here's one thing that that little",
+      "start": 1349.48,
+      "duration": 3.72
+    },
+    {
+      "text": "diagram did show.",
+      "start": 1351.32,
+      "duration": 5.28
+    },
+    {
+      "text": "It does underscore the importance of",
+      "start": 1353.2,
+      "duration": 5.0
+    },
+    {
+      "text": "running them",
+      "start": 1356.6,
+      "duration": 4.52
+    },
+    {
+      "text": "throughout their entire lifespan and",
+      "start": 1358.2,
+      "duration": 5.96
+    },
+    {
+      "text": "giving them license extensions to keep",
+      "start": 1361.12,
+      "duration": 5.6
+    },
+    {
+      "text": "going to 60 years cuz they're insanely",
+      "start": 1364.16,
+      "duration": 3.96
+    },
+    {
+      "text": "profitable",
+      "start": 1366.72,
+      "duration": 3.88
+    },
+    {
+      "text": "if you do that. So, do not shut these",
+      "start": 1368.12,
+      "duration": 3.8
+    },
+    {
+      "text": "down early.",
+      "start": 1370.6,
+      "duration": 2.96
+    },
+    {
+      "text": "Looking at these numbers, you would",
+      "start": 1371.92,
+      "duration": 3.64
+    },
+    {
+      "text": "never expect a nuclear power plant",
+      "start": 1373.56,
+      "duration": 3.76
+    },
+    {
+      "text": "operator to decide to shut an",
+      "start": 1375.56,
+      "duration": 4.08
+    },
+    {
+      "text": "operational plant down. Yes, that's",
+      "start": 1377.32,
+      "duration": 4.84
+    },
+    {
+      "text": "exactly what's happening in many places.",
+      "start": 1379.64,
+      "duration": 4.68
+    },
+    {
+      "text": "Take the Diablo Canyon power plant in",
+      "start": 1382.16,
+      "duration": 4.52
+    },
+    {
+      "text": "California. This power plant is run by",
+      "start": 1384.32,
+      "duration": 4.72
+    },
+    {
+      "text": "Pacific Gas and Electric, a company with",
+      "start": 1386.68,
+      "duration": 4.2
+    },
+    {
+      "text": "a diverse portfolio of energy",
+      "start": 1389.04,
+      "duration": 4.4
+    },
+    {
+      "text": "generation, hydroelectric, nuclear,",
+      "start": 1390.88,
+      "duration": 5.32
+    },
+    {
+      "text": "natural gas, and renewables. They are an",
+      "start": 1393.44,
+      "duration": 4.68
+    },
+    {
+      "text": "investor-owned and publicly traded",
+      "start": 1396.2,
+      "duration": 4.16
+    },
+    {
+      "text": "company. Maximizing profit is their",
+      "start": 1398.12,
+      "duration": 4.44
+    },
+    {
+      "text": "prerogative. Yet, they have decided to",
+      "start": 1400.36,
+      "duration": 4.28
+    },
+    {
+      "text": "close down the Diablo Canyon nuclear",
+      "start": 1402.56,
+      "duration": 3.0
+    },
+    {
+      "text": "power plant",
+      "start": 1404.64,
+      "duration": 2.8
+    },
+    {
+      "text": "This is me being from the future",
+      "start": 1405.56,
+      "duration": 4.04
+    },
+    {
+      "text": "relative to this video. They have",
+      "start": 1407.44,
+      "duration": 3.96
+    },
+    {
+      "text": "reversed that decision.",
+      "start": 1409.6,
+      "duration": 3.52
+    },
+    {
+      "text": "And Diablo Canyon will stay open at",
+      "start": 1411.4,
+      "duration": 3.64
+    },
+    {
+      "text": "least through 2030. Let's keep watching.",
+      "start": 1413.12,
+      "duration": 3.56
+    },
+    {
+      "text": "Let's see what they're Let's see if he",
+      "start": 1415.04,
+      "duration": 3.2
+    },
+    {
+      "text": "talks about what their initial reasons",
+      "start": 1416.68,
+      "duration": 2.12
+    },
+    {
+      "text": "were.",
+      "start": 1418.24,
+      "duration": 3.92
+    },
+    {
+      "text": "2024, when its 40-year license expires.",
+      "start": 1418.8,
+      "duration": 5.32
+    },
+    {
+      "text": "Why would they do that? Well, that's",
+      "start": 1422.16,
+      "duration": 4.84
+    },
+    {
+      "text": "complicated. First, in order to renew",
+      "start": 1424.12,
+      "duration": 4.92
+    },
+    {
+      "text": "their license, they needed to modernize",
+      "start": 1427.0,
+      "duration": 4.12
+    },
+    {
+      "text": "the entire facility at a cost they",
+      "start": 1429.04,
+      "duration": 3.72
+    },
+    {
+      "text": "deemed too high.",
+      "start": 1431.12,
+      "duration": 2.96
+    },
+    {
+      "text": "They needed to change their cooling",
+      "start": 1432.76,
+      "duration": 3.4
+    },
+    {
+      "text": "system from a once-through system, where",
+      "start": 1434.08,
+      "duration": 3.92
+    },
+    {
+      "text": "seawater is pumped through the facility",
+      "start": 1436.16,
+      "duration": 3.6
+    },
+    {
+      "text": "for cooling and dumped back into the",
+      "start": 1438.0,
+      "duration": 4.16
+    },
+    {
+      "text": "sea, to a closed-cycle",
+      "start": 1439.76,
+      "duration": 3.92
+    },
+    {
+      "text": "cooling system, which used the same",
+      "start": 1442.16,
+      "duration": 3.76
+    },
+    {
+      "text": "volume of water continually and thus",
+      "start": 1443.68,
+      "duration": 5.16
+    },
+    {
+      "text": "reduced environmental impact.",
+      "start": 1445.92,
+      "duration": 4.76
+    },
+    {
+      "text": "So, environmental impact, additional",
+      "start": 1448.84,
+      "duration": 5.36
+    },
+    {
+      "text": "safety, investments, and sometimes you",
+      "start": 1450.68,
+      "duration": 6.68
+    },
+    {
+      "text": "need to make upgrades based on the",
+      "start": 1454.2,
+      "duration": 5.0
+    },
+    {
+      "text": "license extensions. They mentioned about",
+      "start": 1457.36,
+      "duration": 4.56
+    },
+    {
+      "text": "the license fixing to expire. That um",
+      "start": 1459.2,
+      "duration": 4.2
+    },
+    {
+      "text": "that's the license with the Nuclear",
+      "start": 1461.92,
+      "duration": 4.24
+    },
+    {
+      "text": "Regulatory Commission. Certain projects",
+      "start": 1463.4,
+      "duration": 6.12
+    },
+    {
+      "text": "need to be undertaken in order to um",
+      "start": 1466.16,
+      "duration": 5.32
+    },
+    {
+      "text": "meet that requirement. These projects",
+      "start": 1469.52,
+      "duration": 3.48
+    },
+    {
+      "text": "can be costly, but compared to building",
+      "start": 1471.48,
+      "duration": 3.36
+    },
+    {
+      "text": "a new nuclear plant, um",
+      "start": 1473.0,
+      "duration": 3.6
+    },
+    {
+      "text": "not very much. Though, you will It's",
+      "start": 1474.84,
+      "duration": 2.88
+    },
+    {
+      "text": "still enough that you're going to need",
+      "start": 1476.6,
+      "duration": 3.08
+    },
+    {
+      "text": "to find investors for it.",
+      "start": 1477.72,
+      "duration": 4.16
+    },
+    {
+      "text": "A particularly large cost was the cost",
+      "start": 1479.68,
+      "duration": 4.36
+    },
+    {
+      "text": "of integrating appropriate earthquake",
+      "start": 1481.88,
+      "duration": 4.08
+    },
+    {
+      "text": "protection after lessons learned from",
+      "start": 1484.04,
+      "duration": 3.84
+    },
+    {
+      "text": "the Fukushima disaster, where tsunami",
+      "start": 1485.96,
+      "duration": 4.0
+    },
+    {
+      "text": "floodwater destroyed emergency",
+      "start": 1487.88,
+      "duration": 4.32
+    },
+    {
+      "text": "generators and caused three separate",
+      "start": 1489.96,
+      "duration": 5.76
+    },
+    {
+      "text": "meltdowns and three hydrogen explosions.",
+      "start": 1492.2,
+      "duration": 4.64
+    },
+    {
+      "text": "As much as nuclear",
+      "start": 1495.72,
+      "duration": 3.88
+    },
+    {
+      "text": "That was part of the big uh flex",
+      "start": 1496.84,
+      "duration": 4.28
+    },
+    {
+      "text": "response",
+      "start": 1499.6,
+      "duration": 4.04
+    },
+    {
+      "text": "to uh Fukushima. Now, what's interesting",
+      "start": 1501.12,
+      "duration": 4.28
+    },
+    {
+      "text": "is the Nuclear Regulatory Commission",
+      "start": 1503.64,
+      "duration": 4.52
+    },
+    {
+      "text": "didn't actually say, \"Prepare for",
+      "start": 1505.4,
+      "duration": 4.76
+    },
+    {
+      "text": "earthquakes necessarily.\" Cuz the plant",
+      "start": 1508.16,
+      "duration": 4.52
+    },
+    {
+      "text": "that I worked at in Texas,",
+      "start": 1510.16,
+      "duration": 5.84
+    },
+    {
+      "text": "earthquake not really a concern. So,",
+      "start": 1512.68,
+      "duration": 6.0
+    },
+    {
+      "text": "there was no postulated event. It's more",
+      "start": 1516.0,
+      "duration": 4.96
+    },
+    {
+      "text": "of prepare for the scenario where you",
+      "start": 1518.68,
+      "duration": 5.8
+    },
+    {
+      "text": "lose all of your on-site electrical",
+      "start": 1520.96,
+      "duration": 7.56
+    },
+    {
+      "text": "power sources and put in additional uh",
+      "start": 1524.48,
+      "duration": 6.84
+    },
+    {
+      "text": "backup sources in safer locations, as",
+      "start": 1528.52,
+      "duration": 5.52
+    },
+    {
+      "text": "well as give it the option to bring in",
+      "start": 1531.32,
+      "duration": 7.0
+    },
+    {
+      "text": "more backup systems from off-site in the",
+      "start": 1534.04,
+      "duration": 7.44
+    },
+    {
+      "text": "event that the site and the area around",
+      "start": 1538.32,
+      "duration": 4.76
+    },
+    {
+      "text": "the actual reactor is destroyed. Cuz the",
+      "start": 1541.48,
+      "duration": 3.2
+    },
+    {
+      "text": "reactor is not going to get destroyed.",
+      "start": 1543.08,
+      "duration": 4.2
+    },
+    {
+      "text": "It would take a lot more because it's in",
+      "start": 1544.68,
+      "duration": 4.44
+    },
+    {
+      "text": "such a hardened containment building,",
+      "start": 1547.28,
+      "duration": 4.28
+    },
+    {
+      "text": "but a lot of the auxiliary systems are",
+      "start": 1549.12,
+      "duration": 6.24
+    },
+    {
+      "text": "not. So, it's more of it was kind of a",
+      "start": 1551.56,
+      "duration": 6.44
+    },
+    {
+      "text": "vague uh directive from the federal",
+      "start": 1555.36,
+      "duration": 6.08
+    },
+    {
+      "text": "government, but so in Texas, we added",
+      "start": 1558.0,
+      "duration": 6.2
+    },
+    {
+      "text": "additional defenses for hurricanes and",
+      "start": 1561.44,
+      "duration": 4.84
+    },
+    {
+      "text": "flooding cuz that's was the biggest",
+      "start": 1564.2,
+      "duration": 5.0
+    },
+    {
+      "text": "hazard in our area. But, California,",
+      "start": 1566.28,
+      "duration": 5.32
+    },
+    {
+      "text": "earthquakes, sure, that makes sense.",
+      "start": 1569.2,
+      "duration": 4.72
+    },
+    {
+      "text": "Advocates want to say nuclear is safe,",
+      "start": 1571.6,
+      "duration": 4.24
+    },
+    {
+      "text": "which it can be. Making it safe physics",
+      "start": 1573.92,
+      "duration": 2.96
+    },
+    {
+      "text": "expensive.",
+      "start": 1575.84,
+      "duration": 2.8
+    },
+    {
+      "text": "Not necessarily. Making it safe is",
+      "start": 1576.88,
+      "duration": 4.6
+    },
+    {
+      "text": "expensive, and it is safe relative to",
+      "start": 1578.64,
+      "duration": 4.84
+    },
+    {
+      "text": "natural gas. In terms of deaths per",
+      "start": 1581.48,
+      "duration": 4.96
+    },
+    {
+      "text": "generation, nuclear is between 90 and",
+      "start": 1583.48,
+      "duration": 5.84
+    },
+    {
+      "text": "100 times safer than natural gas, and",
+      "start": 1586.44,
+      "duration": 4.6
+    },
+    {
+      "text": "even more safer than coal.",
+      "start": 1589.32,
+      "duration": 4.68
+    },
+    {
+      "text": "PG&E themselves said the retrofit was",
+      "start": 1591.04,
+      "duration": 5.08
+    },
+    {
+      "text": "too expensive and instead decided to",
+      "start": 1594.0,
+      "duration": 4.88
+    },
+    {
+      "text": "shut the entire plant down. They decided",
+      "start": 1596.12,
+      "duration": 4.56
+    },
+    {
+      "text": "it would make more economic sense to",
+      "start": 1598.88,
+      "duration": 3.76
+    },
+    {
+      "text": "close this facility, replace it with",
+      "start": 1600.68,
+      "duration": 4.04
+    },
+    {
+      "text": "renewables. This says a lot about",
+      "start": 1602.64,
+      "duration": 3.16
+    },
+    {
+      "text": "nuclear energy and",
+      "start": 1604.72,
+      "duration": 2.28
+    },
+    {
+      "text": "Now, they've since reversed that",
+      "start": 1605.8,
+      "duration": 3.84
+    },
+    {
+      "text": "decision, citing that the economic",
+      "start": 1607.0,
+      "duration": 4.88
+    },
+    {
+      "text": "factors weren't as",
+      "start": 1609.64,
+      "duration": 4.52
+    },
+    {
+      "text": "extreme as they initially thought, plus",
+      "start": 1611.88,
+      "duration": 5.68
+    },
+    {
+      "text": "they got additional um local and",
+      "start": 1614.16,
+      "duration": 5.72
+    },
+    {
+      "text": "political support for nuclear that they",
+      "start": 1617.56,
+      "duration": 5.2
+    },
+    {
+      "text": "didn't really count on. So, that's a",
+      "start": 1619.88,
+      "duration": 5.56
+    },
+    {
+      "text": "victory. But, I do appreciate Real",
+      "start": 1622.76,
+      "duration": 4.32
+    },
+    {
+      "text": "Engineering's illustration of their",
+      "start": 1625.44,
+      "duration": 3.64
+    },
+    {
+      "text": "initial thought process cuz these",
+      "start": 1627.08,
+      "duration": 3.92
+    },
+    {
+      "text": "thought processes absolutely are",
+      "start": 1629.08,
+      "duration": 3.52
+    },
+    {
+      "text": "happening when considering shutting down",
+      "start": 1631.0,
+      "duration": 3.84
+    },
+    {
+      "text": "nuclear, and it's it's very sad.",
+      "start": 1632.6,
+      "duration": 4.88
+    },
+    {
+      "text": "comics when even an existing plant can't",
+      "start": 1634.84,
+      "duration": 5.36
+    },
+    {
+      "text": "compete. It's not just nuclear energy",
+      "start": 1637.48,
+      "duration": 5.04
+    },
+    {
+      "text": "that is facing competition. 3 hours",
+      "start": 1640.2,
+      "duration": 4.44
+    },
+    {
+      "text": "north of Diablo Canyon, natural gas",
+      "start": 1642.52,
+      "duration": 4.36
+    },
+    {
+      "text": "turbines were retired and replaced by",
+      "start": 1644.64,
+      "duration": 4.04
+    },
+    {
+      "text": "battery storage. That's because",
+      "start": 1646.88,
+      "duration": 4.32
+    },
+    {
+      "text": "California is producing so much excess",
+      "start": 1648.68,
+      "duration": 4.68
+    },
+    {
+      "text": "solar energy that buying it and storing",
+      "start": 1651.2,
+      "duration": 4.4
+    },
+    {
+      "text": "it in batteries to sell later makes",
+      "start": 1653.36,
+      "duration": 3.96
+    },
+    {
+      "text": "economic sense.",
+      "start": 1655.6,
+      "duration": 3.68
+    },
+    {
+      "text": "The energy market place is a complex",
+      "start": 1657.32,
+      "duration": 4.12
+    },
+    {
+      "text": "machine, and no one-size-fits-all",
+      "start": 1659.28,
+      "duration": 4.4
+    },
+    {
+      "text": "approach can be used. We can get a",
+      "start": 1661.44,
+      "duration": 4.16
+    },
+    {
+      "text": "clearer picture of these costs with an",
+      "start": 1663.68,
+      "duration": 4.2
+    },
+    {
+      "text": "analysis method called levelized cost of",
+      "start": 1665.6,
+      "duration": 5.48
+    },
+    {
+      "text": "electricity, or LCOE. The levelized cost",
+      "start": 1667.88,
+      "duration": 4.88
+    },
+    {
+      "text": "of electricity attempts to give a",
+      "start": 1671.08,
+      "duration": 3.4
+    },
+    {
+      "text": "simple, comparable number that",
+      "start": 1672.76,
+      "duration": 3.84
+    },
+    {
+      "text": "represents the cost a power plant will",
+      "start": 1674.48,
+      "duration": 4.44
+    },
+    {
+      "text": "need to charge for a unit of energy in",
+      "start": 1676.6,
+      "duration": 4.56
+    },
+    {
+      "text": "order to recoup its cost over the course",
+      "start": 1678.92,
+      "duration": 3.72
+    },
+    {
+      "text": "of its lifetime.",
+      "start": 1681.16,
+      "duration": 3.2
+    },
+    {
+      "text": "The equation looks like this, but",
+      "start": 1682.64,
+      "duration": 3.96
+    },
+    {
+      "text": "putting it simply, it's the sum of costs",
+      "start": 1684.36,
+      "duration": 4.44
+    },
+    {
+      "text": "over the lifetime of the plant divided",
+      "start": 1686.6,
+      "duration": 4.24
+    },
+    {
+      "text": "by the total quantity of electricity",
+      "start": 1688.8,
+      "duration": 4.48
+    },
+    {
+      "text": "that plant will generate and sell in its",
+      "start": 1690.84,
+      "duration": 5.2
+    },
+    {
+      "text": "lifetime. Here, we can see that onshore",
+      "start": 1693.28,
+      "duration": 4.96
+    },
+    {
+      "text": "wind, photovoltaic solar power, and",
+      "start": 1696.04,
+      "duration": 5.04
+    },
+    {
+      "text": "combined cycle natural gas are by far",
+      "start": 1698.24,
+      "duration": 4.28
+    },
+    {
+      "text": "the far the cheapest forms of",
+      "start": 1701.08,
+      "duration": 3.64
+    },
+    {
+      "text": "electricity, and this is the real reason",
+      "start": 1702.52,
+      "duration": 4.76
+    },
+    {
+      "text": "they are gaining larger market shares.",
+      "start": 1704.72,
+      "duration": 4.56
+    },
+    {
+      "text": "For nuclear to rise to prominence once",
+      "start": 1707.28,
+      "duration": 4.6
+    },
+    {
+      "text": "again, it needs to evolve. It needs to",
+      "start": 1709.28,
+      "duration": 4.8
+    },
+    {
+      "text": "compete with the role natural gas is",
+      "start": 1711.88,
+      "duration": 4.04
+    },
+    {
+      "text": "filling. It needs to be smaller,",
+      "start": 1714.08,
+      "duration": 3.32
+    },
+    {
+      "text": "cheaper, and safer.",
+      "start": 1715.92,
+      "duration": 5.24
+    },
+    {
+      "text": "Now, levelized cost of energy um it is",
+      "start": 1717.4,
+      "duration": 6.2
+    },
+    {
+      "text": "it is good for having a quick snapshot,",
+      "start": 1721.16,
+      "duration": 5.92
+    },
+    {
+      "text": "but it does have some flaws associated",
+      "start": 1723.6,
+      "duration": 6.24
+    },
+    {
+      "text": "with it. So, if you were to compare",
+      "start": 1727.08,
+      "duration": 4.88
+    },
+    {
+      "text": "nuclear to wind and solar using",
+      "start": 1729.84,
+      "duration": 4.68
+    },
+    {
+      "text": "levelized cost of energy and natural",
+      "start": 1731.96,
+      "duration": 5.12
+    },
+    {
+      "text": "gas, well, it doesn't take into",
+      "start": 1734.52,
+      "duration": 5.6
+    },
+    {
+      "text": "consideration the high capacity factor.",
+      "start": 1737.08,
+      "duration": 4.92
+    },
+    {
+      "text": "It doesn't take into consideration how",
+      "start": 1740.12,
+      "duration": 4.04
+    },
+    {
+      "text": "much it makes of the grid. You're not",
+      "start": 1742.0,
+      "duration": 3.92
+    },
+    {
+      "text": "going to do a black start with wind and",
+      "start": 1744.16,
+      "duration": 3.16
+    },
+    {
+      "text": "solar.",
+      "start": 1745.92,
+      "duration": 3.2
+    },
+    {
+      "text": "That's just not a thing.",
+      "start": 1747.32,
+      "duration": 4.12
+    },
+    {
+      "text": "If the If the grid goes down, it doesn't",
+      "start": 1749.12,
+      "duration": 5.24
+    },
+    {
+      "text": "take into consideration the time of day",
+      "start": 1751.44,
+      "duration": 4.92
+    },
+    {
+      "text": "cuz Yeah, you could be producing a lot",
+      "start": 1754.36,
+      "duration": 4.68
+    },
+    {
+      "text": "of cheap electricity in the case of wind",
+      "start": 1756.36,
+      "duration": 5.0
+    },
+    {
+      "text": "at the night time when there just isn't",
+      "start": 1759.04,
+      "duration": 4.04
+    },
+    {
+      "text": "any demand to follow it. So, in that",
+      "start": 1761.36,
+      "duration": 5.0
+    },
+    {
+      "text": "case, your Well, your costs are lower,",
+      "start": 1763.08,
+      "duration": 5.6
+    },
+    {
+      "text": "your ultimate contribution to making a",
+      "start": 1766.36,
+      "duration": 3.92
+    },
+    {
+      "text": "profit is",
+      "start": 1768.68,
+      "duration": 3.88
+    },
+    {
+      "text": "is lower cuz you're you end up with a",
+      "start": 1770.28,
+      "duration": 4.08
+    },
+    {
+      "text": "surplus. You could have the potential to",
+      "start": 1772.56,
+      "duration": 3.88
+    },
+    {
+      "text": "even end up with a surplus, which",
+      "start": 1774.36,
+      "duration": 4.48
+    },
+    {
+      "text": "producing electricity that nobody wants.",
+      "start": 1776.44,
+      "duration": 6.24
+    },
+    {
+      "text": "It also has some financial limitations,",
+      "start": 1778.84,
+      "duration": 6.48
+    },
+    {
+      "text": "such as oversimplifying project risks",
+      "start": 1782.68,
+      "duration": 5.92
+    },
+    {
+      "text": "and interest rates and several other",
+      "start": 1785.32,
+      "duration": 5.64
+    },
+    {
+      "text": "little elements and nuances associated",
+      "start": 1788.6,
+      "duration": 4.4
+    },
+    {
+      "text": "with the cost of capital calculations.",
+      "start": 1790.96,
+      "duration": 4.16
+    },
+    {
+      "text": "So, I would take levelized cost of",
+      "start": 1793.0,
+      "duration": 4.92
+    },
+    {
+      "text": "energy with a massive grain of salt.",
+      "start": 1795.12,
+      "duration": 4.44
+    },
+    {
+      "text": "Ideally, the reactor should be",
+      "start": 1797.92,
+      "duration": 3.72
+    },
+    {
+      "text": "dispatchable, meaning it can turn itself",
+      "start": 1799.56,
+      "duration": 4.28
+    },
+    {
+      "text": "on and off, so it can fit neatly into",
+      "start": 1801.64,
+      "duration": 4.28
+    },
+    {
+      "text": "modern grids with high percentages of",
+      "start": 1803.84,
+      "duration": 3.88
+    },
+    {
+      "text": "renewables. A difficult problem to",
+      "start": 1805.92,
+      "duration": 3.8
+    },
+    {
+      "text": "solve, but people are working on",
+      "start": 1807.72,
+      "duration": 3.8
+    },
+    {
+      "text": "potential solutions that could make",
+      "start": 1809.72,
+      "duration": 4.8
+    },
+    {
+      "text": "nuclear energy competitive once again.",
+      "start": 1811.52,
+      "duration": 4.68
+    },
+    {
+      "text": "You could potentially operate a nuclear",
+      "start": 1814.52,
+      "duration": 4.68
+    },
+    {
+      "text": "power plant under load follow. It's just",
+      "start": 1816.2,
+      "duration": 5.52
+    },
+    {
+      "text": "clunkier. The nuclear power plant I run",
+      "start": 1819.2,
+      "duration": 4.2
+    },
+    {
+      "text": "I worked at was originally designed for",
+      "start": 1821.72,
+      "duration": 4.44
+    },
+    {
+      "text": "load follow, but demand for energy went",
+      "start": 1823.4,
+      "duration": 6.2
+    },
+    {
+      "text": "up so much in Texas that just use it as",
+      "start": 1826.16,
+      "duration": 5.92
+    },
+    {
+      "text": "a base load cuz Texas is a very energy",
+      "start": 1829.6,
+      "duration": 4.04
+    },
+    {
+      "text": "intensive economy. So, that was an",
+      "start": 1832.08,
+      "duration": 4.28
+    },
+    {
+      "text": "interesting little uh study he did with",
+      "start": 1833.64,
+      "duration": 5.36
+    },
+    {
+      "text": "the uh with the nuclear versus natural",
+      "start": 1836.36,
+      "duration": 5.0
+    },
+    {
+      "text": "gas. I thought that was pretty good,",
+      "start": 1839.0,
+      "duration": 4.56
+    },
+    {
+      "text": "albeit albeit simple, but simple can be",
+      "start": 1841.36,
+      "duration": 4.96
+    },
+    {
+      "text": "good just to illustrate a a point like",
+      "start": 1843.56,
+      "duration": 5.52
+    },
+    {
+      "text": "that. But, do I think it's it's we",
+      "start": 1846.32,
+      "duration": 4.96
+    },
+    {
+      "text": "should invest in nuclear? Absolutely.",
+      "start": 1849.08,
+      "duration": 4.92
+    },
+    {
+      "text": "I'll acknowledge I'm highly biased, but",
+      "start": 1851.28,
+      "duration": 5.0
+    },
+    {
+      "text": "there's there's real opportunity there,",
+      "start": 1854.0,
+      "duration": 4.88
+    },
+    {
+      "text": "and we can make it even better. So, even",
+      "start": 1856.28,
+      "duration": 4.68
+    },
+    {
+      "text": "all these numbers were with existing",
+      "start": 1858.88,
+      "duration": 4.72
+    },
+    {
+      "text": "technology as it is as it is now.",
+      "start": 1860.96,
+      "duration": 4.88
+    },
+    {
+      "text": "Advances in breeder",
+      "start": 1863.6,
+      "duration": 6.52
+    },
+    {
+      "text": "reactor technology using thorium will",
+      "start": 1865.84,
+      "duration": 7.2
+    },
+    {
+      "text": "that will even further lower that fuel",
+      "start": 1870.12,
+      "duration": 5.88
+    },
+    {
+      "text": "cost, and everything we can do to",
+      "start": 1873.04,
+      "duration": 5.48
+    },
+    {
+      "text": "maintain our current existing nuclear",
+      "start": 1876.0,
+      "duration": 5.92
+    },
+    {
+      "text": "power plants. I think that should be",
+      "start": 1878.52,
+      "duration": 4.56
+    },
+    {
+      "text": "thrown in the picture cuz that's",
+      "start": 1881.92,
+      "duration": 2.36
+    },
+    {
+      "text": "something that doesn't really show up",
+      "start": 1883.08,
+      "duration": 2.88
+    },
+    {
+      "text": "far enough cuz",
+      "start": 1884.28,
+      "duration": 4.64
+    },
+    {
+      "text": "it may seem that it's a big that that",
+      "start": 1885.96,
+      "duration": 5.32
+    },
+    {
+      "text": "argument is like an anti-nuclear, it's",
+      "start": 1888.92,
+      "duration": 4.08
+    },
+    {
+      "text": "too expensive. I think it's just",
+      "start": 1891.28,
+      "duration": 4.64
+    },
+    {
+      "text": "preserve preserve what we have, and we",
+      "start": 1893.0,
+      "duration": 5.08
+    },
+    {
+      "text": "just need to get better at building",
+      "start": 1895.92,
+      "duration": 5.12
+    },
+    {
+      "text": "large nuclear power plants. And small",
+      "start": 1898.08,
+      "duration": 4.88
+    },
+    {
+      "text": "modular reactors can turn that even",
+      "start": 1901.04,
+      "duration": 5.48
+    },
+    {
+      "text": "faster. The that that timeline. That is",
+      "start": 1902.96,
+      "duration": 4.84
+    },
+    {
+      "text": "the biggest",
+      "start": 1906.52,
+      "duration": 3.84
+    },
+    {
+      "text": "hurdle is just the the really long",
+      "start": 1907.8,
+      "duration": 4.16
+    },
+    {
+      "text": "timeline cuz that's what's going to",
+      "start": 1910.36,
+      "duration": 3.48
+    },
+    {
+      "text": "affect your net present value the most.",
+      "start": 1911.96,
+      "duration": 3.6
+    },
+    {
+      "text": "Thank you very much for watching. I'll",
+      "start": 1913.84,
+      "duration": 4.52
+    },
+    {
+      "text": "see you next time.",
+      "start": 1915.56,
+      "duration": 2.8
+    }
+  ],
+  "audio_verified": false
+}

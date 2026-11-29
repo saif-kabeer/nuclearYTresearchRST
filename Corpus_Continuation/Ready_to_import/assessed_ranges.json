@@ -1,0 +1,234 @@
+{
+  "Ud_E5YD5D38": [
+    [
+      0,
+      24,
+      [
+        "Low-carbon electricity",
+        "Rationalization"
+      ],
+      "Explains condensable versus persistent gases and uses the fossil-fuel feedback mechanism to justify nuclear as clean."
+    ]
+  ],
+  "Ptrdh1waEzU": [
+    [
+      0,
+      7,
+      [
+        "Safety and health",
+        "Authorization"
+      ],
+      "Invokes an international institution definition as the basis for passive-safety categories; caption institution wording retained."
+    ],
+    [
+      8,
+      24,
+      [
+        "Safety and health",
+        "Rationalization"
+      ],
+      "Examples explain how passive systems mitigate hazards. Final caption ends mid-sentence; no completion supplied."
+    ]
+  ],
+  "HqelV0ewakE": [
+    [
+      16,
+      20,
+      [
+        "Safety and health"
+      ],
+      "Material failure and improvement of nuclear safety; material reliability is not electricity-supply reliability."
+    ],
+    [
+      25,
+      34,
+      [
+        "Low-carbon electricity",
+        "Reliability",
+        "Safety and health",
+        "Rationalization"
+      ],
+      "Dependable carbon-free power and practical applications justify development; confidence in material safety is required."
+    ],
+    [
+      54,
+      58,
+      [
+        "Energy security and resilience"
+      ],
+      "Explicitly connects the research to energy security. General open questions are not treated as a specific evidence limitation."
+    ]
+  ],
+  "Mby5oFWK3w8": [
+    [
+      0,
+      10,
+      [
+        "Water and resource use",
+        "Statistics and quantitative comparisons",
+        "Rationalization"
+      ],
+      "A less-than-0.1-percent land estimate and technology comparison justify choosing nuclear when land use is the priority."
+    ]
+  ],
+  "j7f-K73aMW8": [
+    [
+      15,
+      52,
+      [
+        "Economic viability",
+        "Rationalization"
+      ],
+      "Funding and technological development are used to explain comparative construction costs."
+    ],
+    [
+      55,
+      94,
+      [
+        "Statistics and quantitative comparisons",
+        "Rationalization"
+      ],
+      "Numerical conversion efficiencies are compared to justify a nuclear advantage under stated geography. Efficiency is not grid reliability."
+    ],
+    [
+      95,
+      121,
+      [
+        "Low-carbon electricity",
+        "Water and resource use",
+        "Uncertainty and limitations",
+        "Rationalization"
+      ],
+      "Operational zero-emission comparison is qualified by mining and fuel preparation boundaries."
+    ],
+    [
+      122,
+      138,
+      [
+        "Water and resource use",
+        "Statistics and quantitative comparisons",
+        "Rationalization"
+      ],
+      "Land requirements for equal production, including 360-fold and 75-fold comparisons, justify nuclear land advantage."
+    ],
+    [
+      139,
+      175,
+      [
+        "Economic viability",
+        "Statistics and quantitative comparisons",
+        "Rationalization"
+      ],
+      "Longer plant lifetime is used to qualify the upfront cost comparison."
+    ],
+    [
+      176,
+      239,
+      [
+        "Radioactive waste",
+        "Safety and health",
+        "Rationalization"
+      ],
+      "Compares containment, waste volume, toxicity and radioactive decay to assess waste trade-offs. Spoken claims are retained without factual endorsement."
+    ],
+    [
+      240,
+      298,
+      [
+        "Reliability",
+        "Rationalization"
+      ],
+      "Contrasts stable nuclear generation with weather and time dependence and storage constraints."
+    ],
+    [
+      299,
+      324,
+      [
+        "Water and resource use",
+        "Statistics and quantitative comparisons",
+        "Rationalization"
+      ],
+      "Defines sustainability as fuel duration; acknowledges reactor extensions to hundreds of thousands of years but awards the comparison to renewables. No binary overall position is inferred."
+    ],
+    [
+      325,
+      363,
+      [
+        "Low-carbon electricity",
+        "Rationalization"
+      ],
+      "A geographically adapted generation mix is justified by decarbonization and differing resource capabilities."
+    ]
+  ],
+  "pDfhcR8YWS0": [
+    [
+      0,
+      14,
+      [
+        "Radioactive waste",
+        "Safety and health",
+        "Justice and intergenerational impacts",
+        "Statistics and quantitative comparisons",
+        "Rationalization"
+      ],
+      "A future-warning question is answered with containment mass and radiation detection; multiple voices are not attributed."
+    ],
+    [
+      15,
+      27,
+      [
+        "Radioactive waste",
+        "Justice and intergenerational impacts",
+        "Rationalization"
+      ],
+      "Preserving hazard-location knowledge is debated; the response argues for engineer access. Mention of myths alone does not establish Mythopoesis."
+    ]
+  ],
+  "vib-WK_rib0": [],
+  "MZ7fIyJ0fOw": [
+    [
+      21,
+      26,
+      [
+        "Statistics and quantitative comparisons"
+      ],
+      "Quoted scientist compares proposed thermal load with statewide electricity demand; surrounding narration is not attributed to him."
+    ],
+    [
+      33,
+      38,
+      [
+        "Statistics and quantitative comparisons",
+        "Rationalization"
+      ],
+      "Quoted scientist uses efficiency and power requirements to explain rejected heat in the valley."
+    ],
+    [
+      52,
+      55,
+      [
+        "Uncertainty and limitations"
+      ],
+      "Quoted scientist explicitly identifies supply-chain questions and lack of demonstration at the proposed scale."
+    ]
+  ],
+  "qlbAof7-RLo": [
+    [
+      0,
+      81,
+      [
+        "Safety and health",
+        "Statistics and quantitative comparisons"
+      ],
+      "Narrates reactor accident mechanisms, quantified consequences and resulting shutdown rule. Empirical verification of the historical account has not been performed."
+    ],
+    [
+      20,
+      83,
+      [
+        "Mythopoesis"
+      ],
+      "Accident narrative culminates in a stated warning about control of reactors; not treated as an overall sustainability judgment."
+    ]
+  ]
+}

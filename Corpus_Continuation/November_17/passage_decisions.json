@@ -1,0 +1,278 @@
+[
+  {
+    "video_id": "-Epvy9VjZc0",
+    "speaker_candidate": "Robert B. Hayes",
+    "credential_url": "https://ne.ncsu.edu/directory/rbhayes/",
+    "attribution_status": "Shortlist attribution and institutional profile; passage audio identity pending",
+    "group": "Physical/nuclear",
+    "passages": [
+      [
+        "0:00",
+        "0:08",
+        [
+          "Conditional sustainability",
+          "Water and resource use"
+        ],
+        "Explicit overall sustainability evaluation conditional on ocean uranium extraction."
+      ],
+      [
+        "0:09",
+        "0:26",
+        [
+          "Water and resource use",
+          "Statistics and quantitative comparisons",
+          "Rationalization"
+        ],
+        "Numerical energy comparison is used to justify the proposed fuel supply mechanism."
+      ],
+      [
+        "0:32",
+        "0:58",
+        [
+          "Water and resource use",
+          "Radioactive waste",
+          "Statistics and quantitative comparisons",
+          "Rationalization"
+        ],
+        "Breeders and recycling are presented as ways to use more of the fuel and reduce waste."
+      ],
+      [
+        "1:00",
+        "1:03",
+        [
+          "Conditional sustainability"
+        ],
+        "Returns to the prospective conditional argument after describing the necessary fuel-cycle choices."
+      ]
+    ]
+  },
+  {
+    "video_id": "99b94_yfhaQ",
+    "speaker_candidate": "Robert B. Hayes",
+    "credential_url": "https://ne.ncsu.edu/directory/rbhayes/",
+    "attribution_status": "Shortlist attribution and institutional profile; passage audio identity pending",
+    "group": "Physical/nuclear",
+    "passages": [
+      [
+        "0:00",
+        "0:22",
+        [
+          "Water and resource use",
+          "Rationalization"
+        ],
+        "Material extraction and processing are connected to upstream energy use and pollution."
+      ],
+      [
+        "0:23",
+        "0:38",
+        [
+          "Low-carbon electricity",
+          "Rationalization"
+        ],
+        "The speaker links fission electricity and a cleaner upstream manufacturing process."
+      ],
+      [
+        "0:41",
+        "0:57",
+        [
+          "Water and resource use",
+          "Rationalization"
+        ],
+        "Lower-impact extraction is a condition for improved relative sustainability. No categorical overall stance is required."
+      ]
+    ]
+  },
+  {
+    "video_id": "7hxS7UV00MQ",
+    "speaker_candidate": "Jim Smith",
+    "credential_url": "https://guidelines.docstore.port.ac.uk/about-us/structure-and-governance/our-people/our-staff/jim-smith",
+    "attribution_status": "Environmental science profile checked; speaker changes and identity pending",
+    "group": "Biological/ecological candidate (environmental science and radioecology)",
+    "passages": [
+      [
+        "0:00",
+        "0:09",
+        [
+          "Safety and health",
+          "Statistics and quantitative comparisons",
+          "Rationalization"
+        ],
+        "The opening contrasts controversy about accident deaths with a quantitative fossil air-pollution claim."
+      ],
+      [
+        "0:14",
+        "0:31",
+        [
+          "Safety and health",
+          "Rationalization"
+        ],
+        "Comparison of safety criteria across generation technologies supports the claim that all options have risks."
+      ],
+      [
+        "0:32",
+        "0:44",
+        [
+          "Water and resource use",
+          "Justice and intergenerational impacts"
+        ],
+        "The clip raises mineral demand for wind and difficult working conditions in solar supply chains."
+      ],
+      [
+        "0:47",
+        "1:20",
+        [
+          "Low-carbon electricity",
+          "Safety and health",
+          "Statistics and quantitative comparisons",
+          "Uncertainty and limitations",
+          "Rationalization"
+        ],
+        "The phase-out example invokes an unspecified calculation of added emissions and deaths. The speaker qualifies the figures as calculations."
+      ]
+    ]
+  },
+  {
+    "video_id": "EKszV0ipCnk",
+    "speaker_candidate": "Mark Z. Jacobson",
+    "credential_url": "https://profiles.stanford.edu/mark-jacobson",
+    "attribution_status": "Speaker self-identifies in captions; Stanford profile corroborates field",
+    "group": "Climate",
+    "passages": [
+      [
+        "0:06",
+        "0:12",
+        [
+          "Authorization"
+        ],
+        "Self-introduction invokes academic position before the list of reasons."
+      ],
+      [
+        "0:12",
+        "0:23",
+        [
+          "Low-carbon electricity",
+          "Statistics and quantitative comparisons",
+          "Rationalization"
+        ],
+        "Construction-time comparison is linked explicitly to the stated time window for climate action."
+      ],
+      [
+        "0:50",
+        "1:00",
+        [
+          "Proliferation and safeguards",
+          "Rationalization"
+        ],
+        "Expansion is linked to access to enrichment or plutonium. Proliferation is retained as an analytic memo pending codebook decision."
+      ],
+      [
+        "1:24",
+        "1:38",
+        [
+          "Deployment objection"
+        ],
+        "Opposes new deployment on comparative grounds. The excerpt does not explicitly assign the project code Unsustainable."
+      ]
+    ]
+  },
+  {
+    "video_id": "oxwopcYI5hc",
+    "speaker_candidate": "Peter Lund",
+    "credential_url": "https://research.aalto.fi/en/persons/peter-lund/",
+    "attribution_status": "Shortlist attribution; identity of respondent pending",
+    "group": "Applied physics and energy systems; group boundary pending",
+    "passages": [
+      [
+        "0:04",
+        "0:29",
+        [
+          "Low-carbon electricity",
+          "Radioactive waste",
+          "Rationalization"
+        ],
+        "Extends the evaluation boundary from generation to the fuel cycle and long-lived waste."
+      ],
+      [
+        "0:31",
+        "0:34",
+        [
+          "Proliferation and safeguards"
+        ],
+        "Names access to nuclear material as a security issue distinct from operational emissions."
+      ],
+      [
+        "0:37",
+        "0:56",
+        [
+          "Unsustainable",
+          "Rationalization"
+        ],
+        "The answer explicitly rejects sustainability while conceding carbon-free generation."
+      ]
+    ]
+  },
+  {
+    "video_id": "QK_0UVYfBY4",
+    "speaker_candidate": "Michael Short",
+    "credential_url": "https://nse.mit.edu/people/michael-short/",
+    "attribution_status": "MIT publishes clip and corroborates research field; passage audio identity pending",
+    "group": "Physical/nuclear",
+    "passages": [
+      [
+        "0:14",
+        "0:28",
+        [
+          "Safety and health",
+          "Rationalization"
+        ],
+        "The description of the Fukushima reaction establishes the design problem the cladding research addresses."
+      ],
+      [
+        "0:30",
+        "0:52",
+        [
+          "Safety and health",
+          "Empirical observations and experiments"
+        ],
+        "The clip describes a laboratory procedure under accident-like conditions without reporting a measured result."
+      ]
+    ]
+  },
+  {
+    "video_id": "7q932bOqwQY",
+    "speaker_candidate": "Barry Brook",
+    "credential_url": "https://discover.utas.edu.au/Barry.Brook",
+    "attribution_status": "Narrator identifies interviewee before the exchange; confirm speaker turns against source video",
+    "group": "Biological/ecological",
+    "passages": [
+      [
+        "0:37",
+        "0:53",
+        [
+          "Statistics and quantitative comparisons",
+          "Low-carbon electricity",
+          "Rationalization"
+        ],
+        "Magnitude of annual carbon emissions is used to justify the scale of the energy transition. The link to nuclear energy is made in the subsequent exchange."
+      ],
+      [
+        "1:28",
+        "1:41",
+        [
+          "Low-carbon electricity",
+          "Rationalization"
+        ],
+        "Invokes national deployments as precedent. The named excerpt supplies no country, study or comparison figure."
+      ],
+      [
+        "1:44",
+        "1:50",
+        [
+          "Low-carbon electricity",
+          "Rationalization"
+        ],
+        "Anticipates a diverse energy mix to meet net-zero goals. The role for nuclear in the energy mix is a climate deployment judgment."
+      ]
+    ]
+  }
+]

@@ -1,0 +1,714 @@
+YouTube transcript
+Video ID: qHhEy7syrlc
+Language: en
+Captions: auto-generated
+
+[0:00] What you see here is a decommissioned
+[0:02] nuclear power plant. For years,
+[0:03] electricity was produced here and of
+[0:05] course nuclear waste was also produced.
+[0:08] The plan was to find a final storage
+[0:09] site for it by 2031. A new report now
+[0:13] says that we will probably not find a
+[0:15] location for this until 2074.
+[0:18] And that means that this nuclear waste
+[0:20] will have to be stored above ground here
+[0:22] temporarily. But there are also other
+[0:24] ideas about what to do with the nuclear
+[0:26] waste. These involve electrochemical
+[0:28] processing and processing with particle
+[0:30] accelerators. This is known as
+[0:32] partitioning and transmutation. [music]
+[0:34] And today I'm taking a look at the
+[0:36] startup Transmutex. They want to build
+[0:38] processing plants at the sides of old
+[0:40] nuclear power plants which according to
+[0:42] them will allow the waste to decay
+[0:45] 40,000 times faster and reduce its
+[0:47] volume by 89%. This sounds incredible
+[0:51] and that's why today we are going to
+[0:52] take a look at how the whole thing
+[0:54] works, what the challenges are and why
+[0:56] the federal office for the safety of
+[0:58] nuclear waste disposal considers the
+[1:00] whole thing impossible. And with that,
+[1:03] welcome to the German Science Guy. I'm
+[1:04] Dr. Yakob and in Germany we say Los G.
+[1:10] And I are currently in the machine room.
+[1:13] This is where the generator is located.
+[1:15] It used to generate electricity in the
+[1:17] nuclear power plant, but now it is being
+[1:19] dismantled. You can see that there are
+[1:21] still some parts of it here. And
+[1:22] Transmutex now wants to use this room in
+[1:25] another way.
+[1:26] >> Transmutex.
+[1:27] >> Transmutex is a company that has a
+[1:28] relatively simple idea, namely to pursue
+[1:31] one of Germany's favorite ideas,
+[1:32] recycling. We have a lot of highly
+[1:34] radioactive waste, including from this
+[1:36] nuclear power plant, and it can be
+[1:38] separated. Then you get on the one hand
+[1:40] good radioactivity so to speak namely
+[1:43] cancer drugs and on the other hand you
+[1:45] are left with medium level radioactive
+[1:47] waste and about 10% highly radioactive
+[1:49] waste. The 10% would then be
+[1:51] transmutated and then it would no longer
+[1:53] be radioactive for 1 million years but
+[1:55] only for 800 years and that's much
+[1:57] easier to deal with and we would put the
+[1:59] particle accelerator here in this room.
+[2:02] >> The idea behind transmutex is to convert
+[2:04] this hazardous waste with a process
+[2:06] known as transmutation. This reduces its
+[2:09] radioactivity a thousandfold. The whole
+[2:12] process is to take place in a facility
+[2:14] called [music] start. START stands for
+[2:16] subcritical transmuting accelerated
+[2:18] regenerative technology. This is a
+[2:20] facility in which radioactive waste is
+[2:23] bombarded with neutrons. The idea behind
+[2:25] it is based [music] on the following
+[2:26] principle. When the neutrons hit the
+[2:28] long live radioactive materials, they
+[2:31] split them and transform them into
+[2:33] short-lived radioactive or even stable
+[2:35] materials. That's the core idea. [music]
+[2:38] Now let's take a look at how the whole
+[2:39] thing is supposed to work. Whether this
+[2:41] whole idea is even feasible was examined
+[2:44] in an implementation study by Tuf Nord
+[2:46] and scientists from the technical
+[2:48] university of Munich among [music]
+[2:50] others. The study was commissioned by
+[2:52] Sprint, the Federal Agency for
+[2:54] Breakthrough Innovations in Germany,
+[2:56] which is a little bit like the DARPA in
+[2:58] the US. It promotes projects that it
+[3:00] believes have great potential for
+[3:02] solving future problems. I love the
+[3:04] sprint because I really believe in the
+[3:06] idea behind it. But at this point, I
+[3:08] would like to emphasize that I was
+[3:09] completely independent in my research
+[3:11] and that we spoke with several
+[3:12] independent experts. And as always, you
+[3:15] find all sources in the video
+[3:16] description. Okay, let's get back to the
+[3:18] idea. The process consists of three main
+[3:21] steps. First, separating the span fuel
+[3:23] elements from their cladding tubes.
+[3:25] Second, processing the fuel. And third,
+[3:28] irradiation in the reactor. Within these
+[3:31] three main steps, there are also a few
+[3:33] intermediate steps which we will take a
+[3:35] closer look at in a moment. Before we
+[3:37] get to this, let's take a quick look at
+[3:38] the differences between the various
+[3:40] radioactive substances as this is
+[3:42] relevant here. The starting material is
+[3:44] span fuel elements from nuclear power
+[3:46] plants. They contain a variety of
+[3:48] radioactive substances that must be
+[3:50] distinguished. First, there's uranium
+[3:52] with the atomic number 92. This means
+[3:55] that a uranium atom has 92 protons in
+[3:58] its nucleus. Uranium is a very heavy
+[4:01] element and is naturally radioactive.
+[4:03] Uranium accounts for about 96% of the
+[4:06] weight of spent fuel elements. This
+[4:09] uranium consists mainly of uranium 238,
+[4:12] the most common natural uranium isotope.
+[4:15] In addition, small amounts of uranium
+[4:17] 235 are also present, typically less
+[4:20] than 0.8%. On the other hand, they
+[4:23] contain transuranic elements. They are
+[4:26] very long-lived radioactive substances
+[4:28] such as plutonium, americanum, curium
+[4:31] and neptunium. They belong to the
+[4:33] chemical group of actonides. All of
+[4:35] which are radioactive and belong to the
+[4:37] metals. They are the main component to
+[4:39] be transmuted. Even though they make up
+[4:41] only a very small proportion of the
+[4:43] total mass of spent fuel, namely only
+[4:45] about 1.5%. They are the substances that
+[4:48] emit the most radiation. Okay, let's get
+[4:51] to the transmutex process. There's an
+[4:54] interim storage facility up ahead. That
+[4:56] means radioactive waste is stored there
+[4:58] in castor containers. And first of all,
+[5:00] I have to say I'm a little surprised at
+[5:02] how close we were able to go to it and
+[5:05] how low the fences. But it's a very very
+[5:08] important place because this is where
+[5:09] the first big step begins for
+[5:11] transmutex. In the case of nuclear
+[5:13] waste, the casing is first separated
+[5:15] from the span fuel rods. Then you have
+[5:18] the radioactive material which is broken
+[5:20] down into its components. It's a bit
+[5:22] like a high-tech waste separation plan
+[5:24] with processing but with nuclear waste.
+[5:26] So, it's much much more complex. But how
+[5:29] does it really work?
+[5:31] >> Yes. Uh we would bring the caster
+[5:33] containers from here to the site from
+[5:34] the nuclear power plant and set up the
+[5:36] infrastructure for an electrochemical
+[5:38] partitioning plant. There the material
+[5:41] is separated so that 10% of highly
+[5:43] radioactive waste remains which must be
+[5:45] transmutated. These are fish products
+[5:47] and transuranic elements. On the other
+[5:50] hand, you then have 90%. Some of it is
+[5:52] radioactive waste, some of it is
+[5:54] precious metals and some of it is
+[5:56] radioisotopes that can be used for
+[5:59] medical and industrial purposes. These
+[6:01] are then filled in and further processed
+[6:03] into what we will look at later.
+[6:06] Most fuel elements are stored in custo
+[6:09] containers near old nuclear power plants
+[6:11] in interim storage facilities. This is
+[6:13] one of the reasons why Transmutex wants
+[6:15] to build the plant in old nuclear power
+[6:17] plants. The fuel elements are to be
+[6:19] inspected in a weight in the head end
+[6:20] process and then their structural parts
+[6:22] such as frames and feet are to be
+[6:24] removed. The fuel rods themselves are
+[6:26] cut into small pieces of about 1 cm to
+[6:29] expose the actual fuel material. The
+[6:32] metal casing are separated from the
+[6:33] fuel. Now the individual components of
+[6:36] the old fuel are separated from each
+[6:37] other using various electrochemical
+[6:40] processes. The entire process is called
+[6:42] partitioning. At the end of this
+[6:44] process, you are left with the following
+[6:46] substances. First, small amounts of
+[6:48] highly radioactive fishision products
+[6:49] such as iodine 129 or technicium 99.
+[6:53] [music]
+[6:54] Second, moderately radioactive
+[6:56] substances that can be disposed [music]
+[6:58] of in final repository. And third,
+[7:01] valuable raw materials and isotopes that
+[7:03] can be sold or used for other purposes.
+[7:06] Fourth, pure metallic uranium. And
+[7:08] fifth, transeuranic elements. And that
+[7:10] brings us to the second major step,
+[7:13] processing the new fuel for the
+[7:14] subcritical reactor. To do this, thorium
+[7:17] is mixed with a transuranic elements to
+[7:19] be disposed of and a little amount of
+[7:21] uranium. The materials are then in
+[7:23] powder form. They are then converted
+[7:25] into a metallic alloy and processed into
+[7:27] the finished pallets for the fuel
+[7:29] elements of the start reactor. The start
+[7:31] reactor is a heart of the system and
+[7:33] important for the third major step
+[7:36] irradiation in the reactor.
+[7:39] >> So now the radioactive waste has been
+[7:40] processed. We had the [music]
+[7:41] partitioning. What is the next step that
+[7:44] is taking place here in the old reactor
+[7:46] building? After partitioning, the 10%
+[7:49] transuranic elements are taken, packed
+[7:52] into new fuel rods, and then placed in
+[7:54] the dome in what I would call a core
+[7:56] mill because I don't like the term
+[7:58] reactor.
+[7:59] >> We call it a reactor because
+[8:01] >> you can call it a reactor if you are
+[8:02] aware that the associations with it are
+[8:05] not accurate in this case. Of course, a
+[8:08] reaction takes place there just like in
+[8:10] a test tube in a reactor. But it must
+[8:13] also be clear that it is a subcritical
+[8:15] reactor. There is no independent chain
+[8:18] reaction. Neutrons are required for a
+[8:20] reaction to occur. Therefore, start
+[8:23] essentially consists of a neutron source
+[8:24] that connects a particle accelerator to
+[8:26] the reactor via a so-called spolation
+[8:29] target. The particle accelerator sends a
+[8:31] proton beam to the spolation target
+[8:34] located in the reactor. Spolation comes
+[8:36] from the word to spoil. So something
+[8:38] like to splinter. By the way, it's the
+[8:40] same in German there. It's spalaton. So
+[8:42] we also took the English word. And
+[8:44] [music] this means when the proton beam
+[8:46] hits a spolation material, which in this
+[8:48] case is liquid lead, the neutrons are
+[8:50] splintered out of the atomic nuclei and
+[8:53] [music] with that they're released. The
+[8:55] neutrons then trigger a reaction in
+[8:57] which the nucleus of the atoms is
+[8:59] altered. So transmutated. So the
+[9:01] nutrient capture leads either to a
+[9:03] stable element or to decay into two
+[9:05] smaller elements. Nuclear fishision in
+[9:07] start is not self- sustaining. So no
+[9:10] chain reaction is triggered. Instead the
+[9:12] reaction depends on the supply of
+[9:13] neutrons. This is referred to as
+[9:16] subcritical a term that Gido was already
+[9:18] mentioning. And this also means when the
+[9:20] proton beam that triggers the neutrons
+[9:22] is switched off the nuclear reaction
+[9:24] stops within 2 milliseconds.
+[9:27] Okay. And now you want to build the
+[9:29] whole thing into the old reactor
+[9:30] building, so to speak. There are
+[9:32] actually still fuel rods in there that
+[9:33] need to be cooled, and I believe they
+[9:35] will still be there until 2026. Why this
+[9:38] building? Because theoretically, there
+[9:39] are already places that would be easier
+[9:41] to deal with than a place that also
+[9:42] contains highly radioactive waste. It
+[9:44] already exists. It exists on a site
+[9:47] where there is an interim storage
+[9:48] facility. If I want to avoid having to
+[9:51] transport the waste, this is a very good
+[9:53] building. I have cranes there that can
+[9:55] carry materials weighing tons. I have a
+[9:57] building that is already protected. That
+[10:00] means the reactor is taken out. Our
+[10:04] nuclear mill goes in and then I can
+[10:06] transmute these transeranic elements
+[10:07] there. So once the radioactive waste has
+[10:10] been irradiated with neutrons, then in
+[10:12] the end various isotopes remain which
+[10:14] are then vitrified as highle waste. The
+[10:17] radioactive waste is mixed directly
+[10:19] without any complex pre-treatment into
+[10:21] liquid borocyicate glass. A particularly
+[10:24] resistant type of glass. [music] The
+[10:26] molten glass in which the radioactive
+[10:28] waste is firmly enclosed is cured into
+[10:30] strong stainless steel containers. These
+[10:32] containers, also known as molds, are
+[10:34] then welded to form an airtight seal.
+[10:37] The treated waste is then sealed again.
+[10:39] After approximately 810 years, the waste
+[10:42] is only as radioactive as the original
+[10:45] natural uranium ore. This may still be
+[10:48] harmful to health, but the range of
+[10:50] uranium's alpha radiation is only a few
+[10:52] centimeters in air and a few millimeters
+[10:55] in body tissue depending on its density.
+[10:58] It can be effectively shielded by
+[11:00] clothing and does not pose a risk to
+[11:02] healthy skin when exposed to external
+[11:04] radiation. In addition to the fish
+[11:06] products, there are also residues of the
+[11:08] thorium uranium transuranic mixture
+[11:10] which was a fuel for the start reactor.
+[11:13] And here too, the startup has come up
+[11:15] with something exciting. These residues
+[11:17] can now be reprocessed, mixed again with
+[11:20] fresh transuranic elements from the
+[11:22] recycling process of the old fuel rods.
+[11:24] And then the entire mixture can be used
+[11:26] again as fuel for the start reactor.
+[11:29] This creates a recycling cycle that can
+[11:31] be repeated until there's no more old
+[11:33] radioactive waste left. As described by
+[11:35] the startup, this process offers a
+[11:37] number of potential benefits. [music]
+[11:39] Eupportile is in. The advantages are
+[11:41] that this allows us to reduce
+[11:43] radioactivity from several hundred
+[11:44] thousand years to 800 years. We now know
+[11:47] how to store this kind of waste. That
+[11:49] means we can build containers that are
+[11:50] safe for at least 1,000 years. In other
+[11:53] words, we have a completely different
+[11:55] safety concept here than what we have
+[11:57] been planning in Germany up to [music]
+[11:58] now. The second advantage is that we can
+[12:01] reduce highly radioactive waste by 90%.
+[12:04] And there are other advantages [music]
+[12:06] such as energy generation. The liquid
+[12:08] lead which is bombarded with nutrients
+[12:11] also serves as a coolant for the plant
+[12:13] absorbing heat from the reactor core.
+[12:15] This heat can be transferred [music] to
+[12:17] steam generators and with that drive
+[12:19] turbines. According to the study, this
+[12:22] should generate 600 megawatt of thermal
+[12:24] power and a gross electrical output of
+[12:27] 252 megawatt. 32 megawatt of this
+[12:30] electrical power is needed to supply the
+[12:32] plant itself. In particular for the
+[12:34] particle accelerator and the recycling
+[12:36] plant. The remaining 220 megawatts of
+[12:39] electrical power could then be sold. It
+[12:42] would be particularly suitable for
+[12:43] district heating or for hydrogen or
+[12:46] electricity generation. And just for
+[12:48] comparison, a wind turbine has about 2
+[12:50] to 5 megawatt on land. So we're talking
+[12:52] about several dozen wind turbines in
+[12:54] terms of power. Another idea of the
+[12:57] startup is to use the accelerator or
+[12:59] reactor to produce various radioisotopes
+[13:02] that can be used in medicine and also in
+[13:04] aerospace. And this has nothing to do
+[13:06] with waste but rather with irradiating
+[13:09] elements so that they can be used to
+[13:10] make cancer drugs. For example, for
+[13:12] prostate cancer and neuroendocrine
+[13:14] tumors. So tumors that arise from
+[13:17] special cells found in many places in
+[13:18] the body. And also the radioactive waste
+[13:21] can be used to produce cancer drugs. So
+[13:24] certain substances can be extracted
+[13:26] during processing. And that [music]
+[13:28] brings us to the cost. Transmutex
+[13:30] estimates that the total investment cost
+[13:32] for the construction of the facility. So
+[13:34] the neutron source and recycling and
+[13:37] retification units are at around €1.5
+[13:40] billion if the facility is built [music]
+[13:42] in an old nuclear power plant. This
+[13:45] reduces construction costs by around
+[13:47] 30%. However, the sale of medical
+[13:50] radioisotopes, industrial raw materials,
+[13:53] and process heat will generate a net
+[13:55] present value. So the current value of
+[13:57] future revenues is between 1 and€7
+[14:01] billion. This is of course a very wide
+[14:04] range one or 7 billion but there are
+[14:06] also many factors that play a role here
+[14:09] and that brings us to the big hurdle in
+[14:11] today's video you know it from my videos
+[14:13] here we take another look at the
+[14:15] critical points of innovations and GO
+[14:17] himself mentions the first point
+[14:20] >> these are challenges on the technical
+[14:22] side but I think it's just as important
+[14:24] to identify what the political
+[14:25] challenges are especially in Germany
+[14:28] this is difficult terrain but it's a
+[14:30] very emotional topic of discussion On
+[14:32] the other hand, there are regulatory
+[14:34] challenges.
+[14:37] In order to build the complete facility,
+[14:39] the Atomic Energy Act would have to be
+[14:41] abandoned because the reprocessing of
+[14:43] spent fuel elements is currently
+[14:45] prohibited in Germany. A change in the
+[14:47] law is of course a very complex and
+[14:49] lengthy process just like the whole
+[14:51] project itself. The study assumes that
+[14:54] the processing of spent fuel elements
+[14:56] will begin in January 1st, 2035. The
+[14:59] resulting high level radioactive waste
+[15:01] will be vitrified and the calculation
+[15:03] for the final storage of the waste is
+[15:06] January 1st 20100.
+[15:09] Even if the decay time is drastically
+[15:11] reduced, the radioactive waste will
+[15:13] still have to be processed for decades.
+[15:17] >> We have a temporary increase in risk for
+[15:18] two to three generations until
+[15:20] everything is used up. But after that,
+[15:22] we won't have this problem for 10,000
+[15:24] generations. And in that respect, it's a
+[15:26] matter of weighing up. Who do I impose
+[15:28] this burden on in order to relieve the
+[15:31] burden on someone else later on?
+[15:33] >> In order to accept an increased risk for
+[15:36] two to three generations, the risk of
+[15:38] the project must of course be
+[15:40] realistically assessed. And before we
+[15:42] get to this first point, which is a
+[15:44] subject of controversial debate, I would
+[15:46] like to say a few words on the subject.
+[15:49] There's generally a lot of discussion
+[15:51] about the transmutation and final
+[15:52] storage of nuclear waste. The team and I
+[15:54] spoke to various independent experts
+[15:57] while researching for this video to get
+[15:59] their assessments of the Transmutex
+[16:01] project and final storage. The topic is
+[16:04] really complex and almost every expert
+[16:06] had a different opinion and agenda, but
+[16:08] I would like to give you an overview of
+[16:11] the most relevant points in the video.
+[16:13] But let's start with the risks of the
+[16:15] project.
+[16:17] >> We know that decay heat was a problem in
+[16:19] Fukushima. We have ensured that this
+[16:21] cannot happen by using liquid lead as a
+[16:25] coolant. As I said, subcriticality and
+[16:28] lead as a coolant rule out the
+[16:31] possibility of a meltdown or accidents
+[16:34] of this kind. And with partitioning, you
+[16:37] have to make sure that it happens in
+[16:38] patches and vessel sizes that do not
+[16:41] exceed certain nominal sizes. But then
+[16:43] handling is relatively easy. The fact is
+[16:46] that highly radioactive span fuel rods
+[16:48] must be removed from the shielded
+[16:50] containers, dismantled and processed.
+[16:52] Here a risk assessment should
+[16:54] distinguish between the different steps.
+[16:56] Experts actually classify the
+[16:58] reprocessing of all fuel rods as
+[17:00] relatively low risk. There's already a
+[17:02] great deal of experience in this regard
+[17:04] as there are or industrial reprocessing
+[17:07] plants for example in lag or cellfield.
+[17:10] The fuel production step on the other
+[17:12] hand is considered to be a greater risk.
+[17:15] High radiation protection requirements
+[17:17] are necessary here especially for the
+[17:19] people working in production. A complete
+[17:21] safety laboratory was built at the ITU
+[17:23] in Kalur. It's in Germany as part of
+[17:26] Eurotrans for the production of test
+[17:28] fuel. Calculations have shown that it is
+[17:31] extremely difficult to keep the
+[17:32] radiation exposure for people who
+[17:34] produce solid fuel from radioactive
+[17:36] waste low enough that it is not harmful
+[17:39] to health. That is why for example
+[17:41] Russia decided against solid fuel. The
+[17:43] final step is irradiation in a
+[17:45] subcritical reactor. Even though a chain
+[17:48] reaction cannot occur there, there are
+[17:50] an incredible numbers of factors that
+[17:52] must be thoroughly understood and
+[17:54] controlled to prevent accidents. [music]
+[17:56] For example, the particle accelerator
+[17:58] must operate very consistently. If this
+[18:00] is not the case, the accelerator
+[18:02] switches off, but this causes large
+[18:04] [music] temperature differences in the
+[18:06] reactor. Problems in a reactor often
+[18:08] relate to reliable heat dissipation. For
+[18:10] example, there may be problems with the
+[18:12] circulation of the coolant known as loss
+[18:14] of flow or the heat can no longer be
+[18:16] dissipated [music] from the plant known
+[18:18] as loss of heat sink. Switching on and
+[18:20] off and the resulting temperature
+[18:22] differences can cause material stress
+[18:24] which can also lead to major incidents
+[18:26] in the long term. Transmutex is
+[18:28] collaborating with the Palira Institute
+[18:31] on accelerator technology. This is a
+[18:33] highly known institute that specializes
+[18:35] in accelerator technology. So there is a
+[18:37] great deal of expertise involved here.
+[18:40] Their goal is to achieve a maximum of 20
+[18:42] seconds of beam interruption per year.
+[18:45] But this has not been achieved yet. All
+[18:47] processes must be understood down to the
+[18:50] smallest detail. And as transmutex
+[18:52] currently describes in its study, some
+[18:54] experts do not yet consider this
+[18:56] elaboration to be sufficient. Transmutex
+[18:59] also states here that it still needs to
+[19:01] carry out this detailed elaboration.
+[19:03] Well, and information that is considered
+[19:05] insufficient is not only criticized in
+[19:07] the risk assessment. One of the major
+[19:09] critics is BAS, [music] the federal
+[19:11] office of the safety of nuclear waste
+[19:14] management in Germany. They have written
+[19:16] a statement on the study and consider
+[19:17] the transmutex project to be unfeasible
+[19:20] [music]
+[19:20] as it stands. One of the major points of
+[19:22] criticism is that the information
+[19:24] provided is insufficient with no or no
+[19:27] comprehensible information on numerous
+[19:30] technical crucial functionalities. I
+[19:32] also spoke to Ger about this who in turn
+[19:34] says that in addition to the study,
+[19:36] there's also a status report that was
+[19:38] not taken into account in the criticism,
+[19:40] but he also says that some aspects of
+[19:43] the technology are company secrets. And
+[19:45] I think it's clear that Transmutex does
+[19:47] not want to reveal everything here.
+[19:50] Nevertheless, the question is justified.
+[19:52] Is a large scale accelerated driven
+[19:54] subcritical reactor as proposed by
+[19:56] transmutics feasible? First of all,
+[19:59] there's a scientific consense that each
+[20:01] individual step can be implemented on a
+[20:04] small scale. Back in the 1990s, Nobel
+[20:06] Prizewinning physicist Carlo Rubia
+[20:09] developed a concept at [music] CAN that
+[20:11] was similar to the one proposed by
+[20:13] Transmutex. There he was able to prove
+[20:15] that the transmutation process itself
+[20:17] works. However, processing on an
+[20:19] industrial scale is only done for
+[20:21] industrial reactor fuel. There is little
+[20:23] experience with a fuel intended by
+[20:25] transmutex and it must also be processed
+[20:28] [music] several times and also it is not
+[20:30] known whether the entire plant can be
+[20:32] successfully scaled up on industrial
+[20:35] scale as it has never been attempted.
+[20:37] And then I found something really
+[20:38] interesting. There's even an
+[20:40] international research facility in
+[20:42] Europe that is researching the concept
+[20:44] of an accelerated driven subcritical
+[20:46] reactor and attempting to demonstrate
+[20:48] the process. The facility is called
+[20:50] Mirror and it is being built in Belgium
+[20:52] but Germany, France, Italy and other
+[20:55] countries of the European Union have
+[20:57] also contributed financially to the
+[20:58] project. However, the facility is not
+[21:01] yet complete. So no conclusions can be
+[21:03] drawn from it at this stage. In fact,
+[21:06] research on this project has been
+[21:08] ongoing for over 20 years. The
+[21:10] commissioning is planned for 2036 and
+[21:13] half a billion euro has been provided by
+[21:16] the government. The total cost of the
+[21:18] facility is estimated at 1.6 billion.
+[21:21] Investors are still being searched for
+[21:23] so it is not certain whether this
+[21:25] facility will ever be completed. We
+[21:28] spoke to a researcher who was involved
+[21:29] in the project himself and he said that
+[21:32] usually not enough money is raised when
+[21:34] the investors are not convinced. Of
+[21:36] course, we don't know exactly why they
+[21:38] shouldn't be convinced, but overall the
+[21:40] construction is simply very complicated
+[21:42] and takes a long time. So, it's a
+[21:44] high-risk investment and you can see why
+[21:47] some people don't want to do this. And
+[21:49] this naturally raises a question of
+[21:51] whether Transmutex will be able to
+[21:53] complete the construction of such a
+[21:54] facility by 2035. Well, there are some
+[21:57] differences. Mirror is physically larger
+[22:00] and uses a linear particular
+[22:01] accelerator, but Transmutex wants to
+[22:04] generate significantly more power,
+[22:06] namely 600 megawatt instead of mirrors
+[22:09] 100 megawatt. Another point of criticism
+[22:11] is that the splitting process releases
+[22:14] plutonium, which could theoretically be
+[22:16] used for weapons. Transmutex considers
+[22:18] this scenario to be very unlikely.
+[22:21] Firstly, we have seen that we
+[22:23] transported 50 m from the interim
+[22:25] storage facility to the partitioning
+[22:27] plant which is secured against
+[22:28] terrorism. There it is split, processed
+[22:31] and returned. So, we were inside the
+[22:33] nuclear power plant earlier. Just
+[22:35] getting in and out of there is quite an
+[22:37] achievement. So, the idea that someone
+[22:40] could go in there and siphon off
+[22:42] something is pretty absurd. Of course,
+[22:44] I'll split it up. But here too we have
+[22:47] developed a process that ensures we will
+[22:49] not expose [music] weapons grade
+[22:50] plutonium in such a way that it could be
+[22:52] used.
+[22:53] >> Okay. And a few other points have also
+[22:55] come up namely that a large part of the
+[22:57] financing is for the production of
+[22:59] radioisotopes. Of course there are other
+[23:01] ways to produce these radioisotopes and
+[23:04] this complex structure is not absolutely
+[23:06] necessary and in gingan at the technical
+[23:09] university of Munich in Germany this is
+[23:11] even supposed to happen really soon. In
+[23:14] addition, one might naturally ask why
+[23:16] other countries that still operate
+[23:18] nuclear power plants. I mean, we in
+[23:19] Germany, we don't do this anymore, do
+[23:21] not have such transmutation facilities.
+[23:23] For example, France or Japan. They have
+[23:26] reprocessing facilities, but no
+[23:28] transmutation. And the cost estimates
+[23:30] have also been questioned by some
+[23:31] experts. Currently, a nuclear reactor in
+[23:34] Europe costs already around 10 billion.
+[23:37] Transmutex estimates 1.5 billion if the
+[23:40] plant [music] is built in an old nuclear
+[23:42] power plant. However, the Transmutex
+[23:44] reactor also generates less energy and
+[23:47] is smaller. Yet, the differences here
+[23:49] seem very high at first glance. But
+[23:51] Transmutex wants to recoup the money
+[23:54] through medicine, energy, and raw
+[23:56] materials. Okay, perhaps you now
+[23:57] understand what I meant by the
+[23:59] controversial debate. But let's come to
+[24:01] a conclusion. Reducing the radioactivity
+[24:04] of waste to 800 years and reducing the
+[24:06] volume of highly radioactive waste by
+[24:08] 89% are tempting prospects that
+[24:11] transmutics and partitioning and
+[24:13] transmutation hope to achieve. Although
+[24:15] the individual steps work on a small
+[24:17] scale and the individual elements such
+[24:19] as high performance accelerators have
+[24:21] been in operation for decades, scaling
+[24:23] the entire system to industrial scale
+[24:26] has not yet been attempted and poses
+[24:28] technical challenges. And it is also
+[24:30] quite clear that working with highly
+[24:32] radioactive material always involves a
+[24:35] certain safety risk. The same applies of
+[24:37] course to storing the waste above ground
+[24:39] for a long time. I personally I'm
+[24:42] undecided in the end. On the one hand,
+[24:44] the promises sounds really good of
+[24:46] course and it has to be said that the
+[24:48] waste is there and we can see how
+[24:50] complicated final storage is. So yeah, a
+[24:53] solution would be really interesting. A
+[24:55] solution that helps us at least to
+[24:56] reduce the risk. On the other hand,
+[24:58] there's still some technical challenges
+[25:00] and I'm very curious to see how they
+[25:03] will be implemented and also the
+[25:04] financing part is a problem to me
+[25:06] because we all know it's easy to produce
+[25:08] waste. Nobody wants to take care of the
+[25:11] [music] waste. But what do you think
+[25:12] about it and also I would be very
+[25:14] curious to hear how nuclear power is
+[25:16] discussed in your country because in
+[25:17] Germany there are many people against it
+[25:20] but maybe it's different in your country
+[25:22] because there are a lot of countries
+[25:23] that still use nuclear power. And also I
+[25:26] want to know what do you think? Should
+[25:27] we pursue the transmutics approach or do
+[25:29] you think that for example geological
+[25:31] disposal over 1 million years is a
+[25:34] better choice? I'm really curious to
+[25:35] hear your views in the comments. And at
+[25:38] this point I would like to thank
+[25:39] Transmutex and Sprint again for the
+[25:41] insight and of course all the experts
+[25:43] who took the time to talk to us behind
+[25:45] the scenes. And also thank you very much
+[25:47] for watching. It means the world to me.
+[25:49] And I say a vidazin which means goodbye
+[25:52] in German. See you next time. Bye.
+[25:54] You're [music] Jacob.
