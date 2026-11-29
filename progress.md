@@ -2,7 +2,7 @@
 
 Updated 29 November 2026, Asia/Dhaka.
 
-The working MAXQDA project contains 280 unique documents and 9,840 assignments, including the earlier keyword indexing. Batches 01–31 have been imported and verified. Full caption review covers 158 transcripts: every newer caption track has been reviewed, and the 122 originally imported transcripts remain, which need their text read from the native project before batch building. Speaker eligibility, speaker attribution, audio checks, the 20 unresolved source records and the final disciplinary comparison remain open.
+The working MAXQDA project contains 280 unique documents and 10,306 assignments, including the earlier keyword indexing. Batches 01–37 have been imported and verified. Full caption review covers 201 transcripts: every newer caption track and 43 of the 122 originally imported transcripts. 79 original transcripts remain. Speaker eligibility, speaker attribution, audio checks, the 20 unresolved source records and the final disciplinary comparison remain open.
 
 On 18 November, batch 11 added 407 assignments across records 230 and 262 from 88 passages and 445 code decisions. Verification confirmed all planned code and text ranges with zero whitespace trimming. See [batch verification](Corpus_Continuation/November_17/Contextual_Review_11/Import_Verification.json) and [transcript progress](Corpus_Continuation/November_17/Contextual_Review_Status.csv). The earlier import updates below preserve the sequence of work.
 
@@ -131,3 +131,20 @@ On 29 November, batches 13 to 31 were imported on macOS one at a time, in order.
 | 31 | 167 | 78 | 9,840 |
 
 `Contextual_Review_Status.csv` now records 158 full available caption reviews, all imported. Remaining caption review: the 122 originally imported transcripts, whose text must be read from the native project before batch building.
+
+## Originally imported transcripts (batches 32 onward)
+
+MAXQDA stores document text encrypted, so the 122 originally imported transcripts cannot be read from the project. `Contextual_Review/original_text.py` rebuilds their plain text from the three structured-text RTF files they were imported from (`Ready_to_import/batch_002_058.rtf`, `Browser_batch/browser_transcripts_coded.rtf` and the pilot RTF). Each document starts with a paragraph break, paragraph edges lose their spaces, runs of spaces collapse, `#CODE`/`#ENDCODE` lines are dropped and the text ends with a paragraph break. Positions count UTF-16 units, as MAXQDA does. Running the script checks the rebuilt text against the start preview, length and end of every coding on these documents; after batch 37 all 2,177 match.
+
+For these documents `decisions.psv` stamps are caption block numbers (`B12`), or paragraph numbers (`P3`) for the untimed pilot transcript. Earlier keyword-pass coding already covers much of this text, and a Teamwork import set to overwrite segment boundaries would move those earlier segments. The builder therefore leaves out text already holding the same code and adds only the uncovered pieces, so earlier coding stays unchanged; verification confirms no earlier assignment is removed. MAXQDA's batch copy of each document drops the final paragraph break, so every Teamwork import asks whether to import into a document one character longer. Those prompts were accepted, and the coding-preview check above confirms placement.
+
+| Batch | Records | New assignments | Project total |
+|---|---|---|---|
+| 32 | 1, 2, 45 | 6 | 9,846 |
+| 33 | 38, 23, 9, 28, 82, 127, 122, 75, 104 | 35 | 9,881 |
+| 34 | 85, 61, 15, 41, 84, 88, 6, 108, 50, 107, 123, 12 | 118 | 9,999 |
+| 35 | 80, 25, 86, 71, 87, 32, 93, 128, 18, 126 | 123 | 10,122 |
+| 36 | 40, 42, 49, 39, 106 | 92 | 10,214 |
+| 37 | 55, 117, 67, 77 | 92 | 10,306 |
+
+The continuation project file is now just over 50 MB; GitHub warns above 50 MB and rejects files above 100 MB.
