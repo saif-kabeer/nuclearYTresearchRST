@@ -61,12 +61,28 @@ coverage = []
 sys.path.insert(0, str(builder_dir))
 from original_text import original_texts, units
 originals = None
+skipped = []
+_project_spans = None
+def existing_spans(document, code):
+    """Same-code spans already in the continuation project (read-only)."""
+    global _project_spans
+    if _project_spans is None:
+        import sqlite3
+        connection = sqlite3.connect((root / 'Nuclear_Sustainability_Continuation.mqda').as_uri() + '?mode=ro&immutable=1', uri=True)
+        names = dict(connection.execute('SELECT ID,Name FROM Texts'))
+        words = dict(connection.execute('SELECT ID,Name FROM Codewords'))
+        _project_spans = {}
+        for text, word, start, end in connection.execute('SELECT TextID,WordID,SegPos1X,SegPos2X FROM Codings'):
+            _project_spans.setdefault((names[text], words[word]), []).append((start, end))
+        connection.close()
+    return _project_spans.get((document, code), [])
 cue_pattern = re.compile(r'^\[((?:\d+:)?\d+:\d+(?:\.\d+)?)\]\s?',re.M)
 with ZipFile(root/'Nuclear_Sustainability_New_Transcripts_Coded.qdpx') as baseline:
     source_project = ET.fromstring(baseline.read('project.qde'))
     book = source_project.find('q:CodeBook',ns)
     project.append(book)
     codes = {c.get('name'):c.get('guid') for c in book.findall('.//q:Code',ns)}
+    code_names = {value: key for key, value in codes.items()}
     imported = {s.attrib['name']:s for s in source_project.findall('q:Sources/q:TextSource',ns)}
     project_sources = ET.SubElement(project,tag('Sources'))
     for rank, decisions in entries.items():
@@ -143,6 +159,25 @@ with ZipFile(root/'Nuclear_Sustainability_New_Transcripts_Coded.qdpx') as baseli
                         union[-1] = (union[-1][0], max(union[-1][1], end))
                     else:
                         union.append((start,end))
+                if blocks is not None:
+                    # Earlier coding on original documents stays as it is: text
+                    # already holding this code is left out, so a Teamwork import
+                    # never moves an earlier segment boundary.
+                    earlier = sorted(existing_spans(row['document_name'], code_names[code_guid]))
+                    remaining = []
+                    for start, end in union:
+                        for low, high in earlier:
+                            if high <= start or low >= end:
+                                continue
+                            if low > start:
+                                remaining.append((start, low))
+                            start = max(start, high)
+                            if start >= end:
+                                break
+                        if start < end:
+                            remaining.append((start, end))
+                    skipped.append(sum(e - s for s, e in union) - sum(e - s for s, e in remaining))
+                    union = [(s, e) for s, e in remaining if content[s:e].strip()]
                 for span in union:
                     grouped.setdefault(span,[]).append(code_guid)
             plain = content.encode('utf-16-le')
@@ -190,4 +225,4 @@ with ZipFile(path) as archive:
             a,b=(int(selection.attrib[key])*2 for key in ['startPosition','endPosition'])
             assert plain[a:b].decode('utf-16-le')==selections[selection.attrib['guid']]
 print(json.dumps(dict(reviewed=len(coverage),coded=len(entries),passages=len({r['selection_guid'] for r in ledger}),native_expected=archive_assignments,
-    assignments=len(ledger),counts=Counter(r['code'] for r in ledger)),indent=2))
+    assignments=len(ledger),already_coded_characters=sum(skipped),counts=Counter(r['code'] for r in ledger)),indent=2))
