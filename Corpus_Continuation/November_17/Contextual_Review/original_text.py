@@ -5,7 +5,7 @@ project stores document text encrypted, so the text is rebuilt from those files:
 each document starts with a paragraph break, paragraph edges lose their spaces,
 runs of spaces collapse, `#CODE`/`#ENDCODE` directive lines are dropped, and the
 text ends with a paragraph break. `python original_text.py` checks the result
-against the start preview, length and end of every coding on those documents.
+against the start preview (MAXQDA shows paragraph breaks there as spaces), length and end of every coding on those documents.
 """
 
 import csv
@@ -95,7 +95,7 @@ if __name__ == '__main__':
         if text is None:
             continue
         preview = (preview or '').strip()
-        if text[start:start + len(preview)] == preview and end - start == length and end <= len(text):
+        if text[start:start + len(preview)].replace('\n', ' ') == preview and end - start == length and end <= len(text):
             matched += 1
         else:
             mismatched += 1
