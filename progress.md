@@ -1,8 +1,8 @@
 # Nuclear sustainability research continuation
 
-Updated 29 November 2026, Asia/Dhaka.
+Updated 30 November 2026, Asia/Dhaka.
 
-The working MAXQDA project contains 280 unique documents and 10,306 assignments, including the earlier keyword indexing. Batches 01–37 have been imported and verified. Full caption review covers 201 transcripts: every newer caption track and 43 of the 122 originally imported transcripts. 79 original transcripts remain. Speaker eligibility, speaker attribution, audio checks, the 20 unresolved source records and the final disciplinary comparison remain open.
+The working MAXQDA project contains 280 unique documents and 11,309 assignments, including the earlier keyword indexing. Batches 01–49 have been imported and verified. Full caption review covers 230 transcripts: every newer caption track and 72 of the 122 originally imported transcripts. 50 original transcripts remain. Speaker eligibility, speaker attribution, audio checks, the 20 unresolved source records and the final disciplinary comparison remain open.
 
 On 18 November, batch 11 added 407 assignments across records 230 and 262 from 88 passages and 445 code decisions. Verification confirmed all planned code and text ranges with zero whitespace trimming. See [batch verification](Corpus_Continuation/November_17/Contextual_Review_11/Import_Verification.json) and [transcript progress](Corpus_Continuation/November_17/Contextual_Review_Status.csv). The earlier import updates below preserve the sequence of work.
 
@@ -134,7 +134,7 @@ On 29 November, batches 13 to 31 were imported on macOS one at a time, in order.
 
 ## Originally imported transcripts (batches 32 onward)
 
-MAXQDA stores document text encrypted, so the 122 originally imported transcripts cannot be read from the project. `Contextual_Review/original_text.py` rebuilds their plain text from the three structured-text RTF files they were imported from (`Ready_to_import/batch_002_058.rtf`, `Browser_batch/browser_transcripts_coded.rtf` and the pilot RTF). Each document starts with a paragraph break, paragraph edges lose their spaces, runs of spaces collapse, `#CODE`/`#ENDCODE` lines are dropped and the text ends with a paragraph break. Positions count UTF-16 units, as MAXQDA does. Running the script checks the rebuilt text against the start preview, length and end of every coding on these documents; after batch 37 all 2,177 match.
+MAXQDA stores document text encrypted, so the 122 originally imported transcripts cannot be read from the project. `Contextual_Review/original_text.py` rebuilds their plain text from the three structured-text RTF files they were imported from (`Ready_to_import/batch_002_058.rtf`, `Browser_batch/browser_transcripts_coded.rtf` and the pilot RTF). Each document starts with a paragraph break, paragraph edges lose their spaces, runs of spaces collapse, `#CODE`/`#ENDCODE` lines are dropped and the text ends with a paragraph break. Positions count UTF-16 units, as MAXQDA does. Running the script checks the rebuilt text against the start preview, length and end of every coding on these documents; after batch 49 all 3,180 match.
 
 For these documents `decisions.psv` stamps are caption block numbers (`B12`), or paragraph numbers (`P3`) for the untimed pilot transcript. Earlier keyword-pass coding already covers much of this text, and a Teamwork import set to overwrite segment boundaries would move those earlier segments. The builder therefore leaves out text already holding the same code and adds only the uncovered pieces, so earlier coding stays unchanged; verification confirms no earlier assignment is removed. MAXQDA's batch copy of each document drops the final paragraph break, so every Teamwork import asks whether to import into a document one character longer. Those prompts were accepted, and the coding-preview check above confirms placement.
 
@@ -146,5 +146,17 @@ For these documents `decisions.psv` stamps are caption block numbers (`B12`), or
 | 35 | 80, 25, 86, 71, 87, 32, 93, 128, 18, 126 | 123 | 10,122 |
 | 36 | 40, 42, 49, 39, 106 | 92 | 10,214 |
 | 37 | 55, 117, 67, 77 | 92 | 10,306 |
+| 38 | 27, 5, 16, 51 | 82 | 10,388 |
+| 39 | 17, 30, 59 | 87 | 10,475 |
+| 40 | 116, 125, 20 | 75 | 10,550 |
+| 41 | 24, 79, 99 | 84 | 10,634 |
+| 42 | 35, 97 | 75 | 10,709 |
+| 43 | 34, 114 | 57 | 10,766 |
+| 44 | 14, 29 | 72 | 10,838 |
+| 45 | 13, 53 | 99 | 10,937 |
+| 46 | 105, 62 | 85 | 11,022 |
+| 47 | 33, 43 | 115 | 11,137 |
+| 48 | 64, 81 | 58 | 11,195 |
+| 49 | 7, 52 | 114 | 11,309 |
 
-The continuation project file is now just over 50 MB; GitHub warns above 50 MB and rejects files above 100 MB.
+The continuation project file is now about 55 MB; GitHub warns above 50 MB and rejects files above 100 MB.
