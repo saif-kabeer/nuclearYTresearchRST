@@ -61,7 +61,7 @@ def rtf_escape(text):
 
 assert len(old) == len({r['video_id'] for r in old}) == 300
 assert len(queue) == 178 and {p.stem for p in raw.glob('*.txt')} <= queue
-codebook = ET.parse(r'D:\RST research\Nuclear_Sustainability_Codebook_v01.qdc')
+codebook = ET.parse(root.parent.parent / 'Nuclear_Sustainability_Codebook_v01.qdc')
 ns = {'q': 'urn:QDA-XML:codebook:1.0'}
 codes = {code.get('name'): (parent.get('name') + '\\' + code.get('name'), code.get('guid'))
          for parent in codebook.findall('q:Codes/q:Code', ns) for code in parent.findall('q:Code', ns)}

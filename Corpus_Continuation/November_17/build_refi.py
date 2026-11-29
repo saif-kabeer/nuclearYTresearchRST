@@ -25,7 +25,7 @@ project = ET.Element(f'{{{namespace}}}Project', {'name': 'Nuclear Sustainability
 user = guid('review')
 element(element(project, 'Users'), 'User', guid=user, name='Contextual review')
 codes = element(element(project, 'CodeBook'), 'Codes')
-codebook = ET.parse(r'D:\RST research\Nuclear_Sustainability_Codebook_v01.qdc')
+codebook = ET.parse(folder.parent.parent / 'Nuclear_Sustainability_Codebook_v01.qdc')
 code_namespace = {'q': 'urn:QDA-XML:codebook:1.0'}
 valid_codes = set()
 
