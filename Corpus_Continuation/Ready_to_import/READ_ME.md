@@ -7,7 +7,7 @@ Updated 9 November 2026, Bangladesh time.
 - Read the supplied Google Sheet, **Nuclear YouTube Research - Corpus & Screening**, and retained a local snapshot of its 300-record shortlist and speaker metadata.
 - Retrieved 56 additional English caption tracks: 47 automatic tracks and 9 publisher-supplied tracks. The tracks contain approximately 302,343 words and cover approximately 32.88 hours by their final caption endpoints. This is caption coverage, not an independently measured video duration.
 - Preserved each downloaded track in `../transcripts/` as JSON with cue start/duration values and as plain text. No audio transcription or correction was performed.
-- Imported the 56 documents and **685 code assignments** into `D:/RST research/Nuclear_Sustainability_Practice 2.mqda` using the already established MAXQDA structured-text format.
+- Imported the 56 documents and **685 code assignments** into `Nuclear_Sustainability_Practice 2.mqda` at the repo root using the already established MAXQDA structured-text format.
 - The MAXQDA project visibly showed **692 total code assignments** after import: 685 in this batch plus the original video's 7. The original video and codebook were not reimported. The project now contains 57 transcript documents.
 - No changes were made to the source Google Sheet.
 

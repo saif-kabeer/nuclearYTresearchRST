@@ -4,16 +4,16 @@ This file documents working conventions for this research project. Follow the us
 
 ## Start here
 
-1. Read `D:/RST research/progress.md` for the latest recorded status.
-2. Use the original `D:/RST research/HANDOFF.md` for research framing and codebook context; its old progress counts are superseded.
+1. Read `progress.md` for the latest recorded status.
+2. Use the original `HANDOFF.md` for research framing and codebook context; its old progress counts are superseded.
 3. Locate supporting artifacts in `C:/Users/USER/OneDrive/Documents/ChatGPT/Papers with Dr. Riasat Amir`.
 4. Continue the existing work. Do not restart setup, recollect imported videos or reimport the codebook.
 
 ## Project identity
 
-- Active research project: `D:/RST research/Nuclear_Sustainability_Practice 2.mqda`.
-- Fictional training project: `D:/RST research/Nuclear_Sustainability_Practice.mqda`. Never mix its material into the research corpus.
-- Existing codebook: `D:/RST research/Nuclear_Sustainability_Codebook_v01.qdc`, already imported.
+- Active research project: `Nuclear_Sustainability_Practice 2.mqda`.
+- Fictional training project: `Nuclear_Sustainability_Practice.mqda`. Never mix its material into the research corpus.
+- Existing codebook: `Nuclear_Sustainability_Codebook_v01.qdc`, already imported.
 - Four code groups: Sustainability dimensions; Evidence and knowledge; Legitimation strategies; Sustainability position.
 
 ## Current priority

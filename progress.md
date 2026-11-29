@@ -16,7 +16,7 @@ The [methods and preliminary findings](Corpus_Continuation/November_17/Methods_a
 
 ## MAXQDA
 
-The source project at `D:/RST research/Nuclear_Sustainability_Practice 2.mqda` had 1,711 assignments on opening the continuation copy. The bulk import stalled in the workspace copy and MAXQDA stopped returning accessibility state. The last committed file state still shows 122 unique research documents and 1,711 assignments. The [structured import file](Corpus_Continuation/November_17/New_English_Transcripts.rtf) contains 158 new English transcript documents and 28 contextual assignments. It excludes the 122 previously imported transcripts. Import confirmation is pending. [Smaller import batches](Corpus_Continuation/November_17/Import_Batches/README.md) provide a retry path once MAXQDA responds. Automatic approval review rejected closing the app because the running import could contain unsaved work. The original project hash was verified unchanged.
+The source project at `Nuclear_Sustainability_Practice 2.mqda` had 1,711 assignments on opening the continuation copy. The bulk import stalled in the workspace copy and MAXQDA stopped returning accessibility state. The last committed file state still shows 122 unique research documents and 1,711 assignments. The [structured import file](Corpus_Continuation/November_17/New_English_Transcripts.rtf) contains 158 new English transcript documents and 28 contextual assignments. It excludes the 122 previously imported transcripts. Import confirmation is pending. [Smaller import batches](Corpus_Continuation/November_17/Import_Batches/README.md) provide a retry path once MAXQDA responds. Automatic approval review rejected closing the app because the running import could contain unsaved work. The original project hash was verified unchanged.
 
 ## Outstanding evidence
 
@@ -24,7 +24,7 @@ Recover or transcribe the 15 unresolved sources, and validate or translate the f
 
 ## Prior handoff
 
-The [10 November handoff](HANDOFF_CURRENT.md) records the prior imports and the older progress report. The original framing and codebook are in `D:/RST research/HANDOFF.md`.
+The [10 November handoff](HANDOFF_CURRENT.md) records the prior imports and the older progress report. The original framing and codebook are in `HANDOFF.md`.
 
 ## Import retry
 

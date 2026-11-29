@@ -1,6 +1,6 @@
 # Current research handoff
 
-Updated 10 November 2026, Bangladesh time. This supersedes earlier progress counts in `D:/RST research/HANDOFF.md` and the 9 November continuation notes. Retain the original handoff for research framing and codebook definitions.
+Updated 10 November 2026, Bangladesh time. This supersedes earlier progress counts in `HANDOFF.md` and the 9 November continuation notes. Retain the original handoff for research framing and codebook definitions.
 
 ## Current scope
 
@@ -8,7 +8,7 @@ The user asked to work on transcripts already collected, prepare them for MAXQDA
 
 ## Confirmed completed
 
-Active project: `D:/RST research/Nuclear_Sustainability_Practice 2.mqda`. The fictional training project `Nuclear_Sustainability_Practice.mqda` is not research data. The existing codebook remains imported with its original hierarchy.
+Active project: `Nuclear_Sustainability_Practice 2.mqda`. The fictional training project `Nuclear_Sustainability_Practice.mqda` is not research data. The existing codebook remains imported with its original hierarchy.
 
 - First real transcript: 1 document, 7 assignments.
 - First caption batch: 56 documents, 685 assignments; import confirmed 9 November.

@@ -1,6 +1,6 @@
 # Browser transcript batch - imported
 
-On 10 November 2026, 65 English transcript documents with 1,019 assignments were imported into `D:/RST research/Nuclear_Sustainability_Practice 2.mqda`. MAXQDA displayed the batch count of 1,019 and cumulative project count of 1,711. The project now contains 122 transcript documents across three imports.
+On 10 November 2026, 65 English transcript documents with 1,019 assignments were imported into `Nuclear_Sustainability_Practice 2.mqda` at the repo root. MAXQDA displayed the batch count of 1,019 and cumulative project count of 1,711. The project now contains 122 transcript documents across three imports.
 
 **Do not import this batch again.** The RTF is retained as the import source.
 

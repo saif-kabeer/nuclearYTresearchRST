@@ -4,7 +4,7 @@ Prepared 10 November 2026. Further collection is paused for the supervisor revie
 
 Start with `Nuclear_Sustainability_Progress_Brief.pdf`: two pages covering progress, coding depth, six linked examples and questions for discussion.
 
-Open the existing MAXQDA project at `D:/RST research/Nuclear_Sustainability_Practice 2.mqda` to inspect the imported text and coding. It contains 122 transcripts and 1,711 assignments. The latest batch was visibly confirmed in MAXQDA with 1,019 assignments. Do not import any of the retained RTF files again.
+Open the existing MAXQDA project at `Nuclear_Sustainability_Practice 2.mqda` at the repo root to inspect the imported text and coding. It contains 122 transcripts and 1,711 assignments. The latest batch was visibly confirmed in MAXQDA with 1,019 assignments. Do not import any of the retained RTF files again.
 
 Supporting files:
 - `Coding_ledger_all_imported.csv`: all 1,711 assignments with text, source IDs, methods and rationales. 142 assessed-passage assignments and 1,569 initial topic matches are distinguished.
