@@ -2,7 +2,7 @@
 
 Updated 29 November 2026, Asia/Dhaka.
 
-The working MAXQDA project contains 280 unique documents and 6,074 assignments, including the earlier keyword indexing. Batches 01–11 have been imported and verified. Full caption review covers 100 transcripts, leaving 180 English transcripts for review. Speaker eligibility, speaker attribution, audio checks, the 20 unresolved source records and the final disciplinary comparison remain open.
+The working MAXQDA project contains 280 unique documents and 6,458 assignments, including the earlier keyword indexing. Batches 01–12 have been imported and verified. Full caption review covers 103 transcripts, leaving 177 English transcripts for review. Speaker eligibility, speaker attribution, audio checks, the 20 unresolved source records and the final disciplinary comparison remain open.
 
 On 18 November, batch 11 added 407 assignments across records 230 and 262 from 88 passages and 445 code decisions. Verification confirmed all planned code and text ranges with zero whitespace trimming. See [batch verification](Corpus_Continuation/November_17/Contextual_Review_11/Import_Verification.json) and [transcript progress](Corpus_Continuation/November_17/Contextual_Review_Status.csv). The earlier import updates below preserve the sequence of work.
 
@@ -89,3 +89,17 @@ Batch 10 is prepared after reading all available captions of records 129 and 296
 Batch 10 applied all 322 native selections in MAXQDA. `Corpus_Continuation/November_17/Contextual_Review_10/Import_Verification.json` confirms every added selection and planned text range, with all earlier assignments retained. The project has 280 unique documents and 5,667 assignments. Pre-import backup: `C:/Users/USER/OneDrive/Documents/MAXQDA/Backup/Nuclear_Sustainability_Continuation_backup-20261118-160253.mqbac`.
 
 Batch 11 reviews full available captions of records 262 and 230: the entire Four Corners documentary and the complete SMR explainer. Its 88 contextual passages and 445 code-decision rows produce 407 coalesced native selections. Native import is in progress, not confirmed at this entry. The documentary's politician, academic, industry, community and journalist voices are distinguished in rationales. The explainer's overall positive sustainability description coexists with objections to relying on SMRs for near-term climate cuts; its explicitly constructed optimistic/pessimistic scenarios are coded as scenarios rather than forecasts. No whole-document position is assigned to the documentary.
+
+## Batch 12 prepared on 29 November
+
+Batch 12 reviews the full available captions of records 177, 188 and 250: the Seed waste documentary and CNA's Nuclear Option parts 1 and 3. It records 127 contextual passages and 389 code decisions, which coalesce to 384 native selections in `Corpus_Continuation/November_17/Contextual_Review_12/Contextual_Coding_Batch_12.qdpx`. Import into MAXQDA is pending, not confirmed. The pre-import snapshot reads 280 unique documents and 6,074 assignments.
+
+All three are multi-speaker films with largely unnamed narrators, officials, company staff, community members and researchers, so no overall sustainability position is assigned. Untranscribed non-English passages in record 177 are not coded; where narration paraphrases them (the Chelyabinsk doctor), the rationale says so. Caption inconsistencies are retained unrepaired and flagged, including the 90 versus 95 percent uranium fraction in record 177 and the Swedish deposit name rendered 'Heon' in record 188. This batch was prepared on macOS. MAXQDA accessibility control was not available, so the native conversion and Teamwork transfer are manual steps.
+
+Remaining caption review: 55 newer transcripts that the batch builder supports directly, and 122 originally imported transcripts that need their text read from the native project before batch building.
+
+## Twelfth contextual batch verified
+
+On 29 November, batch 12 was imported on macOS. MAXQDA opened `Contextual_Coding_Batch_12.qdpx` as a native batch project with 3 documents and 384 coded segments. Its Teamwork exchange file was imported into the continuation project, matched to the three existing documents, with 28 codes and no new codes. None of the 384 selections overlapped an existing assignment with the same code, so the overlap setting did not affect earlier coding. The saved project has 280 unique documents and 6,458 assignments. `Corpus_Continuation/November_17/Contextual_Review_12/Import_Verification.json` confirms every added assignment against the native batch and every planned text range, with earlier assignments retained and no whitespace trimming. The pre-import backup is `~/Documents/MAXQDA/Backup/Nuclear_Sustainability_Continuation_backup-20261129-151722.mqbac`. `Contextual_Review_Status.csv` now records 103 full available caption reviews, all imported.
+
+On macOS, run the verification and status scripts with `.venv/bin/python`; the system Python 3.9 lacks `Counter.total()`.
