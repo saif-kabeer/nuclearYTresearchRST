@@ -13,7 +13,7 @@ source = json.loads((ROOT / 'source_snapshot.json').read_text(encoding='utf-8'))
 table = source['shortlist']['values']
 rows = [dict(zip(table[0], r)) for r in table[1:] if len(r) > 1]
 ns = {'q': 'urn:QDA-XML:codebook:1.0'}
-tree = ET.parse(r'D:\RST research\Nuclear_Sustainability_Codebook_v01.qdc')
+tree = ET.parse(ROOT.parent / 'Nuclear_Sustainability_Codebook_v01.qdc')
 codes = {}
 for parent in tree.findall('q:Codes/q:Code', ns):
     for child in parent.findall('q:Code', ns):

@@ -19,7 +19,7 @@ patterns = {name:re.compile(pattern,re.I) for name,pattern in json.loads((ROOT/'
 assessed = json.loads((ROOT/'browser_assessed_ranges.json').read_text(encoding='utf-8'))
 ns = {'q':'urn:QDA-XML:codebook:1.0'}
 code_map = {}
-for parent in ET.parse(r'D:\RST research\Nuclear_Sustainability_Codebook_v01.qdc').findall('q:Codes/q:Code',ns):
+for parent in ET.parse(ROOT.parent / 'Nuclear_Sustainability_Codebook_v01.qdc').findall('q:Codes/q:Code',ns):
     for code in parent.findall('q:Code',ns):
         code_map[code.get('name')] = (parent.get('name')+'\\'+code.get('name'),code.get('guid'))
 
