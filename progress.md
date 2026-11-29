@@ -2,7 +2,7 @@
 
 Updated 29 November 2026, Asia/Dhaka.
 
-The working MAXQDA project contains 280 unique documents and 6,458 assignments, including the earlier keyword indexing. Batches 01–12 have been imported and verified. Full caption review covers 103 transcripts, leaving 177 English transcripts for review. Speaker eligibility, speaker attribution, audio checks, the 20 unresolved source records and the final disciplinary comparison remain open.
+The working MAXQDA project contains 280 unique documents and 9,840 assignments, including the earlier keyword indexing. Batches 01–31 have been imported and verified. Full caption review covers 158 transcripts: every newer caption track has been reviewed, and the 122 originally imported transcripts remain, which need their text read from the native project before batch building. Speaker eligibility, speaker attribution, audio checks, the 20 unresolved source records and the final disciplinary comparison remain open.
 
 On 18 November, batch 11 added 407 assignments across records 230 and 262 from 88 passages and 445 code decisions. Verification confirmed all planned code and text ranges with zero whitespace trimming. See [batch verification](Corpus_Continuation/November_17/Contextual_Review_11/Import_Verification.json) and [transcript progress](Corpus_Continuation/November_17/Contextual_Review_Status.csv). The earlier import updates below preserve the sequence of work.
 
@@ -103,3 +103,31 @@ Remaining caption review: 55 newer transcripts that the batch builder supports d
 On 29 November, batch 12 was imported on macOS. MAXQDA opened `Contextual_Coding_Batch_12.qdpx` as a native batch project with 3 documents and 384 coded segments. Its Teamwork exchange file was imported into the continuation project, matched to the three existing documents, with 28 codes and no new codes. None of the 384 selections overlapped an existing assignment with the same code, so the overlap setting did not affect earlier coding. The saved project has 280 unique documents and 6,458 assignments. `Corpus_Continuation/November_17/Contextual_Review_12/Import_Verification.json` confirms every added assignment against the native batch and every planned text range, with earlier assignments retained and no whitespace trimming. The pre-import backup is `~/Documents/MAXQDA/Backup/Nuclear_Sustainability_Continuation_backup-20261129-151722.mqbac`. `Contextual_Review_Status.csv` now records 103 full available caption reviews, all imported.
 
 On macOS, run the verification and status scripts with `.venv/bin/python`; the system Python 3.9 lacks `Counter.total()`.
+
+## Batches 13–31 verified
+
+On 29 November, batches 13 to 31 were imported on macOS one at a time, in order. Each batch was snapshotted, opened from its `.qdpx` as a native batch project, exported as a Teamwork exchange file, and imported into the continuation project. Every import matched the batch documents to existing documents, with 28 codes and no new codes. `verify_contextual.py` confirmed each batch: earlier assignments retained, added assignments equal to the native batch, every planned text range verified, and no whitespace trimming. Each batch folder holds its `Before_Import.json`, native `.mqda`, `.mqex` and `Import_Verification.json`. MAXQDA wrote a backup before each import to `~/Documents/MAXQDA/Backup/`.
+
+| Batch | Records | New assignments | Project total |
+|---|---|---|---|
+| 13 | 286, 298, 232 | 204 | 6,662 |
+| 14 | 187, 276, 285 | 252 | 6,914 |
+| 15 | 241, 170, 287 | 179 | 7,093 |
+| 16 | 194, 239, 222 | 154 | 7,247 |
+| 17 | 205, 260, 299 | 233 | 7,480 |
+| 18 | 171, 198, 237 | 215 | 7,695 |
+| 19 | 169, 208, 251 | 186 | 7,881 |
+| 20 | 181, 180, 283 | 168 | 8,049 |
+| 21 | 257, 219, 186 | 240 | 8,289 |
+| 22 | 145, 182, 267 | 160 | 8,449 |
+| 23 | 223, 172, 258 | 181 | 8,630 |
+| 24 | 255, 137, 183 | 162 | 8,792 |
+| 25 | 213, 206, 275 | 143 | 8,935 |
+| 26 | 238, 154, 265 | 139 | 9,074 |
+| 27 | 264, 254, 236 | 115 | 9,189 |
+| 28 | 168, 173, 191 | 150 | 9,339 |
+| 29 | 138, 212, 193 | 189 | 9,528 |
+| 30 | 131, 144, 256 | 234 | 9,762 |
+| 31 | 167 | 78 | 9,840 |
+
+`Contextual_Review_Status.csv` now records 158 full available caption reviews, all imported. Remaining caption review: the 122 originally imported transcripts, whose text must be read from the native project before batch building.
