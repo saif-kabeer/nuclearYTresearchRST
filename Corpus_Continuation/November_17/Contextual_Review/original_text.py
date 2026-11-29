@@ -95,7 +95,9 @@ if __name__ == '__main__':
         if text is None:
             continue
         preview = (preview or '').strip()
-        if text[start:start + len(preview)].replace('\n', ' ') == preview and end - start == length and end <= len(text):
+        units16 = text.encode('utf-16-le')  # MAXQDA positions count UTF-16 units
+        shown = units16[start * 2:].decode('utf-16-le')[:len(preview)].replace('\n', ' ')
+        if shown == preview and end - start == length and end * 2 <= len(units16):
             matched += 1
         else:
             mismatched += 1

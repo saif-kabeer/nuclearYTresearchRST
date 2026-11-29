@@ -177,7 +177,7 @@ with ZipFile(root/'Nuclear_Sustainability_New_Transcripts_Coded.qdpx') as baseli
                         if start < end:
                             remaining.append((start, end))
                     skipped.append(sum(e - s for s, e in union) - sum(e - s for s, e in remaining))
-                    union = [(s, e) for s, e in remaining if content[s:e].strip()]
+                    union = [(s, e) for s, e in remaining if content.encode('utf-16-le')[s*2:e*2].decode('utf-16-le').strip()]
                 for span in union:
                     grouped.setdefault(span,[]).append(code_guid)
             plain = content.encode('utf-16-le')
