@@ -218,7 +218,7 @@ with ZipFile(path) as archive:
     docs=xml.findall('q:Sources/q:TextSource',ns)
     assert len(docs)==len(entries)
     archive_assignments = len(xml.findall('.//q:CodeRef',ns))
-    assert 0 < archive_assignments <= len(ledger)
+    assert 0 < archive_assignments  # uncovered pieces can outnumber decisions on original documents
     for doc in docs:
         plain=archive.read('Sources/'+doc.attrib['plainTextPath'].removeprefix('internal://')).decode('utf-8').encode('utf-16-le')
         for selection in doc.findall('q:PlainTextSelection',ns):
