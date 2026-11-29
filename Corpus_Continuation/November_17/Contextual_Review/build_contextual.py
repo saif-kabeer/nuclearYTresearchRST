@@ -58,6 +58,9 @@ sources = []
 bodies = {}
 selections = {}
 coverage = []
+sys.path.insert(0, str(builder_dir))
+from original_text import original_texts, units
+originals = None
 cue_pattern = re.compile(r'^\[((?:\d+:)?\d+:\d+(?:\.\d+)?)\]\s?',re.M)
 with ZipFile(root/'Nuclear_Sustainability_New_Transcripts_Coded.qdpx') as baseline:
     source_project = ET.fromstring(baseline.read('project.qde'))
@@ -68,24 +71,46 @@ with ZipFile(root/'Nuclear_Sustainability_New_Transcripts_Coded.qdpx') as baseli
     project_sources = ET.SubElement(project,tag('Sources'))
     for rank, decisions in entries.items():
         row = rows[rank]
-        old_source = imported[row['document_name']]
-        doc = ET.SubElement(project_sources, tag('TextSource'), dict(old_source.attrib))
+        if row['document_name'] in imported:
+            old_source = imported[row['document_name']]
+            doc = ET.SubElement(project_sources, tag('TextSource'), dict(old_source.attrib))
+            path = 'Sources/' + doc.attrib['plainTextPath'].removeprefix('internal://')
+            content = baseline.read(path).decode('utf-8')
+            cues = list(cue_pattern.finditer(content))
+            assert len(cues)==int(row['cue_count'])
+            blocks = None
+        else:
+            # Originally imported transcript: text rebuilt from its import RTF.
+            if originals is None:
+                originals = original_texts()
+            document_name, video, content = originals[rank]
+            assert video == row['video_id']
+            row = dict(row, document_name=document_name)
+            source_guid = guid('source:' + rank)
+            doc = ET.SubElement(project_sources, tag('TextSource'), {'guid': source_guid, 'name': document_name,
+                'plainTextPath': f'internal://{source_guid}.txt'})
+            path = f'Sources/{source_guid}.txt'
+            blocks = {f'{"P" if rank == "1" else "B"}{number}': (start, end) for number, start, end in units(content)}
         doc.set('creatingUser', user_guid)
-        path = 'Sources/' + doc.attrib['plainTextPath'].removeprefix('internal://')
-        content = baseline.read(path).decode('utf-8')
         bodies[path] = content
-        cues = list(cue_pattern.finditer(content))
-        assert len(cues)==int(row['cue_count'])
         for first, last, codes_to_add, rationale in decisions:
-            try:
-                lower, upper = span_index(cues,first),span_index(cues,last)
-            except (ValueError,IndexError) as exc:
-                raise ValueError((rank,first,last)) from exc
-            assert lower <= upper and len(set(codes_to_add))==len(codes_to_add)
-            start = cues[lower].end()
-            before_next = cues[upper+1].start() if upper+1 < len(cues) else len(content)
-            segment = content[start:before_next].rstrip()
-            end = start + len(segment)
+            assert len(set(codes_to_add))==len(codes_to_add)
+            if blocks is not None:
+                if first not in blocks or last not in blocks:
+                    raise ValueError(f'Unknown block {rank} {first} {last}')
+                start, end = blocks[first][0], blocks[last][1]
+                assert start < end
+                segment = content[start:end]
+            else:
+                try:
+                    lower, upper = span_index(cues,first),span_index(cues,last)
+                except (ValueError,IndexError) as exc:
+                    raise ValueError((rank,first,last)) from exc
+                assert lower <= upper
+                start = cues[lower].end()
+                before_next = cues[upper+1].start() if upper+1 < len(cues) else len(content)
+                segment = content[start:before_next].rstrip()
+                end = start + len(segment)
             segment_guid = guid(f'{rank}:{first}:{last}')
             assert segment_guid not in selections
             selections[segment_guid] = segment
