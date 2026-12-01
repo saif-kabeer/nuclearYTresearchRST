@@ -1,0 +1,870 @@
+YouTube transcript
+Video ID: c1QmB5bW_WQ
+Language: en
+Captions: auto-generated
+Retrieved with: youtube-transcript-api (caption track, not the browser transcript panel)
+Tracks: en(asr)
+
+[0:04] hello
+[0:05] i'm professor david ruzick illinois
+[0:08] energy prof and today
+[0:12] i'm going to tell you about dispelling
+[0:15] the
+[0:15] myths about nuclear power this is a talk
+[0:19] that i typically give to high school
+[0:22] students and freshmen
+[0:24] and non-majors in fact today we actually
+[0:27] have a
+[0:28] live by zoom studio audience
+[0:32] each of the topics i'm going to talk
+[0:34] about are
+[0:36] presented in greater detail in
+[0:39] one of my other illinois energy prof
+[0:41] videos but this
+[0:42] is an overview and i want to start this
+[0:46] first by asking just a couple simple
+[0:49] questions
+[0:50] all right so think in your mind don't go
+[0:54] look it up
+[0:54] you know there's no grade being given
+[0:58] what percentage of u.s energy use is
+[1:01] from
+[1:02] solar and wind combined everyone think
+[1:04] of a percentage in your mind you see the
+[1:06] windmills everywhere you hear about the
+[1:08] solar panels
+[1:10] okay that number is 3.6
+[1:14] percent uh more than it used to be as
+[1:18] you'll see
+[1:19] okay now i want to ask another question
+[1:23] what percentage of u.s energy is from
+[1:26] fossil fuels
+[1:28] so again think of a number think of your
+[1:30] mind
+[1:31] right and this answer is 80 percent
+[1:37] now you think about those numbers and
+[1:41] you realize that there's a long way to
+[1:44] go
+[1:44] if we have a significant worry about
+[1:47] greenhouse gases and global warming
+[1:52] let's look at u.s energy by source
+[1:56] and here are the 2019 numbers this is uh
+[1:58] pre-pandemic so it gives us stuff and
+[2:01] if i looked at those top three that's
+[2:03] the fossil fuels that's the 80 percent
+[2:05] you know this is in quads quadrillion
+[2:07] btus but it's around 100
+[2:10] right and then we can see hydro and we
+[2:12] can see solar
+[2:13] and wind and we can compare this
+[2:16] to 13 years ago and you can see
+[2:20] several important things has happened we
+[2:23] have
+[2:23] built many more natural gas power plants
+[2:26] and taking coal plants off of line
+[2:29] coal makes more co2 per unit energy than
+[2:31] natural gas
+[2:32] that's great wind has gone up by a
+[2:35] factor of 10
+[2:36] that's impressive ethanol biodiesel up
+[2:39] by a factor of four
+[2:41] and solar energy by a factor of 15. and
+[2:44] you say
+[2:44] wow that was great 13 years from now
+[2:46] let's do those same percentages we're
+[2:48] really cooking
+[2:50] yeah let's compare five years ago
+[2:53] to today you can see the wind
+[2:56] progression has slowed down
+[2:58] dramatically and the solar has
+[3:01] as well so
+[3:05] if we're thinking about energy there's
+[3:08] one thing here that's been pretty
+[3:10] constant
+[3:11] nuclear power and it makes 20 percent of
+[3:14] our electricity
+[3:15] and it makes no co2 so why don't we just
+[3:19] use
+[3:19] more of this we don't depend on the wind
+[3:21] blowing or it being daytime
+[3:24] or you we already use on ethanol
+[3:26] something like 40
+[3:28] of our corn so
+[3:31] what are the objections to nuclear power
+[3:35] okay and i bet you know them i bet you
+[3:38] know
+[3:38] if you just think in your mind you'd say
+[3:40] ah radiation
+[3:42] aka simpsons we're all gonna end up with
+[3:45] three eyes
+[3:46] all right accidents oh my god they could
+[3:50] melt down and blow up like atom bombs
+[3:53] and and
+[3:54] that that would be unmitigated disaster
+[3:57] and wastes the wastes are there forever
+[4:01] there's no place to safely put them we
+[4:03] are hurting future generations like
+[4:06] yours these are the myths
+[4:10] and in the rest of this talk i'm going
+[4:11] to try to explain that
+[4:13] there are objections to nuclear power
+[4:15] predominantly on the economic side
+[4:17] but they're really not these
+[4:20] so let's start off and give you a quiz
+[4:24] all right compared to background levels
+[4:27] how much radiation is given off by a
+[4:30] nuclear power plant
+[4:31] during normal operation all right got
+[4:34] some answers there
+[4:35] think of one in your mind
+[4:40] answer is a all of the waste
+[4:43] all of the radioactive material is
+[4:45] contained
+[4:47] and extremely well shielded a coal power
+[4:50] plant gives off some radiation not much
+[4:52] not much to worry about at all all right
+[4:55] just because there's some
+[4:57] uranium thorium other radioactive
+[4:59] materials and small amounts
+[5:00] in the coal so
+[5:04] let me talk a little bit more about
+[5:06] radiation
+[5:08] and i brought here a
+[5:12] geiger counter all right handheld geiger
+[5:15] counter i'm going to turn it on
+[5:19] all right and
+[5:22] you can hear some clicks i've got this
+[5:24] by my microphone
+[5:26] you hear that and you can see if you
+[5:30] could and
+[5:30] zoom in maybe but you could see that the
+[5:32] meter is moving
+[5:34] i'm not particularly radioactive more
+[5:37] than the next person
+[5:38] but this is background
+[5:42] we always live in the world
+[5:45] in a bath of ionizing radiation
+[5:49] and so what you really need to do if
+[5:52] you're worried about radiation
+[5:55] is compare it to background levels
+[5:59] 15 000 gamma rays go through you every
+[6:02] second
+[6:03] has nothing to do with nuclear power or
+[6:05] other things i
+[6:06] realize you still hear those clicks and
+[6:08] maybe it's disconcerting
+[6:10] i'll turn it off but we are
+[6:14] bathed by radiation and there's a
+[6:17] number for it miliram
+[6:20] 300 milligram per year naturally
+[6:23] and you know if you live in denver
+[6:26] colorado i pick out denver not because
+[6:28] of something bad about denver
+[6:30] happens to be the mile high city right
+[6:33] the elevation of denver is 5280 feet
+[6:38] all right and because of that
+[6:41] there's less atmosphere there compared
+[6:44] to us down here in champaign at 740 feet
+[6:48] right so we have a lot more shielding it
+[6:51] knocks
+[6:52] out right it knocks out that radiation
+[6:55] this extra atmosphere or if you fly in a
+[6:59] plane up here at 30 thousand feet or
+[7:02] more
+[7:03] you get even more radiation does it kill
+[7:06] you no
+[7:07] you can measure it though all right
+[7:10] power plants have no radioactive
+[7:13] emissions
+[7:14] and even an accident like three mile
+[7:17] island
+[7:18] the worst accident in the united states
+[7:20] gave people only
+[7:22] one and a half milligram extra that's
+[7:24] the amount when you get
+[7:26] one transcontinental flight
+[7:31] so what about
+[7:34] accidents all right so that's going to
+[7:37] be
+[7:38] another topic and of course there have
+[7:40] been very well publicized
+[7:43] accidents in the world and
+[7:46] probably the absolute worst one ever
+[7:50] was a chernobyl power plant
+[7:53] but it can't happen here and there are
+[7:56] two
+[7:57] very good reasons and the first one of
+[8:01] those
+[8:02] is containment all right
+[8:05] containment building
+[8:09] you see a containment building
+[8:12] is around all of the reactors not just
+[8:15] in the united states but in japan
+[8:18] in actually everywhere except for
+[8:21] the former soviet union right
+[8:25] and these containment buildings are
+[8:28] massive
+[8:29] they're expensive they're big and
+[8:32] they're in place
+[8:33] before anything goes wrong
+[8:37] and even before 9 11
+[8:40] the safety criteria was if a jet
+[8:43] airplane crashes into them
+[8:45] they don't break now they never imagined
+[8:47] someone would intentionally crash an
+[8:49] airliner into this
+[8:51] they thought maybe an engine would fall
+[8:52] off and the engine would go hurtling in
+[8:55] okay they're made in a dome-like
+[8:58] structure right three feet thick of
+[9:00] reinforced concrete
+[9:02] inside of that a five-eighths inch steel
+[9:05] layer
+[9:05] these things are not going to break
+[9:10] chernobyl did not have a containment
+[9:12] building around it
+[9:13] and therefore when things went wrong
+[9:15] inside they got out
+[9:19] things go wrong in reactors in the rest
+[9:21] of the world
+[9:22] they don't get out now
+[9:26] just to prove how this works i'm going
+[9:29] to show you
+[9:29] a short movie it's got some german
+[9:32] subtitles even better for my european
+[9:34] audience
+[9:35] of a plane crashing in to a containment
+[9:38] building
+[9:42] okay this is an f4 phantom jet
+[9:45] all right and it's on a track because
+[9:47] otherwise it would take off
+[9:49] and they are actually going to propel
+[9:51] this to 500
+[9:53] miles per hour and it will hit a section
+[9:56] of a containment building
+[9:58] wall i love blowing things up and this
+[10:03] would be so
+[10:04] fun now that's the block right there
+[10:07] and you'll see the tip of the wing goes
+[10:09] past that's not slicing the block
+[10:11] the block is actually perfectly fine
+[10:14] from this the wingtip goes through not
+[10:18] through the block just over the edge of
+[10:20] the block okay
+[10:22] but the rest of the block is fine sure
+[10:24] some scorch marks
+[10:26] the plane is atomized but you can really
+[10:30] build a structure that can stand up to
+[10:32] that type
+[10:33] of punishment now that was number one
+[10:38] we have containment buildings chernobyl
+[10:40] did not there's a second reason
+[10:43] okay our reactors are moderated
+[10:46] and cooled by the same water the water
+[10:49] leaks out
+[10:50] boils away the nuclear reaction
+[10:53] stops the chernobyl reactor was cooled
+[10:57] by water after all you turn water into
+[10:59] steam
+[11:00] make electricity but it was moderated by
+[11:04] blocks
+[11:04] of carbon now
+[11:08] let me explain this in a little more
+[11:10] detail right you're going to get a
+[11:11] little bit
+[11:12] of a nuclear physics lesson here all
+[11:15] right
+[11:15] we're going to have a neutron that's
+[11:18] what this is right here
+[11:19] this is a neutron a blue dot and it's
+[11:22] going to crash into
+[11:23] some type of fissile material say u-235
+[11:28] right so it does this and it gets
+[11:31] absorbed
+[11:32] so right now this becomes u236
+[11:36] which is unstable all right
+[11:39] so it's kind of shaking around
+[11:42] and it may fission split
+[11:46] we get fission products okay
+[11:49] and there are a variety of things they
+[11:51] end up being the high level nuclear
+[11:54] wastes
+[11:54] and you also get three neutrons
+[11:59] right not every time you get three right
+[12:02] it's uh
+[12:02] on average something like i don't know
+[12:05] somewhere between two and three
+[12:06] right those are more neutrons and these
+[12:09] neutrons
+[12:10] are going really fast
+[12:13] all right the neutrons are really moving
+[12:19] if i put this in perspective
+[12:25] here is a graph of the chance of
+[12:27] fissioning
+[12:28] happening and it's a log graph if i look
+[12:31] on this vertical axis each of those
+[12:33] marks is a factor of 10
+[12:35] and here is the energy of the neutron
+[12:38] those neutrons that came
+[12:39] out of the fission reaction they were
+[12:41] here at a million ev
+[12:44] okay they're created at this energy if
+[12:46] you look across
+[12:47] at the chance of fissioning it's pretty
+[12:49] low
+[12:50] right it says 1 there 10 to the 0. but
+[12:53] if i slow them down to here to thermal
+[12:56] energies
+[12:57] that chance of fissioning is a thousand
+[13:00] times higher
+[13:01] so to get a nuclear reactor to work you
+[13:04] have to moderate
+[13:06] that's why you use a moderator it means
+[13:08] you have to slow
+[13:10] down the neutrons otherwise you just
+[13:13] can't sustain a fission reaction
+[13:15] so you've got to slow them down
+[13:19] so what do we do it with well
+[13:22] fast neutrons are produced but it's
+[13:25] slow ones that cause the fissions right
+[13:29] and you have a couple choices of what
+[13:32] you could use
+[13:33] to slow down neutrons all right
+[13:36] you can slow down neutrons with blocks
+[13:38] of graphite
+[13:40] okay neutron could come and hit here
+[13:43] or you could slow them down with water
+[13:46] all right there has to be a moderator
+[13:49] there has to be
+[13:49] something that slows down the neutrons
+[13:58] now we also need water
+[14:01] to cool the reactor right this is the
+[14:04] water that turns into steam that turns
+[14:06] the turbine that runs the generator that
+[14:08] makes electricity
+[14:09] all right and you need that so it won't
+[14:11] overheat
+[14:13] but if you use the same water for both
+[14:17] all right then a meltdown is physically
+[14:21] impossible right here's the water
+[14:24] and if my neutron was coming through say
+[14:27] this little bottle caps my neutron
+[14:29] right and i'm pouring it and i'm hitting
+[14:31] the water
+[14:32] that fast neutrons hitting the water
+[14:34] right that
+[14:35] is stopping it it's slowing it now
+[14:39] this neutron could also hit the graphite
+[14:43] all right that will slow it down too
+[14:46] but this is our coolant and if you think
+[14:49] about this
+[14:50] let's say someone uh lets all the water
+[14:52] leak out
+[14:55] maybe there's an earthquake maybe there
+[14:57] was a mistake a break in the color line
+[15:00] or someone turned it off
+[15:02] this neutron has nothing to slow down
+[15:04] with anymore
+[15:06] it will keep going it will stay a fast
+[15:09] neutron
+[15:10] and that means the chain reaction will
+[15:13] stop at chernobyl you still
+[15:17] always had the graphite even though the
+[15:19] cooling water
+[15:20] was empty and that meant the neutrons
+[15:23] could slow down
+[15:25] and the chain reaction would continue
+[15:32] so can a nuclear power plant explode
+[15:35] like a nuclear bomb
+[15:36] under the right circumstances
+[15:40] think about this talked about the
+[15:43] reaction turning off
+[15:44] but is there something you could do to
+[15:47] make it
+[15:48] explode like an atom bomb
+[15:51] [Music]
+[15:53] 100 billion 100 million 100 000 one in
+[15:55] 10 000
+[15:56] or no it's physically impossible
+[16:01] and that's the answer we've talked about
+[16:04] moderation
+[16:05] of why chernobyl can't happen here
+[16:08] but this is yet another safety feature
+[16:11] people don't recognize which is
+[16:12] even true in chernobyl okay
+[16:16] you see to make a bomb
+[16:19] you need the fissile isotope right the
+[16:23] one that can fission
+[16:24] to be ninety percent
+[16:28] and to make a reactor you only need it
+[16:30] to be three percent
+[16:32] and indeed at both chernobyl and the
+[16:35] reactors in the west
+[16:37] that percentage is about three percent
+[16:40] you have to enrich it right in the
+[16:44] ground uranium starts out
+[16:46] point seven percent u235 so you need a
+[16:48] big enrichment plant
+[16:50] that's why there's always controversies
+[16:52] over companies or machines or
+[16:55] or countries making enrichment because
+[16:58] they could enrich it all the way up the
+[16:59] bomb level
+[17:01] finding uranium isn't that hard so
+[17:05] if we have to have 90 percent
+[17:08] but a reactor is only 3 percent
+[17:11] uranium-235
+[17:13] i don't care how hot it gets i don't
+[17:14] care if the reaction keeps going
+[17:17] it will keep going and make heat as
+[17:20] chernobyl did
+[17:21] but it will not blow up like
+[17:24] an atom bomb all right so
+[17:28] if we have graphite right and it's going
+[17:30] to get very hot
+[17:33] and we have water which could decompose
+[17:34] into hydrogen while you have something
+[17:36] much more
+[17:37] like a chemical explosion you know
+[17:40] like one of these and since you don't
+[17:43] have a containment building
+[17:45] what we get is a
+[17:48] actual bang
+[17:53] like that
+[17:56] explosion of chernobyl was an ordinary
+[17:59] one like
+[18:00] dynamite would cause and
+[18:03] indeed if we look at the pictures of it
+[18:05] right afterwards
+[18:06] you can see that no containment building
+[18:09] and you've got a big hole where the
+[18:12] reactor was and that means the fission
+[18:14] products
+[18:14] went up in the air and around europe and
+[18:18] those are the high level wastes
+[18:20] there's another picture right after the
+[18:22] accident by the way
+[18:24] this other side there's another nuclear
+[18:26] reactor here it kept going
+[18:28] this is not a nuclear explosion so it
+[18:30] would be like glass
+[18:32] that was an atom bomb now what they did
+[18:36] in the former soviet union is that they
+[18:39] built a containment building
+[18:41] afterwards all right much better to have
+[18:45] at first
+[18:46] we had it first we wouldn't be talking
+[18:48] about chernobyl now
+[18:51] now you might say okay well there's
+[18:53] other reactor accidents
+[18:55] fukushima was in the west what about
+[18:57] that one
+[18:59] well remember the disaster
+[19:03] came from a giant
+[19:06] tsunami an earthquake a magnitude 9
+[19:10] earthquake with a 40-foot wall of water
+[19:14] and those were beyond the design
+[19:15] considerations they didn't think they'd
+[19:17] have that big they had a
+[19:18] sea wall up to protect the generators i
+[19:21] don't know
+[19:22] 30 some feet not enough for that wave
+[19:24] right
+[19:26] and actually even though that happened
+[19:28] the reactor
+[19:30] defense systems worked as planned
+[19:34] the problem is that look that's a ship
+[19:37] on the ground
+[19:38] right this tidal wave and disaster
+[19:42] and earthquake killed 18 000 people
+[19:47] the nuclear plant killed no one
+[19:51] now what about uh
+[19:55] the explosions you heard about at
+[19:57] fukushima
+[19:58] well there are panels on the top of it
+[20:01] called blast panels
+[20:03] right in case it collected hydrogen up
+[20:05] here and it did they're supposed to
+[20:07] blast away
+[20:08] and they did the containment building
+[20:11] is this thick area here this three foot
+[20:14] thick
+[20:15] concrete around it reinforced they had a
+[20:18] containment building the containment
+[20:19] building survived
+[20:20] the earthquake right there's a picture
+[20:22] of a person down there to give you a
+[20:24] sense of scale
+[20:27] the thing though is that the spent fuel
+[20:30] the fuel that they've already taken out
+[20:32] of the reactor
+[20:33] right to ultimately go and dispose of
+[20:36] is in a swimming pool you use swimming
+[20:38] pools to protect against the
+[20:40] radiation exposure right because you
+[20:42] would lift
+[20:43] out in a crane and you take that's the
+[20:45] crane you take it apart and you put it
+[20:47] down here
+[20:48] and that's suspend fuel there's a couple
+[20:50] problems with this
+[20:52] one is it's way above ground level
+[20:55] okay and that needs to contain water
+[20:58] and it's outside of the containment
+[21:01] building
+[21:05] so what happens is
+[21:08] because the first line of defense
+[21:12] was back up generators okay
+[21:16] all right back up generators to make
+[21:18] electricity to keep the pumps going
+[21:21] right and you want the pumps going
+[21:23] because they have to keep that spent
+[21:24] fuel
+[21:25] under water and the waves crashed over
+[21:30] right and uh wiped them out
+[21:33] but there's a second backup there are
+[21:35] batteries
+[21:36] right because we need to run electricity
+[21:38] to run pumps
+[21:40] and those batteries you know six hours
+[21:43] wow that should be a long time in six
+[21:45] hours we should be able to get
+[21:46] a truck over there we should be able to
+[21:48] get either backup batteries or we should
+[21:50] be able to get a generator online
+[21:53] but not if you have an unmitigated
+[21:56] disaster of a tidal wave and earthquake
+[21:58] wiping out the local population
+[22:01] and all the roads so eventually the
+[22:03] batteries
+[22:05] died away and then the spent fuel gets
+[22:09] uncovered
+[22:10] it warms up it's not a nuclear explosion
+[22:13] it evolves hydrogen
+[22:14] right and the spent fuel
+[22:18] does have radioactive material in it
+[22:20] when it gets too hot
+[22:21] and radiation is released
+[22:24] and now we come back to this question
+[22:27] about
+[22:27] magnitudes of release people were
+[22:31] evacuated
+[22:32] except for the workers at the plant who
+[22:34] were all monitored
+[22:36] the dose to the public was low by the
+[22:39] comparisons of what you get
+[22:40] under normal background and yes
+[22:43] it messed up miles from the plant
+[22:47] which are being cleaned up
+[22:52] differences between fukushima and other
+[22:55] reactors in the united states or other
+[22:57] places in the world
+[22:59] first it was pretty old plant about 40
+[23:01] years old at the time of the accident
+[23:05] and one of the things that caused those
+[23:07] blast panels to go off and the
+[23:09] radioactive material to be dispersed
+[23:11] were hydrogen explosions ever since
+[23:13] three mile island in the united states
+[23:16] our plants have hydrogen absorbers to
+[23:18] guard against that particular
+[23:19] accident scenario but i think the most
+[23:23] important thing
+[23:24] is that new plants since the year 2000
+[23:28] are called generation 3 and they're
+[23:31] passively
+[23:32] safe which means i needed both of these
+[23:35] things
+[23:36] to pump water right i needed these
+[23:40] to pump water onto
+[23:44] the waste fuel or to pump water
+[23:48] into other varieties of cooling cooling
+[23:51] the current fuel
+[23:53] in the generation 3 reactor i don't
+[23:57] need to pump water i have walk away
+[24:01] safety natural convection
+[24:04] hot air rising cool air falling what you
+[24:07] can't stop
+[24:08] is enough to be able to keep
+[24:11] those reactors cool or their waste fuel
+[24:14] cool
+[24:16] etc
+[24:20] so now let's talk about the third
+[24:23] myth wastes nuclear wastes
+[24:27] i have another question for you how much
+[24:30] high level nuclear waste has been
+[24:32] produced in the u.s
+[24:34] in the last 60 years maybe i should say
+[24:36] 63 years
+[24:37] our first commercial power plant was the
+[24:40] year i was born
+[24:41] 1958 right so
+[24:44] 63 years ago enough to fill up a
+[24:48] mountain a town
+[24:49] a large building a big room
+[24:53] or none at all the answer is not none at
+[24:55] all we do have high level nuclear waste
+[24:58] it's the fission products
+[25:00] but amazingly you don't make that much
+[25:03] of them
+[25:05] if you only took out the fission
+[25:07] products the high-level
+[25:09] long-lived nuclear waste would be enough
+[25:12] to fill up a big room
+[25:15] now the waste of the things the uranium
+[25:18] fell into it is true that those neutrons
+[25:22] go and make the reactor vessel itself
+[25:24] radioactive we call those low-level
+[25:27] nuclear wastes they typically have very
+[25:29] low
+[25:30] half-life short half-lives so they would
+[25:32] decay quickly
+[25:34] but the stuff that uranium was
+[25:37] can be much longer half-lives
+[25:41] and it can actually have some
+[25:44] forms of not just the things you split
+[25:47] the uranium into
+[25:48] but if you added that neutron and then
+[25:50] added another neutron before it
+[25:52] fissioned
+[25:52] you get things heavier than uranium and
+[25:55] those can have very long lifetimes
+[25:58] here's the key though you don't make
+[26:01] much
+[26:02] all right got my little uh my little
+[26:05] table here with the cardboard box
+[26:09] the amount of waste made
+[26:12] in one plant in one year
+[26:16] fits under a chair
+[26:19] right now that's not a chair you want to
+[26:21] sit on okay or being here
+[26:24] but that's the magnitude and the other
+[26:26] thing
+[26:27] is that they're in solid form all right
+[26:29] they're not
+[26:30] made out of radioactive green goo
+[26:34] that's going to go um you know turn
+[26:37] turtles into ninja warriors
+[26:40] and you could store it in a dry mountain
+[26:45] or probably much more cost effectively
+[26:47] just
+[26:48] in a big dry concrete block
+[26:51] next to where they were made and you
+[26:54] might say oh how can you be sure to
+[26:56] store them how can you make sure nothing
+[26:58] gets out well
+[26:59] pretty straightforwardly let's take a
+[27:01] canister and we fill the canister with
+[27:03] grout that's
+[27:05] concrete before you add the water so if
+[27:07] someday somehow some water leaked in it
+[27:09] would solidify anyway
+[27:10] you make it with stainless steel you
+[27:12] line it with all the right types of
+[27:15] materials
+[27:16] okay then you dig holes in solid rock
+[27:21] right and you make sure all those holes
+[27:23] are like a thousand
+[27:25] feet below the surface and another
+[27:27] thousand feet above the water table
+[27:30] and you do this in a stable mountain in
+[27:33] a desert
+[27:35] no rain no erosion no earthquakes this
+[27:38] is a stable mountain it's called
+[27:40] yucca mountain that was the plan outside
+[27:42] of
+[27:44] of nevada near the nuclear
+[27:48] test site the place where we used to
+[27:50] blow up bombs underground with
+[27:52] no containment around them okay
+[27:55] and this was the plan now
+[27:58] this plan hasn't really happened in part
+[28:01] because it's very expensive
+[28:03] you can take those wastes they're made
+[28:06] at a nuclear power plant
+[28:07] they're already there even if the
+[28:10] plant's been operating
+[28:11] 60 years or 50 years all its waste is
+[28:14] still there because
+[28:15] not a lot of volume and you could put it
+[28:17] in a big
+[28:18] giant concrete block okay
+[28:22] big block outside the power plant
+[28:26] right and inside here you've got your
+[28:28] waste and you can put
+[28:30] monitors all around this and monitors
+[28:32] everywhere else
+[28:33] right and and you could check on these
+[28:36] monitors and make sure
+[28:38] that you aren't seeing any radioactivity
+[28:41] levels
+[28:41] you can come right up with your handheld
+[28:43] geiger counter and be a background
+[28:46] and this stuff is called dry cask
+[28:49] storage which is probably makes a lot
+[28:53] more sense
+[28:55] sometimes some of these fission products
+[28:56] in here in future generations might be
+[28:59] considered valuable
+[29:00] you might want to get to them okay
+[29:04] but in some manner either someday you
+[29:08] need to move them or you want right away
+[29:10] to move them to this mountain
+[29:12] the question is how do you get them
+[29:15] there
+[29:16] and
+[29:20] it's really safe to get them there and
+[29:22] you might say oh i don't believe that
+[29:24] that truck's going to crash there's
+[29:25] accidents all the time
+[29:27] we're going to radiate my town we better
+[29:29] pass special rules that say you can't
+[29:31] put nuclear
+[29:32] materials through my town but um
+[29:36] i got a video here that was done and
+[29:39] it's kind of fun and i
+[29:40] have a feeling it it might convince you
+[29:43] and so let's go to the videotape
+[29:48] all right now this was done actually on
+[29:50] real imovie film and this was from the
+[29:52] late
+[29:53] 70s as you can probably tell from the
+[29:55] haircuts which look an awful lot like
+[29:57] my haircut for the same reason and here
+[30:00] is a spent
+[30:02] fuel cask and we move them around
+[30:05] on open flatbed trucks all right
+[30:08] and why open trucks well
+[30:11] because you have a chase car going
+[30:13] behind them and if it somehow
+[30:14] falls off you want to know
+[30:19] the government already does this right
+[30:21] because we have nuclear waste made
+[30:23] from when we have nuclear weapons and we
+[30:26] manufacture nuclear weapons for a long
+[30:28] time
+[30:29] so they want to make sure that this type
+[30:32] of
+[30:33] storage isn't going to break so they did
+[30:35] computer models but no one really trusts
+[30:37] computer models i know i'm an
+[30:38] experimentalist
+[30:40] all right so let's make a real one and
+[30:42] let's
+[30:43] put monitors all over it and then let's
+[30:45] put it on truck
+[30:46] and strap some rocket engines on the
+[30:49] back of the truck
+[30:50] and crash the truck into a giant cement
+[30:54] block
+[30:57] without a driver okay here it is in slow
+[31:00] motion
+[31:01] that's why you don't want a head-on
+[31:02] collision with a truck
+[31:07] now it withstand so little damage
+[31:10] that they said ah let's do it another
+[31:12] truck this time going 80 miles an hour
+[31:14] runaway truck oh well uh that's
+[31:17] a lot more impact remember mv squared
+[31:19] right
+[31:20] all right and that looks pretty bad
+[31:22] until you realize that's part of the
+[31:24] truck
+[31:25] a couple dents no loss of integrity
+[31:30] but just wait what if the
+[31:33] after crashing it landed on a railroad
+[31:36] track
+[31:36] okay and now we can take a rocket
+[31:38] propelled freight train locomotive
+[31:41] and have it crash into it
+[31:45] okay um then few nicks and scrapes
+[31:49] no leaks no loss of pressure
+[31:52] sometimes we move these things by rail
+[31:55] if you move them by rail
+[31:57] well then the rail car could somehow
+[32:00] crash
+[32:03] and you know what maybe an airplane had
+[32:06] recently crashed so there it was
+[32:08] in a pool of jet fuel
+[32:11] okay so let's take our crash railroad
+[32:13] car with the fuel cask
+[32:15] in a pool of jet fuel what brought down
+[32:18] the twin towers
+[32:20] wasn't the impact of the plane it was
+[32:22] the burning from the jet fuel
+[32:24] so we'll have an hour and a half of jet
+[32:27] fuel
+[32:28] fire not exactly sure why the fuel
+[32:32] wouldn't have just leaked into the
+[32:33] ground but
+[32:35] could have been over a swimming pool all
+[32:36] right and
+[32:38] we do this and
+[32:41] even after all of this
+[32:44] our storage container did not leak did
+[32:48] not lose
+[32:48] pressure and was still intact
+[32:55] right there
+[33:00] so in the first part of the conclusion
+[33:06] nuclear power is expensive to build but
+[33:09] it's not dangerous
+[33:10] to the public and the common objections
+[33:14] radiation accidents wastes
+[33:18] exist predominantly because the
+[33:20] population isn't
+[33:21] educated on the subject
+[33:24] right when we talk about waste we should
+[33:27] talk about
+[33:28] waste in compared to other types of
+[33:30] wastes
+[33:32] particular the co2 from fossil fuel
+[33:37] you see i've got one more graph here for
+[33:39] you
+[33:40] energy use by country statistics lag
+[33:44] a little behind so i only have 2018.
+[33:48] and you notice that the us for the past
+[33:52] 14 15 years even longer than that
+[33:55] we've used about the same amount of
+[33:57] energy every year this is in quads
+[33:59] but the two biggest countries in the
+[34:01] world india and china
+[34:04] even in the last 14 years their energy
+[34:06] use has more than doubled
+[34:09] right because they have all these people
+[34:12] and if you wanted to get up to the same
+[34:14] standard of livings as in europe or
+[34:17] asia or other parts of the west
+[34:20] united states canada right here's the
+[34:22] other countries
+[34:23] you are going to have a larger energy
+[34:26] level
+[34:28] and you can see that in the last you
+[34:30] know
+[34:31] 15 years or so we've had a 33 percent
+[34:35] increase in energy
+[34:39] this is even more impressive if you look
+[34:41] at a graph
+[34:44] 600 quads or more in 2019 that's that
+[34:47] number way up here
+[34:49] and this is time right
+[34:54] and those colors you see right you got
+[34:57] coal
+[34:58] oil natural gas that's
+[35:01] that's the 85 worldwide
+[35:05] the red band right is uh
+[35:08] is nuclear and are
+[35:12] beloved and they are i do research on
+[35:14] them solar power
+[35:15] other things right there they're up
+[35:17] there in the in the small levels
+[35:20] so if we are going to combat
+[35:23] and not use fossil fuels for climate or
+[35:26] global warming concerns
+[35:28] or other health concerns we're going to
+[35:30] need everything we've got here folks
+[35:32] all right so my last conclusion is
+[35:37] we're going to need nuclear
+[35:40] thank you very much and that's what you
+[35:43] need to know
+[35:45] about dispelling the myths of nuclear
+[35:48] power

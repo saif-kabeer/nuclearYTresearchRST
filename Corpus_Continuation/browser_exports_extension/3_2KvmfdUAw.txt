@@ -1,0 +1,1764 @@
+YouTube transcript
+Video ID: 3_2KvmfdUAw
+Language: en
+Captions: auto-generated
+Retrieved with: youtube-transcript-api (caption track, not the browser transcript panel)
+Tracks: en(asr)
+
+[0:01] good afternoon my name is Claudio
+[0:04] canizaris I'm a professor
+[0:06] at electrical computer engineering
+[0:07] department and I'm the executive
+[0:09] director of the Waterloo Institute for
+[0:11] sustainable energy
+[0:12] wise which is hosting this event
+[0:14] together with the office of research
+[0:16] we're welcome we're happy to welcome our
+[0:19] colleagues from
+[0:21] CNL
+[0:22] before I start let me make a territorial
+[0:26] acknowledgment as required University of
+[0:28] Waterloo acknowledges that much of our
+[0:30] work takes place on the traditional
+[0:31] territory of the neutral anishinabi and
+[0:37] people sorry about that our main campus
+[0:40] is situated in the haldimad track the
+[0:43] land granted to the Six Nations that
+[0:45] includes six miles on each side of the
+[0:47] Grand River
+[0:48] our active work towards the
+[0:50] reconciliation takes place across our
+[0:52] campuses through research learning
+[0:54] teaching and community building and is
+[0:56] centralized within the office of
+[0:57] indigenous relations
+[0:59] in fact we have within wise we have a an
+[1:03] initiative basically dealing with access
+[1:06] to energy
+[1:08] ambika is with us which is running this
+[1:11] this group or these initiative which
+[1:15] focuses precisely on remote a good part
+[1:17] of it we're focusing remote community so
+[1:19] we are very active in this particular
+[1:20] area
+[1:21] so
+[1:22] without further Ado let me introduce our
+[1:25] speaker thank you for being here looking
+[1:27] forward to your presentation a very
+[1:29] timely topic yeah lead cnl's Advanced
+[1:33] reactors record
+[1:35] uh Ali has been with CNL for over 12
+[1:38] years serving in various Technical and
+[1:40] management roles in the science and
+[1:42] Technical Mission and corporate office
+[1:44] as head of directorate Advanced reactors
+[1:48] he leads both the stuff
+[1:50] and programs undertaking research
+[1:53] crucial to speed the bill speed
+[1:54] development and deployment of advanced
+[1:57] and small modular reactors in Canada
+[2:00] Ali leads up diverse team executing on
+[2:03] cnl's clean energy Vision including
+[2:05] serving Federal clients developing new
+[2:07] commercials and T opportunities and
+[2:10] providing support for the SMR deployment
+[2:13] project at CNL
+[2:17] his team has also the Battle of cnl's
+[2:21] clean energy demonstration Innovation
+[2:22] and research
+[2:25] c-e-d-i-r initiative to advance the
+[2:28] technological Readiness of low carbon
+[2:30] hybrid Energy Systems and help meet
+[2:31] Canada's
+[2:32] Canada's Net Zero goals in which we are
+[2:35] all involved one way or another he
+[2:38] currently represents General and Canada
+[2:40] on a number of domestic and
+[2:41] international working groups and
+[2:43] committees holds a master's degree in
+[2:45] aerospace engineering engineering and is
+[2:47] a professional engineer in Ontario
+[2:49] you'll be talking about as you can see
+[2:51] here nuclear energy for sustainable in
+[2:54] the future is more modular and advanced
+[2:56] reactor which is a very timely topic
+[2:57] thank you for being here thank you for
+[2:59] agreeing to make this presentation thank
+[3:01] you Lord is yours
+[3:04] thank you Claudio
+[3:08] okay thank you very much for joining the
+[3:10] talk today uh as Claudio said that the
+[3:14] title is nuclear energy for sustainable
+[3:16] future
+[3:18] small modular and advanced reactors and
+[3:21] so my hope with this talk is to impart a
+[3:24] little bit of a current state of the
+[3:26] world in terms of what's going on in
+[3:28] Canada with smrs and advanced reactors
+[3:31] and uh and explain why I think that
+[3:33] that's really a crucial piece of a
+[3:36] sustainable energy future
+[3:40] so before I jump into my agenda I do
+[3:45] want to kind of note that the premise of
+[3:47] this talk is really that energy is a
+[3:49] core fundamental requirement for modern
+[3:51] society and for full human flourishing
+[3:55] and so of course we're all looking for
+[3:57] opportunities to find efficiencies which
+[3:59] is really important but the reality is
+[4:02] there's an enormous need for energy
+[4:04] that's more sustainable than what we
+[4:06] currently use and I'm going to dive in
+[4:09] to show you uh what I think
+[4:12] nuclear energy can do to contribute to
+[4:14] that sustainable energy future
+[4:19] so I'm going to start with a just a
+[4:21] primer on on what is sort of nuclear
+[4:23] energy to make sure we're all at the
+[4:25] same level and then I'm going to dive
+[4:28] into some details on what's going on in
+[4:30] the landscape in Canada in particular
+[4:33] around small modular and advanced
+[4:35] reactors
+[4:36] some musings on on what I would say are
+[4:39] the most important advantages and some
+[4:42] perceived limitations for a new nuclear
+[4:44] in Canada and around the world and then
+[4:48] for the the sort of second half of my
+[4:50] talk I'm going to really dive into more
+[4:52] detail on what we're doing at Canadian
+[4:54] nuclear Laboratories in this space and
+[4:58] before I I continue I do want to make it
+[5:00] very clear CNL is Canada's national
+[5:02] nuclear laboratory and we're not
+[5:04] designing a specific
+[5:07] reactor our function is as a National
+[5:10] Lab is to really support industry and to
+[5:14] support the needs of the federal
+[5:16] government and provide that expertise so
+[5:19] we're working with many different
+[5:20] vendors many different utilities to do
+[5:23] this
+[5:27] so right to the very basics of course
+[5:29] when we're talking about nuclear power
+[5:30] we're really focusing in here on fission
+[5:33] power and this is the process of
+[5:37] visioning large atoms typically
+[5:40] uranium-235 is a thistle fissile atom
+[5:44] bombarded with a neutron splits apart
+[5:47] producing a little bit of heat and a few
+[5:50] neutrons and the role of a nuclear
+[5:53] reactor is to harness this reaction to
+[5:55] produce heat that can be then harnessed
+[5:57] to produce electricity or can use that
+[5:59] thermal heat directly so the cartoon
+[6:01] here is a cutaway of a can-do style
+[6:05] nuclear plant with fuel here up in the
+[6:08] core region
+[6:10] and you can see uh
+[6:12] really other than that core component
+[6:15] the rest of this power plant is
+[6:17] essentially the same as any thermal
+[6:18] power plant coal plant or natural gas
+[6:21] you use the heat from that core to boil
+[6:25] water produce Steam and the rest is very
+[6:27] similar
+[6:31] so then the recipe for a nuclear reactor
+[6:33] you need a few key ingredients you need
+[6:36] fuel typically that's uranium but it
+[6:39] could be plutonium and thorium a
+[6:41] moderator that's to slow neutrons down
+[6:44] in a thermal reactor and increase the
+[6:46] chances that they'll interact and create
+[6:48] that that
+[6:50] fission reaction typically it's water it
+[6:53] could be graphite in the moderator you
+[6:56] need a coolant to extract heat from the
+[6:58] core again typically water but it could
+[7:00] be other things and we'll talk more
+[7:02] about that and you need something to
+[7:04] control the rate of those reactions and
+[7:06] that's control rods with Neutron
+[7:09] absorbing materials like Boron or
+[7:11] cadmium
+[7:12] with that mix of different ingredients
+[7:14] you can make many different types of
+[7:16] reactors
+[7:18] I mentioned water reactors they very
+[7:20] much are the most prevalent technology
+[7:22] today for producing nuclear energy at
+[7:26] scale I looked up the the most recent
+[7:29] numbers and it's basically 95 percent of
+[7:31] the power reactors that are running
+[7:33] today are water cooled in one of these
+[7:35] three flavors pwrs bwrs or can-do
+[7:40] reactors also called pressurized heavy
+[7:42] water reactors and I think it's
+[7:44] something that everyone should be aware
+[7:46] of in Canada and something that I'm
+[7:48] particularly proud of that Canada is one
+[7:50] of a very small number of countries that
+[7:52] have produced their own domestic
+[7:54] industry with our own domestic design
+[7:57] a can-do reactor design
+[7:59] the novel thing there of course is is
+[8:01] using water but it's using heavy water
+[8:03] which is extremely efficient at slowing
+[8:05] down neutrons which allows a can-do
+[8:08] reactor to use natural uranium rather
+[8:09] than enriched uranium
+[8:11] overall out of the 400 some reactors in
+[8:14] the world today you know 95 percent are
+[8:17] water cooled and overall we see about 10
+[8:21] percent of the world's primary
+[8:23] electricity Supply being supplied by
+[8:25] nuclear this is a sizable fraction but
+[8:28] you know it's 10 of that overall Global
+[8:31] demand for electricity
+[8:36] so I'd like to introduce what an SMR is
+[8:39] is what it sounds like small modular
+[8:42] reactors small in the sense of up to
+[8:46] about 300 megawatts electric for context
+[8:49] that is about a third the size of a
+[8:53] large typical conventional water cooled
+[8:55] power reactor
+[8:57] it could be much smaller so in some
+[9:00] cases smrs go right down to what we call
+[9:02] Micro Reactor with a handful of
+[9:05] megawatts output
+[9:07] modular can refer to a couple of
+[9:09] different things modular in terms of how
+[9:12] the modules are created to be connected
+[9:15] together somewhat like Lego blocks to
+[9:17] produce these reactors that enables
+[9:19] Factory fabrication and lower cost
+[9:22] there's also a concept of modularity to
+[9:24] have multiple reactors at a given site
+[9:26] so you can add reactors as your power
+[9:28] demands grow
+[9:30] and these are reactors these are fission
+[9:32] reactors utilizing typically
+[9:35] uranium-based fuels
+[9:37] one of the key pieces to note about smrs
+[9:40] however is that they are right from
+[9:43] conception more meant to be more
+[9:45] versatile than a conventional plant with
+[9:49] applications including of course
+[9:51] electricity production but also the
+[9:53] potential to use heat from these
+[9:55] reactors to drive industrial processes
+[9:58] to be used to produce hydrogen or as
+[10:01] part of integrated energy systems or
+[10:04] hybrid Energy Systems
+[10:07] we were talking a little bit before the
+[10:08] lecture and one of the ideas here is of
+[10:11] course how do you couple these nuclear
+[10:13] technologies right from the beginning
+[10:14] with Renewables so they can work
+[10:16] together and you get more than the sum
+[10:18] of the parts
+[10:23] so what are Advanced reactors so
+[10:25] Advanced reactors uh is kind of a
+[10:28] nebulous term it can mean many things
+[10:30] effectively Advanced reactors
+[10:32] incorporate the latest Next Generation
+[10:34] designs and you can have water cooled
+[10:37] reactors that are deemed Advanced
+[10:39] reactors but usually when we talk about
+[10:41] Advanced reactors we're talking about
+[10:43] reactors that incorporate other coolants
+[10:46] other than water so these would be
+[10:48] molten salt reactors sodium fast
+[10:51] reactors or gas cooled reactors
+[10:56] there are many different concepts out
+[10:58] there that incorporate Innovative fuel
+[11:01] designs things like trisobase fuels or
+[11:04] molten salt fuels or the fuels actually
+[11:06] dissolved within the coolant salt all
+[11:09] typically include higher temperatures in
+[11:12] their designs this enables the use of
+[11:15] Fairly high temperature process heat
+[11:17] directly from these reactors to look to
+[11:20] decarbonize heavy industry
+[11:23] and in most cases these Concepts include
+[11:27] Innovative fuel cycles that contemplate
+[11:31] the potential for recycling and also
+[11:34] include the idea of fueling a reactor
+[11:37] that could last for perhaps
+[11:40] 5 10 or even in some cases 20 years
+[11:43] between refueling that contrasts against
+[11:46] existing light water reactors that would
+[11:49] typically be refueled in 18 to 24 month
+[11:52] range
+[11:53] Advanced reactors can be small they can
+[11:56] be large and I would point to the
+[11:59] generation 4 International Forum which
+[12:02] has been working on Advanced reactors
+[12:04] there are six internationally recognized
+[12:07] systems under Gen 4 that have been
+[12:10] worked for something like 20 years to
+[12:13] Define these systems more fully as
+[12:15] example cases and drive r d and
+[12:18] Innovation Canada is involved with three
+[12:21] of those six systems and CNL actually
+[12:23] sits on those committees collaborating
+[12:26] with other nuclear labs around the world
+[12:33] so in the landscape of reactors in
+[12:36] Canada today
+[12:37] before I kind of share the latest of
+[12:40] what's going on I do want to note that
+[12:42] time is is fairly short when it comes to
+[12:45] energy infrastructure
+[12:46] Canada has ambitious goals related to
+[12:49] Net Zero by 2050 and even more ambitious
+[12:53] goal of Net Zero electricity grid by
+[12:56] 2035.
+[12:57] uh in all the credible models that I've
+[13:00] seen on on how to achieve this
+[13:02] practically there's a need for extremely
+[13:05] rapid rollout of more electrical
+[13:09] generation capacity
+[13:11] something like two to three x two to
+[13:14] three times the amount of electricity to
+[13:17] be produced on the grid by 2050 to come
+[13:20] close to meeting these goals
+[13:21] that's driven in part by trying to
+[13:24] decarbonize the transport sector whether
+[13:26] that be through battery electric
+[13:28] vehicles or scaling up massive
+[13:31] production of hydrogen or other
+[13:32] synthetic clean fuels
+[13:34] and Industrial decarbonization is
+[13:36] another key driver here again needing
+[13:39] more electricity or more potential to
+[13:41] use direct process heat from Advanced
+[13:43] reactors or other sources
+[13:46] and I think the point of this is just to
+[13:48] say that no single technology is likely
+[13:50] to be able to achieve all of these goals
+[13:52] and so you really do need to throw
+[13:54] everything at the problem
+[13:57] including I think and I submit to you
+[14:00] Advanced reactors and small modular
+[14:02] reactors
+[14:03] the figure here on the the slide is from
+[14:06] the Canadian energy regulator and just
+[14:08] shows the current state today
+[14:10] electricity currently is about 17
+[14:12] percent of our our primary energy use in
+[14:15] Canada so that means that over 80
+[14:17] percent of what we use today comes from
+[14:19] other sources the large majority being
+[14:22] oil and natural gas
+[14:24] so
+[14:25] while we need to scale up electricity
+[14:27] production that's absolutely true we
+[14:29] also need to find ways to reduce the use
+[14:33] of these these other fuels and replace
+[14:36] what they're currently doing for us
+[14:38] which is in many cases heating our homes
+[14:40] heating our our schools and providing uh
+[14:45] fuel for our transportation fleets
+[14:48] and I think that smrs and advanced
+[14:50] reactors can play a key role here
+[14:54] so Canada uses many different forms of
+[14:56] energy we have different requirements on
+[14:59] this slide I'd like to kind of focus in
+[15:00] on three particular areas that I see as
+[15:04] areas that smrs and advanced reactors
+[15:06] could really contribute in
+[15:08] Northern Canada today there are
+[15:10] something like 200 communities that are
+[15:13] reliant on diesel fuel for their
+[15:15] electricity production
+[15:17] while these may not be the lead
+[15:19] application for micro smrs they
+[15:22] certainly have some potential to be
+[15:25] decarbonized through these advances
+[15:26] these are some of the more challenging
+[15:29] places to use Renewables in locations
+[15:32] that are dark for months at a time for
+[15:35] example but there's a real need to look
+[15:38] for opportunities to find Clean Energy
+[15:41] Solutions in these small communities and
+[15:45] so that's a driver for some of the
+[15:46] developments in the microreactor space
+[15:49] resource extraction Industries may be
+[15:52] more of a lead role to deploy smrs
+[15:54] these resource extraction Industries oil
+[15:58] sands mining sites
+[16:01] various mineral extraction sites utilize
+[16:04] a fairly substantial amount of
+[16:06] electricity and thermal power today
+[16:09] that's predominantly supplied by either
+[16:11] natural gas that's available nearby or
+[16:15] by diesel so again this is an
+[16:17] opportunity as far as a fairly
+[16:20] substantial Market here in Canada for
+[16:22] these Technologies smrs and advanced
+[16:25] reactors
+[16:26] I would point to one recent you know
+[16:29] example an analysis done looking at
+[16:32] Alberta's needs for thermal power in the
+[16:35] coming years to try to work towards
+[16:37] decarbonization and the estimates range
+[16:40] depending on the scenario but we're
+[16:42] talking into the
+[16:44] 30 40 gigawatts thermal capacity to be
+[16:48] able to generate the kinds of extraction
+[16:51] that is is required to supply the
+[16:54] feedstock that we get from the oil sands
+[16:56] for example to use that oil for other
+[16:58] other high value products
+[17:01] Pharmaceuticals Plastics and others that
+[17:03] are difficult to do otherwise
+[17:05] so there's an enormous need there and of
+[17:08] course low carbon energy that goes onto
+[17:10] our grid
+[17:11] every province is a little bit different
+[17:13] makeup of how they produce electricity
+[17:16] and uh
+[17:17] and energy today some are very lucky so
+[17:21] British Columbia and Manitoba for
+[17:23] example have enormous reserves of
+[17:25] hydroelectric power but there are other
+[17:28] jurisdictions that really have very few
+[17:30] options to decarbonize at scale
+[17:34] so example of Alberta and Saskatchewan
+[17:37] are currently very much reliant on
+[17:39] fossil fuels
+[17:42] larger grid enabled smrs perhaps up to
+[17:44] that 300 megawatt electric size are
+[17:48] actually very well sized to replace
+[17:50] Coal Fire generation
+[17:53] fit well within smaller grids so
+[17:55] gigawatt class reactors might be too big
+[17:58] for a place like Saskatchewan for
+[18:00] example all of Saskatchewan is about a
+[18:03] million people so it's a fairly diffuse
+[18:05] population with a few key centers and
+[18:09] they need a solution
+[18:11] to climate change as well
+[18:13] the other thing that I'd point to is uh
+[18:15] the emerging realization that even small
+[18:19] reactors may not be able to add up to
+[18:21] enough generation I think this starts
+[18:23] getting into the discussion around how
+[18:25] could we use larger reactors in a study
+[18:28] on decarbonization Pathways that was
+[18:30] released in December the ieso
+[18:33] independent electricity system operator
+[18:35] here in Ontario noted in their
+[18:38] decarbonization scenario
+[18:40] new nuclear up to around 18 gigawatts
+[18:43] electric would be required by 2050 to
+[18:45] reach those decarbonization goals for
+[18:47] Ontario that's larger than the current
+[18:50] Fleet of nuclear reactors that we have
+[18:52] in Ontario today just as an example it's
+[18:55] likely that smrs can play an important
+[18:57] part of that but you may need large
+[18:59] reactors as well
+[19:06] so there's been a lot of activity on
+[19:07] smrs over the last five plus years in
+[19:10] Canada try to give a little bit of a
+[19:13] tour of the different aspects here and
+[19:16] key players
+[19:18] um an SMR action plan was issued back in
+[19:21] 2020
+[19:22] uh this is that this link here
+[19:26] um this website summarizes uh over 100
+[19:30] different organizations
+[19:32] commitments and actions to move towards
+[19:34] deploying smrs in Canada last I checked
+[19:37] there's over 500 specific actions from
+[19:40] federal departments from provincial
+[19:43] Crown corporations and utilities from
+[19:46] private sector companies and from Labs
+[19:48] from uh from various different sections
+[19:52] of society who see smrs as an important
+[19:55] piece of the puzzle here
+[19:57] uh this was building on the SMR roadmap
+[20:00] that was issued back in 2018 and
+[20:02] Canada's actually seen internationally
+[20:04] as a real leader here the work that was
+[20:07] done and convened by the federal
+[20:09] government to bring stakeholders
+[20:11] together and talk through how would we
+[20:13] deploy these reactors how do we get the
+[20:15] right kind of
+[20:16] designs the sort of market-led approach
+[20:19] has has been a model that others in
+[20:22] international fora talk about and look
+[20:24] to Canada as a real leader in this space
+[20:28] the Canadian nuclear safety commission
+[20:30] cnsc that's the regulator for uh for
+[20:32] reactor technology and nuclear in Canada
+[20:34] they have a vendor design review process
+[20:37] this is a pre-licensing process but
+[20:40] there are already 12 SMR vendors that
+[20:42] are taking part of that process today
+[20:44] they're at various stages and that helps
+[20:47] those vendors confirm their designs or
+[20:49] meeting the intent of cnsc Regulation
+[20:51] CNC gets a chance to provide them
+[20:53] feedback before they enter into formal
+[20:56] design reviews
+[20:59] the industry is also a really active
+[21:01] participant here in smrs and advanced
+[21:03] reactors there are a lot of different
+[21:05] designs of smrs out there I think the
+[21:07] iaea compendium lists something like 100
+[21:10] different designs that exist in the
+[21:13] world today as I mentioned there's 12
+[21:14] that are active in Canada so the
+[21:17] industry has started talking about
+[21:18] reactors these new reactors in three
+[21:22] distinct streams to keep it a simpler
+[21:25] story to explain so stream one is grid
+[21:29] scale reactors these are the larger 300
+[21:32] megawatt electric type reactors and
+[21:35] Ontario power generation right now is
+[21:37] working towards an initial deployment of
+[21:39] one of these types of units they
+[21:41] announced that they will be building a
+[21:43] bwrx
+[21:45] 300 reactor this is by GE Hitachi that's
+[21:49] the the vendor uh their aim is to cite
+[21:52] that at the Darlington site and build
+[21:54] that get it on the grid later this
+[21:56] decade
+[21:57] and that will be the very first
+[21:58] implementation of a larger grid scale
+[22:01] SMR in Canada and one of the first in
+[22:03] the entire world really
+[22:06] Sask power based in Saskatchewan
+[22:09] has also announced that they're looking
+[22:11] at smrs to deploy in Saskatchewan and
+[22:14] they're looking to follow in the lead of
+[22:16] OPG and will make a decision later this
+[22:19] decade if they're going to move ahead if
+[22:21] they do they're looking at multiple
+[22:22] units in Saskatchewan using the bwrx 300
+[22:26] design
+[22:28] in stream 2 we get into some more
+[22:31] advanced reactor Concepts that
+[22:33] incorporate fuel Recycling and different
+[22:36] Innovative Concepts
+[22:39] this is really an exciting space New
+[22:41] Brunswick power is taking a real
+[22:43] leadership role here and are working
+[22:45] with two vendors multex and Arc the
+[22:49] moltex technology is a waste burning
+[22:53] molten salt reactor so that their
+[22:55] reference concept would take can do
+[22:57] spend fuel
+[22:58] process it and put it into that reactor
+[23:01] and use that that spent fuel as their
+[23:04] fuel for the reactor The Arc Reactor is
+[23:07] a sodium cooled fast reactor concept
+[23:09] that would be fueled up once and then
+[23:12] run steady for 20 years
+[23:15] both are in development now with New
+[23:18] Brunswick power looking to cite these uh
+[23:21] towards either the end of this decade or
+[23:23] early into the 2030s
+[23:25] and then stream three these are micro
+[23:27] reactors so very small smrs typically
+[23:32] below 15 megawatt Electric in terms of
+[23:34] the overall size and there are a couple
+[23:38] of them that are in in process of moving
+[23:41] towards demonstrations here in Canada
+[23:42] the furthest along is the global first
+[23:44] Power project at chalk River Labs where
+[23:47] where I work and they're looking to cite
+[23:50] that reactor at chalk River they're
+[23:52] already initiating citing reviews with
+[23:54] cnsc and they aim to cite that reactor
+[23:58] later this decade
+[24:04] so I won't go through the slide in all
+[24:06] detail but I wanted to kind of indicate
+[24:08] in general that there's a real Team
+[24:11] Canada approach to smrs and advanced
+[24:13] nuclear in Canada and there's various
+[24:16] segments of uh of the industry from
+[24:19] different stakeholder groups that are
+[24:22] working on this so I wanted to note in
+[24:25] particular federal government through
+[24:27] this action plan that I mentioned has
+[24:28] really convened people the federal
+[24:31] government also has a really unique role
+[24:32] in Canada to bring to the Forefront
+[24:35] these ideas and provide certain levels
+[24:38] of funding
+[24:40] um it is not however the federal
+[24:42] government's role to pick Technologies
+[24:44] or to uh or to decide on a province's
+[24:47] Energy Solution so the federal
+[24:49] government has actually a major landmark
+[24:52] in 2022 included smrs along with funding
+[24:56] in the federal budget this is the first
+[24:58] time that we saw the word SMR and and
+[25:02] money associated with it in the federal
+[25:04] budget document so that's a major
+[25:06] Milestone there have been other funding
+[25:08] uh programs through the federal
+[25:11] government including the Strategic
+[25:12] Innovation fund that has funded at least
+[25:15] three different SMR vendors for early
+[25:17] phase research
+[25:18] and then most recently this past fall
+[25:21] Ontario power generation received a
+[25:24] almost 1 billion dollar low interest
+[25:28] rate loan from the Canadian
+[25:29] infrastructure Bank to move forward that
+[25:32] ewrx 300 project that I mentioned so
+[25:35] that's some real leadership here from
+[25:37] the federal government on the provincial
+[25:39] government side there are at least four
+[25:41] provinces that are really championing
+[25:43] nuclear
+[25:44] there's Ontario which today relies on
+[25:47] nuclear for 60 of our electricity so
+[25:49] that's no surprise there's New Brunswick
+[25:51] who also has a can-do reactor operating
+[25:54] today
+[25:55] Saskatchewan who are interested in the
+[25:57] potential for these reactors to
+[25:58] decarbonize their largely fossil based
+[26:01] grid and Alberta and so those four
+[26:04] provinces developed an mou and worked
+[26:07] collaboratively to put out a strategic
+[26:09] plan last year and in all cases they're
+[26:13] fairly bullish on the idea that smrs
+[26:16] could be incorporated within those
+[26:17] provinces as part of an energy mix to
+[26:20] decarbonize
+[26:21] this is of course critical as I say
+[26:23] because provinces have to be on board at
+[26:25] the end of the day energy policy is a
+[26:27] provincial matter
+[26:29] the industry is not sitting on the
+[26:31] sidelines the the nuclear industry has a
+[26:34] role to play to bring expertise to bear
+[26:36] and to help inform and advocate for
+[26:40] Solutions so through mechanisms like the
+[26:43] can-do owners group
+[26:46] utilities labs and Academia can work
+[26:50] together to bring forward
+[26:52] Solutions much of the regulatory
+[26:54] infrastructure and much of the thinking
+[26:57] in Canada has been focused on can-do
+[27:00] reactors historically but but that's
+[27:03] going to change if we see these new
+[27:04] Concepts come to fruition
+[27:06] and last but not least the National
+[27:08] Laboratories so CNL has a role to play
+[27:10] here to enable and advance smrs and
+[27:14] advanced reactor Concepts again we're
+[27:16] not developing any one technology we're
+[27:18] here to help all of them we have Federal
+[27:20] research programs to develop our
+[27:23] expertise and Facilities we do work
+[27:25] commercially for SMR vendors we're
+[27:29] actually offering up our site as a area
+[27:31] where vendors could come and test their
+[27:34] reactors and we're getting active into
+[27:37] collaborations well plugged into
+[27:39] International collaborations happening
+[27:41] in the world and academic Partnerships
+[27:48] yeah
+[27:49] so a few thoughts on advantages and
+[27:52] limitations of nuclear that strike me as
+[27:55] I as I am close to this subject
+[27:58] there are clearly a few major advantages
+[28:00] and opportunities for for new nuclear
+[28:03] smrs and advanced reactors once you've
+[28:06] built a plant this is extremely reliable
+[28:07] infrastructure that runs essentially 24
+[28:10] 7 with high predictability high capacity
+[28:13] Factor
+[28:14] that's crucial as we go forward and
+[28:17] expand our grids
+[28:18] this is low carbon source of energy
+[28:22] really nuclear when you when you look at
+[28:25] the details of life cycle greenhouse gas
+[28:27] analysis you can find that
+[28:30] it's amongst the lowest of all life
+[28:33] cycle greenhouse gas Emissions on par
+[28:35] with things like wind and solar
+[28:38] very high energy density is sort of the
+[28:41] core reason for this you don't need all
+[28:43] that much material to produce these huge
+[28:45] amounts of power from nuclear whereas
+[28:48] when you look at other options you need
+[28:50] a lot of mined materials a lot of
+[28:52] construction a lot of things like copper
+[28:56] and other materials
+[28:59] I put cost effective and that might be
+[29:01] provocative because some people would
+[29:03] say and point back to cost overruns for
+[29:05] nuclear and that has historically
+[29:07] happened on occasion which is true of
+[29:09] course any major large-scale
+[29:12] infrastructure project that runs into
+[29:13] billions of dollars but once built
+[29:16] nuclear power plants can operate for
+[29:18] many years in a very reliable
+[29:20] cost-effective manner today on the grid
+[29:23] in Ontario the lowest cost energy we
+[29:25] have is from nuclear these established
+[29:28] plants that just work
+[29:31] and perhaps uh this should have been in
+[29:33] the top bullet ever since the invasion
+[29:36] of uh of Ukraine this has become kind of
+[29:39] a top of mind but energy Security in
+[29:41] general is something that should be
+[29:44] considered as part of energy policy
+[29:45] explicitly and nuclear can enhance
+[29:49] energy security it is fairly
+[29:51] straightforward to have years worth of
+[29:53] fuel located at a nuclear site and that
+[29:57] gives you a lot of stability in terms of
+[29:58] energy costs you're not as reliant on
+[30:01] inputs and imports of fuel from external
+[30:05] sources
+[30:08] some of the perceived limitations or
+[30:11] challenges I think there's a lot of fair
+[30:12] points that are brought up and I wanted
+[30:14] to address a few
+[30:15] um sort of head on high upfront costs
+[30:19] this is absolutely a major challenge for
+[30:21] large infrastructure projects in general
+[30:23] and nuclear is not immune from that the
+[30:26] idea behind smrs is to actually reduce
+[30:28] that size of the reactor from something
+[30:31] that is
+[30:32] fairly enormous to something that's more
+[30:35] manageable and bite-sized that reduces
+[30:38] the cost of smaller Capital outlay
+[30:41] faster payback period and what's
+[30:44] particularly interesting about the
+[30:45] concept of smrs and Factory fabrication
+[30:48] is that you could move towards a
+[30:50] paradigm of
+[30:52] reducing costs with economies of
+[30:55] multiple rather than economies of scale
+[30:57] so that's where you learn and you build
+[31:00] these reactors and after you get to your
+[31:02] enth of a Kind sixth seventh eighth
+[31:04] ninth reactor you bring those costs you
+[31:07] know substantially down from first of a
+[31:09] kind
+[31:10] traditionally many reactors have been
+[31:12] built as a sort of custom
+[31:15] one-of-a-kind reactor and that's not a
+[31:18] recipe for for cost effective project
+[31:22] waste management is always brought up
+[31:24] and it's a fair
+[31:26] a fair question right it's a really
+[31:28] important question but I do want to note
+[31:31] that nuclear has a few advantages when
+[31:33] it comes to waste the waste is extremely
+[31:35] well characterized it's relatively small
+[31:38] and while it could pose a public safety
+[31:40] hazard if it wasn't managed it is
+[31:43] extremely well managed and we have
+[31:45] Solutions so I would point in Canada to
+[31:48] some real leadership Canada is really at
+[31:49] a Forefront here amongst a few countries
+[31:51] in the world that have a very credible
+[31:53] plan for dealing with spent fuel waste
+[31:56] the nuclear waste management
+[31:58] organization is working towards a deep
+[32:01] geological repository we're about a
+[32:03] couple years away from them making their
+[32:05] final announcements
+[32:07] um they're following internationally
+[32:08] recognized best practices to engage with
+[32:11] communities find willing host sites and
+[32:14] follow the science so the science says
+[32:16] the best route to disposition spent fuel
+[32:20] waste is deep geologic repositories and
+[32:23] the science says that the way to do this
+[32:25] is to get community buy-in and
+[32:27] engagement which does take years and
+[32:29] years and so they're continuing to work
+[32:31] that process and get the public educated
+[32:35] and working with them to find a solution
+[32:37] perhaps the only Advanced economy that's
+[32:40] sort of further along in this journey is
+[32:42] Finland and they're also working to a
+[32:44] very similar solution
+[32:46] and so there is a path to to dealing
+[32:50] with spent Fuel and Canada is a leader
+[32:52] in this area
+[32:54] so that's an important point that maybe
+[32:56] people don't always appreciate
+[32:58] public perception of nuclear is mixed
+[33:01] it's interesting to note perhaps because
+[33:03] of energy security questions or because
+[33:05] of our goals to meet Net Zero Canada has
+[33:09] a fairly positive view in recent public
+[33:11] polling you we see almost 60 percent of
+[33:14] Canadians are in favor of building new
+[33:15] nuclear I think that's indicative of
+[33:19] people being willing to see that it's
+[33:21] nuclear and Renewables not one or the
+[33:24] other that are required to help us
+[33:26] decarbonize our grids
+[33:30] fuel availability is another significant
+[33:33] constraint and I think it's an important
+[33:35] one for us to elaborate a little on here
+[33:37] there are finite supplies of uranium
+[33:39] just as there's finite supplies of other
+[33:41] critical materials
+[33:42] as prices go up for Uranium you're
+[33:45] certainly going to find other economic
+[33:47] deposits but the reality is that you
+[33:50] know there are certain finite amounts
+[33:51] there's hundreds and hundreds of years
+[33:52] of uranium at current utilization rates
+[33:54] that are in known reserves it's very
+[33:56] possible that we'll find much more as we
+[33:59] typically do when prices go up but there
+[34:02] are also some really attractive
+[34:03] potential
+[34:05] innovations that are being designed
+[34:07] right now in some of these Advanced
+[34:08] reactors to utilize recycling
+[34:10] Technologies for closed fuel Cycles so
+[34:14] fast reactor Technologies can make use
+[34:17] of the amounts of stored nuclear fuel
+[34:19] that we have that are used nuclear fuel
+[34:22] from Candor reactors for example or this
+[34:25] next generation of small modular
+[34:27] reactors
+[34:29] and last you know safety and public
+[34:31] engagement
+[34:33] it's again important to note that
+[34:35] nuclear sometimes gets uh painted with a
+[34:38] broad brush to say well there's there
+[34:40] have been accidents and there absolutely
+[34:41] have been a couple of very high profile
+[34:43] accidents that get a lot of attention
+[34:46] but when you look into the details uh
+[34:48] it's very
+[34:49] um important to put that into context
+[34:52] that every energy generation
+[34:55] technology has pros and cons and
+[34:58] actually in an absolute numbers and an
+[35:02] absolute uh you know incredible fact is
+[35:05] that nuclear has the absolute safest
+[35:07] record of any reactor or any technology
+[35:10] for producing massive amounts of
+[35:12] electricity so this is a technology that
+[35:15] uh
+[35:17] should continue to be scrutinized and
+[35:19] look for improvements but is already
+[35:21] today the safest form of energy
+[35:23] generation
+[35:27] one of the kind of big criticisms that I
+[35:29] have heard about the potential for
+[35:31] nuclear to help with energy
+[35:32] sustainability and decarbonization is
+[35:35] could nuclear be built quickly enough to
+[35:37] make a difference
+[35:38] and I think that's another really fair
+[35:40] question because these are Big projects
+[35:42] that cost a lot of money that take a lot
+[35:44] of time to build
+[35:46] um but I think the answer is yes
+[35:47] unambiguously we could build these out
+[35:49] fast
+[35:50] and the reason we know that there's at
+[35:52] least three highly relevant examples
+[35:54] Ontario is one
+[35:56] Sweden's another good one and France I
+[35:58] think is maybe the best possible example
+[36:00] to point out and so this is one of sort
+[36:02] of two charts that I have in this
+[36:04] presentation
+[36:05] France made a decision in the 1970s that
+[36:08] they would go nuclear in a big way to uh
+[36:11] to have more stability of their
+[36:14] electricity grid and get them off of
+[36:15] massive amounts of imported oil and so
+[36:19] what this chart shows is the cumulative
+[36:22] capacity in gigawatts over time that
+[36:25] were added to the the French grid they
+[36:27] went from zero to 60 gigawatts in the
+[36:30] span of a little more than 20 years
+[36:33] that's an incredible scale up that at
+[36:35] Peak they were adding almost five
+[36:37] gigawatts of new electric capacity from
+[36:40] nuclear on their grid every year
+[36:42] so to replicate something like that you
+[36:45] know certainly we know it's been done we
+[36:48] know it's possible this required an
+[36:51] enormous will from from the French
+[36:53] government a fairly substantial
+[36:56] Investments but
+[36:58] the fact that it has been done before
+[37:00] helps us have some confidence that it
+[37:01] could be done again
+[37:05] and I bring this example up again
+[37:06] because I think this is the kind of
+[37:08] scale of investment and the kind of
+[37:11] scale of decision that would have to be
+[37:12] made at sort of national and provincial
+[37:15] levels to really move the needle on on
+[37:19] climate change obligations that we're
+[37:20] making
+[37:23] okay so with that Preamble I I want to
+[37:27] jump into some examples of the work that
+[37:28] we're doing at Canadian nuclear labs in
+[37:32] the adjacent spaces and directly on smrs
+[37:35] and advanced reactors
+[37:37] I'm going to tell you a little bit about
+[37:38] c l and then dive into some examples but
+[37:41] before I jump into it I wouldn't be
+[37:43] doing my job if I didn't say we have a
+[37:46] team of about 700 researchers and
+[37:48] technologists within our s t
+[37:50] organization in CNL and we're absolutely
+[37:54] growing and growing rapidly we're hiring
+[37:57] well over 100 people per year and we
+[37:59] continue to see that into the your fruit
+[38:01] in the near future and so if you're
+[38:03] interested in anything I talk about here
+[38:05] please come in and chat with me or or
+[38:07] check us out on our website
+[38:12] so as a National Lab our goals are to
+[38:16] meet our commitments to Canadians we
+[38:18] have three major
+[38:20] high-level missions one is on
+[38:23] environmental stewardship so that's
+[38:24] cleaning up Legacy sites that is
+[38:27] environmental based research
+[38:29] there's clean energy which I'm going to
+[38:31] talk a whole bunch more about now and
+[38:33] there's public health so what's not
+[38:36] covered in my talk here is touching on
+[38:38] isotope related research or other
+[38:41] medical advancements which are you know
+[38:43] very fascinating and super important
+[38:46] areas
+[38:47] but really our overarching aim at c l is
+[38:50] to ensure science is able to confront
+[38:51] the challenges of the 21st Century
+[38:56] I was chatting with someone right before
+[38:58] my talk about some of the Investments
+[39:00] being made in CNL and this tries to
+[39:02] capture on one slide some of the
+[39:04] incredible work that's being done to
+[39:06] modernize the site
+[39:08] chalk river is about two hours West of
+[39:11] Ottawa and it is the birthplace of the
+[39:13] can-do reactor technology some of the
+[39:16] facilities that we still have at the
+[39:17] site are somewhat dated and so the the
+[39:20] government the federal government
+[39:21] realized back about 10 years ago that
+[39:24] there need to be some improvements made
+[39:25] at the chalk River Site so over the last
+[39:28] seven or eight years we've torn down
+[39:30] well over a hundred dated old buildings
+[39:33] and we've cleared room to Purdue to
+[39:35] actually build some new state-of-the-art
+[39:39] facilities so we just broke ground on a
+[39:42] brand new building called the advanced
+[39:45] nuclear materials Research Center anmrc
+[39:48] this is going to be a Cutting Edge
+[39:50] materials test facility that has hot
+[39:54] cells for fuel and materials and
+[39:56] material characterization Labs that will
+[39:58] continue to serve the needs of the
+[39:59] current Fleet and this emerging SMR
+[40:02] Fleet that we're talking about
+[40:04] so a couple of pictures here of our site
+[40:07] with these three
+[40:09] buildings with arrows you know brand new
+[40:11] buildings that are either under
+[40:13] construction or nearing completion now
+[40:19] within c l we're organized into five big
+[40:23] directorates the titles are pretty
+[40:25] self-explanatory but reactor Fleet
+[40:28] sustainability is all about keeping the
+[40:30] current Fleet running developing new
+[40:32] tooling emergent support work Advanced
+[40:36] reactors is is my directorate and I'm
+[40:39] going to talk a little bit more about
+[40:40] that hydrogen and tritium Technologies
+[40:42] this directorate has capabilities in
+[40:45] storage in hydrogen production and in
+[40:49] other isotopes of hydrogen including
+[40:50] deuterium and tritium management
+[40:52] Technologies
+[40:54] Safety and Security touches on cyber
+[40:56] security instrumentation control system
+[40:58] nuclear detection and forensics and
+[41:01] Isotopes radio biology and environment
+[41:03] is a really where we house our our
+[41:05] research on health effects of low doses
+[41:08] of radiation and isotope related
+[41:11] research
+[41:14] so how
+[41:16] are we enabling smrs and advanced
+[41:18] reactors well it's through major funding
+[41:20] programs that we have in place Federal
+[41:22] research which I'll talk a little more
+[41:24] about work that we do for commercial
+[41:26] entities we are open for business to do
+[41:29] work with SMR vendors or utilities and
+[41:32] we regularly do that kind of work
+[41:34] we have a demonstration program that's
+[41:37] hosting the gfp project at the chalk
+[41:40] River site but we're open to to hosting
+[41:42] other smrs to help them demonstrate
+[41:45] their Technologies
+[41:46] and we're developing our clean energy
+[41:48] demonstration Innovation and research
+[41:51] initiative or Cedar initiative which is
+[41:53] about integration of
+[41:56] nuclear and Renewables together
+[42:00] so under Advanced reactors we do work
+[42:03] for 14 different departments and
+[42:04] agencies in government these are the
+[42:06] sort of science-based departments and
+[42:08] agencies and there's a lot of work that
+[42:11] we do across a huge number of topics
+[42:13] I've tried to consolidate this into one
+[42:16] slide to give you a flavor
+[42:18] in materials and chemistry you know
+[42:20] understanding corrosion behavior of
+[42:22] Advanced Materials materials that are
+[42:24] going to be used as structural
+[42:26] Alloys within Advanced reactors at a
+[42:30] thousand degrees Celsius under harsh
+[42:31] conditions for example
+[42:33] reactor Safety Research both large-scale
+[42:35] experiments to understand phenomena that
+[42:38] are occurring within a severe accident
+[42:40] scenario and the modeling that goes
+[42:42] along with that
+[42:43] nuclear fuels we're developing
+[42:45] characterization techniques for fuels of
+[42:49] the future
+[42:50] characterization prototyping and fuel
+[42:52] qualification work underway now
+[42:55] in Energy Systems research we are
+[42:58] certainly working on this Cedar concept
+[43:00] which I'll talk a little bit more about
+[43:02] but we're also doing economic analysis
+[43:04] fuel cycle analysis and other long-term
+[43:07] Advanced reactor research that is is
+[43:10] very much Next Generation for example
+[43:13] there's early phase work underway for
+[43:16] space-based reactors
+[43:19] and all of this is underpinned with
+[43:20] Advanced codes and modeling so
+[43:22] developing codes that are used by the
+[43:25] nuclear industry but also leveraging
+[43:27] existing tools to do new types of
+[43:30] analysis so I'll cite a couple of
+[43:32] examples in the next couple slides here
+[43:38] some examples of materials and chemistry
+[43:40] work that we're doing in the lab today
+[43:42] again addressing a large swath of the
+[43:45] different Advanced reactor technologies
+[43:47] that are that are being developed molten
+[43:51] salt Loop that's under construction to
+[43:53] examine
+[43:54] essentially corrosion Behavior under
+[43:57] flowing conditions with a natural
+[43:58] circulation molten salt loop we're
+[44:01] starting out with the coolant salt so
+[44:03] this does not include any fuel material
+[44:06] at the moment but in future this could
+[44:08] be scaled to include fuel salt
+[44:12] high temperature creep rigs that we've
+[44:15] developed to be able to do testing up to
+[44:17] a thousand degrees Celsius to understand
+[44:18] the limits of the performance of the
+[44:22] structural Alloys that are planned to be
+[44:24] used for advanced reactors
+[44:26] and corrosion testing under prototypic
+[44:29] conditions so these reactors I'm talking
+[44:32] about high temperature gas reactors for
+[44:33] example we'll be using helium as a
+[44:36] coolant this is an inert gas but in many
+[44:39] cases different levels of impurities
+[44:41] could cause corrosion in those in those
+[44:44] systems so understanding the limits
+[44:46] under watering grass or with other
+[44:50] impurities is is crucial
+[44:54] and reactor safety a new facility that
+[44:57] we've developed to examine
+[44:59] aerosol Behavior under severe accidents
+[45:02] is pictured on the left this is our
+[45:04] strong condensation containment
+[45:06] apparatus we can actually run this this
+[45:09] facility which is taller than this
+[45:11] lecture hall
+[45:13] to create the prototypic environment of
+[45:17] a severe accident in a water cooled
+[45:18] reactor and then measure aerosol
+[45:21] deposition on the cooler walls of the
+[45:24] secondary containment this allows us to
+[45:27] do High Fidelity measurements and then
+[45:29] validate reactor safety containment
+[45:32] analysis codes
+[45:34] which is crucial to get confidence that
+[45:36] those codes are producing at reasonable
+[45:38] results we're developing new Test
+[45:40] Facilities so it's pictured in the
+[45:42] middle here is a coupled Loop passive
+[45:45] safety facility that we're going to be
+[45:48] building and developing Advanced
+[45:50] measurement techniques so this is
+[45:52] leveraging the best of advanced
+[45:54] measurement technique capabilities and
+[45:56] applying that into these reactor safety
+[45:58] experiments particle image of Ls
+[46:01] symmetry optical fiber temperature
+[46:03] sensors and others to create High
+[46:06] Fidelity data that is then used for
+[46:09] validating the High Fidelity modeling
+[46:11] that's done today
+[46:12] and on that topic of modeling more and
+[46:16] more we're looking at coupled codes so
+[46:18] this is coupling
+[46:20] computational fluid dynamics with system
+[46:22] Thermo Hydraulics and reactor
+[46:25] physics models in conventional reactors
+[46:30] the 1D assumption that you use in system
+[46:32] thermal Hydraulics models is actually
+[46:34] pretty good but more and more as you
+[46:37] shrink these reactors down
+[46:38] three-dimensional effects become
+[46:40] extremely important and so this work
+[46:43] that we're doing we're doing in
+[46:44] conjunction with Partners at Idaho
+[46:46] National Lab we have our own in-house
+[46:49] thermal Hydraulics codes and we're using
+[46:51] industry best cfd codes to be able to
+[46:55] couple these together and model the
+[46:57] system
+[47:01] uh nuclear and fuel nuclear Fuel and
+[47:04] physics is another crucial area where we
+[47:07] have many capabilities I've highlighted
+[47:09] a couple here we do have one reactor
+[47:12] that operates still at the chalk River
+[47:13] Site this is our Z2 zero power reactor
+[47:17] this has been used historically as as
+[47:20] part of sort of developing the can-do
+[47:22] reactor concept to do physics analysis
+[47:26] of different fuel types under different
+[47:28] conditions it's not necessarily obvious
+[47:31] that you could use such a heavy water
+[47:33] moderated zero power reactor to do
+[47:36] analysis and experiments that's relevant
+[47:38] to
+[47:40] various Advanced reactor Concepts that
+[47:42] are very very different but actually in
+[47:45] simulations that we've completed
+[47:47] recently it indicates a lot of
+[47:49] feasibility here
+[47:50] to be able to apply those physics
+[47:52] results from work in Z2 to these other
+[47:55] reactor types so we're exploring that
+[47:57] further and we're in commercial
+[47:58] discussions with an SMR vendor today
+[48:01] to use that facility for uh for doing
+[48:04] physics work to confirm their
+[48:06] calculations
+[48:08] um we have new measurement capabilities
+[48:10] we're bringing online all the time a
+[48:12] recent example is our new 3D x-ray
+[48:16] computed tomography facility that we're
+[48:17] using for fuel characterization what's
+[48:20] imaged in the middle here is a triso
+[48:22] fuel particle about the size of a poppy
+[48:24] seed so this is a fairly high resolution
+[48:27] three-dimensional Imaging technique that
+[48:30] can be done non-destructively to confirm
+[48:32] that the coating layers that are applied
+[48:34] to these very small kernels of uranium
+[48:36] fuel are intact and behaving as expected
+[48:41] and and last pictured here is uh some
+[48:44] breadth of expertise that we have in the
+[48:46] lab that's fairly unique most other labs
+[48:50] do not have the ability to handle the
+[48:52] range of materials that we can at
+[48:55] Canadian nuclear Laboratories so that
+[48:57] includes of course a wide range of
+[48:59] uranium-based fuels we can also handle
+[49:02] plutonium and other
+[49:04] actinides what I'm talking about here is
+[49:08] really Halo fuel which is high assay low
+[49:11] enriched uranium fuel
+[49:12] Halo is is the reference fuel concept
+[49:15] for many of the smrs that are being
+[49:18] designed today and we have all the
+[49:20] capabilities in-house to handle those
+[49:21] fuels and produce them at lab scale
+[49:27] I mentioned our commercial work so we're
+[49:29] doing work with all of these vendors
+[49:31] listed here through a cost shared
+[49:32] program called Canadian nuclear research
+[49:35] initiative it's been very successful so
+[49:37] far over the last three years we've
+[49:39] worked with many SMR vendors and
+[49:40] continue to do so so a lot more work to
+[49:43] be done
+[49:46] I've mentioned our our citing invitation
+[49:48] process Global first power is furthest
+[49:52] along in this process we again aren't
+[49:55] picking which reactors are being built
+[49:57] on the chalk River Site we're really
+[49:59] looking at enabling any vendor who wants
+[50:01] to design a reactor to move forward and
+[50:04] we can offer our site up we've done as
+[50:06] much as we can to our site to
+[50:08] characterize likely locations and do
+[50:11] Baseline Environmental Studies to enable
+[50:13] them Global first power is really moving
+[50:15] ahead at PACE they have applications in
+[50:17] with the Canadian nuclear safety
+[50:19] Commission Now and are working on their
+[50:20] environmental assessment so we expect
+[50:23] that would be the first mover reactor in
+[50:26] the micro reactor space built in Canada
+[50:30] okay in the last segment of my talk here
+[50:32] I want to talk a little bit about our
+[50:35] Cedar initiative
+[50:36] so
+[50:38] Cedar is is sort of our vision of how
+[50:41] nuclear and renewable research could be
+[50:43] done at the chalk River site and I think
+[50:46] increasingly we're thinking about how we
+[50:48] leverage Partnerships and collaborations
+[50:50] with universities
+[50:52] to do you know major parts of this work
+[50:54] at universities
+[50:56] while all kind of focusing in at c l on
+[50:59] some of the more nuclear-specific
+[51:00] aspects
+[51:01] it's a way to conduct research to pave
+[51:04] the way for these different Technologies
+[51:05] and provide some demonstration platforms
+[51:08] to Industry
+[51:10] um so I'm going to talk a little further
+[51:12] here on you know why do we think this is
+[51:14] important well I think the case is we
+[51:17] need some all options approach that
+[51:19] incorporates nuclear with other energy
+[51:22] generation options
+[51:23] and we see this as an important way to
+[51:26] prove out technicals sort of side of the
+[51:29] equation which is of course important
+[51:31] but I think even perhaps more important
+[51:33] is demonstration projects can help show
+[51:36] the economic viability of these
+[51:38] different concepts that we're talking
+[51:40] about
+[51:41] prove out that our modeling is in the
+[51:44] realm of kind of reasonable numbers
+[51:46] and in the space of touching on nuclear
+[51:49] technologies
+[51:50] showing to a regulator that you can do
+[51:52] this at a regulated site will really
+[51:55] support policy and Regulatory
+[51:58] development first of a Kind projects
+[52:00] when you're dealing with the regulator
+[52:01] take a little bit longer you have to
+[52:02] work through first of a Kind questions
+[52:04] once you've proven that you can do
+[52:07] something coupling a nuclear reactor to
+[52:09] hydrogen production for example you can
+[52:12] imagine that is then something that's
+[52:13] applicable elsewhere
+[52:15] and of course social license public and
+[52:17] stakeholder engagement is another key
+[52:19] area that we plan to
+[52:22] address with this program
+[52:24] we're currently doing work now in the
+[52:26] lab and so I think there's a lot on the
+[52:28] go today that we are able to actually
+[52:30] collaborate on and work with Partners
+[52:33] we're doing modeling work of overall
+[52:35] systems lab scale r d of thermal energy
+[52:38] storage systems and micro grids
+[52:41] and we're doing that work largely
+[52:42] through our federal program but also in
+[52:44] consultation with with commercial
+[52:46] stakeholders and all that work that
+[52:49] we're doing in the lab today it isn't
+[52:51] really explicitly tied into an SMR so
+[52:54] we're not waiting to build an SMR to do
+[52:56] that lab scale work and modeling that's
+[52:58] kind of already in progress but we do
+[53:00] have a vision of a grander Cedar Park in
+[53:03] the future in parallel with SMR
+[53:06] deployment to demonstrate coupling of
+[53:08] energy systems with the heat and
+[53:10] electricity from an SMR
+[53:13] we see this as an important step to
+[53:15] decarbonize the operations at the chalk
+[53:17] River Site
+[53:19] so the current scope of work in our lab
+[53:22] component of This research
+[53:24] touches on hybrid Energy System
+[53:26] optimization modeling that's a system
+[53:28] that we've built at c l to analyze
+[53:31] overall energy grids
+[53:33] hydrogen and clean fuels research cyber
+[53:36] security and remote operation nuclear
+[53:39] enabled microgrids and thermal energy
+[53:40] storage systems are just a few of the
+[53:43] areas that we're focused on right now
+[53:44] we're building capabilities and doing
+[53:48] work to focus on understanding how Clean
+[53:51] Energy Technologies each work
+[53:53] independently and then moving to
+[53:54] integrate those together
+[53:58] this is just an example of our hybrid
+[54:00] Energy System optimization model to give
+[54:02] you a sense of the things that it
+[54:04] incorporates within that within that
+[54:06] model we essentially can define a
+[54:08] one-year scenario where we Define
+[54:11] electricity and thermal requirements
+[54:15] and then we allow the system to run and
+[54:18] optimize for the mix of energy
+[54:22] generation Technologies and storage
+[54:23] options that would give us an optimal
+[54:26] minimum cost or minimum greenhouse gas
+[54:29] emissions and so we can enable or
+[54:32] disable various different storage types
+[54:35] or different energy generation options
+[54:38] to analyze different scenarios and so
+[54:41] this has been a very useful tool for us
+[54:43] there are other tools out there that
+[54:45] that are used in industry we use them as
+[54:47] well in many cases they don't actually
+[54:50] include nuclear or they don't include
+[54:52] nuclear to sufficient
+[54:55] detail that you can implement the
+[54:57] correct kinds of constraints that you
+[55:00] have in nuclear it's not true that you
+[55:01] can just flip a nuclear reactor on and
+[55:03] off there are real constraints around
+[55:05] Ramp rates and around how much time you
+[55:08] have in between shutting your reactor
+[55:10] down and being able to restart it for
+[55:12] example so those are considered
+[55:13] explicitly in our models
+[55:17] to give you an example of what this kind
+[55:19] of looks like
+[55:20] here's just a scenario that that we
+[55:24] modeled for a given generation mix that
+[55:27] we needed to produce a certain amount of
+[55:28] electricity and thermal power over a
+[55:31] year always being able to meet those
+[55:32] demands fluctuating day by day
+[55:36] um we took a look at what the effect of
+[55:38] carbon price would be on that optimal
+[55:41] mix to have lowest cost
+[55:44] and you can see on the left hand side of
+[55:45] this chart this is a scenario with zero
+[55:47] carbon price and you end up with a very
+[55:50] natural gas dominant system
+[55:53] which is no surprise
+[55:54] As you move up in higher and higher
+[55:56] carbon prices as we are set to in in
+[55:59] Canada to move to 170 dollars per ton by
+[56:01] 2030 you see that tilt to have more and
+[56:05] more wind and nuclear on that Grid in
+[56:09] this in this particular scenario
+[56:11] and so we've used this uh this modeling
+[56:14] tool for a number of different
+[56:15] feasibility studies working with
+[56:17] industry and with stakeholders in the
+[56:20] federal government to analyze
+[56:22] interesting scenarios to look for
+[56:24] Pathways to decarbonization
+[56:27] and I'll just profile a couple of them
+[56:29] here as a sort of last uh last item in
+[56:32] my talk
+[56:33] we did work with Ontario power
+[56:35] generation and a group called merarco
+[56:38] This is a mining research group and an
+[56:42] actual mining partner so this is a mine
+[56:44] that's in in a Northern location we use
+[56:47] real world mind data in terms of
+[56:50] electricity requirements and heat
+[56:52] requirements for that mine over the
+[56:53] course of a year on an hourly basis
+[56:56] and we went through and did a
+[56:58] comprehensive economic feasibility and
+[57:00] cost benefit study to examine the
+[57:03] potential role of micro reactors so
+[57:05] small modular reactors that are below 15
+[57:08] megawatt Electric in that scenario and
+[57:10] it was actually found in in that type of
+[57:13] scenario that very small smrs would be
+[57:16] quite competitive economically now to be
+[57:19] fair they're not talking about grid
+[57:22] costs for electricity they're talking
+[57:24] about Trucking in diesel and burning
+[57:27] that in dedicated diesel generators in
+[57:29] these remote sites so their electricity
+[57:31] costs are about an order of magnitude
+[57:33] more than what we pay in in cities in
+[57:36] Canada but it gave a good sense that
+[57:38] this is actually a fairly viable
+[57:41] approach for these industrial settings
+[57:44] another one that I want to profile is
+[57:46] the last one on this slide we've just
+[57:48] completed work for Department of
+[57:50] National Defense DND is also subject to
+[57:54] all of these goals we have to reach
+[57:55] decarbonization in 2050. it's not so
+[58:00] straightforward to do such a thing at
+[58:02] large military bases that are also
+[58:05] reliant on natural gas for heating and
+[58:07] diesel for backup power so we studied
+[58:10] the potential for the Petawawa base
+[58:13] which is located right adjacent to chalk
+[58:14] River to reach some of their goals with
+[58:17] two SMR units that might be cited at the
+[58:21] chalk River Site in theory and run that
+[58:23] heat and that electricity to the base
+[58:26] and through that analysis again using
+[58:28] these modeling tools we've developed we
+[58:30] found that we could really contribute
+[58:31] meaningfully to decarbonization of of
+[58:34] their operations at this at this major
+[58:37] military installation
+[58:42] so with that I hope I shed some light on
+[58:44] the status and the potential for smrs
+[58:48] and advanced reactors in Canada to help
+[58:50] contribute to a sustainable energy
+[58:52] future I'm really happy to take any
+[58:54] questions
+[58:55] thanks
+[59:02] for questions we have in-person audience
+[59:06] as well as online audience so we are
+[59:08] creating white people on the zoom so
+[59:10] they will take one question from
+[59:12] in-person audience and then we will
+[59:14] switch backwards if you guys have any
+[59:16] questions
+[59:27] foreign
+[59:53] were never done developing new materials
+[59:56] there's always potential to improve on
+[59:58] on existing materials CNL right now
+[1:00:01] we're not in a role of developing new
+[1:00:04] materials so much as analyzing and
+[1:00:07] characterizing the performance of
+[1:00:10] existing materials although we certainly
+[1:00:12] are open to working with Partners who
+[1:00:14] are interested in developing new
+[1:00:15] materials there's a lot of innovation
+[1:00:17] happening in the nuclear sector for high
+[1:00:20] entropy Alloys and other Advanced
+[1:00:22] Materials and there's real promise there
+[1:00:25] and potential for coupling or a tighter
+[1:00:28] coupling of modeling and then testing
+[1:00:30] and so I think CNL is in a really good
+[1:00:33] position to support and work with others
+[1:00:34] we have active programs with um
+[1:00:38] fairly in-depth modeling capabilities
+[1:00:41] that we have in-house so molecular
+[1:00:44] Dynamics modeling and other sort of
+[1:00:46] first principles modeling that we have
+[1:00:48] capabilities for and we also have
+[1:00:50] rigorous testing capabilities as far as
+[1:00:53] characterization of the performance of
+[1:00:54] these materials but
+[1:00:56] the development itself of those new
+[1:00:58] materials others are taking a lead in
+[1:01:00] Canada you know that might be can mat or
+[1:01:02] more in an academic setting universities
+[1:01:04] are delving into some interesting new
+[1:01:06] areas
+[1:01:07] but there's always a need for improved
+[1:01:09] materials if you could have materials
+[1:01:11] that have you know significantly better
+[1:01:14] corrosion resistance you may open up a
+[1:01:17] design space that isn't available today
+[1:01:20] with some of these molten salt reactors
+[1:01:21] or other Advanced reactor Concepts
+[1:01:26] do we have any questions
+[1:01:39] what I want to get back to is the the
+[1:01:43] context of Technology radios or smrs now
+[1:01:47] you gave an example
+[1:01:49] of the French
+[1:01:52] uh
+[1:01:54] the ability of the French
+[1:01:57] government and Industry to rank off from
+[1:02:01] zero megawatts to 60. in just over 20
+[1:02:06] years
+[1:02:08] but the technology Readiness there was
+[1:02:11] kind of built in because I think they
+[1:02:13] were using approval of Westinghouse
+[1:02:15] reactor
+[1:02:17] which had been proven based on I presume
+[1:02:21] some of the early submarines reactors
+[1:02:23] from makeovers
+[1:02:25] in the last name
+[1:02:28] so the French took 20 years to fill up
+[1:02:32] to 60 megawatts
+[1:02:35] with a high technology Readiness level
+[1:02:38] probably eight or nine one of the trl's
+[1:02:42] game
+[1:02:43] now where are you with smrs and
+[1:02:47] particularly that Global first group
+[1:02:50] that I achievement or where is GE Apache
+[1:02:54] I guess would be an even more important
+[1:02:56] question right with respect to
+[1:03:00] filling out for OBG yeah so the great
+[1:03:04] question and I completely agree energy
+[1:03:06] transitions take a fairly long period of
+[1:03:09] time and you need to have high TRL
+[1:03:11] Technologies to deploy on Mass
+[1:03:14] and so it's not likely to see some
+[1:03:17] really Innovative designs be scaled up
+[1:03:19] with hundreds of units uh you know this
+[1:03:21] decade but uh but I think the focus of
+[1:03:24] many of these Advanced reactor Concepts
+[1:03:26] is to get deployment projects in place
+[1:03:29] to show the Readiness level to increase
+[1:03:32] that Readiness level to the point where
+[1:03:33] it would be at a commercially viable
+[1:03:36] stage through this decade and into the
+[1:03:38] early 2030s in anticipation of scaling
+[1:03:41] up after that
+[1:03:42] that said there are some of these
+[1:03:44] Technologies and you mentioned bwrx 300
+[1:03:46] where they're at the highest technology
+[1:03:49] Readiness level that I think you can
+[1:03:51] have with an SMR in the sense that it's
+[1:03:53] built on proven technology the the X in
+[1:03:56] the bwrx name means the 10th Generation
+[1:04:00] of the bwr technology at Gea Hitachi so
+[1:04:03] while it's a new design and there are
+[1:04:05] some Innovations and some differences
+[1:04:07] from previous designs it's very much
+[1:04:09] leaning on that Heritage of an existing
+[1:04:11] concept that's been built so so you know
+[1:04:15] that one I
+[1:04:16] would hesitate to give what my view of
+[1:04:18] what the TRL is but it's very high
+[1:04:20] compared to some of the other Concepts
+[1:04:22] that are still in r d stages and working
+[1:04:25] towards deployment
+[1:04:28] e Hitachi project with Darlington new
+[1:04:31] build I believe their stated goal is to
+[1:04:33] deploy that reactor by 2028 at the
+[1:04:37] Darlington site that's helped by the
+[1:04:39] fact that Darlington already has an
+[1:04:41] environmental assessment that was done
+[1:04:43] you know about a decade a little more
+[1:04:44] than a decade ago so they don't have to
+[1:04:47] go through those initial steps it's
+[1:04:48] already been done
+[1:04:50] but that said you know they're they're
+[1:04:52] working at PACE now they've put in their
+[1:04:54] construction application license to cnsc
+[1:04:58] back last fall so they really are are
+[1:05:00] moving that project about as quick as
+[1:05:02] you can
+[1:05:04] a thought there would be after that
+[1:05:06] first build we would anticipate there'd
+[1:05:08] be others
+[1:05:09] and and from a broader Global
+[1:05:11] Perspective there are announcements
+[1:05:13] around in Europe just in the last few
+[1:05:15] weeks that there are potential for up to
+[1:05:18] 70 bwx 300 builds in Poland Estonia is
+[1:05:22] going that way with bwrx 300 there's
+[1:05:24] other jurisdictions that are considering
+[1:05:25] it in Canada we're looking at SAS power
+[1:05:28] potentially rolling out some of these
+[1:05:29] units into the 2030s so
+[1:05:33] there's a real potential if that's built
+[1:05:35] uh you know as the first unit to see it
+[1:05:37] scale up from there
+[1:05:43] that's a good question I I don't have a
+[1:05:46] clear view of that my understanding is
+[1:05:49] uh you know a very significant fraction
+[1:05:51] of the overall build could be done by
+[1:05:53] the supply chain in Canada I think
+[1:05:55] there's a handful of kind of major large
+[1:05:57] components that may or may not be able
+[1:06:00] to be done here for the initial build
+[1:06:01] and I'm not sure
+[1:06:03] um
+[1:06:04] like the reactor pressure vessel for
+[1:06:06] example is the major component that I'm
+[1:06:08] thinking of but most of the rest of the
+[1:06:11] the
+[1:06:12] components in that reactor share a lot
+[1:06:15] of similarities with can do and with the
+[1:06:17] 25 billion dollar refurbishment process
+[1:06:19] that's going on for Ontario's Fleet
+[1:06:22] right now we do have a supply chain here
+[1:06:24] in Canada that's basically tooled up and
+[1:06:26] running at Full Steam right now so
+[1:06:28] there's a real opportunity to switch
+[1:06:30] over from components for these existing
+[1:06:32] refurbishment projects
+[1:06:34] to support new builds whatever those new
+[1:06:36] builds might be
+[1:06:40] online questions
+[1:06:45] nothing back to in-person audience Colin
+[1:06:48] has one I was asked by our Tech Team to
+[1:06:52] please use the mic if you're asking
+[1:06:53] questions for recording purposes thank
+[1:06:55] you
+[1:06:58] thanks everyone Hi Alia thanks for the
+[1:07:00] uh
+[1:07:02] the great presentation my questions more
+[1:07:04] on the policy and regulation side
+[1:07:07] there's been talk from a number of the
+[1:07:09] political parties about SM and ours not
+[1:07:11] being something that they would support
+[1:07:14] um I was wondering what aecl and cnlc as
+[1:07:17] their position
+[1:07:18] on on I guess educating or or persuading
+[1:07:22] the general public and by that the
+[1:07:25] parties that are that are I guess for or
+[1:07:28] against SM inner technology
+[1:07:31] so so cnl's role is uh is really a
+[1:07:34] technical role and we absolutely are
+[1:07:36] doing everything we can from a technical
+[1:07:38] perspective to enable the development of
+[1:07:41] these Technologies but you do need to
+[1:07:44] have a supportive uh kind of pull uh for
+[1:07:46] what that technology will be deployed
+[1:07:48] whether that's a utility partner whether
+[1:07:50] that's a provincial leadership role so
+[1:07:54] we're in a position of advocating for
+[1:07:56] developing our techniques and
+[1:07:58] Technologies and subject matter
+[1:07:59] expertise within c l to support
+[1:08:02] the deployment of this new industry but
+[1:08:05] you know we're not in a role of
+[1:08:07] political advocacy really yeah
+[1:08:11] online audience
+[1:08:14] nothing back to in person
+[1:08:19] thank you thank you very much for the
+[1:08:21] presentation Ali so I think during your
+[1:08:23] presentation you have it there are
+[1:08:26] multiple times that you hint that the
+[1:08:28] the significant potential of using
+[1:08:30] nuclear to decarbonize Industry Heat
+[1:08:33] so I was wondering with regard to SMR
+[1:08:36] are there any example reactors that the
+[1:08:39] main targets are just providing high
+[1:08:42] temperature heat except instead of
+[1:08:44] electricity
+[1:08:45] thanks for the question so several of
+[1:08:48] these Advanced reactor Concepts that are
+[1:08:51] active in Canada today
+[1:08:53] high temperature gas reactors for one
+[1:08:55] molten salt reactors and and really
+[1:08:58] sodium cool fast reactors all have much
+[1:09:01] higher temperatures than we have with
+[1:09:03] water cooled reactors so above 600
+[1:09:05] degrees Celsius typically
+[1:09:07] these could be very attractive for some
+[1:09:10] fairly simple low-hanging fruit in the
+[1:09:12] sense of most industrial steam is in the
+[1:09:15] sort of high 500 degree low 600 degree
+[1:09:17] celsius range
+[1:09:19] that could be used immediately by
+[1:09:21] industrial sites so we've seen some
+[1:09:23] announcements in North America one in
+[1:09:26] the U.S Dow Chemical has an affiliation
+[1:09:28] with X energy and their gas cooled
+[1:09:31] reactor technology and there's also been
+[1:09:33] announcements here in Canada with OPG
+[1:09:36] and most recently in Alberta an
+[1:09:39] affiliation with X energy
+[1:09:41] I mean X energies is actively pursuing
+[1:09:43] that that kind of affiliation there's
+[1:09:45] other reactor technologies that are also
+[1:09:47] you know well suitable for that type of
+[1:09:49] temperature range uh so so I do think
+[1:09:52] those Advanced reactor concepts are are
+[1:09:54] targeting that heat Market
+[1:09:56] uh there's a certain amount of
+[1:09:58] electricity we require it's humongous
+[1:10:00] it's not small but there's an even
+[1:10:02] bigger thermal market and so several of
+[1:10:05] these Advanced reactor concepts are are
+[1:10:07] really looking at that market as even a
+[1:10:09] primary target for uh for
+[1:10:11] decarbonization
+[1:10:20] uh
+[1:10:21] online nothing okay so I guess Chris has
+[1:10:24] one question
+[1:10:26] thank you for the presentation again
+[1:10:29] um Chris Ford University of Waterloo
+[1:10:31] obviously
+[1:10:33] um
+[1:10:34] what uh do you happen to know two
+[1:10:38] questions first of all the the area that
+[1:10:42] a an snmr needs and or even a micro
+[1:10:45] needs in general and then my second
+[1:10:48] question is how long is the process
+[1:10:51] these days for getting it shall we say
+[1:10:55] started as far as finding a suitable
+[1:10:57] location
+[1:10:59] thanks for the question so so the
+[1:11:01] footprint itself for for different
+[1:11:03] reactors I think it's somewhat dependent
+[1:11:05] on the reactor but to give you a flavor
+[1:11:07] the gfp project at the chalk River Site
+[1:11:11] is a micro reactor I believe it's rated
+[1:11:14] for five megawatt electric 15 megawatt
+[1:11:16] thermal at the area that they will be
+[1:11:19] taking up would be about the size of a
+[1:11:21] football field
+[1:11:22] and that would include the reactor
+[1:11:24] building and the balance of plant so
+[1:11:26] it's not a very large footprint uh uh
+[1:11:29] it's something that's fairly manageable
+[1:11:31] you can kind of Envision where that
+[1:11:32] would go larger reactors actually don't
+[1:11:35] need that much more space than that you
+[1:11:37] know the GE Hitachi design I don't have
+[1:11:39] the latest figures on the overall site
+[1:11:41] footprint but it's not that much larger
+[1:11:44] they do typically require more of an
+[1:11:47] exclusion Zone and that's still to be
+[1:11:48] determined as far as exactly how much
+[1:11:50] space the Darlington site has lots of
+[1:11:53] space so so they're well set up to be
+[1:11:55] able to accommodate almost any reactor
+[1:11:57] so I hope that kind of answers that that
+[1:11:59] question in general
+[1:12:05] online nothing in person
+[1:12:11] I guess not uh but Ali I would like to
+[1:12:15] make a few comments from your
+[1:12:16] presentation uh CNL or Cedar initiative
+[1:12:20] there are a lot of synergies when it
+[1:12:23] comes to University of Waterloo and when
+[1:12:25] it comes to your Institute because you
+[1:12:28] name it neutronics modeling optimization
+[1:12:30] algorithm development prototyping
+[1:12:33] full-scale commercialization we have the
+[1:12:35] expertise to collaborate with you guys
+[1:12:37] to do research development and
+[1:12:40] commercialization so I really thank you
+[1:12:44] for your wonderful presentation and
+[1:12:46] thank you so much for sharing some great
+[1:12:48] insights with us ladies and Gentlemen
+[1:12:49] please give a big round of applause to
+[1:12:52] our guest speaker thank you
+[1:12:53] [Applause]
+[1:12:55] thank you very much

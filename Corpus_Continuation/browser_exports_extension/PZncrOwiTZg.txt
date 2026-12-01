@@ -1,0 +1,680 @@
+YouTube transcript
+Video ID: PZncrOwiTZg
+Language: en
+Captions: auto-generated
+Retrieved with: youtube-transcript-api (caption track, not the browser transcript panel)
+Tracks: en-US, en(asr)
+
+[0:00] Welcome everyone to Deep Isolation's
+[0:02] webinar on the economics of deep ball
+[0:04] holes. Thanks for joining us. Let's get
+[0:07] started with some introductions.
+[0:10] Today's webinar is being led by the two
+[0:12] of us. I'm Chris Parker, chief
+[0:14] commercialization officer at Deep
+[0:16] Isolation, and I'm joined by Matt Wles,
+[0:18] our director of engineering.
+[0:21] We are addressing the core question
+[0:23] that's holding back the growth of new
+[0:25] nuclear around the world. What do we do
+[0:27] with the waste?
+[0:30] In previous webinars, we focused on the
+[0:32] safety case that supports geologic
+[0:34] disposal. For today, we're going to look
+[0:37] at what's probably the most important
+[0:39] thing after safety, economics.
+[0:42] So, today we'll compare the key waste
+[0:44] management pathways and what they cost
+[0:46] and then drill down into the economics
+[0:48] of one option in particular, deep
+[0:50] borehole disposal.
+[0:53] This is a tag team presentation.
+[0:56] I'll start with the overall disposal
+[0:58] challenge at the top of the the map on
+[1:00] the right there and why economics are
+[1:02] central to solving it. I'll walk through
+[1:05] the main pathways and options available.
+[1:07] Then I'll hand over to Matt. We'll go
+[1:09] into real depth, the assumptions that
+[1:12] drive bhole economics, how we build the
+[1:14] cost model, and the key sensitivities
+[1:17] that move the numbers. Matt will hand
+[1:20] back to me at the end to pull it all
+[1:21] together, and then we'll open it up for
+[1:23] your questions.
+[1:26] Economics really is fundamental to the
+[1:30] whole disposal question and it looks a
+[1:33] little different depending on who's
+[1:34] asking. For government and policy
+[1:37] makers, it's about creating a national
+[1:39] program that's durable and can be
+[1:41] implemented over time. For investors and
+[1:44] the utilities that create the waste and
+[1:47] who under the blut pays principle in
+[1:49] many countries are ultimately on the
+[1:51] hook. It's about how and when that gets
+[1:54] funded for the taxpayer and general
+[1:57] citizen. It's about what this means for
+[1:59] electricity rates, taxes, and long-term
+[2:01] liabilities.
+[2:03] And for the host community, it's about
+[2:05] jobs, local spending, and broader
+[2:08] benefits.
+[2:09] But across all of that is one shared
+[2:13] question. How do we build a disposal
+[2:16] strategy that's technically credible,
+[2:18] fundable over decades, and delivers
+[2:20] benefits that are understood and shared
+[2:22] by everyone who pays for it, oversees
+[2:24] it, and hosts it.
+[2:27] So,
+[2:29] what are the answers the world has come
+[2:31] up with so far? Three main pathways. On
+[2:35] the left, continued storage. That's
+[2:38] where all waste sits today. We've been
+[2:41] producing nuclear waste for 70 years.
+[2:44] And it's all stored above ground in
+[2:46] interim facilities. The industry knows
+[2:49] how to do this. It's safe and it's
+[2:51] familiar, but it's not permanent. Those
+[2:54] facilities have lifetimes measured in
+[2:56] decades. The waste inside is hazardous
+[2:59] for thousands of years.
+[3:02] In the center, the mind geologic
+[3:05] repository, a technology several
+[3:07] governments have invested decades and
+[3:09] significant taxpayer money into, seeking
+[3:12] to build extensive underground
+[3:14] infrastructure.
+[3:16] It's the disposal technology nearest
+[3:18] fruition. Finland has built their
+[3:20] facility and will hopefully get a
+[3:22] license to start disposal operations
+[3:24] later this year. But very few countries
+[3:27] are close in part because of the
+[3:29] economic challenge of building at that
+[3:31] scale.
+[3:33] And on the right deep bore hole disposal
+[3:36] where deep isolation comes in. We spent
+[3:38] the last 10 years developing a patent
+[3:40] protected way to adapt oil and gas
+[3:43] drilling technology to dispose of
+[3:45] nuclear waste safely and affordably far
+[3:48] greater depth.
+[3:50] Now one thing worth saying up front we
+[3:53] don't see deep or hole disposal as
+[3:55] always being in competition with the
+[3:56] mind repetitry in many case it's a
+[3:59] compliment if a country already has a
+[4:02] high activity or otherwise difficult to
+[4:04] manage inventory orhole disposal can
+[4:06] allow that waste to be pulled out of the
+[4:09] design basis for a large facility
+[4:11] potentially allowing for a smaller
+[4:13] cheaper repository or if a country's
+[4:16] nuclear generation later expands beyond
+[4:19] Beyond the capacity of the mind
+[4:21] facility, borehole disposal can add
+[4:23] modular capacity without redesigning the
+[4:25] whole system. So the strategic question
+[4:28] isn't always mind versus bhole disposal.
+[4:31] It's how to optimize the whole system.
+[4:34] So let's look at headline costs. There's
+[4:38] a growing body of evidence that the
+[4:39] borehole option is significantly lower
+[4:42] cost than these large decadel long mind
+[4:44] repository programs. This data comes
+[4:48] from independent benchmarking work. A
+[4:50] momentum pulled together published
+[4:52] estimates and budgets from leading
+[4:53] governments the US, France, Finland,
+[4:56] Sweden and others looking at the cost of
+[4:58] sighting, design, construction,
+[5:00] operation and closure of a mind
+[5:02] repository that averaged out to about
+[5:05] $1.2 million per metric ton of waste for
+[5:08] a mind repository excluding transport.
+[5:11] Momentum also looked in the center there
+[5:14] at studies we've done for governments
+[5:16] around the world on the borehole option
+[5:18] and that's coming in at around $460,000
+[5:21] per metric ton a saving of about 60%.
+[5:25] To put that in perspective that's
+[5:27] roughly equivalent to the cost of 20
+[5:29] years of dry cask storage. Except with
+[5:32] dry storage you still haven't solved the
+[5:34] problem. You've still got an ongoing
+[5:36] storage cost plus the cost of
+[5:38] repackaging and disposing of it
+[5:40] eventually for disposal.
+[5:44] Now what underpins that gap is really a
+[5:46] set of differences across the whole life
+[5:49] cycle transportation.
+[5:51] Especially if you colllocate a borehole
+[5:54] repository with the waste generating
+[5:55] site, you can eliminate transport costs
+[5:58] entirely. Construction costs are lower
+[6:01] and construction is faster and time of
+[6:04] course is money. So that faster timeline
+[6:07] drives down storage costs too and
+[6:10] operations are cheaper. We're using
+[6:13] automated equipment that's already used
+[6:15] daily in the oil and gas sector managing
+[6:17] a hugely complex underground facility
+[6:20] with people working on low ground.
+[6:23] question. I should add that this slide
+[6:25] is one I presented in a webinar on the
+[6:27] business case for warhole disposal six
+[6:29] years ago when we launched deep
+[6:31] isolations European business in 2020. It
+[6:34] remains true, but over the remaining six
+[6:37] years, we've enriched our understanding
+[6:39] of the detailed factors and tradeoffs
+[6:42] that underlly borehole economics,
+[6:45] primarily through cost studies that my
+[6:47] colleague Matt Waples has led, working
+[6:49] with government and industry clients
+[6:51] around the world. So on that note, I'll
+[6:54] hand over to Matt to look in more detail
+[6:57] at the economics of borehole disposal.
+[7:01] >> Thanks Chris. Uh so deep bore hole
+[7:03] disposal economics often start with four
+[7:06] key inputs depth, geology, orientation
+[7:11] and location. And each gets its own
+[7:14] moment over the next few slides.
+[7:17] Depth and geology set the technical
+[7:19] design envelope which I'll go into next.
+[7:23] While orientation, be it vertical,
+[7:25] slanted or horizontal, is informed by
+[7:29] that depth and geology envelope and
+[7:31] determines how many canisters can fit in
+[7:33] a given bore hole. Lastly, location,
+[7:36] which could be remote or colllocated,
+[7:40] drives transportation cost and what
+[7:43] infrastructure you can leverage.
+[7:47] So, let's start with depth.
+[7:50] The minimum depth is really set by the
+[7:54] postclosure safety assessment. How deep
+[7:57] do you need to be so that the peak dose,
+[8:00] whether it's decades, centuries,
+[8:02] millennia, or even millions of years
+[8:04] out, stays well below regulatory limits.
+[8:08] On the other hand, the maximum disposal
+[8:11] depth is more of an engineering and cost
+[8:13] question.
+[8:16] temperature and pressure at depth and
+[8:18] what that does to the drilling cost and
+[8:20] equipment limitations.
+[8:23] Now, geology is closely related with
+[8:25] depth. Deep geological disposal
+[8:29] which encompasses not only deep bore
+[8:32] holes but also mine geologic
+[8:34] repositories
+[8:35] often considers three host rock types.
+[8:38] Granite often assumed as a fractured
+[8:41] crystal and host rock and this was the
+[8:44] original basis for many deep hole
+[8:46] disposal studies over the past decades
+[8:49] past few decades. Sedimentary formations
+[8:53] which we're assuming are lower
+[8:54] permeability host rock can have greatly
+[8:57] broadened the accessible footprint for
+[9:00] borehole disposal
+[9:02] and salt which is currently the
+[9:07] site of the US's defense transuranic
+[9:10] waste repository at whip.
+[9:13] Each of these has its own costs and risk
+[9:16] profiles at the diameters DBD requires.
+[9:22] Now, let's go a bit deeper into those
+[9:24] three configurations.
+[9:26] I'll start with horizontal. So, if you
+[9:28] can take a suitable layer in a
+[9:31] sedimentary host rock, there are
+[9:34] potential capacity and cost advantages,
+[9:37] potentially permitting a large number of
+[9:39] canisters per bore hole, which helps if
+[9:42] going deeper could create significant
+[9:45] drilling challenges. And with horizontal
+[9:48] disposal, you don't have to worry about
+[9:50] a stacking load. What I mean by stacking
+[9:53] load, if you can imagine stacking dozens
+[9:57] to even hundreds of canisters, one on
+[10:00] top of the other vertically, eventually
+[10:02] there's a mechanical concern for at
+[10:05] least the canister at the bottom. Now,
+[10:08] you can solve that with back fill
+[10:10] application in between canisters or with
+[10:13] spacer plugs. But in the case of
+[10:16] horizontal, you simply avoid the matter
+[10:17] entirely. Now, vertical is particularly
+[10:21] attractive for a very small inventory.
+[10:24] Think a research reactor with a
+[10:27] singledigit number of canisters. It's
+[10:29] the simplest, lowest complexity option.
+[10:32] You drill to a safe depth, add a bit
+[10:35] more for the canisters, and then you're
+[10:37] done.
+[10:38] It's also attractive if subsurface
+[10:40] footprint matters greatly to a community
+[10:43] since a vertical bore hole's underground
+[10:45] footprint is basically the same as what
+[10:47] you see on the surface.
+[10:50] Now slanted lies naturally in between
+[10:53] for a given depth. You can place
+[10:55] considerably more canisters than you
+[10:58] could in vertical improving your
+[11:00] packaging efficiency per bore hole while
+[11:03] also reducing the stacking load
+[11:04] concerns. And this comes at a trade-off
+[11:07] of having a more complex construction
+[11:10] and a larger subsurface footprint than
+[11:12] you would in vertical. Now, of these
+[11:14] three, which one wins out economically
+[11:17] really depends on sight specific
+[11:19] attributes.
+[11:20] That's why having all three in the
+[11:22] toolkit matters.
+[11:26] Let's talk about location. Finding an
+[11:29] appropriate location, one that combines
+[11:31] strong levels of safety from a technical
+[11:34] and scientific perspective with a
+[11:36] community that wishes to host a
+[11:38] repository from a social and economic
+[11:41] perspective is a key challenge that
+[11:44] repository programs around the world
+[11:46] have struggled with. The flexibility I
+[11:48] described on the previous slide helps by
+[11:52] providing communities with new
+[11:54] optionality. Put simply, directional
+[11:57] drilling at depths of 1 to 3 km opens up
+[12:00] a much larger proportion of the
+[12:02] geosphere than what's been considered
+[12:05] for comparatively shallower mind
+[12:07] repositories.
+[12:08] That in turn means that more communities
+[12:11] are able to participate in a sighting
+[12:13] process. That's a real facilitator of a
+[12:16] collaborative consensual approach to
+[12:20] repository sighting.
+[12:22] Among other benefits, this sighting
+[12:24] flexibility opens up the potential to
+[12:27] colllocate a repository with a waste
+[12:29] generation facility. This has an
+[12:32] important economic and public acceptance
+[12:35] dimension.
+[12:36] A community that's already hosting
+[12:38] nuclear infrastructure has a level of
+[12:40] familiarity most communities don't. and
+[12:43] collocation avoids transporting
+[12:46] irradiated nuclear material through
+[12:48] other less familiar communities to get
+[12:51] it to a repository.
+[12:54] But as this slide shows, collocation
+[12:56] also brings economic benefits. It
+[12:59] enables savings in a number of
+[13:01] categories, particularly on the
+[13:03] transportation of waste. Savings can
+[13:06] also be realized in security and in
+[13:08] packaging infrastructure
+[13:11] in which you can leverage work and
+[13:13] resources already present. There are
+[13:16] slight cost savings which may be
+[13:18] realized in sighting though it's worth
+[13:20] noting orhole repositories require
+[13:23] considerably deeper characterization
+[13:25] depth than that of a power plant. Now
+[13:29] depending on the scenario, collocation
+[13:32] may mean a singledigit percentage
+[13:34] savings in your cost, but in some cases
+[13:37] this could extend to upwards of 10%.
+[13:40] Which at the scales of these projects is
+[13:43] a pretty significant amount of money.
+[13:47] Ultimately, regardless of potential
+[13:49] savings, the biggest driver for location
+[13:52] will always be community willingness to
+[13:54] host a deep borehole disposal site. And
+[13:57] a key advantage for DBD in this regard
+[14:00] is not having to rely too heavily on any
+[14:02] one location.
+[14:07] To structure all of this, we model our
+[14:10] cost estimations on the URAD work
+[14:12] breakdown structure. That's an
+[14:15] internationally recognized framework
+[14:17] also used for mind repositories, which
+[14:20] allows us to more easily compare across
+[14:22] technologies.
+[14:24] The work breakdown structure has about a
+[14:27] dozen highle cost categories, but these
+[14:30] can effectively be split into two
+[14:32] phases. Preparation, that is program
+[14:36] management, design, everything you need
+[14:39] to get ready to break ground and
+[14:41] post-preparation. These are big ticket
+[14:44] items such as pore hole construction,
+[14:46] canisters, and operations and
+[14:48] maintenance. And then is followed by
+[14:51] closure and institutional control.
+[14:55] On the preparation side, no single item
+[14:58] dominates. Project management does run
+[15:01] about a tenth of the budget and
+[15:02] everything else stays in the single
+[15:04] digits. It adds to a meaningful share of
+[15:07] the cost, but it's really the post
+[15:09] preparation side where the big costs
+[15:11] reside and that is worth its own slide.
+[15:17] So here's where the money largely goes.
+[15:20] For this illustration, let's assume a
+[15:23] remotely located borehole repository
+[15:26] disposing the lifetime waste of a single
+[15:29] pressurized water reactor nuclear power
+[15:32] plant using horizontal repository
+[15:35] technology in sedimentary host rock.
+[15:39] Drilling is the single largest item here
+[15:41] at 23%.
+[15:44] Now this is composed of casing
+[15:47] cementitious materials
+[15:49] mobilizing the rig and crew and the
+[15:52] energy and material handling to run the
+[15:54] operation.
+[15:56] Put simply this is a lot of metal a lot
+[15:58] of cement and highly trained crews
+[16:01] running high-tech equipment. So this
+[16:03] cost is somewhat intuitive.
+[16:06] Disposal canisters are next at about
+[16:09] 16%.
+[16:10] For a lightwater reactor operating a few
+[16:13] decades, you're talking somewhere
+[16:14] between 2 and 3,000 canisters. Each is
+[16:18] about 15 ft tall, roughly a foot in
+[16:21] diameter, made of a thick specialty
+[16:24] steel.
+[16:25] The encapsulation on&m
+[16:28] is another 13% in this example. This is
+[16:32] nuclear trained personnel loading the
+[16:34] waste into those canisters and welding
+[16:37] them shut. not unlike what's already
+[16:39] done today in the dry storage industry.
+[16:43] One item worth calling out specifically
+[16:46] is the encapsulation facility capital
+[16:49] expenditure. In this example, it's at
+[16:51] about 6%.
+[16:53] But if you're colllocated and you can
+[16:56] leverage an existing spent fuel pool or
+[16:58] analogous facility, much of that capex
+[17:01] could be covered. Now, the cost area may
+[17:04] not reach zero since you're still going
+[17:07] to need some equipment and materials
+[17:09] brought in, but a reduction of a few% on
+[17:12] a project of this magnitude is not
+[17:14] trivial. And it's worth noting these
+[17:17] percentages again are not fixed. They
+[17:20] move with inventory, size, geology, and
+[17:24] many other assumptions.
+[17:28] Speaking of assumptions, now that we've
+[17:30] walked through the model, let's revisit
+[17:32] some cost drivers.
+[17:35] We've covered the top four here in great
+[17:37] detail. Depth, which sets your minimum
+[17:41] and maximum imp placement zone. Geology,
+[17:44] be it granite, sedimentary, or salt host
+[17:47] rock, which informs your drilling risk
+[17:49] and design basis. Repository geometry,
+[17:53] be it vertical, slanted, or horizontal.
+[17:56] which informs the number of canisters
+[17:58] per bore hole and your subsurface
+[18:00] footprint and location be it colllocated
+[18:04] or remote which informs your transport
+[18:06] cost and what infrastructure you can
+[18:09] leverage.
+[18:11] What we haven't covered yet are four
+[18:12] more cost drivers or sensitivities of
+[18:15] similar importance
+[18:18] for inventory. What do you have? How
+[18:21] much of it? And how long do
+[18:23] [clears throat] you need to cool it
+[18:24] before imp placement?
+[18:26] Timing. Do you dispose as quickly as
+[18:29] possible, wait until the end of reactor
+[18:32] operations, or is it somewhere in
+[18:34] between?
+[18:36] Regulatory strategy. Will a disposal
+[18:38] program map to what safety and economic
+[18:41] analyses show or do additional
+[18:43] requirements exist? And finally, fuel
+[18:46] cycle policy,
+[18:48] direct disposal versus reprocessing
+[18:51] followed by disposal. Each of these
+[18:54] topics have their own slides and I'll
+[18:56] get to them shortly. But the bottom line
+[18:58] is this. Cost is not a oneanddone
+[19:00] number. There's a lot of permutation
+[19:02] here which is why we often present
+[19:04] numbers for economics as a range or
+[19:09] simple examples rather than a pure
+[19:11] single point estimate.
+[19:18] Inventory.
+[19:21] This is where we start getting into the
+[19:22] sensitivities,
+[19:24] the things that move the economics up or
+[19:26] down from case to case.
+[19:29] And inventory changes what the concept
+[19:32] even means.
+[19:34] So a very small inventory, say that
+[19:38] research reactor example of maybe one to
+[19:41] 10 canisters in a bore hole is
+[19:43] fundamentally different than a medium
+[19:47] inventory. Let's suppose a country that
+[19:50] has operated a small handful of reactors
+[19:53] where a single colloccated repository of
+[19:57] 10 to 20 or so bore holes makes sense.
+[20:01] Now a large national inventory, think of
+[20:04] the US, France, countries that have run
+[20:07] dozens of reactors for decades.
+[20:10] That might mean regionality becomes
+[20:13] favorable rather than just one site
+[20:16] purely from the logistics of transport.
+[20:20] And the same economies of scale that
+[20:22] help with drilling and canister
+[20:23] fabrication at a small scale become even
+[20:26] more powerful on the higher end. Now
+[20:29] that scale effect is exactly what this
+[20:32] chart on the right shows. It's
+[20:34] benchmarking from the electric power
+[20:36] research institute showing considerable
+[20:38] cost reduction in disposal cost per unit
+[20:41] of waste as inventory grows
+[20:44] in this case from 1 to two unit.
+[20:51] Now the cadence of disposal also
+[20:54] matters.
+[20:55] A dispose as you go approach keeps your
+[20:58] storage footprint minimal, but it does
+[21:01] give up some economic opportunities of
+[21:03] learning
+[21:05] that you would get from drilling several
+[21:07] bore holes together.
+[21:09] On the other hand, end of life disposal
+[21:11] may offer the cheapest unit drilling
+[21:14] cost, but you are carrying considerable
+[21:17] storage and on&m costs throughout the
+[21:19] time that you wait. and it can push your
+[21:22] decommissioning facility or your
+[21:25] facility decommissioning timeline out.
+[21:28] In between focused campaigns strive to
+[21:32] find a sweet spot, balancing
+[21:33] mobilization, learning, and storage
+[21:36] duration, though it's genuinely
+[21:38] situation dependent. A focused campaign
+[21:42] can also be a good fit for a site that
+[21:44] already has an existing inventory
+[21:46] sitting in storage. dispose of that
+[21:49] backlog first. Then use that footprint
+[21:51] and learn from that campaign as the
+[21:53] basis for sizing whatever comes next.
+[22:01] Now something I promised earlier,
+[22:03] regulatory strategy.
+[22:05] This is really about a gap. What the
+[22:08] technical case calls for isn't always
+[22:10] what you end up building to because
+[22:12] regulators and stakeholder expectations
+[22:16] can have precedent or other
+[22:18] considerations in mind. The clearest
+[22:20] example is retrieval
+[22:30] off i.e. during operations.
+[22:33] In a mine repository, operations by
+[22:36] design might last 50 years or longer.
+[22:40] Impl placing a couple hundred canisters
+[22:42] in a bore hole, on the other hand, may
+[22:44] only take on the order of months.
+[22:48] If a country's regulations were written
+[22:50] with a mind repository program in mind,
+[22:52] they can carry over a much longer
+[22:54] retrievability requirement by default.
+[22:57] The same constraints can occur with
+[22:59] thermal limits or monitoring
+[23:01] requirements. Other stakeholders such as
+[23:04] the host community could prompt
+[23:06] additional requirements which differ
+[23:08] from what we might have concluded on our
+[23:10] own from purely safety case and economic
+[23:13] perspectives.
+[23:15] But these are surmountable
+[23:17] challenges rather than non-starters.
+[23:20] This is simply a part of the process.
+[23:23] But the bottom line is this does move
+[23:26] your schedule often times but not so
+[23:28] much your headline number. This isn't a
+[23:31] free transaction. However,
+[23:37] now fuel cycle policy,
+[23:39] be it direct disposal or reprocessing
+[23:43] followed [clears throat] by disposal.
+[23:45] At the highest level, direct disposal is
+[23:48] the practical default for most
+[23:49] countries, especially those with smaller
+[23:51] inventories.
+[23:53] No reprocessing infrastructure required,
+[23:55] and disposal can occur quicker. But the
+[23:58] client must be okay with disposing of
+[24:00] potentially useful material.
+[24:04] Reprocessing followed by disposal on the
+[24:07] other hand does have a real case
+[24:10] particularly for larger inventories.
+[24:13] It can reduce your disposal volume by
+[24:15] potentially 3 to five times which is a
+[24:18] real disposal costsaving but it comes
+[24:21] with considerable infrastructure and
+[24:24] operating costs of its own. So one must
+[24:26] ask does a country already have
+[24:29] reprocessing capability for its reactor
+[24:31] fuel types or is it negotiating services
+[24:34] abroad with the transport costs and risk
+[24:37] that implies?
+[24:39] And it's important to be cleareyed here.
+[24:42] Reprocessing doesn't eliminate the
+[24:43] waste. It just changes its shape and
+[24:46] certainly gross volume. you still end up
+[24:49] with high level radioactive waste from
+[24:51] the reprocessing itself and that still
+[24:54] has to go into geologic disposal. Both
+[24:56] paths arrive at the same place just on a
+[25:00] different scale and cost.
+[25:04] So let's put a number on that trade-off.
+[25:07] This is an illustrative model. Same
+[25:09] sedimentary host rock throughout that
+[25:12] combines three costs we've discussed
+[25:14] today. a reprocessing cost, interim
+[25:17] storage cost, and the borehole disposal
+[25:19] cost itself. Looking at just the
+[25:22] disposal cost, it would seem obvious to
+[25:25] pursue reprocessing and end of life
+[25:28] disposal as they are the least expensive
+[25:30] options. However, the storage and
+[25:32] reprocessing costs once factored in
+[25:35] ultimately shift the economics in favor
+[25:37] of direct disposal with phase
+[25:39] deployment.
+[25:41] One caveat on the reprocessing bar
+[25:43] specifically.
+[25:45] This bar, this example reflects one data
+[25:48] point from a country without domestic
+[25:51] reprocessing infrastructure. So that
+[25:54] service cost includes sourcing it abroad
+[25:58] and building a line for a particular
+[26:00] fuel assembly model. Other situations
+[26:03] where reprocessing capacity already
+[26:05] exists or is cheaper to access could
+[26:08] shift this calculus considerably. I
+[26:11] don't want anyone walking away from this
+[26:13] thinking reprocessing is a bad option.
+[26:16] It is a legitimate path and comes with
+[26:18] its own benefits.
+[26:20] fewer long-term retrievability
+[26:22] challenges since nobody's clamoring to
+[26:24] hold on to vitrified highle waste and
+[26:27] useful products from the process which
+[26:30] are admittedly not counted for in this
+[26:32] model and I now hand things back to
+[26:35] Chris who will cover a more local
+[26:37] element to DBD before we wrap up. Thanks
+[26:40] Matt. I want to round this off by
+[26:42] looking at what all this means in
+[26:44] practice first at the local level and
+[26:47] then at the global level. Let's start
+[26:50] with the host community. Now, as you
+[26:52] mentioned earlier, community buyin is
+[26:55] essential to the success of any
+[26:57] repository program. That means first and
+[26:59] foremost that the host community needs
+[27:01] to be convinced that the repository will
+[27:03] be entirely safe. But it also means that
+[27:07] the community needs to see clear social
+[27:10] and economic benefits.
+[27:12] And a deep warhole repository can turn
+[27:15] what's often seen as a long-term
+[27:16] liability into skilled employment, local
+[27:20] spending, and industrial capability.
+[27:23] For a repository sized to the lifetime
+[27:26] spent fuel from two reactor nuclear
+[27:28] power plant, we're looking at an
+[27:30] illustrative 150 to 250 direct skilled,
+[27:34] highpaying jobs spanning canister
+[27:37] loading, bhon construction, and
+[27:40] repository operations. roughly a third
+[27:42] each. And that's before you count the
+[27:44] ripple effects. Local supply chain
+[27:47] demand, tax revenue and infrastructure
+[27:50] investment, training that converts
+[27:52] existing nuclear and drilling skills
+[27:54] into exportable capability, and the
+[27:57] flexibility for a community to start
+[27:59] small and choose whether and when to
+[28:02] host later campaigns.
+[28:05] Finally, let's look at potential impacts
+[28:09] on the global level.
+[28:12] As shown on the left, deep borehole
+[28:14] disposal offers savings on the order of
+[28:16] 70% cost savings versus mine
+[28:19] repositories. That's assuming uh in in
+[28:22] in those numbers a mix of roughly 2/3
+[28:25] direct disposal of spent nuclear fuel
+[28:27] and one/ird disposal of residual waste
+[28:30] after the spent nuclear fuel has first
+[28:32] been recycled.
+[28:34] And as shown on the right, this is more
+[28:36] than an academic question. Well spent
+[28:39] fuel liability is projected to grow
+[28:41] roughly double by 2050 as nuclear
+[28:43] expands. So applied glo globally that
+[28:46] that sort of saving adds up on a
+[28:49] cumulative level cumulative level to
+[28:51] something in the order of $795 billion
+[28:55] versus the cost of disposing of that
+[28:56] waste in mind repositories alone.
+[29:00] So the economic opportunity is
+[29:02] potentially very significant.
+[29:04] Deep Isolation has the tools and the
+[29:07] experience to help any country and any
+[29:10] interested host community to optimize
+[29:12] this technology for its own inventory,
+[29:14] geology, and policy framework. Thank
+[29:17] you. Now, let's open it up for
+[29:19] questions.

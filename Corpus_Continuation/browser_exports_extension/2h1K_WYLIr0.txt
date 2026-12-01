@@ -1,0 +1,2469 @@
+YouTube transcript
+Video ID: 2h1K_WYLIr0
+Language: en
+Captions: manual
+Retrieved with: youtube-transcript-api (caption track, not the browser transcript panel)
+Tracks: en, en(asr)
+
+[0:00] [SQUEAKING]
+[0:01] [RUSTLING]
+[0:03] [CLICKING]
+[0:11] R. SCOTT KEMP: All
+right, good morning.
+[0:13] So when you all
+started this class,
+[0:19] you probably had one
+image of nuclear power.
+[0:22] And maybe you had some
+questions, maybe not.
+[0:24] If you were a
+nuclear engineer, I
+[0:26] hope you still have some of
+that excitement that brought you
+[0:29] to nuclear engineering.
+[0:30] But I also hope that you feel
+you have a little bit more
+[0:34] of an even-handed view of
+the issues facing nuclear.
+[0:39] More important, however,
+than the details
+[0:41] that we discussed over the
+course of this semester
+[0:44] is simply to make
+the observation
+[0:46] that many of these
+issues are still
+[0:49] largely ignored in the
+nuclear engineering
+[0:52] community writ large.
+[0:53] Now, this department
+is actually getting
+[0:55] a lot better about talking
+about and designing for things
+[0:58] like economics and so on.
+[1:00] But that's not necessarily
+true of the nuclear engineering
+[1:02] community in general.
+[1:04] The challenges that we
+covered, I would argue,
+[1:07] obviously, are real,
+and you may not
+[1:09] agree with my
+characterization of them.
+[1:12] And that's OK.
+[1:13] But I hope you will appreciate
+that, whatever the problems are,
+[1:17] we can't just ignore
+them out of existence.
+[1:19] They will not fix themselves.
+[1:21] We really have to
+address them head on.
+[1:24] And one of the reasons the
+nuclear community doesn't
+[1:27] seem to want to do this
+is that, frankly, it's
+[1:30] hard and unpleasant
+work, as you've
+[1:32] experienced over the
+course of this semester.
+[1:35] But if you think about
+it, that actually
+[1:37] tells us something
+else about ourselves.
+[1:40] It tells us that our community,
+in our expert judgment,
+[1:45] is not free of emotional bias.
+[1:48] We've come to this issue with
+certain beliefs and hopes,
+[1:53] and it colors our
+thinking on the matter.
+[1:56] If it were not so, it would
+not have been unpleasant, which
+[2:00] gives rise to a question--
+[2:02] how should we make public
+policy around nuclear energy?
+[2:06] Who should decide what actually
+happens in terms of new build?
+[2:11] Now, in a democracy, generally,
+the public has a large voice.
+[2:15] And traditionally,
+the view has been
+[2:17] that the public
+hasn't always been
+[2:19] ultra supportive of nuclear.
+[2:21] Maybe they don't really know
+what they're talking about.
+[2:24] Experts, while not informed
+of all of the facts,
+[2:28] generally know more
+about the issue at hand
+[2:31] and are well placed to make
+a policy recommendation.
+[2:36] So that's a vote in favor
+of putting policy making
+[2:40] in the hands of the experts.
+[2:42] On the other hand,
+the expert community,
+[2:45] as we've just talked about,
+is self-interested, right?
+[2:48] It wants to promote
+whatever it is that leads
+[2:52] to their professional success.
+[2:55] So if we look at the world--
+[3:01] oh, I'm getting
+ahead of myself--
+[3:04] if we look out in
+the world, what
+[3:06] do we see as an
+example of what works?
+[3:10] Generally, the expert-led
+approach does work.
+[3:13] So we trust experts to help
+us regulate pharmaceuticals,
+[3:17] to fly airplanes, to
+do all these things.
+[3:20] But when it comes to
+matters like nuclear power,
+[3:23] it seems like the
+public isn't necessarily
+[3:25] on board with taking the
+expert recommendation.
+[3:31] What is it that causes this
+divergence between these two
+[3:35] types of issues?
+[3:38] That is the question for today.
+[3:40] This is our last and final
+lecture in this course.
+[3:44] And most of what I'm
+going to talk about today
+[3:46] comes from work done
+by Howard Margolis,
+[3:48] just to give him credit.
+[3:50] So let's begin by looking into
+this expert lay-opinion divide.
+[3:57] So the first observation is that
+it's not normal for the public
+[4:03] to say-- all experts
+are self-interested
+[4:06] and I can't trust them.
+[4:07] The public goes to doctors and
+has experts perform surgeries
+[4:12] on their body.
+[4:13] They go to lawyers and
+have experts advise them
+[4:16] in matters of law that
+determine their success in life.
+[4:20] We willingly put our lives
+in the hands of experts
+[4:25] on a daily basis.
+[4:27] So we can observe that
+it's not a problem
+[4:29] of trusting experts in general.
+[4:33] There's a class of
+social problems,
+[4:35] though, where the community
+doesn't trust experts.
+[4:40] So many experts
+would advise you--
+[4:43] don't drink any
+alcohol, any actually.
+[4:47] It used to be thought that a
+glass a day or something of wine
+[4:50] was actually good.
+[4:51] But now the recent research
+says any amount of alcohol
+[4:54] is terrible for you.
+[4:56] Experts, would advise
+us not to eat fast food.
+[4:59] Don't eat McDonald's.
+[5:00] And yet, people don't listen.
+[5:03] They're happy to
+drink alcohol and put
+[5:06] processed food in their bodies.
+[5:10] Now, it's important to note
+here that in these cases,
+[5:13] perhaps the public is not
+always the most fearsome group.
+[5:17] It's not just a case that
+the public is always scared,
+[5:20] and experts are not scared.
+[5:21] In these cases that I
+just gave examples for,
+[5:24] the public is willingly
+taking on risks
+[5:27] that experts advise
+them not to do.
+[5:30] So it's not just that
+the public is fearful.
+[5:33] It may be that in
+some cases, people
+[5:37] are willing to
+disregard expert advice
+[5:41] because their personal
+preferences are elsewhere.
+[5:44] I know that drinking
+alcohol is bad for me,
+[5:48] but I really enjoy
+having a beer.
+[5:50] And I'm just going to decide
+that my short-term gains
+[5:54] outweigh the long-term risks.
+[5:56] So it's not actually an issue
+of not believing the experts,
+[6:01] it's just my priorities
+are different.
+[6:04] I need that nicotine hit
+if I'm a cigarette smoker.
+[6:08] But then there are these
+cases where the public really
+[6:15] doesn't actually believe
+the experts are right.
+[6:17] So these, we tend to think
+of them as more fringe,
+[6:21] but they exist,
+like the people who
+[6:23] deny evolution or climate change
+or are skeptical of vaccines.
+[6:30] So in these cases, there's
+actually no acceptance
+[6:33] of expert legitimacy.
+[6:35] But if you think about these
+cases, when people disagree,
+[6:42] they don't disagree on the
+basis of facts or logic.
+[6:46] The people who are
+vaccine skeptics
+[6:50] aren't going around and saying--
+[6:51] I'm concerned
+about mRNA vaccines
+[6:53] because the carrier
+lipid might not
+[6:56] be fully metabolized
+and decomposed
+[6:58] by the P450 cytochrome.
+[7:01] This could cause some issues
+with my liver down the road.
+[7:04] I don't ever hear that argument.
+[7:06] It's usually some
+kind of fringe idea
+[7:10] that is not rooted
+in logic or evidence.
+[7:13] So let's take these two as
+axiomatic aspects of the debate.
+[7:20] It's not trusting
+experts in general,
+[7:22] and it's not a dispute
+based in logic or facts.
+[7:26] So, what, then, explains
+what's going on?
+[7:29] So if you ask around,
+if you look around,
+[7:31] you tend to come up with
+three basic theories that
+[7:35] are in the literature.
+[7:37] So the first theory goes
+something like this.
+[7:39] This often happens,
+this is the theory
+[7:41] that you'll most often get if
+you ask subject matter experts
+[7:45] like your other professors.
+[7:47] They say, well, the problem
+is really a trust deficit.
+[7:50] The public, for some
+reason, has lost
+[7:52] faith in nuclear
+experts' ability,
+[7:56] and so they are no longer able
+to evaluate the real risk.
+[7:59] For example, perhaps because of
+TMI and Chernobyl and Fukushima
+[8:04] combined with sensationalist
+media attention,
+[8:07] the public now believes
+that nuclear engineers
+[8:09] are just incompetent, and so
+therefore they've lost trust.
+[8:15] If we could only find a
+way to get that trust back,
+[8:18] then we could explain
+the virtues of nuclear
+[8:20] and all would be well.
+[8:23] That is often an explanation
+for what's going on.
+[8:27] There's another
+theory, which you
+[8:28] will find not among the
+subject matter experts,
+[8:31] but typically more
+among social scientists.
+[8:34] And they'll say, actually,
+it's not about trust.
+[8:38] It's not about experts.
+[8:40] It's not about risk.
+[8:41] These are actually distractions.
+[8:44] The facts being debated
+are just rhetorical devices
+[8:47] being lobbed at each other.
+[8:50] The proponents of
+this theory say
+[8:52] it's really about ideology,
+about your identity,
+[8:56] and who is being served
+by these policies.
+[8:59] So the public looks at
+nuclear energy and they say,
+[9:03] is this thing really helping me?
+[9:04] Am I benefiting from this
+scheme of corporate billionaires
+[9:08] who are aggregating all this
+money and building this plant
+[9:11] and upping my electricity bill?
+[9:12] Is this really in my interest?
+[9:16] They make safety claims.
+[9:17] Should I trust them?
+[9:19] Maybe they're just advocating
+for their own financial
+[9:21] interests and they're not
+really telling me the truth.
+[9:24] So this is a theory that is
+based on this question of who
+[9:32] is being served, not
+what is being done,
+[9:35] but who is benefiting.
+[9:38] The third explanation that
+we can find in the literature
+[9:41] is a bit more subtle.
+[9:43] We call it rival rationality.
+[9:46] And it takes the view
+that experts in the public
+[9:49] are both well-intending,
+they're both
+[9:52] doing their best with the
+information that they have,
+[9:54] it's just that they have
+actually different ways
+[9:58] of understanding the world.
+[10:00] So for example, experts
+want to have safe reactors.
+[10:05] And when they evaluate
+safety, they're
+[10:07] going to look at safety in a
+way that they can understand,
+[10:11] that they can measure
+and quantify it.
+[10:12] So they'll say, well, what is
+the statistical risk of a cancer
+[10:16] death per terawatt hour
+of electricity produced?
+[10:19] That, to them, seems like a good
+way of thinking about safety.
+[10:23] The public is also
+interested in safety,
+[10:26] but they have a different
+way of understanding
+[10:28] what it means to be safe.
+[10:30] For them, a safe
+reactor is a reactor
+[10:32] that they don't
+have to worry about,
+[10:34] a reactor that provides
+a sense of well-being,
+[10:38] perhaps doesn't have the
+risk of a catastrophic event
+[10:41] that they don't
+understand, perhaps
+[10:43] something that
+seems not to disturb
+[10:45] their pristine environment
+or to create liabilities that
+[10:48] extend beyond their lifetime
+into their children's lifetime
+[10:51] that they don't want
+to leave behind.
+[10:54] They're not necessarily
+opposed to the technology,
+[10:56] but their idea of safety is
+not statistical cancer deaths
+[11:00] per terawatt hour of
+electricity produced.
+[11:03] Neither side is wrong here.
+[11:05] It's just that they
+value different things
+[11:09] and therefore they disagree
+on the bottom line.
+[11:11] So we have these
+three theories to try
+[11:16] to understand this divide
+between the experts
+[11:20] and the public.
+[11:21] So let's just-- yeah?
+[11:23] AUDIENCE: I would also
+add a fourth thing.
+[11:25] I don't know if
+it's [INAUDIBLE].
+[11:28] But the people who
+work on nuclear policy
+[11:30] are not [INAUDIBLE].
+[11:31] The people that are [INAUDIBLE]
+some lawyers and scientists.
+[11:37] R. SCOTT KEMP: Yeah.
+[11:39] This is true.
+[11:40] But is this a theory
+for why the public
+[11:44] doesn't agree with the experts?
+[11:47] AUDIENCE: In my own
+hypothesis, based
+[11:49] on a [INAUDIBLE] of the European
+Commission Nuclear Policy,
+[11:52] I think it is.
+[11:53] And it ties to the fact that
+policymakers don't really
+[11:56] do a concerted effort to
+educate the public on nuclear.
+[12:00] R. SCOTT KEMP: OK, we'll get
+back to this in a moment,
+[12:02] about educating the
+public in nuclear.
+[12:05] For the moment, let's proceed
+with these three theories
+[12:11] and see which one is right.
+[12:16] So all of these models seem
+to have explanatory power.
+[12:20] They seem to
+characterize the debate.
+[12:23] None of them seem
+obviously wrong.
+[12:25] But if these theories
+are going to be useful,
+[12:28] they have to do more than
+just characterize the debate.
+[12:33] They have to be able to predict
+when a technology is going
+[12:37] to enjoy expert lay-public
+consensus, like flying
+[12:40] airplanes, and when a
+technology is not going
+[12:43] to enjoy lay-public consensus.
+[12:46] Without that predictive
+power, they're
+[12:48] not necessarily true models.
+[12:51] So let's investigate
+which of these models
+[12:53] actually can
+predict the outcome.
+[12:56] So let's pull number one
+apart a little bit more.
+[13:00] Is it that we don't trust the
+experts themselves or we don't
+[13:03] trust their conclusions?
+[13:05] Now perhaps we worry
+about the DOE or NRC
+[13:09] because we think these bodies
+are just populated by industry
+[13:13] cronies and bloated technocrats
+who only want to support
+[13:15] their private interests.
+[13:17] In short, they're just
+self-interested liars.
+[13:20] But if that's the problem,
+then it's not about trust.
+[13:25] It's really more Theorem
+II, ideological opposition,
+[13:29] who is being served.
+[13:31] So maybe that's not the
+nature of the trust deficit.
+[13:35] Perhaps the issue
+is that the public
+[13:39] feels that the engineers
+have their facts mixed up.
+[13:43] But remember from
+our previous slide,
+[13:46] the disagreements are
+almost never rooted
+[13:48] in actually discussions
+of facts or logic.
+[13:51] So that doesn't
+really hold either.
+[13:54] So if they don't
+disagree on the facts,
+[13:57] perhaps they feel
+that the experts
+[14:00] haven't captured all the facts.
+[14:03] They agree on some facts,
+but there are other facts.
+[14:06] Well, actually that's
+rival rationality.
+[14:09] So every time you try to pull
+apart number one, what winds up
+[14:13] happening is you wind up in
+one of these two or three,
+[14:16] these other theories.
+[14:17] So number one is really
+just a way of saying--
+[14:27] there is mistrust.
+[14:32] For some reason, the public
+doesn't agree with us,
+[14:35] but it doesn't predict anything.
+[14:37] So this is not a theory
+with predictive power.
+[14:40] Let's try theorem number
+two, ideological opposition.
+[14:45] So to understand ideology,
+it's useful to decompose
+[14:50] this a little bit further.
+[14:52] And there's a lot
+of ways to do this.
+[14:54] But I'm going to
+suggest we adopt
+[14:56] an approach that was offered
+by Mary Douglas and Aaron
+[15:00] Wildavsky.
+[15:02] They were an anthropologist
+and political scientist
+[15:05] who joined forces and tried to
+create a typology of ideology
+[15:08] to describe how people think.
+[15:12] And it's not the
+only model out there,
+[15:16] but I don't want to pick
+winners, but we need a model.
+[15:19] So here's what they suggest.
+[15:21] We can think about
+ideology as being
+[15:24] broken into several groups.
+[15:26] So the first ideological
+way of thinking
+[15:30] are the hierarchicalists.
+[15:32] So the hierarchicalists
+are people
+[15:34] who prefer rule by the elite.
+[15:37] Now that elite can
+be a priest class.
+[15:39] It can be nobility.
+[15:40] It can be an intellectual elite.
+[15:42] It can be blue
+ribbon commissions.
+[15:44] It can be the plutocracy
+of Wall Street.
+[15:46] Whatever it means
+is that there's
+[15:47] some group of people
+who, for some reason,
+[15:50] are imbued with
+a special ability
+[15:55] to make decisions on
+behalf of the public.
+[15:59] These are people who think along
+these lines of hierarchicalists.
+[16:05] So we can have extreme
+examples from history.
+[16:07] Fascism and theocracy
+are hierarchical rule.
+[16:10] Conservatives tend to
+be hierarchicalists.
+[16:12] The Judeo-Christian
+ethic and Confucianism
+[16:15] are hierarchical
+epic structures.
+[16:18] You can see all these
+throughout all of history.
+[16:21] Another way of
+looking at the world
+[16:23] is the egalitarian approach.
+[16:25] Now, egalitarians are
+notionally democratic.
+[16:28] They are the
+revolutionaries concerned
+[16:30] with fairness and justice and
+equality for all and due process
+[16:34] and so on.
+[16:35] And we see the examples of this
+throughout history in communism,
+[16:40] in liberals, modern
+liberalism, polytheistic epics
+[16:45] like Hinduism, Gilgamesh,
+Greek mythology all
+[16:49] tend to have this egalitarian
+quality in those epics
+[16:55] by virtue of human frailty
+as being assigned to gods
+[16:57] and so on.
+[16:58] So the idea here is it's really
+about uniform benefit and risk.
+[17:06] Then we have the
+entrepreneur class.
+[17:10] The entrepreneurs are not
+concerned with identity groups
+[17:15] or relations among people.
+[17:16] So the first two are
+inherently concerned with how
+[17:21] the power between
+people is arranged.
+[17:24] And the third category,
+the entrepreneurs, they're
+[17:28] actually concerned with
+maximizing some exterior
+[17:31] variable.
+[17:33] That variable could
+be wealth generation,
+[17:35] it could be technology,
+progress of some kind.
+[17:42] And they, therefore,
+prefer whatever
+[17:44] it is that allows that
+variable to be maximized.
+[17:47] Usually that's loose
+correlations with minimal rules
+[17:50] and norms to allow
+freedom of action.
+[17:52] These are the Elon
+Musks of the world.
+[17:57] Historically, we see this
+in anarchism, libertarians,
+[18:00] postmodernist, nihilist,
+so on and so forth.
+[18:04] So if we accept this
+as a kind of topology
+[18:06] for describing ideological
+orientations in the world,
+[18:12] do they tell us anything about
+what technologies will and will
+[18:17] not enjoy lay-public
+expert support?
+[18:22] So if you think about it,
+nuclear power has qualities
+[18:29] where it cannot succeed without
+a highly hierarchical structure.
+[18:35] It requires the aggregation
+of enormous resources
+[18:39] among a small number of people.
+[18:41] It requires an
+engineering elite.
+[18:43] It requires strong centralized
+government for safety and rules.
+[18:49] So you would think that people
+who were hierarchically inclined
+[18:52] might find nuclear power
+to be quite acceptable,
+[18:55] and therefore the people
+who are egalitarians
+[18:58] might find it to
+be morally wrong.
+[19:01] The entrepreneur might
+find the underlying physics
+[19:03] cool, but at the
+same time, might
+[19:05] see that fission is outdated,
+and maybe the future
+[19:09] is all fusion, which is all
+cool and about new technology
+[19:12] maximization or
+something like this.
+[19:14] So that would be the
+way you would predict
+[19:17] nuclear would break down.
+[19:20] But here's the problem.
+[19:22] If you go and survey experts
+in the nuclear community,
+[19:26] they don't all fall into
+the hierarchicalist class.
+[19:31] Generally, the people
+in this classroom
+[19:33] will fall among all three
+of these categories.
+[19:36] There are plenty of
+liberal-minded individuals,
+[19:40] egalitarians, who are in
+favor of nuclear energy.
+[19:45] There are plenty of
+hierarchicalists who are not.
+[19:48] For example, there tends to be a
+lot of Christian religious types
+[19:57] in the United States who are
+both very hierarchicalist
+[20:00] and also opposed
+to nuclear energy.
+[20:04] There are a lot of
+tree-hugging, green people
+[20:09] who want to address
+climate change, who
+[20:11] consider themselves egalitarians
+and also support nuclear energy.
+[20:15] Obama, who is
+arguably egalitarian
+[20:19] as they come in the
+American political system,
+[20:22] gave a lot of billions of
+dollars to nuclear energy.
+[20:26] So while these ideologies may
+explain aspects of the divided
+[20:33] opinion in our expert
+community, they
+[20:37] don't do a very good job
+of actually predicting
+[20:40] which technologies will enjoy
+this expert lay-public agreement
+[20:45] or disagreement.
+[20:47] So this also doesn't seem to
+be really aligned and therefore
+[20:53] also not a very good
+predictive theory.
+[20:59] So let's look at this third
+one, rival rationality.
+[21:02] So it's clear that if you talk
+to the experts and lay public,
+[21:07] the issues that they're going to
+raise, the metrics that they're
+[21:10] going to discuss are,
+in fact, not the same.
+[21:12] That's pretty clear.
+[21:14] And I mentioned, experts having
+these well-defined risks,
+[21:17] like cancer deaths per terawatt
+hour, person-rem, and so on.
+[21:21] They like this precision.
+[21:22] And that often misses
+societal concerns.
+[21:25] And not all effects
+are radiation.
+[21:30] But our reductions can
+sometimes be a little absurd
+[21:37] when we're trying to come
+up with our measurable ways
+[21:41] of understanding.
+[21:42] So that's a given.
+[21:45] For the public, risk perception
+is a much more complicated
+[21:49] process than the process that
+we tend to measure in this class
+[21:55] or in our classrooms.
+[21:58] So how do we understand this
+public understanding of risk?
+[22:03] So there's a psychologist who
+investigated this question named
+[22:06] Vincent Covello.
+[22:07] And he produced this
+list of risk correlates.
+[22:13] So what are these things?
+[22:15] These are heuristics, basically,
+experience-based rules
+[22:21] for how humans might evaluate
+the risk of a situation
+[22:26] as it arises.
+[22:27] And when we go
+through this list,
+[22:30] we'll find that
+there is actually
+[22:32] a relatively strong correlation
+between what things we hear
+[22:37] nuclear skeptics saying and the
+things that are in the column
+[22:41] Increased Public Concern.
+[22:43] So you can go through
+this list yourself
+[22:45] and decide how you think
+nuclear power shakes out.
+[22:49] But I will color it as I think
+nuclear power shakes out.
+[22:54] And you can see that there are
+a lot of heuristic measures
+[23:00] that would predict nuclear
+power, which would tell people
+[23:04] nuclear power might be risky.
+[23:06] So let's just look
+at a couple of these.
+[23:08] Does it have
+catastrophic potential,
+[23:10] where the fatalities are
+grouped in time and space
+[23:12] or are they scattered?
+[23:14] Absolutely.
+[23:15] Nuclear's issues are
+catastrophic when they happen.
+[23:18] They're rare, but when they
+happen, they're catastrophic.
+[23:21] Is the mechanism of harm
+unfamiliar or familiar?
+[23:26] It's pretty esoteric.
+[23:27] Radiation, you can't see it.
+[23:30] If this were a car
+crash, we would
+[23:33] be talking about catastrophic
+potential, fatality scattered.
+[23:37] Familiarity of mechanism
+is very obvious-- body
+[23:40] will slam into hard object.
+[23:42] Very easy.
+[23:45] The mechanisms are esoteric.
+[23:47] Is there scientifically certain
+or low certainty in the risk?
+[23:53] Is exposure voluntary
+or involuntary?
+[23:56] You can go on.
+[23:57] I drive my own car, I take
+risk into my own hands.
+[23:59] Not true with some nuclear
+power plant being operated.
+[24:02] Just go through this list
+and you'll see that, yeah,
+[24:06] nuclear just doesn't come off on
+the right side of the equation.
+[24:19] So at the end of the day, we all
+know that actually driving cars
+[24:22] are a lot worse
+than nuclear power.
+[24:25] The odds of an American dying
+in an auto accident is 1 in 107.
+[24:32] So 50% chance that one
+of you in this classroom
+[24:35] will die in a car crash.
+[24:39] That's brutal.
+[24:42] But people are fine with that.
+[24:44] And how?
+[24:46] So it seems on the
+surface, actually,
+[24:51] we have struck paydirt.
+[24:53] This really does seem to be a
+description of decision making
+[24:59] that is entrenched in the human
+psyche that explains how it is
+[25:04] people come to see the world.
+[25:08] But if this were
+the final answer,
+[25:11] it would mean that the public
+cares about many factors
+[25:14] beyond what we care about.
+[25:16] And that conclusion
+should give you
+[25:20] some pause because you
+were once people, too.
+[25:24] [LAUGHTER]
+[25:26] You should have all
+of these same inborn
+[25:29] traits, you pro-nuclear people,
+as the rest of the public.
+[25:34] So what is going on?
+[25:38] And number two, if this
+were also always the case,
+[25:46] as it were, it would
+mean that the only way
+[25:48] to win broad popular
+support for nuclear power
+[25:51] would be to somehow
+assimilate all
+[25:55] these weak-minded,
+emotional people
+[25:59] into our superior
+technocratic empire.
+[26:04] We would have to
+become the Borg.
+[26:07] And thankfully, we
+are not the Borg.
+[26:10] So while Covello's
+list does, in fact,
+[26:13] have predictive
+power finally, it
+[26:16] doesn't have much
+explanatory power.
+[26:19] Why does it not describe how it
+is that nuclear engineers don't
+[26:27] suffer the same preferences
+as the rest of the public?
+[26:32] So to understand why
+this divide emerges,
+[26:35] we need to look not at
+the superficial debate,
+[26:38] but at a more
+fundamental process.
+[26:40] And that process is the
+process of human cognition.
+[26:44] So how do humans
+interact with the world?
+[26:49] How does any animal
+interact with the world?
+[26:53] The answer, as we now know
+from all our work in AI,
+[26:57] is through pattern recognition.
+[27:00] The brain is a massive
+pattern-recognizing device.
+[27:03] And patterns cue responses,
+and those cue actions
+[27:07] and cue thoughts to help us
+understand what is going on.
+[27:11] So where do these
+responses come from?
+[27:15] Some of them do indeed
+come from genetics.
+[27:18] So almost all animals,
+I think all animals
+[27:22] know how to eat from the
+moment they are born.
+[27:25] They don't have to
+be taught how to eat.
+[27:29] But other patterns
+arise through a process
+[27:33] of learning, which is basically
+building on your experience.
+[27:36] So when you see this
+arrangement of squiggles,
+[27:50] you immediately know,
+because you've been taught,
+[27:54] that this is a differential.
+[27:58] So something has created
+this pattern-matching process
+[28:01] for you.
+[28:03] So it's fair to say that
+patterns elicited in experts
+[28:07] might be different than
+patterns elicited in the public
+[28:10] because they have had
+different education.
+[28:12] We get that.
+[28:15] Now this pattern-cued
+process of judgment
+[28:19] is generally highly
+effective when
+[28:22] it is applied to
+stimuli that are
+[28:24] inside our realm of
+normal experience.
+[28:29] We need to cross
+the street safely,
+[28:31] we learn to look at the light.
+[28:33] It turns green, or the little
+white walking guy turns on
+[28:37] and we walk and it
+works over and over.
+[28:39] And it works at all
+the intersections,
+[28:41] even if the sign
+is turned this way
+[28:42] or if the intersection is two
+roads or four roads or five
+[28:45] roads or whatever.
+[28:47] We're pretty good with that.
+[28:49] But sometimes pattern
+recognition can foul up.
+[28:53] So let's just explore
+that a little bit more.
+[28:55] So you've probably all seen
+this optical illusion before.
+[29:00] And if I asked you
+to study carefully
+[29:02] the length of the horizontal
+line in both images,
+[29:07] I suspect for most
+of you it will
+[29:09] appear that the
+line on the bottom
+[29:12] is a little bit wider
+than the line on the top.
+[29:17] And then you know that,
+in fact, that's not true.
+[29:20] So there's some kind of
+weird optical illusion
+[29:22] that's happening.
+[29:22] Why does your brain
+tell you this?
+[29:25] The argument goes that
+you live in a 3D world,
+[29:29] and it sees these diagonal
+lines as the edges of a box,
+[29:37] of a three-dimensional surface.
+[29:38] And it is adjusting the
+perceived length of the line
+[29:41] based on the fact that you
+interpret the world in 3D.
+[29:46] This is a 2D puzzle.
+[29:47] It's a mismatch for your
+interpretive engine.
+[29:53] So we can generalize
+this and say--
+[29:56] there are these distribution
+of problems in the world
+[30:00] and many of them fall within
+our normal experience.
+[30:04] But then we get into
+these types of puzzles
+[30:06] that fall on the tail end,
+either because they're
+[30:08] at some scale below
+where we exist as humans,
+[30:12] or some scale above
+where we exist as humans.
+[30:15] So for example,
+quantum mechanics--
+[30:18] not exactly within the range
+of normal human experience.
+[30:22] Very difficult for people to
+understand why quantum things do
+[30:26] the things that they do
+because it just disagrees
+[30:29] with our everyday experience.
+[30:31] And these are puzzles
+of the laboratory.
+[30:34] The same is true
+for phenomenon that
+[30:36] exist at much larger scales
+that transcend human existence.
+[30:41] So I like to give the
+example of macroeconomics.
+[30:47] What do you do when the economy
+is running into a recession?
+[30:52] You spend more money.
+[30:55] That does not make sense
+to a lot of people.
+[30:58] And you have a lot of
+political officials,
+[31:01] for example, in Great
+Britain and Europe,
+[31:03] advocating for austerity
+policies of not spending,
+[31:08] which only makes
+the recession worse.
+[31:10] This is this
+counterintuitive thing
+[31:13] where for an individual,
+when you don't have money,
+[31:16] you want to save the money.
+[31:18] But when you're talking about
+national policy, in fact,
+[31:21] the opposite is true.
+[31:23] And so people really
+struggle with that.
+[31:25] So nuclear power has
+a lot of qualities
+[31:30] that fall both over here and
+even some that fall over here,
+[31:34] e.g. radiation damage.
+[31:36] And so it's really quite
+difficult for people
+[31:41] to use their normal heuristics
+to evaluate the risks associated
+[31:46] with nuclear power.
+[31:48] So let's do a little experiment
+to see if this actually
+[31:56] has any merit and maybe
+learn something about how
+[32:01] to change people's opinion.
+[32:03] So we're going to
+experiment on you.
+[32:07] I'm going to challenge
+your conclusions.
+[32:09] I'm going to give you a
+question, a little test,
+[32:12] and challenge your
+conclusions, and we'll
+[32:14] see what your
+ability is to reason
+[32:16] and what effect it has on you.
+[32:18] So you need a pencil, paper,
+or something like a computer
+[32:23] to write your answers
+down, just some way
+[32:26] to write down an answer.
+[32:27] You don't need to turn it in.
+[32:29] You just need to
+write down an answer.
+[32:35] All right, here's how it goes.
+[32:39] I have a cup, and in this
+cup I have three poker chips.
+[32:45] All right?
+[32:48] I will wait for people
+to get their paper.
+[32:50] Because you need to
+hear the problem.
+[32:56] You ready?
+[32:57] OK.
+[32:58] I have a cup with three
+poker chips in it.
+[33:01] The poker chips are as follows--
+one is blue on both sides,
+[33:04] one is red on both sides,
+and one is red on one side
+[33:08] and blue on the third side.
+[33:11] I remove one poker chip from the
+cup, and I put it on the table.
+[33:16] And without lifting
+my hand, I ask you,
+[33:21] suppose the top of the poker
+chip happens to be blue?
+[33:25] What is the probability that
+the bottom is also blue?
+[33:32] Write down your answer.
+[33:42] Same question starting with
+replacement from the beginning.
+[33:46] I pull out a poker chip.
+[33:47] I put it on the table,
+put my hand on top of it,
+[33:49] and I say, suppose the top
+of the poker chip is red.
+[33:52] What is the probability that
+the bottom of the poker chip
+[33:54] is also red?
+[33:57] Write down your answer.
+[34:05] Third question-- poker chips
+will go back in the cup.
+[34:09] Pull out a poker chip.
+[34:10] Put it on the table.
+[34:12] And I say, what is the
+chance that the chip has
+[34:17] the same color on both sides?
+[34:22] Write down your answer.
+[34:27] OK, let's check your answers.
+[34:29] Hands up if you got 1/2 for
+questions 1 and 2 and 2/3
+[34:33] for questions 3.
+[34:36] Higher.
+[34:38] Keep your hands up.
+[34:39] Sorry your arm's
+going to get tired.
+[34:40] Now, what if your
+neighbor suggests
+[34:44] that all the people
+with raised hands
+[34:47] are contradicting themselves?
+[34:49] Keep your hands up.
+[34:53] Think for a second.
+[34:54] If you believe your
+neighbor tells you
+[34:56] you're contradicting
+yourself, put your hand down.
+[35:00] Now, Professor Kemp
+walks into the classroom.
+[35:04] He's wearing a sports
+coat, so he must
+[35:07] know what he's talking about.
+[35:10] Here I am, and I say
+earnestly, that, in fact,
+[35:15] the answer to all three
+questions is, in fact, 2/3.
+[35:18] Those who answered 1/2 for
+the first and second question,
+[35:22] you're mistaken.
+[35:26] Wow, a lot of people
+trust authority here.
+[35:30] OK, a couple people still
+have their hands up.
+[35:39] Everyone who has their hands
+up isn't quite ready to trust.
+[35:42] They trust themselves first.
+[35:44] OK, everyone relax.
+[35:48] Let me rephrase question
+1 and question 2.
+[35:53] What is the probability
+that the color on the top
+[35:56] matches the color on the bottom?
+[36:00] Is that the same
+question as question 3?
+[36:05] Do you change your mind?
+[36:08] Who has changed their
+mind based on that?
+[36:11] And if you have changed
+your mind, stand up.
+[36:19] 1 and 1/2 people.
+[36:22] OK.
+[36:25] Let's do the experiment.
+[36:28] So we have three coins.
+[36:36] Here's the truth table.
+[36:44] We have-- chip number 1, heads
+and tails; chip number 2, heads
+[36:50] and tails; and chip number 3.
+[36:55] I'm going to write
+it tails and heads.
+[36:57] I don't know why.
+[36:57] That's how it is in my notes.
+[37:01] So here's the top of the coin
+or the top of the poker chip
+[37:04] and the bottom of
+the poker chip.
+[37:07] And so this first one is going
+to be red and red, red and red.
+[37:15] So heads means the heads
+comes up when you pull it out.
+[37:18] Tails means tails comes
+up when you pull it out.
+[37:20] The second one is blue and blue.
+[37:27] And the third one
+is blue and red.
+[37:30] And if it comes out the
+other way, it's red and blue.
+[37:36] So what this shows is
+if the top is blue,
+[37:45] there is a 2/3 chance that
+the bottom is also blue.
+[37:49] If the top is red, there's a 2/3
+chance that the bottom is also
+[37:53] red.
+[37:56] And 2/3 of the coins have
+the same color on both sides.
+[38:01] The answer is always
+2/3, no matter what.
+[38:07] All right, annoying.
+[38:22] So let's have a few moments
+of introspection about what
+[38:26] just happened.
+[38:28] I first informed you that I
+was going to give you a test,
+[38:32] and I showed you a puzzle.
+[38:35] I showed you these
+lines and I warned you
+[38:38] that there are
+cognitive illusions
+[38:40] to be had among experts.
+[38:41] And still first, until
+I explicitly challenge
+[38:48] your intuition, most of you were
+probably quite satisfied with
+[38:51] your answers of
+1/2, 1/2, and 2/3.
+[38:55] Some people didn't
+answer that way.
+[38:56] Congratulations.
+[38:58] Hopefully you didn't answer 3/4.
+[39:02] Then, when I said,
+as the expert,
+[39:06] that the answer
+was actually 2/3,
+[39:12] only a small number of people,
+just based on me telling you,
+[39:17] were willing to
+change their opinion.
+[39:19] Then I tried to appeal
+to some kind of logic.
+[39:22] I made an argument that the
+questions were all actually
+[39:25] logically equivalent questions.
+[39:27] And people suddenly were
+like, ah, maybe that's right.
+[39:33] I'm not sure.
+[39:37] But not everyone was willing to
+change their mind right away.
+[39:42] And then I showed
+you the puzzle,
+[39:45] and I think you
+all now believe me,
+[39:46] I hope, given the truth table.
+[39:50] But you probably have--
+[39:52] oh, that's still wrong?
+[39:54] [LAUGHS] You're like,
+no, it can't be right.
+[39:59] Something's going on.
+[40:01] Does everyone understand this?
+[40:03] If you don't understand it,
+then I'll explain it to you.
+[40:11] I guess the lining up of
+my lines is not very good.
+[40:15] That doesn't help.
+[40:20] The fourth insight
+is that we have
+[40:23] remarkably little understanding
+of why we got it wrong.
+[40:28] Why did we make that decision?
+[40:31] Why did we hesitate
+to change our minds?
+[40:35] These things are
+not exactly totally
+[40:37] clear to us in retrospect.
+[40:41] So there are
+decision-making processes
+[40:46] that are actually hidden
+from your conscious mind.
+[40:50] They're happening at
+the subconscious level.
+[40:52] And about 30 milliseconds
+later, your conscious mind
+[40:57] absorbs the answer and
+provides a rationale
+[41:01] for why it is the way it is.
+[41:04] The pattern machine operates
+behind the curtain, as it were,
+[41:11] and so it's really,
+really difficult
+[41:13] to recognize when we are making
+these cognitive mistakes.
+[41:20] And don't get caught
+up with the idea
+[41:22] that only the public is
+susceptible to making
+[41:25] these kinds of cognitive
+mistakes around nuclear power.
+[41:29] You are all MIT
+students, and you
+[41:31] should know how to do
+combinatorics of the simplest
+[41:34] kind.
+[41:36] You are experts, and
+still mistakes are made.
+[41:40] So unfortunately, when these
+sort of counterintuitive puzzles
+[41:44] show up at a social
+scale, we get stubbornness
+[41:49] in political debates
+and harmful policies
+[41:53] where people are
+certain of their views
+[41:56] but haven't actually based
+those views on careful analysis
+[42:01] of the facts.
+[42:05] And this happens whenever
+we have something
+[42:07] that doesn't line up, where
+the truth doesn't line up
+[42:10] with those columns in
+Vincent Covello's list.
+[42:13] So by understanding this pattern
+matching in human responses,
+[42:18] we've explained-- one, how
+people arrive at their judgments
+[42:22] and, two, why they
+can't see the errors
+[42:24] in their thinking for public
+and the scientists both
+[42:28] and, three, why expert opinion
+and the appeal to logic
+[42:33] isn't very effectual.
+[42:34] This is why we can't, as
+was earlier suggested,
+[42:37] just go explain nuclear
+power to the public.
+[42:42] Because this is not how
+they make their decisions.
+[42:45] It's not based on your
+logical arguments.
+[42:47] It's based on these other inborn
+qualities of evaluating risk.
+[42:57] Don't feel bad that
+as MIT students
+[42:59] you got it wrong because the
+scientific community gets
+[43:03] it wrong all the time.
+[43:04] So for example, the
+Copernican revolution
+[43:07] in the second century,
+Ptolemy explained
+[43:10] that the Earth was at the
+center of the solar system.
+[43:14] The sun went around the
+Earth, and the planets also
+[43:17] went around the
+Earth in epicycles.
+[43:20] And this was accepted as the
+explanation for 1,400 years
+[43:26] of science.
+[43:28] Now, the idea that the Earth
+could go around the sun
+[43:33] was mathematically
+available to them.
+[43:35] They could understand
+that transformation,
+[43:38] but people just
+didn't believe it
+[43:40] because it didn't agree with
+their everyday understanding
+[43:43] of the world.
+[43:44] It wasn't until the 15th century
+where Copernicus comes along
+[43:48] and says perhaps the solar
+system looks like this.
+[43:52] And even then, it
+took 200 more years
+[43:57] for the scientific
+consensus to change.
+[44:01] People are really
+stubborn when it
+[44:04] doesn't appear to resonate
+with their everyday experience.
+[44:12] So the philosopher of
+science, Thomas Kuhn,
+[44:15] made a whole career on this.
+[44:16] He wrote a book called The
+Structure of Scientific
+[44:18] Revolutions, and he
+quite elegantly shows
+[44:20] that scientists
+don't do science.
+[44:23] Scientists kind of
+approximate science
+[44:27] through a process that is
+inherently socially constructed.
+[44:31] Our views on what
+is a good experiment
+[44:35] and how we should
+measure that and what
+[44:37] level of statistical
+analysis is adequate,
+[44:41] these are all socially
+constructed ideas
+[44:45] and they heavily
+color how we look
+[44:49] at a problem and
+the answers that we
+[44:51] are willing to accept as valid
+and the questions that we're
+[44:55] willing to ask.
+[44:57] So scientists and
+experts get it wrong.
+[45:01] The existence of the
+disagreement between the expert
+[45:04] community and the lay
+public does not mean always
+[45:07] that the lay public is wrong.
+[45:10] It just means someone is wrong.
+[45:13] And this can be extra
+difficult when getting it wrong
+[45:18] is essential to your survival.
+[45:21] So there's a author by the name
+of Upton Sinclair who famously
+[45:26] wrote, "It is difficult to get a
+man to understand something when
+[45:29] his salary depends on him
+not understanding it."
+[45:33] So what we do know
+is that there is
+[45:38] a process of learning that
+goes on among experts,
+[45:44] one way or another, and
+it is powerful enough
+[45:47] to overcome these.
+[45:50] That's how you guys became
+pro-nuclear in the first place,
+[45:57] if you are pro-nuclear.
+[45:59] So let's look a little bit
+more at how that actually
+[46:04] does come about.
+[46:05] So political
+scientists love this.
+[46:09] This is a 2-by-2 matrix.
+[46:12] We have, across the x-axis,
+the idea of technologies
+[46:16] with low opportunity
+versus technologies
+[46:19] with high opportunity,
+technologies with low risk
+[46:22] versus technologies
+with high risk.
+[46:23] And if you're in
+this category, you
+[46:26] don't care anything
+about that technology
+[46:30] because it's of low benefit and
+it's of low risk, and who cares?
+[46:34] And if you're up here,
+you're thinking, hmm, OK,
+[46:38] lots of potential benefits
+but lots of potential risks.
+[46:41] How do they trade off?
+[46:42] And so you're having to do
+this hard mental calculation
+[46:45] of adjudication.
+[46:47] So the idea is that whenever we
+are introduced to a technology,
+[46:51] we start out down here
+because we don't really
+[46:53] know anything about it.
+[46:57] I heard about the internet.
+[47:01] There it is.
+[47:02] And then what happens is we
+either pursue one of two paths.
+[47:08] Perhaps you're a person who
+learns about the technology
+[47:10] and how great it is and
+all the amazing things AI
+[47:13] is going to be able to do, and
+you're like, this is awesome,
+[47:15] we should pursue this.
+[47:17] And then people are like, oh,
+but AI safety, other things.
+[47:21] And maybe you're like,
+oh, OK, huge energy bills.
+[47:26] And other people are going, I
+heard about this nuclear thing
+[47:32] and it looks so dangerous.
+[47:33] And I don't like it.
+[47:34] And they go into this category.
+[47:35] And then people are like
+yeah, but climate change.
+[47:38] I'm like, oh, maybe.
+[47:44] So basically, you guys are
+on the green trajectory.
+[47:50] Something happened
+in your history
+[47:52] where you were more readily
+exposed to arguments
+[47:57] that nuclear power
+was beneficial
+[48:00] before you started thinking
+about all those other things.
+[48:03] Whereas other people just went
+and relied on those inborn
+[48:09] heuristics and they're like, oh,
+Three Mile Island and radiation
+[48:13] and this is difficult. But
+you were systematically
+[48:15] educated about the nature of
+science and all of these things,
+[48:19] and so you took
+a different path.
+[48:26] So how do we change
+people's minds?
+[48:30] Well, the fact is, most
+people are, in fact,
+[48:32] lost forever in one of these
+boxes, either here or here,
+[48:37] but not everyone.
+[48:41] Some people are able
+to change their minds.
+[48:45] And let's look a little
+bit about how that works.
+[48:48] So in much the same
+way that we have
+[48:52] this list of predictive
+heuristics for risk, Vincent
+[48:57] Covello's list, there's
+also a hierarchy
+[49:02] of who do people trust.
+[49:05] And they tend to trust entities
+that are just closer to them.
+[49:12] So their own personal
+experience will always
+[49:13] be the most, then their friends
+and family, then their identity
+[49:17] group, the things that
+are common knowledge,
+[49:20] and then some strangers standing
+on the street corner telling
+[49:23] them about the aliens.
+[49:26] And so you can see why the
+Copernican revolution took 1,400
+[49:31] years.
+[49:32] They look at the sky and
+says, I see the planet's
+[49:37] doing loop-de-loops.
+[49:38] And they talk to their
+friends and family
+[49:42] in the scientific community,
+and they say the same thing.
+[49:45] And there's nothing
+to change them.
+[49:47] And then this guy comes
+along and he's like, no, no,
+[49:50] you've got it wrong.
+[49:51] And they're like,
+[LAUGHS] please go away.
+[49:56] Poker chips puzzle-- you were
+in disbelief when I suggested
+[50:04] that if your neighbor told
+you that you were wrong,
+[50:11] would you change your mind?
+[50:12] More people were willing
+to change their mind when
+[50:14] I told them the answer because
+I'm a little bit higher up
+[50:21] on this chain, arguably.
+[50:25] The challenge for
+us is to figure out
+[50:28] who can help bring the other
+side through this sort of risk
+[50:33] matrix to help understand.
+[50:37] And it explains why people who
+are nuclear engineers and not
+[50:43] known to the general
+public are not
+[50:46] very effective in
+changing people's minds.
+[50:53] So let's just quickly recap.
+[50:56] Appeals to authority in
+our capacity as experts
+[50:59] don't seem to work.
+[51:00] Appeals to logic
+and facts will work,
+[51:03] but primarily with other
+experts and also very slowly,
+[51:08] as we observed.
+[51:11] Poker chips, I asked you,
+is this all logically
+[51:15] the same question?
+[51:16] And there was this, uh--
+[51:19] you have to refactor the
+weights on your neural network.
+[51:24] And it takes time to do that.
+[51:26] But ultimately this does
+work with other experts
+[51:31] because we share a common
+epistemological basis.
+[51:35] This is the whole
+point of this class,
+[51:38] is to try to use
+science and engineering
+[51:41] calculations to address some of
+these social debates in a way
+[51:47] that you get a little
+more insight into what's
+[51:51] going on as engineers,
+because you believe the math.
+[51:58] That's the one thing I have
+going for me in this class.
+[52:01] Most of you will
+believe the math.
+[52:07] And then finally framing
+issues in a way that
+[52:10] appeals to existing
+patterns of cognition
+[52:15] does, in fact, work very well.
+[52:18] This can be the inborn
+patterns in Covello's list.
+[52:22] Sometimes it's hard
+for those things
+[52:24] to be changed about
+nuclear, but we
+[52:25] can emphasize the few that
+were in the right column.
+[52:29] Remember, there were a couple.
+[52:31] Sometimes it takes the form
+of a TikTok video showing
+[52:35] someone of the same generation
+who's excited about something.
+[52:41] Identity group telling you
+that you should like something.
+[52:44] And so people are
+like, oh, yeah,
+[52:46] I recognize this 19-year-old
+and I'm a 19-year-old,
+[52:49] and therefore this is cool.
+[52:52] And I'm on board with it.
+[52:54] It's not a Boomer
+telling me something.
+[53:00] So this idea of framing the
+issue within the existing
+[53:03] patterns of cognition is an
+old idea that really took off
+[53:09] in the 1950s with the
+advent of marketing.
+[53:13] Who has watched Mad Men?
+[53:15] Mad Men is the TV series about
+basically the realization
+[53:21] that this is how you change
+people's minds in the marketing
+[53:25] world.
+[53:26] So when you see a shampoo ad,
+I don't know if they still
+[53:29] have shampoo ads, it's not--
+[53:32] this sodium lauryl sulfate
+effectively removes sebum
+[53:35] from your hair follicles.
+[53:37] No.
+[53:37] It's this will make
+you sexy and young.
+[53:42] Oh, it works.
+[53:47] So--
+[53:49] [LAUGHTER]
+[53:52] --nuclear has now
+figured this out, too.
+[53:55] [LAUGHTER]
+[53:57] The most successful
+nuclear startups
+[54:00] are marketing absurd
+notions of nuclear power
+[54:05] that neither require
+fences nor roads,
+[54:09] nor parking lots, nor
+employees, no cooling towers.
+[54:13] Just beautiful
+architecture and green,
+[54:18] beautiful amounts of green.
+[54:22] They have realized that
+you can convince people
+[54:26] by relying on number 3.
+[54:29] Now, you may decide
+that's fine, that's good,
+[54:32] and you want to become
+a PR campaign person.
+[54:36] Lots of this stuff out there.
+[54:38] Have you seen the film Pandora's
+Promise or Nuclear Now?
+[54:41] These are films
+that basically try
+[54:45] to reframe nuclear power as
+a solution to climate change.
+[54:49] They feature famous
+environmentalists
+[54:51] waving the nuclear power flag.
+[54:54] They have these sympathetic,
+usually female commentators
+[54:58] that are going on about how
+wonderful nuclear power is.
+[55:04] They are talking
+passionately about how
+[55:07] this is saving their
+future and their families,
+[55:10] and they will set up
+these false dichotomies,
+[55:12] saying it's nuclear or
+climate disaster, as
+[55:15] if there were no alternatives.
+[55:18] They aren't saying anything
+real about what we need
+[55:23] to do about climate change.
+[55:25] They don't have anything to
+say about how climate abatement
+[55:29] policy should be structured.
+[55:32] They certainly do not discuss
+the economics of nuclear power
+[55:38] in these movies.
+[55:40] They are not there to give an
+honest discussion of the issues.
+[55:45] It's propaganda just like
+this, to make you feel
+[55:48] good about what you're seeing.
+[55:50] If you ask me, public
+relations is a life of crime.
+[55:55] This is not about the truth.
+[55:59] So, morally speaking,
+what we should be doing
+[56:02] is trying to bring everyone, the
+green people and the red people,
+[56:06] into this box.
+[56:08] We want them to face the
+possibility, whatever
+[56:15] they believe, that they
+might have been wrong
+[56:18] about nuclear energy and to
+reconsider the facts carefully.
+[56:23] And once that happens, once they
+enter the adjudication zone,
+[56:26] then logic and
+evidence can begin
+[56:30] to eat away at these cognitive
+illusions that the public holds
+[56:35] and that scientists hold.
+[56:37] And if that logic and
+evidence is legitimate,
+[56:41] we will all come
+around to having
+[56:43] the same view about nuclear
+power, more or less.
+[56:48] But remember, people
+don't, by and large,
+[56:50] decide to reevaluate
+their beliefs
+[56:52] just because some expert goes
+ahead and tells them to do so.
+[56:55] Expert heads actually
+tend to polarize,
+[56:59] talking heads tend to
+polarize people's views
+[57:02] because they feel how they
+have to defend their side.
+[57:05] So what we need is a
+process to restate this
+[57:09] as a process of discovery,
+not a process of instruction.
+[57:16] That's how you change
+people's minds.
+[57:18] You let them find
+out for themselves.
+[57:24] So let's turn this around.
+[57:26] Here you are, young and
+excited about nuclear power.
+[57:30] You want to do your
+best to make sure it
+[57:32] plays its appropriate role in
+the grand human experiment.
+[57:36] You're a freshly minted
+nuclear engineer,
+[57:38] and you're faced with a cranky
+and unscientific public and all
+[57:42] of these anti-nuclear
+activists and skeptics.
+[57:45] And the situation seems
+piled high with difficulty.
+[57:49] What do you do?
+[57:50] Well, yes, it is in fact
+piled high with difficulty.
+[57:54] But now you are equipped with
+a more nuanced understanding,
+[57:59] I hope, equipped with a
+more nuanced understanding
+[58:01] of these contentious issues
+around nuclear power--
+[58:05] issues of safety, issues
+of economics, and so on.
+[58:10] And that should
+help you understand
+[58:12] where people are coming from.
+[58:14] And you also now have this idea
+of how human cognition works.
+[58:19] So can we put the two together?
+[58:22] Let's therefore start by
+investigating the misperceptions
+[58:27] that this cranky public
+holds about nuclear power.
+[58:32] And then once we have a sense of
+where the public gets it wrong,
+[58:35] we can then seek
+to identify ways
+[58:37] that will reveal the cost of
+their innocent-but-incorrect
+[58:41] views to them, and
+maybe help them
+[58:44] change their mind a little
+bit about nuclear power.
+[58:47] So where does the
+public get it wrong?
+[58:52] Has anybody actually checked?
+[58:54] OK, so, yes, some people
+have gone and checked.
+[58:57] There are a number
+of studies out there,
+[58:59] but this study from
+the IAEA and OECD,
+[59:03] it continues to be, I
+think, one of the best
+[59:05] studies, because they actually
+ask detailed questions,
+[59:09] not just like-- do you
+support nuclear power?
+[59:11] But they tried to
+ask, is it safe?
+[59:15] and issues like this.
+[59:17] So here's their first question.
+[59:20] Is it possible to operate
+a nuclear power plant
+[59:22] in a safe manner?
+[59:23] Countries with nuclear
+power are in light gray.
+[59:26] Countries without nuclear
+power are in dark gray.
+[59:29] These are European countries.
+[59:31] And so they don't tell you
+which country is which.
+[59:34] But just to give you, they want
+to show you the distribution
+[59:38] in different countries.
+[59:40] And lo and behold, virtually all
+countries have more than half
+[59:44] the people feel that it
+is possible to operate
+[59:48] nuclear power in a safe way,
+which suggests that actually
+[59:54] the public is not, by and
+large, worried about the safety
+[59:57] of nuclear power plants.
+[1:00:00] Here's a more recent survey
+from this year from Americans.
+[1:00:07] And they ask, thinking about
+nuclear power plants that
+[1:00:09] are operating now, how safe
+do you regard these plants
+[1:00:12] on a scale of 1 to 7,
+where 1 means very unsafe
+[1:00:15] and 7 means very safe.
+[1:00:16] And the majority of
+people give these plants
+[1:00:22] a very high safety rating.
+[1:00:23] Now, I have argued in this
+class that nuclear power
+[1:00:28] is somewhere around the
+threshold of what is probably
+[1:00:32] acceptably safe.
+[1:00:34] Thankfully, we did not get
+that spent fuel pool fire
+[1:00:36] at Fukushima, which would have
+made Fukushima look much, much
+[1:00:40] worse than Chernobyl,
+in which case,
+[1:00:42] the deaths per terawatt
+number that we calculated
+[1:00:44] would have been a
+much worse number.
+[1:00:48] That number is not
+huge by any means.
+[1:00:52] It's on the order
+of natural gas.
+[1:00:55] It's reasonably safe.
+[1:00:57] It's not excessively safe.
+[1:01:00] I guess we would
+conclude that safety
+[1:01:03] is an issue we're
+doing well at, but we
+[1:01:05] need to maintain our vigilance.
+[1:01:09] Yet, many people in
+the nuclear community
+[1:01:12] are working hard to undermine
+existing safety institutions.
+[1:01:17] So there's the new
+executive order
+[1:01:19] from the Trump
+administration that
+[1:01:21] is limiting the amount of
+time that the NRC can spend
+[1:01:25] reviewing the safety
+of these power plants,
+[1:01:28] as well as cutting
+the number of staff
+[1:01:30] available to do
+those safety reviews.
+[1:01:32] So arguably, this is
+something that we really
+[1:01:36] need to continue to
+pay attention to.
+[1:01:38] It's not something the
+public is concerned about.
+[1:01:41] This is a problem that really
+experts are attuned to.
+[1:01:46] So I don't think we
+can credibly argue
+[1:01:48] that public panic about
+nuclear reactor safety
+[1:01:50] is what's holding
+back nuclear power.
+[1:01:54] It's an issue, but it's not what
+the public is worried about.
+[1:01:59] And if someone tells
+you this is what
+[1:02:00] the public is worried about,
+it's a straw man argument.
+[1:02:07] The second question
+they asked is, are you
+[1:02:09] concerned with
+nuclear power plants
+[1:02:11] being targets for terrorists?
+[1:02:13] And, wow, yeah, people
+are really concerned
+[1:02:16] with this issue.
+[1:02:17] Now, we didn't really get
+into this issue in depth.
+[1:02:21] But I'll just give you
+a little history here.
+[1:02:24] After 9/11, where terrorists
+flew planes into the World Trade
+[1:02:28] Center, public pressure
+caused the NRC to admit that
+[1:02:33] a terrorist attack against
+a nuclear power plant was
+[1:02:36] something that needed
+to be considered.
+[1:02:39] And the NRC responded by saying
+that existing plants were
+[1:02:44] safe enough.
+[1:02:47] The industry, if you were
+alive during the time--
+[1:02:50] I guess you were alive,
+but you weren't very old--
+[1:02:52] the industry actually
+said that there
+[1:02:55] was no risk at all, that
+this would never happen,
+[1:02:58] which is pretty gutsy
+considering that two planes had
+[1:03:02] just been flown into the
+World Trade Center and one
+[1:03:05] into the Pentagon.
+[1:03:06] Eventually, the NRC
+came around and said
+[1:03:10] the containment buildings are
+not actually strong enough
+[1:03:14] to withstand a direct impact
+from a large jumbo jet
+[1:03:18] like a Boeing 777.
+[1:03:20] Small planes, they were fine.
+[1:03:22] But for the biggest
+planes, they're
+[1:03:24] actually not strong enough.
+[1:03:26] It's mainly actually the
+shaft of the engines, which,
+[1:03:33] that at high speed is
+basically like a penetrator
+[1:03:36] and it can just plow right
+through the containment.
+[1:03:41] So the NRC said, OK, we're
+talking about the AP1000.
+[1:03:46] We want Westinghouse to make
+the containment thicker.
+[1:03:49] And they did.
+[1:03:51] But the NRC said-- but all the
+other 100 nuclear operating
+[1:03:54] nuclear power plants, they
+don't have to do anything.
+[1:03:58] Union of Concerned
+Scientists, which
+[1:03:59] is a expert anti-nuclear group,
+said that's not good enough.
+[1:04:05] Why don't we do something
+for the existing plants?
+[1:04:08] Because fixing just
+2 plants out of 102
+[1:04:10] plants does not fix the problem.
+[1:04:14] And I think I drew this on
+the board for you previously.
+[1:04:17] But what they suggested was--
+you have your reactor here
+[1:04:20] and they said, why
+don't we just put up
+[1:04:22] like large I-beams
+sticking out of the ground.
+[1:04:25] That way, when the
+airplane flies in,
+[1:04:27] it shreds itself
+on these I-beams
+[1:04:29] and it loses kinetic energy.
+[1:04:30] And it's cheap, right?
+[1:04:33] It's just like this stack of
+big rods around the reactor.
+[1:04:37] Not that expensive.
+[1:04:38] And NRC said, no, no, no, they
+don't need to do anything.
+[1:04:42] Not a problem.
+[1:04:44] Then, China was
+the first country
+[1:04:48] to actually buy the AP1000.
+[1:04:50] And China said, we don't want
+to pay for all that concrete.
+[1:04:52] So they thinned the
+containment back out
+[1:04:54] to be a thin containment.
+[1:04:56] So you can fly airplanes
+into the Chinese reactors
+[1:04:59] and cause meltdowns, just
+not the American versions.
+[1:05:03] And then, eventually the
+NRC said, you know what?
+[1:05:09] OK, we'll do something
+about this concern.
+[1:05:12] What we will do is we will
+establish regional offices
+[1:05:17] or reserves of equipment
+to, say, backup
+[1:05:20] generators and fuel for the
+diesel generators and pumps.
+[1:05:24] So in the event that there
+is such a catastrophe,
+[1:05:28] we can maintain emergency
+operations at the reactor.
+[1:05:31] And they call this the B.5.b
+equipment after Section B,
+[1:05:36] paragraph 5.b of
+the regulations.
+[1:05:39] So NRC established
+these regional centers.
+[1:05:44] And then after
+Fukushima, people began
+[1:05:49] to get uncomfortable about that
+spent fuel pool fire thing.
+[1:05:52] And they said we
+really can't let
+[1:05:54] this happen if there's an
+earthquake in the United States.
+[1:05:56] And the NRC said, oh,
+remember that B.5.b
+[1:05:58] stuff we did for terrorism?
+[1:05:59] That will work for
+that problem, too,
+[1:06:01] for large natural disasters.
+[1:06:06] So they decided to test
+run some of that stuff
+[1:06:14] that had been sitting
+in storage for a while.
+[1:06:16] And they pulled it
+out, and guess what?
+[1:06:18] It didn't work.
+[1:06:20] A lot of that equipment had
+never actually been operated.
+[1:06:25] People had not been
+trained on how to use it.
+[1:06:28] There were no plans
+in place for how
+[1:06:30] to get access to it
+in the event there's
+[1:06:31] a large earthquake
+or a large hurricane
+[1:06:33] or something that makes driving
+through the roads very difficult
+[1:06:37] and so on.
+[1:06:39] And the reason is that
+that equipment was not
+[1:06:42] considered safety equipment.
+[1:06:44] So because it was not
+classified as safety equipment,
+[1:06:47] it did not have to be
+routinely tested and checked.
+[1:06:50] But they liked it that
+way because it was easier.
+[1:06:54] So here's an example of
+where experts continuously, I
+[1:07:01] would argue, get it wrong.
+[1:07:04] And the public is quite
+concerned about something
+[1:07:08] that, I would argue,
+isn't a crazy concern.
+[1:07:14] So the third major
+concern, a question
+[1:07:19] that the survey asked was, are
+nuclear materials sufficiently
+[1:07:24] protected against misuse, dirty
+bombs and nuclear proliferation?
+[1:07:31] And in almost all countries,
+much less than 50%--
+[1:07:35] here's the only country, there's
+only a few countries above 50%
+[1:07:38] here--
+[1:07:40] felt that materials were
+indeed adequately protected.
+[1:07:45] Now, I argued that the
+security of regular spent fuel,
+[1:07:50] which contains
+plutonium, is adequate
+[1:07:52] because it's highly
+radioactive and it would
+[1:07:55] be very difficult to divert.
+[1:07:59] Nevertheless, there are
+many nuclear engineers
+[1:08:02] who want to do
+reprocessing and convert
+[1:08:05] that self-protecting spent fuel
+into separated plutonium, which
+[1:08:09] is what is in this can and can
+be carried out of the building
+[1:08:13] under your armpit.
+[1:08:15] Give someone a couple hundred
+thousand dollars, $1 million,
+[1:08:19] and said, bring me a few cans.
+[1:08:20] And some person who works at the
+factory might actually do it.
+[1:08:27] We didn't discuss this
+in a lot of detail,
+[1:08:29] but there are actually a
+lot of real-world examples
+[1:08:31] of this stuff happening,
+especially in the former Soviet
+[1:08:37] Union.
+[1:08:38] Lots of theft of
+nuclear materials,
+[1:08:41] even HEU being stolen
+from the United States.
+[1:08:46] It's not exactly definitive,
+but there's reasonable evidence
+[1:08:51] to suggest that the Israeli
+nuclear weapons program used
+[1:08:56] highly enriched uranium stolen
+from a plant in the United
+[1:08:59] States.
+[1:09:00] If you have never heard of this,
+look up the NUMEC, N-U-M-E-C,
+[1:09:04] the NUMEC affair.
+[1:09:06] It's a very interesting story.
+[1:09:08] The files were
+sealed by the FBI,
+[1:09:10] so we don't really
+know what happened.
+[1:09:12] No one is coming
+clean on the affair.
+[1:09:18] The linkage between nuclear
+power and nuclear proliferation
+[1:09:22] is indeed very subtle.
+[1:09:23] It is a political
+decision, but it's
+[1:09:27] a decision that is influenced
+by the access to technology.
+[1:09:38] And where states want
+to pursue weapons,
+[1:09:40] we see more often
+than not that they're
+[1:09:42] willing to use their
+civil technology to do it,
+[1:09:44] which is why we invented
+safeguards in 1950, the idea
+[1:09:48] that the IAEA was going to
+protect civil nuclear power
+[1:09:52] from this problem.
+[1:09:53] Unfortunately,
+technological progress
+[1:09:56] has made safeguards
+largely ineffectual
+[1:09:58] for technical reasons.
+[1:10:00] So I talked about how big
+these enrichment plants are,
+[1:10:02] these commercial plants,
+much bigger than the plant
+[1:10:05] that you need to make a bomb.
+[1:10:07] They can make bomb quantities
+of HEU in about a day.
+[1:10:12] Now we're talking about
+exporting reactors
+[1:10:16] that contain HALEU.
+[1:10:17] It depends on who you believe.
+[1:10:19] But HALEU is arguably a directly
+weapons-usable material.
+[1:10:23] And a single reactor contains
+more than enough HALEU,
+[1:10:27] many designs contain more than
+enough HALEU to build a bomb.
+[1:10:32] Are we going to export basically
+bomb kits to other countries?
+[1:10:35] These are issues that
+I would argue we really
+[1:10:39] need to take very seriously,
+because the simple single use
+[1:10:44] of a nuclear weapon is
+going to make Chernobyl
+[1:10:46] look like a beautiful
+day in the sunshine.
+[1:10:50] So I think we should be
+taking it more seriously.
+[1:10:53] The public thinks we should
+be taking it more seriously.
+[1:10:56] Somehow the nuclear
+export community
+[1:10:58] doesn't take this
+very seriously.
+[1:11:01] Finally, the public is pretty
+much split about nuclear waste.
+[1:11:06] This concern doesn't
+actually rank as high
+[1:11:08] as terrorism or
+nuclear proliferation,
+[1:11:10] which I think is interesting.
+[1:11:13] Remember that the safety
+around nuclear waste
+[1:11:15] is not really the concern.
+[1:11:18] And I would argue that the fact
+that the public isn't worried
+[1:11:21] about the safety of reactors
+means that the public is not
+[1:11:26] just worried about radiation.
+[1:11:28] If they were just
+worried about radiation,
+[1:11:30] they were worried
+about reactors,
+[1:11:31] then they would be
+worried about spent fuel.
+[1:11:33] But we don't see that.
+[1:11:35] They're basically not
+worried about reactors
+[1:11:38] and they're kind of moderately
+worried about spent fuel.
+[1:11:42] So I don't know
+what explains this,
+[1:11:44] but I will offer
+you a conjecture.
+[1:11:46] And the conjecture is that
+perhaps this is really
+[1:11:48] the public saying--
+[1:11:49] we want evidence
+that the industry
+[1:11:52] is going to provide complete and
+responsible management of all
+[1:11:56] the liabilities generated
+by nuclear power, preferably
+[1:11:59] in our lifetime.
+[1:12:01] We don't want to see this just
+kick the can down the road
+[1:12:04] to my children's generation.
+[1:12:07] Who knows if that's what's
+really behind the public answers
+[1:12:10] here?
+[1:12:10] But I suspect that's what it is.
+[1:12:14] So this is every single
+question that the IAEA and OECD
+[1:12:19] survey covered.
+[1:12:21] There are other surveys about
+nuclear energy, like I said,
+[1:12:24] but they don't usually kind
+get into this granular kind
+[1:12:26] of detail.
+[1:12:28] But the bottom line is this--
+[1:12:31] surprise, 3 out of 4
+people are totally on board
+[1:12:35] with there being
+more nuclear power.
+[1:12:38] The number has been over 50%
+of the public since the year
+[1:12:43] after Chernobyl.
+[1:12:45] Here's Chernobyl.
+[1:12:47] We had a slight dip.
+[1:12:49] And then the majority
+of the public
+[1:12:50] has always favored
+nuclear power.
+[1:12:54] Perhaps there are other points
+where the public is really
+[1:12:56] off the reservation here
+with respect to the facts,
+[1:12:58] but I can't find it.
+[1:13:01] I'm trying to figure out
+how the public is so wrong.
+[1:13:05] I don't see the evidence.
+[1:13:08] You have the public mandate
+to do nuclear power.
+[1:13:13] What nuclear needs to do is
+get its own house in order
+[1:13:17] and make it work.
+[1:13:18] This is not a public problem.
+[1:13:21] So wait a second.
+[1:13:23] Who exactly is the
+stubborn entity here?
+[1:13:27] Is it the public or is it us?
+[1:13:31] Is it nuclear engineers
+who have difficulty
+[1:13:34] facing some of the challenges
+that nuclear power faces?
+[1:13:41] Maybe it's nuclear power
+and maybe nuclear engineers
+[1:13:44] are really on this
+red line with respect
+[1:13:47] to tackling these hard problems
+that nuclear power faces--
+[1:13:50] like, oh, we don't want to
+think about these things.
+[1:13:53] Ah, it's going to hurt
+my professional career.
+[1:13:58] You, however, are
+now a select subset
+[1:14:01] of these nuclear engineers.
+[1:14:03] You have taken this class.
+[1:14:04] I hope you are more
+attuned to these issues.
+[1:14:08] And I hope that you
+will begin to evaluate
+[1:14:11] these matters for yourself.
+[1:14:13] You don't have to
+take my word for it.
+[1:14:15] Use your skills and go out and
+do these calculations yourself.
+[1:14:23] Here's my proposal.
+[1:14:25] What we need is for
+the public to hear
+[1:14:28] about the benefits
+of nuclear power
+[1:14:29] from the people
+that they trust--
+[1:14:31] independent scientists,
+people in their communities.
+[1:14:35] And we need nuclear
+engineers to hear
+[1:14:39] about the problems from
+the people that they trust.
+[1:14:44] I've argued that familiarity
+and shared patterns of cognition
+[1:14:48] give us a framework for that
+kind of credible communication.
+[1:14:52] So here it is.
+[1:14:55] The final answer is--
+don't shun your critics.
+[1:14:58] They are, in fact, your friends.
+[1:15:00] They are the people who
+can show you the path
+[1:15:03] to salvation for nuclear power.
+[1:15:06] And it's a dialogue between
+these two opposing groups,
+[1:15:09] these expert groups, a
+process called dialectic,
+[1:15:12] truth finding through debate,
+that will get us there.
+[1:15:18] AUDIENCE: I have a question.
+[1:15:19] The course is
+[INAUDIBLE] nuclear.
+[1:15:21] But this kind of objection from
+the public also [INAUDIBLE].
+[1:15:27] So in your opinion,
+does it make sense
+[1:15:29] that this kind of
+change in the public
+[1:15:32] happens in a forum rather
+than a conversation or talk?
+[1:15:38] R. SCOTT KEMP: In what forum?
+[1:15:39] AUDIENCE: Like in
+an open conversation
+[1:15:42] that is in general with
+peers around that [INAUDIBLE]
+[1:15:47] instead of having
+a nuclear forum.
+[1:15:49] R. SCOTT KEMP: Oh, I see.
+[1:15:51] Maybe.
+[1:15:53] So I think the argument here is
+that both advocates and skeptics
+[1:16:00] are potentially wrong
+about certain issues,
+[1:16:05] about different issues, maybe.
+[1:16:07] But if you put the advocates and
+the skeptics in the same room,
+[1:16:13] they don't necessarily
+speak the same language.
+[1:16:16] And so you can have these
+fora, but they're not usually
+[1:16:22] very effectual in
+changing people's views.
+[1:16:26] The way people's
+views are changed
+[1:16:28] is that they have
+discussions with people
+[1:16:33] who are close to them.
+[1:16:35] So the engineers need to talk to
+other engineers and scientists.
+[1:16:40] The lawyers need to
+talk to other lawyers.
+[1:16:42] The environmentalists need to
+talk to other environmentalists.
+[1:16:47] The public needs to talk to
+other people in their friend
+[1:16:51] community, and so on.
+[1:16:53] It seems inefficient, but
+if enough of this happens,
+[1:16:59] there is eventually
+communication that percolates
+[1:17:03] up and down this chain.
+[1:17:05] And that's actually how
+people's opinions change.
+[1:17:09] They have these dialogues, this
+dialectic in their community.
+[1:17:13] So we not only have to
+have these conversations,
+[1:17:16] we also have to be willing
+to do one more thing, which
+[1:17:19] is to stand up to people
+in our own community
+[1:17:23] when we disagree with them.
+[1:17:25] Instead of just
+going with the flow,
+[1:17:27] we have to say, wait
+a second, perhaps
+[1:17:32] we are overlooking
+something here.
+[1:17:33] Maybe we should take this
+concern a little bit more
+[1:17:35] seriously.
+[1:17:37] And as I said, MIT is actually
+pretty good place for this.
+[1:17:40] People in this department now
+do take economics seriously.
+[1:17:45] It wasn't always the
+case or isn't always
+[1:17:48] the case at other departments.
+[1:17:50] Definitely not the case
+in a lot of industry.
+[1:17:54] But if you are
+willing to do this,
+[1:17:56] if you are willing to be that
+person who's just pushes back
+[1:17:59] a little bit, then you will
+be slowly bringing together
+[1:18:06] the individuals in
+these communities,
+[1:18:08] and both sides will very slowly
+have their cognitive illusions
+[1:18:14] minimized.
+[1:18:15] You'll be doing this for people.
+[1:18:19] And eventually, we will converge
+to having a shared view.
+[1:18:27] This is the task of finding
+the future for nuclear power.
+[1:18:31] This task falls to you.
+[1:18:33] Thank you for taking the class.
+[1:18:35] I hope it challenged
+your assumptions
+[1:18:37] and will lay forth a life
+of asking good questions.
+[1:18:41] Thanks very much.
+[1:18:42] [APPLAUSE]
