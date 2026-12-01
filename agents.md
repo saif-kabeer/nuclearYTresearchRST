@@ -4,4 +4,16 @@ Read `progress.md` for the latest verified state and full progress history. Use 
 
 Continue in `Corpus_Continuation/November_17/Nuclear_Sustainability_Continuation.mqda`. Use MAXQDA's normal import and export workflows, preserve existing assignments and verify each import against its batch ledger. Record the results in `progress.md`.
 
+## Working file and the two-part copy on GitHub
+
+The working file `Nuclear_Sustainability_Continuation.mqda` must always be complete on disk; it holds everything. GitHub rejects files over 100 MB, so once it reaches 95 MB it is stored in the repository as two halves (`Nuclear_Sustainability_Continuation.mqda.part1` and `.part2`) with a checksum file (`.mqda.sha256`), and the full file is git-ignored.
+
+- Before working, from `Corpus_Continuation/November_17`, run `python project_parts.py join`. It rebuilds the full working file from the two parts after a fresh clone or pull and verifies the checksum. If the parts are absent the file is still tracked whole and nothing is needed. It refuses to overwrite a working file that differs from the parts, because that file may hold newer work.
+- After working and before committing, run `python project_parts.py split`. Below 95 MB it does nothing; at 95 MB or more it refreshes both parts and the checksum and stages them. Commit and push the parts, never the full file.
+- `python project_parts.py check` reports the size and whether the parts match the working file.
+
+## Corpus extension (records 301-320)
+
+The 300-record shortlist includes 20 records with no usable transcript (15 unresolved exports, 5 held language tracks); they stay in the status tables unchanged. Twenty replacements, numbered 301-320, were drawn from the non-shortlisted records of the source sheet's Videos tab (`Corpus_Continuation/source_pool_snapshot.json`). Their selection reasons are in `November_17/Extension_Import/extension_selection.csv`, captions in `Corpus_Continuation/browser_exports_extension` (retrieved with `collect_extension.py`), and the structured-text import file is `November_17/Extension_Import/Extension_Transcripts.rtf` (built by `prepare_extension.py`). They are imported into the working project and coded contextually like the originals; `Contextual_Review/original_text.py` rebuilds their text.
+
 Read full available captions in context. Record cue starts, passage wording, speaker attribution and coding rationale. Verify credentials and speaker identity before drawing disciplinary comparisons. Consult `agent.md` and `HANDOFF.md` for the original research framing and reporting preferences.
