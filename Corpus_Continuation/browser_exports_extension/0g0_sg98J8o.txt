@@ -1,0 +1,1004 @@
+YouTube transcript
+Video ID: 0g0_sg98J8o
+Language: en
+Captions: auto-generated
+Retrieved with: youtube-transcript-api (caption track, not the browser transcript panel)
+Tracks: en(asr)
+
+[0:01] okay uh good afternoon everyone I'm
+[0:05] arshadbat and I'm today we are
+[0:07] presenting on environmental monitoring
+[0:09] at nuclear license sites on behalf of
+[0:11] desert land quality I work in uh
+[0:14] Warrington I'm a lead consultant for the
+[0:17] for the nuclear technologies team here
+[0:20] based in Warrington
+[0:23] the objective of this this uh this
+[0:25] webinar was to to give an overview of
+[0:27] how we are working within our team and
+[0:29] within our company
+[0:31] and what we have learned in the last few
+[0:34] years and essentially share that
+[0:36] knowledge and experience
+[0:38] so the structure of the presentation
+[0:42] is that we discuss the objectives of
+[0:45] environmental monitoring programs in on
+[0:47] nuclear license sites
+[0:50] this is not UK specific or Europe
+[0:52] specific it's right across what I've
+[0:54] learned over over the last 20 years
+[0:56] and what's the environmental monitoring
+[0:58] process what are the challenges in
+[1:00] environmental monitoring that I have
+[1:01] encountered and what are the two of the
+[1:04] finest examples that that I can I can
+[1:06] produce and what are our current
+[1:08] capabilities within our company and
+[1:09] what's the region going forward
+[1:13] uh so the the objectives of
+[1:15] environmental monitoring program at
+[1:17] nuclear license sites uh within the
+[1:20] regulatory context as well as within the
+[1:21] commercial context or to complete 100
+[1:23] characterization of conceptual site
+[1:25] models
+[1:26] and subsurface contamination
+[1:29] and to produce those lines of evidence
+[1:31] from the geochemistry of the site
+[1:34] the land drainage the natural land
+[1:36] drainage of the site the site built to
+[1:38] drainage hydrogeology and monitoring
+[1:39] data
+[1:41] deliver the site and data with
+[1:45] a connected with a land quality database
+[1:47] and its ngis integration
+[1:50] respond to the requirements of the
+[1:52] client regulatory as well as commercial
+[1:55] and to make land assets available for
+[1:57] commercial use
+[1:59] and I suppose quite vital one to gain
+[2:01] regulatory confidence especially in
+[2:03] areas of groundwater management and
+[2:04] human health risk assessment
+[2:08] and so in the next three slides we're
+[2:11] going to talk about how environmental
+[2:13] monitoring process has been carried out
+[2:14] in the traditional approach and how we
+[2:16] have slowly made a made a shift to a
+[2:20] more elaborate on a detailed and a
+[2:22] scientific approach
+[2:25] the Environmental Management monitoring
+[2:27] process on nuclear sites generally has
+[2:30] happened well even up to the last two
+[2:33] years what we're doing is uh nuclear
+[2:35] installations
+[2:37] field-based installations Waste
+[2:39] Management installations or reactor
+[2:41] activities sites
+[2:43] and you have your emissions released
+[2:45] just grounded surface water releases to
+[2:47] the marine environment
+[2:49] and then we have we used to be doing
+[2:52] your traditional groundwater and surface
+[2:55] water and air quality monitoring
+[2:57] documentary assessments human health
+[2:59] exposure assessments
+[3:00] uh here are the key challenges we
+[3:02] encountered previously were collection
+[3:05] and building the time series data sets
+[3:08] spending a lot of time in
+[3:09] characterization and interpretation
+[3:10] Loops repeatedly going back to the site
+[3:14] and challenges in data management and
+[3:16] visualization not only from our side but
+[3:18] also on the client side once the the
+[3:21] work is delivered to the client
+[3:23] and of that we we have we had looked at
+[3:27] um bias for impacts
+[3:29] ecosystem impacts and major land use
+[3:31] impacts
+[3:33] and finally we arrived at uh we would
+[3:36] arrive at what you call an installation
+[3:38] Baseline position
+[3:40] however
+[3:42] due to the complexity of the geology
+[3:44] complexity of hydrogeology
+[3:46] and some of the queries that have come
+[3:49] from the regulatory side
+[3:51] and the change in the industry that's
+[3:53] led us to to move towards a more
+[3:59] led us to move towards a more scientific
+[4:01] approach
+[4:05] sorry
+[4:09] and let me get
+[4:11] my slider sorry
+[4:13] yeah and that that's generally been our
+[4:17] traditional approach to to monitoring
+[4:20] look at the death study look at Gary
+[4:23] older reveal the data sets soil sampling
+[4:26] monitoring interpretation go back to the
+[4:29] site
+[4:30] but the challenges from on the side have
+[4:33] been have led us to to change this
+[4:36] approach
+[4:37] and
+[4:39] I would like to spend a few minutes on
+[4:41] the slide and this is what uh at the
+[4:44] moment is our prevailing practice and
+[4:46] this has come about as in response to
+[4:49] to to
+[4:51] challenges from the from the regulatory
+[4:53] side principally particularly with
+[4:54] respect to
+[4:55] delination of the conceptual site model
+[4:58] with not not only with respect to Red
+[5:00] contamination from subsurface
+[5:02] contamination from Rad but also
+[5:03] subsurface contamination from chlorine
+[5:05] solvents subsurface contamination from
+[5:08] uh even solvents and and metals
+[5:12] so uh we we at the moment what we do is
+[5:16] we're carrying out in addition we get a
+[5:18] detailed site under study followed by a
+[5:21] gap analyzes
+[5:22] and uh
+[5:23] building the geology hydrogeology and
+[5:25] the side drainage Maps I call it in a
+[5:28] monograph and we have this all this
+[5:30] information available to us before we go
+[5:33] towards planning the GI phase and
+[5:35] creating the Geo environmental design
+[5:37] and then we go into into into what you
+[5:39] call
+[5:40] um carrying on carrying out the field
+[5:42] field work the field work is essentially
+[5:44] dictated by all this detailed work which
+[5:46] does take a couple of months to prepare
+[5:48] on an average before the SGI begins it
+[5:51] takes about two and a half months to to
+[5:53] get to that stage
+[5:55] and on field we do a field examination
+[5:58] strategic strata examination core
+[6:01] inspection photographs
+[6:04] fractal frequency photographs quite
+[6:06] highlighted that in red because
+[6:07] spiritual in building up the conceptual
+[6:10] model
+[6:11] and followed by analyzes of of your
+[6:15] samples particularly soil samples
+[6:16] looking at partning and fluxes of the
+[6:19] contamination
+[6:20] and getting that vital site-specific K
+[6:23] value
+[6:24] and what this work is taking place in
+[6:27] the background we also do uh building
+[6:29] the case for numerical hydrogeology
+[6:31] which is the flow and transport model
+[6:33] for the site
+[6:34] and monitoring Wells are not just um
+[6:37] what we call old fashioned worlds but
+[6:39] multi-channel monitoring Wells
+[6:41] for example in the UK the environment
+[6:43] agency does recommend that
+[6:45] and this is particularly uh quite quite
+[6:47] useful in capturing the the anisotrope
+[6:49] and acetropia toward bearing formations
+[6:52] and particularly sites with large
+[6:54] concrete covers because that is
+[6:55] influencing generally large concrete
+[6:58] covers are influencing
+[7:00] what I call they create temporary
+[7:02] hydrological features on site without
+[7:04] naming anything specific
+[7:06] and
+[7:08] in addition we have shifted from
+[7:11] carrying out a
+[7:13] two rounds three rounds of monitoring
+[7:15] but we go for constant monitoring
+[7:17] continuous monitoring now obviously with
+[7:19] the approval of the client and it's got
+[7:20] a significant
+[7:23] um
+[7:23] uh expenditure from the client side
+[7:26] on the interpretation phase we we are
+[7:31] we focus on building multiple lines of
+[7:33] evidence and to build the comprehensive
+[7:36] conceptual site model
+[7:38] particularly uh when you're working on
+[7:40] uh chalk and uh Sandstone aquifers we
+[7:44] are relying on uh doing some ACT for
+[7:46] testing
+[7:48] uh
+[7:49] picking up anomalies on on the values in
+[7:52] CCTV and also
+[7:54] at the moment we we have a we have a
+[7:56] situation on one of the cases we are
+[7:59] dealing with at the potential use of of
+[8:01] an NMR
+[8:02] on a well
+[8:06] and again I've highlighted that in red
+[8:08] side drainage and and the defect mapping
+[8:11] of the site drainage is quite pivotal
+[8:13] how the
+[8:15] concrete spread of the on the sites is
+[8:17] changing the natural drainage on the
+[8:19] side and impacting subsurface
+[8:21] contamination and can create features
+[8:23] that will actually create preferential
+[8:25] Pathways into the aquifer and
+[8:29] especially when when you when you're
+[8:31] working in conjunction with with the
+[8:32] understanding of the fractures
+[8:34] for multiple lines of evidence we we use
+[8:37] several techniques that I have picked up
+[8:38] from different scientific literatures
+[8:40] regulatory literatures like the uscpa
+[8:43] does it or
+[8:45] one is the keys in building the dqra for
+[8:48] for example the 14 compartment model for
+[8:50] solvents a bloom dementia analysis uh
+[8:54] both lateral and vertical detonation
+[8:59] a chemical and isotope speciation you
+[9:02] can use a serum there are several models
+[9:04] quite a few of them are quite free are
+[9:06] freely available a vital element of of
+[9:09] the the whole project which is data
+[9:11] management it's a key key challenge
+[9:13] and in this data management we're
+[9:16] shifting towards creating some um a
+[9:19] platform that that will give us a
+[9:21] greater
+[9:23] a good will provide greater
+[9:24] accessibility to to data uh particularly
+[9:28] creating a creating a a platform that is
+[9:32] what I call a three three-dimensional
+[9:34] three-dimensional Visual and animation
+[9:37] platform so once once all this work goes
+[9:39] in that we have we have uh essentially a
+[9:43] site conceptual model
+[9:44] and this has come about as a result of
+[9:47] nearly two to three years of constant
+[9:49] challenging this change
+[9:51] has come about due to constant
+[9:53] challenging by the by the regulator and
+[9:55] the commercial requirements of our
+[9:57] client
+[9:58] of our clients
+[10:00] so if we look at how things were
+[10:03] previously and what how changes changing
+[10:05] changes and that that we have brought
+[10:07] about as a result in response to the
+[10:09] challenges
+[10:10] the traditional monitoring is quite
+[10:13] quite quickly Deployable and it's not
+[10:17] intensive in terms of resource or in
+[10:19] method scientific methods and scientific
+[10:20] and the level of scientific
+[10:21] interpretation required
+[10:24] it does however we have a very long I'll
+[10:26] say characterization loops and and very
+[10:29] gradual progression to Remediation in
+[10:32] terms of characterization Loops here
+[10:34] you're talking about uh quite a bit of
+[10:36] time five years plus you could be
+[10:38] looking at
+[10:40] and in my experience uh traditional
+[10:43] monitoring does not impact on strategic
+[10:45] land use planning in a significant way
+[10:49] however it is suitable for sites where
+[10:51] geology a radiology site drainage and
+[10:54] contamination profile of the subsurface
+[10:56] is is not complex
+[10:58] but I must say that that's not going
+[11:01] often the case
+[11:03] the two should approach
+[11:05] um which we which we are working on and
+[11:08] developing
+[11:09] we is what I believe is it's quite long
+[11:12] term it's detailed it's absolutely
+[11:13] thorough
+[11:14] it builds multiple lines of evidence
+[11:16] gets aside
+[11:18] um substantially improves the data
+[11:20] accessibility for the regulator
+[11:23] for us for our consultant teams for our
+[11:26] of our clients and
+[11:29] it gives our client stock to to operate
+[11:31] their own data sets it meets the
+[11:34] obviously regulatory requirements in my
+[11:36] experience it's a significant Aid in
+[11:38] Land Management mediation auctioneering
+[11:40] and infrastructure development
+[11:42] and due to its expenditure that's
+[11:45] involved and and the the resources that
+[11:48] are needed to be deployed I would say
+[11:50] it's a reasonable it is it's suitable
+[11:52] for commercial sites large commercial
+[11:53] sites which have some signature
+[11:56] signatures for example High solvent use
+[11:58] Waste Management facilities located near
+[12:01] the operational areas and reactor sites
+[12:03] with with complex geology
+[12:06] so these are it's not a comparison but
+[12:09] uh they are in within their brackets
+[12:11] they can be they can be useful now uh
+[12:15] what challenges have I encountered in in
+[12:17] the last few few few years especially
+[12:21] specifically in the last few months uh
+[12:23] what what are the what are the
+[12:24] challenges the key challenges are here
+[12:26] which is um what are the challenges of
+[12:28] em at a nuclear license site
+[12:31] uh first is creating a site-specific
+[12:33] environmental program design
+[12:34] environmental monitoring program design
+[12:37] your program design has to be
+[12:39] site specific so we agreed on on
+[12:42] engineering terms and Commercial terms
+[12:44] data confidentiality
+[12:47] um regulatory educateness sorry radical
+[12:50] regulatory adequateness developing your
+[12:54] reporting standards in line with the
+[12:56] national requirement for example in UK
+[12:58] it's the environment agency it's the one
+[13:00] R it can be the NDA but
+[13:03] uh but uh the iaea is is is is a good
+[13:07] standard that I follow
+[13:08] and uh
+[13:10] I'm meeting the client expectations
+[13:13] but there's there's this one area where
+[13:15] I think is is quite a key challenge
+[13:17] which Consultants have to meet and
+[13:19] should meet all the time and that is
+[13:22] developing the the land quality database
+[13:23] with the with the GUI GIS based
+[13:26] interface so that that gives the the
+[13:29] client managers access to their data and
+[13:31] also gives the regulator the information
+[13:33] that is needed
+[13:35] uh in terms of site-specific and
+[13:37] Monumental program environmental
+[13:39] monitoring program design
+[13:41] to be very careful in selecting what
+[13:43] approach you would take to monitoring
+[13:45] and how you would build the the the CSM
+[13:49] uh generally would recommend have a
+[13:51] thorough discussion with the regulator
+[13:53] before
+[13:54] um
+[13:55] uh before deciding the GI design and how
+[13:58] the CSM will be dominated
+[14:01] and also agree with with the with the
+[14:04] regulator what the program data
+[14:05] management protocols will be
+[14:11] are now uh obviously the key challenge
+[14:13] is is the CSM characterization and here
+[14:16] uh so several important steps that I
+[14:19] encountered
+[14:21] um that I encountered with data
+[14:23] collection
+[14:24] we need a absolute representation of a
+[14:28] site-specific Time series data sets for
+[14:30] all gen Monumental typology data sets
+[14:33] ground gas solvents fractures frequency
+[14:37] or fractures and even what's the site
+[14:42] Psalm or even the pH values a complete
+[14:45] site-specific time so these data sets
+[14:47] are quite important and make you make
+[14:49] your life really easy
+[14:51] uh understand and elucidate the
+[14:53] structural geology of the site and its
+[14:55] relationship with the land drainage and
+[14:57] the the built drainage understanding the
+[15:00] the flow and transport and the lithology
+[15:01] of the site
+[15:03] and choosing the model very carefully
+[15:04] I'm not named any specific model here
+[15:06] but using the choosing your F and T
+[15:08] model and fluent transport model and and
+[15:11] projection models for example you're
+[15:13] looking at a source depletion
+[15:17] then look at look at that very carefully
+[15:20] had a geology what are balancing is your
+[15:22] Chemistry taking taking all these things
+[15:24] into account
+[15:26] and uh how do you build your
+[15:28] visualization traditionally obviously
+[15:31] like everyone else with majority of the
+[15:33] work was done in
+[15:35] standard Excel packages and other
+[15:37] packages but trying to move that move
+[15:40] away from that create a 3D visualization
+[15:43] animation a program run or run your run
+[15:47] the visualization from a database on
+[15:50] based on Python scripts scripts using a
+[15:54] regression equations for for building
+[15:56] the forecasting and I have said AI
+[15:58] interfaces will talk about that later in
+[16:00] in the presentation
+[16:02] and finally how do you how do you
+[16:04] integrate the every line of evidence
+[16:07] that you have
+[16:08] in terms of ferocity flow field fracture
+[16:10] frequency or depth
+[16:12] and and uh
+[16:15] keep practicing uh building the weighted
+[16:17] lines of evidence to support the
+[16:19] conceptual model that you have built
+[16:21] and the key is get get the contaminant
+[16:24] metrics right particularly concentration
+[16:26] and mass flux exchange that's taking
+[16:28] place
+[16:29] within the site and outside the site
+[16:31] boundary
+[16:33] I picked up two examples for monitoring
+[16:37] that queue is freely available publicly
+[16:40] available data sets and
+[16:43] so we'll for the next few minutes we'll
+[16:45] discuss
+[16:46] these two slides
+[16:49] so I looked at how environmental
+[16:50] monitoring has historically been carried
+[16:52] out at Hanford uh in in the United
+[16:54] States one of the biggest nucleosides in
+[16:56] the world
+[16:57] and on your on your left you should have
+[17:01] a Land Management plan on the right you
+[17:02] should have a land allocation plan
+[17:04] and essentially all all the monitoring
+[17:06] that has happened on on in on Hanford is
+[17:09] is
+[17:11] has led to the the creation of London
+[17:13] Land Management plans and allocation
+[17:15] plans
+[17:16] so if you don't know much about hand
+[17:19] foot then that is just about the whole
+[17:21] Lanford site with the most important
+[17:23] characteristic of hand foot is this
+[17:24] essential Plateau it's about 75 75
+[17:30] square miles and and it it contains all
+[17:34] the waste tanks millions of millions of
+[17:36] gallons of of uh rad waste
+[17:40] and the key feature on the side as you
+[17:42] can see is the famous Columbia River
+[17:45] Corridor it's got a rad plume inside it
+[17:47] under it
+[17:49] and uh
+[17:51] on your right is a slightly shows the
+[17:54] land allocation plan how environmental
+[17:56] monitoring has essentially let the the
+[17:58] Department of Defense in the United
+[18:00] States and the department of environment
+[18:01] create the the
+[18:04] um it's a program they call Club
+[18:06] and that is based on all the monitoring
+[18:09] data that that they have collected and
+[18:11] they have a very Advanced Land quality
+[18:13] database foreign transport under GIS
+[18:15] interface as well as you can see uh that
+[18:18] the area integrate is where majority of
+[18:20] the work
+[18:21] has taken place historically and most of
+[18:25] these area will is now under
+[18:26] conservation and and preservation
+[18:29] and this has come about by really
+[18:31] somebody using some very advanced
+[18:34] monitoring techniques and they now have
+[18:37] a new program on monitoring called the
+[18:38] Alchemists which they run with the
+[18:41] uh with BN and L and and mid
+[18:48] uh okay that these are the the plumes of
+[18:51] Hanford uh one is the
+[18:54] the left plume which is the the
+[18:56] Radcliffe on
+[18:57] 2001 that is uh from then assassin
+[19:01] extract from the uncertainty analysis on
+[19:04] the flow and transport model or for the
+[19:05] Hanford site and as you can see it's uh
+[19:08] quite a bit of iodine 129 there and uh
+[19:12] and Twitter TM and this is plume right
+[19:14] under the river Columbia and on your
+[19:17] right side is the most recent
+[19:19] information that's available out there
+[19:21] that or I could I could see and as you
+[19:24] can see there's GCE there there's iodine
+[19:26] 129 again not much has changed the the
+[19:30] the
+[19:31] the expected time of of completing the
+[19:34] Remediation in 75 years
+[19:37] but I think it's going to be there
+[19:39] they're going to be there for a long
+[19:40] long time again it shows the how the
+[19:43] power of and versatility of the
+[19:44] environmental monitoring data sets in in
+[19:47] land use allocation in asset management
+[19:49] and Environmental Protection
+[19:52] it's a matter of uh uh of national
+[19:56] Prestige as well in my view how good
+[19:59] your sites are are monitored and
+[20:00] controlled the second one is is is a
+[20:03] Fukushima is quite a quite a common uh
+[20:05] any student who discusses who who wants
+[20:08] to know any anything about nuclear land
+[20:11] quality must study the Fukushima
+[20:12] accident
+[20:13] uh just briefly about uh Fukushima what
+[20:16] happened there was a core meltdowns in
+[20:19] in three units as you can see on your
+[20:21] right right screen on there's a picture
+[20:25] of the four units and and uh
+[20:28] you had a revenue
+[20:30] radionuclides releasing into the into
+[20:33] the reactor protective they are into the
+[20:35] rpv's efficient products noble gases
+[20:38] um moving into the primary containment
+[20:41] as well condensing to form aerosols and
+[20:44] directly getting released into the
+[20:45] environment the international atomic
+[20:47] energy agencies main hypothesis on this
+[20:52] is is on the iea website and the focusum
+[20:55] website as well and it's it it clearly
+[20:58] says there's a design design lead case
+[20:59] there containment leakage and and
+[21:01] essentially a subset of three failures
+[21:04] containment design and and
+[21:06] containment leakage failure the amount
+[21:09] of
+[21:10] uh well an interesting fact that I I
+[21:13] picked up was that the amount of noble
+[21:15] gases released was was
+[21:17] um exceeded the corresponding release
+[21:18] from Chernobyl actually particularly
+[21:20] Xenon 133 it's estimated that it was 1.5
+[21:23] to 2 times greater than to now bill
+[21:26] and on your right side is essentially
+[21:28] the the
+[21:30] inset from the Fukushima it's again from
+[21:33] the iea its main report on on the
+[21:36] accident
+[21:38] is built on a Sandstone aquifer
+[21:42] and that's a conceptual model
+[21:44] uh the direction of the flow
+[21:46] of groundwater and
+[21:49] yeah I think it's a it's a good good
+[21:51] characterization uh carried out by iaea
+[21:54] it's a good practice that sometimes
+[21:57] I go back to to refer to it when we're
+[22:00] working and building my reports uh
+[22:03] focusing my monitoring the focus of uh
+[22:07] the monitoring scientists that Fukushima
+[22:09] has been on fishery harbors and ports
+[22:11] shallow water sediments and fishing
+[22:13] grounds
+[22:14] uh looking at the regulatory setup in
+[22:16] Japan
+[22:17] it's driven mainly by the the nuclear
+[22:21] regulation Authority by different
+[22:22] agencies of the Japanese government and
+[22:25] by tepco as well
+[22:27] and the key uh isotopes that were
+[22:31] monitored by by this monitoring program
+[22:32] is a cesium and strontium and plutonium
+[22:37] as well enter team uh with cesium being
+[22:40] key to
+[22:42] understanding the biomagnification
+[22:43] impact particularly in the fish and in
+[22:45] the food chain
+[22:49] I must say that Fukushima program could
+[22:51] go back that slide uh it's come under
+[22:54] some sort of criticism because of some
+[22:56] of the monitoring practices adopted in
+[22:58] something
+[22:59] uh lessons that we can particularly
+[23:05] inclusive as well we can learn from
+[23:06] Hanford and Fukushima are that in the
+[23:10] area what I call you what is the
+[23:11] hydrological model which is fnt model
+[23:14] based on new methods of characterization
+[23:15] it causes new thinking
+[23:18] and
+[23:20] data collection built long-term data
+[23:22] sets for your land quality database
+[23:23] which means you must have a database
+[23:25] engineer with you
+[23:27] conceptual site model and and land
+[23:30] quality database you
+[23:33] experiences that you must drive the
+[23:35] conceptual site model through the data
+[23:37] and the land quality database and not
+[23:39] outside it
+[23:41] monitoring and hydrogeology build your
+[23:44] land quality database and the flow and
+[23:45] transport model and and the graphical
+[23:48] and the graphic user interface and give
+[23:50] client access to that and build that
+[23:51] facility for the client
+[23:54] in terms of collaborations a key to the
+[23:57] success of your of your project and key
+[23:59] to the success of the program build
+[24:01] collaboration through by competing and
+[24:03] sharing knowledge with the with your
+[24:04] regulator
+[24:05] and with the client managers and with
+[24:07] them on with our video modeling teams
+[24:10] inside and outside your your company and
+[24:13] as I said about Hanford
+[24:15] recently at a hydrology conference I met
+[24:18] one of the scientists who who
+[24:20] he was heading one of the parts of
+[24:22] Android's monitoring program so they
+[24:24] they now use an Artemis which is
+[24:27] a fancy name for advanced long-term
+[24:29] environmental monitoring systems
+[24:31] essentially they have covered the whole
+[24:33] Hanford site in different sorts of
+[24:34] sensors and they they have their
+[24:36] built-in they have the land quality
+[24:38] database and foreign transport and the
+[24:40] GUI
+[24:41] obviously there's a lot of expenditure
+[24:45] but uh depends upon the scale of the the
+[24:48] the scrutiny that you're under from the
+[24:50] regulator as well as that determines
+[24:52] how advanced your your monitoring design
+[24:56] program should be how how advanced the
+[24:58] object is
+[24:59] the objectives of your program are
+[25:00] entirely essentially determined by by
+[25:02] land use availability and by the by what
+[25:05] the regulator wants
+[25:07] uh environmental data management system
+[25:09] the edms is should be quite organized
+[25:12] and agreed with the site owners and this
+[25:14] is quite helpful for management of
+[25:17] assets and this is quite helpful to go
+[25:19] through different
+[25:20] um
+[25:21] phases of planning it's quite helpful
+[25:23] with infrastructure development
+[25:25] particularly with respect to sites that
+[25:27] are going through that are building new
+[25:29] management facilities are planning to
+[25:31] build enrichment facilities or Newville
+[25:33] sites
+[25:37] uh sorry I could go back to that slide
+[25:38] which means that once uh the old
+[25:42] in the old the old-fashioned style of
+[25:44] having uh land quality a Professionals
+[25:48] in the nuclear land quality team it now
+[25:50] needs a new approach they should have a
+[25:52] database consultant embedded with a new
+[25:54] team so that you can
+[25:56] so that you can meet meet the quality
+[25:58] standards
+[26:01] environmental monitoring
+[26:03] uh what is what are we doing in here
+[26:05] here in in based in Warrington uh and
+[26:09] with until said and and what's the
+[26:11] vision going forward
+[26:13] um
+[26:15] this this slide this slide particularly
+[26:17] shows you the what are the key uh
+[26:20] capabilities within our team uh
+[26:22] particularly in with respect to these
+[26:24] are capabilities that have developed
+[26:25] over the last two years but getting some
+[26:28] Focus particularly in the last
+[26:29] 12 months looking at the design of the
+[26:32] land quality database and GIS system
+[26:33] improving project management
+[26:37] testing uh getting the K values as early
+[26:41] as possible uh building the gis
+[26:44] capability
+[26:45] working on the DVA capability for
+[26:48] visualization into the management
+[26:50] providing the client with the with with
+[26:52] the
+[26:53] advice on uh land plan nuclear land land
+[26:57] quality prioritization so that they can
+[27:00] apply for their planning permissions and
+[27:02] prepare accordingly
+[27:05] and geochemical profiling of the site
+[27:07] and we have built this capability and in
+[27:10] some cases we we have a external a build
+[27:13] of our experts who help us out
+[27:16] and ground investigation has been
+[27:18] designed that is a quite a key
+[27:20] capability we have
+[27:22] fit and transport speciation and
+[27:24] numerical modeling characterization of
+[27:27] waste and and the old-fashioned uh site
+[27:31] investigation and characterization so we
+[27:34] do in within our our team in the
+[27:36] business we do a full life cycle we can
+[27:40] carry out a full life cycle of of
+[27:43] of a nucleosite
+[27:45] completely and that meets the commercial
+[27:47] and the regulatory objectives
+[27:51] um what's briefly our our vision for we
+[27:54] you know position ourselves in the
+[27:56] market
+[27:56] is to be a quite a problem player in in
+[28:00] the nuclear Market within UK and outside
+[28:03] and developed the approach to nuclear
+[28:07] environmental monitoring and this is uh
+[28:10] constant research and training and
+[28:12] education needed
+[28:13] for everyone for us within the team and
+[28:16] we also have within our wider business
+[28:19] group
+[28:20] scientists who help us um
+[28:23] develop new
+[28:25] techniques of analyzing data and
+[28:28] visualizing data
+[28:29] uh deploy quality resources and projects
+[28:32] to meet the the project objectives
+[28:34] a key Target is to build electronic data
+[28:36] management capability and that's what um
+[28:39] the the site descent matter the ideology
+[28:42] conference uh bring some degree of
+[28:46] artificial intelligence into into what I
+[28:48] call neural networks when I say neural
+[28:50] networks that's fundamentally related to
+[28:51] visualization of of
+[28:53] um of the data and forecasting of how
+[28:57] the site will behave in the next
+[28:59] 10 15 years
+[29:02] particularly with respect to the source
+[29:04] pathway receptor characterization and
+[29:06] Source depletion and uh
+[29:10] we Endeavor to with our experience to
+[29:13] provide our clients with land quality
+[29:14] prioritization so that they can develop
+[29:16] their databases and they can
+[29:19] have uh land available for their
+[29:22] whatever their activities particularly
+[29:24] in areas of reactor building or
+[29:26] enrichment activity
+[29:31] in terms of technology and and
+[29:34] the the market Trend where are we going
+[29:38] um at this moment we're focusing on more
+[29:41] on
+[29:42] reducing the the time that we spend in
+[29:45] characterization for that the key is is
+[29:48] higher resolution characterization
+[29:51] so uh we're moving for example I said in
+[29:54] one of the slides back testing is is is
+[29:56] I believe key when you have a site which
+[29:59] has got for example
+[30:00] uh fractures and you believe that that
+[30:03] those fractures along with the site
+[30:05] drainage cover is playing playing a key
+[30:07] role in in
+[30:10] creating a regime of of subsurface
+[30:13] contamination so that you can develop
+[30:15] your mediation options
+[30:17] I would also looking at some other
+[30:20] techniques like
+[30:22] nmrs different types of resistivity
+[30:26] demography
+[30:27] seismic refraction for building the 3D
+[30:30] geological model
+[30:31] these techniques uh can can be can be
+[30:35] um again it can be time consuming to
+[30:37] organize these operations particularly
+[30:39] on nucleosides we need a very specific
+[30:41] approvals
+[30:42] so if you're you're choosing to do that
+[30:44] to how to be absolutely how to get in
+[30:46] quite early
+[30:47] and you had to balance what data you're
+[30:50] going to get from these techniques
+[30:52] against
+[30:53] the the traditional understanding of the
+[30:56] structural geology of the site
+[30:58] and sometimes quite often I find that
+[31:01] these techniques are are
+[31:04] you can the these techniques are adopted
+[31:07] under the instruction of the uh The
+[31:09] Regulators
+[31:11] um
+[31:14] also uh
+[31:16] our aim is to to keep building this key
+[31:19] capability on land quality databases
+[31:21] particularly
+[31:22] uh the flow and transport supported or
+[31:25] supported and run from the from the
+[31:27] database rather than as uh rather than
+[31:30] just send a report over to the client
+[31:31] and support advice to argumentary and
+[31:34] flux trans influx
+[31:36] measurement and mass discharge
+[31:38] measurements
+[31:39] uh in terms of Market Trend I think
+[31:41] environmental monitoring is this place
+[31:44] it will play a key role in in uh in the
+[31:47] nuclear uh in the development and
+[31:49] sustaining the nuclear activities right
+[31:51] across Europe and in UK uh fundamental
+[31:55] IC nuclear as a fundamental
+[31:58] is fundamental to to greenhouse gas
+[32:00] abatement in terms of its relationship
+[32:02] with uh
+[32:05] meet the challenge of climate change and
+[32:07] and sustainability
+[32:09] so uh it has it's got a great scope
+[32:12] environmental monitoring in in promoting
+[32:15] uh in promoting the nuclear industry
+[32:19] um and dispelling some some of the myths
+[32:21] that are out there as well Land
+[32:23] Management uh
+[32:25] is needed for a reactor and ultimate
+[32:27] activities and there is a demand for
+[32:29] that
+[32:30] in terms of market trends I see that
+[32:33] interfacing and collaboration with
+[32:35] statutory bodies it's it's becoming
+[32:36] commercial arrangement
+[32:38] The Regulators are taking a lot of time
+[32:40] to come back to you you could you could
+[32:43] um
+[32:44] we could we could go back to them and
+[32:46] and propose a different arrangement to
+[32:48] to to create a more uh responsive
+[32:51] architecture
+[32:54] uh for us the major customers continue
+[32:56] to be uh it's not hidden they're quite
+[32:58] well known agnox and EDF and seller
+[33:02] field
+[33:03] NTA
+[33:04] your enco and base and on our
+[33:08] and the involvement agency as well
+[33:11] and uh
+[33:13] I believe the the nuclear license sites
+[33:16] will
+[33:17] will spend will carry a
+[33:21] will continue to have a significant
+[33:23] spend on environmental monitoring
+[33:24] activities and land quality management
+[33:26] that's going to continue particularly
+[33:28] with respect to as I said meeting the
+[33:31] challenges of providing more clean
+[33:32] energy
+[33:33] and providing uh
+[33:36] also the challenge of in some cases
+[33:38] storing nuclear waste and disposing
+[33:41] nuclear waste
+[33:43] to prepare this presentation right just
+[33:46] give you a quick uh these are the
+[33:48] references I used and if I would
+[33:51] recommend to to particularly read the
+[33:54] fukushimax accident technical volume the
+[33:56] description and the context accident is
+[33:58] quite quite quite useful reference
+[34:02] and also go through if you can through
+[34:06] the Fukushima database as well as the
+[34:08] Hanford database
+[34:10] and
+[34:14] I must point out this particular
+[34:16] application by Elizabeth Parker and John
+[34:18] Cherry which is the discrete fracture
+[34:21] Network I use this paper quite quite
+[34:24] regularly in terms of
+[34:27] understanding the characterization and
+[34:28] how to reduce the characterization loop
+[34:30] on on on on projects I find this quite
+[34:34] useful and
+[34:37] uh it's a it's um it's unbelieved it's
+[34:40] an old piece of work but it's quite
+[34:42] useful
+[34:45] and
+[34:48] and I should be that should be it
+[34:51] so if I think um
+[34:54] if you want to get in touch with us
+[34:55] please
+[34:56] uh email us or uh you can um they will
+[35:01] contact us they will send they'll send
+[35:02] me an email and we'll respond
+[35:04] and also you could uh connect to us on
+[35:08] LinkedIn
+[35:09] so if you have any questions at all
+[35:12] please I'll be very uh I'll be very
+[35:15] happy to answer
+[35:23] you can see there's few
+[35:30] okay
+[35:31] so we have
+[35:35] when do you go for a traditional
+[35:37] approach and when for a tested Approach
+[35:40] at what point do you decide and how is
+[35:43] uh that's in supply chain uh the the
+[35:46] approaches of using the approach of
+[35:49] using uh
+[35:54] uh the traditional as well as other to
+[35:58] sort of approach is is uh depends upon
+[36:00] fundamentally how complex the site
+[36:02] drainage is working with the
+[36:05] what's the relationship between site
+[36:06] drainage
+[36:07] hydrogeology what type of contaminants
+[36:09] you're dealing with
+[36:11] my uh my preference is to my preference
+[36:15] is to use uh knob to use two sort of
+[36:18] approach and that's based on several
+[36:20] years of learning and my background was
+[36:23] from landfill gas monitoring landfill
+[36:25] monitoring as well so uh
+[36:29] in order to in order to
+[36:31] that is a process just not come about
+[36:33] it's it's it's uh as I said I also
+[36:36] pointed out this particular slide I also
+[36:38] pointed out to the to the publication
+[36:40] from Parker and and John and Jerry
+[36:43] and uh so it it has come about and it is
+[36:46] prevailing and it will mature uh in
+[36:49] response to what the what the clients
+[36:52] challenges are this is uh purely in
+[36:55] response to the commercial as well as to
+[36:57] the
+[36:58] uh to the to the regulatory challenges
+[37:01] that the client has and we do our best
+[37:03] to meet those
+[37:07] and the second one what is the land
+[37:10] quality database and what are those key
+[37:14] data typologies yes as a land quality
+[37:18] database is every uh data set that we
+[37:21] collect groundwater
+[37:23] logs soil logs
+[37:26] photographs
+[37:28] all engine gets organized in a
+[37:30] relational database management system
+[37:33] traditionally this has been some
+[37:35] people's stored in Excel or in XS but we
+[37:38] go my recommendation is you use SQL
+[37:42] service
+[37:45] and connect that to to your auto
+[37:50] transform and
+[37:54] make the client understand what are the
+[37:55] benefits of it the best to
+[37:58] examples of land quality databases are
+[38:02] said Hanford and Fukushima particularly
+[38:04] hand foot
+[38:06] it's got great rewards for the for the
+[38:08] client commercial rewards for the client
+[38:10] and
+[38:12] can meet the regulatory challenges and
+[38:14] plan their assets and plan their
+[38:16] commercial plan their commercial
+[38:17] operations
+[38:19] uh
+[38:22] it is
+[38:24] it does take time to to to build
+[38:27] infrastructure around it and
+[38:29] particularly with respect to nuclear
+[38:30] industry it's a challenge to to to bring
+[38:33] in uh new systems of work and and new
+[38:36] process
+[38:38] so
+[38:39] um
+[38:39] but my experience the clients are
+[38:43] clients are very responsive to new ideas
+[38:47] and they can and they see the benefit
+[38:49] immediately
+[38:50] pretty clearly it it gives them control
+[38:52] over information their own information
+[38:54] it gives them greater accessibility to
+[38:56] their own information
+[38:59] and what's the role of artificial
+[39:00] intelligence in environmental monitoring
+[39:03] yes recently it was discussed in in in
+[39:05] was in a hydrological conference
+[39:08] and we believe it is going to be pivotal
+[39:12] to to the progress of environmental
+[39:14] monitoring particularly with respect to
+[39:17] to an example the best example of that
+[39:20] is The Alchemist which Hanford is is
+[39:22] running with
+[39:24] with MIT they have
+[39:27] several
+[39:29] uh official intelligence experts on them
+[39:32] using different Advanced mathematical
+[39:34] techniques uh some of them some of them
+[39:37] are quite new to me as well and uh I see
+[39:41] AI doing doing providing great help to
+[39:44] nuclear industry particularly in area of
+[39:46] data visualization and forecasting

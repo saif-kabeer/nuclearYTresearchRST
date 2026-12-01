@@ -1,0 +1,1821 @@
+YouTube transcript
+Video ID: wshSZiAdWZ4
+Language: en
+Captions: auto-generated
+Retrieved with: youtube-transcript-api (caption track, not the browser transcript panel)
+Tracks: ar(asr), bn(asr), en(asr), fr-FR(asr), de-DE(asr), hi(asr), id(asr), it(asr), ko(asr), pt-BR(asr), es-US(asr), ta(asr), te(asr), uk(asr)
+
+[0:00] you'd have to breathe this uranium in or
+[0:01] swallow it for it to cause you cancer so
+[0:03] you keep it in a secret vault to protect
+[0:05] people from eating the uranium today
+[0:07] we're going to be looking at smarter
+[0:08] every day specifically if you watch this
+[0:11] video you will understand nuclear power
+[0:13] let's see how accurate it is for those
+[0:14] of you who don't know me I'm Tyler F I'm
+[0:16] a nuclear engineer with a little over 10
+[0:17] years of experience in the commercial
+[0:19] nuclear power industry from engineering
+[0:21] to operations to emergency response I
+[0:24] don't claim to know everything there is
+[0:25] nuclear but I can certainly share some
+[0:27] knowledge let's see a third of the
+[0:29] electricity in my house comes from
+[0:31] nuclear power that's how this sign is
+[0:34] lighting up there's a nuclear power
+[0:35] plant it's actually more than my house
+[0:37] I'm not sure where he lives down the
+[0:38] road it's making the electricity flow
+[0:41] through this gas and it's lighting
+[0:42] things up you know that would put them
+[0:44] somewhere in the Southeastern us places
+[0:46] like Georgia or Alabama get about a
+[0:48] third from nuclear what else is powering
+[0:50] these lights right here today on smarter
+[0:52] every day we're going to start something
+[0:54] that I've been wanting to do for oh so
+[0:56] very long I just haven't done it because
+[0:58] I've been a little nervous cuz I want to
+[0:59] get it right we're going to start the
+[1:01] smarter everyday deep dive series into
+[1:04] nuclear power I want to get this deep
+[1:07] dive Series right because when people
+[1:09] hear the term nuclear it's a loaded term
+[1:12] I mean most people come to their
+[1:13] awareness of the raw physical power of
+[1:16] atomic energy through knowledge of
+[1:18] atomic
+[1:19] Weaponry we've rightfully been talked
+[1:22] for years to I've also heard a lot of
+[1:24] people the first time they've heard the
+[1:26] term nuclear was in the context of waste
+[1:28] and don't even necessarily
+[1:30] correlated with power plants necessarily
+[1:33] just waste from you know manufacturing
+[1:35] or any other byproduct and usually
+[1:38] involves green goo and Infamous yellow
+[1:40] barrels fear these weapons what are you
+[1:43] supposed to do when you see the
+[1:45] Flash and cover Tony knows the bomb can
+[1:49] explode any time of the year day or
+[1:51] night he is ready for it Duck and Cover
+[1:54] had a boy
+[1:56] Tony yes this wall will surely protect
+[1:58] me that flash means act fast so in order
+[2:01] to do this right I want to move from
+[2:02] knowledge to understanding about how
+[2:04] such an incredibly powerful thing can be
+[2:07] harnessed safely for the good of
+[2:09] humanity it's not just power it's
+[2:11] something that a lot of people just
+[2:13] don't understand if people were
+[2:15] approaching it logically they would be
+[2:17] afraid of the sun they would be afraid
+[2:19] of solar power because the sun can cause
+[2:21] Burns and skin cancer which makes about
+[2:24] as much sense as people being afraid of
+[2:26] nuclear so I think an appropriate place
+[2:28] to start is the first place which is
+[2:30] funny because the sun's a fusion reactor
+[2:32] and sunburn is a form of radiation burn
+[2:35] that ever happened ebr1 the world's
+[2:38] first nuclear power plant how did it
+[2:40] work we're going to figure that out
+[2:42] today and we're that one was a weird one
+[2:45] to gain an understanding of nuclear
+[2:47] power that's what I want to do with this
+[2:49] deep dive series we're going to see
+[2:51] people handling nuclear waste we're
+[2:53] going to me this long-haired guy that's
+[2:55] glass blowing to measure temperatures
+[2:56] inside nuclear reactors we're going to
+[2:58] meet people that make this stuff happen
+[3:01] and they're interesting and they're
+[3:02] smart and they're compelling and I'm
+[3:04] excited so you know even everyone I've
+[3:07] met working within the nuclear industry
+[3:09] has generally been passionate about what
+[3:12] they do um there's a lot of different
+[3:15] jobs from technicians to operators to
+[3:18] Engineers to people that work in the
+[3:20] medical field to operations managers to
+[3:24] people that have nuclear experience and
+[3:27] are using them in other Industries such
+[3:30] as uh in oil and gas but there always
+[3:32] seems to be a certain spark in passion
+[3:34] I've noticed because it's a very
+[3:36] specialized field you kind of have to be
+[3:39] a little out there and interested in
+[3:42] weird things in order to get really into
+[3:44] it cuz every position in nuclear seems
+[3:47] to take a lot more education and
+[3:50] experience requirement than that same
+[3:53] position in a different field like take
+[3:56] a plan operator for instance plan
+[3:58] operator at say chemical plant or an oil
+[4:02] refinery or something like that can get
+[4:06] qualified in a matter of weeks but a
+[4:09] full journeyman plan operator at a
+[4:11] nuclear power plant it's can take the
+[4:13] better part of a year if not a couple of
+[4:16] years depending on how they schedule you
+[4:18] know the classes and getting qualified
+[4:20] each individual watch station and doing
+[4:23] all the different maintenances that all
+[4:25] the different operations and maintenance
+[4:27] that can only be scheduled certain times
+[4:29] s a year so it's definitely quirky and
+[4:33] extremely nerdy which is why it's
+[4:34] amazing here we go this is the first
+[4:36] video of many of the nuclear power Deep
+[4:39] dive series here on smarter every day so
+[4:41] make sure you're subscribed maybe even
+[4:42] sign up for the email list because these
+[4:45] videos are incredible I don't know if
+[4:47] you know this but there are 17
+[4:49] Department of energy National Labs all
+[4:50] throughout the country here in America
+[4:52] and these places do all kinds of
+[4:54] incredible research that's going to help
+[4:56] us have a new clean power future and I'm
+[4:58] really excited about that to get started
+[5:00] let's go to a very interesting place if
+[5:03] you want to learn about nuclear reactors
+[5:05] the best place to do it is out here in
+[5:08] the middle of Idaho at a place called
+[5:10] Idaho National Laboratory let's go get
+[5:14] smarter every day and learn about
+[5:16] nuclear
+[5:17] [Music]
+[5:21] power so about an hour outside of Idaho
+[5:24] Falls Idaho there's a building that was
+[5:26] made in the ' 50s this is the home of
+[5:29] EBR
+[5:30] experimental breeder reactor 1 so I've
+[5:32] never actually been there but it's it's
+[5:35] fun cuz they turned an old reactor into
+[5:38] basically a tourist attraction which is
+[5:39] nice and I went inside and met Andrew
+[5:41] who's going to show us all about how
+[5:43] ebr1 worked okay here we are at ebr1 and
+[5:47] this is Andrew hello folks you're going
+[5:49] to walk us around right yeah I suppose
+[5:51] so I'm not sure did you have any
+[5:53] specific questions for me do you want to
+[5:54] just okay I could I could tell at a
+[5:56] glance he's he's the right kind of crazy
+[5:59] nuclear guy yeah he's he's going to be a
+[6:01] good guy look around and take a look at
+[6:03] everything yes I do EBR what does the
+[6:06] EBR stand for so that's experimental
+[6:08] breeder reactor 1 we had breeder piles
+[6:11] before this but they weren't technically
+[6:13] reactors this is the first real breeder
+[6:14] reactor what is a breeder reactor what
+[6:17] does that mean ultimately a breeder
+[6:18] reactor is taking uranium 238 bombarding
+[6:21] it with fast neutrons to produce
+[6:22] plutonium 239 okay don't freak out I
+[6:25] know in the context of this specific
+[6:27] reactor yes um there's other way there
+[6:29] are other reactions that could do
+[6:31] something similar so the thorium
+[6:33] reactors for instance thorium 232
+[6:36] absorbs a neutron then under go a couple
+[6:38] of beta decays and becomes uranium 233
+[6:42] which is the active fle ingredient but
+[6:45] uranium to plutonium is the most common
+[6:48] one and it can happen in nonbreeder
+[6:50] reactors as well but for it to be
+[6:52] considered a breeder reactor you need to
+[6:55] make more than what you consume at the
+[6:57] nuclear power plant I worked at uranium
+[6:59] 238 was still bombarded with fast
+[7:02] neutrons and turned into plutonium 239
+[7:06] but fast neutrons only consisted of a
+[7:09] small portion of the reaction and it
+[7:12] wasn't enough to sustain a cycle it's
+[7:15] enough to extend a fuel cycle but not to
+[7:17] sustain it by itself there was a lot of
+[7:19] words but we are totally going to
+[7:21] understand what he just said is taking
+[7:23] uranium 238 bombarding it with fast
+[7:25] neutrons to produce plutonium 239 okay
+[7:28] don't freak out I know there was a lot
+[7:29] of words but we are totally going to
+[7:32] understand what he just said okay let's
+[7:33] see him break it down it's best to start
+[7:35] upstairs let's do it I'm following you
+[7:37] awesome by the way I mean this place was
+[7:39] built in 2 years which is truly
+[7:42] incredible I like that it looks like an
+[7:44] old school fire station now or something
+[7:47] I always joke with people who come
+[7:48] through that I'm not sure that we could
+[7:50] build a shed in 2 years nowadays let
+[7:51] alone a whole reactor by the way I just
+[7:53] went to the restroom a minute ago and it
+[7:55] just looks
+[7:57] cool because you can I'm sorry I'm going
+[7:59] to do this hopefully no one's in there
+[8:01] you can like
+[8:03] see like all of Idaho Wilderness out
+[8:07] there it looks awesome good spot to do
+[8:10] something experimental it's just a cool
+[8:13] place so the fonts are great love it I
+[8:17] think we'll probably start in here just
+[8:19] to get a bit of a rundown of things all
+[8:21] right so this diagram helps me explain
+[8:23] breeding just a little bit there are two
+[8:25] isotopes of uranium that occur naturally
+[8:28] 235 and 23 8 uranium 235 is what's
+[8:32] useful to us in a reactor that's an
+[8:34] unstable item 235 occurs naturally but
+[8:37] it only has a halflife of about 250
+[8:40] million years and considering the Earth
+[8:43] is well over 4 billion years a lot of
+[8:45] the natural 238 has decayed away a lot
+[8:48] of the natural 235 has decayed away
+[8:51] compare that to 238 that has a half life
+[8:53] of 5 billion years so a lot of it's
+[8:56] still here you can break it apart and
+[8:58] harness the energy from that breaking
+[9:00] unfortunately 99.3% of uranium is 238
+[9:04] which is too stable to be split but you
+[9:07] can use it to make plutonium so what you
+[9:09] have to do is separate the 235 from the
+[9:12] 238 until you've got a concentrated
+[9:14] amount and then you can build a breeder
+[9:16] reactor a breeder reactor typically
+[9:18] requires much more enrichment upwards of
+[9:20] 15% compared to the 2 to 5% for a
+[9:24] typical commercial nuclear reactor
+[9:26] that's because it it needs to breed it
+[9:29] needs needs more fast neutrons which
+[9:31] you're just not going to get with the
+[9:32] lower enrichment which is kind of
+[9:34] paradoxical because in breeding you want
+[9:37] to use more plutonium than uranium but
+[9:40] you need all this uranium in order to
+[9:43] get the plutonium now now so you're
+[9:45] you're breeding plutonium so you're
+[9:47] making plutonium and that's what's
+[9:49] actually giving you ultimately the
+[9:51] electricity not in this case so it's a
+[9:53] the uranium 235 is kind of running
+[9:55] double duty it splits in the process of
+[9:58] splitting some of that mass is
+[9:59] transformed directly into heat that's
+[10:02] what we're going to use to make
+[10:03] electricity kind of like a coal burning
+[10:04] plant but it also releases neutrons and
+[10:07] we can use the excess fast neutrons that
+[10:09] aren't needed for splitting extra
+[10:10] uranium to breed plutonium fast neutrons
+[10:13] can split uranium but the probability is
+[10:16] less but you need the fast neutrons to
+[10:18] convert uranium 238 and plutonium 239
+[10:21] another reason for the higher enrichment
+[10:24] nuclear power is intimidating for people
+[10:25] to understand myself included so as a
+[10:28] result of that I I think the reason why
+[10:30] it's so intimidating is because it
+[10:32] requires knowledge based that a lot of
+[10:34] people typically didn't go down that
+[10:36] path I don't necessarily think it's any
+[10:38] more difficult than anything else I've
+[10:41] learned but it's if you didn't have an
+[10:43] interest in it take certain classes then
+[10:46] yeah there's there's a fair bit of uh
+[10:48] prerequisites and hurdles to go over I
+[10:51] have spent a lot of time with flannel
+[10:53] and googly eyes and 3D printing some
+[10:55] stuff and we're going to take a stab at
+[10:58] understanding this okay so so Andrew
+[11:00] said there are two things going on at
+[11:02] ebr1 he said there's Heating and he also
+[11:05] said there's breeding these are two
+[11:06] separate things heating is how we make
+[11:08] the electricity so let's focus on that
+[11:10] right now we'll talk about breeding
+[11:12] later so how does a nuclear power plant
+[11:14] in this case ebr1 make heat let's start
+[11:18] with a very important atom it's uranium
+[11:21] Hot Rocks make water boil basically 235
+[11:25] and in this little example here
+[11:29] the neutrons are blue I want to
+[11:31] introduce you to our hero this is a fast
+[11:34] Neutron I like that he made the uh
+[11:36] nucleus look all op longy and when you
+[11:38] see this fast Neutron I want you to
+[11:40] think of
+[11:42] this it's so silly this is what makes
+[11:46] nuclear power possible well their energy
+[11:49] is over one Mega electron volts which in
+[11:52] pure speed figures out to a few
+[11:55] percentage points of the speed of life
+[11:57] so we've got this fast Neutron we
+[11:59] hitting uranium 235 now one thing to
+[12:02] remember about uranium 235 is it's about
+[12:05] 7% of all the uranium in the environment
+[12:08] the rest of it 90 what is it 99.3% those
+[12:12] are all different isotopes of uranium so
+[12:15] when this fast Neutron hits uranium 235
+[12:18] it's not like a billiard ball
+[12:20] ballistically like blowing up all the
+[12:22] protons and neutrons it's a different
+[12:24] thing it fundamentally changes the
+[12:27] nature of this atom and it's no longer
+[12:29] uranium 235 it turns in to uranium 236
+[12:34] now it does yes uranium 236 does exist
+[12:38] not for very long but it does I've got
+[12:40] these different color googly eyes to
+[12:42] represent the fact that uranium 236 is a
+[12:45] little bit different it's spicy so
+[12:48] uranium 236 really deep on the periodic
+[12:50] table there's a lot of forces at work it
+[12:52] doesn't want to hold itself together
+[12:54] well yeah you got a whole bunch of
+[12:56] positive charges right there it's going
+[12:57] to want to repel each other that's
+[12:59] actually why when you get to these
+[13:01] heavier elements they have a lot more
+[13:03] neutrons than they do protons because
+[13:05] the neutrons can act as somewhat of a
+[13:09] barrier and allow for the strong nuclear
+[13:11] F Force to hold the atom together rather
+[13:14] than it being you know pushed away by
+[13:17] electric forces the kolum force there's
+[13:20] a few other factors one is just simply
+[13:22] geometry I actually like that he stacked
+[13:25] a whole bunch of them on top of each
+[13:26] other because it isn't this nice little
+[13:29] round perfectly symmetrical Neutron
+[13:34] proton distribution it does get to a
+[13:36] point at least for Uranium 235 where
+[13:40] it's stable I mean not technically not
+[13:42] 100% stable but something with a
+[13:44] halflife of hundreds of millions a years
+[13:48] that's pretty stable in the grand scheme
+[13:50] of things that are radioactive but I
+[13:53] like that he just kind of stacked them
+[13:55] all on top of each other that's uh
+[13:57] that's funnier and more realistic it's
+[13:59] not as stable as uranium 235 so this
+[14:02] exists for a very short amount of time
+[14:04] and then something interesting happens
+[14:06] it actually splits this is fision it
+[14:09] splits the atom into two new atoms this
+[14:13] is not a chemical reaction this is
+[14:16] Vision we are splitting that atom into
+[14:18] two new atoms and they're very surprised
+[14:20] to exist of course they are different
+[14:23] atoms we've got Krypton and we've got
+[14:25] barium note that that's just one
+[14:28] instance of f
+[14:29] it doesn't always split into Krypton and
+[14:33] barium every single time it's a
+[14:35] distribution looks like this nuclear
+[14:38] Engineers call this the Dolly Parton
+[14:40] curve for highly scientific reasons of
+[14:43] course and you can see for Uranium
+[14:46] 235 the red lines it's got peaks of
+[14:50] things with atomic mass of 95 and things
+[14:53] with atomic mass of about
+[14:55] 135 and it's a spread and it's different
+[14:58] depending on what you're f
+[14:59] you see for plutonium 239 it's a little
+[15:02] different okay so these new atoms exist
+[15:04] but the act of splitting that atom has a
+[15:07] byproduct that's very very important and
+[15:10] that is heat so I'm going to add heat to
+[15:12] the board here so we've created two new
+[15:15] atoms and we've created all this heat
+[15:17] and um if we're clever we can use that
+[15:20] heat to create this is great for anyone
+[15:24] any introductory to Nuclear Physics High
+[15:28] School Middle School even electricity
+[15:31] but there's another thing that happens
+[15:32] as well and it's going to take me just a
+[15:33] second to get all my heat on the board
+[15:35] here so we these new atoms we've got all
+[15:38] this heat but there's something else
+[15:40] that happens we actually create three
+[15:43] new Fast neutrons or I guess they kick
+[15:45] off of the fion so you got these fast
+[15:48] neutrons go and they do start out as
+[15:50] fast neutrons they can be slowed down
+[15:53] but this EBR doesn't do that it it wants
+[15:56] them fast but in a commercial nuclear
+[15:59] reactor today water is going to slow
+[16:02] down the neutrons so they increase the
+[16:04] probability of fision with more uranium
+[16:07] 235 so that's why you can get away with
+[16:10] less enrichment off into space we
+[16:13] they're just flying off so everything
+[16:16] you see on the board here was in that
+[16:18] uranium 235 atom when it was hit by one
+[16:22] fast Neutron this also all happened in
+[16:24] less than a fraction of a second so if
+[16:26] you think about it we can think of that
+[16:28] uranium 35 atom almost like a
+[16:30] spring-loaded mouse trap it's got
+[16:32] potential energy and it's stored up and
+[16:34] it's even got these three extra fast
+[16:36] neutrons over here and and when you when
+[16:39] you hit it it'll spring off and it'll do
+[16:41] crazy things so if we think about that
+[16:43] and then we cleverly arrange a bunch
+[16:46] more uranium 235 atoms out here around
+[16:51] that initial fision event then we can do
+[16:54] a really cool thing with that fast
+[16:56] Neutron that's kicking off the splitting
+[16:57] of the atom it can go over here and if
+[16:59] there's another u235 atom in the
+[17:01] proximity it can slap it and Trigger it
+[17:05] and then you create this that's actually
+[17:07] a better analogy than I was expecting um
+[17:10] okay yeah so that's what it is there a
+[17:13] whole bunch of mouse traps sitting on
+[17:15] the planet for billions of years and yet
+[17:18] no intelligent life figured out how to
+[17:22] activate these mouse traps and I also
+[17:24] like because a fast Neutron it's less
+[17:27] likely to effect to basically get caught
+[17:29] by the mouse strap which is why a
+[17:30] thermal one one that's slowed down it's
+[17:33] easier to hit your target which is again
+[17:35] why you need more uranium 235 cuz
+[17:37] there's basically a lot more mouse traps
+[17:39] in there that it could possibly interact
+[17:41] with that's the thing when you're
+[17:42] operating with fast neutrons you need to
+[17:45] set out a lot more traps to catch the
+[17:47] faster animal this whole thing all over
+[17:49] again creating heat and three more fast
+[17:56] neutrons so by cleverly yes and by by
+[17:59] counting the number of Wiis from each
+[18:01] Vision event and whether it's going up
+[18:03] on down if the number of wi noises you
+[18:06] hear is the same then you can say your
+[18:08] reactor is
+[18:11] critical arranging you two 35 atoms
+[18:14] around each other scientists and
+[18:15] Engineers can create more fast neutrons
+[18:18] from one fast Neutron triggering a u235
+[18:22] atom it's almost like a bunch of mouse
+[18:23] traps ready to go and if you cleverly
+[18:25] arrange them you can create feet at rate
+[18:29] that you want so by controlling the
+[18:31] proximity or the probability of the
+[18:32] interaction of these fast neutrons with
+[18:35] these other u35 atoms scientists and
+[18:38] Engineers can control how much heat is
+[18:40] created in the reactor and it just looks
+[18:43] like a game of Scrabble that's also why
+[18:46] enrichment typically isn't uniform in a
+[18:49] reactor cuz you're trying to make
+[18:51] something uniform and perfect which
+[18:54] would only work if the reactor is in the
+[18:56] shape of a sphere and you made spherical
+[18:58] shells which are a pain to engineer but
+[19:01] no Scrabble board and with fuel
+[19:03] assemblies that look like this arranged
+[19:05] in a cylinder it's just why you got to
+[19:07] vary it a bit to achieve a more uniform
+[19:09] and optimized heat profile and radiation
+[19:13] profile which is amazing and we're going
+[19:14] to learn more from Andrew as we learn
+[19:16] more about the plant but I have some
+[19:18] more felt stuff later that has electric
+[19:20] motors attached to the board and I think
+[19:22] you're electric felt What's your deal
+[19:24] Andrew are you he's going to use the
+[19:25] felt to generate static electricity this
+[19:28] guy also like electure room I've never
+[19:29] seen any of his videos before a student
+[19:32] what are you what What's your deal man I
+[19:33] got to know so I'm a mechanical
+[19:35] engineering student I just have a deep
+[19:37] love of History so I okay so's he's a
+[19:39] mechanical guy all right cool wanted to
+[19:41] work out here get some public where I
+[19:43] went to school um at Georgia Tech uh the
+[19:46] nuclear engineering program was actually
+[19:49] underneath the uh mechanical engineering
+[19:51] program because a lot of the uh
+[19:53] thermodynamics Hydraulics fluid dynamics
+[19:56] classes I took were or prerequisites to
+[20:00] some of the more um Advanced reactor
+[20:02] Theory classes so it makes sense that
+[20:05] it's relatively easy to transition from
+[20:07] mechanical to nuclear Outreach before
+[20:09] I'm stuck behind a desk you're not going
+[20:11] to be stuck behind a desk being a
+[20:13] mechanical engineer you're going to be
+[20:15] you can be it just depends on what kind
+[20:17] of job you want but you don't you don't
+[20:19] have to be stuck behind a desk at all
+[20:21] building awesome things man like
+[20:23] reactors that's true I'm more meant just
+[20:26] I get to talk to people in interface of
+[20:27] the public while I'm here cuz there's so
+[20:29] many misconceptions around this Tech
+[20:30] he's very good at that he has the voice
+[20:32] for it the knowledge for it and I don't
+[20:35] know just something about the presence
+[20:36] for I mean like I said I could tell
+[20:37] right at a glance that he was he was
+[20:39] going to be a good guy technology and
+[20:41] its safety but this is the first reactor
+[20:43] ever really made to produce electricity
+[20:46] and it has a bunch of inbuilt safety
+[20:48] features that most people wouldn't have
+[20:49] even expected is this how ebr1 worked
+[20:52] yeah essentially so so three interfacing
+[20:55] Loops
+[20:56] reactor and then that's that's liquid
+[20:59] going through there yeah it's a notice
+[21:02] it's not pressurized liquid metal it's a
+[21:04] bit unique compared to most modern
+[21:06] designs we used a mixture of sodium and
+[21:08] potassium it's a liquid metal tic which
+[21:10] means if you get the right alloy it has
+[21:12] a lower melting point than either of the
+[21:14] base elements in this case like Mercury
+[21:16] it's liquid at room temperature they had
+[21:18] to use a liquid metal because water
+[21:20] absorbs and slows down neutrons and they
+[21:22] needed fast neutrons to produce
+[21:23] plutonium so they had to find a way to
+[21:25] make the liquid metal work and that's
+[21:27] why the system looks a bit Weir
+[21:29] technically it usually goes like from
+[21:31] here to here yep yeah and and you don't
+[21:33] have this Loop right here and
+[21:35] technically to make this function you
+[21:37] wouldn't even need this middle Loop but
+[21:39] it's there for a pretty good reason if
+[21:41] you were ever to have a breach between
+[21:43] these two pipe systems that allow the
+[21:44] two coolants to mix you'd get a pretty
+[21:46] big explosion the alkaline liquid metal
+[21:49] will basically rip the the hydrogen off
+[21:52] the oxygen in the H2O so you do get an
+[21:54] explosive reaction yes sodium is very
+[21:56] reactive they would not want that to be
+[21:58] highly radioactive so by splitting up
+[22:00] the liquid metal Loops this way the
+[22:02] highly radioactive coolant is
+[22:03] sequestered in this first Loop that very
+[22:05] well said I mean yeah you're basically
+[22:07] having another wall of liquid metal
+[22:10] that's getting less Neutron dose because
+[22:13] you double the distance from your Source
+[22:15] the dose is going down by a factor of
+[22:17] four and when Neutron in interact with
+[22:21] metal they can activate them basically
+[22:25] the sodium absorbs the neutron then
+[22:27] becomes radioactive sodium and that's
+[22:30] one of the disadvantages of using liquid
+[22:32] metal in general but they have a second
+[22:35] layer of less radioactive liquid metal
+[22:38] because it's with it being separated by
+[22:41] not only distance but a heat exchanger
+[22:44] so shielding as well not to mention
+[22:46] metal itself acts as a form of shielding
+[22:49] though against neutrons less so but
+[22:52] still the point is the intermediate Loop
+[22:54] you see here is significantly less
+[22:56] radioactive than the primary Loop one
+[22:58] level of safety there's a second level
+[23:01] that exists in the secondary heat
+[23:02] exchanger we'll talk about that
+[23:03] downstairs all right Andrew did a great
+[23:05] job of explaining everything but
+[23:06] selfishly I just wanted to build it and
+[23:08] play with it to understand it better so
+[23:10] that's what we're going to do the the
+[23:11] first thing I want to talk about is the
+[23:12] fact that they use Liquid Metal I like
+[23:13] his attit that's a pretty big deal so I
+[23:16] purchased some gallium which is a room
+[23:18] temperature liquid metal that thanks for
+[23:21] not just playing with uh with Mercury
+[23:23] like that I mean you don't want to drink
+[23:25] that stuff but it isn't Mercury and it's
+[23:27] also not reactive like just taking
+[23:31] liquid sodium or liquid pottassium or
+[23:33] God forbid something like cesium you can
+[23:35] just buy and play with it's really fun
+[23:37] to see a Metal Flow like a liquid but
+[23:40] why did they do that that's a really
+[23:42] strange design choice so the fast
+[23:44] neutrons when they kick off of a uranium
+[23:46] 235 I mean the short answer is you want
+[23:49] good thermal conductivity but you don't
+[23:51] want to moderate the neutrons in this
+[23:53] particular design whereas you just use
+[23:56] water in a commercial nuclear power
+[23:58] plants that's another advantage of just
+[24:00] pressurized water reactors is you don't
+[24:03] have to there's less engineering
+[24:05] involved less complexity Adam those
+[24:07] things are going
+[24:09] 14,000 kilomet per second very very fast
+[24:12] so yeah small percentage of the speed of
+[24:15] light the thing about fast neutrons is
+[24:17] when they go through water they slow
+[24:19] down so and by the way that 14,000
+[24:22] number that that I think that figures
+[24:24] out to right at 1 million electron volts
+[24:27] for a sense of scale a thermal Neutron
+[24:29] or a not fast Neutron is less than one
+[24:33] electron volt and they do have a range
+[24:35] so there's probably a speed the speed
+[24:38] range is I'm going to be on the order of
+[24:40] in kilometers per second itbe 5,000 to
+[24:44] 30,000 but a lot of them are probably
+[24:46] going to be centered around one Mega
+[24:47] electron volt if you have just water
+[24:50] like this there's a bunch of hydrogen
+[24:52] atoms in there and that fast Neutron
+[24:54] will interact with them and it'll slow
+[24:55] down to 2
+[24:57] km/s that's not good if you want to use
+[24:59] this not sure where he's getting that
+[25:01] from there's nothing magical about 2 km/
+[25:05] second I mean yeah it'll slow down to
+[25:07] that and then it'll slow down in fision
+[25:10] as a breeder reactor which is what they
+[25:12] wanted to do so there's this other
+[25:14] material called Knack sodium and
+[25:16] potassium you can see how it gets its
+[25:18] name right here na for sodium k for
+[25:20] potassium Knack is notator refer to the
+[25:25] fast neutrons and I don't know why cuz
+[25:27] that's hilarious just zip through this
+[25:30] and it's also a really good conductor of
+[25:32] heat so it makes an ideal liquid to
+[25:34] transfer heat away from the reactor so
+[25:37] the first two Loops in ebr1 were Knack
+[25:40] and the third Loop was water now just
+[25:43] like Andrew said that first Loop is
+[25:46] isolated from the second Loop so that if
+[25:49] you did have oh I just realized he
+[25:51] actually filled them up I thought it was
+[25:53] just another felt thing that's that's
+[25:55] awesome Knack come in contact with water
+[25:58] because that doesn't work well it'll
+[25:59] explode if that happens if you have an
+[26:01] explosion you don't want it to be a
+[26:03] radioactive explosion so you isolate all
+[26:06] the radioactive stuff over here in Loop
+[26:07] one and then uh well let's just see how
+[26:10] do we get one thing they're going to
+[26:11] have to look at is they're going to need
+[26:13] to have radi there's also going to need
+[26:15] to have more radiation monitoring just
+[26:18] in that intermediate Loop because you
+[26:20] want to see if you have a tube leak from
+[26:22] your from primary to intermediate and
+[26:25] then you're still going to want
+[26:26] radiation monitoring at the final the uh
+[26:30] the secondary Loop to monitor for what
+[26:33] would be a double tube leak now I'm not
+[26:35] saying it's bad to have three Loops I
+[26:38] mean it overall is a good choice just to
+[26:40] minimize that risk but you're just it's
+[26:43] just going to be that much more
+[26:45] expensive compared to say one that uses
+[26:49] water as your coolant and a moderator
+[26:51] and isn't a fast reactor at all from the
+[26:54] reactor all the way over there so let's
+[26:56] look inside of our Loops here you see
+[26:58] there's our reactor uh that's just a
+[27:00] heat exchanger uh that's a heat
+[27:02] exchanger with some steam in it okay so
+[27:04] the other disadvantage of this is the
+[27:06] Heat's got to be transferred all much
+[27:09] further and while um Knack I'm going to
+[27:13] call it knack now is a better heat
+[27:15] conductor than water it's still you're
+[27:18] using more neck and it's still going to
+[27:20] lose a little bit of heat as it goes
+[27:22] through that intermediate Loop that
+[27:24] being said liquid metal is a better at
+[27:27] natural convection so these little pumps
+[27:30] if the those were to fail it's going to
+[27:32] circulate faster than the water loop if
+[27:35] it was to fail I've done drills and
+[27:37] coold downs in a pressurized water
+[27:40] reactor using natural circulation it's a
+[27:43] lot slower the loop Transit time in a
+[27:45] primary Loop is usually on the order of
+[27:48] 10 seconds but that's with a powerful
+[27:50] reactor coolant pump if something were
+[27:52] to happen to your pump it's much slower
+[27:55] and the reactor is just takes that much
+[27:57] longer to respond your 10 seconds is
+[27:59] going to turn into 20 minutes not saying
+[28:01] it isn't safe it's just going to be a
+[28:03] slow cool down let's let's look at how
+[28:05] this works so I've got this little setup
+[28:07] here I've got a little distribution
+[28:08] panel so I can turn things on and off
+[28:10] I've got a bunch of motors and stuff
+[28:12] behind the board there I'm going to show
+[28:14] you how this works so first of all let's
+[28:16] turn our reactor on I'm going to take
+[28:18] this and move it up and we'll understand
+[28:20] why that turns the reactor on later so
+[28:24] our reactor is now running and he's
+[28:26] simulating with is he supposed to
+[28:27] simulate with withd drawing control rods
+[28:29] we are creating heat inside the reactor
+[28:33] the problem is if we just keep making
+[28:35] heat over and over and over never do
+[28:37] anything with it it'll just sit there
+[28:38] and melt everything down so we have to
+[28:41] move the heat away from the reactor I
+[28:43] mean continuous heat input with zero
+[28:45] heat removal sure I guess if he was
+[28:48] talking about if this was some isolated
+[28:50] closed loop it'll heat up and whether or
+[28:53] not you'd melt down or the system would
+[28:54] over pressurize that's debatable depends
+[28:58] how you designed it and the way we do
+[29:01] that is with Knack so we're going to
+[29:03] turn this little pump on here and we're
+[29:05] going to pump Knack through the system
+[29:08] through this heat exchanger so that gets
+[29:10] us to the second Loop so the interface
+[29:13] between Loop one in Loop two is
+[29:15] basically a pipe within a pipe that's a
+[29:18] heat exchanger so they're mechanically
+[29:20] isolated from a fluid pers but they're
+[29:23] not thermally isolated they're actually
+[29:24] thermally coupled pipe within a pipe
+[29:27] that's a heat exchanger and once we get
+[29:28] here we can just simply turn on another
+[29:31] pump here and we note that they're
+[29:33] thermally coupled but not hydraulically
+[29:35] coupled so you're not getting your
+[29:37] radioactive primary Loop into your
+[29:39] intermediate Loop or if you do you have
+[29:41] a leak you can pump the heat over to the
+[29:43] third Loop now the third Loop is uh
+[29:46] important because we have water in there
+[29:49] and when you heat I like that he's
+[29:51] intentionally using smaller heat lines
+[29:53] cuz heat does go down as it's got to be
+[29:55] transferred through this whole thing
+[29:57] it's it's a good conductor but not an
+[29:59] absolute perfect conductor water past a
+[30:02] certain point as you know you make Steam
+[30:05] that steam can be converted to
+[30:07] mechanical Power so we're going to take
+[30:10] thermal power move it all the way down
+[30:12] and convert it to mechanical Power note
+[30:15] that the second that the intermediate or
+[30:17] secondary Loop have nothing nuclear
+[30:21] about them I mean I guess you can argue
+[30:23] the intermediate loop as as a buffer
+[30:25] because it's a nuclear plant but the
+[30:27] secondary Loop the water loop that's
+[30:29] been around for couple hundred years by
+[30:32] activating this turbine right here so at
+[30:35] that point right there we can use that
+[30:37] to turn a generator and all kinds of
+[30:39] things like that and as this okay on the
+[30:40] note of the turban pronunciation he says
+[30:43] it the same way that I do so he must be
+[30:45] from the same part he must be from a
+[30:47] similar part of the world as me I've
+[30:48] noticed there's been a few discussions
+[30:50] in the comments on a turbine versus
+[30:53] turbine they're both acceptable by the
+[30:55] way steam goes through the turbine it
+[30:57] loses energy and we uh we can condense
+[31:00] it back into water and we can send it
+[31:03] back into the loop we can just use this
+[31:05] Loop right here over and over and over
+[31:08] and if we hook a generator up right
+[31:10] there we can actually create electricity
+[31:13] so that's what we're going to do right
+[31:14] now let's hook know that if you didn't
+[31:16] have a generator the turbine would just
+[31:18] have a bypass that would send that steam
+[31:20] back to the condenser and any system
+[31:23] like this whether it be a nuclear plant
+[31:25] or a coal plant or a natural gas plant
+[31:28] their condenser would be designed to
+[31:30] accommodate a full um a full load reject
+[31:33] from the grid and the condenser could
+[31:36] take all of the excess steam that would
+[31:38] be sent there when you pump the brakes
+[31:41] without any issue up our uh Boop let's
+[31:45] just hook up those wires and there we
+[31:47] have it light we have done it we have
+[31:49] created the world's first nuclear power
+[31:52] plant we've gone from nuclear power
+[31:55] thermal energy all the way to Electric
+[31:58] this is the world's first nuclear power
+[32:01] plant ebr1 and remember this is a note
+[32:04] that he says power plant there have been
+[32:05] several reactors before some
+[32:07] deliberately designed just to make
+[32:10] plutonium for weapons say during the
+[32:12] Manhattan Project but this one makes
+[32:14] electricity fast reactor there's two
+[32:17] types of reactors a fast reactor which
+[32:19] uses fast neutrons or a thermal reactor
+[32:22] which uses a moderator which slows down
+[32:25] the neutrons that's not what ebr1 was
+[32:27] and the reason they wanted a fast
+[32:29] reactor is because of the breeding
+[32:31] process which we'll learn more about
+[32:33] later from and now that we know how all
+[32:36] this works let's go learn how they
+[32:37] controlled it all right let's take a
+[32:39] look at the control room next let's see
+[32:42] how I love your tour style Andrew it's
+[32:45] great you've refined it haven't you yeah
+[32:47] I've had a bit of practice out
+[32:49] here all right oh look at this just
+[32:51] control room Yep this is the control
+[32:53] room is this where originally this is
+[32:55] the original control room yeah
+[32:57] essentially everything's in here is
+[32:59] original there are a couple of pipe
+[33:00] systems I've noticed throughout the
+[33:01] building that changed as they updated
+[33:03] the reactor core but that's basically it
+[33:05] everything else is in the position it
+[33:07] had started in the ' 50s so primary
+[33:09] coolant was metal yep right all this
+[33:13] these are these are measuring the
+[33:15] temperature and I love these I like the
+[33:18] gauges are nice and big um in control
+[33:21] room the control room I worked at still
+[33:24] had a bunch of analog stuff even that
+[33:26] paper chart recorder right there when I
+[33:29] first hired in we had one more of those
+[33:32] and then it was retired which was
+[33:34] actually what logged what step the uh
+[33:36] control rods were at and I got qualified
+[33:39] as a senior reactor operator in the
+[33:41] 2010s so yeah and this is from the
+[33:45] 1950s we now granted we had a lot more
+[33:48] computers and we had the computer
+[33:49] equivalent of just about everything else
+[33:52] but don't underestimate the analog
+[33:54] gauges CU they will actually respond
+[33:57] slightly faster because they're analog
+[34:00] there's no lag for a computer to try to
+[34:03] calculate something so if you're an
+[34:06] eagle eyee reactor operator and you can
+[34:09] almost see something coming it's
+[34:11] possible for you to pick something up
+[34:13] before the plant computer does
+[34:14] especially in the simulator cuz that's a
+[34:16] video game that has lag associated with
+[34:19] it these paper graphs they measure time
+[34:21] radially so 24 hours is a full circle
+[34:24] and amplitude is measured from inside
+[34:25] out it's so simple and beautiful and it
+[34:28] makes perfect sense if they had to
+[34:29] switch these out every day yeah do you
+[34:31] have any of the old blanks I like how
+[34:33] big they are I don't know if we do or
+[34:34] not I'm sure that they exist somewhere
+[34:36] but I don't have access to them okay so
+[34:38] here is an actual
+[34:41] drawing yeah you can see it a chart
+[34:43] recorder it's pretty cool oh midnight
+[34:45] right there midnight so what time is it
+[34:48] right now it is
+[34:49] 2:30ish so midnight would go 230 so
+[34:52] right
+[34:53] here that that is the temperature at
+[34:56] that time I just don't know how to
+[34:58] measure it okay yeah they're a bit hard
+[35:01] to read but there is something really
+[35:03] nice about these old systems I've had
+[35:05] some old nukes come through and they
+[35:07] tell me that with this sort of very
+[35:09] analog way of recording data it can be
+[35:11] really intuitive for the human brain cuz
+[35:13] you can look at the Circle and see what
+[35:15] portions of the data are larger or
+[35:17] smaller as far as amplitude goes and
+[35:19] read it very quickly again especially
+[35:21] the size yeah and that's good for making
+[35:24] quick U big picture decisions there are
+[35:26] some gauges is and it would be something
+[35:29] like reactor coolant temperature um
+[35:32] obviously reactor power output in
+[35:34] expressed in% or megawatts that would
+[35:38] look at now some of these again would be
+[35:40] computer screens in addition to analog
+[35:43] gauges no unfortunately I can't show you
+[35:46] pictures of that but I can still see it
+[35:49] has the same general design philosophy
+[35:52] in a modern digital system you'll have
+[35:54] maybe a catalog of 10,000 entries for
+[35:56] whatever the amplitude is your recording
+[35:59] yeah and often times that's harder to
+[36:01] understand for the human brain than
+[36:02] looking at something like this you can
+[36:03] pick Trends out a lot quicker with this
+[36:06] okay another thing is a lot of the
+[36:07] important ones are time averaged points
+[36:09] which again underscores that some of
+[36:12] these analog things can get you
+[36:14] information faster this is amazing this
+[36:17] is
+[36:18] incredible oh God those little they like
+[36:22] hand
+[36:24] calibrated and you'll see these notes
+[36:26] all throughout the facility basically
+[36:28] every just looking at the handwriting
+[36:29] style looks very different than any
+[36:31] reactor operator I've seen sometimes I'd
+[36:34] need some to do some deciphering system
+[36:36] they were learning for the first time so
+[36:38] as they figured out how to do it they'd
+[36:39] write notes so that the next person to
+[36:40] do it basically had a baseline to work
+[36:43] from so this is incredible so what
+[36:45] they're doing is they're calibrating so
+[36:48] they they have a an analog measurement
+[36:50] here and tank level in inches and so
+[36:53] this is the curve and so this is how to
+[36:55] read this so if I said I've got 2 amps I
+[36:59] would say 2 amps oh that is 30 3 and
+[37:03] just a basic level indicator yeah
+[37:08] um it just gives it to you that's super
+[37:11] old school and there are some things
+[37:12] that you do that that at a commercial
+[37:16] nuclear power plant you still do whether
+[37:17] it's in amps or if it's an air signal in
+[37:21] PSI and that corresponds to level
+[37:25] temperature valve position what whatever
+[37:28] reactor power there's a one reactor
+[37:30] power if you're at the the intermediate
+[37:33] range detector that it's still given in
+[37:35] amps and of course there's an equivalent
+[37:37] of what percentage power you're at five
+[37:40] uh Ines is how how much fuel is in my
+[37:44] tank or whatever this is in your tank
+[37:46] primary drain
+[37:48] tank okay I appreciate this so much this
+[37:52] is I used to do instrumentation and one
+[37:54] of the first things we would do is we
+[37:55] have to make the Curve for your
+[37:58] instrument and you kind of set the the
+[38:00] low end and the high end and then you
+[38:01] you figure out how it all works I've
+[38:03] never seen that technique and it's
+[38:05] awesome and I like these little operator
+[38:07] AIDS they're just written on the board
+[38:09] like that you see see still see some of
+[38:11] that sort of thing sometime but yeah
+[38:13] making sure that sort of stuff is
+[38:14] calibrated correctly and you know the
+[38:17] right amperage corresponds to the right
+[38:18] number is a pretty big deal because a
+[38:20] lot of these things can feed into things
+[38:23] like automatic reactor trips so you want
+[38:25] to make sure that sort of stuff is
+[38:27] accurate have really good uh Inc text
+[38:30] that's instrumentation and controls and
+[38:33] there's an expression if they try to fix
+[38:35] something and it doesn't work and they
+[38:37] say well let just try and see not I
+[38:40] andc I'm sorry that was a little too
+[38:43] much geeking out there Andrew oh believe
+[38:46] me I'm all for
+[38:48] it that's awesome I like these guys so
+[38:51] then there's one particularly important
+[38:53] button I always like to talk about and
+[38:55] that is of course the scram button if if
+[38:57] I pressed this while the reactor was
+[38:58] operational it would be shut down in
+[39:00] about 4 seconds from the beginning of
+[39:02] these RE 4 seconds um not the best ever
+[39:06] but not awful Chernobyl appar took like
+[39:09] 30 seconds control rods are tested and
+[39:13] at the plan I worked at it was more like
+[39:15] two actor designs they knew they had to
+[39:17] be shut down quickly if the power was
+[39:19] was Rising quicker than they could
+[39:21] really ameliorate it in another sense
+[39:23] this system has two different ways of
+[39:25] scramming one of them would insert the
+[39:28] control rods all the way in it would
+[39:29] slow it down over time and then it was
+[39:31] ready to start up immediately the other
+[39:33] scram system which was I think pulled
+[39:35] from this pulley here would drop the
+[39:37] outside blanket immediately decreasing
+[39:39] the reactivity to zero and that oh like
+[39:41] two different methodologies I was
+[39:43] thinking like two different signals
+[39:44] there probably a handful the plan I
+[39:47] worked at had more than a dozen I would
+[39:49] shut it down immediately the only
+[39:51] problem is they could not start back up
+[39:52] quickly they'd have to go through a
+[39:53] process of making sure the blanket was
+[39:55] good to go took about an hour before
+[39:57] they could fully restart it so that's a
+[39:59] serious scram yep so this is the this is
+[40:02] the more graceful scram and then this is
+[40:06] the uh oh heck that's the we need to
+[40:11] have all of the shutdown margin in the
+[40:13] world sort of thing and take some time
+[40:16] to get rid of there's a version of that
+[40:18] and that's mainly if the regular scram
+[40:20] or reactor trips the term I'm used to it
+[40:23] it means the same thing all control rods
+[40:26] insert immediately imately and the the
+[40:29] equivalent of that at the plant I worked
+[40:31] at was what's known as emergency
+[40:33] boration so boric acid basically liquid
+[40:35] control rods and concentration is kept
+[40:39] anywhere between 1,400 and like 20 parts
+[40:44] per million depending on where you're at
+[40:46] in core life so throughout core life you
+[40:48] gradually dilute it as you use up some
+[40:51] of your react as you use up all of your
+[40:53] reactor fuel because boric acid slows
+[40:57] down the um the fision reaction but
+[41:00] you're using less fuel so unless you
+[41:02] dilute it the reactor is going to shut
+[41:04] itself down eventually but emergency
+[41:07] bortion where if I don't know reactor
+[41:10] trip somehow didn't work which would
+[41:13] require gravity to fail or maybe a
+[41:16] massive earthquake that caused the
+[41:18] control rods to not insert at the proper
+[41:21] angles even an earthquake I don't think
+[41:23] would do that considering how quickly
+[41:25] they would fall but anyway as a backup
+[41:28] boric acid pumps can inject directly
+[41:32] from the boric acid tanks which are kept
+[41:34] at a concentration of over 7,000 parts
+[41:38] per million which is way more than you
+[41:42] would need to um have something that is
+[41:46] shut down to give a sense of scale the
+[41:48] spent fuel pool is kept at a
+[41:50] concentration of 2800 parts per million
+[41:52] which is already way more than enough
+[41:55] let's grab that ring and pull it and it
+[41:57] used to hang down a lot further but kids
+[41:58] thought it was fun to swing on so oh yes
+[42:00] it goes up oh that's interesting and so
+[42:02] it's in the middle of the room so
+[42:03] anybody I've never seen anyone bring
+[42:04] their kids into a control room yep okay
+[42:08] I I could spend too much time in here so
+[42:11] should we go to the next place I could
+[42:13] time to talk about breeding now breeding
+[42:16] is a very special thing we can make
+[42:18] nuclear fuel from nuclear Fuel and it
+[42:22] starts with a uranium 238 atom you
+[42:26] remember when we were talking about
+[42:27] uranium 235 this is about 7% of all when
+[42:31] a uranium 238 atom and a fast Neutron
+[42:35] love each other very much okay maybe not
+[42:37] all the uranium you'll find in the world
+[42:39] whereas uranium 238 is more prevalent
+[42:42] it's about
+[42:44] 99.3% now when we did the fision thing
+[42:46] earlier and we kicked off these little
+[42:48] fast neutrons when a fast Neutron comes
+[42:51] in contact with uranium 238 that creates
+[42:56] uranium 239 you can tell from his eyes
+[43:00] that he's just a little bit spicy right
+[43:02] so the uranium 239 exists for a
+[43:05] while but then about 23 minutes later
+[43:09] give or take we have a really
+[43:11] interesting thing that happens we kick
+[43:13] off an electron the point is this is way
+[43:15] slower than so when you're operating at
+[43:17] steady state it's not like you have to
+[43:19] wait the 23 minutes cuz this is already
+[43:22] happening but the point is this reaction
+[43:25] is far slower than a Vision reaction
+[43:28] where it's fraction of a second and we
+[43:31] have this process called beta Decay that
+[43:33] happens inside the atom some neutrons
+[43:36] and and protons they switch rolls it's
+[43:38] it's kind of strange and then we end up
+[43:40] creating basically uranium 239 is
+[43:44] unstable but it's not nearly as unstable
+[43:47] as
+[43:47] 236 where wants to just split in half
+[43:51] and spit out neutrons it could actually
+[43:53] split into more than two pieces by the
+[43:55] way that's known as turn fision but the
+[43:58] third piece is usually pretty small like
+[43:59] an alpha particle but this one is well I
+[44:03] just need to get a little bit more
+[44:05] sloughed off to be stable so I'm going
+[44:07] to go ahead and beta Decay a couple of
+[44:09] times as a result of this beta Decay
+[44:12] neptunium 239 completely different
+[44:15] element you can tell he's very different
+[44:18] so after this time we have another beta
+[44:21] Decay event that beta Decay event
+[44:24] happens around two to three days later
+[44:27] we kick off one more electron we have
+[44:29] some stuff happen in the nucleus again
+[44:31] and then we create the ultimate spicy
+[44:34] element which is plutonium 239 that so I
+[44:39] guess by spicy he's referring to the
+[44:41] potential energy it releases not how
+[44:43] quickly it decays cuz it is a half life
+[44:46] of over 20,000 years it comes into
+[44:49] existence now the thing about this
+[44:51] process is you're making nuclear fuel
+[44:55] from nuclear Fuel and in fact you can
+[44:58] make more atoms of plutonium 239 than
+[45:01] you put in to begin with of uranium 235
+[45:04] which is a very special trait for a
+[45:06] nuclear reactor to to have so as earlier
+[45:08] this whole process occurs in a
+[45:11] non-breeder reactor and the end result
+[45:14] is towards the end of a fuel cycle
+[45:17] you're fusioning north of 20% plutonium
+[45:21] so you mentioned here plutonium
+[45:25] releases more energy plutonium 239
+[45:27] releases more energy than uranium 235
+[45:30] now reactor power doesn't go up cuz all
+[45:32] the systems keep its steady state at
+[45:35] 100% power but what it does mean is any
+[45:38] changes to reactivity are faster in
+[45:40] order to do all this you have to get a
+[45:42] fast Neutron to hit the nucleus of a
+[45:44] u238 atom so it becomes u239 but that
+[45:48] doesn't happen all the time sometimes
+[45:50] these fast neutrons bounce off and the
+[45:52] engineers and scientists that designed
+[45:54] ebr1 used that to actually run the
+[45:57] reactor it's all a big Monte Carlo
+[45:59] simulation everything with radioactive
+[46:02] decay to Visions to absorption to
+[46:05] moderation to breeding it's all Amman
+[46:07] Carlo it was pretty interesting what
+[46:09] they did let's head out this door and
+[46:11] see the reactor itself
+[46:13] what very close
+[46:16] by this is it
+[46:19] yep Oh and over it doesn't look like
+[46:22] much but this is a relatively small
+[46:25] reactor so right now I wonder if they're
+[46:27] going to have overreactor Bungalows I
+[46:30] like overwater Bungalows which in most
+[46:33] cases an overreactor Bungalow would be
+[46:36] an overwater Bungalow but this one not
+[46:38] the case it'd be an over an over neack
+[46:41] over neack Bungalow standing on the
+[46:44] radiation shield for the reactor I would
+[46:46] call it a containment vessel but
+[46:47] technically they're a bit different
+[46:48] containment vessels are essentially
+[46:50] meant to hold in the products if they
+[46:52] have a meltdown this is just a big
+[46:54] radiation Shield normally okay this I
+[46:57] can definitely tell this guys for real
+[47:00] cuz in most yeah research reactors
+[47:03] experimentals you could use the term
+[47:05] confinement and it wouldn't be wrong to
+[47:08] uh keep certain things in but when I
+[47:11] think of containment it's not just it
+[47:14] won't Escape but it will survive a
+[47:17] thermal and pressure Excursion or I
+[47:20] should just say explosion from the
+[47:21] inside and it's rated for whatever the
+[47:24] energy level of the thing is that you're
+[47:26] trying to contain there'd also be a big
+[47:28] plug right here that would prevent
+[47:29] radiation from coming out of the core
+[47:31] but now that it's been decommissioned
+[47:32] they can safely take that plug out and
+[47:33] let us look inside the core itself is
+[47:36] just below that Machinery we' feed fuel
+[47:38] rods into it through that machinery and
+[47:40] the core is set up using these hexagonal
+[47:42] assemblies the center 7 contain the
+[47:45] uranium 235 that's propagating The Chain
+[47:47] Reaction while the outside ring of he
+[47:49] hexagonal assemblies contains 238 to
+[47:52] breed plutonium that entire if that
+[47:55] entire honeycomb structure was filled up
+[47:58] and 14 ft long that's the length that
+[48:01] would be about the size of one fuel
+[48:04] assembly at the power plant that I
+[48:06] worked at and there were 193 of them
+[48:09] though there were square there's not
+[48:11] uranium in all 10 ft of these rods it's
+[48:13] only in the 8 and 1/2 in heat Zone near
+[48:15] the bottom about a football size Zone
+[48:18] that's where all that reaction would
+[48:19] take place sure for this particular
+[48:21] reactor they operated using about 60 kg
+[48:24] of fuel and that means that there wasn't
+[48:26] enough for it to go critical by itself
+[48:29] that's why this outside breeding blanket
+[48:30] was necessary it acted as essentially a
+[48:33] reflector it's made of 84 bricks of
+[48:35] uranium 238 they're set up in this cup
+[48:38] shape so no moderator but it does have a
+[48:41] reflector now water does also act as a
+[48:43] reflector in a uh at the power plant I
+[48:46] worked at it's exactly what you think it
+[48:48] means things that keeps the neutrons
+[48:51] from escaping the reactor on an elevator
+[48:54] just below the Reactor Core the hyd
+[48:57] elevator would bring that up around the
+[48:58] core when it was ready to turn on it'll
+[49:00] reflect neutrons back inside and give
+[49:02] you enough Neutron flux for the reaction
+[49:04] to occur so we didn't use control rods
+[49:06] for start up and shutdown we used this
+[49:08] for start up and shutdown that blanket
+[49:10] mhm okay remember our now what's
+[49:12] interesting is that the the plant I
+[49:14] worked at we did we use control rods for
+[49:17] start and shut down and definitely shut
+[49:20] down but during startup the reactor
+[49:24] Engineers would just set the rod high
+[49:26] that they would that they wanted or they
+[49:28] knew that we wanted to start the cycle
+[49:30] at and we would just dilute to
+[49:34] criticality so we'd have a higher boric
+[49:36] acid than we'd need we' withdraw the
+[49:38] control rods which added which adds
+[49:40] positive reactivity but not but the
+[49:42] control rods by itself wouldn't be
+[49:44] enough to start it up and then we would
+[49:46] just dilute the boric acid in the
+[49:48] Reactor with Just DE mineralized water
+[49:51] until it reached criticality now we'd
+[49:54] still move control rods when we raised
+[49:57] power but initial criticality which
+[50:00] occurs at less than a thousandth of a
+[50:03] percent power no the main guy and that's
+[50:06] perfectly safe the main thing to stay
+[50:08] away from is when you're below 1% power
+[50:12] do not add positive reactivity which is
+[50:15] ways to increase reactor power more than
+[50:18] one way at a time Bo with all the stuff
+[50:20] on it I'm going to put you on this
+[50:21] tripod right here so we can look at how
+[50:24] to start up and shut down the reactor
+[50:27] all right so here let's check it out so
+[50:28] as we raise the blanket start the
+[50:31] nuclear reaction and to stop the
+[50:33] reaction we just drop the blanket that's
+[50:35] how this works so we have a physical
+[50:38] control now for nuclear power and that's
+[50:41] how they came up with that and to
+[50:43] explain what exactly is going on there
+[50:46] I'm going to have to change out the
+[50:47] board to the other board so let me do
+[50:49] that now okay let's build the reactor
+[50:52] from the top Downs I just got a really
+[50:55] cute Valentine's Day idea you take your
+[50:58] uh u238 felt guy your fast Neutron and
+[51:01] you have them uh cuddle together under
+[51:04] the blanket and then you make a a
+[51:09] 239 so over here on the right this is
+[51:11] the top down view of the reactor the red
+[51:14] is u235 enriched the outside is
+[51:18] u238 okay over here we've got the u235
+[51:21] atom and the u238 so this is like the
+[51:23] conceptual model this is the top down
+[51:25] view of the reactor let's look at how
+[51:27] this works so when we get a vision EV
+[51:30] event from u235 We're kicking off those
+[51:33] three neutrons right those three fast
+[51:35] neutrons we we we they're flying out
+[51:37] here they're going really fast right
+[51:40] sometimes they will interact with the
+[51:42] u238 and you might get breeding so that
+[51:44] by the way the average number of
+[51:45] neutrons from fision is about two and a
+[51:47] half so him showing three is actually
+[51:50] pretty cool cuz a lot of times you only
+[51:51] see the people show two if you look at
+[51:53] it over here that would be leaving u235
+[51:56] and interacting with the u238 atoms out
+[51:58] here in this inner blanket they call it
+[52:00] right so when it does that sometimes
+[52:02] it'll create plutonium sometimes it'll
+[52:05] bounce it back into the u235 to sustain
+[52:08] the fision reaction however because of
+[52:11] the arrangement sometimes these these
+[52:13] neutrons they don't hit anything and
+[52:15] they just keep going that's what the
+[52:17] blanket is for if we were to put a
+[52:19] neutron mirror let's think about it like
+[52:21] that right there and on the top down
+[52:23] view like that then this is what what
+[52:26] happens so if the fast Neutron flies it
+[52:30] misses the u238 and it keeps going and
+[52:32] it hits this big wall of u238 atoms
+[52:36] right these bricks of u238 it hits this
+[52:39] wall it reflects then it will bounce
+[52:42] back and that it will also moderate it a
+[52:45] bit too which is why water is a good
+[52:48] moderator and reflector it's not a
+[52:50] perfectly elastic Collision increases
+[52:53] the statistical probability that it's
+[52:55] going to hit a you 235 atom so your
+[52:58] chances of sustaining a fision reaction
+[53:01] goes way up because you're getting two
+[53:03] shots with those neutrons right well
+[53:05] maybe not two because some of them just
+[53:06] keep going but you get the idea so it
+[53:08] leaves the inner core it goes past the
+[53:11] inner breeding blanket which is cooled
+[53:13] by liquid metal Knack if you recall and
+[53:16] then it goes out to the outer breeding
+[53:18] blanket and then it sometimes will
+[53:20] bounce back into the core that's why
+[53:23] applying like if I if I did this then
+[53:25] it's very un likely that is going to
+[53:27] bounce back but if I did this then we're
+[53:29] going to bounce neutrons back into the
+[53:30] core that's why raising and lowering the
+[53:33] breeding blanket is so important and
+[53:35] that's why they could turn on and off
+[53:37] the reaction if they balance the amount
+[53:39] of u238 and where it is and how many
+[53:41] neutrons can go we they can just flip a
+[53:43] switch and turn on or off the reactor
+[53:47] which is fascinating so that would come
+[53:48] up and down yep originally they had it
+[53:51] set up so it could only be fully up or
+[53:53] fully down but they realized that that
+[53:55] wasn't ideal so they added in some
+[53:57] hydraulic Control Systems so you can get
+[53:58] more fine-tuning and this is also where
+[54:00] our control rods would go into so we did
+[54:02] have eight control rods but they'd go
+[54:04] into the outside blanket for fine tuning
+[54:06] as the reactivity of these rods
+[54:07] decreases over the 9-month lifespan
+[54:10] they'd pull the control rods so they
+[54:11] could get the same power out so the
+[54:12] outer blanket would move up and down yes
+[54:15] that's the same principle with the whole
+[54:17] uh boric acid dilution and the power
+[54:20] plant I worked at now what's interesting
+[54:23] is that had such an impact control rods
+[54:25] were kept at at pretty much the same
+[54:27] height in entire fuel cycle like you
+[54:29] might start out with the outermost bank
+[54:32] at 230 steps and end up at 245 steps
+[54:37] after an 18 to 24 month cycle but the
+[54:40] main reason why you mov rods in that
+[54:42] reactor was to change the axial flux
+[54:46] distribution so the reactor is
+[54:48] cylindrical and what axial flux means is
+[54:52] whether reactor is being is whether
+[54:54] reactor power is being reduced at more
+[54:57] at the top of the core versus the bottom
+[54:59] of the core because it's not symmetrical
+[55:02] so control rods since they a rod that
+[55:04] comes in and blocks a certain percentage
+[55:07] of neutrons would have a pretty
+[55:09] significant impact on axial flux sir and
+[55:12] if it comes up what happens if you bring
+[55:15] it up it'll increase reactivity until
+[55:17] eventually you reach criticality and the
+[55:19] reaction starts because it's reflecting
+[55:21] neutrons back in towards the fuel yep
+[55:23] and this is also breeding plutonium
+[55:25] that's why it was made of UR uranium 238
+[55:27] okay so you have to lift it in order for
+[55:30] it to activate and so gravity is your
+[55:33] friend yep and that's why our scram
+[55:35] system works in a incredibly simple way
+[55:37] when they scram this facility rather a
+[55:39] good engineering principle is try to
+[55:42] avoid designing systems where gravity is
+[55:45] not your friend because you're going to
+[55:46] have to deal with it then dropping
+[55:48] control rods into the core which is how
+[55:49] it works for almost all modern
+[55:51] facilities it'll empty the hydraulic
+[55:52] systems that hold the breeding blanket
+[55:54] up and drop that down into the basement
+[55:56] so it just opens a valve yep okay and
+[55:59] that would shut it down in about 4
+[56:00] seconds but it would take an hour to
+[56:02] restart if they scrammed it that way
+[56:04] that's why they had two separate scram
+[56:05] systems are these act an hour to restart
+[56:09] so could you restart a commercial
+[56:11] nuclear power plant in an hour no could
+[56:15] you physically do it uh within an hour
+[56:19] you might if it's an uncomplicated
+[56:21] reactor trip where nothing breaks or
+[56:23] anything you'll finish your reactor trip
+[56:26] resp response procedure But ultimately
+[56:29] investigation find out why the reactor
+[56:32] tripped um getting permissions from
+[56:35] management team engineering team
+[56:41] recommendations depending on what caused
+[56:43] it you might there might be some
+[56:46] regulatory approval involved I'd say a
+[56:48] quick restart is couple of days for a
+[56:51] commercial nuclear power plant and oh
+[56:53] and that's because you got to coordinate
+[56:54] it with the grid and everything sinking
+[56:56] a400 megawatt generator onto the grid is
+[57:01] it takes a little bit of coordination
+[57:02] not not a ton but the point is you're
+[57:05] not restarting it within an hour ual
+[57:07] fuel Rod assemblies I think these are
+[57:09] just mockup assemblies and rods but they
+[57:11] are all exactly the size of The
+[57:14] Originals that's cool that makes sense
+[57:17] and was there was fluid in there I'm
+[57:19] assuming was there water not water so
+[57:21] this would be the liquid metal cool part
+[57:22] of the system right up here on top under
+[57:25] the plug there would be a layer of argon
+[57:27] gas that would prevent oxygen from ever
+[57:29] getting down into the coolant it could
+[57:31] ignite the coolant if it comes into
+[57:32] contact with air due to the oxygen y so
+[57:35] this would be filled with argon and
+[57:36] there's argon and a couple of other
+[57:38] systems that we'll see as well is argon
+[57:40] heavier than air yes significantly we
+[57:42] use argon for similar purposes at the
+[57:45] power plant that I worked at believe its
+[57:47] density is like 1.4 thata air yeah I
+[57:50] believe so and for the case of argon it
+[57:53] acts essentially as a noble gas that
+[57:56] completely non-reactive that way you
+[57:57] won't have anything reactive come into
+[57:59] contact with a cool in that's awesome
+[58:01] that's cool where to now Andrew all
+[58:04] right let's go take a look at the
+[58:05] generator where they powered the first
+[58:07] light bulbs to ever be powered using
+[58:08] nuclear energy look at this that's not
+[58:11] actually true right now is it not
+[58:13] anymore so that was true at the time
+[58:15] though right yeah and it was also a huge
+[58:17] point of Pride to the men working here
+[58:19] it's important to remember also calling
+[58:20] it Atomic power this very 50s that they
+[58:22] had just come from the Manhattan Project
+[58:24] meaning their work had recently been
+[58:25] used in Japan to kill thousands of
+[58:27] civilians at Hiroshima and Nagasaki
+[58:29] whether or not it was the right choice
+[58:31] to drop that bomb is not something that
+[58:32] I ever pretend to know or tell people
+[58:34] that's not really something I can decide
+[58:36] cuz I wasn't there at the time come on
+[58:37] Andre I'm put all that on you part of
+[58:39] this video but really they cared about
+[58:41] producing power they knew maybe talk
+[58:43] about that in a different video this
+[58:44] could be an energy future for the world
+[58:46] and it mattered to them that they were
+[58:47] on the other side of that coin that sign
+[58:49] was a point of Pride because of that
+[58:51] from what I understand they would never
+[58:52] turn that sign on unless the reactor was
+[58:54] producing electricity shut that off
+[58:56] before they shut the reactor down every
+[58:58] night they really did care about that
+[58:59] being true taking a breath they cared
+[59:01] about it that's awesome okay there we go
+[59:03] it was almost like plow shares you're
+[59:05] familiar with the verse in the Bible
+[59:07] beating their swords in the plow shares
+[59:09] yes have you heard of that swords to
+[59:10] plow shares yeah yeah theow Shar project
+[59:13] and so uh yeah that was a whole wa is he
+[59:16] talking about using nukes to dig holes a
+[59:18] whole different thing for people that's
+[59:20] great I see what he did there a whole
+[59:22] different thing also a topic for another
+[59:24] video
+[59:26] all right next we'll head out to the
+[59:27] generator so a reactor only has one job
+[59:30] in the case of ebr1 it's got two to
+[59:32] produce both heat and plutonium through
+[59:36] our heat exchange system we boil water
+[59:38] we send the superheated steam up through
+[59:39] the back of this turbine to spin it up
+[59:41] then through this gear box the generator
+[59:42] is spun up even faster to produce but
+[59:44] yet at the same time very familiar
+[59:46] electricity on the the gear box yes sir
+[59:50] okay on the 20th of December 1951 for
+[59:53] the first time they had all their
+[59:54] systems in place they had been turning
+[59:56] on the reactor since about August but
+[59:58] they were finally ready to make
+[59:59] electricity on that first day Dr Walter
+[1:00:02] zin the lead for the project wanted to
+[1:00:04] start small so he just strung up four
+[1:00:06] 300 W light bulbs connected those to the
+[1:00:09] generator when they turned the reactor
+[1:00:10] on for the first time to produce
+[1:00:12] electricity using uranium for the first
+[1:00:13] time they just powered on four light
+[1:00:15] bulbs the next day they connected it to
+[1:00:17] the rest of the facility and it would
+[1:00:19] power the whole building going forward
+[1:00:21] that's amazing but this was the moment
+[1:00:23] yep is this a photo of the moment yep
+[1:00:26] really afterwards Reed Cameron thought
+[1:00:28] that they needed to commemorate the
+[1:00:30] occasion so he got out a ladder and some
+[1:00:32] chalk he wrote this exerpt up on the
+[1:00:34] wall and everybody signed their names
+[1:00:35] underneath it to commemorate the event
+[1:00:37] that's the original yep they encased it
+[1:00:40] pretty soon after they signed
+[1:00:42] electricity was first generated here
+[1:00:43] from atomic energy on December 20th 1951
+[1:00:46] on December 21st 1951 all the electrical
+[1:00:48] power in the building was supplied uh
+[1:00:51] from atomic energy those present and
+[1:00:54] those are all the people that parti
+[1:00:56] mhm Jolly signed a few days later he was
+[1:00:59] the local
+[1:01:01] janitor very official I'll still see see
+[1:01:04] things that like the old part of a
+[1:01:06] nuclear power plant where like some of
+[1:01:07] the construction guys signed their names
+[1:01:09] I'm sure that's pretty common in any
+[1:01:11] facility when it was built for the first
+[1:01:13] time Jolly did yep that's the name on
+[1:01:15] the bottom there but I think everybody
+[1:01:16] else signed that first day so that is a
+[1:01:19] moment what is the picture so Reed
+[1:01:22] thought it looked kind of boring so he
+[1:01:24] got back up there he drew the car
+[1:01:25] character blowing air on top nobody
+[1:01:27] knows exactly what it is literature and
+[1:01:30] some of the Memoirs from The Men Who
+[1:01:33] worked here is that they they figure
+[1:01:34] it's the devil blowing air creating
+[1:01:37] energy and I was thinking Somebody went
+[1:01:39] to Purdue and he was a boiling maker
+[1:01:41] personally it kind of seems like their
+[1:01:43] way of saying this thing that's been
+[1:01:45] used as a horrible weapon can also be
+[1:01:46] used to create power but I can't
+[1:01:48] attribute that to anything in specific
+[1:01:50] that's more of a me thing that's awesome
+[1:01:52] so this would have been powered with
+[1:01:54] water so where are the heat exchangers
+[1:01:56] that take the heat out of the liquid
+[1:01:58] metal and turn into water we'll see
+[1:01:59] those next they're right below us okay
+[1:02:01] let's do it that makes you guys are
+[1:02:02] filling up a lot of people visiting even
+[1:02:03] where the reactor was there it gets
+[1:02:05] pretty busy around this time normally
+[1:02:06] does it
+[1:02:08] really so through this door here is the
+[1:02:11] secondary heat exchanger it might seem
+[1:02:13] like an awfully big system for 45 Kow
+[1:02:16] worth of electricity but that's because
+[1:02:18] it's a safe design not a spatially
+[1:02:20] efficient design it's a pipe within a
+[1:02:22] pipe heat exchanger the innermost pipe
+[1:02:24] carries the liquid metal coolant from
+[1:02:26] the middleman loop around that is a pipe
+[1:02:28] fi with argon so so they're calling the
+[1:02:31] intermediate Loop part of the secondary
+[1:02:32] I guess that kind of makes sense I've
+[1:02:34] just been calling it the intermediate
+[1:02:36] Loop gas the totally noble non-reactive
+[1:02:38] gas we've talked about before then
+[1:02:40] around that is the pipe carrying water
+[1:02:41] to be heated boiled and sent up to the
+[1:02:43] turbines so the heat has to go through
+[1:02:44] the Argon yep that's why it's so big cuz
+[1:02:47] argon's not particularly conductive but
+[1:02:49] the argon's there for a good reason if
+[1:02:51] you do have a pipe breach on either but
+[1:02:53] argon's good cuz it's not reactive and
+[1:02:55] and you want it to be and you want
+[1:02:57] something heavier than air side you
+[1:03:00] don't want the coolants to come into
+[1:03:02] well to mix that will cause an explosion
+[1:03:04] so instead they'll only be able to mix
+[1:03:06] with argon which is completely
+[1:03:07] non-reactive that's why you have the
+[1:03:09] jacket between those two layers so I
+[1:03:11] always stop here just for a moment
+[1:03:13] there's not too much to see in here but
+[1:03:15] this is the primary coolant Loop feeding
+[1:03:16] coolant all the radiation signs just say
+[1:03:18] special instructions on there right from
+[1:03:20] the reactor and I do like to note the
+[1:03:22] thickness of this wall a lot of people
+[1:03:24] have the misconception that these early
+[1:03:26] nuclear scientists would have received
+[1:03:27] high doses of radiation working at these
+[1:03:30] plants that was true for some
+[1:03:32] experiments that they operated but not
+[1:03:33] for the plant itself this wall is 4T
+[1:03:36] thick to act as gamma radiation
+[1:03:37] shielding they knew based on studies
+[1:03:39] they've been doing in Japan that they
+[1:03:41] had to shield from that radiation and
+[1:03:42] you need a minimum of 4 ft of water or
+[1:03:44] highdensity concrete or 3 ft of lead to
+[1:03:46] mitigate those effects that's why this
+[1:03:48] wall is so thick so that is for Neutron
+[1:03:52] dose um which is going to be the most
+[1:03:56] penetrative even more so than gamma
+[1:03:58] radiation gamma you're probably good at
+[1:04:00] like a foot but Neutron dense material
+[1:04:04] hydrogenous such as concrete that is why
+[1:04:08] containment buildings at nuclear power
+[1:04:10] plants are so thick and that's concrete
+[1:04:13] oh yeah those are not concrete excuse me
+[1:04:15] those are not cinder block bricks
+[1:04:16] they're concrete bricks yeah it's solid
+[1:04:18] okay so this right to my left is The
+[1:04:20] Cask that would allow us to pull spent
+[1:04:22] fuel rods out of the reactor it's a lead
+[1:04:24] lined container that helps trap the
+[1:04:26] radiation within the tank on the back of
+[1:04:28] it fills it with argon so that when they
+[1:04:30] pull the fuel rods there's no Oxygen
+[1:04:32] interacting with the liquid metal
+[1:04:33] coolant they'd have to pull it one rod
+[1:04:36] at a time so it was a pretty lengthy
+[1:04:37] process so they would put something down
+[1:04:40] in there grab a rod and pull it out yeah
+[1:04:42] so basically they'd take this 10 ton
+[1:04:44] crane above us in the corner they'd
+[1:04:46] hoist this Cask up on top of the reactor
+[1:04:48] and it would sit on this plug but this
+[1:04:50] and that's basically how
+[1:04:52] refueling still works today specialized
+[1:04:55] crane the difference is everything is
+[1:04:58] being done underwater and these guys are
+[1:05:01] up on a Bridge operating the crane and
+[1:05:03] you need very specialized crane
+[1:05:07] operators to do this and one person in
+[1:05:09] here is someone from the local site with
+[1:05:12] a senior reactor operator license I
+[1:05:15] could have done this job but the crane
+[1:05:17] operator is that's basically what they
+[1:05:20] do they go they go to nuclear power
+[1:05:23] plants when they're shut down and when
+[1:05:24] they're done with one out they find a
+[1:05:27] site in another part of the world that
+[1:05:29] needs to be refueled it's one of those
+[1:05:31] jobs where you're quite well compensated
+[1:05:33] but you don't see home very often be
+[1:05:35] upstairs where the hole in the reactor
+[1:05:36] we saw is which is right up there they'd
+[1:05:38] be able to rotate this plug and then
+[1:05:40] through these three hatches they could
+[1:05:42] gain access to to the different parts of
+[1:05:43] the reactor and pull just a single Rod
+[1:05:46] out at a time that's cool once they have
+[1:05:48] the reactor close up the bottom of the
+[1:05:50] cask and move the rest of or move the
+[1:05:52] whole Cask for cleaning and storage and
+[1:05:54] so they could just store the rods they
+[1:05:55] had to store the rods the daughter
+[1:05:57] products within them when you take this
+[1:05:58] big atom of uranium and break it in half
+[1:06:01] those two daughter products are unstable
+[1:06:03] when they break down they don't just
+[1:06:04] release radiation they also release heat
+[1:06:06] so you have to store that's what's known
+[1:06:08] as decay heat and it decays fairly
+[1:06:10] quickly like with the matter of seconds
+[1:06:12] you're at but a small fraction of full
+[1:06:14] power thing is though you see here after
+[1:06:17] 10 days it's .16 megawatt or or 160
+[1:06:22] times more energy or 160 times more
+[1:06:25] power than a typical household microwave
+[1:06:27] so that Heat's got to go somewhere and
+[1:06:29] needs to be managed by a spent fuel
+[1:06:32] cooling system for then before you can
+[1:06:33] ever do work on them that way they have
+[1:06:35] time to cool oh wow so there's a lot of
+[1:06:37] thermal capacity there oh yeah fuel
+[1:06:40] rods is this where they would store them
+[1:06:43] this is where they would store the fuel
+[1:06:44] rods before they went into the reactor
+[1:06:46] so the Vault here might make it seem
+[1:06:48] like you needed a bunch of shielding
+[1:06:49] really the vaults just to prevent
+[1:06:51] anybody from Gaining access that they're
+[1:06:52] not supposed to and for accountability
+[1:06:55] at the time we were shipping all of our
+[1:06:57] uranium from Africa the military wasn't
+[1:06:59] certain that we'd be able to continue
+[1:07:01] those shipments so they kept very tight
+[1:07:04] track of essentially every ounce of
+[1:07:06] uranium we'd bring it here from Hanford
+[1:07:08] we'd weigh it before it went into the
+[1:07:10] Vault If We Ever Needed let's say 3 lbs
+[1:07:12] of replacement fuel we'd have to weigh
+[1:07:14] it very carefully before we took it out
+[1:07:15] of the Vault so this kind of helps us
+[1:07:17] keep track of all the uranium that we're
+[1:07:19] using so new fuel is not hazardous
+[1:07:23] really I mean because the uranium is
+[1:07:26] encased in cladding it's you're not
+[1:07:28] going to be touching it uranium by
+[1:07:30] itself is only really an internal Hazard
+[1:07:32] it's the fision products after the fuel
+[1:07:35] has been used that are hazardous and
+[1:07:38] what's known as highlevel waste but
+[1:07:41] brand new fuel that's never been
+[1:07:43] visioned before you can touch it without
+[1:07:46] much PPE I've touched it before wearing
+[1:07:48] gloves and the gloves is mainly to
+[1:07:51] protect the fuel more than for
+[1:07:52] protecting you at that point but you
+[1:07:54] they could just store the the actual
+[1:07:56] rods out in the open like that yeah you
+[1:07:57] don't need any special shielding for
+[1:07:59] natural uranium this is concentrated 235
+[1:08:01] so it's not natural in the sense that
+[1:08:03] it's pulled right out of the ground but
+[1:08:05] this hasn't started visioning which
+[1:08:07] means almost all the radiation it
+[1:08:09] produces in is in the form of alpha
+[1:08:11] particles which will be stopped by your
+[1:08:12] skin you'd have to breathe this uranium
+[1:08:15] in or swallow it for it to cause you
+[1:08:16] cancer just don't eat the uranium so you
+[1:08:19] keep it in a secret vault to protect
+[1:08:21] people from eating the
+[1:08:22] uranium that's awesome and at that point
+[1:08:25] you've got other issues cuz it's a heavy
+[1:08:27] toxic metal it's pretty benign in this
+[1:08:29] form yeah if if you were to eat uranium
+[1:08:32] um the amount of damage that it does to
+[1:08:35] you from the radiation versus the
+[1:08:37] chemical toxicity is about even there's
+[1:08:40] been a few studies done on this some
+[1:08:42] kind of lean towards one versus the
+[1:08:44] other just but it kind of just depends
+[1:08:45] how sensitive you are just don't eat
+[1:08:47] uranium the reason you have to be so
+[1:08:49] much more careful once we pull it out of
+[1:08:51] the reactor is because of those daughter
+[1:08:53] products when you take that big atom and
+[1:08:54] split in
+[1:08:55] inability will it to relase radiation as
+[1:08:58] it breaks down that's the more dangerous
+[1:08:59] form of radiation we have to be careful
+[1:09:01] about Andrew have you so it's not
+[1:09:04] natural in the sense that it's pulled
+[1:09:06] right out of the ground but this hasn't
+[1:09:08] started visioning that big atom and
+[1:09:10] split it in half it's instability will
+[1:09:11] cause it to release radiation as it
+[1:09:13] breaks down that's the more dangerous
+[1:09:15] form of radiation we have to be careful
+[1:09:16] about Andrew have you memorize this or
+[1:09:20] are you just are you just shooting from
+[1:09:21] the hip right now a bit of both it's not
+[1:09:23] my exact tour schedule but but you you
+[1:09:26] you actually know this stuff he just
+[1:09:27] knows the stuff yeah and you love it
+[1:09:30] great oh of course okay great that's
+[1:09:32] awesome all right I mean this facility
+[1:09:34] really is the perfect mixture of
+[1:09:36] engineering and history for me my two
+[1:09:37] biggest passions so I love this place he
+[1:09:41] talks like a historian too which is
+[1:09:43] great that's that's such a good
+[1:09:44] combination I've actually my best
+[1:09:46] subject in high school was actually
+[1:09:49] history not math or science not that I
+[1:09:51] did bad in math and science but my best
+[1:09:54] subject was history which was
+[1:09:55] interesting it's awesome dude thanks so
+[1:09:58] much for the recommendation on this
+[1:09:59] video I really appreciate it and thanks
+[1:10:02] so much for watching I'll see you next
+[1:10:03] time

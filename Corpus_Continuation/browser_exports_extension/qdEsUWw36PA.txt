@@ -1,0 +1,2093 @@
+YouTube transcript
+Video ID: qdEsUWw36PA
+Language: en
+Captions: auto-generated
+Retrieved with: youtube-transcript-api (caption track, not the browser transcript panel)
+Tracks: en(asr)
+
+[0:01] foreign
+[0:03] [Music]
+[0:05] good evening all of you respected ins
+[0:09] members and Friends
+[0:11] I am once again delighted to welcome you
+[0:13] all to today's webinar
+[0:15] and
+[0:17] and I have I have particularly received
+[0:20] a lot of good Rich feedback from the
+[0:22] viewers
+[0:23] both online viewers and offline viewers
+[0:26] regarding the ins webinars for its
+[0:28] content and coverage of wide range of
+[0:30] topics of current interest
+[0:33] encouraged by this the committee endures
+[0:35] to keep this activity very regular for
+[0:38] the benefit of online viewers and for
+[0:40] those who view our YouTube channel
+[0:43] on our ins website
+[0:46] today's speaker is our own member Dr RK
+[0:49] Singh Ram Kumar Singh has been
+[0:52] distinguished scientists who has made
+[0:54] lasting impact on varied Fields through
+[0:57] his expertise
+[0:59] I'm sure you all remember him for his
+[1:01] high-end work on the modeling of tsunami
+[1:05] and stabilia containment model for limit
+[1:09] loads
+[1:10] on highness and on my own behalf I
+[1:14] welcome you sir to our today's webinar
+[1:16] on this very important topic of any
+[1:20] hazard assessment of Indian Coastal
+[1:22] nuclear power plants and other
+[1:24] facilities
+[1:25] I sincerely thank him for agreeing
+[1:28] for my request and give a talk
+[1:32] he could not say no to me because he is
+[1:34] my first colleague in the office and my
+[1:37] Guru in many ways
+[1:39] we have worked together in whole number
+[1:41] seven on some projects and also on some
+[1:43] International meets
+[1:46] this is an important topic for us no
+[1:48] doubt we know how devastating it was in
+[1:51] our eastern coast in 2004 much before
+[1:55] the famous uh Fukushima in Japan
+[1:59] numerical modeling of tsunami is still
+[2:01] an open challenge especially when it
+[2:04] comes to estimating their forces in
+[2:06] their tsunami
+[2:07] show interaction
+[2:09] we'll do the modeling in one day today
+[2:11] using shallow water equations to assess
+[2:14] the propagation of tsunami in deep
+[2:16] oceans
+[2:17] though this is while established now and
+[2:20] matured there are many challenges and
+[2:23] the impact of tsunami on austure
+[2:25] structures is to be estimated
+[2:30] namely the fluid equation namely the
+[2:32] Novia stock equation is widely used for
+[2:35] the by the researchers there are no
+[2:37] efforts to model the combination of
+[2:39] earthquake and tsunami to simulate the
+[2:42] large scale Dynamics in Open Sea to
+[2:44] though there are many challenges to
+[2:46] couple these two all this calls for a
+[2:49] high-end computation refined grid and
+[2:52] real-time assessment using multi-scale
+[2:54] modeling
+[2:56] with the advancement in this field of
+[2:58] computation
+[2:59] I think it may be possible to model and
+[3:02] run
+[3:03] the tsunami model even on a laptop
+[3:07] so
+[3:08] Dr Singh is going to talk to us on more
+[3:11] of all this so therefore I invite him to
+[3:14] Market presentation I would request our
+[3:17] president trusty SK
+[3:20] and thank you to give his opening
+[3:22] tomorrow
+[3:24] thank you very much
+[3:28] and I welcome Dr Singh
+[3:32] my old colleague
+[3:35] taking up the topic which is very
+[3:38] important
+[3:39] it was not known because
+[3:42] congratulations importance and Analysis
+[3:45] has thrown up
+[3:46] a lot of work seem to have been done in
+[3:49] the direction to understand and how
+[3:52] should it be handled
+[3:53] I'm acting um people will be learning
+[3:56] more from this lecture welcome
+[4:00] thank you sir
+[4:02] I hope
+[4:04] formally introduce our speaker today but
+[4:06] then uh it's really not required but to
+[4:10] keep
+[4:11] the records in place it is YouTube
+[4:14] people will be seeing this YouTube many
+[4:17] many years to come down so so the record
+[4:20] whoever listens to our YouTube I have to
+[4:22] read out this resume
+[4:25] Dr Ram Kumar Singh distinguished
+[4:27] scientist has been associated with the
+[4:29] Department of atomic energy
+[4:32] as Raja Ramana fellow former associate
+[4:35] director rddg and head RSD in BARC he
+[4:40] has worked on Indian national Indian
+[4:42] nuclear and power reactors and research
+[4:46] reactor or development and safety
+[4:48] assessment
+[4:49] with a team of nuclear engineers and
+[4:51] scientists for structural mechanics
+[4:52] thermal Hydraulics reliability and
+[4:55] safety evaluation of nuclear reactors
+[4:58] and other facilities for the design and
+[5:00] design Beyond design basis accidents and
+[5:03] other strategic applications
+[5:05] a significant number of plant projects
+[5:07] have been executed under his Supervision
+[5:09] in addition to the collaborative
+[5:10] projects with academic and research
+[5:12] institutions
+[5:13] he has successfully coordinated standard
+[5:16] problem in round robin exercises backed
+[5:18] up with mega scale indigenous
+[5:20] experimental programs supported with
+[5:22] computational experimental studies
+[5:24] related to nuclear reactor and safety
+[5:27] problems
+[5:28] we are kissing has a
+[5:30] guided a large number of phries and
+[5:33] mtech students in iits and iscs and hbni
+[5:37] Dr Singh has been recognized as a senior
+[5:39] professor in HB and I and both and post
+[5:42] Superior innovation has served as
+[5:44] visiting professor of IIT roorkee IIT
+[5:47] Mumbai IIT Bombay he continues to
+[5:51] provide his services to the Department
+[5:52] of atomic energy and aerb as expert
+[5:55] consultant on concurrent nuclear safety
+[5:58] issues and activities related to
+[6:00] revision of ARB codes and standards
+[6:03] besides mentoring young Engineers Dr
+[6:06] Singh Is actively engaged in National
+[6:08] scientific and Technical committees I
+[6:11] have expert for review of projects of
+[6:13] relevance and importance
+[6:15] Dr Singh is a fellow of Indian National
+[6:17] Academy of engineering and and a member
+[6:21] of Indian nuclear Society Indian
+[6:23] association for computational mechanics
+[6:25] and Indian Society for heat and mass
+[6:27] transfer he is a recipient of the Dae
+[6:31] homie Baba Science and Technology award
+[6:33] in 2007 2011 and more than three group
+[6:38] achievements award
+[6:40] but he has published The 117
+[6:42] International in he has published into
+[6:44] 117 International journals
+[6:47] hey yeah he has eight books he has
+[6:50] published in 241 International
+[6:53] 101 National Conference 33 BRC report
+[6:57] nine restricted reports uh including the
+[7:01] one uh where he worked with the an
+[7:05] Institute in culture in Germany so this
+[7:08] is the very enviable perfume of uh Dr
+[7:12] Singh so it is now my pleasure to invite
+[7:15] him to review uh start his presentation
+[7:18] Dr Singh you can start your application
+[7:21] thank you Dr Rama Rao I hope I am
+[7:24] audible to all the audience yes yes
+[7:26] thank you and first of all I thank Dr
+[7:30] Rama Rao and
+[7:32] the Indian nuclear Society
+[7:34] the president
+[7:37] indianapolisab and all the familiar
+[7:41] senior colleagues who are present here
+[7:44] uh
+[7:45] Mr sanat Kumar and Mr Dharma
+[7:49] and others
+[7:50] so
+[7:52] I will start this presentation tsunami
+[7:55] hazard assessment of Indian Coastal
+[7:58] nuclear power plants and other
+[7:59] facilities where many many
+[8:03] organizations have contributed because
+[8:05] this exercise we did for the Indian
+[8:08] national warning system to start with
+[8:10] following the 2004 tsunami event
+[8:13] so immediately there was a requirement
+[8:15] National requirement to have the
+[8:17] national tsunami warning system in place
+[8:19] that was being managed by IMD and
+[8:22] Ministry of earth science and since BRC
+[8:25] was doing some modeling work so we were
+[8:28] called up to identify the sensor
+[8:31] locations for the warning system and I
+[8:33] will give some details about that this
+[8:36] was followed by the you know evaluation
+[8:38] of the various Coastal sites and as you
+[8:42] may recall in 2004 tsunami event the
+[8:45] kalpakkam site got inundated along with
+[8:49] the colonies and other areas and there
+[8:51] were some tragic events
+[8:52] and also there were requirements to
+[8:56] evaluate and
+[8:57] look upon the various Coastal facilities
+[9:01] which we are coming up in various
+[9:04] parts of the
+[9:07] India particularly the
+[9:11] postal sites
+[9:17] flight is not moving
+[9:20] uh okay yeah so so now
+[9:25] following this 2004 event of tsunami and
+[9:29] 2011 Fukushima event
+[9:32] there was an importance attached to the
+[9:34] extreme events in addition to the
+[9:37] conventional requirements of core
+[9:38] pooling in the reactor safety so that
+[9:40] was one new challenge that was thrown up
+[9:43] to the uh thermal Heritage people and in
+[9:47] a
+[9:48] addition to the Decay heat removal other
+[9:51] issues where they are like the effective
+[9:53] hydrogen
+[9:55] management
+[9:56] that was to be ensured following large
+[9:59] earthquakes tsunami flooding and fire in
+[10:02] case of station blackout
+[10:04] there is a MIT report that describes the
+[10:09] various
+[10:11] considerations
+[10:12] like emergency power following the
+[10:14] Beyond design basis external event then
+[10:17] emergency response in case of the Beyond
+[10:20] design basis external events then
+[10:22] importance of containment was attached
+[10:24] not only for the internal event but also
+[10:26] for the external event then hydrogen
+[10:29] management spent fuel pool and all this
+[10:32] has to be done with regard to the
+[10:34] specific plant sighting and the layout
+[10:37] now in this case there was a requirement
+[10:40] to have the multi-disciplinary approach
+[10:44] for solving this problem unlike the
+[10:47] conventional thermal Hydraulics where
+[10:48] people were only looking at the reactor
+[10:51] core and all these first areas
+[10:53] subsequently were addressed at BRC and
+[10:57] following
+[10:58] that many many participants joined from
+[11:01] the npcil and the atomic energy
+[11:03] regulatory board so basically thermody
+[11:06] structural mechanic with a strong link
+[11:08] to the seismic and geological
+[11:10] engineering combustion and fire
+[11:13] engineering environmental dispersion
+[11:14] problem all these became very very
+[11:17] prominent areas of work and besides all
+[11:19] this if the plant has to operate there
+[11:22] has to be a Sound Engineering practice
+[11:25] now this everybody knows this 26
+[11:28] December 2004 tsunami event
+[11:32] this caused the problem of indentation
+[11:34] in the nuclear facility at the kalpakka
+[11:37] match reactor and also the bhavani site
+[11:41] where the contentment raft was being
+[11:43] constructed that also got affected along
+[11:46] with the neighboring Township area
+[11:49] the Safety Research Institute and the IG
+[11:52] card they started this on-site data
+[11:54] collection because immediately after
+[11:56] this 26 December the following day 27
+[11:59] December they started collecting the
+[12:01] data of the inundation and the
+[12:04] foreign
+[12:08] was taken up by them and also some
+[12:13] modeling activities started and as I
+[12:15] mentioned BRC was asked to participate
+[12:18] in the tsunami National warning system
+[12:20] because that time this it was a national
+[12:23] requirement to have a national warning
+[12:25] system before that even 2004 there was
+[12:28] no warning system only some Tide gauges
+[12:31] were there to monitor the tides sea
+[12:33] tides
+[12:34] so there was a backup of the in-house
+[12:37] code development and the associated
+[12:40] numerical activities numerical modeling
+[12:42] activities
+[12:44] following this participation in the
+[12:46] National warning system we also looked
+[12:48] upon the various da facilities and Main
+[12:51] importance was attached to the existing
+[12:53] site kalpakkam then on the west coast
+[12:56] tarapur side because on the west coast
+[12:59] as we know there is a 1945 event in
+[13:02] makran 8.1 magnitude earthquake and also
+[13:05] the vizag site was upcoming so all these
+[13:08] three sites were evaluated for the local
+[13:11] inundation mapping besides that also all
+[13:14] over the Indian coast they did some
+[13:17] survey and from the model we could get
+[13:20] some data for the upcoming nuclear power
+[13:23] plants which are still in the pipeline
+[13:26] like the
+[13:32] and so on
+[13:34] so basically as I mentioned that this
+[13:37] was a new interdisciplinary area that
+[13:39] emerged and which was important for the
+[13:42] tsunami considerations and later on this
+[13:44] was also effectively utilized for the
+[13:46] thermal discharge problem environmental
+[13:48] dispersions and so on
+[13:50] and we could get good support from the
+[13:53] npcil aerb and recently now a new
+[13:56] standard is coming in airb where many of
+[13:58] these requirements are in place
+[14:00] so we started this work in 2005 with an
+[14:04] in-house code development as Dr ramara
+[14:08] already mentioned the naval stop
+[14:10] equation but a lot of simplifications
+[14:12] are required because
+[14:14] you know the size of the problem is very
+[14:16] very huge means thousands of kilometers
+[14:19] are too you know simulated so whether
+[14:22] one should go for a one dimensional or
+[14:24] two dimensional or three dimensional
+[14:26] problem so I will just give some flare
+[14:28] of it so we are basically this
+[14:30] continuity and momentum equation then we
+[14:33] have this
+[14:34] free surface
+[14:36] boundary condition for transportation of
+[14:38] the gravity wave then somewhere the
+[14:41] boundaries have to be truncated because
+[14:43] as such this is a global tsunami of
+[14:45] course nowadays with the national
+[14:47] warning system they have Global models
+[14:49] where they simulate everything but then
+[14:51] it takes lot of time and particularly as
+[14:54] the tsunami is progressing one has to
+[14:56] focus on the local area
+[14:58] so for from that consideration you have
+[15:00] to curtail certain boundaries and that
+[15:03] is known as the summer field radiation
+[15:06] boundary condition or the non deflective
+[15:08] bonding and that means the tsunami way
+[15:09] which is going it will just go out it
+[15:11] will not reflect back since that area is
+[15:14] of Interest so we are only limiting to
+[15:16] that and of course there is a coupling
+[15:18] of the seabed as the
+[15:20] some main earthquakes happen then in
+[15:23] that case there is a upliftment of the
+[15:25] sea bottom and that has to be coupled
+[15:27] with the ground acceleration data so the
+[15:29] equation number five takes care of that
+[15:32] so we started this work and at that time
+[15:35] only the
+[15:37] tsunami wave arrival time and the height
+[15:39] that were available through the various
+[15:42] site surveys by the scientific Community
+[15:43] many of the IIT professors the IMD the
+[15:47] ministry of earth science they
+[15:48] participated and these data were
+[15:50] available so we could predict this
+[15:52] arrival time and be wave height at
+[15:54] different locations like the Sri Lankan
+[15:58] Coast or the South Indian coast the
+[16:01] effectively and in comparison with the
+[16:03] reported studies
+[16:05] then in the model we had also these
+[16:08] small islands like Andaman and nicobar
+[16:10] and there also we could predict the
+[16:14] tsunami wave height and the arrival time
+[16:16] in agreement with the
+[16:18] data and these were given to the IMD and
+[16:22] the ministry of unscience considering
+[16:25] the
+[16:25] warning system now apart from this there
+[16:30] was also a data available from the json1
+[16:33] satellite on the left side you see the
+[16:36] picture where the blue line is showing
+[16:39] the
+[16:40] direct arrival of the wave and here you
+[16:43] see a small island Sri Lanka and then
+[16:46] this is the South Indian coast so this
+[16:48] was also consistent with our model that
+[16:51] you see here on the right hand side and
+[16:53] once we have this
+[16:55] Sri Lankan small island in that case
+[16:58] there were also effects of the wave
+[17:00] deflection that could also be predicted
+[17:02] in our model very effectively
+[17:06] so this data was given and as I
+[17:08] mentioned that there was no tsunami
+[17:10] warning system that time only we had a
+[17:13] number of tidal stations tied gauge
+[17:16] stations at various Coastal sites like
+[17:18] paradeep vizag Chennai in Putnam which
+[17:21] was heavily of course this sensor got
+[17:23] damaged at nagapatnam then on the west
+[17:26] coast also we had some locations like
+[17:29] Koshi and other locations okhla and so
+[17:33] on so this data was made available later
+[17:36] on means I think this came in 2007 that
+[17:40] time this data also was not available so
+[17:42] later on WE compared our predictions
+[17:45] with this data and they were also found
+[17:47] to be in agreement
+[17:49] and these are some of the frequency time
+[17:52] plots for 3 days 26 27 28 December at
+[17:56] various tide gauge locations these datas
+[17:59] were available and we could compare our
+[18:01] results
+[18:04] then later on in 2007 as I mentioned
+[18:08] because there was a international effort
+[18:12] and
+[18:13] this data was collected not only from
+[18:16] the Indian sensors but also globally
+[18:18] everywhere because this was a global
+[18:19] tsunami
+[18:20] so
+[18:22] this data which was available that was
+[18:25] published in 2007. and by that time
+[18:29] almost our Indian national warning
+[18:31] system was getting finalized but to our
+[18:33] satisfaction we could see that the
+[18:36] different wave periods that we computed
+[18:38] after taking this signals we computed
+[18:43] these datas and we could clarify that
+[18:46] they were also consistent with the
+[18:48] detided gauge data because these were
+[18:50] the tight gauges and for for this
+[18:53] tsunami wave we have to detide the data
+[18:56] so there is some filtering required and
+[18:57] there that was done in by this one
+[19:00] gentleman Revenue in 2007 and
+[19:03] particularly if you see this some
+[19:06] Reflections which are taking place from
+[19:07] this Sri Lanka
+[19:09] Island in that case also these results
+[19:13] were available now in this case we could
+[19:16] also justify that the two dimensional
+[19:19] surface wave modeling is sufficient
+[19:21] because our locations are far from this
+[19:26] source of this tsunami almost 1500 to
+[19:29] 2000 kilometer only for small islands
+[19:33] like Andaman and nicobar there is a
+[19:34] concern because
+[19:36] they got inundated and in that case some
+[19:39] special care in the modeling local
+[19:41] modeling is required
+[19:45] so another example is here this all this
+[19:48] is for the nicobar and here also the
+[19:50] time signals which we captured they were
+[19:52] consistent with the recorded information
+[19:54] of course in Andaman there were two
+[19:57] gauges and one of them got damaged
+[20:00] then after getting satisfactory result
+[20:03] this is the data from the Sri Lankan
+[20:05] post and again we find some deflections
+[20:08] and they were also in agreement with the
+[20:11] recorded data
+[20:13] so this also gave good confidence for
+[20:17] the modeling of tsunami and locating the
+[20:19] various sensors because that time there
+[20:21] was a massive plan for the national
+[20:23] warning system that in addition to this
+[20:25] tide gauge data we should have bottom
+[20:27] pressure recorders and other monitoring
+[20:29] stations at various locations in the
+[20:32] Indian coast
+[20:34] so after this there was an effort to
+[20:39] evaluate various nuclear power plant
+[20:42] site and gulpakkam was chosen as the
+[20:44] first site of course we did this
+[20:46] evaluation for three sides kalpakkam
+[20:48] then on the west coast tarapur side
+[20:51] because for the makalan that is relevant
+[20:54] and also the vizag site that was
+[20:57] upcoming from the BRC Visa facilities so
+[21:02] that was also evaluated but I will focus
+[21:04] upon in this talk only on the tarapur
+[21:07] and the
+[21:09] kalpakam site because that was a
+[21:11] repetitive exercise so we invited many
+[21:14] many participants from the different
+[21:17] academic and research institutes like
+[21:19] IIT Madras then this ministry of earth
+[21:22] science equipment now this is known as
+[21:24] nccr in Chennai then ngri
+[21:26] and agree and besides we had our own
+[21:31] participants from the BRC and pcil and
+[21:34] ARB they also joined hence and we did
+[21:37] this work
+[21:39] so the first task was to identify what
+[21:42] should be the kind of grid and for that
+[21:44] we had support from the national remote
+[21:47] sensing agency and nccr Ministry of
+[21:50] earth science so they collected the data
+[21:52] at very fine interval of
+[21:55] with an accuracy of almost 0.35 meter
+[21:59] with a geomorphology and bathymetry grid
+[22:02] size of about 50 to 90 meters because in
+[22:05] the open literature that time only I
+[22:07] think very very crude green data were
+[22:10] available
+[22:11] and then of course finally we had
+[22:13] discussions in this committee on the
+[22:16] uncertainty estimations like what should
+[22:18] be the input what should be the you know
+[22:22] influence of storm or the Communist
+[22:25] forces and in addition to that there are
+[22:28] many many complicated
+[22:30] site locations like there are Creeks
+[22:33] Jetties I will come to this when I show
+[22:36] you the kalpakkam result
+[22:38] so the other important aspect was that
+[22:42] normally the simple model of the
+[22:45] sea earthquake is a single static bottom
+[22:48] displacement model but later on it came
+[22:51] to our knowledge that this was a long
+[22:54] rupture that took place and if there was
+[22:56] a finite time involved so we developed
+[22:58] this five segment model after
+[23:01] discussions with various experts and
+[23:04] these are the different
+[23:06] fault parameters the length width depth
+[23:09] deep strike and rake and slip values for
+[23:13] this 9.3 plus magnitude earthquake and
+[23:17] this was implemented in the model by all
+[23:20] the round robin participants so One
+[23:22] requirement was that they should have
+[23:25] this multi-segment fault model in their
+[23:27] codes
+[23:29] then on the west coast also we
+[23:31] experienced during the comparison of our
+[23:34] own code and the tsunami N2 code that
+[23:36] was very popular and this again we
+[23:40] simulated this makran 1945 event with
+[23:44] magnitude 8.1 and we got good results
+[23:47] because very little data is available
+[23:50] for different sites in Gujarat and
+[23:53] Bombay
+[23:59] so we developed some important strategy
+[24:03] and the steps for the tsunami modeling
+[24:06] because the design tsunami finally
+[24:08] should address all the uncertainties of
+[24:11] the tsunami hazard assessment and it
+[24:14] should be possible to look upon the past
+[24:16] historical and possible future tsunami
+[24:18] events which can take place in that
+[24:21] region
+[24:23] unfortunately for the Indian coast this
+[24:27] data is very very limited of course
+[24:29] later on lot of studies are done
+[24:31] paleosunami studies are being done
+[24:34] and international bodies also have been
+[24:36] now taking interest
+[24:38] subsequent to this tsunami event some of
+[24:41] you may remember that some additional
+[24:44] events took place
+[24:46] which were later on on 28th March of
+[24:49] magnitude 8.6 million 17 July 2006 again
+[24:53] 7.7 then again on September 12 and 13
+[24:57] two events took place in 2007 8.5 and
+[25:00] 7.9 so all these earthquakes were
+[25:04] more than seven magnitude and there
+[25:06] could be tsunami generic and these have
+[25:09] been analyzed
+[25:10] for the
+[25:11] indentation model
+[25:14] and the
+[25:15] for the kalpakkam side so now
+[25:18] fortunately the national warning system
+[25:20] is in place in 2007 and all the events
+[25:23] are being recorded very regularly and I
+[25:26] will show you one example at the end of
+[25:29] this talk
+[25:30] so there was a need to assess apart from
+[25:34] the various Coastal locations of India
+[25:37] our own facilities and that's why this
+[25:40] effort was made
+[25:44] so
+[25:47] we started this work of
+[25:50] and
+[25:52] meanwhile it took almost three four
+[25:54] years this Japanese event Fukushima
+[25:58] event also took place in 2011 and there
+[26:02] was also a requirement to fulfill our
+[26:05] commitment for this safety and
+[26:09] we proceeded with that now with regard
+[26:12] to the instrumentation I will show you
+[26:14] this one additional example which was
+[26:16] analyzed just to suggest the national
+[26:19] warning system people what are the
+[26:22] probable locations and what kind of
+[26:24] sensors they should use so this was a
+[26:27] hypothetical simulation that was
+[26:29] performed for this Park field California
+[26:33] earthquake Where actually this is a
+[26:36] through def model that means apart from
+[26:38] the surface wave which is propagating it
+[26:40] is Axis symmetric model and there is a
+[26:43] earthquake that is
+[26:45] assumed here and then how this is
+[26:47] propagating
+[26:49] almost up to 2200 kilometer and this
+[26:52] exercise was basically done to
+[26:53] understand the nature of the waves that
+[26:55] propagate at the C bottom because many
+[26:58] many sensors have been put bottom
+[27:01] pressure recorders have been put in the
+[27:02] around the Indian Ocean so we should
+[27:05] understand its characteristics so this
+[27:08] example shows the
+[27:10] tsunami wave propagation at the free
+[27:12] surface as well as the acoustic wave
+[27:15] propagation or t phase wave propagation
+[27:17] so if you see here at the source
+[27:20] location basically we have this
+[27:24] amplitude
+[27:26] hydrocaustic frequency which is about
+[27:28] 2.8 to 3 Hertz
+[27:30] which retains its characteristics at the
+[27:33] surface top also but apart from that
+[27:35] because of the bottom surface
+[27:37] displacement a long wave
+[27:40] is also created in the range of 0.08 to
+[27:43] 0.1 Hertz and that travels on the
+[27:46] surface that causes most of the damage
+[27:48] but we recommended that apart from this
+[27:52] tsunami wave monitoring at the Tidal
+[27:55] locations and also at the coastal sites
+[27:58] we should also have bottom pressure
+[27:59] recorders because these bottom pressure
+[28:01] recorders they can monitor the T phase
+[28:04] and many many acoustic sensors any
+[28:07] costing modems are now in place in the
+[28:10] National warning system based on this
+[28:13] recommendation
+[28:14] so as the waves propagate this t-phase
+[28:17] monitoring becomes very very important
+[28:19] and that was one conclusion and this
+[28:21] waves T phase travels almost an order of
+[28:25] a magnitude faster than the tsunami wave
+[28:28] so that is the you know
+[28:30] advantage that one can actually sense
+[28:33] these waves at the C bottom and then
+[28:35] through some transmission it can be
+[28:37] communicated very very fast so this was
+[28:40] shown at the seabed this is the kind of
+[28:43] amplitude and if you see the top so
+[28:46] there is a long wave of this magnitude
+[28:48] but here this acoustic wave becomes very
+[28:51] weak weak so some sensors can be placed
+[28:54] at the C bottom that was the conclusion
+[28:56] we draw and this is not new now I think
+[28:59] many countries are working on this very
+[29:01] effectively
+[29:03] so most of the bottom pressure records
+[29:06] and the costly modems they were proposed
+[29:09] with from this study to the National
+[29:12] warning system people in the ministry of
+[29:16] earth science and they could effectively
+[29:18] utilize this information for monitoring
+[29:21] purpose
+[29:23] this is a typical arrangement from the
+[29:25] NOAA they have this
+[29:29] Arrangement where they have this bottom
+[29:31] pressure recorder and then they send
+[29:33] this and through this satellite
+[29:35] communication they can communicate very
+[29:38] fast and they can give information or
+[29:41] alert
+[29:42] to the plant people and so on so
+[29:46] that was the advantage so coming back to
+[29:49] the modeling now we had various
+[29:51] institutes like IIT Madras then this
+[29:53] ministry of earth science
+[29:57] now it is called nccr in Chennai then
+[30:00] ngri National Geo physical Research
+[30:03] Institute in Hyderabad then of course we
+[30:05] had our own Partners IG card and
+[30:07] actually and this later on aarpn and PCL
+[30:11] they also joined
+[30:13] and these are the various codes which
+[30:16] were available with various participants
+[30:18] for doing this study and these are all
+[30:21] standard codes which are being used
+[30:23] internationally besides we had also our
+[30:27] in-house Sports and
+[30:30] we proceeded with the work
+[30:33] so we actually provided the refined
+[30:36] bathymetry and land morphology data
+[30:39] that we got from the support of nrsa and
+[30:42] nccr that is that is under the ministry
+[30:44] of earth science to all the participants
+[30:47] for kalpakkam tarapur and vizag side and
+[30:49] then we started with a benchmark example
+[30:52] and once the codes were verified
+[30:55] calibrated
+[30:57] of course there were some specific
+[30:59] benchmarking issues
+[31:02] then we also asked them to work upon the
+[31:06] indentation model because there are two
+[31:08] phenomena which are to be known and
+[31:09] that's why we have to do a global
+[31:12] modeling and then we have to do a local
+[31:14] modeling that means if you want to study
+[31:17] a local site like kalpakkam or let us
+[31:19] say vizag or tarapur in that case we
+[31:22] have to have a very fine grid and that
+[31:24] we got collected from the NRS
+[31:26] so for the comparison purpose we
+[31:30] identified that ok means first all the
+[31:33] participants must give the data at 100
+[31:35] meter ocean depth because in the deep
+[31:37] sea where the sea depth is of the order
+[31:40] of three four kilometers or five
+[31:42] kilometers the waves are
+[31:45] traveling and once they come near the
+[31:48] shore they dissipate most of the energy
+[31:50] so the first point of comparison should
+[31:52] be at the ocean depth of 100 meter and
+[31:56] then from following that we can have a
+[31:58] local and Global interface model that
+[32:01] means common point of comparison if that
+[32:03] is satisfied then people should go for
+[32:05] inundation modeling and do the
+[32:08] calculation for the local run up
+[32:10] so this basically no
+[32:13] has a multi-grid model arrangement
+[32:16] and this also suffers sometimes from the
+[32:20] this person and the phase errors the
+[32:23] waves numerically because you know means
+[32:26] uh you are discretizing the domain and
+[32:28] in that case there are some numerical
+[32:30] dispersion and
+[32:31] face this person errors so we try to
+[32:34] minimize that through these
+[32:36] techniques multi-grid models and we try
+[32:39] to calibrate that so in this case The
+[32:43] Benchmark problem one typical I will
+[32:45] explain there were some three four
+[32:47] Benchmark problems so this was an
+[32:49] example of a strong earthquake
+[32:51] in Japan in Hokkaido C
+[32:55] and this resulted in extreme tsunami the
+[32:58] maximum run up was almost 32 meters this
+[33:01] monali Village almost got washed out and
+[33:05] this example has also been verified with
+[33:08] a small scale laboratory experiment
+[33:10] where these in a large scale tank by the
+[33:15] electric power industry in Japan and
+[33:18] they have conducted this experiment so
+[33:20] we gave all these bathymetry data the
+[33:23] boundary conditions and the input waves
+[33:25] and output was the temporal water
+[33:27] surface variation at different locations
+[33:29] that were to be given so this is the
+[33:32] input that is given to this model so
+[33:35] first They carried out the experimental
+[33:37] verification and
+[33:38] and then they did the analysis for the
+[33:41] monali village and that was found to be
+[33:44] in good agreement so all the codes got
+[33:46] calibrated and here you see the
+[33:48] different instruments which are put the
+[33:50] gauge data and the numerical model they
+[33:53] were in reasonable good agreement
+[33:57] so this is the layout of the national
+[34:00] warning system that we proposed and many
+[34:03] of the bottom pressure recorders you see
+[34:06] here they have this modems and through
+[34:09] that they can transmit besides that we
+[34:12] have also some Coastal stations where
+[34:14] now the tsunami warning is issued after
+[34:18] getting the data and integrating and
+[34:20] collating that and then we have also
+[34:22] already this tide gauge data at vizag
+[34:24] and some other at Chennai and so on so
+[34:29] with all this Arrangement now the
+[34:32] tsunami warning system is in place and
+[34:34] this got Commission in 2007 and after
+[34:38] that there was an event of
+[34:40] submarine earthquake that got recorded
+[34:43] by this warning system I will explain
+[34:45] about that
+[34:46] at the end so before going to that I
+[34:50] would like to show the comparison of the
+[34:52] various codes at the bottom pressure
+[34:55] recorder location because we had asked
+[34:57] the participants to give the values of
+[34:59] the runoff at different bottom pressure
+[35:03] recorder locations because they are
+[35:05] being sensed by the national warning
+[35:06] system and you see that in most of the
+[35:09] cases
+[35:11] the average run-up which was
+[35:14] predicted by various participants and as
+[35:17] observed during the
+[35:22] measurement they were in agreement
+[35:25] and this ratio of the standard deviation
+[35:29] and average runoff was also
+[35:32] reasonable in the sense that in most of
+[35:34] the cases and sometimes we had to also
+[35:38] do some filtering some outliers were
+[35:40] there so that we had to remove
+[35:43] then
+[35:44] we asked the participants to predict the
+[35:48] tsunami wave run up at the coastal sites
+[35:51] because this is from the global model so
+[35:54] Mumbai like although this is for the
+[35:56] javasu Matra earthquake but we had in
+[35:59] the model all the locations of Mumbai
+[36:01] then tarapur and so on because for the
+[36:04] West Coast these are become important so
+[36:06] we had a comprehensive model to do that
+[36:08] and in most of the cases you find that
+[36:10] the comparison is reasonable good with
+[36:13] 17 14 error or variation among the
+[36:17] various participants
+[36:21] then a similar thing for the kalpa come
+[36:24] then kudam kulam and the forthcoming
+[36:28] sites like haripur Pakis
+[36:32] all these locations we had carried out
+[36:35] this comparison and that is available
+[36:38] with in a report form to various
+[36:41] agencies
+[36:43] now apart from this we had also this
+[36:46] comparison at the standard tight gauge
+[36:49] locations at paradeep vizag and Chennai
+[36:51] and they are also within 20 to 23
+[36:54] percent error as compared to the
+[36:57] measurement
+[36:59] so after getting satisfied with the
+[37:03] performance of all the codes that the
+[37:06] various participants were using
+[37:09] we
+[37:10] tried to
+[37:14] see in detail what should be the kind of
+[37:17] acceptance and normally we see that the
+[37:21] standard deviation to the mean was in
+[37:24] the range of 2 to 25 percent in some of
+[37:26] the cases yes the comparison was not so
+[37:29] good but we accepted that considering
+[37:31] all the limitations
+[37:32] and the time that was available
+[37:35] so now in case of Chennai tide gauge if
+[37:40] you see there the comparison is very
+[37:42] good because most of the participants
+[37:44] they had very fine grid near Chennai
+[37:47] because their focus was on the kalpakkam
+[37:49] side so because of that here you see the
+[37:52] agreement is good so if I say 25 percent
+[37:55] error this is not because of the error
+[37:57] or any difficulty or any you know
+[37:59] problem with the code it is basically
+[38:01] the grid problem but since our Focus was
+[38:03] so now they have a good arrangement that
+[38:06] they can take a refined Grid at any
+[38:09] locations and they can predict very
+[38:10] accurately in fact in the National
+[38:12] watering system moment and event C event
+[38:14] takes place they start running the core
+[38:17] the course grid code and they start
+[38:19] giving the warning messages and later on
+[38:22] as the wave propagates along with that
+[38:25] they predict that okay these are the
+[38:27] run-ups and people can take early action
+[38:29] at various sites
+[38:32] so again if you see the comparison at
+[38:35] the standard locations I talked about
+[38:38] the 100 meter C diff and in that case
+[38:42] also in most of the locations the
+[38:44] various participants they predicted the
+[38:47] results of runoff in close agreement
+[38:49] almost 11 to 19 percent uh
+[38:53] range
+[38:55] so this I am now showing you the
+[38:58] indentation prediction at kalparkam site
+[39:02] there are five locations
+[39:04] near the security gate security gate i1
+[39:08] I2 location these were identified by us
+[39:11] where the measurements were taken by SRI
+[39:14] then back side of the fire stations I3
+[39:17] locations behind the swimming pool I4
+[39:19] and then Central Avenue i5
+[39:22] and
+[39:24] these are the values of the indentations
+[39:26] the water reached up to about 312 meter
+[39:29] to 41 meter to 17 and 233 meter so these
+[39:33] are the site measurements that were made
+[39:36] available and we saw that most of the
+[39:39] participants they predicted
+[39:41] somewhere poor somewhere good but
+[39:43] inundation's prediction is uh very very
+[39:46] difficult even now today because you
+[39:48] need again very detailed land morphology
+[39:52] of that particular site and that time
+[39:54] again the computers were you know the
+[39:57] potential the powers of the computers
+[40:00] were limited but we got satisfied with
+[40:02] this in the sense that at least they
+[40:03] have calculated some results are good
+[40:06] some results are poor so inundation
+[40:08] mapping was not so good in this case at
+[40:11] some locations yes we could get good
+[40:12] results
+[40:13] but the wave run-up was mostly very good
+[40:17] so wave run up is the first criteria or
+[40:19] first
+[40:21] input that you require
+[40:23] at various locations so now here is the
+[40:25] picture for the wave run up and there
+[40:27] are eight locations for the wave run of
+[40:29] R1 R2 R3 up to R8 and these are the
+[40:33] locations Edward Bridge water intake at
+[40:35] the maps where the plant got affected
+[40:38] then cisf Barracks Gammon quarters
+[40:41] the time Gammon was working there
+[40:44] sadrasford Township area and how many
+[40:47] soil sample storage building so all
+[40:49] these locations we tried to and these
+[40:52] measurements measurements were taken at
+[40:54] different locations of the Run of water
+[40:56] marks they are seen and measurements
+[40:58] were taken by the SRI people
+[41:02] and this comparison was
+[41:05] very good among various participants and
+[41:07] along with the measurements and in most
+[41:09] of the cases the deviation
+[41:12] was very very small so the Run of
+[41:15] prediction capabilities were very good
+[41:17] with various participants and
+[41:21] these are again some other run of
+[41:23] predictions at different areas
+[41:27] so these are the runoff predictions and
+[41:29] again you see here that in most of the
+[41:31] cases the
+[41:34] results are within ah 14 to 30 percent
+[41:37] or so and they are reasonable among all
+[41:41] the participants and even the
+[41:44] standard deviation to the mean ratio
+[41:47] also is good
+[41:49] so the observations or the
+[41:52] conclusions that we could drop from this
+[41:54] is that the inundation mapping is
+[41:57] slightly more complex because you need
+[41:59] more detailed
+[42:01] local information
+[42:04] and particularly let us say if there are
+[42:07] some bad Waters sadras back Waters or
+[42:09] land for morphology is complex in that
+[42:11] case there are some grid interpolation
+[42:13] errors and in those cases you need more
+[42:17] detailed information so that was one
+[42:20] conclusion we could draw but in most of
+[42:22] the cases the code capabilities as far
+[42:24] as the runoff is concerned was very good
+[42:30] then
+[42:31] later on
+[42:33] we could identify these problems of
+[42:38] improved Source model
+[42:41] with the multiple segments and kalpakkam
+[42:44] side became the first site that you know
+[42:47] got qualified for the analysis and later
+[42:50] on we
+[42:51] took additional work for this other
+[42:55] sites like tarapun and the vizag sites
+[42:59] then we had also some opportunity to do
+[43:01] complementary work in iaea and they had
+[43:06] some codes which they had made available
+[43:09] to all the participants and this was
+[43:13] again used for Chennai and kalpakkam
+[43:15] site and here you see the basically the
+[43:18] wave heights they were in good agreement
+[43:20] similarly for kalpakkam site also and
+[43:24] again for vizag site we could predict
+[43:26] that and in this case we had different
+[43:29] sizes of the grid
+[43:31] a great B grid C grid and in this case
+[43:34] again we found that in most of the cases
+[43:37] the comparison with the tired gauge data
+[43:41] was very good and we could get good
+[43:45] confidence and
+[43:47] insight into this tsunami modeling
+[43:51] so subsequent to this the work for the
+[43:54] western coast power plants started
+[43:57] keeping focus on the macron 8.1 event
+[44:01] and this was also important because here
+[44:04] again there was difficulty because this
+[44:07] is a very old event of 1945 8.1
+[44:10] magnitude
+[44:12] and here the data availability is very
+[44:15] poor because no records normally are
+[44:17] available in this case
+[44:19] and this subduction zone also is very
+[44:22] complex one side we have a very shallow
+[44:25] subduction gen one side it is a deep so
+[44:29] this distinction between the global and
+[44:31] the local models were also you know
+[44:34] quite challenging but I was happy to see
+[44:37] that most of the participants they could
+[44:39] predict this after the good experience
+[44:41] of the kalpakkam simulation so now in
+[44:45] this case again we had similar
+[44:47] comparison at the various important
+[44:49] locations on the coast of India starting
+[44:53] from on the west coast mostly this
+[44:55] thrombus site Mumbai tarapur jatapur
+[44:58] then also we had included this Eastern
+[45:01] sites also because it is a global model
+[45:04] so here of course the kalpakkam and Y Z
+[45:06] these values are very small because this
+[45:09] event is on the West Coast
+[45:11] then we have some sites in Gujarat
+[45:16] and then of course some Eastern sites at
+[45:18] haripur because we included all the
+[45:20] forthcoming power stations in our models
+[45:23] and so with this approach we could get
+[45:28] again very satisfactory result with
+[45:30] regard to the
+[45:33] prediction and
+[45:38] so these are some of the comparisons of
+[45:41] the wave run up by various participants
+[45:44] and they are almost in good agreement in
+[45:48] most of the cases the mean value and the
+[45:50] deviations you can see if you draw the
+[45:52] mean value the divisions are small and
+[45:55] this is what is shown here so
+[45:57] this got
+[46:06] then we had also this local run up
+[46:10] modeling for the tarapur side
+[46:13] from the local analysis for the 1945
+[46:15] makran event and in this case also we
+[46:19] had the results from various
+[46:20] participants at the identified locations
+[46:23] and they were also in reasonable
+[46:25] alignment so this is the tarapur site
+[46:27] where there are some standard locations
+[46:29] for comparison and again the comparison
+[46:31] was good
+[46:35] so
+[46:39] then we moved upon to the
+[46:44] another work
+[46:47] after this with regard to the codon
+[46:50] coulomb site because that time also
+[46:52] questions were raised on the kodam
+[46:54] column site and this codam coulomb site
+[46:57] is located
+[46:59] in a location where both the events the
+[47:02] Java Sumatra event on the east coast and
+[47:05] the makran event on the west coast both
+[47:07] are important so this was analyzed first
+[47:10] for the 9.3 magnitude earthquake for the
+[47:18] and later on some work was also done for
+[47:21] the hypothetical earthquake of nine
+[47:24] magnitude because that time nine plus
+[47:26] magnitude earthquake was in Focus so
+[47:29] some questions were asked to say makram
+[47:32] also gives a earthquake of nine
+[47:34] magnitude then what will happen so we
+[47:36] did this work and we met made some
+[47:39] comparison of the
+[47:42] run up and we could get
+[47:46] the satisfactory result and some
+[47:49] inundations were mapped at the codom
+[47:51] column site during this event of
+[47:54] 2004 and we got the results in agreement
+[47:58] with the
+[47:59] now I will come to this important
+[48:01] tsunami observation
+[48:04] that
+[48:05] has
+[48:07] given us some good strength
+[48:14] so this event was recorded by our Indian
+[48:17] national warning system by inquires
+[48:19] Hyderabad
+[48:21] and
+[48:23] these are the values which are given at
+[48:25] Chennai visor North
+[48:27] locations so this happened in 2012.
+[48:33] so because of these limitations of The
+[48:36] Limited historical data
+[48:39] after placing this National warning
+[48:41] system all these events post 2004
+[48:44] tsunami like 28 March 2005 of 8.6
+[48:48] magnitude or 2006 event July event 7.7
+[48:52] then September 12 13 again two
+[48:54] earthquakes 8.5 so all these are tsunami
+[48:57] genic
+[48:58] so later on we could Analyze This
+[49:01] and the inquiries could
+[49:04] predict this within eight minutes that
+[49:07] means 14 16 hours they announced that
+[49:09] some tsunami is going to come
+[49:12] and they issued the alert
+[49:16] and initially this magnitude was
+[49:19] estimated as 8.7 later on it was devised
+[49:22] based on the defined calculation as 8.5
+[49:26] so all the alerts like SMS fax emails
+[49:31] they were promptly you know responding
+[49:33] and the bottom pressure recorder all
+[49:36] this data and tied against data they
+[49:37] were coming
+[49:39] apart from that the math skalpakkam also
+[49:42] had their own local
+[49:44] monitoring station and they also got
+[49:48] alert and they of course had received
+[49:50] the information from the national
+[49:51] warning system so emergency response and
+[49:55] the precautionary measures all these
+[49:57] were in place and all the the as per the
+[50:00] operating procedures it got initiated
+[50:02] and Readiness of all the system Safety
+[50:05] Systems to handle the probable tsunami
+[50:07] was insured and nothing happened
+[50:10] so I would like to just summarize my
+[50:15] talk
+[50:16] we have been able to carry out intensive
+[50:19] code benchmarking so sizes accomplished
+[50:21] with detailed data collection because
+[50:23] data collection is very very important
+[50:25] for carrying out this and of course this
+[50:28] should be supported with the
+[50:29] instrumentation so data collection is
+[50:31] with regard to the refined pathometry
+[50:33] because you need
+[50:35] nowadays people are using 2010 meter
+[50:37] grid also and Lawn morphology data so
+[50:41] this data is very very important
+[50:43] then of course all these C events must
+[50:47] be carefully examined and they should be
+[50:49] carefully monitored and
+[50:52] and this National warning system
+[50:55] Effectiveness has been shown although
+[50:58] there were queries from MDMA many times
+[51:00] some sensors have not been working so
+[51:02] this is also one important aspect that
+[51:05] all these sensors must be attended to
+[51:07] properly and data should be coming
+[51:09] properly for giving early warning
+[51:14] for the codom column site also we could
+[51:16] see that the maximum wave run up was
+[51:19] 2.76 meter
+[51:21] although at a remote distance about two
+[51:23] kilometer four meter run up was also
+[51:25] observed
+[51:28] now in case of the two sources for the
+[51:32] codom coulomb side the Sumatra
+[51:34] earthquake source and the macron they
+[51:37] are almost 1200 to 1500 kilometer so
+[51:40] they are far away from this this plant
+[51:43] unlike the Pacific toku earthquake of
+[51:46] March 11 2011 that affected the
+[51:49] Fukushima plant because in this case it
+[51:52] was almost around 200 kilometers so it
+[51:55] was a very near slow event unfortunately
+[51:57] and that caused problem but we have to
+[52:00] again get along for the
+[52:03] Andaman nicobar and those sites and some
+[52:06] locations near Chennai where some
+[52:09] Reflections from the Sri Lankan Coast
+[52:10] can come so those are the important
+[52:12] points
+[52:13] then we could also do work for the
+[52:17] jatapur kovada haripur patis
+[52:20] at least from the global model we could
+[52:23] predict what is the nominal value of the
+[52:25] wave run up of course more work will be
+[52:28] required for the local site evaluation
+[52:31] in terms of the data collection then
+[52:32] plant layout and so on because finally
+[52:35] how the wave run up takes place and what
+[52:37] is the inundation bridge that is also
+[52:38] important for the layout so this I think
+[52:41] some work has been done in aerb and I
+[52:44] believe that it will be
+[52:47] continuing
+[52:49] then d i emed a detailed assessment of
+[52:52] external events
+[52:55] as was highlighted in the ARB expert
+[52:57] group committee report 2011 and the
+[53:01] national report 2012 that was submitted
+[53:03] to the convention on nuclear safety
+[53:05] and the
+[53:07] actions taken for the Indian nuclear
+[53:09] power plant subsequent to the Fukushima
+[53:11] accident was presented and it was
+[53:13] appreciated
+[53:15] so I will again emphasize that the
+[53:18] safety updates for the plants as well as
+[53:20] tsunami is concerned they are in place
+[53:22] and a thorough reassessment has been
+[53:25] done for all the existing plans and for
+[53:27] future plans of course as I said more
+[53:29] work is required to be done
+[53:31] besides this I also would like to
+[53:34] mention that apart from the national
+[53:37] warning system which is in place we have
+[53:40] to also do some local monitoring as we
+[53:42] experienced during the Madras plant
+[53:46] from the submarine earthquake event of
+[53:48] April 11 2012 where also there were some
+[53:51] data coming from the local monitoring
+[53:54] stations and that got good confidence
+[53:58] so these are some of the conclusions and
+[54:02] the lessons learned from this study that
+[54:04] tsunami evaluation for
+[54:06] Indian nuclear power plants is important
+[54:09] and that we could do of course the I
+[54:12] will repeat that again it is just a
+[54:14] repetition that local bathymetry and
+[54:16] land morphology data then past
+[54:18] historical paleosomamic records are
+[54:20] important and this needs a thorough
+[54:23] numerical code validation and nowadays
+[54:25] people are working on the tsunami hazard
+[54:28] assessment just like the probabilistic
+[54:32] earthquake design there is a new
+[54:34] discipline that is emerging tsunami
+[54:36] hazard assessment probabilistic tsunami
+[54:38] people are working in these areas of
+[54:41] course you need a backup still for a
+[54:43] deterministic analysis from these codes
+[54:45] and then only you can go further for the
+[54:47] probabilistic codes
+[54:49] then near shore earthquakes are of
+[54:52] special considerations particularly
+[54:54] there are some faults near the Andaman
+[54:56] and nicobar site
+[54:58] so they have to be again taken care of
+[55:02] and the most important is that
+[55:04] redundancy in instrumentation and
+[55:06] regular calibration because many a times
+[55:08] we have observed that the sensors are in
+[55:10] place but the data is not available so
+[55:13] this has to be you know again looked by
+[55:16] all the stakeholders together
+[55:19] thank you
+[55:22] thank you Dr Singh it was a wonderful
+[55:25] presentation
+[55:26] and lot of information in this
+[55:29] presentation they may take a lot of time
+[55:32] to digest this
+[55:33] now my request see the relative to take
+[55:36] over for question answer please yeah
+[55:39] sure thank you Dr Singh I mean you made
+[55:42] it so simple but most of us know that it
+[55:45] is not so simple the tsunami modeling
+[55:48] and the prediction uh Hazard prediction
+[55:52] due to the tsunami is not so simple it
+[55:55] has got lot of complication because of
+[55:57] the Natural Factors because of the green
+[55:59] differences between open c as well as
+[56:01] coming to the shore the predimentary
+[56:04] availability the data availability and
+[56:06] so many things but uh I mean I we must
+[56:09] say that VA and in particular your group
+[56:12] has done a fantastic job in it and now
+[56:15] we are we will be reaping the fruits of
+[56:17] it so thank you so much for uh difficult
+[56:21] subject made so simple for us to
+[56:24] understand thank you so much I must
+[56:27] compliment and thank you because of your
+[56:29] participation we could also get many
+[56:31] insights from the different you know
+[56:33] code users sent from your expertise we
+[56:36] could fine tune our work during this
+[56:38] many meetings that you gave a very very
+[56:40] positive feedback to the participants
+[56:42] and fortunately in this case the aerb
+[56:46] and npcl also joined hands at a later
+[56:49] stage but everybody was together and in
+[56:52] iaea as well as in all these exercises
+[56:55] and we could do a lot of work at least
+[56:58] we could you know qualify our plans and
+[57:02] we could at least you know present to
+[57:04] the International Community in a very
+[57:05] confident manner that's that's a great
+[57:07] achievement actually whether reassurance
+[57:10] of the faith that well the plants are
+[57:12] safe is most important nationally as
+[57:15] well as internationally especially in
+[57:16] this era where people are against
+[57:18] Nuclear So that is quite important
+[57:21] so I would now like to request
+[57:24] participants uh
+[57:27] whether there are any questions Dr Singh
+[57:29] will be very glad to answer it
+[57:31] yeah three three people have raised
+[57:33] their hands
+[57:37] uh I will give first to Mr sanan Kumar
+[57:41] yeah
+[57:43] uh thank you for getting me first
+[57:47] um
+[57:48] I completely agree with darness
+[57:53] very summation that Dr Singh's
+[57:57] presentation has really given a very
+[58:02] good thing about the Tsunami
+[58:05] preparedness
+[58:07] prediction that is more important that
+[58:10] his models are working that's fine now I
+[58:12] have two questions which I will ask but
+[58:15] as usual I am not very sure they are
+[58:17] relevant or not but they want anyway one
+[58:20] first question is
+[58:22] I am bothered about the nuclear power
+[58:24] plant
+[58:25] okay from power plant sites
+[58:29] I have heard that if you place tetrapods
+[58:34] at the shores then the tsunami probably
+[58:38] gets reflected and it doesn't come back
+[58:41] again for example in kalpa come if we
+[58:43] had had a tetrapod on the coastline it
+[58:47] may not have inundated the bhavni pit
+[58:50] this is one idea so that's the model
+[58:53] that you are having have any
+[58:56] provision for taking into account
+[59:00] preventive measures are defenses that
+[59:03] might have been built in so against uh
+[59:06] autonomy that is question one question
+[59:08] two is more fun that's not anything else
+[59:11] you know in uh you must be knowing you
+[59:13] might have gone to mahabalipurami a
+[59:15] number of times
+[59:16] uh in mahabalipuram it is heard that
+[59:19] from uh from 700 years ago for onwards
+[59:22] there have been several tsunamis and
+[59:25] many of the temples have gone under the
+[59:27] sea really so is there have you had any
+[59:30] idea of
+[59:32] tsunamis that might have come any
+[59:34] historical have you thought about it or
+[59:37] has it occurred or is it not relevant
+[59:40] thank you
+[59:43] sir the first question as far as do you
+[59:46] know
+[59:47] tetrapods are concerned for preventing
+[59:49] tsunami
+[59:50] uh this has to be again a very detailed
+[59:53] study
+[59:54] and you know you I think there are
+[59:57] various measures uh that people think of
+[1:00:00] putting like no let us say tsunami while
+[1:00:02] building a tsunami wall
+[1:00:04] or let us say putting a tetrapod so
+[1:00:07] basically you know this all energy gets
+[1:00:09] dissipated and once the waves hit the
+[1:00:11] shore
+[1:00:12] but uh according to me and many of the
+[1:00:16] experts also feel that time they have
+[1:00:18] been discussing that this has to be done
+[1:00:21] very meticulously in the sense let us
+[1:00:23] say that okay you protect one facility
+[1:00:25] but all the energy will be going to a
+[1:00:28] neighboring Village or in every facility
+[1:00:30] so that will get inundated
+[1:00:32] so you know means protection is good but
+[1:00:35] unless until you do it very
+[1:00:38] systematically
+[1:00:39] it so that needs another kind of study
+[1:00:43] means basically you know the fluid
+[1:00:45] structure interaction or you know wave
+[1:00:46] loading on this structure and how that
+[1:00:49] energy has to be dissipated in a manner
+[1:00:51] that there is a even distribution of the
+[1:00:53] energy distribution over a long area so
+[1:00:56] that there is minor damage and then
+[1:00:58] again it will depend on the local flora
+[1:01:00] and fauna that what you want to protect
+[1:01:02] what is your priority and what you can
+[1:01:04] you know
+[1:01:05] allow to deteriorate or degrade so this
+[1:01:09] has to be planned systematically and of
+[1:01:11] course I am aware that you know means
+[1:01:13] like no not only tsunami but there are
+[1:01:16] codes which you know now I think you
+[1:01:18] must be aware that you know now
+[1:01:19] internationally also many Class A cities
+[1:01:22] also get inundated during heavy rains
+[1:01:24] and you know so this water management
+[1:01:26] itself is becoming you know a problem
+[1:01:28] and I think I have seen some simulations
+[1:01:31] where people do this kind of study but
+[1:01:34] in case of tsunami at least for as far
+[1:01:36] as protection of plants or any important
+[1:01:38] facilities concerned you can protect it
+[1:01:41] by building these tsunami walls or
+[1:01:43] putting some tripod but you have to also
+[1:01:45] worry about the neighboring areas
+[1:01:47] because suppose a village gets inundated
+[1:01:49] then they will immediately blame that
+[1:01:51] okay so they are safe but then we have
+[1:01:53] been suffering so yeah also now take
+[1:01:56] that perspective in mind
+[1:01:59] so that was the first question now the
+[1:02:01] second question mahabalipuram yes there
+[1:02:04] have been you know means
+[1:02:06] in those days there have been multiple
+[1:02:09] number of inquiries coming and some
+[1:02:12] documents being submitted to AC and then
+[1:02:16] we had to respond historically yes there
+[1:02:19] have been some in fact
+[1:02:21] uh there is a you know study by IIT
+[1:02:25] kanpur group on the Paleo tsunami events
+[1:02:28] some 8 000 years of tsunami for this
+[1:02:30] Java Sumatra region and there they talk
+[1:02:33] about uh some such
+[1:02:35] but it all depends on the means
+[1:02:37] additional studies are required again in
+[1:02:39] terms of carbon dating and means what
+[1:02:42] what is Summers and then do some carbon
+[1:02:44] dating and then only come with a proper
+[1:02:46] conclusion so I I think we need to have
+[1:02:49] a scientific approach to you know
+[1:02:51] investigate all this this is what I
+[1:02:54] believe I don't know whether they have
+[1:02:56] found a
+[1:02:58] temples I'm quite interested in that
+[1:03:01] whether they were being able to get it
+[1:03:03] or not but anyway thank you very much
+[1:03:05] your answer thank you very much
+[1:03:07] uh there was a hand by Mr avnish I don't
+[1:03:10] see it now Mr Audis are you still
+[1:03:12] interested in asking questions
+[1:03:23] okay if not then I will go over to Mr
+[1:03:25] manchanda
+[1:03:29] Mr manchanda
+[1:03:31] yeah yes thank you
+[1:03:35] Dr Singh my name is Manchester I I know
+[1:03:38] you sir you don't have to introduce me
+[1:03:41] you don't know him but you know him
+[1:03:46] okay now let me actually my question
+[1:03:50] actually you know the biggest
+[1:03:53] accident because of tsunami in recent
+[1:03:56] time is the Fukushima
+[1:03:58] my question is that
+[1:04:01] you know the modeling which may have
+[1:04:04] been done for the tsunami in that area
+[1:04:08] Fukushima
+[1:04:11] whether that failed miserably
+[1:04:14] or
+[1:04:16] in spite of all the warning nothing
+[1:04:20] could have been done so that is one part
+[1:04:22] of the question
+[1:04:23] am I clear in my question yes the second
+[1:04:27] thing is
+[1:04:29] you know as the
+[1:04:31] um
+[1:04:32] we time passes we are able to do more
+[1:04:36] better and better modeling
+[1:04:39] so are there some cases where because of
+[1:04:42] the good modeling we could do the
+[1:04:43] prediction and
+[1:04:45] avoid Fukushima type of accidents as far
+[1:04:50] as the nuclear power stations are
+[1:04:51] concerned maybe it is hypothetical but
+[1:04:54] you can try to address if you think it
+[1:04:57] is reasonable
+[1:05:00] thank you for your query as I mentioned
+[1:05:04] in my lecture see this Fukushima
+[1:05:07] location is hardly 200 kilometer from
+[1:05:10] the tsunami source
+[1:05:12] so this is one problem uh with that
+[1:05:16] Fukushima plant that it is you know
+[1:05:18] means so in terms of modeling if you see
+[1:05:22] uh they would have you know it's
+[1:05:24] conventionally done some very simplistic
+[1:05:26] modeling of the surface leaves and so on
+[1:05:29] so in fact that needs a very detailed uh
+[1:05:33] kind of modeling and I am not sure
+[1:05:35] whether in that era those kind of
+[1:05:37] capabilities were available
+[1:05:39] so this is one part then
+[1:05:42] I have also some official information
+[1:05:44] that you know means the designers
+[1:05:48] you know overrule the you know people
+[1:05:50] who gave them suggestions they basically
+[1:05:53] this seismologists and you know
+[1:05:54] geologists they gave some warning that
+[1:05:57] yes this place is vulnerable because of
+[1:06:00] this tsunami considerations but they
+[1:06:03] overruled that and finance the
+[1:06:05] plant grade height or the design basis
+[1:06:08] flood that was
+[1:06:10] that was not accommodated properly so
+[1:06:13] this is what I know from official
+[1:06:15] records
+[1:06:16] okay
+[1:06:18] but can you uh um
+[1:06:31] and so that we can see each other
+[1:06:34] okay okay but it depends to uh
+[1:06:39] yeah uh I mean
+[1:06:42] stop sharing your screen yeah yeah
+[1:06:48] and all of I'll request all the
+[1:06:50] participants to yeah
+[1:06:53] unmute your video
+[1:06:58] now I am not saying that see just move
+[1:07:02] your cursor at the bottom you will see
+[1:07:04] share screen
+[1:07:06] at the top there is one yeah okay green
+[1:07:09] you can unshare that will be a warning
+[1:07:12] at the top
+[1:07:14] that you are sharing your screen
+[1:07:17] just move your cursor on the window yeah
+[1:07:20] yes that's it yes
+[1:07:22] thank you
+[1:07:25] yeah so Dr manchanda as I was telling
+[1:07:28] that you know I mean first of all this
+[1:07:30] location itself for the Fukushima toku
+[1:07:33] place where the earthquake took place
+[1:07:34] sea earthquake that is hardly 150 or 200
+[1:07:38] kilometers from the Fukushima plant it
+[1:07:40] is very very close
+[1:07:43] so this was one problem the second
+[1:07:45] problem is with regard to know the
+[1:07:48] modeling is those kind of sophisticated
+[1:07:50] modelings they were perhaps not
+[1:07:52] available those days and of course for
+[1:07:54] doing this you need a lot of data Mr
+[1:07:57] Dubai please stop sharing your screen
+[1:07:59] you have an inadvertently started
+[1:08:02] sharing your screen
+[1:08:07] see if you see the you know Google Earth
+[1:08:10] they have some
+[1:08:12] a half minute grid
+[1:08:14] data of the C diff as well as the land
+[1:08:18] morphology and so on and of course uh
+[1:08:21] there are security issues with regard to
+[1:08:23] the collection of data means fortunately
+[1:08:25] that time
+[1:08:26] with good offices of Dr chidambaram Who
+[1:08:29] was principal secretary at that time we
+[1:08:31] could approach NRC because these datas
+[1:08:34] are again in the you know security Zone
+[1:08:36] means normally you know this see this
+[1:08:40] data particularly at the
+[1:08:43] important locations they will not be
+[1:08:45] shared by you know the so we had in fact
+[1:08:48] asked the participants also to you know
+[1:08:51] take an undertaking that they will not
+[1:08:53] share this data of land morphology and
+[1:08:55] uh mathematically further to any or they
+[1:08:58] will not publish also
+[1:09:00] so they can publish scientific work but
+[1:09:02] not the data so that was the agreement
+[1:09:04] so all these things are required to be
+[1:09:07] done very systematically and of course
+[1:09:09] in case of Japan I think those days I
+[1:09:11] think it is old planned so those
+[1:09:14] I think capabilities may not be
+[1:09:16] available but now if they are doing a
+[1:09:19] re-evaluation I hope they must be doing
+[1:09:21] it systematically of course Japan took a
+[1:09:23] lead in this iaea program also they
+[1:09:26] shared their code and tsunami N2 has
+[1:09:28] come from them only so
+[1:09:30] thank you my second part of the question
+[1:09:32] was in the same time we're going to be
+[1:09:34] modeling the whole thing I mean this
+[1:09:37] discipline has got
+[1:09:39] polished and improved whether a is there
+[1:09:42] any case where because of the good
+[1:09:44] modeling we could save
+[1:09:47] I mean some accident I mean the damage
+[1:09:50] caused by the accident whether any such
+[1:09:52] cases there in recent time in last 10 15
+[1:09:55] years
+[1:09:57] I I think I already explained about that
+[1:10:00] Madras reactor event 2012 event where
+[1:10:05] you know means in within 8-10 minutes
+[1:10:07] the warning was issued and you know
+[1:10:09] means all these things were in place and
+[1:10:10] they could shut down the Plant uh
+[1:10:13] very systematically so I think yes but
+[1:10:17] you know what it means modeling alone is
+[1:10:19] not sufficient because you also need to
+[1:10:21] have good good instrumentation I will
+[1:10:23] give you example many a times let us say
+[1:10:25] this I I used to get query from the
+[1:10:27] national warning system that time our
+[1:10:30] let's see was in ndma that sensors are
+[1:10:34] there but they are not working that was
+[1:10:35] the one complaint from ndma so you know
+[1:10:38] means it has to be done systematically
+[1:10:41] in the sense that you know sensor
+[1:10:42] calibration and any email let us say
+[1:10:44] they are monitoring the tide or they are
+[1:10:46] monitoring the
+[1:10:48] any event in the sea so they must be
+[1:10:50] doing it systematically and even let us
+[1:10:53] say some data is being collected so that
+[1:10:55] should be an aligned so I think that is
+[1:10:56] the responsibility of the inquis
+[1:10:58] Hyderabad and in fact I am following
+[1:11:02] that
+[1:11:03] Twitter page of Mr srinivas Kumar so he
+[1:11:06] keeps on writing that okay this event
+[1:11:07] has taken place and you know means there
+[1:11:09] is no regular warning given so anybody
+[1:11:12] can register there and then they can do
+[1:11:14] so nowadays of course this modeling then
+[1:11:16] communication technology and this sensor
+[1:11:18] technology has improved but basic sensor
+[1:11:21] technology is the same and that somebody
+[1:11:23] should must look after and calibrate in
+[1:11:26] C2 calibration is most important
+[1:11:29] please
+[1:11:38] uh voice clear please yes yes
+[1:11:41] okay thank you Dr Singh for giving such
+[1:11:44] a residing type of
+[1:11:47] presentation even for a lemon like me I
+[1:11:51] have more love curiosity uh
+[1:11:55] first thing is
+[1:11:56] what is the normal lead time available
+[1:12:01] for some time so there the lead time is
+[1:12:04] very important for
+[1:12:06] responding to a situation
+[1:12:09] and second thing is
+[1:12:12] the near course tsunami and the tsunamis
+[1:12:15] away from the coast is there a thumb
+[1:12:17] rule which can be predicted which can be
+[1:12:20] used for prediction
+[1:12:22] about the level of Hazard
+[1:12:26] what sorry what was your first question
+[1:12:29] first question is
+[1:12:31] what is the lead time available okay
+[1:12:33] yeah
+[1:12:34] so lead time will actually depend on you
+[1:12:37] know the various situations like you
+[1:12:39] know means because you know lead time
+[1:12:41] normally you see it is not only the
+[1:12:43] distance but what is the local
+[1:12:44] morphology what is the C diff
+[1:12:47] like let us say in case of I will give
+[1:12:49] you example like lead time available in
+[1:12:51] case of
+[1:12:53] java Sumatra is normally not that large
+[1:12:56] as compared to the western coast where
+[1:12:59] the sea Deputy is very very shallow near
+[1:13:02] Gujarat so there the waves propagate
+[1:13:04] very slow so of course lead time is more
+[1:13:07] in case so that is again you know
+[1:13:08] specific to the c bar Symmetry and line
+[1:13:11] morphology and I will repeat whether
+[1:13:14] this is in terms of minutes or hours
+[1:13:19] it will depend on the source let us say
+[1:13:21] a earthquake takes place in Java Sumatra
+[1:13:23] so lead time for the you know Andaman
+[1:13:26] people is very very small it is in in
+[1:13:28] terms of uh tens of minutes but for
+[1:13:32] Bombay people or let us say here we have
+[1:13:34] lot of lead time in fact now I will give
+[1:13:36] you information that inquires moment
+[1:13:38] even takes place they start running a
+[1:13:41] they have already in their record all
+[1:13:44] the pre-run data cases so from that they
+[1:13:47] just calculate okay this is the source
+[1:13:49] and they start giving warning that okay
+[1:13:51] this time this will be coming and of
+[1:13:54] course they refine the calculations bit
+[1:13:55] based on the exact magnitude and the
+[1:13:58] exact location of the earthquake source
+[1:14:00] and they modify that slightly so
+[1:14:02] nowadays I think it is just instant in
+[1:14:04] the minutes they will give you the
+[1:14:06] information then apart from that if we
+[1:14:08] have the bottom pressure recorders and
+[1:14:10] through satellite you get again data
+[1:14:12] immediately and that is what happened in
+[1:14:14] case of Madras reaction which I
+[1:14:16] mentioned that in within tens of minutes
+[1:14:18] they you should reward me
+[1:14:22] all right thank you very much
+[1:14:25] thank you Dr C I will now request Mr
+[1:14:28] padmanabhan to ask his question
+[1:14:37] yeah
+[1:14:38] thank you sir
+[1:14:40] thank you for giving this opportunity
+[1:14:42] sir I have on doubt basically nowadays
+[1:14:46] all these nuclear reactors whichever we
+[1:14:49] are constructed already no because of
+[1:14:51] their life and we are going for the
+[1:14:53] reassessment and extension programs so
+[1:14:56] there is one question basic questions
+[1:14:57] which is being asked by the relatives to
+[1:15:00] reassess the tsunami level or to have
+[1:15:03] the assessment of the Beyond design
+[1:15:05] basis level tsunami so sir can you throw
+[1:15:08] something on how we can evaluate uh the
+[1:15:12] tsunami level for the Beyond design
+[1:15:13] basis servants
+[1:15:18] see as far as this
+[1:15:21] analysis or deterministic Hazard
+[1:15:23] evaluation is concerned so you know that
+[1:15:27] means there has been some discussion
+[1:15:28] with the experts in the area they have
+[1:15:31] already fixed up the magnitude value for
+[1:15:34] the Java Sumatra religion for the macron
+[1:15:36] vision and I think there was meeting
+[1:15:38] with Professor harsh Gupta and other
+[1:15:40] experts in 2016 so there is a white
+[1:15:42] paper issued on that the magnitude of
+[1:15:45] the earthquakes are known 9.2 and for
+[1:15:49] the Java Sumatra and 8.1 for the macron
+[1:15:52] so that is you know the you know
+[1:15:54] standard given
+[1:15:56] So based on that uh one can carry out
+[1:15:59] this analysis and already this data is
+[1:16:01] available so for respect but when you go
+[1:16:04] for a specific site then you need to
+[1:16:06] collect additional data of the land
+[1:16:08] morphology and the you know like you
+[1:16:10] know means I remember for additional
+[1:16:13] facilities being the free processing
+[1:16:16] facilities being constructed in
+[1:16:18] kalpakkam again in I think 12 feet 12 20
+[1:16:22] 12 or 13 let Dr Basu had asked me to you
+[1:16:28] know again evaluate that so we took help
+[1:16:30] of the local instrumentation people we
+[1:16:32] did some and SRI there is already a
+[1:16:35] group which is working on this and they
+[1:16:38] have all these instruments available so
+[1:16:41] they do the survey and based on that
+[1:16:42] they can give you the data and based on
+[1:16:44] this added modeling it can be known done
+[1:16:50] thank you
+[1:16:51] yeah uh Mr SBT I don't know the full
+[1:16:55] form because it just displays SBT you
+[1:16:57] can ask the question please
+[1:17:00] hello yeah so this is from npcl okay so
+[1:17:05] it is quite a generous question you can
+[1:17:08] put on yourself
+[1:17:10] put on your video
+[1:17:11] I want to take a picture I request all
+[1:17:13] the viewers to put on their videos I
+[1:17:15] want to take a picture
+[1:17:17] thank you
+[1:17:23] just a second
+[1:17:26] all viewers please put on your videos
+[1:17:39] hello yeah right good evening sir this
+[1:17:43] isil so my question is why generalized
+[1:17:46] so uh sir due to the lack of historical
+[1:17:49] data sometimes what we need to do is we
+[1:17:52] need to assume some uh we need to do
+[1:17:54] some assumption regarding the inputs so
+[1:17:57] uh and that sometimes what happened they
+[1:18:00] we do not know that the assumed value is
+[1:18:03] uh conservative or over conservative so
+[1:18:05] I just wanted to know how to overcome
+[1:18:07] the difficulty
+[1:18:10] uh I can give you some example like I
+[1:18:14] mentioned I think already that let us
+[1:18:16] say if you take up the example of java
+[1:18:18] Sumatra
+[1:18:19] and let us say that as per the
+[1:18:22] regulatory guideline there is a
+[1:18:24] requirement of 10 000 period return
+[1:18:26] period so I think IIT kanpur group is
+[1:18:30] working on the paleo-sunami events they
+[1:18:32] are collecting these samples at various
+[1:18:35] locations and based on that
+[1:18:38] Javed and his team they are working on
+[1:18:40] this and I think already there are some
+[1:18:42] Publications with regard to that that
+[1:18:45] what could have been the magnitude of
+[1:18:46] those earthquakes and of course by
+[1:18:50] taking all these events of earthquakes
+[1:18:53] past events including the Paleo tsunami
+[1:18:56] earthquakes and of course you need to do
+[1:18:59] lot of side survey means if there are
+[1:19:01] some marks there or you know means if
+[1:19:04] you do some survey then in that case you
+[1:19:05] will find some additional information so
+[1:19:07] based on all this and of course later on
+[1:19:10] as it happens in case of this seismic
+[1:19:14] Hazard probabilisticex evaluation like
+[1:19:17] they take a peak acceleration value
+[1:19:19] which is conservative compared to the
+[1:19:22] all you know past events as well as the
+[1:19:25] future events so I think I mentioned in
+[1:19:27] my talk that in fact in case of tsunami
+[1:19:29] also there is a approach they call it
+[1:19:32] pthm means probabilisticex hazard
+[1:19:34] assessment so this effort is also going
+[1:19:37] at International level this is a new
+[1:19:39] study which has been coming up and in
+[1:19:41] that case they are ensuring that all the
+[1:19:45] past tsunamis and the future tsunamis
+[1:19:47] which will be happening they do some
+[1:19:49] logic tree and based on that they come
+[1:19:53] out with a tsunami height that is design
+[1:19:55] tsunami and that will be never exceeded
+[1:19:58] in future let us say for 10 000 years or
+[1:20:01] so because you know means this is
+[1:20:03] important so this is what is the you
+[1:20:05] know state of art so
+[1:20:07] the one more small question so uh with
+[1:20:10] time the data resolution is also
+[1:20:12] improving like do we need to realize
+[1:20:15] that what we have done already is with
+[1:20:17] the resolution of data Improvement of
+[1:20:19] resolution in data or that the this is
+[1:20:22] not required
+[1:20:25] if you have improved data at least you
+[1:20:28] should re-analyze and ensure that
+[1:20:30] whatever you predicted was conservative
+[1:20:32] at that point of time and now of course
+[1:20:34] that is a reassurance of your work
+[1:20:38] yes but I think again it will depend on
+[1:20:40] the specific cases means this is just a
+[1:20:43] general content which I have given me so
+[1:20:45] unless until I know the details I cannot
+[1:20:46] know really yes
+[1:20:49] okay thank you thank you thank you uh Dr
+[1:20:52] Prasad your question please
+[1:20:57] uh good evening sir uh I would like to
+[1:21:00] know this uh recently there is a what
+[1:21:04] you call a talk going on installing
+[1:21:07] nuclear plants in a conventional thermal
+[1:21:09] power plant sites whether any additional
+[1:21:12] requirement is Alexa non-revolution
+[1:21:14] modeling other aspects for these sites
+[1:21:17] if it is a coastal site then of course
+[1:21:20] it will be the same procedure that has
+[1:21:22] to be followed
+[1:21:24] but if it is not Coastal then I think we
+[1:21:26] don't have to worry
+[1:21:36] okay any anybody in the audience has a
+[1:21:39] question
+[1:21:40] yeah
+[1:21:42] foreign
+[1:22:01] just check your connection yeah
+[1:22:05] no not yet
+[1:22:10] no you can put it in the chat chat box
+[1:22:13] yeah
+[1:22:15] yeah till then we can look for another
+[1:22:18] question from audience
+[1:22:23] you normally ask questions
+[1:22:26] yeah yeah very good evening sir very
+[1:22:30] good evening this is a very relevant
+[1:22:31] topic here is there already he has
+[1:22:34] discussed many things for the nuclear
+[1:22:36] apartment which are being seen by ARB
+[1:22:38] guidelines sir visakhapatnam site of BRC
+[1:22:41] is coming up there are two major
+[1:22:43] facilities of accelerator complex as
+[1:22:46] well as the HFR reactor will be coming
+[1:22:49] up now this accelerator is already in a
+[1:22:52] tunnel which is again below the mean
+[1:22:55] mean level sea level or the dbfl that
+[1:22:59] has been considered do you believe that
+[1:23:01] tsunami breaker thing should be
+[1:23:04] implemented
+[1:23:05] site and you know these days it is
+[1:23:11] it has a hill also and natural channels
+[1:23:15] need not be discussed
+[1:23:23] can I request others to unmute
+[1:23:26] themselves
+[1:23:31] first of all I think vizag site also I
+[1:23:34] think in 2012 or so it has been or 2013
+[1:23:38] I don't remember exactly but that was
+[1:23:40] the last site we evaluated
+[1:23:42] and uh the results are available in form
+[1:23:47] of a BRC restricted report already so
+[1:23:49] perhaps you should look at that but
+[1:23:51] again your question is very specific
+[1:23:53] unless until that site is known and some
+[1:23:57] details are not I I cannot comment and I
+[1:24:00] already replied
+[1:24:01] one thing that you know means uh to Mr
+[1:24:05] sanat kumarji's question that you know
+[1:24:07] means if you want to protect some
+[1:24:10] facility you build some wall or anything
+[1:24:12] or any protection measure you have see
+[1:24:14] energy is fixed so finally this energy
+[1:24:17] has to be dissipated evenly around that
+[1:24:21] area in a systematic manner so that is
+[1:24:23] very important as far as the plant
+[1:24:25] layout is concerned so that has to be
+[1:24:27] seen
+[1:24:29] you know in more detail yes yes a second
+[1:24:32] I have one more supplementary sir you
+[1:24:35] know these waves carry that that energy
+[1:24:37] that you rightly mentioned and the
+[1:24:39] shallow Fields will have lower higher
+[1:24:41] impedances so they will kill they will
+[1:24:43] at least slow down the tsunami second
+[1:24:45] thing are there any concerns with the
+[1:24:48] Wake fluids in the wake of this large
+[1:24:50] wave coming are there a certain
+[1:24:54] vertices which are following it like a
+[1:24:57] Wakefield of a say a Dreamliner a
+[1:24:59] Dreamliner leaves in its wake a lot of
+[1:25:02] vertices what happens to that part
+[1:25:06] yeah your question is again very
+[1:25:09] specific because you have to see the
+[1:25:11] Wake structure devotices and other
+[1:25:14] things and depending on that because
+[1:25:16] unless until I have more details I
+[1:25:19] cannot perhaps comment I cannot make a
+[1:25:21] general comment so that means
+[1:25:25] yes you know this wave Fields these days
+[1:25:27] are used as an accelerator you see the
+[1:25:29] Wake itself so that that was the yeah so
+[1:25:32] I was just as I have mentioned that
+[1:25:35] there is already a BRC extra this
+[1:25:38] restricted report in library so you can
+[1:25:40] perhaps have a look whether
+[1:25:43] and some additional work if that is
+[1:25:46] required so that I think with experts
+[1:25:48] that can be
+[1:25:50] sure sir
+[1:25:52] my many thanks and wish you all a good
+[1:25:55] thank you Dr Singh there is that
+[1:25:58] question from srilatha is here in the
+[1:26:00] chat she says that uh this is with
+[1:26:03] respect to probabilistic Tsunami hazard
+[1:26:05] assessment as we were talking about it
+[1:26:08] and she says in the absence of historic
+[1:26:09] data how such assessment can be taken up
+[1:26:12] she wants some guidance on it
+[1:26:15] foreign
+[1:26:16] yes data is always a problem and
+[1:26:20] so so I I think you know means there is
+[1:26:23] also a requirement that you know means
+[1:26:25] all the experts they gather together and
+[1:26:27] then they give some expert opinion and
+[1:26:30] expertise station so from that a
+[1:26:32] convergence can be achieved and then
+[1:26:34] based on that one can move forward
+[1:26:41] Mr party
+[1:26:43] can you raise your question
+[1:26:59] prediction and foreign
+[1:27:26] people any other filter
+[1:27:31] see I as I mentioned in my talk already
+[1:27:35] means the probable sides
+[1:27:38] we have some you know
+[1:27:40] first level data that is available means
+[1:27:43] what is the wave height so that input is
+[1:27:46] already available now let us say
+[1:27:47] tomorrow
+[1:27:49] or you know haripur on any other site is
+[1:27:52] coming so we should have a detailed map
+[1:27:54] of that area the bathymetry and the land
+[1:27:58] morphology and based on that local
+[1:28:01] modeling and already I think that there
+[1:28:03] is a good team already available so one
+[1:28:05] can organize that and carry out the
+[1:28:07] assessment systematically
+[1:28:10] so this is what I feel
+[1:28:15] okay sir thank you thank you very much
+[1:28:17] there are two more questions uh Dr Singh
+[1:28:20] one is from Tanga well Dr Tanga where
+[1:28:23] he's here she's asking is it possible to
+[1:28:25] predict the forthcoming tsunami
+[1:28:26] prediction based on the past and value
+[1:28:28] of tsunamis
+[1:28:30] yes this is also you know
+[1:28:33] important discipline uh this
+[1:28:36] geologists and geodesic people they keep
+[1:28:39] predicting So based on the paleo-sonomic
+[1:28:42] studies and uh
+[1:28:44] uh these kind of you know means
+[1:28:47] detail in-depth studies they predict
+[1:28:50] that but still I think that is a very
+[1:28:53] very gray area so I I think if you look
+[1:28:56] at the extreme event or let us say so in
+[1:28:59] that mostly the probabilistic or the
+[1:29:01] predictive aspects are not taken into
+[1:29:03] economies let us say in past
+[1:29:05] uh nine plus magnitude earthquake has
+[1:29:08] taken place so we assume that when we
+[1:29:10] design our facility and be ready for
+[1:29:12] that so that is the most conservative
+[1:29:13] approach
+[1:29:15] and that was that is what was done for
+[1:29:18] the kudam kulam site means uh we assumed
+[1:29:21] even for the macaron that nine magnitude
+[1:29:23] although there is a decision by the you
+[1:29:25] know expert that 8.1 or so it will not
+[1:29:29] be exceeding similarly for the Java
+[1:29:31] Sumatra 9.2 more than that is not
+[1:29:34] possible but still I think people do
+[1:29:36] that
+[1:29:40] thank you Dr Singh there is one more
+[1:29:43] question from Dr gopal venkateswara
+[1:29:47] is there any definite frequency for
+[1:29:49] tsunami resulting under sea earthquakes
+[1:29:52] or are they are or do they occur
+[1:29:54] randomly
+[1:29:59] see this actually needs to have a look
+[1:30:02] on also you know various fault
+[1:30:04] parameters and you know so this is a
+[1:30:07] subject basically you know means again
+[1:30:09] in the prediction area means it is not
+[1:30:11] possible so you see like we are hearing
+[1:30:13] uh Himalayan earthquake it will be now
+[1:30:15] any so they are mentioning that you know
+[1:30:18] and 1934 Bihar Nepal earthquake or
+[1:30:21] before that also there was an earthquake
+[1:30:23] so they are saying that again 100 years
+[1:30:25] later you must be saying in the
+[1:30:26] newspaper uttarakhand will experience
+[1:30:28] that and Delhi will be affected so these
+[1:30:30] are again you know means very very gray
+[1:30:33] area so earthquake predictions as such
+[1:30:35] you know means there are some
+[1:30:38] papers available which you can predict
+[1:30:40] only in let us say if earthquake is
+[1:30:42] coming in a few minutes or in case of
+[1:30:45] half an hour or 40 minutes not before
+[1:30:47] that yes of course there are theories
+[1:30:49] there are experts who are differing in
+[1:30:51] opinions so best possible route is to
+[1:30:54] design your facility in such a manner
+[1:30:56] that even if let us say this extreme
+[1:30:58] event happens then at least your plant
+[1:31:01] is protected people are protected and
+[1:31:03] you don't lose the faith of the public
+[1:31:04] so according to me for any you know
+[1:31:07] developing country like India if we have
+[1:31:10] to Mars ahead we have to in show on it
+[1:31:13] means basically they should have
+[1:31:14] believed in the engineers and scientists
+[1:31:16] that yes at least they have taken care
+[1:31:17] in the plant design such that even if
+[1:31:20] let us say because you know these events
+[1:31:22] let us say because moment we go to the
+[1:31:24] extreme events we don't take
+[1:31:25] probabilistic aspect and this is the
+[1:31:27] weak point means we say that yes this
+[1:31:29] has happened now what is whether the
+[1:31:31] public can be protected where there is
+[1:31:33] any requirement of the relocation that
+[1:31:35] can be avoided so if we are ensuring
+[1:31:37] that then I think technologically we can
+[1:31:39] progress
+[1:31:42] okay thank you Dr Singh for answering
+[1:31:46] each and every question and whichever
+[1:31:48] the range was quite a big range from
+[1:31:51] prediction to actual modeling part of it
+[1:31:53] so thank you so much and I hand over
+[1:31:55] back to Dr Rama thank you sir thank you
+[1:31:59] I have once again thank you Dr Singh for
+[1:32:02] giving us this opportunity to listen to
+[1:32:04] your wonderful work
+[1:32:05] uh it was my uh a long desire that I
+[1:32:09] should call you but then before our
+[1:32:11] tenure ends that happened and I am very
+[1:32:14] happy about that
+[1:32:15] I thank our
+[1:32:18] [Music]
+[1:32:19] foreign
+[1:32:26] I also thank the executive committee of
+[1:32:28] ins for encouraging this scientific work
+[1:32:31] I thank mittal and City
+[1:32:35] Raj gopal for circulating the
+[1:32:38] information to all the members
+[1:32:40] normally I uh inform about the next
+[1:32:43] webinar that is my practice
+[1:32:46] but then our tenure is ending now
+[1:32:49] elections are going on and I don't want
+[1:32:51] to take chance
+[1:32:54] the next person will
+[1:32:56] take forward this so I reserve that if
+[1:33:00] at all there is any this will be
+[1:33:01] intimated to all of you so I thank each
+[1:33:03] and everyone particularly the viewers
+[1:33:05] for participating in this discussion and
+[1:33:08] making it Lively it has been very
+[1:33:11] popular the way participation is seen
+[1:33:13] today thanks to uh Singh for his
+[1:33:17] exciting topic of discussion thank you
+[1:33:20] all uh you take my take your permission
+[1:33:22] to uh
+[1:33:24] stop the recording and also stop the

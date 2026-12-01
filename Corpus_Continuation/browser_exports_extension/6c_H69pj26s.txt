@@ -1,0 +1,488 @@
+YouTube transcript
+Video ID: 6c_H69pj26s
+Language: en
+Captions: auto-generated
+Retrieved with: youtube-transcript-api (caption track, not the browser transcript panel)
+Tracks: en(asr)
+
+[0:00] It feels like everyone on the planet is
+[0:01] building their own nuclear reactor
+[0:02] company at the moment.
+[0:03] >> Small plant, very easy, very safe.
+[0:05] >> SMRs are the future.
+[0:07] >> This is real and it's happening [music]
+[0:09] right now.
+[0:10] >> The six-pack of small nuclear reactors.
+[0:12] >> But are we really entering the golden
+[0:14] age of fun-sized fision? Well, if you
+[0:16] ask me, maybe not. For the majority of
+[0:18] the 20th century, we built nuclear power
+[0:20] around very large reactors. These plants
+[0:23] were engineering giants, typically
+[0:24] producing 1,00 to 1,600 megawatts of
+[0:27] electricity designed to supply power to
+[0:29] entire regions. They worked, but they
+[0:32] came with some serious drawbacks.
+[0:33] Gigawatt scale nuclear power plants
+[0:35] often cost more than $10 billion and can
+[0:38] take a decade or longer to build.
+[0:40] Looking at you, Hinckley PointC, this
+[0:42] only makes sense if governments can
+[0:44] commit to long-term planning, political
+[0:46] stability, and consistent funding, which
+[0:48] historically has been a little bit
+[0:50] optimistic. Small modular reactors or
+[0:53] SMRs aimed to flip that model. A typical
+[0:56] SMR produces around 300 megawatt. Tiny
+[0:59] compared to traditional plants, but
+[1:00] still enough to power over a 100,000
+[1:02] homes. They are designed to be
+[1:04] manufactured in factories, shipped by
+[1:06] truck or barge, and assembled on site
+[1:09] like nuclear Lego. By building lots of
+[1:11] identical units, the theory was that the
+[1:13] cost per reactor drops dramatically.
+[1:15] Some developers even claim deployment
+[1:17] timelines of just two to three years
+[1:19] once mass production begins. That sounds
+[1:21] good in theory, but when you're looking
+[1:23] at what's actually happened so far, that
+[1:25] promise hasn't really materialized. The
+[1:28] clearest example is New Scale in the
+[1:30] United States. This was the most
+[1:31] advanced SML project in the Western
+[1:33] world, backed by the US government, and
+[1:35] approved by nuclear regulators. When it
+[1:37] was announced, New Scale claimed it
+[1:39] could deliver electricity for around $55
+[1:41] per megawatt hour and have reactors open
+[1:44] by the mid 2020s. But as the design
+[1:46] matured, costs climbed and projected
+[1:48] electricity prices rose to nearly $90
+[1:51] per megawatt hour before financing, and
+[1:53] the total cost ballooned to more than $9
+[1:55] billion for a relatively small plant.
+[1:57] Finally, in November of 2023, the entire
+[2:00] project was cancelled. Globally, there
+[2:02] are only a handful of SMRs actually
+[2:05] operating, and they don't paint a
+[2:07] flattering picture. Russia's floating
+[2:09] nuclear plant, Academic Linosov, is
+[2:11] often cited as proof that SMRs work, but
+[2:14] construction began in 2007, and the
+[2:17] plant didn't enter service until 2020.
+[2:19] An estimate still put its cost as
+[2:20] several billion dollars for just a 70
+[2:23] megawatt reactor, making it one of the
+[2:24] most expensive nuclear plants ever built
+[2:27] on a per megawatt basis. It works, but
+[2:29] it also directly contradicts the claim
+[2:31] that smaller reactors are inherently
+[2:33] cheaper. And China's experience tells a
+[2:35] similar story. Its ACP- 100 SMR began
+[2:38] construction in 2021 and was originally
+[2:40] expected to come online in 2025. That
+[2:43] timeline has already come and gone, and
+[2:44] this is happening in a country with
+[2:45] state controlled nuclear industry,
+[2:47] central planning, and established supply
+[2:49] chain. That is about as favorable of an
+[2:51] environment as SMRs could possibly hope
+[2:53] for. One of the big problems behind SMRs
+[2:55] is that they rely on the assumption that
+[2:57] things keep behaving the same as you
+[2:59] scale them down. But economics and also,
+[3:01] I guess, physics both have something to
+[3:03] say about that. The issues being faced
+[3:04] by nearly all global SMR projects aren't
+[3:07] just the teething problems that you'd
+[3:08] expect when creating a new technology,
+[3:10] but it boils down to a more fundamental
+[3:12] set of problems, which is what I want to
+[3:14] talk about today. Before going super
+[3:15] critical, I have to take a moment to
+[3:16] thank the sponsor of today's video, ODU,
+[3:19] the all-in-one business management
+[3:20] platform that's actually a great example
+[3:21] of when modular design does work with
+[3:24] invoicing, accounting, project
+[3:25] management, inventory, CRM, and even
+[3:27] website creation. ODU is the all-in-one
+[3:29] place that gives you everything you need
+[3:30] to run a business with minimal
+[3:31] meltdowns. [music] For example, let's
+[3:33] say purely hypothetically, I'm starting
+[3:35] a brand new small modular reactor
+[3:36] company. With ODO's website application,
+[3:38] I can build a professional website
+[3:39] quickly, easily, and for free. The
+[3:42] website design process walks you through
+[3:43] the whole thing in just four steps.
+[3:45] First, you define what site you want,
+[3:46] your industry, and your goals. Then, you
+[3:48] pick a color palette or upload your
+[3:50] logo. In my case, something that says
+[3:51] nuclear power, but in a safe, abstract
+[3:53] way, like a leaf. After that, you add
+[3:55] pages, features, and finally, choose a
+[3:57] theme from a genuinely wide range of
+[3:58] options. And the best part is that the
+[4:00] website builder requires no technical
+[4:01] skill at all. And everything is drag and
+[4:03] drop, so you can build your own modular
+[4:04] site by placing blocks anywhere on the
+[4:06] page. You can customize each category
+[4:08] block even further with internal content
+[4:10] blocks, text, images, colors, and all
+[4:12] are fully adjustable, and you can even
+[4:14] animate individual elements. Your first
+[4:15] ODU app is free for life, including
+[4:17] unlimited hosting support and a free
+[4:19] custom domain name for 1 year. If you
+[4:21] want to build your business further, you
+[4:23] can add more apps with an affordable
+[4:24] plan, meaning that unlike Nuclear Power
+[4:26] Plant, ODU doesn't require a decade long
+[4:28] commitment or a multi-stage financing
+[4:30] plan. If you want to check it out,
+[4:31] there's a link down in the description.
+[4:32] Thank you again, ODU, for supporting the
+[4:34] channel. Now, back to the video. My
+[4:36] eyes, the goggles do nothing.
+[4:40] >> You might have heard me express a mild
+[4:41] level of disappointment that at the end
+[4:43] of the day, a lot of the clever fision
+[4:44] and even fusion reactor designs coming
+[4:46] out are just increasingly complicated
+[4:48] ways to boil water, and that the steam
+[4:50] engine that they rely on ultimately
+[4:52] hasn't really evolved since the 1800s.
+[4:54] Now, that sounds like a bit of a
+[4:56] flippant remark, but it's actually kind
+[4:57] of a huge problem. Regardless of how
+[5:00] clever the reactor is, ultimately what a
+[5:02] lot of the nuclear reactors are at their
+[5:04] core, no pun intended, are devices that
+[5:06] produce heat, then pump that heat into a
+[5:08] heat exchanger in order to boil water,
+[5:10] produce steam, and power a turbine to
+[5:12] generate electricity. That steam is then
+[5:14] cooled, condenses down back into water,
+[5:16] and the whole thing goes round again in
+[5:18] a process called the Rankin cycle, named
+[5:20] after William Rankin, a 19th century
+[5:22] engineer and strong contender for the
+[5:24] most intense beard in human history. The
+[5:26] efficiency of that process is
+[5:27] fundamentally limited by the temperature
+[5:29] difference between the hot source and
+[5:31] the cold sink. The efficiency follows
+[5:33] the caro relationship of one minus the
+[5:35] ratio of the cold temperature to the hot
+[5:37] temperature. So the bigger the
+[5:38] temperature difference, the more
+[5:39] efficiently your heat turns into
+[5:41] electricity. Problem number one, and
+[5:42] it's a big one, is pretty much every
+[5:44] design, whether it's for large nuclear
+[5:46] or new small modular reactors, uses the
+[5:49] same steam turbine generator as a way of
+[5:52] converting heat into electricity. And
+[5:54] using this architecture has a
+[5:56] fundamental flaw. How hot it can
+[5:59] actually operate. To keep the water only
+[6:02] boiling where you actually want it and
+[6:03] not boiling where you don't want it,
+[6:05] pressures in the pipe work need to be
+[6:07] incredibly high. This places the reactor
+[6:09] vessel piping and heat exchangers under
+[6:12] constant mechanical stress. And even
+[6:13] though it is well below the melting
+[6:15] temperatures, sustained operation above
+[6:17] roughly 280 to 320° C, causes permanent
+[6:21] damage in shape or length called creep,
+[6:23] as well as a long-term weakening that
+[6:24] occurs in steels and alloys exposed to
+[6:26] neutron radiation. Because these
+[6:28] components are safety critical, and
+[6:29] they're expected to operate for 60 plus
+[6:31] years, their allowable temperature is
+[6:33] capped conservatively, usually below
+[6:35] 300° C. This limits the practical
+[6:38] thermal efficiency of the steam turbine
+[6:40] to about 30 to 35%. But there's another
+[6:43] important less talked about reason for
+[6:45] the general limit, which is that if we
+[6:47] go any higher, we start to approach the
+[6:49] critical point of water, which is about
+[6:51] 374° C at 22 megapascals. Beyond this,
+[6:56] water exists in both a liquid and a gas
+[6:58] state at the same time, reducing its
+[7:01] ability to generate the pressure needed
+[7:02] to drive the turbines. This places a
+[7:05] strict limit on the efficiency, even if
+[7:07] the material constraints weren't a
+[7:08] problem. However, although it's rare,
+[7:10] this has worked for large nuclear in the
+[7:12] past. But why will this not be true if
+[7:14] we take the same approach for small
+[7:15] modular reactors?
+[7:17] >> Just how is nuclear energy turned into
+[7:20] electricity?
+[7:21] >> That 30 to 35% figure is a conversion
+[7:23] efficiency. And it in of itself isn't
+[7:25] really a showstopper. What we actually
+[7:27] care about is how much absolute power we
+[7:30] can get out of the other end. And at
+[7:32] huge scales, reactors compensate for
+[7:34] mediocre efficiency by operating at
+[7:36] enormous thermal powers. If we have only
+[7:39] 33% efficiency, a 3,000 megawatt reactor
+[7:43] is generating 1,000 megawatts of
+[7:45] electricity continuously, day and night,
+[7:47] which is useful on a societal scale,
+[7:49] even with high upfront plant costs. And
+[7:51] it becomes economical because we cram as
+[7:54] much thermal power as possible behind
+[7:56] one big semi-efficient turbine island,
+[7:58] spreading the balance of plant costs
+[8:00] over lots of megawatts generated. And on
+[8:02] a levelized cost basis, new large
+[8:04] nuclear projects typically fall in the
+[8:06] range of $80 to $120 per megawatt hour.
+[8:10] That's higher than things like offshore
+[8:11] wind at roughly $30 to $60 per megawatt
+[8:14] hour and utility scale solar about $25
+[8:16] to $50, but it is broadly comparable to
+[8:18] offshore wind at 70 to 120 and gas fired
+[8:21] power at 45 to75. once fuel price
+[8:24] volatility and carbon costs are
+[8:26] included. But back to where we started
+[8:28] this conversation, the problem with
+[8:29] deploying large nuclear is that it is
+[8:31] complex and often runs overtime and
+[8:33] overbudget, so never actually gets built
+[8:36] in the first place. This is exactly what
+[8:38] prompted us to switch to SMRs. But for
+[8:40] SMRs, if you shrink the plant, those
+[8:43] same systems become disproportionately
+[8:45] expensive. In a large reactor, the
+[8:47] turbine island might be 500 million to 1
+[8:50] billion. But for an SMR producing five
+[8:52] times less power, the Turbine Island
+[8:54] might still cost 200 to 400 million,
+[8:56] only around 50% cheaper. So
+[8:58] proportionally, you end up paying a very
+[9:00] high cost for very mediocre
+[9:02] thermodynamics. A weird but very
+[9:04] accurate phrase that I wish was on a
+[9:05] t-shirt. And ultimately means that a lot
+[9:07] of the economic logic doesn't quite add
+[9:09] up to criticality when you shrink the
+[9:11] plant down, even if you're able to
+[9:13] modulize a reproducible reactor. This is
+[9:16] why many SMR projects today are quoting
+[9:18] a more realistic LEC in the region of 90
+[9:20] to 150 megawatt hour range, more
+[9:23] expensive than large nuclear projects
+[9:25] with the future promise of it will come
+[9:27] down at some point due to learning
+[9:29] costs. The final damper maybe on these
+[9:30] sorts of projects is that most SMR
+[9:32] designs prioritize passive safety
+[9:34] features like natural circulation and
+[9:36] gravitydriven cooling to avoid active
+[9:38] pumping systems that require human
+[9:39] intervention and might fail when you
+[9:41] really don't want them to. Those systems
+[9:43] place even tighter limits on the
+[9:44] operating pressure and temperature which
+[9:46] pushes the efficiency below the already
+[9:48] fairly depressing 35% ceiling of
+[9:51] watercooled reactors. As I look at the
+[9:52] current set of designs for SMR projects
+[9:54] out there in the world, it is almost as
+[9:56] if we forgot why we built nuclear so
+[9:59] large in the first place. And that's
+[10:01] before we even get to the physics.
+[10:03] >> Go big or go home.
+[10:04] >> There is another underdised complication
+[10:06] for small modular reactors. Shrinking
+[10:09] the reactor down makes it harder to
+[10:11] sustain fision using conventional
+[10:12] nuclear fuels. In large reactors, the
+[10:14] sheer size of the core helps neutrons
+[10:16] stay inside the reactive material
+[10:18] environment long enough to collide with
+[10:20] fuel and trigger more fision events.
+[10:22] When you make the core smaller, neutrons
+[10:25] can more easily end up just embedding
+[10:27] themselves in the reactor sidewalls,
+[10:29] ending the critical reaction. This
+[10:31] effect is called geometric neutron
+[10:33] leakage. And as the reactor core gets
+[10:35] smaller, its volume reduces at a faster
+[10:37] rate than the surface area, making
+[10:39] neutron leakage more likely. In order to
+[10:41] compensate for these losses, SMR
+[10:43] designers often need to use higher
+[10:45] enriched fuels, increasing the
+[10:47] concentration of uranium 235 beyond the
+[10:49] normal 3 to 5% used in most normal large
+[10:51] reactors to between 5% and just under
+[10:54] 20%. These are called Halo fuels and
+[10:57] this puts more reactive material back in
+[10:59] a smaller volume and helps keep the
+[11:01] reactor critical and allowing for longer
+[11:03] fuel cycles. But it also introduces new
+[11:05] problems. Halo isn't widely available
+[11:07] yet. It has a much more limited supply
+[11:09] chain and requires stricter security
+[11:11] licensing and handling than conventional
+[11:13] fuels for kind of obvious reason. You're
+[11:15] basically at this point making enriched
+[11:16] uranium which most governments of the
+[11:18] world frown on. Fuel enriched above 5%
+[11:21] crosses into a category that raises
+[11:22] non-prololiferation and export control
+[11:24] concerns, complicating international
+[11:26] deployment. And if you approach that
+[11:28] golden 20% mark, people really start to
+[11:30] raise their eyebrows cuz it looks like
+[11:31] you're making weapons grade uranium. At
+[11:33] the same time as this, the
+[11:34] infrastructure to actually produce Halo
+[11:36] at scale barely exists outside of a few
+[11:39] countries. So while smaller reactors
+[11:41] sound simpler, they quietly push
+[11:43] designers towards more complex fuel
+[11:45] strategies. And in many cases, SMRs are
+[11:47] trading mechanical simplicity for fuel
+[11:50] complexity. And that fuel bottleneck is
+[11:52] now one of the biggest practical
+[11:53] barriers to turning SMR concepts into
+[11:55] real deployable power plants. It is
+[11:57] solvable with scale up time and policy
+[12:00] change, but it's definitely a barrier.
+[12:01] So, with this problem to face, what do
+[12:03] you actually end up doing as an SMR
+[12:05] company?
+[12:06] >> Now, tell them how to run a nuclear
+[12:07] plant.
+[12:08] >> What I'm seeing at the moment is you're
+[12:09] really left with one of two options. You
+[12:11] can combine many SMRs around a central
+[12:13] steam turbine called a multi-odular
+[12:15] small modular reactor. What a mouthful.
+[12:18] But this means that in principle we've
+[12:19] moved from supposedly cheap factory
+[12:21] reproducible reactors to once again
+[12:23] building large semi-bespoke nuclear
+[12:26] facilities. This was the exact story in
+[12:28] the canceled project by New Scale Power
+[12:29] in Idaho that planned multiple small
+[12:31] reactors feeding into a single shared
+[12:34] turbine island. Also, if we take this
+[12:36] design approach, we introduce the new
+[12:38] problem of getting these reactor modules
+[12:39] to operate with compatible pressures,
+[12:41] flow rates, and energy exchanges. So,
+[12:43] projects require additional complex
+[12:45] systems and engineering overheads that
+[12:47] may be more than anyone actually signed
+[12:49] up for. The other approach I'm seeing
+[12:50] these companies take, which maybe
+[12:52] conflicts with the outward facade of
+[12:54] this power is being generated for the
+[12:56] people, is that you move your commercial
+[12:59] strategy to better take into account the
+[13:01] smallcale reactor systems that you're
+[13:02] designing. selling SMRs into niches
+[13:05] where electricity prices are not the
+[13:07] primary constraint. Something like
+[13:08] remote grids or islands or mining
+[13:10] operations or military bases where at
+[13:12] the moment these sites rely on diesel or
+[13:14] imported fuels. In these contexts,
+[13:16] electricity is already well over $100
+[13:19] per megawatt hour. So SMRs can be
+[13:21] competitive despite higher generation
+[13:23] costs while also offering fuel security
+[13:25] and lower emissions if that's something
+[13:27] the military decides to care about. You
+[13:29] might also try and bundle electricity
+[13:30] with other value streams like combined
+[13:32] heat and power systems supplying not
+[13:34] just electricity but also industrial
+[13:36] process heat, district heating or
+[13:38] hydrogen production. But here again your
+[13:40] steam engine design is a massive
+[13:41] limitation. You are capped at about 300°
+[13:44] C which sounds hot but is actually
+[13:47] referred to within industry as low
+[13:49] temperature heat and isn't useful for
+[13:51] most industry processes. These
+[13:53] fundamentals limit the current SMR
+[13:55] designs that are coming to the market to
+[13:57] actually making that much of an impact
+[13:59] in the common electricity market and us
+[14:02] the consumer which I think is the one
+[14:04] that was actually excited about this all
+[14:06] along. The first generation of these
+[14:07] SMRs aren't going to be the silver
+[14:09] bullet to the energy crisis that we all
+[14:12] have assumed that they were built as. So
+[14:14] the big question on everybody's mind is
+[14:15] what do you actually do about it? I
+[14:18] think there are two things that would
+[14:19] materially move the world in the right
+[14:21] direction. Number one, if a country
+[14:23] committed to building tens or maybe
+[14:24] hundreds of the exact same small modular
+[14:26] reactor design, I think you would get
+[14:28] meaningful benefits from economies of
+[14:30] scale and cost of learning reductions
+[14:32] that would materially reduce the cost of
+[14:34] rolling out this technology. However,
+[14:36] you will always be limited by the
+[14:38] fundamental physics that is the steam
+[14:41] engine. So, I think option number two
+[14:43] [music] is kind of more interesting to
+[14:45] me. You finally, as the human race, take
+[14:47] the bold move and step away from finding
+[14:49] increasingly complicated ways to boil
+[14:52] water and instead use a different
+[14:54] technology to turn the heat of a nuclear
+[14:56] reaction into electricity. Now, there
+[14:58] are some options out there already
+[15:00] bubbling the periphery, no pun intended,
+[15:02] which I think are pretty interesting to
+[15:03] look at, but beyond the scope of today's
+[15:05] video. But what I don't talk about much
+[15:06] on YouTube is when I'm not on the
+[15:08] internet, I'm something called a venture
+[15:09] [music] scientist. I help use my
+[15:11] scientific and commercial background to
+[15:13] help teams of scientists and engineers
+[15:14] around the world build technologies and
+[15:16] launch companies that otherwise might
+[15:18] not exist. And then I help others invest
+[15:20] in those companies. My sell to you today
+[15:22] if you are listening to this video and
+[15:24] you have some interesting ideas about
+[15:25] how we might solve this percolating in
+[15:27] the back of your mind. I would like to
+[15:29] have a conversation with you. I will
+[15:30] leave some links down in the description
+[15:32] by which you can get in contact with me
+[15:33] or my team and maybe the next time I
+[15:35] talk about this topic I will finally get
+[15:37] to say and it doesn't use a steam
+[15:39] engine. If you are just interested in
+[15:41] the things that I do when I am not on
+[15:42] YouTube, I will leave a link to our
+[15:43] Patreon and to our newsletter, which is
+[15:45] roughly weekly, where I want to share
+[15:47] just some things that I get up to. Thank
+[15:49] you as always for watching. I will see
+[15:51] you in the next one. Goodbye.

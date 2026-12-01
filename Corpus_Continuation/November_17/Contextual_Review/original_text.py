@@ -1,4 +1,4 @@
-"""Rebuild the plain text MAXQDA holds for the 122 originally imported transcripts.
+"""Rebuild the plain text MAXQDA holds for the 122 originally imported transcripts and the 20 extension transcripts (301-320).
 
 The originals were imported as MAXQDA structured text from three RTF files. The
 project stores document text encrypted, so the text is rebuilt from those files:
@@ -19,6 +19,7 @@ sources = [
     continuation / 'Ready_to_import' / 'batch_002_058.rtf',
     continuation / 'Browser_batch' / 'browser_transcripts_coded.rtf',
     continuation.parent / 'First_Transcript_Pilot' / 'Ready_to_import' / 'uXVuhLJQpLg_coded_transcript.rtf',
+    root / 'Extension_Import' / 'Extension_Transcripts.rtf',  # records 301-320 (extension draw)
 ]
 token = re.compile(r'\\par\n?|\\u(-?\d+)\?|\\([\\{}])|([{}\r\n])|(.)', re.S)
 block_header = re.compile(r'^\[(?:\d\d:\d\d:\d\d\.\d{3} - \d\d:\d\d:\d\d\.\d{3}|[\d:]+; last cue starts [\d:]+)\] \S+_B(\d{4}) \| Caption cues \d+-\d+$', re.M)
@@ -62,7 +63,7 @@ def original_texts():
         video = 'uXVuhLJQpLg' if name.startswith('uXVuhLJQpLg') else name.split('_', 1)[1][:11]
         by_video[video] = text
     with (root / 'Contextual_Review_Status.csv').open(encoding='utf-8-sig', newline='') as handle:
-        rows = [r for r in csv.DictReader(handle) if r['collection_state'] == 'Previously imported']
+        rows = [r for r in csv.DictReader(handle) if r['collection_state'] in ('Previously imported', 'Extension import')]
     return {r['shortlist_no']: (r['native_document'], r['video_id'], by_video[r['video_id']]) for r in rows}
 
 
@@ -103,4 +104,4 @@ if __name__ == '__main__':
             mismatched += 1
     connection.close()
     print(f'{len(texts)} documents; {matched} codings match, {mismatched} do not')
-    assert len(texts) == 122 and mismatched == 0
+    assert len(texts) == len(original_texts()) and mismatched == 0
