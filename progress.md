@@ -239,3 +239,25 @@ Notes and open items:
 - **Content warnings.** Record 302 (talk radio) contains claims contrary to mainstream climate science. These are coded as the speakers' claims only. The long off-topic segments in that record are left uncoded.
 
 - **MAXQDA keeps deleted codings in the file.** Deleted codings stay in the `Codings` table and are flagged in `undo_Marker` (TopicID 10, FieldID 0, Exist 0). The read-only scripts (`verify_contextual.py`, `build_contextual.py`, `original_text.py`, `update_review_status.py`) now exclude these rows. Any new query against `Codings` must apply the same filter. Also, MAXQDA saves deletions to disk only when the project is closed.
+
+## Speaker affiliations (batch 107): built, import pending
+
+Each speaker in all 300 coded records was identified from captions and introductions only (no inference from channels or video titles). The results are in `Corpus_Continuation/November_17/Speaker_Affiliations.csv`, which has 562 rows. Each row gives the record, the location, the speaker as named in the captions, the stated role or affiliation, the affiliation type and the basis for it.
+
+A new code group, "05 Speaker affiliation", has eight codes:
+- Academic or research institution
+- Industry or commercial organisation
+- Government agency or regulator
+- Advocacy group, NGO or think tank
+- Media or journalist
+- Independent communicator
+- Politician or party official
+- Unidentified or affiliation not stated
+
+`build_contextual.py` adds this group to the codebook when the baseline lacks it, using fixed GUIDs (uuid5 of 'rst-speaker-affiliation:' plus the label). Each code is applied to the unit where the speaker is introduced or identifies themself. "Unidentified" is used when no one is introduced or when a named speaker's affiliation is not stated.
+
+`Contextual_Review_107/decisions.psv` merges speakers who share a unit, giving 521 passages and 551 assignments. Repeated cue times must carry `#1` explicitly. The build passed (300 records, 551 expected).
+
+Open items:
+- **Import not done.** The MAXQDA import has not been run, because screen capture was unavailable. Next: `pre.sh 107`, then the usual REFI export and Teamwork import, then `post.sh 107`.
+- **Unchecked placements.** Placements located by name search were spot-checked, but not every one was read in full. Some panel records list several panellists in one row.
