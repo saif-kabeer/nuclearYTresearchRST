@@ -30,7 +30,7 @@ connection = sqlite3.connect(project.as_uri() + '?mode=ro&immutable=1', uri=True
 names = {identifier: name for identifier, _, name in connection.execute(
     'SELECT ID,TID,Name FROM Texts ORDER BY TID'
 )}
-counts = Counter(document for (document,) in connection.execute('SELECT TextID FROM Codings'))
+counts = Counter(document for (document,) in connection.execute('SELECT TextID FROM Codings WHERE ID NOT IN (SELECT RowID FROM undo_Marker WHERE TopicID=10 AND FieldID=0 AND Exist=0)'))
 connection.close()
 earlier_passages = {record['video_id'] for record in read_csv(root / 'contextual_passages.csv')}
 results = []

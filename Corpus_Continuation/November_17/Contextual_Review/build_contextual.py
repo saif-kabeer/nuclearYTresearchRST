@@ -72,7 +72,7 @@ def existing_spans(document, code):
         names = dict(connection.execute('SELECT ID,Name FROM Texts'))
         words = dict(connection.execute('SELECT ID,Name FROM Codewords'))
         _project_spans = {}
-        for text, word, start, end in connection.execute('SELECT TextID,WordID,SegPos1X,SegPos2X FROM Codings'):
+        for text, word, start, end in connection.execute('SELECT TextID,WordID,SegPos1X,SegPos2X FROM Codings WHERE ID NOT IN (SELECT RowID FROM undo_Marker WHERE TopicID=10 AND FieldID=0 AND Exist=0)'):
             _project_spans.setdefault((names[text], words[word]), []).append((start, end))
         connection.close()
     return _project_spans.get((document, code), [])
