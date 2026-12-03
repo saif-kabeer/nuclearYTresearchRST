@@ -41,6 +41,14 @@ labels = {
  'MORAL':'Moral evaluation','MYTH':'Mythopoesis','SUST':'Sustainable','COND':'Conditional sustainability',
  'UNSUST':'Unsustainable','MIX':'Unclear or mixed',
 }
+# 05 Speaker affiliation: added to the codebook below when the baseline lacks it.
+speaker_labels = {
+ 'ACAD':'Academic or research institution','IND':'Industry or commercial organisation',
+ 'GOV':'Government agency or regulator','NGO':'Advocacy group, NGO or think tank',
+ 'MEDIA':'Media or journalist','INDEP':'Independent communicator',
+ 'POL':'Politician or party official','UNID':'Unidentified or affiliation not stated',
+}
+labels.update(speaker_labels)
 entries = {}
 for line in (out/'decisions.psv').read_text(encoding='utf-8-sig').splitlines():
     if not line.strip() or line.startswith('#'):
@@ -82,6 +90,15 @@ with ZipFile(root/'Nuclear_Sustainability_New_Transcripts_Coded.qdpx') as baseli
     book = source_project.find('q:CodeBook',ns)
     project.append(book)
     codes = {c.get('name'):c.get('guid') for c in book.findall('.//q:Code',ns)}
+    if any(name not in codes for name in speaker_labels.values()):
+        def stable(key):
+            return str(uuid5(NAMESPACE_URL, 'rst-speaker-affiliation:' + key))
+        group = ET.SubElement(book.find('q:Codes',ns), tag('Code'), guid=stable('group'),
+            name='05 Speaker affiliation', isCodable='false', color='#7A5AC8')
+        for name in speaker_labels.values():
+            if name not in codes:
+                ET.SubElement(group, tag('Code'), guid=stable(name), name=name, isCodable='true', color='#7A5AC8')
+                codes[name] = stable(name)
     code_names = {value: key for key, value in codes.items()}
     imported = {s.attrib['name']:s for s in source_project.findall('q:Sources/q:TextSource',ns)}
     project_sources = ET.SubElement(project,tag('Sources'))
