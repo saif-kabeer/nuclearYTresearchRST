@@ -202,3 +202,38 @@ For these documents `decisions.psv` stamps are caption block numbers (`B12`), or
 | 91 | 44 | 133 | 14,948 |
 
 The continuation project file is now about 71 MB; GitHub warns above 50 MB and rejects files above 100 MB.
+
+## Corpus extension: records 301–320 (batches 92–105)
+
+Twenty further videos were drawn from the source pool (the "Nuclear YouTube Research - Corpus & Screening" sheet, Videos tab; snapshot in `Corpus_Continuation/source_pool_snapshot.json`). Selection reasons are in `Corpus_Continuation/November_17/Extension_Import/extension_selection.csv`, made by `Corpus_Continuation/prepare_extension.py`. Captions were collected with `collect_extension.py`; PZncrOwiTZg (record 315) has an empty manual track, so its auto-generated track was used. The transcripts were imported into the continuation project as structured text in a new document group. `original_text.py` now rebuilds their text as well. `corpus_status.csv` and `Contextual_Review_Status.csv` hold rows 301–320, all marked "Verified applied".
+
+All 20 were read in full and coded. From batch 99 onward, two records were combined per batch where possible.
+
+| Batch | Records | Native codings | Project total |
+|---|---|---|---|
+| 92 | 320 | 26 | 14,974 |
+| 93 | 319 | 24 | 14,998 |
+| 94 | 318 | 22 | 15,020 |
+| 95 | 317 | 40 | 15,060 |
+| 96 | 316 | 37 | 15,097 |
+| 97 | 315 | 57 | 15,154 |
+| 98 | 314 | 35 | 15,189 |
+| 99 | 313, 312 | 135 | 15,324 |
+| 100 | 311, 310 | 165 | 15,489 |
+| 101 | 309, 308 | 124 | 15,613 |
+| 102 | 307, 306 | 115 | 15,728 |
+| 103 | 305, 304 | 130 | 15,858 |
+| 104 | 303, 302 | 151 | 16,009 |
+| 105 | 301 | 54 | 16,063 |
+
+The final verification shows 320 documents, 16,063 codings, all code text verified, and 7,934 original-text codings matching with none mismatched. The project file is 69.4 MB, so it is still tracked as a single file. `project_parts.py split` runs inside every commit step and will produce the two-part copy once the file reaches 95 MB.
+
+Notes and open items:
+- **Code definitions.** From batch 97 onward, codes were checked against the codebook definitions in HANDOFF.md:
+  - PUB means identifiable published studies or surveys, not public opinion.
+  - MOD means simulations, projections or modelled pathways, not modular reactors.
+  - EMP means observations or measurements, not employment.
+  - MYTH means a narrative that carries a lesson, not myth-busting.
+- **Batches 92–96 need a correction pass.** They were imported before that check and use some codes loosely: PUB for public perception (for example in records 316, 318 and 320), MOD for SMRs (319), and MYTH for misconceptions (318, 320). Their decisions.psv files are unchanged. Fixing them in MAXQDA means removing the affected codings by hand; Teamwork import cannot delete codings. Some original batches show the same loose usage of PUB and MOD.
+- **Unverified identities.** Speaker names follow caption spellings with "(caption wording)" where garbled. Identities and credentials remain unverified for all extension records.
+- **Content warnings.** Record 302 (talk radio) contains claims contrary to mainstream climate science. These are coded as the speakers' claims only. The long off-topic segments in that record are left uncoded.
