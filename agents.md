@@ -12,7 +12,20 @@ The working file `Nuclear_Sustainability_Continuation.mqda` must always be compl
 - After working and before committing, run `python project_parts.py split`. Below 95 MB it does nothing; at 95 MB or more it refreshes both parts and the checksum and stages them. Commit and push the parts, never the full file.
 - `python project_parts.py check` reports the size and whether the parts match the working file.
 
+## Reading the MAXQDA database
+
+When MAXQDA deletes a coding it does not remove the row from the `Codings` table. It flags the row in `undo_Marker` with TopicID 10, FieldID 0 and Exist 0. Every read-only query that counts or compares codings must exclude those rows: `... FROM Codings WHERE ID NOT IN (SELECT RowID FROM undo_Marker WHERE TopicID=10 AND FieldID=0 AND Exist=0)`. The scripts in `November_17/Contextual_Review` already do this. MAXQDA writes deletions to the file only when the project is closed.
+
+Codes follow the codebook definitions in HANDOFF.md:
+- **Published studies (PUB):** identifiable studies, reports or surveys only, not public opinion in general.
+- **Models and scenarios (MOD):** simulations, projections or modelled pathways, not modular reactors.
+- **Empirical observations (EMP):** observations, measurements or experiments, not employment.
+- **Mythopoesis (MYTH):** a narrative that conveys a lesson, not myth-busting.
+- **Professional experience (EXP):** personal experience used as a warrant. Credentials alone are coded as Authorization.
+
 ## Corpus extension (records 301-320)
+
+Records 316-320 were re-coded in batch 106 to correct code misuse in batches 92-96 (see progress.md).
 
 The 300-record shortlist includes 20 records with no usable transcript (15 unresolved exports, 5 held language tracks); they stay in the status tables unchanged. Twenty replacements, numbered 301-320, were drawn from the non-shortlisted records of the source sheet's Videos tab (`Corpus_Continuation/source_pool_snapshot.json`). Their selection reasons are in `November_17/Extension_Import/extension_selection.csv`, captions in `Corpus_Continuation/browser_exports_extension` (retrieved with `collect_extension.py`), and the structured-text import file is `November_17/Extension_Import/Extension_Transcripts.rtf` (built by `prepare_extension.py`). They are imported into the working project and coded contextually like the originals; `Contextual_Review/original_text.py` rebuilds their text.
 

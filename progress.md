@@ -226,7 +226,7 @@ All 20 were read in full and coded. From batch 99 onward, two records were combi
 | 104 | 303, 302 | 151 | 16,009 |
 | 105 | 301 | 54 | 16,063 |
 
-The final verification shows 320 documents, 16,063 codings, all code text verified, and 7,934 original-text codings matching with none mismatched. The project file is 69.4 MB, so it is still tracked as a single file. `project_parts.py split` runs inside every commit step and will produce the two-part copy once the file reaches 95 MB.
+After batch 105, verification showed 320 documents, 16,063 codings, all code text verified, and 7,934 original-text codings matching with none mismatched. The project file is 69.4 MB, so it is still tracked as a single file. `project_parts.py split` runs inside every commit step and will produce the two-part copy once the file reaches 95 MB.
 
 Notes and open items:
 - **Code definitions.** From batch 97 onward, codes were checked against the codebook definitions in HANDOFF.md:
@@ -234,6 +234,8 @@ Notes and open items:
   - MOD means simulations, projections or modelled pathways, not modular reactors.
   - EMP means observations or measurements, not employment.
   - MYTH means a narrative that carries a lesson, not myth-busting.
-- **Batches 92–96 need a correction pass.** They were imported before that check and use some codes loosely: PUB for public perception (for example in records 316, 318 and 320), MOD for SMRs (319), and MYTH for misconceptions (318, 320). Their decisions.psv files are unchanged. Fixing them in MAXQDA means removing the affected codings by hand; Teamwork import cannot delete codings. Some original batches show the same loose usage of PUB and MOD.
+- **Batches 92–96 corrected (batch 106).** All 149 codings in records 316–320 were removed in MAXQDA (Smart Coding Tool, limited to those five documents, one code at a time). They were then re-imported from `Contextual_Review_106/decisions.psv`, which carries the corrected codes. In that file 37 rows changed: misused PUB, MOD, EMP, MYTH and EXP codes were replaced or dropped, and four rows whose only codes were misused were removed. The project now holds 16,036 codings, 122 of them in these five records. Verification passed with all code text verified and 7,907 original-text codings matching. The batch 92–96 decisions files are marked SUPERSEDED but kept. Some original batches still use PUB and MOD loosely; these have not been revisited.
 - **Unverified identities.** Speaker names follow caption spellings with "(caption wording)" where garbled. Identities and credentials remain unverified for all extension records.
 - **Content warnings.** Record 302 (talk radio) contains claims contrary to mainstream climate science. These are coded as the speakers' claims only. The long off-topic segments in that record are left uncoded.
+
+- **MAXQDA keeps deleted codings in the file.** Deleted codings stay in the `Codings` table and are flagged in `undo_Marker` (TopicID 10, FieldID 0, Exist 0). The read-only scripts (`verify_contextual.py`, `build_contextual.py`, `original_text.py`, `update_review_status.py`) now exclude these rows. Any new query against `Codings` must apply the same filter. Also, MAXQDA saves deletions to disk only when the project is closed.
