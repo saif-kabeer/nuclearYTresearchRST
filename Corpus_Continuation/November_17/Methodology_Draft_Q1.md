@@ -1,6 +1,6 @@
 # Methodology (draft, 4 December 2026)
 
-Draft written in the structure used by recent Q1 journal articles that report MAXQDA-based qualitative content analysis (see Appendix A). Figures come from the MAXQDA project and the analysis files in this folder. Items marked **[to confirm]** need a decision or a check before submission.
+Draft written in the structure used by recent journal articles, nine of ten in Q1 journals, that report MAXQDA-based qualitative content analysis (see Appendix A). Figures come from the MAXQDA project and the analysis files in this folder. Items marked **[to confirm]** need a decision or a check before submission.
 
 ## 3. Materials and methods
 
@@ -86,9 +86,9 @@ All videos are publicly available. Speakers are named only where they appear in 
 
 ---
 
-## Appendix A. Ten Q1 studies used as models
+## Appendix A. Ten studies used as models
 
-All ten were checked in the full text to confirm that MAXQDA was used, except where the note says otherwise. Quartile is the journal's best Scimago (SJR) quartile across its subject categories. **[to confirm on scimagojr.com before citing.]**
+All ten were checked in the full text to confirm that MAXQDA was used, except where the note says otherwise. Journal quartiles were checked on Scimago (SJR 2025, best quartile across the journal's subject categories) on 5 December 2026. Studies 1 to 9 are in Q1 journals. Study 10 is not: the Journal of Science Communication is Q2 (Communication). It is kept because it is the only model from the science-communication field, but it should be cited as a Q2 source or replaced. **[to decide]**
 
 | # | Study | Journal | Data | What we took from it |
 |---|---|---|---|---|
@@ -103,7 +103,7 @@ All ten were checked in the full text to confirm that MAXQDA was used, except wh
 | 9 | Bähr & Fliaster (2023) | Business Strategy and the Environment 32(2), 920–935. doi:10.1002/bse.3082 | Interviews and documents, seven energy firms | Lincoln and Guba trustworthiness criteria; open coding into first- and second-order themes in MAXQDA Plus 2020 |
 | 10 | Ruth et al. (2021) | Journal of Science Communication 20(04), A09. doi:10.22323/2.20040209 | Faculty survey and 13 interviews on science communication | Science-communication field; a priori codes from theory; audit trail, memos and peer debriefing in MAXQDA 2018 |
 
-Additional YouTube-specific model, not counted in the ten because its quartile is unconfirmed: Karki et al. (2025), "Pork production on YouTube: frame and sentiment analysis", *Frontiers in Communication* 10, 1557633. doi:10.3389/fcomm.2025.1557633. It reports a documented video-selection funnel, two coders on a 10% subsample, and MAXQDA 24.
+Additional YouTube-specific model, not counted in the ten because its journal is Q2 on Scimago (SJR 2025, Communication; Social Sciences (miscellaneous)): Karki et al. (2025), "Pork production on YouTube: frame and sentiment analysis", *Frontiers in Communication* 10, 1557633. doi:10.3389/fcomm.2025.1557633. It reports a documented video-selection funnel, two coders on a 10% subsample, and MAXQDA 24.
 
 ## Appendix B. Method references to add to the bibliography
 
