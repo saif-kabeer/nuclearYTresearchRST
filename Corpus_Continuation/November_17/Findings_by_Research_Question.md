@@ -1,6 +1,6 @@
 # Findings by research question (draft, 4 December 2026)
 
-This draft follows the methodology in `Methodology_Draft_Q1.md`. All figures are descriptive and come from `Discipline_Analysis.md`, the MAXQDA Crosstab and Code Relations Browser exports, and the speaker attribution files. Speaker attributions that rest on a role description or on context are still proposals for review, and the groups outside the physical/nuclear sciences are small. The patterns are therefore provisional.
+This draft follows the methodology in `Methodology_Draft_Q1.md`. All figures are descriptive and come from `Discipline_Analysis.md`, the MAXQDA Crosstab and Code Relations Browser exports, and the speaker attribution files. Speaker attributions that rest on a role description or on context were not checked against the audio, and the groups outside the physical/nuclear sciences are small. The patterns are therefore provisional.
 
 **How to read the tables.** Tables 1 to 3 give the share of documents in each group that contain a code at least once. A document belongs to a group if at least one of its speakers is in that group. These tables show what is discussed in videos where a given kind of scientist appears, not only what that scientist says. Each RQ therefore ends with a **speaker-level check** (full tables in `Speaker_Level_Analysis.md`), which counts each speaker once in two ways:
 
@@ -132,4 +132,4 @@ Group sizes (documents): physical/nuclear n = 91; climate or biological/ecologic
 2. **Repeated speakers.** One person appears on up to 34 records. Results counted per speaker (Table 4, numbers in brackets) should take precedence over raw segment counts.
 3. **Format and length.** Long videos (more than 10,000 words) contribute 62% of position segments.
 4. **Document-level tables.** Tables 1 to 3 count documents, so a code may come from a co-speaker outside the group. The speaker-level checks address this, but View A covers only evaluative passages and View B only single-speaker videos. Climate, biological/ecological and interdisciplinary speakers are too few in View B to compare.
-5. **Attribution.** 102 role-, context-, shared- and unresolved attributions are awaiting an audio check, and intercoder agreement has not yet been tested (see Methodology 3.7).
+5. **Attribution.** 87 attributions rest on a role description or on context and were not checked against the audio; 13 remain unresolved and are left out. Coding was done by a single coder, so no intercoder agreement statistic is available (see Methodology 3.7).
