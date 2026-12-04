@@ -296,3 +296,14 @@ Open items:
   - Speakers attributed to physical/nuclear give 59 Sustainable segments and 0 Unsustainable. Interdisciplinary speakers give 7 Unsustainable segments. Climate (Harjanne, Jacobson, Mitchell) is split.
 - **Document variables re-imported and verified.** All 2,100 values match and the coding count is still 16,587.
   - Re-importing does not update documents that sit outside a document group. Their 7 changed cells (records 144, 194, 214) were corrected by hand in the Data Editor.
+
+## Missing speakers, batch 108 and MAXQDA analysis (4 December 2026)
+
+- **Missing speakers added from captions.** Seven rows appended to `Speaker_Affiliations.csv` (now 569 rows): Ben Wheeler and the physicist introduced as 'anne-marie levins' (record 69), Dr Tracy Glynn (91), Dale Vince (243), and the record-191 panel (moderator Matthew of NA-YGN, the IAEA head of planning and economic studies, Brent Wanner of the IEA). Row 69 (record 47) is now Dr Walter Tromm (captions 'thomas balter'). These seven rows have no 05 Speaker affiliation codings in MAXQDA; batch 107 was not extended.
+- **Attribution review sheet.** `Attribution_Review_Sheet.csv` lists 102 role, context, multi and unresolved attributions with caption excerpts and empty reviewer columns.
+- **Batch 108 verified.** Position codes only, for scientist-speaker documents that had none: 158 (Leslie Dewan, two Sustainable segments) and 221 (Mark Jacobson, one Unsustainable). The other 45 target documents mention nuclear only in the background or have no explicit overall evaluation in a caption passage, so they stay without position codes. 16,590 codings; all 3 additions verified against the native batch.
+- **Document variables.** Seven changed cells for records 069, 091, 191 and 243 were edited in the Data Editor. After a project switch all 2,100 values match `Discipline_Document_Variables.txt`.
+- **Attribution.** 254 position decisions: named 84, single 68, role 60, context 27, unresolved 13, multi 2.
+- **MAXQDA analysis.** Crosstab of all codes by `scientist_groups_present` and the Code Relations Browser (all codes, intersection) were run in MAXQDA and exported to `Corpus_Continuation/November_17/MAXQDA_Analysis_Exports/` with a README. Documents with a physical/nuclear scientist hold 86 Sustainable and 9 Unsustainable segments; documents with interdisciplinary speakers hold 1 and 14.
+- **Write-up and questions.** `Preliminary_Findings_December_2026.md` (methods and preliminary findings) and `RST_Questions_Draft.md` (seven decisions for the supervisor). Both are drafts and have not been sent.
+- **Outstanding.** Human review of the attribution sheet and audio checks; the provisional Paterson profile (6 rows); a per-speaker comparison; affiliation codes for the seven new speakers; record 193 at 42:21 (IAEA speaker) is unresolved.

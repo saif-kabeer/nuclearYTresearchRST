@@ -8,21 +8,21 @@ A document counts in a group if at least one speaker in it belongs to that group
 
 | Group | Documents | With any position | Sustainable | Unsustainable | Conditional sustainability | Unclear or mixed |
 |---|---|---|---|---|---|---|
-| Physical/nuclear | 91 | 50 | 41 | 3 | 8 | 3 |
-| Climate | 8 | 4 | 1 | 3 | 1 | 1 |
+| Physical/nuclear | 91 | 51 | 42 | 3 | 8 | 3 |
+| Climate | 8 | 5 | 1 | 4 | 1 | 1 |
 | Biological/ecological | 4 | 4 | 3 | 1 | 0 | 0 |
 | Interdisciplinary | 7 | 4 | 1 | 4 | 0 | 0 |
-| Other field | 38 | 19 | 9 | 7 | 4 | 3 |
-| Field not stated | 255 | 99 | 67 | 23 | 13 | 6 |
-| All documents | 300 | 117 | 80 | 24 | 17 | 8 |
+| Other field | 38 | 20 | 9 | 8 | 4 | 3 |
+| Field not stated | 255 | 100 | 68 | 23 | 13 | 6 |
+| All documents | 300 | 119 | 81 | 25 | 17 | 8 |
 
 By `scientist_groups_present` (the MAXQDA document variable):
 
 | scientist_groups_present | Documents | With any position | Sustainable | Unsustainable | Conditional sustainability | Unclear or mixed |
 |---|---|---|---|---|---|---|
 | None | 192 | 56 | 35 | 13 | 8 | 4 |
-| Physical/nuclear | 89 | 49 | 40 | 3 | 8 | 3 |
-| Climate | 7 | 3 | 0 | 3 | 1 | 1 |
+| Physical/nuclear | 89 | 50 | 41 | 3 | 8 | 3 |
+| Climate | 7 | 4 | 0 | 4 | 1 | 1 |
 | Interdisciplinary | 6 | 4 | 1 | 4 | 0 | 0 |
 | Biological/ecological | 4 | 4 | 3 | 1 | 0 | 0 |
 | Physical/nuclear; Interdisciplinary | 1 | 0 | 0 | 0 | 0 | 0 |
@@ -57,28 +57,28 @@ Percentage of documents in each group that contain the code at least once.
 
 Codes overlapping position-coded segments (percentage of position segments that overlap the code at least once):
 
-| Code | Sustainable (n=155) | Unsustainable (n=60) | Conditional sustainability (n=22) | Unclear or mixed (n=10) |
+| Code | Sustainable (n=157) | Unsustainable (n=61) | Conditional sustainability (n=22) | Unclear or mixed (n=10) |
 |---|---|---|---|---|
-| Authorization | 34% | 30% | 45% | 10% |
+| Authorization | 34% | 31% | 45% | 10% |
 | Biodiversity and ecosystems | 16% | 8% | 0% | 10% |
 | Economic viability | 45% | 57% | 59% | 30% |
 | Empirical observations and experiments | 13% | 3% | 5% | 10% |
-| Energy security and resilience | 28% | 28% | 18% | 10% |
-| Justice and intergenerational impacts | 21% | 30% | 14% | 10% |
+| Energy security and resilience | 28% | 30% | 18% | 10% |
+| Justice and intergenerational impacts | 20% | 30% | 14% | 10% |
 | Low-carbon electricity | 72% | 75% | 50% | 70% |
 | Models and scenarios | 19% | 8% | 18% | 0% |
-| Moral evaluation | 12% | 22% | 9% | 10% |
+| Moral evaluation | 12% | 21% | 9% | 10% |
 | Mythopoesis | 14% | 3% | 5% | 0% |
-| Professional experience | 5% | 5% | 0% | 0% |
+| Professional experience | 4% | 5% | 0% | 0% |
 | Published studies and assessments | 21% | 15% | 27% | 10% |
-| Radioactive waste | 12% | 40% | 41% | 30% |
-| Rationalization | 15% | 13% | 14% | 70% |
+| Radioactive waste | 12% | 39% | 41% | 30% |
+| Rationalization | 17% | 15% | 14% | 70% |
 | Reliability | 41% | 7% | 23% | 10% |
-| Safety and health | 29% | 28% | 50% | 50% |
+| Safety and health | 29% | 30% | 50% | 50% |
 | Standards of evidence and disciplinary boundaries | 13% | 10% | 5% | 20% |
-| Statistics and quantitative comparisons | 23% | 22% | 18% | 30% |
-| Uncertainty and limitations | 5% | 15% | 27% | 20% |
-| Water and resource use | 24% | 27% | 14% | 20% |
+| Statistics and quantitative comparisons | 24% | 23% | 18% | 30% |
+| Uncertainty and limitations | 6% | 15% | 27% | 20% |
+| Water and resource use | 24% | 26% | 14% | 20% |
 
 ## 3. Speaker discipline review
 
@@ -95,14 +95,14 @@ Codes overlapping position-coded segments (percentage of position segments that 
 
 ## 4. Position segments attributed to speakers
 
-251 position decisions (from the coding decision files) were attributed: named 81, single 68, role 60, context 27, unresolved 13, multi 2. Methods: single = the only listed speaker; named = the rationale names the speaker; role = the rationale describes the speaker by a role that matches one listed speaker; context = the captions before the segment introduce or address the speaker; multi = several speakers share the segment; unresolved = not settled from captions. Role and context attributions are proposals for human checking.
+254 position decisions (from the coding decision files) were attributed: named 84, single 68, role 60, context 27, unresolved 13, multi 2. Methods: single = the only listed speaker; named = the rationale names the speaker; role = the rationale describes the speaker by a role that matches one listed speaker; context = the captions before the segment introduce or address the speaker; multi = several speakers share the segment; unresolved = not settled from captions. Role and context attributions are proposals for human checking.
 
 Segments by the attributed speaker's discipline group, with the number of different speakers in brackets:
 
 | Speaker group | Segments | Sustainable | Unsustainable | Conditional sustainability | Unclear or mixed |
 |---|---|---|---|---|---|
-| Physical/nuclear | 72 | 59 (29) | 4 (1) | 6 (6) | 3 (2) |
-| Climate | 7 | 3 (1) | 3 (1) | 1 (1) | 0 (0) |
+| Physical/nuclear | 74 | 61 (30) | 4 (1) | 6 (6) | 3 (2) |
+| Climate | 8 | 3 (1) | 4 (1) | 1 (1) | 0 (0) |
 | Biological/ecological | 6 | 3 (3) | 3 (1) | 0 (0) | 0 (0) |
 | Interdisciplinary | 7 | 0 (0) | 7 (2) | 0 (0) | 0 (0) |
 | Other field | 22 | 9 (5) | 7 (3) | 4 (4) | 2 (2) |
@@ -205,5 +205,8 @@ Segments attributed to speakers in the scientist groups:
 | 302 | B9 | Sustainable | Dr Adi Paterson (caption wording) | Physical/nuclear | named |
 | 318 | B12 | Sustainable | Elina | Physical/nuclear | single |
 | 318 | B16 | Unclear or mixed | Elina | Physical/nuclear | single |
+| 158 | 2:15 | Sustainable | Leslie Dewan | Physical/nuclear | named |
+| 158 | 31:55 | Sustainable | Leslie Dewan | Physical/nuclear | named |
+| 221 | 15:18 | Unsustainable | Mark Jacobson | Climate | named |
 
 Decision rows and MAXQDA position codings differ for these record and code pairs (decision rows, codings), usually because adjacent decisions were merged into one coding or a coding came from an earlier route: 66 Sustainable (6, 4); 127 Unsustainable (1, 2); 157 Sustainable (0, 1); 209 Conditional sustainability (0, 2); 304 Sustainable (4, 2); 318 Unclear or mixed (2, 1); 318 Sustainable (2, 1); 319 Conditional sustainability (2, 1); 320 Sustainable (2, 1).
