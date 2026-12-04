@@ -1,0 +1,50 @@
+import csv,re,sys,collections
+S=sys.argv[1]; out=sys.argv[2]
+rows=list(csv.DictReader(open('Speaker_Affiliations.csv')))
+G={'P':'Physical/nuclear','C':'Climate','B':'Biological/ecological','I':'Interdisciplinary','O':'Other field','N':'Field not stated'}
+R={'A':'Academic/researcher','E':'Engineer/technical practitioner','H':'Physician/health','S':'Science communicator','G':'Official/regulator','X':'Industry/executive','V':'Advocate/activist','J':'Host/journalist/presenter','L':'Politician','T':'Student','U':'Unidentified','K':'Professional body','Y':'Policy analyst/think tank','W':'Legal professional'}
+C={'v':'Verified profile','s':'Field stated','r':'Field implied by role','':'Not applicable'}
+dec={}
+for l in open(S+'/disc_dec.txt'):
+    p=l.rstrip('\n').split(' ',4)
+    dec[int(p[0])]=p[1:]
+split=collections.defaultdict(list)
+for l in open(S+'/disc_split.txt'):
+    i,n,d=l.rstrip('\n').split('|'); split[int(i)].append((n,d.split(' ',3)))
+SEC={73:'Biological/ecological',209:'Biological/ecological',238:'Other field',522:'Politician (role)'}
+REV={5,558,59,56,73,209,386,130,75,87,353,235,246,269,437,504,520,394,420,121,338,186,260,302,491,519}
+def norm(n):
+    n=re.sub(r"\(.*?\)","",n); n=re.sub(r"^(Dr|Professor|Prof|Mr|Ms|Commissioner|Governor|Ambassador)\.? ","",n.strip())
+    return n.strip().lower()
+ALIAS={'katy huff':'SP006','katherine huff':'SP006','katie huff':'SP006','mark jacobson':'SP011','tyler folse':'SP001','tyler f':'SP001','m. v. ramana':'SP015','ramana':'SP015','adi paterson':'SP014','tim gregory':'SP005','edwin lyman':'lyman','ed lyman':'lyman','ian plimer':'plimer','gordon edwards':'edwards','chris keefer':'keefer','zion lights':'zion','diane cameron':'cameron','bill magwood':'magwood','maria korsnick':'korsnick','mike franovich':'franovich','doug true':'true','mark nelson':'nelson','aditi verma':'verma','mike laufer':'laufer','aidan morrison':'morrison','r. scott kemp':'kemp','paul dorfman':'dorfman','lorraine rekmans':'rekmans','anil kakodkar':'kakodkar','adam stein':'stein','michelle stein':'mstein','rosie barnes':'barnes','arjun makhijani':'makhijani'}
+out_rows=[]
+for i,r in enumerate(rows):
+    items=split[i] if i in split else [(r['speaker'],dec.get(i,['N','U'] if True else None))]
+    if i not in dec and i not in split:
+        sp=r['speaker'].lower()
+        items=[(r['speaker'],['N','J' if re.search('narrator|presenter|host|reporter',sp) else 'U'])]
+    for name,d in items:
+        g,ro=d[0],d[1]; rest=' '.join(d[2:]).split(' ',1); c=rest[0] if rest[0] in ('v','s','r') else ''; note=(rest[1] if len(rest)>1 else '') if c else ' '.join(d[2:])
+        sp=re.search(r'SP0\d\d',note)
+        basis={'v':'Earlier verified profile '+(sp.group(0) if sp else ''),'s':'Captions or on-screen introduction','r':'Captions or on-screen introduction (role)','':'Captions; no field stated'}[c]
+        key=sp.group(0) if (sp and c=='v') else None
+        nn=norm(name)
+        if not key:
+            unnamed=re.match(r'(unnamed|unidentified|host|two |moderators|committee|orn|keepers|chair|bloomberg|cnbc)',nn)
+            key=ALIAS.get(nn) or (f'row{i}:{nn}' if unnamed or not nn or len(nn.split())<2 else nn)
+        o=dict(r); o['speaker_entry']=name
+        o.update(discipline_group=G[g],secondary_group=SEC.get(i,''),role_type=R[ro],field_evidence=note,evidence_basis=basis,confidence=C[c],needs_review='yes' if (i in REV or 'grouped' in note) else '',person_key=key)
+        out_rows.append(o)
+cols=list(rows[0].keys())+['speaker_entry','discipline_group','secondary_group','role_type','field_evidence','evidence_basis','confidence','needs_review','person_key']
+w=csv.DictWriter(open(out,'w',newline=''),fieldnames=cols,lineterminator='\n'); w.writeheader(); w.writerows(out_rows)
+print(len(rows),'source rows ->',len(out_rows),'speaker rows')
+named=[o for o in out_rows if o['role_type']!='Unidentified']
+print('rows by group:',collections.Counter(o['discipline_group'] for o in out_rows))
+u={}
+for o in out_rows: u.setdefault(o['person_key'],o)
+print('unique persons by group:',collections.Counter(o['discipline_group'] for o in u.values()))
+sci={}
+for o in out_rows:
+    if o['discipline_group'] in ('Physical/nuclear','Climate','Biological/ecological','Interdisciplinary'):
+        sci.setdefault(o['discipline_group'],{}).setdefault(o['person_key'],set()).add(o['shortlist_no'])
+for g,d in sci.items(): print(g,len(d),'persons;',len({x for s in d.values() for x in s}),'records')

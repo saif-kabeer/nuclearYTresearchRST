@@ -1,0 +1,553 @@
+2 N A
+3 P A r NNL scientist
+4 P A r chairs a nuclear engineering department
+5 P S s self-described nuclear physicist; SP004 only if name confirmed
+7 P E v SP001
+8 O H s physician
+9 N V
+10 N L
+11 N L
+13 O A s structural engineering
+15 P E v SP001
+16 P E v SP001
+17 P A s physics
+18 P E v SP001
+19 P A v SP005
+20 P A s physics
+21 P A r NNL scientist
+22 P E s reactor safety analysis
+23 N V
+24 O H s medicine
+25 N L
+26 N G
+28 O A s geology
+29 N G
+30 N J
+31 N J
+32 P G r atomic energy commission leadership
+33 N G
+34 P G v SP006
+35 N U
+36 N J
+37 N A
+39 P G r career in atomic energy programme
+40 N J
+41 N X
+42 N K
+43 P A r atomic research centre division
+44 P E v SP001
+45 N J
+46 P E v SP001
+47 N G
+48 N V
+49 I A v SP015
+51 P A s nuclear science
+52 N Y
+53 N J
+54 P A s physics
+55 P A r nuclear science and engineering professor
+56 B V s former computational biologist; now data scientist and advocate
+57 N A
+58 N X
+59 N S possibly SP005; first name only
+61 N K
+62 N K
+63 P E s nuclear engineering
+64 N J
+65 O A s philosophy of technology
+66 N A
+67 O A r technology assessment
+68 O A s ethics of technology
+69 P A r nuclear waste and radiation research
+70 O A s history
+71 P A r former physical society president
+72 N V
+73 I A s chemistry, radiation biology and radwaste
+74 N L
+75 P G v SP010 (captions give Dr Foley, chief scientist)
+76 N U
+77 N J
+78 P A s nuclear physics
+79 N J
+80 N X
+81 N X
+82 O A s risk research
+83 O H s preventive medicine
+84 P E s probabilistic risk assessment engineering
+85 P G s health physics
+86 P A r radiation protection council president
+87 P H r radiation protection council member
+88 N G
+89 N A
+90 P E r reactor plant engineering
+91 P E s probabilistic risk assessment engineering
+92 N Y
+93 O A r international affairs research
+94 N A
+95 O E s power grid engineering
+96 N G
+97 N J
+98 P E s chemist at a nuclear fuel company
+99 N S
+100 N J
+101 C A v SP011
+102 C A v SP011
+103 N Y
+104 N G
+105 N G
+106 N U
+107 O H s physician
+108 N J
+109 N S
+110 P V s doctorate in nuclear engineering
+111 N A
+112 N Y
+113 SPLIT
+114 N K
+115 N V
+116 N E
+117 SPLIT
+118 N X
+119 N G
+120 N Y
+121 P A s nuclear engineer by training (stated in record 65)
+122 N V
+123 N V
+124 N V
+125 N V
+126 N U
+127 N V
+128 P G v SP006
+129 SPLIT
+130 P S r planetarium (astrophysics)
+131 N J
+132 N Y
+133 O A s earth science
+134 P A s plasma physics
+135 N U
+136 N U
+137 N V
+138 P A r nuclear institute director
+139 N U
+140 N X
+141 N J
+142 N A
+143 N S
+144 P X r reactor company chief technology officer
+145 P A v SP012
+146 N A
+147 N A
+148 N U
+149 N V
+150 N U
+151 O W s environmental law
+152 N K
+153 C A v SP011
+154 N J
+155 B A v SP013
+156 N V
+157 N U
+158 P A r nuclear energy centre director
+159 N U
+160 N T
+161 N T
+162 N T
+163 P V s nuclear physics
+164 N U
+165 N V
+166 N V
+167 N A
+168 N V
+169 N L
+170 N J
+171 N A
+172 N A
+173 P A v SP008
+174 O E s utility engineering
+175 N A
+176 N Y
+177 N S
+178 N J
+179 P A r nuclear waste research
+180 P A r decommissioning scientist
+181 N A
+182 I A v SP019
+183 P A r nuclear waste-form research
+184 N J
+185 N A
+186 P X s nuclear engineering MPhil (stated in record 137)
+187 N X
+188 N X
+189 P G v SP006
+190 N V
+191 N Y
+192 P G r national laboratory nuclear innovation director
+193 N X
+194 N V
+195 SPLIT
+196 N U
+197 P S v SP005
+198 N L
+199 N L
+200 N A
+201 N J
+202 N Y
+203 N X
+204 O A s energy studies
+205 N L
+206 N L
+207 B V s environmental science
+208 N V
+209 O H s environmental epidemiology
+210 N J
+211 O A s electrical engineering
+212 N G
+213 N G
+214 N X
+215 O E r system safety engineering
+216 O E s aviation safety
+217 P E r engineer at a reactor developer
+218 O A s software engineering
+219 O A s systems safety
+220 P A r university radiation programme
+221 N U
+222 P A r nuclear research centre senior scientist
+223 N J
+224 SPLIT
+225 N J
+226 P V s nuclear engineering
+227 N V
+228 N V
+229 I A v SP015
+230 N J
+231 P X s nuclear physicist
+232 N J
+233 N Y
+234 P A s nuclear engineering
+235 P X v SP014 (provisional)
+236 N L
+237 N X
+238 P E s civil engineer with nuclear science masters
+239 O W s nuclear law
+240 N S
+241 SPLIT
+242 I A v SP016
+243 N Y
+244 P K s physicist
+245 N U
+246 P X v SP014 (provisional)
+247 O H s physician
+248 N A
+249 N V
+250 N V
+251 O A s law
+252 O A s energy science
+253 SPLIT
+254 N J
+255 N J
+256 I A v SP015
+257 N U
+258 N V
+259 O E r engineering academy; grid operation
+260 P X s nuclear engineering MPhil
+261 N L
+262 N G
+263 N G
+264 N A
+265 N G
+266 N U
+267 N U
+268 N U
+269 P K v SP014 (provisional)
+270 N E grouped: engineers and analysts, fields not stated
+271 N X
+272 N L
+273 N J
+274 P G v SP006
+275 N Y
+276 N X
+277 N J
+278 N U
+279 N J
+280 N J
+281 N U
+282 N U
+283 N J
+284 N U
+285 N X
+286 N G
+287 P G v SP006
+288 N J
+289 N G
+290 N X
+291 N V
+292 N A
+293 SPLIT
+294 N L
+295 P X v SP021
+296 N A
+297 SPLIT
+298 N U
+299 N X
+300 N G
+301 N U
+302 P X s nuclear engineering MPhil (stated in record 137)
+303 N A
+304 N J
+305 N U
+306 SPLIT
+307 N X
+308 N X
+309 N K
+310 N G
+311 N X
+312 N X
+313 N K
+314 N A
+315 P A s reactor safety and licensing
+316 O E s safety and assurance engineering
+317 N G
+318 P G s reliability and risk engineering
+319 N X
+320 N X
+321 N X
+322 N U
+323 N J
+324 N J
+325 N J
+326 N J
+327 N K
+328 N A
+329 N A
+330 N A
+331 N G
+332 O W r general counsel
+333 N U
+334 N J
+335 N X
+336 N Y
+337 N V
+338 P A s nuclear engineer by training (stated in record 65)
+339 N J
+340 N U
+341 N J
+342 N G
+343 N L
+344 P G v SP006
+345 N G
+346 SPLIT
+347 P A r molten salt reactor programme director
+348 P G r reactor technology team leader
+349 N A
+350 N G
+351 N G
+352 N K
+353 C G r IPCC Bureau member; field to verify
+354 N G
+355 N Y
+356 N K
+357 N V
+358 N J
+359 N U
+360 N G
+361 N J
+362 SPLIT
+363 N U
+364 N U
+365 O T s geoscience
+366 N U
+367 N U
+368 N A
+369 N V
+370 I A v SP015
+371 N V
+372 N V
+373 N V
+374 N J
+375 N V
+376 P T s nuclear science and engineering
+377 N U
+378 N J
+379 N U
+380 N J
+381 P E r head of engineering at a reactor developer
+382 N X
+383 N X
+384 N J
+385 N U
+386 B E r environmental consultant
+387 C A s meteorology and climate science
+388 N U
+389 N J
+390 O S r engineering presenter
+391 N X
+392 N U
+393 O X s economics
+394 C A v SP011 (captions here say civil and environmental engineering)
+395 N K
+396 N X
+397 N X
+398 N J
+399 N U
+400 N J
+401 N J
+402 N J
+403 N U
+404 N J
+405 N J
+406 N K
+407 P E r nuclear power corporation engineering
+408 N J
+409 N G
+410 N G
+411 N G
+412 N X
+413 N X
+414 N Y
+415 O G s hydrology
+416 C G s meteorology
+417 N G
+418 N G
+419 N X
+420 C A r chief scientist of an earth system model
+421 N G
+422 N X
+423 N G
+424 N V
+425 N X
+426 N K
+427 N K
+428 N X
+429 N J
+430 N X
+431 N X
+432 N U
+433 N J
+434 N X
+435 N J
+436 N J
+437 P X v SP014 (provisional)
+438 N J
+439 N A
+440 N U
+441 N X
+442 N G
+443 N X
+444 P G s probabilistic safety assessment
+445 N G
+446 N G
+447 N J
+448 N U
+449 SPLIT
+450 N Y
+451 N V
+452 N V
+453 N V
+454 N V
+455 N V
+456 N J
+457 N X
+458 N S
+459 N X
+460 N L
+461 N X
+462 N J
+463 O A s geology
+464 N J
+465 N J
+466 N V
+467 N G
+468 N G
+469 N X
+470 N G
+471 N X
+472 N X
+473 N G
+474 N G
+475 N X
+476 O E s utility cable engineering
+477 N X
+478 N T
+479 N U
+480 N G
+481 N X
+482 N G
+483 N G
+484 P G r atomic research centre director
+485 N X
+486 N J
+487 N J
+488 N V
+489 N A
+490 N J
+491 P X s nuclear engineering MPhil (stated in record 137)
+492 N J
+493 N A
+494 N J
+495 N J
+496 N J
+497 N J
+498 N J
+499 N J
+500 P E v SP001
+501 P E v SP001
+502 N J
+503 N L
+504 P X v SP014 (provisional)
+505 P E v SP001
+506 P E v SP001
+507 N J
+508 N J
+509 N J
+510 N U
+511 N X
+512 N Y
+513 N U
+514 P E v SP001
+515 P E v SP001
+516 P E v SP001
+517 P E v SP001
+518 N J
+519 O A s geology (stated in records 24 and 261)
+520 P X v SP014 (provisional)
+521 N K
+522 C L s former meteorological institute researcher
+523 N K
+524 N G
+525 P E s nuclear engineering
+526 O A s nuclear law
+527 N X
+528 O W s law
+529 N X
+530 N K
+531 P A r former atomic research centre division head
+532 N V
+533 N V
+534 O W s law
+535 N V
+536 N V
+537 O W s law
+538 O T s law
+539 N V
+540 N A
+541 N A
+542 P A r national nuclear laboratory reactor directorate head
+543 N G
+544 N V
+545 N A
+546 C V s climate and air quality science
+547 N V
+548 N V
+549 O E s energy transition engineering
+550 N V
+551 N X
+552 N A
+553 N X
+554 N E
+555 N V
+556 O W s environmental law
+557 N G grouped: regulator environmental assessment staff
+558 P S s self-described nuclear physicist; SP004 only if name confirmed
+559 N X
+560 N J
+561 N V

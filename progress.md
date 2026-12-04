@@ -261,3 +261,15 @@ A new code group, "05 Speaker affiliation", has eight codes:
 Open items:
 - **Imported and verified on 4 December 2026.** Batch 107 went in through the usual teamwork export and import. MAXQDA asked about a one-character length difference for many transcripts, and each was accepted, as in earlier batches. Verification passed: 300 documents, 16,587 codings (551 new), all code text verified, and 8,190 original-text codings matching with none mismatched. A read-only database count shows 551 live codings across the eight affiliation codes, matching the build. The project file is 70.3 MB, so it is still tracked as a single file.
 - **Unchecked placements.** Placements located by name search were spot-checked, but not every one was read in full. Some panel records list several panellists in one row.
+
+## Speaker disciplines (4 December 2026)
+
+`Corpus_Continuation/November_17/Speaker_Disciplines.csv` classifies every speaker in `Speaker_Affiliations.csv` by discipline. It has 576 speaker rows: the 562 source rows, with grouped rows split into individual speakers. Sources and the build script are in `Speaker_Discipline_Sources/`. To rebuild, run `python3 Speaker_Discipline_Sources/build_disc.py Speaker_Discipline_Sources Speaker_Disciplines.csv`.
+
+- Groups: Physical/nuclear, Climate, Biological/ecological, Interdisciplinary, Other field, Field not stated. These follow `speakers_snapshot.json`.
+- Evidence: the field must be stated in the captions or introduction, implied by a stated role, or taken from an earlier verified profile (SPxxx). Channels and titles are never used.
+- Unique persons (approximate `person_key`): Physical/nuclear 70 (90 records), Climate 7 (9 records), Biological/ecological 7 (5 records), Interdisciplinary 4 (7 records), Other field 42, Field not stated 382.
+- Concentration: Tyler Folse (SP001) accounts for 14 of the Physical/nuclear rows. Mark Jacobson (SP011) accounts for 4 of the 10 Climate rows.
+- 28 rows are flagged `needs_review`. They include Calvo (field to verify), Elena/Elina (SP004 only if the name is confirmed), the provisional Paterson rows, Guido, Fairlie, Alwadi, Nick King, and credentials carried across records (Verma, Nelson, Plimer).
+- Not in the continuation captions by name: SP002, SP003, SP007, SP009, SP017, SP018, SP020.
+- Open for RST: whether engineers, regulators and science communicators with a nuclear field count as "physical/nuclear scientists", and how to handle the very small climate and ecology groups.
