@@ -1,7 +1,7 @@
 2 N A
 3 P A r NNL scientist
 4 P A r chairs a nuclear engineering department
-5 P S s self-described nuclear physicist; SP004 only if name confirmed
+5 P S s self-described nuclear physicist ("Elena" in these captions); surname not stated, so SP004 not applied
 7 P E v SP001
 8 O H s physician
 9 N V
@@ -46,10 +46,10 @@
 53 N J
 54 P A s physics
 55 P A r nuclear science and engineering professor
-56 B V s former computational biologist; now data scientist and advocate
+56 B V s introduces themself as having started as a computational and systems biologist; now works in tech and advocates
 57 N A
 58 N X
-59 N S possibly SP005; first name only
+59 N S first name only; author of a book on nuclear power; identity not stated, so no profile applied
 61 N K
 62 N K
 63 P E s nuclear engineering
@@ -62,9 +62,9 @@
 70 O A s history
 71 P A r former physical society president
 72 N V
-73 I A s chemistry, radiation biology and radwaste
+73 I A s introduced with degrees in chemistry, radiation biology and radwaste technologies
 74 N L
-75 P G v SP010 (captions give Dr Foley, chief scientist)
+75 P G v SP010 (captions give Dr Foley, chief scientist; surname and role match SP010)
 76 N U
 77 N J
 78 P A s nuclear physics
@@ -76,7 +76,7 @@
 84 P E s probabilistic risk assessment engineering
 85 P G s health physics
 86 P A r radiation protection council president
-87 P H r radiation protection council member
+87 P H s attending physicist in medical physics; radiation safety officer
 88 N G
 89 N A
 90 P E r reactor plant engineering
@@ -119,7 +119,7 @@
 127 N V
 128 P G v SP006
 129 SPLIT
-130 P S r planetarium (astrophysics)
+130 P S s self-described astrophysicist; planetarium director
 131 N J
 132 N Y
 133 O A s earth science
@@ -198,7 +198,7 @@
 206 N L
 207 B V s environmental science
 208 N V
-209 O H s environmental epidemiology
+209 O H s environmental epidemiologist at a school of public health
 210 N J
 211 O A s electrical engineering
 212 N G
@@ -259,7 +259,7 @@
 267 N U
 268 N U
 269 P K v SP014 (provisional)
-270 N E grouped: engineers and analysts, fields not stated
+270 SPLIT
 271 N X
 272 N L
 273 N J
@@ -342,7 +342,7 @@
 350 N G
 351 N G
 352 N K
-353 C G r IPCC Bureau member; field to verify
+353 N G IPCC Bureau; field not stated in captions
 354 N G
 355 N Y
 356 N K
@@ -375,7 +375,7 @@
 383 N X
 384 N J
 385 N U
-386 B E r environmental consultant
+386 O E s geoscientist by background; radioactive waste management and dose assessment
 387 C A s meteorology and climate science
 388 N U
 389 N J
@@ -546,8 +546,8 @@
 554 N E
 555 N V
 556 O W s environmental law
-557 N G grouped: regulator environmental assessment staff
-558 P S s self-described nuclear physicist; SP004 only if name confirmed
+557 SPLIT
+558 P S s self-described nuclear physicist ("Elina"); surname not stated, so SP004 not applied
 559 N X
 560 N J
 561 N V

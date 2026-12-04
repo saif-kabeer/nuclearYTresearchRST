@@ -1,5 +1,4 @@
 Document group	Document name	spk_physical_nuclear	spk_climate	spk_biological_ecological	spk_interdisciplinary	spk_other_field	spk_field_not_stated	scientist_groups_present
-New document group (11/9/2026 10:17 AM)	uXVuhLJQpLg_Fuel_longevity	0	0	0	0	0	1	None
 New document group (11/9/2026 10:31 AM)	002_Ud_E5YD5D38_Physicist Explains Nuclear Energy Emission	0	0	0	0	0	1	None
 New document group (11/9/2026 10:31 AM)	003_5RQ9lId46uE_Back-to-Front The nuclear fuel cycle is cl	1	0	0	0	0	1	Physical/nuclear
 New document group (11/9/2026 10:31 AM)	004_ATg13k_SfO0_The State of Nuclear Energy with Todd Alle	1	0	0	0	0	0	Physical/nuclear
@@ -133,7 +132,7 @@ New document group (11/10/2026 6:37 PM)	128_3b7BfwZ6o1k_The obvious solution COP
 	140_7hxS7UV00MQ_Are we right to fear nuclear energy	0	0	0	0	0	1	None
 	142_JnSIZiYKAWo_Quem dominar a prxima gerao de energia	0	0	0	0	0	1	None
 	143_T7iO4svv47g_DOEs Genesis Mission Reimagining Nuclea	0	0	0	0	0	1	None
-	144_HFbhn-L-1B4_PARLIAMENTARY FRIENDS OF NUCLEAR INDUST	1	0	0	0	0	3	Physical/nuclear
+	144_HFbhn-L-1B4_PARLIAMENTARY FRIENDS OF NUCLEAR INDUST	1	0	0	0	0	5	Physical/nuclear
 	145_tCWJtfNc-Q4_Advanced Nuclear Energy Opportunities a	1	0	0	0	0	3	Physical/nuclear
 	146_IzQ3gFRj0Bc_The Big Lie About Nuclear Waste	0	0	0	0	0	1	None
 	147_hA2rGvP3hNE_How much NUCLEAR WASTE would you produc	0	0	0	0	0	1	None
@@ -182,7 +181,7 @@ New document group (11/10/2026 6:37 PM)	128_3b7BfwZ6o1k_The obvious solution COP
 	191_A1PQLeXzZMY_Meeting Climate Change Targets The Role	1	0	0	0	0	3	Physical/nuclear
 	192_TrW93DFdo8A_Clean safe nuclear energy seems possibl	0	0	0	0	0	2	None
 	193_G9GK6fNtQvM_Webinar 64 Role of Nuclear Energy in Re	2	0	0	0	0	3	Physical/nuclear
-	194_znbl3_bKcQ8_Nuclear for Climate Live from COP26 - N	0	1	0	0	0	5	Climate
+	194_znbl3_bKcQ8_Nuclear for Climate Live from COP26 - N	0	0	0	0	0	6	None
 	195_bD6mFZX6OF0_Nuclear Innovation to reach NetZero Emi	0	0	0	0	0	1	None
 	196_jPUdXx_GuDM_Australia clearly needs a nuclear indus	0	0	0	0	0	1	None
 	197_q5i6RHzgY6E_Building the Future of Nuclear Safety R	0	0	0	0	0	1	None
@@ -201,7 +200,7 @@ New document group (11/10/2026 6:37 PM)	128_3b7BfwZ6o1k_The obvious solution COP
 	211_jZZ_NuRIct8_Coal Produces 5 TIMES MORE Nuclear Wast	0	0	0	0	0	1	None
 	212_p204Uz6xsK8_EI LIVE Webinar  Can Nuclear Energy Con	1	0	0	0	0	3	Physical/nuclear
 	213_psmVjOVyJMc_The Accident That Proved Nuclear Energy	0	0	0	0	0	2	None
-	214_byQRoLQqXFc_Systemic Risk Polycrisis and the Nuclea	0	0	1	0	0	0	Biological/ecological
+	214_byQRoLQqXFc_Systemic Risk Polycrisis and the Nuclea	0	0	0	0	1	0	None
 	215_ZskyM9Hdb6I_Climate change effects on nuclear power	0	1	0	0	0	0	Climate
 	216_COYdXXj303I_Why not just send nuclear waste to spac	0	0	0	0	0	1	None
 	217_lT98At32U-A_Leaking Nuclear Waste Barrels Found on	0	0	0	0	0	1	None
@@ -295,7 +294,8 @@ New document group (12/1/26 2:11 PM)	313_0g0_sg98J8o_Webinar Environmental Mon
 New document group (12/1/26 2:11 PM)	314_c1QmB5bW_WQ_Dispelling the Myths of Nuclear Energy Liv	0	0	0	0	0	1	None
 New document group (12/1/26 2:11 PM)	315_PZncrOwiTZg_The Economics of Deep Boreholes Webinar by	0	0	0	0	0	2	None
 New document group (12/1/26 2:11 PM)	316_-4upY461OrM_Riverkeeper webinar Richard Webster on Ind	0	0	0	0	1	1	None
-New document group (12/1/26 2:11 PM)	317_xKX9mFtBuew_Webinar Regulatory review process NSDF and	0	0	0	0	0	1	None
+New document group (12/1/26 2:11 PM)	317_xKX9mFtBuew_Webinar Regulatory review process NSDF and	0	0	0	0	0	3	None
 New document group (12/1/26 2:11 PM)	318_Bo-JTg9-CDo_Nuclear Physicist Ranks - Top Nuclear Ener	1	0	0	0	0	0	Physical/nuclear
 New document group (12/1/26 2:11 PM)	319_6c_H69pj26s_Why Small Nuclear Doesnt Work	0	0	0	0	0	1	None
 New document group (12/1/26 2:11 PM)	320_afjYFxL9118_How Nuclear Energy Helps Preserve Nature	0	0	0	0	0	2	None
+New document group (11/9/2026 10:17 AM)	uXVuhLJQpLg_Fuel_longevity	0	0	0	0	0	1	None

@@ -1,0 +1,114 @@
+# Manual speaker attribution for position-coded segments whose rationale names no listed speaker.
+# rec|first|speaker index in record (0-based, Speaker_Disciplines.csv order; '+' joins several) or '-' if unresolved|method|note
+3|B34|1|role|rationale says second speaker
+3|B68|0|role|rationale says first speaker
+26|B2|2|role|guest
+26|B57|2|role|guest
+27|B11|1|context|block opens with TRUNZO asking; answer is the interviewee
+29|B1|0|role|host, with an unidentified opening clip
+29|B32|1|role|guest
+31|B62|0|role|lecturer
+31|B68|0|role|lecturer
+31|B101|0|role|lecturer
+31|B102|0|role|lecturer
+31|B106|0|role|lecturer
+31|B127|1|role|chair
+33|B34|1|context|lecture by the expert introduced at B3
+33|B38|1|context|lecture by the expert introduced at B3
+34|B31|1|role|journalist clip
+37|B78|1|context|Jill introduces Dr Ramana's talk at B1
+37|B98|1|context|Jill introduces Dr Ramana's talk at B1
+43|B47|0|role|first presenter
+43|B61|1|role|second presenter
+43|B66|1|role|second presenter
+46|B63|2|role|presenter on spent fuel recycling (Curio engineer)
+46|B74|2|role|presenter on spent fuel recycling (Curio engineer)
+47|B18|-|unresolved|rationale names Tromm, who is not in the speaker table
+48|B4|1|context|host says Dr Fairlie will speak first
+48|B18|1|context|host says Dr Fairlie will speak first
+48|B36|2|role|second speaker
+52|B179|0|role|host
+60|B93|1|role|guest
+66|B20|1|role|host
+66|B81|1|role|host
+67|B2|1|role|guest
+67|B10|1|role|guest
+69|B57|-|unresolved|a physicist presenter not in the speaker table
+69|B69|-|unresolved|a physicist presenter not in the speaker table
+69|B72|-|unresolved|a physicist presenter not in the speaker table
+69|B75|-|unresolved|a physicist presenter not in the speaker table
+72|B1|0|role|official
+79|B27|0|role|presenter
+83|B5|-|unresolved|rationale says physicist; captions introduce Resnikoff and Shapiro at B4 but do not say which is speaking
+83|B34|2|role|attorney
+83|B41|2|role|attorney
+83|B50|2|role|attorney
+83|B104|2|role|attorney
+87|B1|0|role|professor
+87|B3|1|role|campaigner
+89|B42|-|unresolved|moderator not named in the speaker table
+90|B1|0|role|physicist
+90|B5|2|role|conservation coalition president
+90|B11|-|unresolved|physics student; captions do not settle which panellist
+91|B48|-|unresolved|rationale names Glynn, who is not in the speaker table
+91|B88|-|unresolved|rationale names Glynn, who is not in the speaker table
+99|B25|1|role|research fellow
+99|B27|2|role|consultant
+100|B7|0|role|investor
+100|B54|2|role|official
+100|B62|2|role|official
+102|B2|0|role|moderator
+103|B13|2|role|former minister
+103|B107|1|role|author
+105|B27|0|role|host
+105|B41|1|role|guest
+106|B7|1|role|professor
+108|B3|1|role|scientist
+116|B26|1+2|multi|both professors speak in the segment
+117|B10|0+1|multi|rationale says speakers
+119|B1|0|role|host
+119|B78|-|unresolved|an author answers; two authors are present
+126|B1|1|role|association physicist
+126|B2|0|role|policy analyst
+131|16:34|1|role|states the coalition's view (Canadian Coalition for Nuclear Responsibility)
+131|1:49:42|-|unresolved|closing comment; speaker not stated
+144|6:05|0|context|host opening before the first panellist is introduced at 8:26
+144|14:48|1|context|follows the introduction of James Flay at 8:26
+144|43:57|-|unresolved|follows an introduction of a speaker not in the speaker table (30:41)
+144|1:21:05|-|unresolved|discussion; speaker not stated
+144|1:41:57|4|role|Indigenous leader
+154|10:29|1|role|Polish government policy
+154|20:25|2|context|speaker introduces themself as Katie Huff at 14:02
+154|1:03:22|-|unresolved|speaker not stated
+167|1:31:21|3|context|fusion talk following the introduction at 1:28
+173|48:02|-|unresolved|speaker not stated
+180|6:51|0|context|opening speaker introduces themself as S.K. Mehta at 0:06
+183|25:05|0|role|division head
+191|11:12|1|role|central European government perspective
+191|19:07|1|context|central European government perspective after Magwood's remarks
+191|1:11:24|-|unresolved|IAEA speaker not in the speaker table
+191|1:16:38|-|unresolved|IAEA panellist not in the speaker table
+191|1:26:03|3|context|follows 'I'll turn it over to Diane' at 1:21:55
+193|42:21|-|unresolved|IAEA speaker; two IAEA panellists present
+194|31:18|4|role|young generation lead
+206|10:56|1|context|first presentation after Ramana is introduced at 1:56
+206|36:01|3|context|follows Deb Katz's introduction at 30:52
+208|43:29|1|context|presentation by the single invited speaker
+208|54:51|1|context|Q&A answer by the invited speaker
+212|6:35|1|context|refers to 'our Rolls-Royce SMR'
+212|1:12:07|3|role|maritime CEO
+212|1:19:39|2|role|analyst
+223|5:28|0|context|company founder's opening pitch
+232|42:29|1|context|summary of the NPCIL presentation
+236|42:05|5|context|speaker introduces themself as Adam Stein at 41:43
+243|13:19|-|unresolved|rationale names Vince, who is not in the speaker table
+256|0:05|-|unresolved|host welcome; host not named
+256|47:05|-|unresolved|speaker not stated
+256|2:10:04|-|unresolved|host closing; host not named
+275|2:46|1|role|guest
+303|B36|4|named|Da Silva (caption wording)
+303|B115|4|named|Da Silva (caption wording)
+304|B20|2|named|Taplinsky
+311|B31|1|named|Sovakool (caption wording)
+311|B54|1|named|Sovakool (caption wording)
+311|B56|1|named|Sovakool (caption wording)
