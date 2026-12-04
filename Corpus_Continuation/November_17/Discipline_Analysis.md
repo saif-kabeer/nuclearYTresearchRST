@@ -8,11 +8,11 @@ A document counts in a group if at least one speaker in it belongs to that group
 
 | Group | Documents | With any position | Sustainable | Unsustainable | Conditional sustainability | Unclear or mixed |
 |---|---|---|---|---|---|---|
-| Physical/nuclear | 90 | 49 | 41 | 2 | 8 | 3 |
+| Physical/nuclear | 91 | 50 | 41 | 3 | 8 | 3 |
 | Climate | 8 | 4 | 1 | 3 | 1 | 1 |
 | Biological/ecological | 4 | 4 | 3 | 1 | 0 | 0 |
 | Interdisciplinary | 7 | 4 | 1 | 4 | 0 | 0 |
-| Other field | 35 | 16 | 8 | 5 | 4 | 3 |
+| Other field | 38 | 19 | 9 | 7 | 4 | 3 |
 | Field not stated | 255 | 99 | 67 | 23 | 13 | 6 |
 | All documents | 300 | 117 | 80 | 24 | 17 | 8 |
 
@@ -20,8 +20,8 @@ By `scientist_groups_present` (the MAXQDA document variable):
 
 | scientist_groups_present | Documents | With any position | Sustainable | Unsustainable | Conditional sustainability | Unclear or mixed |
 |---|---|---|---|---|---|---|
-| None | 193 | 57 | 35 | 14 | 8 | 4 |
-| Physical/nuclear | 88 | 48 | 40 | 2 | 8 | 3 |
+| None | 192 | 56 | 35 | 13 | 8 | 4 |
+| Physical/nuclear | 89 | 49 | 40 | 3 | 8 | 3 |
 | Climate | 7 | 3 | 0 | 3 | 1 | 1 |
 | Interdisciplinary | 6 | 4 | 1 | 4 | 0 | 0 |
 | Biological/ecological | 4 | 4 | 3 | 1 | 0 | 0 |
@@ -32,26 +32,26 @@ By `scientist_groups_present` (the MAXQDA document variable):
 
 Percentage of documents in each group that contain the code at least once.
 
-| Code | Physical/nuclear (n=90) | Climate or Biological/ecological (n=12) | Interdisciplinary (n=7) | No scientist group (n=193) |
+| Code | Physical/nuclear (n=91) | Climate or Biological/ecological (n=12) | Interdisciplinary (n=7) | No scientist group (n=192) |
 |---|---|---|---|---|
 | Authorization | 90% | 92% | 100% | 61% |
-| Biodiversity and ecosystems | 37% | 75% | 86% | 32% |
+| Biodiversity and ecosystems | 37% | 75% | 86% | 31% |
 | Economic viability | 87% | 75% | 100% | 69% |
-| Empirical observations and experiments | 62% | 50% | 71% | 48% |
-| Energy security and resilience | 73% | 67% | 100% | 48% |
-| Justice and intergenerational impacts | 54% | 67% | 100% | 46% |
+| Empirical observations and experiments | 63% | 50% | 71% | 47% |
+| Energy security and resilience | 74% | 67% | 100% | 48% |
+| Justice and intergenerational impacts | 55% | 67% | 100% | 45% |
 | Low-carbon electricity | 76% | 92% | 100% | 62% |
-| Models and scenarios | 61% | 67% | 57% | 47% |
+| Models and scenarios | 62% | 67% | 57% | 46% |
 | Moral evaluation | 41% | 75% | 71% | 35% |
-| Mythopoesis | 43% | 67% | 43% | 37% |
-| Professional experience | 57% | 42% | 57% | 36% |
+| Mythopoesis | 43% | 67% | 43% | 38% |
+| Professional experience | 56% | 42% | 57% | 36% |
 | Published studies and assessments | 69% | 67% | 100% | 43% |
 | Radioactive waste | 67% | 50% | 100% | 56% |
 | Rationalization | 46% | 67% | 43% | 78% |
-| Reliability | 66% | 83% | 57% | 46% |
+| Reliability | 66% | 83% | 57% | 45% |
 | Safety and health | 90% | 75% | 100% | 81% |
-| Standards of evidence and disciplinary boundaries | 63% | 58% | 43% | 54% |
-| Statistics and quantitative comparisons | 87% | 92% | 100% | 75% |
+| Standards of evidence and disciplinary boundaries | 64% | 58% | 43% | 54% |
+| Statistics and quantitative comparisons | 87% | 92% | 100% | 74% |
 | Uncertainty and limitations | 69% | 67% | 86% | 64% |
 | Water and resource use | 58% | 92% | 86% | 55% |
 
@@ -84,30 +84,30 @@ Codes overlapping position-coded segments (percentage of position segments that 
 
 | Group | Unique persons | Records |
 |---|---|---|
-| Physical/nuclear | 70 | 90 |
+| Physical/nuclear | 71 | 91 |
 | Climate | 6 | 8 |
 | Biological/ecological | 6 | 4 |
 | Interdisciplinary | 4 | 7 |
-| Other field | 43 | 35 |
-| Field not stated | 387 | 255 |
+| Other field | 46 | 38 |
+| Field not stated | 390 | 255 |
 
 6 rows still need review: record 123 Dr Adi Paterson (caption wording 'Dr ad Patterson') (SP014 (provisional)); record 128 Dr Adi Paterson (caption wording 'Dr ad Patterson') (SP014 (provisional)); record 144 Adi Paterson (caption wording 'Eddie Patterson') (SP014 (provisional)); record 249 Dr Adi Paterson (caption wording 'Addie Patterson') (SP014 (provisional)); record 288 Dr Adi Paterson (caption wording 'Dr Patterson') (SP014 (provisional)); record 302 Dr Adi Paterson (caption wording) (SP014 (provisional)).
 
 ## 4. Position segments attributed to speakers
 
-251 position decisions (from the coding decision files) were attributed: named 77, single 68, role 59, unresolved 23, context 22, multi 2. Methods: single = the only listed speaker; named = the rationale names the speaker; role = the rationale describes the speaker by a role that matches one listed speaker; context = the captions before the segment introduce or address the speaker; multi = several speakers share the segment; unresolved = not settled from captions. Role and context attributions are proposals for human checking.
+251 position decisions (from the coding decision files) were attributed: named 81, single 68, role 60, context 27, unresolved 13, multi 2. Methods: single = the only listed speaker; named = the rationale names the speaker; role = the rationale describes the speaker by a role that matches one listed speaker; context = the captions before the segment introduce or address the speaker; multi = several speakers share the segment; unresolved = not settled from captions. Role and context attributions are proposals for human checking.
 
 Segments by the attributed speaker's discipline group, with the number of different speakers in brackets:
 
 | Speaker group | Segments | Sustainable | Unsustainable | Conditional sustainability | Unclear or mixed |
 |---|---|---|---|---|---|
-| Physical/nuclear | 67 | 59 (29) | 0 (0) | 5 (5) | 3 (2) |
+| Physical/nuclear | 72 | 59 (29) | 4 (1) | 6 (6) | 3 (2) |
 | Climate | 7 | 3 (1) | 3 (1) | 1 (1) | 0 (0) |
 | Biological/ecological | 6 | 3 (3) | 3 (1) | 0 (0) | 0 (0) |
 | Interdisciplinary | 7 | 0 (0) | 7 (2) | 0 (0) | 0 (0) |
-| Other field | 20 | 9 (5) | 5 (2) | 4 (4) | 2 (2) |
-| Field not stated | 122 | 80 (54) | 28 (18) | 8 (7) | 6 (4) |
-| Unresolved | 23 | 7 (0) | 13 (0) | 3 (0) | 0 (0) |
+| Other field | 22 | 9 (5) | 7 (3) | 4 (4) | 2 (2) |
+| Field not stated | 125 | 82 (55) | 29 (19) | 8 (7) | 6 (4) |
+| Unresolved | 13 | 5 (0) | 6 (0) | 2 (0) | 0 (0) |
 
 Segments attributed to speakers in the scientist groups:
 
@@ -183,8 +183,13 @@ Segments attributed to speakers in the scientist groups:
 | 120 | B91 | Sustainable | Kelvin Kemm (caption wording) | Physical/nuclear | named |
 | 120 | B100 | Sustainable | Kelvin Kemm (caption wording) | Physical/nuclear | named |
 | 120 | B111 | Sustainable | Kelvin Kemm (caption wording) | Physical/nuclear | named |
+| 47 | B18 | Conditional sustainability | Dr Walter Tromm (captions 'thomas balter', addressed as 'walter') | Physical/nuclear | named |
 | 47 | B26 | Conditional sustainability | Professor Eberhard Umbach (captions 'eberhard umar') | Physical/nuclear | named |
 | 101 | B9 | Sustainable | Christine King | Physical/nuclear | named |
+| 69 | B57 | Unsustainable | Amory Lovins (captions 'anne-marie levins') | Physical/nuclear | context |
+| 69 | B69 | Unsustainable | Amory Lovins (captions 'anne-marie levins') | Physical/nuclear | context |
+| 69 | B72 | Unsustainable | Amory Lovins (captions 'anne-marie levins') | Physical/nuclear | context |
+| 69 | B75 | Unsustainable | Amory Lovins (captions 'anne-marie levins') | Physical/nuclear | context |
 | 124 | B27 | Sustainable | Rob Parker | Physical/nuclear | named |
 | 124 | B42 | Sustainable | Rob Parker | Physical/nuclear | named |
 | 318 | B12 | Sustainable | Elina | Physical/nuclear | single |
@@ -201,4 +206,4 @@ Segments attributed to speakers in the scientist groups:
 | 318 | B12 | Sustainable | Elina | Physical/nuclear | single |
 | 318 | B16 | Unclear or mixed | Elina | Physical/nuclear | single |
 
-Decision rows and MAXQDA position codings differ for these record and code pairs (decision rows, codings), usually because adjacent decisions were merged into one coding or a coding came from an earlier route: 66 Sustainable (6, 4); 127 Unsustainable (1, 2); 157 Sustainable (0, 1); 209 Conditional sustainability (0, 2); 304 Sustainable (4, 2); 318 Sustainable (2, 1); 318 Unclear or mixed (2, 1); 319 Conditional sustainability (2, 1); 320 Sustainable (2, 1).
+Decision rows and MAXQDA position codings differ for these record and code pairs (decision rows, codings), usually because adjacent decisions were merged into one coding or a coding came from an earlier route: 66 Sustainable (6, 4); 127 Unsustainable (1, 2); 157 Sustainable (0, 1); 209 Conditional sustainability (0, 2); 304 Sustainable (4, 2); 318 Unclear or mixed (2, 1); 318 Sustainable (2, 1); 319 Conditional sustainability (2, 1); 320 Sustainable (2, 1).
