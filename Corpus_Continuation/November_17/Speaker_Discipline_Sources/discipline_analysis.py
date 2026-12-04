@@ -158,7 +158,11 @@ out.append(f"{len(segs)} position decisions (from the coding decision files) wer
 rows = []
 for g in GROUPS + ['Unresolved']:
     S_ = [s for s in segs if g in s['discipline_group'].split('; ')]
-    persons = lambda p: len({k for s in S_ if s['position'] == p for k in s['person_key'].split('; ') if k})
+    def own(s):
+        # Pair each person in a shared segment with their own group, so a co-speaker from another group is not counted here.
+        ks, gs = s['person_key'].split('; '), s['discipline_group'].split('; ')
+        return [k for i, k in enumerate(ks) if k and (gs[i] if len(gs) == len(ks) else gs[0]) == g]
+    persons = lambda p: len({k for s in S_ if s['position'] == p for k in own(s)})
     rows.append([g, len(S_)] + [f"{sum(1 for s in S_ if s['position'] == p)} ({persons(p)})" for p in POS])
 out.append('Segments by the attributed speaker\'s discipline group, with the number of different speakers in brackets:\n')
 table(['Speaker group', 'Segments'] + POS, rows)

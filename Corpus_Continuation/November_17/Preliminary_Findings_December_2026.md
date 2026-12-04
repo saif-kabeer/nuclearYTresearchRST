@@ -20,7 +20,7 @@ Draft for discussion. The figures are descriptive. Speaker attributions and disc
 
 **1. Most identifiable scientists are from physical and nuclear fields.** Of the 133 people with a stated or verified field, 71 are in physical or nuclear science and engineering. Climate, biological and interdisciplinary researchers together number 16. Most speakers (390) do not state a field in the video. Any comparison between groups therefore rests on few people outside the physical and nuclear group.
 
-**2. Physical and nuclear speakers mostly evaluate nuclear power as sustainable.** Of the 74 position segments attributed to physical and nuclear speakers, 61 are Sustainable (30 different speakers), 6 Conditional, 4 Unsustainable (one speaker) and 3 Unclear or mixed. In the MAXQDA crosstab, documents with a physical or nuclear scientist contain 86 Sustainable and 9 Unsustainable segments.
+**2. Physical and nuclear speakers mostly evaluate nuclear power as sustainable.** Of the 74 position segments attributed to physical and nuclear speakers, 61 are Sustainable (29 different speakers), 6 Conditional, 4 Unsustainable (one speaker) and 3 Unclear or mixed. In the MAXQDA crosstab, documents with a physical or nuclear scientist contain 86 Sustainable and 9 Unsustainable segments.
 
 **3. Negative evaluations in the scientist groups come from a few people.** All 7 position segments from interdisciplinary speakers are Unsustainable, from two people, including M. V. Ramana. The 4 Unsustainable climate segments come from one person, Mark Jacobson. The biological and ecological group is split (3 Sustainable from three people, 3 Unsustainable from one). These groups are too small to support claims about disciplines; the pattern describes individual speakers.
 

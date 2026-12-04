@@ -101,12 +101,12 @@ Segments by the attributed speaker's discipline group, with the number of differ
 
 | Speaker group | Segments | Sustainable | Unsustainable | Conditional sustainability | Unclear or mixed |
 |---|---|---|---|---|---|
-| Physical/nuclear | 74 | 61 (30) | 4 (1) | 6 (6) | 3 (2) |
+| Physical/nuclear | 74 | 61 (29) | 4 (1) | 6 (6) | 3 (2) |
 | Climate | 8 | 3 (1) | 4 (1) | 1 (1) | 0 (0) |
 | Biological/ecological | 6 | 3 (3) | 3 (1) | 0 (0) | 0 (0) |
 | Interdisciplinary | 7 | 0 (0) | 7 (2) | 0 (0) | 0 (0) |
 | Other field | 22 | 9 (5) | 7 (3) | 4 (4) | 2 (2) |
-| Field not stated | 125 | 82 (55) | 29 (19) | 8 (7) | 6 (4) |
+| Field not stated | 125 | 82 (54) | 29 (19) | 8 (7) | 6 (4) |
 | Unresolved | 13 | 5 (0) | 6 (0) | 2 (0) | 0 (0) |
 
 Segments attributed to speakers in the scientist groups:
