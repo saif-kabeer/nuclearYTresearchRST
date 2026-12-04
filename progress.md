@@ -281,7 +281,7 @@ Open items:
 `Corpus_Continuation/November_17/Discipline_Analysis.md` is produced by `Speaker_Discipline_Sources/discipline_analysis.py`, which reads the project read-only. Re-running the script also regenerates the document-variable files.
 
 - **Position by group (documents).** Of the 88 documents whose only scientist group is physical/nuclear, 48 carry a position code: 40 Sustainable, 2 Unsustainable. Documents with climate, biological/ecological or interdisciplinary speakers number fewer than 10 each and lean towards Unsustainable.
-- **Code relations.** Unsustainable segments overlap Radioactive waste (67%) and Justice (47%) far more than Sustainable segments do (19% and 22%). Sustainable segments overlap Reliability (53%).
+- **Code relations.** Unsustainable segments overlap Radioactive waste (40% against 12% for Sustainable) and Justice (30% against 21%) more often. Sustainable segments overlap Reliability (41% against 7%). Each segment is counted once per code.
 - **Speaker review.** 22 of the 28 flagged rows are resolved from captions:
   - Calvo moves to Field not stated (introduced only as "from IPCC bureau").
   - Nick King moves to Other field (self-described geoscientist).
