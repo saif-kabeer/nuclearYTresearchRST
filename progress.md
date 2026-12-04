@@ -315,3 +315,10 @@ Open items:
 - Plain-language progress email sent to Dr Amir with the Figma link; WhatsApp follow-up drafted asking about a MAXQDA licence. Texts in `Corpus_Continuation/November_17/Supervisor_Communications.md`.
 - **MAXQDA trial ends around 13 December 2026** (trial licence created 29 November; standard 14 days; not shown in the app, so an estimate). A licence is needed before then.
 - Outstanding: set the Figma file to view-by-link so Dr Amir can open it; raise the seven questions in `RST_Questions_Draft.md` at the meeting.
+
+## Methodology and findings drafts (4 December 2026)
+
+- **MAXQDA freeze fixed.** MAXQDA had been stuck for days on an "Open project 99%" dialog. It was quit through its menu and the project reopened. A read-only comparison against the last commit shows all 16,590 codings intact and no documents added or removed. MAXQDA's own start screen confirms 9 trial days remaining (ends about 13 December 2026).
+- **Literature.** Google Scholar blocked automated access with a CAPTCHA, so studies were found through OpenAlex. Ten Q1 journal articles were confirmed in full text as using MAXQDA. They are listed with what was borrowed from each in Appendix A of `Corpus_Continuation/November_17/Methodology_Draft_Q1.md`. Their quartiles still need checking on Scimago.
+- **Methodology draft.** `Methodology_Draft_Q1.md` covers design, sampling, speaker classification, coding frame, coding unit and procedure, MAXQDA analysis, trustworthiness and ethics. Open items are marked [to confirm]: search strings, AI-assistance disclosure, ethics review. Intercoder agreement is described as planned (a 10% stratified sample with a second coder), not as done.
+- **Findings draft.** `Findings_by_Research_Question.md` maps findings to RQ1 to RQ4 from the existing analysis files. Next analytic step: repeat the dimension, evidence and legitimation tables at speaker level.
