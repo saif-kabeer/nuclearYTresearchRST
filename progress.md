@@ -273,3 +273,5 @@ Open items:
 - 28 rows are flagged `needs_review`. They include Calvo (field to verify), Elena/Elina (SP004 only if the name is confirmed), the provisional Paterson rows, Guido, Fairlie, Alwadi, Nick King, and credentials carried across records (Verma, Nelson, Plimer).
 - Not in the continuation captions by name: SP002, SP003, SP007, SP009, SP017, SP018, SP020.
 - Open for RST: whether engineers, regulators and science communicators with a nuclear field count as "physical/nuclear scientists", and how to handle the very small climate and ecology groups.
+
+- Document-variable import file built: `Corpus_Continuation/November_17/Discipline_Document_Variables.txt`. It is tab-delimited, keyed by document group and name, and covers all 300 documents. It holds unique-speaker counts per discipline group plus `scientist_groups_present`. Not yet imported into MAXQDA (Variables > Import Document Variables).
