@@ -275,3 +275,24 @@ Open items:
 - Open for RST: whether engineers, regulators and science communicators with a nuclear field count as "physical/nuclear scientists", and how to handle the very small climate and ecology groups.
 
 - Discipline document variables imported into MAXQDA on 4 December 2026 (Variables > Import Document Variables, from `Discipline_Document_Variables.xlsx`; all Integer except `scientist_groups_present`, Text). Verified read-only after the project was closed: all 2,100 values (300 documents x 7 variables, `sys_Values` TopicID 5, FieldIDs 100000001-100000007) match the import file, none missing or mismatched. MAXQDA writes variable values to `sys_Values` only when the project closes.
+
+## Discipline analysis (4 December 2026)
+
+`Corpus_Continuation/November_17/Discipline_Analysis.md` is produced by `Speaker_Discipline_Sources/discipline_analysis.py`, which reads the project read-only. Re-running the script also regenerates the document-variable files.
+
+- **Position by group (documents).** Of the 88 documents whose only scientist group is physical/nuclear, 48 carry a position code: 40 Sustainable, 2 Unsustainable. Documents with climate, biological/ecological or interdisciplinary speakers number fewer than 10 each and lean towards Unsustainable.
+- **Code relations.** Unsustainable segments overlap Radioactive waste (67%) and Justice (47%) far more than Sustainable segments do (19% and 22%). Sustainable segments overlap Reliability (53%).
+- **Speaker review.** 22 of the 28 flagged rows are resolved from captions:
+  - Calvo moves to Field not stated (introduced only as "from IPCC bureau").
+  - Nick King moves to Other field (self-described geoscientist).
+  - Tyson and Dauer now have a stated field.
+  - Two grouped rows are split.
+  - The 6 Paterson rows stay flagged because the SP014 profile is provisional.
+  - Climate and Biological/ecological now have 6 people each.
+- **Speaker attribution.** `Position_Speaker_Attribution.csv` attributes all 251 position decisions to speakers:
+  - named 77, single 68, role 59, context 22, multi 2, unresolved 23;
+  - manual choices are recorded in `Speaker_Discipline_Sources/position_attribution.txt`;
+  - role and context attributions are proposals for human checking.
+  - Speakers attributed to physical/nuclear give 59 Sustainable segments and 0 Unsustainable. Interdisciplinary speakers give 7 Unsustainable segments. Climate (Harjanne, Jacobson, Mitchell) is split.
+- **Document variables re-imported and verified.** All 2,100 values match and the coding count is still 16,587.
+  - Re-importing does not update documents that sit outside a document group. Their 7 changed cells (records 144, 194, 214) were corrected by hand in the Data Editor.

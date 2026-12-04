@@ -12,7 +12,7 @@ split=collections.defaultdict(list)
 for l in open(S+'/disc_split.txt'):
     i,n,d=l.rstrip('\n').split('|'); split[int(i)].append((n,d.split(' ',3)))
 SEC={73:'Biological/ecological',209:'Biological/ecological',238:'Other field',522:'Politician (role)'}
-REV={5,558,59,56,73,209,386,130,75,87,353,235,246,269,437,504,520,394,420,121,338,186,260,302,491,519}
+REV={235,246,269,437,504,520}
 def norm(n):
     n=re.sub(r"\(.*?\)","",n); n=re.sub(r"^(Dr|Professor|Prof|Mr|Ms|Commissioner|Governor|Ambassador)\.? ","",n.strip())
     return n.strip().lower()
