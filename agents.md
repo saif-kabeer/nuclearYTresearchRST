@@ -34,3 +34,7 @@ Read full available captions in context. Record cue starts, passage wording, spe
 ## Speaker affiliation codes (05 Speaker affiliation)
 
 Speaker attributions live in `Corpus_Continuation/November_17/Speaker_Affiliations.csv`. Attribute a speaker only from captions or spoken introductions, never from the channel or the video title. Garbled names are marked "(caption wording)". The eight affiliation-type codes are defined in `build_contextual.py` (`speaker_labels`). Apply a code at the unit where the speaker is introduced. Use "Unidentified or affiliation not stated" when nobody is introduced or the affiliation is not given.
+
+## Speaker disciplines
+
+Discipline is recorded per speaker in `Corpus_Continuation/November_17/Speaker_Disciplines.csv`. The groups are Physical/nuclear, Climate, Biological/ecological, Interdisciplinary, Other field and Field not stated. Assign a group only when the field is stated in the captions or introduction, implied by a stated role (confidence "Field implied by role"), or taken from a verified profile in `speakers_snapshot.json`. Never use the channel or the title. Change decisions in `Speaker_Discipline_Sources/disc_dec.txt` (index = row of `Speaker_Affiliations.csv`, 0-based) or `disc_split.txt`, then rebuild with `build_disc.py`. Count unique persons with `person_key`, not rows.
