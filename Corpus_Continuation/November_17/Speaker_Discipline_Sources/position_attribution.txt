@@ -23,7 +23,7 @@
 43|B66|1|role|second presenter
 46|B63|2|role|presenter on spent fuel recycling (Curio engineer)
 46|B74|2|role|presenter on spent fuel recycling (Curio engineer)
-47|B18|-|unresolved|rationale names Tromm, who is not in the speaker table
+47|B18|5|named|Tromm is the captions' 'thomas balter' (speaker 5)
 48|B4|1|context|host says Dr Fairlie will speak first
 48|B18|1|context|host says Dr Fairlie will speak first
 48|B36|2|role|second speaker
@@ -33,10 +33,10 @@
 66|B81|1|role|host
 67|B2|1|role|guest
 67|B10|1|role|guest
-69|B57|-|unresolved|a physicist presenter not in the speaker table
-69|B69|-|unresolved|a physicist presenter not in the speaker table
-69|B72|-|unresolved|a physicist presenter not in the speaker table
-69|B75|-|unresolved|a physicist presenter not in the speaker table
+69|B57|5|context|final panellist introduced at B55-B56 as a physicist
+69|B69|5|context|final panellist introduced at B55-B56 as a physicist
+69|B72|5|context|final panellist introduced at B55-B56 as a physicist
+69|B75|5|context|final panellist introduced at B55-B56 as a physicist
 72|B1|0|role|official
 79|B27|0|role|presenter
 83|B5|-|unresolved|rationale says physicist; captions introduce Resnikoff and Shapiro at B4 but do not say which is speaking
@@ -50,8 +50,8 @@
 90|B1|0|role|physicist
 90|B5|2|role|conservation coalition president
 90|B11|-|unresolved|physics student; captions do not settle which panellist
-91|B48|-|unresolved|rationale names Glynn, who is not in the speaker table
-91|B88|-|unresolved|rationale names Glynn, who is not in the speaker table
+91|B48|3|named|Glynn
+91|B88|3|named|Glynn
 99|B25|1|role|research fellow
 99|B27|2|role|consultant
 100|B7|0|role|investor
@@ -86,8 +86,8 @@
 183|25:05|0|role|division head
 191|11:12|1|role|central European government perspective
 191|19:07|1|context|central European government perspective after Magwood's remarks
-191|1:11:24|-|unresolved|IAEA speaker not in the speaker table
-191|1:16:38|-|unresolved|IAEA panellist not in the speaker table
+191|1:11:24|5|context|IAEA panellist introduced before the panel; refers to the agency's own COP26 report
+191|1:16:38|5|role|IAEA panellist
 191|1:26:03|3|context|follows 'I'll turn it over to Diane' at 1:21:55
 193|42:21|-|unresolved|IAEA speaker; two IAEA panellists present
 194|31:18|4|role|young generation lead
@@ -101,7 +101,7 @@
 223|5:28|0|context|company founder's opening pitch
 232|42:29|1|context|summary of the NPCIL presentation
 236|42:05|5|context|speaker introduces themself as Adam Stein at 41:43
-243|13:19|-|unresolved|rationale names Vince, who is not in the speaker table
+243|13:19|2|named|Vince
 256|0:05|-|unresolved|host welcome; host not named
 256|47:05|-|unresolved|speaker not stated
 256|2:10:04|-|unresolved|host closing; host not named

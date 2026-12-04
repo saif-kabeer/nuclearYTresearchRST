@@ -65,7 +65,7 @@ New document group (11/10/2026 6:37 PM)	065_SWB01A9sY0Y_Nuclear Innovation Decar
 New document group (11/10/2026 6:37 PM)	066_uhTLjaf6atg_Nuclear for Social and Environmental Justi	0	0	0	0	0	3	None
 New document group (11/10/2026 6:37 PM)	067_pnf8lvGddIA_Episode 1 Breaking Down Nuclear Energy wit	0	0	0	0	0	2	None
 New document group (11/10/2026 6:37 PM)	068_hztGVKrMSzI_Environmental Justice in the Nuclear Indus	1	0	0	0	0	3	Physical/nuclear
-New document group (11/10/2026 6:37 PM)	069_kgCBLG4ci9g_Toward an Evidence-Based Nuclear Energy Po	0	0	0	0	0	4	None
+New document group (11/10/2026 6:37 PM)	069_kgCBLG4ci9g_Toward an Evidence-Based Nuclear Energy Po	1	0	0	0	1	4	Physical/nuclear
 New document group (11/10/2026 6:37 PM)	070_FhisrcnC-Xo_Berkeley Law Nuclear Power Guest Lecture	0	0	0	0	0	1	None
 New document group (11/10/2026 6:37 PM)	071_c-AmonqiOEs_Can We Trust Uranium Cleanup Projects	0	0	0	0	0	1	None
 New document group (11/10/2026 6:37 PM)	072_hTLxcr4rL8o_Consent-Based Siting US DOE Climate Action	1	0	0	0	0	2	Physical/nuclear
@@ -86,7 +86,7 @@ New document group (11/10/2026 6:37 PM)	087_7q932bOqwQY_Nuclear energy has been 
 New document group (11/10/2026 6:37 PM)	088_sEp8YtWim5w_Nuclear energy the logical solution to Aus	0	0	0	0	0	1	None
 New document group (11/10/2026 6:37 PM)	089_VsPW30Ltyt4_Where next for nuclear Future Energy Fest	1	0	0	0	0	4	Physical/nuclear
 New document group (11/10/2026 6:37 PM)	090_BCM-L8ntAJQ_COP28 Green Zone Clean Energy Tradeoffs S	1	0	0	0	0	3	Physical/nuclear
-New document group (11/10/2026 6:37 PM)	091_6k-GRbgqwzQ_Panel Uranium and nuclear energy in New Br	0	0	0	0	0	3	None
+New document group (11/10/2026 6:37 PM)	091_6k-GRbgqwzQ_Panel Uranium and nuclear energy in New Br	0	0	0	0	1	3	None
 New document group (11/10/2026 6:37 PM)	093_pU8ng5dviW0_Safety of nuclear plant in Ukraine at risk	0	0	0	0	0	2	None
 New document group (11/10/2026 6:37 PM)	094_LSAvKlH2LKo_SFSS Webinar Nuclear Reactors and the Sea	1	0	0	0	0	1	Physical/nuclear
 New document group (11/10/2026 6:37 PM)	095_iFCeoZ68MbY_Atomic Risk Nuclear Power Plants Armed Co	0	0	0	0	1	1	None
@@ -178,7 +178,7 @@ New document group (11/10/2026 6:37 PM)	128_3b7BfwZ6o1k_The obvious solution COP
 	188_PFhFClXmdv8_Race For Uranium Who Will Fuel The Nucl	0	0	0	0	0	1	None
 	189_XkJJayW3L9c_What a waste How much waste does Nuclea	0	0	0	0	0	1	None
 	190_eyHovWQ49MI_Is nuclear fusion the key to fighting c	0	0	0	0	0	1	None
-	191_A1PQLeXzZMY_Meeting Climate Change Targets The Role	1	0	0	0	0	3	Physical/nuclear
+	191_A1PQLeXzZMY_Meeting Climate Change Targets The Role	1	0	0	0	1	5	Physical/nuclear
 	192_TrW93DFdo8A_Clean safe nuclear energy seems possibl	0	0	0	0	0	2	None
 	193_G9GK6fNtQvM_Webinar 64 Role of Nuclear Energy in Re	2	0	0	0	0	3	Physical/nuclear
 	194_znbl3_bKcQ8_Nuclear for Climate Live from COP26 - N	0	0	0	0	0	6	None
@@ -225,7 +225,7 @@ New document group (11/10/2026 6:37 PM)	128_3b7BfwZ6o1k_The obvious solution COP
 	240_kbX8tGzK16U_Safety Margins in RIPB Methods 5-28-21	0	0	0	0	0	1	None
 	241_z20b44yxeCs_Risk-Informing Codes and Standards by J	0	0	0	0	0	2	None
 	242_QFEd5RkotFE_This could become the most radioactive	0	0	0	0	0	1	None
-	243_GXhk3HIFYuc_Are we on the brink of a nuclear reviva	0	0	0	0	0	2	None
+	243_GXhk3HIFYuc_Are we on the brink of a nuclear reviva	0	0	0	0	0	3	None
 	244_5EsBiC9HjyQ_Is nuclear power really that slow and e	0	0	0	0	0	1	None
 	245_afO0cy1l7Qo_Automated Nuclear Power Construction 12	0	0	0	0	0	1	None
 	246_hb6pr2I2Ubk_NEI President and CEO Maria Korsnick Te	0	0	0	0	0	1	None

@@ -58,7 +58,7 @@
 66 N A
 67 O A r technology assessment
 68 O A s ethics of technology
-69 P A r nuclear waste and radiation research
+69 P A r head of a nuclear waste and safety research programme
 70 O A s history
 71 P A r former physical society president
 72 N V
@@ -551,3 +551,10 @@
 559 N X
 560 N J
 561 N V
+562 O A r economic and infrastructure policy research
+563 P A s introduced as a physicist; the work described is energy efficiency and integrative design
+564 O A r environment and society teaching (social science)
+565 N X
+566 N K
+567 N G
+568 O G s formerly an economist
