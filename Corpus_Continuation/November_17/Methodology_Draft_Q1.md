@@ -88,7 +88,7 @@ All videos are publicly available. Speakers are named only where they appear in 
 
 ## Appendix A. Ten studies used as models
 
-All ten were checked in the full text to confirm that MAXQDA was used, except where the note says otherwise. Journal quartiles were checked on Scimago (SJR 2025, best quartile across the journal's subject categories) on 5 December 2026. Studies 1 to 9 are in Q1 journals. Study 10 is not: the Journal of Science Communication is Q2 (Communication). It is kept because it is the only model from the science-communication field, but it should be cited as a Q2 source or replaced. **[to decide]**
+All ten were checked in the full text to confirm that MAXQDA was used, except where the note says otherwise. Journal quartiles were checked on Scimago (SJR 2025, best quartile across the journal's subject categories) on 5 December 2026. Studies 1 to 9 are in Q1 journals. Study 10 is not: the Journal of Science Communication is Q2 (Communication). It is kept, and cited as a Q2 source, because it is the only model from the science-communication field.
 
 | # | Study | Journal | Data | What we took from it |
 |---|---|---|---|---|
