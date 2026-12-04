@@ -240,7 +240,7 @@ Notes and open items:
 
 - **MAXQDA keeps deleted codings in the file.** Deleted codings stay in the `Codings` table and are flagged in `undo_Marker` (TopicID 10, FieldID 0, Exist 0). The read-only scripts (`verify_contextual.py`, `build_contextual.py`, `original_text.py`, `update_review_status.py`) now exclude these rows. Any new query against `Codings` must apply the same filter. Also, MAXQDA saves deletions to disk only when the project is closed.
 
-## Speaker affiliations (batch 107): built, import pending
+## Speaker affiliations (batch 107) verified
 
 Each speaker in all 300 coded records was identified from captions and introductions only (no inference from channels or video titles). The results are in `Corpus_Continuation/November_17/Speaker_Affiliations.csv`, which has 562 rows. Each row gives the record, the location, the speaker as named in the captions, the stated role or affiliation, the affiliation type and the basis for it.
 
@@ -259,5 +259,5 @@ A new code group, "05 Speaker affiliation", has eight codes:
 `Contextual_Review_107/decisions.psv` merges speakers who share a unit, giving 521 passages and 551 assignments. Repeated cue times must carry `#1` explicitly. The build passed (300 records, 551 expected).
 
 Open items:
-- **Import not done.** The MAXQDA import has not been run, because screen capture was unavailable. Next: `pre.sh 107`, then the usual REFI export and Teamwork import, then `post.sh 107`.
+- **Imported and verified on 4 December 2026.** Batch 107 went in through the usual teamwork export and import. MAXQDA asked about a one-character length difference for many transcripts, and each was accepted, as in earlier batches. Verification passed: 300 documents, 16,587 codings (551 new), all code text verified, and 8,190 original-text codings matching with none mismatched. A read-only database count shows 551 live codings across the eight affiliation codes, matching the build. The project file is 70.3 MB, so it is still tracked as a single file.
 - **Unchecked placements.** Placements located by name search were spot-checked, but not every one was read in full. Some panel records list several panellists in one row.
