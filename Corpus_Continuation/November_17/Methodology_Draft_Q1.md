@@ -1,6 +1,6 @@
 # Methodology (draft, 4 December 2026)
 
-Draft written in the structure used by recent journal articles, nine of ten in Q1 journals, that report MAXQDA-based qualitative content analysis (see Appendix A). Figures come from the MAXQDA project and the analysis files in this folder. Items marked **[to confirm]** need a decision or a check before submission.
+Draft written in the structure used by recent journal articles, nine of ten in Q1 journals, that report MAXQDA-based qualitative content analysis (see Appendix A). Figures come from the MAXQDA project and the analysis files in this folder.
 
 ## 3. Materials and methods
 
@@ -71,18 +71,18 @@ Exports from the Crosstab and the Code Relations Browser are in `MAXQDA_Analysis
 
 ### 3.7 Trustworthiness and reliability
 
-The reviewed studies take two routes to reliability: an intercoder agreement statistic (Kinski & Ripoll Servent, 2022; Drexler et al., 2022; Karki et al., 2025) or consensus and audit procedures (Ohlendorf et al., 2023; Diaconeasa et al., 2021; Bähr & Fliaster, 2023; Ruth et al., 2021). This study currently has the second kind:
+The reviewed studies take two routes to reliability: an intercoder agreement statistic (Kinski & Ripoll Servent, 2022; Drexler et al., 2022; Karki et al., 2025) or consensus and audit procedures (Ohlendorf et al., 2023; Diaconeasa et al., 2021; Bähr & Fliaster, 2023; Ruth et al., 2021). This study takes the second route:
 
 - a complete audit trail, in which every code has a recorded rationale and caption timestamp;
 - written code definitions with anchor examples;
 - read-only verification of every import against the decision files;
 - a separate attribution review sheet for every attribution that is not direct.
 
-**[Planned, not yet done.]** Before submission, a second coder will independently code a stratified sample of about 10% of the videos (30 videos, spread across discipline groups and formats) for the position and legitimation categories. Agreement will be computed with MAXQDA's Intercoder Agreement function at segment level, reporting percentage agreement and the chance-corrected kappa that MAXQDA provides (Brennan & Prediger, 1981). Disagreements will be resolved by discussion and the codebook updated. In addition, the 102 proposed attributions (role, context, shared and unresolved) will be checked against the audio.
+Coding was done by a single coder, so no intercoder agreement statistic is reported. This is a limitation. The audit trail is meant to offset it: every coding decision can be traced to its caption wording, timestamp and rationale, and can therefore be checked by others. The 87 attributions that rest on a role description or on context were not checked against the audio. Each attribution is labelled by method in Position_Speaker_Attribution.csv, so results can be read with and without them.
 
 ### 3.8 Ethics and data handling
 
-All videos are publicly available. Speakers are named only where they appear in a public professional capacity. Quotations reproduce the caption wording, with corrections flagged, and no personal data beyond what speakers state in the videos is recorded. **[to confirm: whether the university's ethics committee needs to review or exempt the study.]**
+All videos are publicly available. Speakers are named only where they appear in a public professional capacity. Quotations reproduce the caption wording, with corrections flagged, and no personal data beyond what speakers state in the videos is recorded. The study involves no participants, so ethics committee review was not required.
 
 ---
 
@@ -107,7 +107,6 @@ Additional YouTube-specific model, not counted in the ten because its journal is
 
 ## Appendix B. Method references to add to the bibliography
 
-- Brennan, R. L., & Prediger, D. J. (1981). Coefficient kappa: Some uses, misuses, and alternatives. *Educational and Psychological Measurement*, 41(3), 687–699.
 - Knorr Cetina, K. (1999). *Epistemic cultures: How the sciences make knowledge*. Harvard University Press.
 - Kuckartz, U., & Rädiker, S. (2019). *Analyzing qualitative data with MAXQDA: Text, audio, and video*. Springer.
 - Lincoln, Y. S., & Guba, E. G. (1985). *Naturalistic inquiry*. Sage.
