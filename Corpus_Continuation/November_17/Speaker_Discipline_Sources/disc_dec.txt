@@ -27,7 +27,7 @@
 32 P G r atomic energy commission leadership
 33 N G
 34 P G v SP006
-35 N U
+35 O X x electrical engineering; PhD IIT Delhi
 36 N J
 37 O A x energy policy research; external profile
 39 P G r career in atomic energy programme
@@ -66,7 +66,7 @@
 74 N L
 75 P G v SP010 (captions give Dr Foley, chief scientist; surname and role match SP010)
 76 N U
-77 N J
+77 P S x physics (PhD)
 78 P A s nuclear physics
 79 N J
 80 N X
@@ -128,7 +128,7 @@
 136 N U
 137 N V
 138 P A r nuclear institute director
-139 N U
+139 P S x physics (PhD)
 140 P A x nuclear engineering (PhD)
 141 N J
 142 P A x physics (PhD); external profile
@@ -315,11 +315,11 @@
 323 P S x theoretical physics (PhD)
 324 N J
 325 N J
-326 N J
+326 P S x physics (PhD)
 327 N K
 328 N A
-329 N A
-330 N A
+329 P A x nuclear science and engineering
+330 P A x nuclear science and engineering
 331 N G
 332 O W r general counsel
 333 P A x nuclear engineering (PhD)
@@ -548,7 +548,7 @@
 556 O W s environmental law
 557 SPLIT
 558 P S s self-described nuclear physicist ("Elina"); surname not stated, so SP004 not applied
-559 N X
+559 P S x physics (PhD)
 560 N J
 561 N V
 562 O A r economic and infrastructure policy research
