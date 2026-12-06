@@ -1,0 +1,1352 @@
+YouTube transcript
+Video ID: xKsHKJeluao
+Language: en
+Captions: YouTube transcript panel
+Retrieved with: YouTube transcript panel in the browser (caption API rate-limited)
+Tracks: transcript panel
+
+[0:00] application of mcda to environmental remediation that's the first one then we have a break and then we have more um
+[0:09] dedicated application of the sost tool and then you have the afternoon to work
+[0:15] in the exercise I understand that uh some of you might be might have doubts might have a uh
+[0:24] questions we will be around to support you so do not exate to uh to call us but
+[0:33] more important is that uh there are allot of resources at your disos in Microsoft teams I guess that a lot of uh
+[0:42] valuable literature is there you can uh search and find what you need and also
+[0:50] uh in the internet you'll find a lot of uh and that's part of the uh part of the
+[0:57] exercise to look for information point I um want to tell is that you will be presenting tomorrow in the morning so
+[1:05] we will have plenty of time to get the presentations we have uh five group groups and we have something like 3
+[1:14] hours that BR cl to 270 minutes so five groups uh we have
+[1:23] uh pretty much half an hour for each group so that we will yeah
+[1:30] 50 minutes yeah and then we can have a general discussions it would be good it's not necessary but if it would be good if you could uh put your
+[1:39] presentations your findings in a PowerPoint presentation so that uh we don't lose the efforts that you put in
+[1:48] place and also we can uh upload that information in uh Microsoft teams later
+[1:56] on so we can have it uh for the future okay any doubt any
+[2:03] comment anything that you mind uh so we are here this morning uh afternoon we we go
+[2:11] to where you where yesterday and uh on Friday we go back to the big Auditorium
+[2:20] where we're going to have the opportunity to uh make a presentations and then when it's finished
+[2:28] uh we going to handle the certificates for those who participate in all activities including the dinner yesterday those who did not put the
+[2:36] dinner yesterday certificate
+[2:45] okay about the consequences good morning everyone um so
+[2:55] up till now you had a lot of theory from different fields um so today it will be more about the Practical side of it
+[3:03] applications um I will start the presentation showing you how mul criteria analysis is currently used for
+[3:10] environmental remediation and then we go to jeppe will illustrate uh one of the tools that can support these kind of
+[3:19] Assessments so because I haven't maybe properly introduced myself before I have just one slide one minute just to show you where I'm coming from so I'm coming
+[3:28] from Belgium and our is located there in the upper corner uh in Belgium we have active and decommissioned nuclear
+[3:35] installations and we also have Legacy sit from the phosphate industry and from the radium uh Industries uh our
+[3:42] Institute is a foundation of public utility and we have several competencies in site mediation one is the radiological and non-radiological
+[3:51] characterization of sites we have models for transfer to um the terrestrial and
+[3:58] to the um riverways and lakes um we have a group on social and ethical aspects which is my group and we also work on
+[4:06] decision support for uh various aspects of um cyer mediation okay um just let
+[4:14] you know um so now I start with the presentation itself so why do we need these kind of tools um you have already
+[4:22] seen I think how environmental remediation has evolved in the beginning we were mostly interested in Risk reduction and to do in a timely and cost
+[4:31] effective way um at some point in time the green remediation concept was introduced which actually outlined um
+[4:40] main elements that have to be taken into account when doing environmental impact assessments like energy materials uh air
+[4:48] uh and atmosphere water and more recently land stewardship but now we are in this parad where we try to stimulate
+[4:55] sustainable remediation so Things become more complex you know how to put Society environment economy uh we know like the
+[5:03] philosophy of it but in practice what do we do and we also see that there is increasing stakeholder involvement if in
+[5:10] the beginning it was required to inform stakeholders uh later on to consult with them now there is this idea of having
+[5:18] them involved in the process okay so we have this complexity and it's not easy to to handle it so decision a tools
+[5:28] would be useful in in order to help the decision makers and stakeholders describe what are the ways of proceeding
+[5:35] in an environmental mediation project and also what the impact is of the different actions we may be in the situation which is very often that there
+[5:43] is a limited uh there are limited resources available and need to think how to properly allocate them and we need to have an inclusive process that
+[5:52] is transparent so it's clear what has been or not taken into account in decisions it has to be traceable and
+[5:59] that's not always the case so I really to understand how certain decisions were taken um we need to think also about
+[6:07] sustainability so in order to address this challenge the my street project that horse already introduced has started a couple of years ago and the
+[6:16] idea of this project which has the uh name which as horse mentioned has also I
+[6:23] link toe um the point of this uh project is to build a social multicriteria evaluation framework for environmental
+[6:31] remediation which also enables sustainability assessment so in other words the project
+[6:38] aims to integrate the different dimensions and activities relevant to environmental remediation with a view toward Sustainable Solutions and also we
+[6:46] want to make it actionable so to show how does it work in practice through case studies um there are three main
+[6:54] activities in this project one is to understand how this uh social mat evaluation may be helpful for
+[7:02] environmental mediation and J is the chair of of that activity um the other activity is to understand what are all
+[7:10] the dimensions of sustainable remediation and how can we assess them and here we relied on experts in sustainability like abous from the fre
+[7:20] University of Brussels and Deborah uton who in the radiological field is quite known for uh ethical assessments uh of
+[7:29] Environmental mediation and then the third activity which is very important is to try to engage with people who are actually facing problems and to see how
+[7:38] can we support them uh with practical case studies offering tools um or um you know other sorts of support
+[7:46] multicriteria analysis is not new in itself but what was missing so far was the inclusion of the social Dimension
+[7:53] and in addition there exists a number of tools but they are not free so in this project we also want wanted to work with
+[8:01] people who are willing to make their you know tools available for the larger Community um what we have done so far is
+[8:10] a state of-the-art review in a baseline report which should hopefully appear in the course of this
+[8:17] year we organize several courses webinars which are all recorded um and can be found U on the internet um we are
+[8:26] working with jeppe from JC for U introducing tools that can be used U for
+[8:34] the by the larger commune but we also work with the car Institute of Technology they are developing also multicriterial decision analysis tool
+[8:43] which can be downloaded and used uh free of charge uh at least for research and policy formulation uh purposes and we
+[8:52] are now in the stage where we are really looking at the Practical applications um and we are working for instance with jpe together with
+[9:00] colleagues from no Alamos for a cleanup project that they are doing now on the one hand to understand whether this framework is useful and on the other
+[9:08] hand to provide support for the decision making process so now I would like to start uh
+[9:16] by following the steps that J already introduced uh the steps that are uh help to structure the social MRI evaluation
+[9:24] framework and just to show in practice how have people how are people dealing with this so the first step is to identify and
+[9:32] engage with the relevant social actors how do you do this well you do a stakeholder analysis you have seen what
+[9:39] kind of questions could be asked and how can stakeholders be met and it's also good at this point to set up the roles
+[9:46] and rules for engagement so what people can contribute with at which moment they will be involved uh in order also for
+[9:54] them to understand how can they meaningfully contribute this is an example from from a case study that was
+[10:00] done in Canada this was not um radiological contamination but a chemical contamination and the purpose was to uh
+[10:10] produce a sustainable strategy for the management of contamination in soil sediments uh groundwater and surface water what they did was that they
+[10:19] defined two sort of basic remedial options which was I think you know the these options very well soil and sediment excavation with offside
+[10:28] disposal on the one hand or soil and sediment capping and containment So based on these two main options they
+[10:35] defined different variants uh how the project could be um uh there with uh they have used a tool which is not
+[10:44] publicly available gold set C but what I wanted to point out in terms of stakeholders is that they had a very
+[10:52] diverse group they involved also First Nations which was very important in their territory and people were involved
+[10:58] in defining the indicators in defining the scores of different Alternatives but also in defining the weights so the importance of each
+[11:07] indicator um they use um indicators which are inspired from the suruk framework that you have already seen so
+[11:15] you will recognize indicators such as for instance ecological Integrity water quality air quality this is just part of
+[11:22] the assessment they had still um they have considered more indicators than that and what was
+[11:30] interesting is that actually stakeholders appreciated that it was a transparent process and that they could see immediately what was the impact of
+[11:38] of providing additional pieces of information on how the options were were uh scored and ranked it contributed to
+[11:46] trust building and perhaps not surprisingly they obtained very fast the permit for a pilot remediation projects
+[11:53] from the First Nations when as we are now discussing what could be the involvement of
+[12:02] stakeholders in in a mul criteria decision analysis what I want to point out is that if we use such a tool this
+[12:09] is not a replacement for stakeholder involvement sometimes there is this idea okay we put some social criteria we can deal with it without involving
+[12:17] stakeholders at all this is not the purpose but the purpose is to help stakeholders be involved by using such a
+[12:25] tool um and it's also not a replacement for the decision maker at the end of the day a human person will need to take a
+[12:32] decision but this tool can help them clarify why they want uh to go for one option or
+[12:41] another in the Second Step as J mentioned we need to start to understand okay what people care about what are
+[12:48] their values concerns preferences what would they like to see being taken into consideration in the decision process
+[12:55] various methods can be used and collaboration with social Sciences is really needed because if you want to organize focus groups or surveys or
+[13:03] interviews you really need people who can do it in a methodologically a correct way and you also have to clarify
+[13:10] the goal of this assessment do you want just to describe the options because sometimes people are reluctant to do the overall aggregation they just want to
+[13:18] have a very clear description of what can be done and what the consequences are or you may wish to rank Alternatives
+[13:26] from like best tours or you may just wish to choose one which is best according to the criteria and
+[13:34] preferences you indicated or you may wish to classify them and we were discussing yesterday with a colleague from Egypt that you may just wish to
+[13:42] classify them as potentially good options or options that can be ruled out how do you do this it looks
+[13:50] complicated well this is for instance the these are the questions that were asked in the Los Al project they had meetings with stakeholders and they
+[13:58] asked then what are you more concerned about when you think about the community and the remediation project uh and why
+[14:07] and what are the values that should guide the remediation process why are these important based on this they have identified a number of bullet points and
+[14:16] then they try to group them in in criteria of course the options that are
+[14:24] taken into consideration depend both on the problem but also the actors for instance maybe from a technical point of view the experts would like to analyze
+[14:33] further a number of options but maybe stakeholders would like to understand also for instance what would be the impact of digging out everything and moving it
+[14:41] elsewhere um what is also interesting is that at the end of this analysis maybe you will find an option which is very
+[14:48] good in all let's say all criteria but it's lacking seriously in some others so you may want to think how could this
+[14:56] option be reconsidered maybe and improve improve its performance and um in one project for instance they were
+[15:05] considering um a remedial option involving the transport of waste dump from a mining site to a further location
+[15:14] but uh people were very reluctant to it and why because in the past they had experiences with such options and there
+[15:21] was a lot of dust generated and they had really they really did not want this to happen so what was proposed well first
+[15:28] to cover the trucks properly so that they would ensure there was no dust dispersion but also what people wanted was that the transport would not be done
+[15:36] at the time when children were going or returning from school so with this adjustments actually the social acceptability increased it doesn't from
+[15:45] the project implementers point of view it was not great because there were four hours in which they couldn't do anything but at the end of the day it was a
+[15:52] compromise to do it in a well technically but also socially acceptable way
+[15:59] The Next Step would be to start to sort of synthesize what are the dimensions objectives and criteria to be taken into
+[16:06] account and there are different ways to proceed one way to proceed would be to start from a number of Dimensions or a
+[16:14] set of indicators like for instance you have done with the Sur UK you had a list of 15 indicators and let's say in an if
+[16:23] you had a particular case you would start to look at these indicators and pick up which ones are the the most relevant so for instance in a review on
+[16:32] how mcda is applied currently for a mediation it was found that okay the economic the human health risk the
+[16:39] social Technical and the environmental dimensions are what appears in most of these studies or as I said you can start
+[16:47] with a surf list of indicators you can do it like this but then you have to be aware that you are also losing a bit um
+[16:54] I mean you are focusing only on what has already been determined and you might miss some some some aspects another possibility is to ask questions like the
+[17:03] ones I I showed before you ask people okay what do you care about what kind of aspect should we take into consideration
+[17:11] so you get up you you end up with a sort of a messy picture with things like for instance future land use emissions to
+[17:18] air of CO2 or other gases uh and you have to make sense of it so in the beginning it looks pretty complicated
+[17:26] but maybe then you start to see okay but actually well some of these aspects relate to the social part and some are
+[17:34] related to environment for instance the green ones uh and some are related to cost okay some are health related like radiation exposure to public or workers
+[17:43] and some are technology related so you can then you know afterwards try to make sense of it you put all the social
+[17:51] together the environmental together Etc so right now there is a sort of clearer structure and you can also go up up
+[17:58] upward like for instance okay so CO2 emissions and emissions of other gases belong to category air or you know
+[18:06] radiation exposure again is a sort of broader category and then for instance future land use and burden on future
+[18:13] Generations could be considered from to be uh like an ethical perspective and you continue and of course the next step
+[18:21] would be to find out indicators so how actually are we going to find out how to assess uh burden on future
+[18:31] Generations um and you can use a combined approach because in practice you have some regulation perhaps that already prescribes which elements you
+[18:39] should include in an environmental impact assessment for instance um economic cost and benefits uh health
+[18:46] human health risk to workers and public uh or for social let's say you have to consider things like noise you know um
+[18:55] but then you can also have a consultation with stakeholders and find out what you have missed and then with the types of questions that I showed
+[19:03] before you can find out oh but people care also about burden on future generations and protection of cultural resources and uh maybe use of local
+[19:12] workers this is this may be an important um buying for the community that actually it is their people that are
+[19:19] doing the work and then you can say oh so actually we have to also add this to the social perspective that we started
+[19:26] from um when you establish this set of criteria you have to think about a
+[19:34] number of uh aspects you should try to be as exhaustive as possible so try to include all the aspects that are
+[19:43] considered important by stakeholders you should try not to repeat for instance imagine that you want to know health impact at the level of of a population
+[19:52] you could perhaps evaluate it as a collective dose if you want to use Collective dose or maybe you could assess it as a risk but at the end these
+[20:01] two are related so you are double counting actually the same the same aspect uh they have to be clear uh
+[20:08] operational so you have to be able to assess them in some way uh and they can be quantitative like for instance heal
+[20:15] RS or cost or qualitative like Community Values for instance um and you should also take into account what stakeholders
+[20:23] can offer in terms of knowledge they know for instance a lot about their environment that maybe as an expert located 200 km away you you don't really
+[20:32] know um these are examples of criteria that are used in Practical applications for instance for the economic there's a
+[20:40] lot of focus on direct cost and benefit but still we see that gradually people are considering also more the indirect
+[20:49] cost of the Alternatives and also indirect benefits for instance increased value of property because environment
+[20:55] has been restored to a to a better state or uh indir indirect cost like for
+[21:02] instance decreased provision of ecosystem Services these are some other examples of social criteria that are being used
+[21:11] uh like for instance local impact on communities cultural heritage Equity very often we see a Criterion called
+[21:20] local acceptance but this is something that is not um I mean it's a black box it's tempting to use it but it's it's
+[21:28] much better to understand why people are opposed or are in favor of a certain option you know maybe they they care
+[21:35] about the cultural uh resources maybe they care about the fact that it's an external company who will do it and they
+[21:42] would like to use their own uh like you know community members because in this way they gain skills and knowledge so
+[21:49] it's better to to Really open up the box and understand this but uh in the social multicriteria evaluation framework that
+[21:56] J has presented there is a place for this kind of uh uh information but not in the impact Matrix but instead in the
+[22:05] equity Matrix where you could and he will show you can consider the opinions the subjective opinions overall of all
+[22:14] stakeholders um to evaluate the options in the social multicriteria framework you have two types of Assessments one is
+[22:22] the impact Matrix it is pretty clear what it means it shows what is included in the analysis but also it shows what
+[22:29] is not included in the analysis and then there is the equity Matrix where you have the subjective opinions of different stakeholder groups uh and this
+[22:38] the analysis for instance that Socrates is providing shows the distance in opinions between different stakeholders groups it shows who is like the winner
+[22:47] and who is the loser uh in this um analysis um impact metrics can be
+[22:54] qualitative uh Paul didn't show it but actually surf UK has an Excel um tool that helps you make a qualitative
+[23:02] assessment and you could for instance compare with a no action or because not taking a decision is also a decision so
+[23:10] you can say Okay an option is much worse than not taking any option or much better so you can use a lier scale that
+[23:18] some people know about it uh and you can even color it and get a very visual representation of how it could look like
+[23:26] however if you do this you have to really describe why you put a certain score and what does it mean for instance much worse you know or much
+[23:35] better but you can also have mixed matrices and this for instance is part of a matrix that was used for the
+[23:43] assessment of the remediation of of the of an Ukrainian trench site by Dimitri bugay at all and this is available also
+[23:50] on Research gate um and they use different sorts of criteria and some are quantitative like for instance maximum
+[23:58] do is in the short or in the long term and they also use qualitative criteria like for instance technical feasibility
+[24:06] is something which is not so precise but they said okay some options are technically feasible and for others that
+[24:13] there might be issues with um uh measuring and sorting certain uh
+[24:21] materials and the good part about M criteria analysis is that it helps you work with this kind of uh impact uh metric
+[24:29] um then you need to sort of aggregate how do we Aggregate and jpe clearly mentioned that this kind of tools help
+[24:37] you aggregate p and oranges no pepples and oranges or that you can get a nice interesting fruit fruit salad let's say
+[24:46] um so most of the time you need to say something about what is more important in your assessment and usually you do it
+[24:54] by assigning a weight to each criteria you say Okay Health should account for 50% and uh maybe social for 25 and
+[25:03] environment for 25 and we forgot about the economics but that's very important so it should also have a wait and
+[25:11] already at this point the analysis begins so because up to now you can even use an Excel sheet okay you don't need any tool up to this point where you are
+[25:20] describing the options but from this point forward it's helpful to have a tool and for instance Socrates that that
+[25:28] I will demonstrate or the muler decision analysis tool from kit car Institute of Technology could be used an attention
+[25:37] point is that weights do not really mean the same thing when you are using uh different methods some methods as
+[25:45] mentioned are compens are non-compensatory like for instance Socrates and then the weights have the meaning of import coefficients and this
+[25:53] is how people think in general you know uh for instance in Belgium they use a multicriteria analysis tool and they say
+[26:01] okay for US economic social and environmental should have equal weights because this is what is an ethical point of view okay so this is like sort of
+[26:09] General importance of criteria but if you use a weight from aggregation so you multiply the score on each Criterion
+[26:17] with the weight of the Criterion you make the sum then the weights mean something else they mean tradeoff because what you are doing is for is
+[26:24] actually saying um how much is is worse in terms of cost for instance the um
+[26:32] Improvement um of Environmental Quality from this particular indicate from this particular level to another one um this
+[26:40] is these are sorts of reasonings that you need to do and it's it's a bit more complicated um but this kind of analysis
+[26:48] is simplified if we try to transform criteria for instance in a common scale like for instance one is um bad and hand
+[26:58] is very good and you you can try to make this reasoning and then working with weights is a little bit easier but still
+[27:06] it's about tradeoffs um of course uh all these parameters the impact uh of different
+[27:14] Alternatives may be uncertain you don't know exactly how much something will cost or you know there are different
+[27:22] sources of uncertainty or maybe the criteria you might exclude or add one criter
+[27:29] or the weights this is one of the most important objectives that people are putting forward when applying such method oh but and also jeppe mentioned
+[27:37] you use these weights but can you manipulate the result what if I put another weight do I get something else so it's important to do this kind of
+[27:45] analysis to see okay is your ranking stable because maybe what you think is your preferred option actually there is
+[27:52] no setting of the model in which you could get this option as the best one you know so there is something uh let's say in this case your intuition
+[28:01] does not correspond to what the evidence is showing um and this kind of analysis is very important because for instance this
+[28:10] is an example from linkov and colleagues on environmental remediation and uh they use the same
+[28:16] options uh but they had two types of expert groups first expert group was the United States uh Army corse of
+[28:24] engineering and they use their own waiting and uh the other were um members of the Environmental Protection Agency
+[28:31] and you see how different these assessments are so different stakeholders will have potentially different views on the uh weights so
+[28:40] it's important it's really important to do um sensitivity analysis to understand the changes in the model when you have
+[28:48] changes in par uh uh in parameters and also robustness so what kind of conclusions can you say these are valid whatever the what however you change the
+[28:57] weights um a comprehensive example can be found
+[29:04] in um in this publication that I mentioned but um jeppe will also provide several other
+[29:12] examples um in terms of how does this framework support sustainability assessment you have seen for instance
+[29:19] suruk it's clear you use sustainability indicators and you try to provide for a balanced uh solution but there are also
+[29:28] other tools being developed with a view to sustainability for instance one is score it also use uses some sort of
+[29:36] multicriteria um aggregation uh it looks at the whole process of remediation um and as you can
+[29:45] see there are quite some similarities with what you have already seen so far um so how can this kind of analysis
+[29:55] be used well you can use it as a standalone anal analysis uh meaning that you just do the uh social multicriteria
+[30:04] evaluation as you have seen so far but you can also use it in combination with other tools that people are using for instance life cycle assessment to have a
+[30:13] very clear description of the environmental impact or or maybe a cost effective a certain type of um economic
+[30:21] analysis um and you can use it in combination with participatory methods for instance together stakeholder
+[30:28] feedback like uh uh nominal group techniques surveys mind mapping for instance to try to group the uh all the
+[30:36] criteria to try to group all the important aspects in criteria um and you can use it in combination with data
+[30:43] visualization for instance GIS Tool uh imagine that you want to prioritize the sites that should be remediated you
+[30:50] could have a you know graphical representation with a GIS to show which which uh sides seem to be uh most
+[30:58] important um this is an example um of a case study
+[31:05] reported in the literature it dealt with the uh remediation at the uranium mining site uh the problem there was the
+[31:14] unconfined during tailings and the fact that there was an excess of gamma radiation uh on top of acceptable levels
+[31:22] and the study was to evaluate different options uh for um an engineered vegetative cover on top of the tailing
+[31:32] deposits they use the multicriteria analysis to capture stakeholders opinion but they also used life cycle assessment
+[31:40] to get an expert uh opinion about these options the stakeholders in this case were uh selected from the employees but
+[31:49] representing five interest groups so they would have benefited for a wider stakeholder involvement uh but it was just for internal purposes only as an
+[31:57] exercise so what they did in terms of finding stakeholders opinion they asked them to
+[32:04] rank the best option with like 100 points and then to um sorry to score the best option with 100 points and then to
+[32:13] score the others in comparison with the best option um they used some weights and they did
+[32:20] yeah um an additive Su aggregation in order in an additive aggregation in order to find what is the over all
+[32:28] stakeholder opinion um it can also be used in combination with economic analysis for instance uh in an
+[32:35] application of the score tool um they consider the environmental the social and economic Dimension uh and the
+[32:43] economic Dimension was the result was measured as the Net Present Value in a cost benefit analysis but the
+[32:50] environmental and the social Dimensions were not transformed to monetary uh um
+[32:58] in to a monetary evaluation um so what are some key points of this all well it can it can
+[33:07] provide a useful framework for um environmental remediation and potentially also the commissioning it is
+[33:14] currently being used like in Belgium they use a multicriteria analysis tool uh this is used by soil experts in order
+[33:22] to decide what is the best course of action for soil mediation it's also used in the Netherlands they use a
+[33:29] methodology called uh wreck risk environment and cost uh what we see from the current applications is that the
+[33:36] social is not so well represented so with the social M criteria evaluation framework that we propose we show how
+[33:44] you can also include this Dimension uh sustainability can be included in different ways but certainly through sustainability
+[33:52] indicators uh it must be participatory because otherwise it will fail if you come to your stakeholders with this kind of table and this kind of results and
+[34:01] they have no idea why you took specific criteria into consideration and why not there will be reluctance to accept the
+[34:10] results or they may be reluctance um sensitivity and robustness Analysis are needed because you need to show what is
+[34:17] the impact of for instance changing weights um and also well as I said if you are looking for a sustainability
+[34:26] assessment you should have some consideration of social aspects uh and indirect costs as well um and I like to end with this
+[34:36] quote from a study that was done already more than 20 years ago um and they tried
+[34:43] to see how stakeholders react when they have to work solely based on technoscientific facts or including also social
+[34:51] considerations and they found that if you include broader considerations this is also more helpful for people to make
+[34:58] decisions considering what really matters to them so I hope it was uh clear but if
+[35:07] you have any questions uh I'm very happy to answer and Jee will then follow is
+[35:14] showing a very interesting tool
+[35:28] in which stage of exective decision of the project you
+[35:35] make the decision to uh I'm not sure if I understand
+[35:45] correctly but for
+[36:13] you make a decision from side you identify social actors have all this the
+[36:20] technical uh Team uh needs to uh make decisions about uh what to be done
+[36:28] so the question is how does it happen well ideally would have a process that considers all
+[36:37] these aspects together you know you can uh yes I mean maybe maybe you have first
+[36:45] the experts perhaps making a sort of a preliminary reflection on what could from a technical point of view uh be
+[36:52] possible remediation options and then you can discuss with the stakeholders if maybe there are any
+[37:01] options that you didn't consider and they would like to see even if you have doubts about them but they would like to include them in the analysis so you
+[37:09] could include them and of course no remediation is also an option that I think in many countries is also like a standard that you have to consider it uh
+[37:18] you have to compare with with like status quo like no no option um if you remember yesterday uh
+[37:28] talk about one of the documents of the agency uh definition of site end States
+[37:34] so in a remediation project before thinking about uh any technical option what you need to do
+[37:44] is to Define uh the site end State what is the site end state is the are the conditions of the site that there will
+[37:52] be left after the remediation work is done right but the site and state on its turn is
+[38:00] connected with the future use of the site so you need to agree with the community and other actors in which way
+[38:08] that site could be left after the remediation work is done that's clear so
+[38:16] we need to say well we want to have this Recreational Park we want to have this industrial facility we want to have here
+[38:24] a um a kindergarten or a university or depending on the side I'm me just
+[38:32] speculating so for each one of these future use definitely there will be a uh
+[38:41] certain conditions for example if you want to have unrestricted use you can use the site for every for every purpose
+[38:50] so the levels of contamination would need to be let's say eventually
+[38:58] lower than if the site will be put for industrial use but this is a matter of
+[39:08] uh decision with the participation of those that are interested now you ask about when the
+[39:15] technical solution will come in when those things have been defined because if you want to uh uh say guarantee that
+[39:25] some solutions will deliver the kind of uh exposure that we consider
+[39:32] together to be appropriate then you need to see how do I do this do I do this by digging the soil that is contaminated
+[39:40] and moving somewhere else and then all these things that krel mentioned will need to be considered
+[39:47] because there will be CO2 emission there will be nois sense for the you know people will be upset with the flow of
+[39:55] trucks coming in and out uh there will be cost with Transportation who will pay for the cost you are a engineer project
+[40:03] manager you will understand this uh eventually there is a need to have roads open roads because the access for the
+[40:13] mine may be not uh adequate for the kind of Transportation you need to to do with
+[40:20] this material okay now uh connecting with your exercise you may said okay let's leave the mat material there in
+[40:27] the site so this option should have been agreed well we need to agree with this
+[40:34] material be but um how what kind of guarantees we can provide that the material in the site will not
+[40:43] contaminate the ground water so you need to make eventually uh have uh some
+[40:49] engineering work to contain the material and avoid contamination again it will
+[40:56] add cost but in this case the site can be only repurposed for one specific uh
+[41:04] for restricted uses let's say have a parking lot have a industry operating
+[41:13] there right so all of this uh need to consider the different uh components
+[41:21] that elements that cut know this is what we are trying to to to tell you of course that uh there we need another
+[41:29] course to go into the details of the technologies that are available and we have done it already we can talk about
+[41:37] groundwater remediation we can got about uh all these engineer U engineer barriers we have Publications about
+[41:45] engineer barriers all this is provided so important is to see the multidisciplinarity of this decision
+[41:53] what it involves and how you can get to some final Solutions using the tools that uh we are talking about did I make
+[42:02] it it clear but important is you need to start the remediation project with the end in mind you cannot do anything if
+[42:11] you don't know where you want to go and to Define where you want to go you can do like we saw
+[42:19] yesterday this is what will be done and you tell the people that's uh the solution for you or you can build this
+[42:28] solution in a participatory process does that just want to add a small think it's
+[42:36] again about linearity and circularity don't it's not a linear step you finaly
+[42:43] one then you go to the that but it's continuous feedback loops so at some stage you can discover
+[42:51] that you forget that there was an important option that you didn't consider so you can go back and okay what happens if I introduce this new
+[42:59] Option so it's a continuous learning process that at some stage you desde to stop okay we have a a a clear full
+[43:08] picture of the problem we all agree that this is a good decision model to use and we go on but you don't this final
+[43:16] decision is a continuous interaction between social actor technical people policy makers decision
+[43:24] analysis so don't don't take take it as a linear okay we finish then the second then the third is not like that there is
+[43:33] continuous feedback loops between one step and the other I am Eng
+[43:41] for well I just wanted to make a small comment because you said we always have to have the end inside in mind uh yeah
+[43:49] in mind well inside like um but then the question is how do you agree with stakeholders what is the
+[43:57] end without understanding what does it take to get there because if you don't have unlimited resources you know maybe
+[44:04] you say okay we start from the idea that the best thing is to bring everything to
+[44:10] background uh you know those level uh but then you do this kind of assessment and you see oh actually is extremely
+[44:19] expensive so maybe we need to consider perhaps other uses of the site and see whether we are able to do it or not you
+[44:27] know or you can start from the beginning saying okay some people think we should take everything out some people say we
+[44:34] should do it like uh I mean take maybe the most uh highest contamination away
+[44:42] and keep the rest onite what are the options for for the two types of possible end States and then try to
+[44:49] understand um what consequences are you know best most acceptable for for our stakeholders so even if
+[44:58] you have set an end State as a goal you have to also think about okay can we
+[45:05] actually is it meaningful to do it or could we perhaps consider another possible end State you know and modify
+[45:14] the options accordingly any other
+[45:25] question have uncertainties for each aspect economics
+[45:32] Human Social technical environmental have some uncertainties using and
+[45:39] you manag
+[45:47] unties analis well you can you can you can include this uncertainty for
+[45:54] instance by specifying interval like okay we think the we don't know what the cost is but we think it could be between
+[46:01] these boundaries or maybe you have an idea about what is the likely cost and you can use distribution uh and about the weights
+[46:11] you can consider okay we we consider all values within a certain range you know uh for instance
+[46:19] between zero if if the weights are assessed between zero and one you can say okay what happens if the weights are
+[46:26] varying between 0 and 0 five you know um and well you can do different types of
+[46:34] calculations can sample from the model parameters and see what is the effect um yeah different methods use different tools for uncertainty analysis but yes
+[46:43] it's possible to include it and of course uncertainty is is always there and be strange not to
+[46:51] consider it okay well if you think of any questions
+[46:59] please ask me also afterwards then maybe go to I was thinking
+[47:07] one one important thing that cine highlighted today is the fact that you
+[47:15] say you saw a lot of different application all of them real world applications and no one of them
+[47:24] was okay you get the a result of the model this is what we have to do the main idea was as she highlighted multi
+[47:34] decision eight the meaning there is in mind that you are supporting a human
+[47:42] making a decision and that's very important so don't consider that this is an automatic way of getting there by
+[47:50] using a model but all what is really important is really all the the process
+[47:57] you can create by using this approach and all the information you can get I think this is a kind of common something
+[48:06] common to all the approaches that she presented so thank you very much was
+[48:13] really very interesting thank you J so I think now it's
+[48:21] a okay
+[48:30] everybody's ready war and ready
+[48:37] great so what we will do this morning as said yesterday I will
+[48:45] introduce just very very basic mathematical concept just to to have a basic understanding of what the software
+[48:54] is doing and then I will show you how to use it and what you can do with
+[49:02] it uh important Point as kinel said the software is open to the public so I will
+[49:11] show you how to get there very easy you can use with no
+[49:18] problem important point you do not share your data when you use it okay I always
+[49:26] get this this question okay it's a web app so what happens with my data no problem the
+[49:32] data stay on your computer okay so you don't share whatever you use is not
+[49:38] shared by with uh anybody else take care to save your data now and then to the
+[49:47] hard driver because of course they stay the cash of your browser so if you clean the cash you lose everything so it's
+[49:56] very important you save the data at some State now and then on the art
+[50:03] disk so as katrel made clear also today with
+[50:10] all the overview of the various Cas stud the all idea of decision a the multi
+[50:19] decision a as was first formulated by Professor Bernard R was one
+[50:27] of the father of the all think is this idea to help a decision maker okay in
+[50:34] this idea was more a concrete decision maker more the's say type of decision
+[50:42] was kind of business technocrat in the sense that somebody who is clear the one
+[50:49] who's going to take the decision okay we are in environment is a bit more Fs in the sense that
+[50:57] we have a lot of stakeholders and policy makers ET so it's social multia means
+[51:06] the framework is wider but the idea is still that one okay we want to support
+[51:14] decision not making decision in place of somebody else that's very important okay
+[51:21] the old thing is supporting is learning of the pro is helping the people
+[51:28] involved in learning about it the mathematics
+[51:36] involved the issue in reality is very old because it's the same voting theory
+[51:43] if you think about voting what we do all of us we are presented with a set of option
+[51:52] and we vote which is the most preferred option If instead of people of Voters we get
+[52:02] criteria the problem is exactly the same okay formally the problem of voting Theory multi decision analysis exactly
+[52:11] the same so the mathematical Fields involved are the classical voting theory
+[52:19] of what economics called social choice that basically was this idea of voting
+[52:26] what different individuals want and how we arrive at Social preference what all
+[52:34] Society wish to achieve okay so the mathematics is is exactly the same and
+[52:42] this is the two fields that converged into the multicriterial decision
+[52:48] analysis say technical aspects of course as I said social means okay what the society
+[52:57] wants okay so social multicriteria is building on social choice in two ways in
+[53:06] two different ways from the technical point of view because we can use some of the idea of algorithms that were
+[53:14] developing in bing Theory and we can merge with multicriterial decision
+[53:21] analyses the issue of aggregating individual preferences to get what we
+[53:29] want as a society is very old it comes from the media the Middle Ages
+[53:37] okay and it was very present everywhere for example in we are talking
+[53:44] about something in the 13th century okay how to vote the pope
+[53:53] before this Pope it was who was voicing more okay it was I want that people then
+[54:01] they okay you are the PO then it was clear say n this is not how it should
+[54:07] work we need to have to numbers and only way to use to choose is by using number
+[54:17] so was not still a Democratic Society but some institution were a kind of democracy it is reported Al more or less
+[54:27] in that period that Blan by Ramon L that he was traveling around one at some
+[54:36] stage in a monastery there was the problem to vote who was the head of the monastery and again what is reported in
+[54:45] the book is how we aggregate this preferences to get some to get the
+[54:51] winner but in reality it seems the Ramon wul knew about that because of some
+[54:59] Arabic mathematicians so you see the problem was there everywhere in the eastern and the Western
+[55:07] Society so as I said yesterday which is the technical issue if we start just from the mathematical point of view the
+[55:15] issue is how we aggregate on the different criteria to get the ranking of the of the various
+[55:24] options we have the voting theory is a bit simple it's more simple why because
+[55:33] what you get is just an ordinal score so you know I want this candidate first
+[55:40] this is my second best by that and so on okay A bit like Paul asked you to do in
+[55:47] order of the different option according instead of called criteria we can call
+[55:53] this vter will be exactly the same in the case of the multicriterial decision
+[56:00] analysis case in the in Matrix we may have much
+[56:06] more complex information we may have disordinal on some criteria we may have
+[56:14] some quantitative we may have some uncertainties as uh it was asked before
+[56:21] one way of dealing with uncertainty is on the scores okay in a multicriteria framework you may
+[56:29] have uncertainty in many steps you may have uncertainties on the weights you may have uncertainty of which criteria
+[56:38] to use you may have uncertainty on the scores okay you know there's a quantitative score but for example
+[56:45] typically risk is a probability distribution so you may have all the different information on the different
+[56:54] Criterion scores on the different craterian impact how we deal all this information in a consistent way remember
+[57:04] our objective is not the ideal Point what is best according to all criteria at the same time normally this doesn't
+[57:13] exist so the best of all the possible worlds normally doesn't exist we look
+[57:20] for a Balan Solutions what is called technically a compromise
+[57:27] solution the semantic is very interesting it was compromised solution in a mathematical sense but if we are in
+[57:35] the social multicriteria framework compromise by mean also a compromise between the different actors involved so
+[57:44] begins also a social compromise that's the reason why in the socialia framework normally we have two
+[57:53] definition one is the technical compromise solution meaning what is coming out of the multicriteria impa
+[58:02] Matrix the other is the social compromise solution that is according to the opinion of the different
+[58:09] stakeholders what they would like to have okay so we have two different things the evidencebased
+[58:18] technical solution the more social opinion based the two things might be this same
+[58:26] or might be different then it's an issue of of according to your case study to
+[58:35] what the policy maker want to achieve to balance these two piece of information you
+[58:43] have as Kine just said before in this agregation take care we might have
+[58:51] compensatory noncompensatory algorithm what I will show you now is a
+[58:58] noncompensatory approach that in now specific field it's very important okay because if you consider the
+[59:06] environmental remediation or the commissioning has to be consider assess
+[59:13] you want to assess different options according to different dimensions complete
+[59:21] compensability means you know it's like at school if you have a three mathematics a 10 in history is there
+[59:30] let's imagine a system where you have zero 10 okay normally to be promoted you need to
+[59:40] have at least a minimum in all the different topics but you may also have a system where if you are very good in
+[59:49] History very bad in mathematics or vice versa you still are promoted okay
+[59:56] so a system where then in history compensated Tree in history is complete
+[1:00:03] compensator okay a system where you get at least having a minimum five six
+[1:00:12] seven whatever is partially compensatory or noncompensatory completely
+[1:00:20] noncompensatory would mean the perfect of the possible work then in in each topic okay if you get 10 in history 10 in
+[1:00:28] mathematics 10 in geography Etc okay otherwise no this is probably to demanding so we
+[1:00:37] move in this in this world of non-compensation but where you allow for
+[1:00:45] small compensation okay not full compensation not 0 10 but you know that
+[1:00:54] the range you can move the balance you look for is to be at least a minimum
+[1:01:01] acceptable everywhere otherwise you don't go on so we are moving exactly in this
+[1:01:11] framework as kinel say take care there is an important issue that's very important in practice
+[1:01:19] because there are a lot of mistake what which is the most common mistake which is the easiest way of dealing with this
+[1:01:27] type of information so called weighted submission method you make a kind of standardization of the different scores
+[1:01:36] between Z one then you multiply for the weight you have on each of these creran and you get an overall score and people
+[1:01:44] say okay this is the best the second the third it's very simple in theory but
+[1:01:52] it's in practice better but it's very complex in real it because when you use this type of complete compensation no if
+[1:02:01] you have a summation is completely compensatory approach this means that the weight is not important okay it's
+[1:02:09] very important point in Practical people always use the way means they are the way the more important that Criterion
+[1:02:17] the dimension is but if you are in a compensatory fashion does more like this is when you buy a car okay I am
+[1:02:26] not the willing to pay a give I don't know
+[1:02:32] 15,000 so what I do I want to pay less but then I have to get something if I
+[1:02:41] want to have a better score on price so I want to pay less I get somewhere worse
+[1:02:49] okay for example how many I am how much I'm willing to have Less on safety no
+[1:02:58] wild bag for example okay so all the issue is on the scores while on the
+[1:03:05] importantance interpretation of the criteria the issue is on the way on the criteria on the name of the criteria
+[1:03:14] okay is cost important or not is the environmental impact more important at the cost or not so this this discussion
+[1:03:23] is there while in the compensator fion the discussion on the
+[1:03:30] weights is on the score of the criteria so this very important okay you cannot talk about the criteria if you don't
+[1:03:37] know the score while in the case of of noncompensatory approaches all the
+[1:03:46] discussion is a prior without knowing the score you may decide if a Criterion is more important equal important or
+[1:03:54] less important than another one so the consequences are very very important so my suggestion is when you are in this
+[1:04:04] type of issues stay with non-compensatory
+[1:04:11] mathematics which was the issue that was very well known already in the Middle Ages look at
+[1:04:19] that we have 21 voters okay okay and we have
+[1:04:27] three option which is the winner
+[1:04:33] option so a get 8 Vols B7 and
+[1:04:40] C6 so the winner is the winner
+[1:04:49] is a do we agree so the winner is a is the
+[1:04:56] one who is getting the majority okay this might be the candidate to be a pope the president of whatever
+[1:05:05] Republic this might represent voting for parties okay so we are ask normally even
+[1:05:13] today that we have to say which is our favorite candidate which is our favorite
+[1:05:20] party and that's it so who gets the majority is the winner but what we have in the Matrix is
+[1:05:29] something different we have the all order for each one of these Criterion
+[1:05:36] you know which is the best option and the worst option second best and so on
+[1:05:43] for each one of this CR you know that so you have much more information and by the way according to Social choice so
+[1:05:52] you should always ask people never which is your best option but which is the
+[1:06:00] ranking of all the options you are considering that's very important also in terms of social multicity evaluation
+[1:06:08] when we ask in operational terms when we ask preferences of
+[1:06:15] stakeholders we should ask the preferences for what for all the options we are considering not just for what you
+[1:06:24] like best okay this is an important operational issues when you interact with them what do you
+[1:06:31] want to know you want to know which is their favorite option or you want to know which is the ranking of all the
+[1:06:39] possible option the answer is the ranking the way they evaluate all the possible options
+[1:06:48] why there is an important Point here if instead of asking which is your
+[1:06:56] favorite option you ask for the all ranking you get a different picture because in this case the
+[1:07:05] winner is not clear anymore okay that's the reason we need the kind of mathematical aggregation rule why the
+[1:07:15] winner is not clear anymore because you see if you know only the
+[1:07:23] first the first place okay very clear a is the winner but now
+[1:07:30] look Sor eight eight vs will say a but 13 vs
+[1:07:41] put a in the bottom position you see so the absolute
+[1:07:49] majority the absolute majority not the relative like when we ask in the first place the absolute majority out of
+[1:07:59] 213 do not want a the worst possible
+[1:08:06] wor so that's very important okay we always have to ask which is your ranking
+[1:08:14] what you want but also what you do not absolutely want and then we have to see from this out of this ranking how we
+[1:08:23] choose our best option this is the social Choice problem okay in multi
+[1:08:30] terms is exactly the same if this instead of being voters are criteria the problem is the same okay how we get
+[1:08:40] which is our favorite option or our favorite ranking out of all this
+[1:08:48] information clear so for me is disappointing the fact that
+[1:08:55] we know this from the Middle Ages Arabic mathematician were aware of
+[1:09:02] this some let's say in some environments in the western world was also known it
+[1:09:10] was again very well known very close to the French Revolution when the problem was how we vote for the president of the
+[1:09:19] French Academy of Sciences they were all scientists say so they knew French mathematician were are very good in the
+[1:09:28] 18th century and so they said oh but this doesn't work how we solve so all this has been always there why it has
+[1:09:37] not been clearly solved there were some attempt and for example cond B were two
+[1:09:44] French mathematician who were dealing with this and the solution but as I said which was the issue this is
+[1:09:53] combinatorial mathematics atori mathematics doesn't work without computers so we have to arrive at the end of the 20th century to
+[1:10:02] have the possibility to implement this type of algorithms so basically
+[1:10:12] yeah question just wait seven seconds I learned five okay so uh back to your to
+[1:10:22] your slide the previous slide uh I know this is a kind of an example and uh we should not take it by the letter but uh
+[1:10:30] in many circumstances uh even if they have bigger numbers one way that I could look to the table is to say that uh
+[1:10:38] three 8 six and seven is the same thing right is it uh 8 seven and
+[1:10:46] six option A B C I would say that they are equally voted because the
+[1:10:53] differences uh in the number are not uh quite uh relevant I know it is a kind of an
+[1:11:00] example to to show the to make the point but I want to make that for example uh in such kind of decisions it's not the
+[1:11:09] case that you have a qualified majority so that you can say that this is really a majority this is why in in Parliament
+[1:11:17] Sometimes some laws are only pass it if we have 2/3 of the voters so is there something we could consider in this
+[1:11:26] situation what you told is exactly what K was thinking his idea was we do all
+[1:11:34] the par comparison and then we look which is the option that is more voted
+[1:11:41] and we choose which one the one with the majority where this majority might be
+[1:11:48] more than 50% but might be also more and this was the this is the basic idea
+[1:11:55] implemented in the Electra methods by Bernard w we are the first noncompensatory methods where you can
+[1:12:02] decide that for example the majority you want to accept is 60%
+[1:12:08] 65% okay you can play with this I will show
+[1:12:16] you okay I don't want to go more in depth on this which is the issue with this that you can get the so-called condos Paradox that sometimes you get
+[1:12:25] the circularity a is better than b b is better than c c is better than a so it's a cycle so we have to find way to break
+[1:12:35] this cycle and the algorithm I'm going to introduce you now is exactly done for this being non compensatory being
+[1:12:43] Condors based so with this idea that we have to choose what is in the
+[1:12:50] majority otherwise if the difference is not that big we might have different winners as you say and the UN Security
+[1:13:00] Council how it works there is a majority but there also the possibility of having VTO okay there a bit this is what
+[1:13:08] exactly is implemented for example in the El even if one criteria only one is
+[1:13:15] against the majority but the opposition is very strong so the intensity of the opposition is very strong you block
+[1:13:24] majority this is exactly the noncompensatory idea even if only one
+[1:13:31] criteria is against all dats but this Criterion is for example environmental impact and you want the environmental
+[1:13:39] impact has to be at a minimum level only this can block okay so the idea is a bit
+[1:13:47] how sometimes is implemented in some let's say political issues then is translated into some kind of more
+[1:13:56] sophisticated algorithm but the idea basically is exactly this how you get something that the majority would like
+[1:14:05] to have using all the information you have and our specific case
+[1:14:12] avoiding comp avoiding compensability avoiding this cycle issue
+[1:14:20] okay so what we have as information basically intensity of preference is a technical
+[1:14:28] want to say if I know the the score in quantitative terms then I always know
+[1:14:37] not only that a is better than b according to that Criterion also I know
+[1:14:44] how much a is better than b okay if if a car is for IR bag IR bags and the other
+[1:14:53] one is 10 bags you know that there is a clear difference okay you have six a
+[1:15:00] bags more in another car okay the Statics is much more difficult to quantify so you will say the car car a
+[1:15:10] is better than car B in terms of a Statics so in the irag case you have
+[1:15:17] information on the intensity of preference in the case of Aesthetics you don't have it's only a ordinal scale of
+[1:15:27] measurement disordinal scale is the number okay so you may know the intensity which Criterion is better than
+[1:15:36] another one each pair of options then you also know according to each pair of
+[1:15:42] option that a majority of Criterion and minority of Criterion you know how many
+[1:15:50] voters that option gets okay so number is the number number of volts number of
+[1:15:57] criteria the number of Vols the weight so is not only how many criteria
+[1:16:07] we say a is better than b but depends also on the weight you have to you have
+[1:16:13] attached to that Criterion okay so if you use they say three criteria out of
+[1:16:22] five say the day is better than b is one thing but if this three criteria have 02
+[1:16:31] 02 02 is 60% of criteria say that a is better
+[1:16:38] than b but if it is 01 0101 is 30% okay so it's very
+[1:16:46] important that if we use criteria this criteria are the ones that if sorry if
+[1:16:53] you use weights these weights are counted and are correcting when we count
+[1:17:00] for the number of criteria that in favor of given option the point of the cycle we were
+[1:17:09] talking about the last piece of information we have to arrive at this ranking is the
+[1:17:19] relation among all the possible option what I mean I mean is I can play tennis
+[1:17:26] with catrinel okay maybe I win we can play two times I win both
+[1:17:34] times okay so in theory I play tennis better than krine but then if it's a
+[1:17:43] championship and we play P wise so I play with catrinel then with you then
+[1:17:50] with you then with you and so on then my ad something like this krin lost with me
+[1:17:58] but then won with all of you while I lost with all of you it may happen Okay
+[1:18:06] so who is the winner although in the direct comparison I played better than kinel but then I
+[1:18:15] lost with all of you and she won with all of you so she is the winner not
+[1:18:21] me okay it's nothing very important this is the way like the Olympic games work for example okay many
+[1:18:30] sports work the football the Formula One okay so it's very important we consider
+[1:18:40] all this issues so it's not that isas it's more counterintuitive than we think when we talk about this ranking issues
+[1:18:49] so synthesizing what we know about quanti criteria what we know about how many
+[1:18:58] criteria in favor or against what we know about the weight okay as you you can see in this case I'm talking about
+[1:19:07] weights as importance coefficient so a prior we attach this weights to the
+[1:19:14] criteria what happens among all the possible Alternatives we are considering
+[1:19:22] okay this is important pie of information as we were talking before if
+[1:19:29] I at some stage you during the process I'm considering a new alternative a new
+[1:19:36] Option I cannot compare directly this option with was the winner before I have to rerun everything okay it's very
+[1:19:45] important this point it's not intuitive but it's very important
+[1:19:51] okay if you decided to bu Caray and then you discover that there is card Z in the
+[1:19:59] on the market that you were not considered you have to rerun the whole process not just comparing the new car
+[1:20:07] with the car that you decided before to buy that's
+[1:20:14] point so let's imagine we have a problem like this and the I was talking about
+[1:20:21] sustainability indicators no the environmental performance index for
+[1:20:29] example ET Etc how this type of indexes how they work you have information on
+[1:20:38] sle indicator that in case of multicriteria we call criteria okay when we are at
+[1:20:46] this uh when we are considering a decision problem so we use the term CR
+[1:20:55] so first Criterion well let's say GDP how wealthy is a given
+[1:21:03] country very important what we have to decide is this Criterion to be minimized or to be
+[1:21:10] maximized you cannot imagine in practice how many people make this very basic
+[1:21:16] mistake GDP is to be in theory maximized okay so the higher the better and in
+[1:21:24] employment rate remember I showed you the relation between GDP and employment rate the employment rate in princi has
+[1:21:33] to be minimized okay so in this case is exactly the other way around the lower
+[1:21:41] score the better Solid Waste generation of course the less waste we
+[1:21:48] produce we is the basic message of circular economy so this is to be minim
+[1:21:57] income let's say income distribution okay the more equal is our society the
+[1:22:04] better so in this case also should be minimized crime rate very clear should be
+[1:22:11] minimized so what this type of approaches will produce we have to
+[1:22:18] compare P wise the option so a with B A with c b with
+[1:22:25] okay without the option is EAS what we do between A and B which is the best
+[1:22:34] option b okay so one Criterion is in favor of B what in favor with Which
+[1:22:43] percentage with the weight we have attached to this okay so we consider the
+[1:22:49] weight that say that for GDP B is better than a what is happening at employment rate
+[1:22:58] well again B is better than a what is happening with solid waste in this case
+[1:23:06] is to be minimized so a is better than b income dispersion has to be minimized a
+[1:23:15] is better than b crme rate has to be minimize then a is better than b so
+[1:23:22] basically we have two criteria in favor of B three criteria in favor of B what
+[1:23:29] we count the weights there are in favor of a and the weights they are in favor
+[1:23:37] of B so we get something like this
+[1:23:43] okay what is important here is how we compare we consider Criterium by
+[1:23:52] Criterium minimization maximization we consider the weight we have attached it so we have an
+[1:24:01] information how much a is better than b how much B is better than a according to
+[1:24:08] the information we have if we do this par wise comparison
+[1:24:15] for all the criteria we get all this type of information okay a ba AC CA Etc
+[1:24:24] ET do we need to do all the computations in reality only 50% it's sufficient okay if
+[1:24:33] we know that 30% of Weights are in favor of a we know that by definition 70% of
+[1:24:42] Weights will be in favor of B okay because
+[1:24:47] it's a constant Su Matrix so we get this type of
+[1:24:54] this is called the outranking MX this the basics of conders approach
+[1:25:03] so now if we have the information for each P with all the criteria we consider
+[1:25:11] we know exactly per roow that a is better than b okay but if we compare A
+[1:25:19] and C then a is not that much better than C is the other way around in fact if we look in fact if we look at the row
+[1:25:29] of c c is better than a okay so what we have in an outranking Matrix we have the
+[1:25:37] agregation of all criteria according to each P one for
+[1:25:44] each pair of option we are considering okay this is exactly the basic of the
+[1:25:54] approach then how we choose the winner when my Condor was proposing okay let's
+[1:26:03] decide which is the majority the one that gets the majority threshold is the win but then it was discovered that this
+[1:26:12] will create many problems one of them is this one of the cycle other approaches will create other
+[1:26:21] issues this is the basic of non compensatory approaches okay all non-compensatory approaches go P wise
+[1:26:30] comparison and get this type of information how we can exploit them
+[1:26:40] okay we can do something like this and this is the way to be noncompensatory and to solve the the
+[1:26:50] Condor Paradox issue and this is interesting because this both social choice and multi decision
+[1:26:59] analysis in theory okay I say technical mathematical literature will say this is a very good way to solve the problem
+[1:27:07] okay because we choose not the most voted option that we already know this
+[1:27:15] as problem but most voted ranking okay so what we do is what we
+[1:27:22] know in this in this Matrix that a is better than c for
+[1:27:29] 66% of of weight a a is better than c for the
+[1:27:36] 33% okay so how we get which is the total support of ranking a b c we have
+[1:27:44] to look on a better than b okay we get C
+[1:27:50] then a better than C we get here then which is the other piece of information
+[1:27:57] B and C so which is the score of B against C is this one okay we make all
+[1:28:07] this we make the summation and we know which is the total support of this R okay how people
+[1:28:17] would like to get this ranking if it is are voters or what crit media will say
+[1:28:25] is the best ranking if we do this for all the
+[1:28:32] possible ranking we have so we get all the per permutations we are in this situations
+[1:28:42] okay we know exactly which is the total support for all the different rankings
+[1:28:48] which is the winning one the one who gets the highest support
+[1:28:54] okay so this is a very easy way in a sense to
+[1:29:02] get to exploit all the information we have in a consistent way okay we don't
+[1:29:10] lose any piece of information we don't create any possible Paradox and what we
+[1:29:16] are choosing is the best ranking okay so in this case we know this if this is an
+[1:29:24] election of parties the party C is better than a is is better than b because this is the ranking the ranking
+[1:29:33] not the option that people would like to have if this is a
+[1:29:40] multicriteria matrix result is what according to the criteria we are using and the weights we are using and the
+[1:29:49] relation you see the relation by wasse comparison is only what happened between
+[1:29:57] krel and myself when we play tennis the ranking is what happened with all of us
+[1:30:05] okay so this is the complete piece of information so in this way we can get
+[1:30:13] very consistent Solutions which is the problem that is you if you do something
+[1:30:22] like this is not possible to compute when the number of option
+[1:30:28] became very high okay 10 options means more than 10 million possible rankings
+[1:30:36] obviously by hand is impossible but but I know some of you are computer scientist what will happen
+[1:30:46] with the computers this is a problem even with very powerful computer it's called an be
+[1:30:54] hard issue means it's not Compu okay computers will
+[1:31:00] get absolutely let's say out of possible computation this was one of the issue
+[1:31:08] okay it was agreed oh this is very way of dealing with the issue but how we compute it so it's not only an issue of
+[1:31:16] having computers having a good numerical algorithm to approximate the Sol
+[1:31:23] solution in the quickest possible way this is basically so till now this is
+[1:31:30] not my work okay this is a summary of what the media ranking literature will say what we have contributed with some
+[1:31:39] of my colleagues is how we compute it okay so we have developed a numerical algorithm that's quite sophisticated I
+[1:31:47] must say for with some prer moment is The Benchmark in this type of literature
+[1:31:53] that allows us to compute whatever number of options we have in theory the
+[1:32:01] so the software you don't have any limit of the options but applying this idea of
+[1:32:07] the medium ranking okay so that's very important just to be to be to have an
+[1:32:15] idea as I said you will not get easily a result even with 10 alternative
+[1:32:24] but if you use go if you go to this numerical algorithm you can get even five on this Cas what we measured here
+[1:32:34] but even for 500 option in a few seconds okay few seconds this make
+[1:32:42] so convergency is very quick approximation is the other Criterion by
+[1:32:49] which you can measure this type of of algorithms is also quite time
+[1:32:55] means that if you do all the possible combination and you get the price the precise result but and if you use the
+[1:33:05] our numerical algorithm the mistake the possible mistake is very low so that's
+[1:33:13] exactly why it's a moment The Benchmark algorithm okay it's very quick and also
+[1:33:21] very precise as you can imagine this bees more and more important if you want to do
+[1:33:29] sensitivity analysis okay because if you want to do sensitivity analysis means
+[1:33:34] that this all quite difficult uh computations have to be done many times
+[1:33:44] okay A lot of times so the computer time would be really something impossible so
+[1:33:53] that'sa ly why we can do sensitivity analysis in this framework that's also
+[1:34:00] another peculiarity of Socrates we are implementing this type of median ranking
+[1:34:07] algorithm TT to the algorith we have developed and we can do for the first time because it was impossible in the
+[1:34:16] past to do to do this for the median ranking algorithm sensitivity analysis
+[1:34:22] how we do this we can simulate this is the way the global sensitivity analysis is working we can simulate all the
+[1:34:31] possible combination of weights I will show you in a moment this is very important okay weights are a key issue
+[1:34:38] so what happens if we can could consider all the possible combination of Weights
+[1:34:45] but how we consider this possible combination we have to simulate so what we do is a simul
+[1:34:54] of all the possible combination to a sample because otherwise it's infinite
+[1:35:00] so what we use is something soall quasi random numbers they are much more
+[1:35:07] precise than random numbers this is random number that whatever computer can generate nowadays but you can see the
+[1:35:16] difference with quasi random numbers okay quasi random create a much better S
+[1:35:24] if you see this in two Dimension and three dimension the representation of the possible space is
+[1:35:32] much better this is not something that we have done the quas random numbers have
+[1:35:40] been developed by famous Russian mathematic mathematician so I met
+[1:35:48] him he was still alive five years ago I'm not sure if he's still alive or not not was blind but very very clever
+[1:35:56] person so so you can see that's you have always to buil on shers of giants so we
+[1:36:05] have used various okay piece of literature be developed over time the
+[1:36:12] media ranking okay everybody agrees this is good how we Implement okay we have to develop the numerical algorithm how then
+[1:36:21] we perform the sensitivity anal is if we use so qu random numbers we can simulate
+[1:36:28] all the possible combination of Weights now we have all the ingredients to have the software okay
+[1:36:37] and to play with it there is a a the last piece of
+[1:36:44] information I would like to give you is
+[1:36:51] this I
+[1:37:06] yeah yes this one um I would like to uh to make sure uh to make sure about the
+[1:37:14] level of confidence uh in this uh sample uh is it through using um a level
+[1:37:22] of confidence around um 82% until 10% or it's not the rate of
+[1:37:32] not it's not an interval of confidence this is the result of this equation
+[1:37:38] because with we run till the point that we could use a precise algorithm okay so
+[1:37:46] we knew exactly what the precise algorithm result was then we run the
+[1:37:54] euristic algorithm okay the numerical algorithm that is approximating the exact one and then we see which is the
+[1:38:03] difference between the precise result and the approximation and as you can see it's very very
+[1:38:11] low okay this is the percentage that you might run the risk of having not precise
+[1:38:20] result yes uh in my op uh I also uh uh already study about uh
+[1:38:28] statistical statistical analysis uh using a level of confidence and we usually use a 90% level of confidence
+[1:38:37] and error Factor 5% so uh it's uh it's mean this eror Factor like like uh this
+[1:38:45] or or not thank you it's not an inter okay thank you because this this
+[1:38:54] is the the way you evaluate the approximation of your numerical Al okay so you exactly now and you are simply
+[1:39:04] evaluating how distant is the truth for what you are approximating and you then you know
+[1:39:13] exactly okay which your mistake is so it's not the probability this is an exact
+[1:39:21] number uh uh uh what I want to say and then
+[1:39:31] go there is still something missing here which is the piece of information we are still to
+[1:39:41] use I said what we have number we relationship we are using all this but
+[1:39:48] we are not using density of preference okay here we have the the GDP of this country is almost the
+[1:39:57] double of this but we are simply saying a b is better than a okay so in theory
+[1:40:03] we are losing a piece of information that's some sometimes the
+[1:40:11] issue with noncompensatory approach how we can in reality use this information
+[1:40:19] by something called threshold okay we can still use intensity of preference be
+[1:40:26] without being compensatory okay that's the reason why then things complex but I just want to give you this piece of
+[1:40:34] information and this is what in Socrates can be done that use the side which is a
+[1:40:41] threshold that is relevant for you in that criteria that might be very relevant in the radiological production
+[1:40:49] I imagine okay with radiation Etc so the idea is which is the difference that
+[1:40:57] really has an import is that is really important in your problem if you have to buy a car the fact that one car is €
+[1:41:06] less expensive than the other one is really creating something difference no maybe
+[1:41:15] €1,000 yes okay so not all differences are important so if you introduce this idea you get
+[1:41:23] more or less complex thres shs meaning which is the intensity of preference
+[1:41:30] that is relevant on that Criterion for you or for the problem we are handling
+[1:41:37] okay this is a way of consider intensity of preference in your problem without compensating so that's the overall issue
+[1:41:46] how to use all the information we have but still being in this non
+[1:41:53] compensatory world I will show you
+[1:42:02] okay so how everything goes in the Socrates software first of all how you
+[1:42:10] land in Socrates if you Google Socrates alone you will get all the information on the
+[1:42:18] real importance so has been in the philosopher okay was he has 3,000 years of History more than
+[1:42:29] the software so no game so please when you want to get to the Socrates software
+[1:42:36] use combined the word Socrates and social multi evaluation and immediately
+[1:42:44] Google will bring you here okay this is a web page of JC in this web page you
+[1:42:54] get some basic information of what social multican Socrates
+[1:43:01] is you get also some materials like the manual of
+[1:43:08] the software and you get all the scientific literature behind it okay
+[1:43:16] that's very important everything has been has been publish it all the
+[1:43:24] different aspects of it and you have also for example here moment you have an
+[1:43:30] example of application in the impact assessment I was telling you okay you
+[1:43:37] have the software by the way I uploaded in the team's web page also this papers
+[1:43:44] the manual of the Socrates all the technical papers behind it so for the ones of you they are more interested
+[1:43:54] in uh let's say the all the technicalities the mathematics Etc you have the paper there if you want to look
+[1:44:02] at them so then how you can continue from this L landing page you click on
+[1:44:11] access to Socrates and you are here okay so very easy as I said everybody can use
+[1:44:20] it very important one once you are you have clicked on this link you don't have
+[1:44:28] an interaction with the commission server anymore okay so as I said all the data whatever you use stay in your
+[1:44:38] browser and in your computer so let's
+[1:44:49] start so what the what the computer will ask you as I told you this is a way of
+[1:44:59] having a support for your problems not solving your problem so which is the first question you have to answer in a
+[1:45:08] decision problem which your options are okay so the software we say okay which
+[1:45:14] are which are your options in Principle as I said you thanks to these numerical algorithms you can have whatever number
+[1:45:23] of options you would like to have in your problem normally this type of issues you don't have hundreds of
+[1:45:30] options but anyway you may use whatever number of option you would like to have
+[1:45:39] so I just for Simplicity I just you for example I start with something easy okay
+[1:45:46] the mobile phones example so what you get is which are your Al native in this
+[1:45:53] case your option are the vales mobile you are considering to buy
+[1:46:01] then second question which is your decision model so which are the
+[1:46:09] dimension you want to consider in this case for example economic Dimension technical
+[1:46:16] structure use of it subjective evaluation then which are
+[1:46:24] the objective you want to achieve in each of these dimension for example for the economic point of view I want to
+[1:46:33] minimize the cost of it but I Al also want to minimize the risk of buying something that is too cheap and then
+[1:46:42] doesn't work I want to maximize the performance I want to maximize the storage I want to
+[1:46:50] maximize the battery per performance which are the criteria that measure if my options are consistent or
+[1:47:00] not with these objectives obviously price brand relability for the r minimization for
+[1:47:10] the performance Ram
+[1:47:17] Brom but the U charging power
+[1:47:23] uh battery life weight of the of of the overall mobile etc etc okay so you have
+[1:47:32] the classical structure we were telling you which are the relevant Dimension which are the relevant objective how we
+[1:47:39] measure if we are consistent with these objectives here you have an important
+[1:47:46] piece of information this will is giv you a piece of information
+[1:47:53] that is very relevant in practice in social issues The Waiting issues immediately will arrive okay and when
+[1:48:03] the social ISS then the waiting issue is there often in practice many people will
+[1:48:09] say Okay since we do not agree which is the basic waiting let's put the same weights to all
+[1:48:18] criteria immediately the software is telling you okay good idea having called the criteria with the same weights but
+[1:48:27] so you see me importance weight as important coefficient without knowing
+[1:48:34] the scores yet we can already know which is the importance of what of the
+[1:48:41] criteria we are considering but this means that the dimensions we are considering will weigh completely
+[1:48:49] different way okay for example we have that this Dimension is going to
+[1:48:57] wait 46% of the all thing okay just because this Dimension there more criteria it's
+[1:49:05] like a part in the parliament the more representative of that party are in the parliament the more powerful is the
+[1:49:14] party but maybe this is not we want take care that in the practice this is
+[1:49:21] another common mistake mistake people say oh okay we have not to fight let's put the same way to our criteria do not
+[1:49:30] understand that as a meaning this if you look at all thearchy this means that you are waiting in an implicit way the
+[1:49:39] dimension so the other possible starting point is dimension you decide the all
+[1:49:46] Dimension we the same and then you know the all criteria will weting a different
+[1:49:53] okay these are two possible starting point or in in some cases the starting
+[1:50:01] point may be that you want to have some of this Dimension waiting in a different
+[1:50:10] way okay so what you can do is changing the weight of this damage okay the
+[1:50:18] software also allows you to that to do that personally what I would suggest to you
+[1:50:27] is a starting point that in okay this is an example is personal decision so you
+[1:50:34] can do whatever you like but in principle the good starting point is
+[1:50:40] equal Dimension weights okay because if you want really to integrate mental
+[1:50:47] economic etc etc Dimension a good starting point is having the same
+[1:50:55] weight what you can do then inad Matrix you already
+[1:51:04] know so what means in pathmatics that's
+[1:51:31] so for each of this Criterion I have to measure it on different
+[1:51:38] possibilities for example the price okay the price of a mobile is not exactly the
+[1:51:45] same if you buy on Amazon in a shop in a different shop so a possibility is to
+[1:51:54] model it through soal FY number this is very typical in many real world case study that you don't know EXA you know
+[1:52:02] that is a quantity but you know exactly how much precise that quantity is you have uncertainty as it was told before
+[1:52:12] okay so we can model this uncertainty through this idea of FY number meaning an interval then this
+[1:52:21] interval can be symetric can be more on the left more on the right you might have many different possibilities to do
+[1:52:30] that okay you might have qualitative Criterion so for example brand reliability would be very good very bad
+[1:52:39] etc etc okay or you might have pre more precise
+[1:52:46] number like in this case uh ROM real when this can be
+[1:52:53] measured in precise gigabytes so you have a precise number so these are the basic
+[1:53:01] characteristics of multicriteria decision analysis we may have different dimension different objective different
+[1:53:09] criteria we may have different weights in this case always with the meaning of importance coefficient imediately so why
+[1:53:19] this is important we may have a impact Matrix what I call yes the
+[1:53:28] evidencebased in Social in policy problem mean what Science and Technology say about your problem and this course
+[1:53:37] can bring completely different measurement units gigabytes
+[1:53:45] money uh qualitative okay good but etc etc with some uncertainty F the numbers
+[1:53:54] so we may have all this type of information from this point of view it's very allows you a lot of flexibility
+[1:54:02] whatever information you have it may go there now what we have to do do you
+[1:54:09] remember now the algorithm what we do the par wise comparison of all these possible options according to all the
+[1:54:19] possible criteria that in this case are quite a lot okay so you see immediately no software no game okay so what now the
+[1:54:29] software will do now I go to a more typical example in policy so we can
+[1:54:40] use all the possible information so let's imagine that this the exciting
+[1:54:48] exciting problem of a power Generation Plant okay can be a photovolatic plant
+[1:54:56] an AIC Park a nuclear power plant okay whatever we may consider so we have to S
+[1:55:04] this infrastructure somewhere what you will have you will have different options so different possible
+[1:55:12] sites how we evaluate them so this what would imply that according
+[1:55:20] to your discussion with the social actors with the scientists with the policy makers etc etc you have decided
+[1:55:30] that this are the possible option how we evaluate them again we are we need to
+[1:55:37] have a discussion with all the social actors and Technical people about
+[1:55:46] what the dimensions we want to use the objective we want to achieve the criteria we want to use so in this case
+[1:55:55] for example we have economic Dimension technical Dimension environmental Dimension social Dimension okay very
+[1:56:03] typical in this type of problems once we have decided this is to be consens between all the
+[1:56:12] different actors okay the social actors the stakeholders the technical people the scientist the policy maker Etc once
+[1:56:21] we have decided this which are the objective in the economic side we have to consider the public and the private
+[1:56:29] objectives okay because they are too different in case of what is better for a community you have to incorporate for
+[1:56:38] example the so-called social cost what is better in terms of private of the people who live there this discussion
+[1:56:47] was already done for environmental remediation from the private point point of view what happens in change of real
+[1:56:54] estate value the house you owned might completely change the value okay so this
+[1:57:03] is an important Criterion but we have F more private business of some people but from the public point of view we may
+[1:57:11] consider okay which is the investment cost how much money the societ has to to put in this which is the number of jobs
+[1:57:20] that will be created from the technical point of view well
+[1:57:27] maybe we may consider again what the community would like to
+[1:57:36] achieve what the company would like to achieve the because for example what the company wants
+[1:57:45] is technical feasibility something we can do maybe if we can do in e is the
+[1:57:53] possible way but from the community point of view for example what would be important is the visual impact of World
+[1:58:00] you are going to build with this new infrastructure the noise the smell we saw various example the consisten with
+[1:58:09] the cultural heritage and so on from the environmental point of view again we might have different objective the local
+[1:58:17] point of view and the global point of view in some case the shortterm and the long term you might have conflicts you
+[1:58:27] remember multi analysis is about conflicts you might have conflicts even inside the same Dimension okay for
+[1:58:35] example for the local impact from the local point of view impact on L impact on biodiversity okay from the global
+[1:58:44] what is happening to CO2 emission okay if you go for eolic or for photovolatic
+[1:58:52] or for nuclear you avoid some CO2 emission so this is something important but not only for the local but from the
+[1:59:00] global point of view so we have to consider all these
+[1:59:14] issues social the well-being of the of your population no for example avoidance
+[1:59:21] of social exclusion of some this social actor what is about the recreational activities if the land was used for
+[1:59:29] recreation it cannot be used anymore residential attractiveness that then bees an issue sometimes the community
+[1:59:37] identity that's very important sometimes with this big infrastructure May completely change or the other way
+[1:59:45] around if you do for you do some environmental remediation this may improve a lot so you have to consider
+[1:59:53] many things again how you get here you get here through all this process okay
+[2:00:00] once this has been concentrated meaning the option you are considering the
+[2:00:06] dimension objective criteria you are considering you have to decide which is your starting point for example equal
+[2:00:15] weights of criteria oh sorry equal way think of Dimension you might also go for
+[2:00:22] equal Criterion weights but then immediately you see that this would imply that the couple of Dimension would
+[2:00:29] have and higher weight so probably is not a good idea but we can explore this
+[2:00:36] so what the software is going to do it's going to tell you what will happen according to different assumption so
+[2:00:44] let's start with the equal Dimension then we have the impa Matrix
+[2:00:51] as I already said here you might have everything okay you might
+[2:00:59] have qualitative information quantitative you might have fuzzy
+[2:01:05] numbers whatever okay that's the main characteristics here of course is what I
+[2:01:13] told you is the evidencebased so what Science and Technology say you about
+[2:01:20] your problem each one one of this Criterion if it came from some social actors concerns is to be a technical
+[2:01:30] Criterion that can be measured or can be evaluated according to experts opinion
+[2:01:36] okay here we do not have subjective evaluation of stakeholders we have
+[2:01:43] evidence as much as possible so what you have SP now 12
+[2:01:51] bywise comparison okay meaning for each one of the Criterion we
+[2:01:59] are considering we are considering all the possible pirs of Alternatives and how
+[2:02:08] this Criterion number of jobs say is in favor of one or is in favor of two so
+[2:02:15] per row you know which is the Criterion you are considering and how it evaluates all the different post possible pair of
+[2:02:24] option obviously if you have only one pair of option
+[2:02:30] as you you we are talking about linear no you this is already your evaluation
+[2:02:37] you know exactly for each paale how it performs by column according to all the
+[2:02:45] criteria you are considering so per all you know what is happening according to this Criterion all the p in this case
+[2:02:54] one is better than two one is better than three but four is better than one
+[2:03:00] okay this is what is saying and in this case the bar is how much is better okay
+[2:03:09] according to the issue I told you about threshold Etc by column is according to all the
+[2:03:19] criteria what happens between alternative one alternative to so you know everything about the the tennis
+[2:03:27] matches we had okay which is then the next point you already know the truning
+[2:03:35] Matrix okay this is the agregation of all the possible criteria according to
+[2:03:42] all the possible comparison per wise comparison as you already
+[2:03:49] know it's a constant sum okay the sum of weights they are in favor of
+[2:03:56] one and the five the sum of weights they are in favor of B if you make the
+[2:04:02] overall sum is to adding up to one 100% now what we do we apply the num
+[2:04:11] medical algor to simulate all the possible ranking we may have and we know
+[2:04:18] which is the winner meaning this is the ranking that gets the maximum support
+[2:04:25] okay if you do all the possible permutations of your all the possible ranking by using the out ranking Matrix
+[2:04:35] you remember you sum up all the support to the overall rankings you have to simulate them all you know that here are
+[2:04:44] the winner the C is option six then you know the alternative three is the second
+[2:04:50] best and so on and so forth okay you have a precise ranking but then you may
+[2:04:58] immediately ask from where this information is coming from from the criteria I'm using okay we agree that
+[2:05:06] this are okay the information I put in the evidence Ina matx in multi matx okay
+[2:05:14] we agreed that this is the best we can get at the state of the knowledge still there is something that was less
+[2:05:22] subjective and more subjective so what happens if my starting point will be a different Criterion
+[2:05:30] weights well let's let's see so is the ranking changing or
+[2:05:37] not well at least the winner is not changing okay so you're already starting
+[2:05:44] to have some important information on the uncertainty connected to the dranking you know that at least the two
+[2:05:54] basic starting point equal criterian weights equal Dimension weights are not changing the winner so your result are
+[2:06:03] quite robust but I can do explore this more and this is what is the local sensitivity
+[2:06:12] analysis about in reality local sensitivity analysis is giving you a lot of
+[2:06:20] information on the robustness but also understanding better your decision
+[2:06:27] model here is what happens if I delete the economic Dimension okay this in
+[2:06:36] sensitivity analysis literature dis still the means without econ without the dimension okay this is what it happens
+[2:06:45] if I use only the economic diens you see that here without the
+[2:06:52] economic Dimension the results are not changing but if you use only the
+[2:06:59] economic Dimension results are changing and is happening something interesting that more than one ranking get the best
+[2:07:08] Okay this may happen it's a bit the cases that is sav not always the the
+[2:07:16] majority is that clear so in this case you get that more than one ranking is
+[2:07:23] acceptable so basically saying okay the economic if I cut it from the analysis
+[2:07:30] the reality is not changing much but if I'm using only economic so if I would be in a standard cost benefit analysis
+[2:07:39] framework my result will change because then it not six anymore you see the the two best option are alternative one and
+[2:07:48] alternative three I can continue this with all the other okay the technical the environmental and so on and so forth
+[2:07:57] so I understand better the factors that are influencing my model OKAY the factor I
+[2:08:06] put inside my model I'm understanding the role they play in my model this is called local sensitivity
+[2:08:15] analysis why because you are changing one parameter per time okay here looking
+[2:08:22] at what happens if I cut the dimension or I use only the
+[2:08:29] dimension here I'm using to something different that is what happen if I delete one Criterion per
+[2:08:38] time and then I realize that basically doesn't happen anything that's an important piece of information because
+[2:08:46] means that no one Criterion per se no only one is really that important is a change in
+[2:08:55] the result okay so means the criteria you are using converge play a role but
+[2:09:03] they are not key criteria not changing everything just because you delete that
+[2:09:10] Criterion from your analysis another piece of important information
+[2:09:18] visualization of the result uh one thing that you have to know and I would be very happy to have feedback
+[2:09:27] because we are continuously trying to improve the software okay as I told you there is a lot mathematics behind but
+[2:09:35] you don't see it okay the idea was to have as much user friendly interfaces we could
+[2:09:43] imagine I think all the feedback till now is confirmed that but if you have
+[2:09:51] what whatever feedback whatever comment when if you use it please we will be
+[2:09:58] very happy to have your opinion here is the summary of all the
+[2:10:07] local sensitivity analysis result what happened when I cuted one dimension when I use only one dimension when I cuted
+[2:10:15] only one Criterion when I used only that one Criterion so for all you know Al one how many times was first second third
+[2:10:24] and so on okay is a frequency column according to the first place of
+[2:10:32] the ranking which was the option that was more present alternative six 65% of
+[2:10:39] time okay so this is the information you have in the table then you may represent
+[2:10:46] this information per row and per column with this graphics so we really try to make the clearest as possible so here
+[2:10:56] you know okay alternative six is you see immediately is the one more present in the first place alternative three the
+[2:11:05] one more present in the second place here is alternative one how many time is in the first place very few times
+[2:11:14] alternative six a lot of time okay so you have the information you have the Matrix perow column also in terms of
+[2:11:25] Graphics this type of Graphics are continuously presented okay so they try to synthesize all the information you
+[2:11:34] have what was the other things we may change the way to the dimension
+[2:11:41] okay the starting point was okay all Dimension were the same but then I may
+[2:11:48] ask what happen local sensitivity so one dimension per time what happens if I
+[2:11:56] start with almost 0 01 weight to the dimension and then I start increasing
+[2:12:04] this weight CH isus meaning all the other dimension will have the same
+[2:12:11] weight the more you put the weight on that say the economic dimension for
+[2:12:17] example the less of the other will wait till 50% maximum
+[2:12:26] why why maximum is 50% any
+[2:12:33] clue because if I go more than 50% means the the dimension will start getting the
+[2:12:41] majority and this is not what I don't want I want okay I already studied
+[2:12:47] before what happen if I use only the D here I want to know the role that the
+[2:12:54] way play to that Dimension only till 50% maximum so it cannot decide everything
+[2:13:02] by itself and again you get something like this okay what is happening to your
+[2:13:11] problem and here you can see that still alternative six is a very robust one
+[2:13:19] okay according to the way you may change to the dimension your basic best option are alternative six and alternative G
+[2:13:28] okay in this case so we are starting having very clear information on the
+[2:13:34] role that weights play in your problem and the uncertainty of these
+[2:13:41] rankings so which is the role of the weights how robust that weight is what
+[2:13:49] you can do still something very important Criterion
+[2:13:56] weights what happen if you can see how quick it is this what I told you imagine
+[2:14:04] how many computation is doing here is changing the weight of each
+[2:14:11] Criterion from 0.01 to 50% one step is Computing all
+[2:14:18] the corresponding rankings Chan each time and then summarizing and here you get that okay
+[2:14:27] again the problem seems quite robust okay alternative six the majority of
+[2:14:34] times exactly the 60 almost 68% of times is the winner okay it's
+[2:14:42] very robust this does mean that some specific set of Weights are also in favor of
+[2:14:49] alternative for for example okay so the information is about what is robust whatever you change the majority of
+[2:14:59] times alternative six is the best but take care if you use specific set of
+[2:15:05] Weights you can also get four or three even so you get information about all
+[2:15:13] the uncertainty you have in your problem again is this is the local while the way
+[2:15:21] of one Criterion per time it's like a partial derivatives if you are in the continuous world you have a function
+[2:15:28] with many variables we are Computing the partial derivatives but I can do something more
+[2:15:38] that is the global sensitivity meaning okay but now I want to simulate all the
+[2:15:45] possible set of Weights what I showed you this of all quas random numbers if I
+[2:15:52] I simulate all this possible interation even very strange case Zero weight to
+[2:16:00] one Criterion 100% to another one Etc what is going to
+[2:16:06] happen and this is the soal global sensitivity analysis now you know that
+[2:16:14] whatever you do still option six is very robust winner but obviously they might
+[2:16:23] be some specific weights that would be in favor of others okay so you get all this possible
+[2:16:32] information so basically now from if we perform all this what we know the ad
+[2:16:38] option six is quite robust option from the technical point of view is very
+[2:16:45] defendable but now I would the question what the social actors would like to have okay so this is typical
+[2:16:55] multicriteria decision analysis more or less technocratic even if we have done all
+[2:17:03] the social actors in interaction etc etc in the social multicriteria evaluation
+[2:17:12] we have something more that is the equity analysis meaning okay who are the social actors I
+[2:17:20] would like to consider there are some of them all the ones I I was interacting to start
+[2:17:30] understanding which one might be the options which might be the the criteria say so on and so for I know them all
+[2:17:40] then do they have the same weights or not the software by default is using the
+[2:17:49] same weight but let's imagine that in this case the policy maker says some of these are more important than others for
+[2:17:57] whatever reason okay he can just he or she can justify that okay I start with
+[2:18:05] this then I have the social impact Matrix that is is the voting Matrix as
+[2:18:13] it should be meaning according to all the different groups I'm considering which is the
+[2:18:21] evaluation of all the options okay not just what is my preferred option I explain you why but all the possible
+[2:18:30] options okay how I get this with all the techniques that krel
+[2:18:38] already showed to you okay was we discussed you have many way social
+[2:18:45] participatory methods tools and approaches you can use to get this piece of information interviews focus group
+[2:18:54] questioners you can combine everything but this is what you you will get okay
+[2:19:00] all this qualita you might have three possibility this
+[2:19:06] linguistic the plus or minus
+[2:19:12] issue see prob to see the mouse okay the ordinal like the information that Paul
+[2:19:21] was asking you who is first second third linguistic very good very bad Etc you
+[2:19:27] might have also a numic assessment with numbers this is more for different type
+[2:19:35] of application for example you want to have some positive discrimination for
+[2:19:42] lowincome groups so this you can measure distribution of income then you get
+[2:19:49] numbers okay this is a bit less participatory my most type of political economy approach but the software allows you
+[2:19:58] this Tre type of possibility which is the output why it might be interesting you
+[2:20:06] get two outputs one is a it's a complex world for technical
+[2:20:16] work but simply say which is the possibility that the different social actor have a
+[2:20:23] convergence of Injustice okay so what how this is obtain is a computation
+[2:20:32] based on the distance that the different social actors have in their assessment
+[2:20:39] of the different options and this values here is the credibility of this
+[2:20:45] convergence okay The credibility of this convergence
+[2:20:51] then what you know in the table you have each of these possibility of convergence here
+[2:21:01] you see even one so very credible and what will happen which is the ranking
+[2:21:08] they would like to have okay so the algorith the ranking algorithm is
+[2:21:15] applied Coalition by Coalition okay so you see for example that this best Coalition would like to have
+[2:21:24] four and now this other Coalition six this other again
+[2:21:29] four this other two and you arrive at the final one that
+[2:21:38] is if I consider all the social actors so it's a voting okay and they would
+[2:21:46] vote for this with which is the outcome so we apply the voting algorithm to all the the
+[2:21:55] preferences we get that this is we are in a lucky case Okay option six that was
+[2:22:03] the most defensible from a technical point of view is also what the overall
+[2:22:09] Community might prefer okay so in this case we have the best technical solution
+[2:22:17] also the best from the opinion based okay remember evidence based science
+[2:22:24] opinion based what people think about what they would like to have the two
+[2:22:31] things may coincide the two things might slightly def maybe six will be not the
+[2:22:39] winner but the second best thing in the evidence based is what majority would like to have this also good or you might
+[2:22:47] have completely different results as a policy maker it's up to you to decide if
+[2:22:54] you give more weight to opinions or to evidence but you
+[2:23:01] have you have this piece of information what else you can do obviously I told
+[2:23:09] you okay but all Also may depend on the weight I
+[2:23:16] gave in this case the policy maker had some specific spefic preference okay what happen if I put the
+[2:23:25] same weight to All actors that this would have been the starting point of the
+[2:23:31] software okay obviously the impa Matrix is not changing but I will go here now for the
+[2:23:40] dorram and the result okay let's see if we have any surprise
+[2:23:50] yes we have okay here we have an issue because if I change the weight to my
+[2:23:58] social actors I consider they are they all with the same weights I I would have
+[2:24:04] expected result of changing okay now what the majority of people would like having the same importance is option
+[2:24:14] four and option six is beinging much lower in the rting okay so
+[2:24:22] at this point I may ask again how robust are these results so I can do
+[2:24:32] again the local sensitivity analysis of the weights I can put to the social
+[2:24:39] actors so I discovered that there is an issue okay if I change weight to social actors they might have something more
+[2:24:47] desirable or not so in this case I only perform local meaning no one of these social actors
+[2:24:55] may have more than 50% because otherwise would be very strange what I get well I have
+[2:25:04] interesting result now okay in my problem in the opinion based
+[2:25:11] Matrix the most robust alternative whatever I do changing the weights I get
+[2:25:18] the option for is the the one that the majority of CAS is the winner okay 78 79
+[2:25:27] almost percent of cases is the winner alternative six it is sometimes but only
+[2:25:37] 7% so the result that was a g ni combination having the most desirable
+[2:25:46] from the evidence point of view and the most desirable from the opinion point of view is basically grounded on the
+[2:25:53] weights I put I attach to the social actors as I told you what the software is giving you is giving you a precise
+[2:26:02] answer no is exploring your problem is telling you which is the consequence of
+[2:26:12] the old assumption you might put in your model it's up to the policy maker to
+[2:26:21] decide and to defend that probably the policy maker will say okay but then I
+[2:26:28] want option six because this is what science says then you have to be ready
+[2:26:34] to discuss with your social actor saying okay I understand that is what you would
+[2:26:41] like but as a policy maker I think that science has to be believed and what
+[2:26:50] science is saying that six is a very good option because it's a reasonable
+[2:26:56] option balanced you have to consider the people the opinion based Matrix is a bit
+[2:27:04] like how if we use only one dimension because some of these social actors would be much economical rented some
+[2:27:13] more environmental orent and so on and so forth so it's clear that often what
+[2:27:20] people want what the result of the multi analysis will be made defir made def a
+[2:27:27] lot of not or very few but they may defer with defer with a certain
+[2:27:34] probability high probability then the point is what the policy maker wishes to
+[2:27:40] do okay but we can do this in a very transparent way this is the basic issue
+[2:27:49] it was asked what about uncertainty we can deal with most of the uncertainty we may have a
+[2:27:56] problem the objective one the technical one probabilities etc etc the most subjective one the basically is about
+[2:28:06] weights as I told you yesterday take care a precise set of Weights is never
+[2:28:13] acceptable per se because if you don't know what happens if you change that way the set of weights your result are not
+[2:28:22] that credible because they might be a lot of uncertainty in this way you explore
+[2:28:29] uncertainty obviously at some stage you have to take a decision and not often is an easy
+[2:28:37] decision but that's exactly why policy maker exist and that the premise that kinel and I started with is we want to
+[2:28:47] help people helping we want to help people we want to support policy maker we do not want
+[2:28:58] substitute policy maker okay no scientist and no piece of softare can
+[2:29:04] substitute the policy maker we help with scientific evidence with technical evidence with the possibility of
+[2:29:13] exploring this information with a piece of software but the overall idea of
+[2:29:20] multicriteria evaluation of multier decision a as theorized is helping
+[2:29:29] supporting hiding something taking a decision not substituting is not just a
+[2:29:36] compation that's very important I think I stop here whatever
+[2:29:44] that question you have I invite you to play with the softare as I told you it's completely open you get there you do
+[2:29:53] whatever you like you have the manual it's very easy to read it's not very long there is an example you can build
+[2:30:01] yourself just to see to play a bit with the um with the software it's very very
+[2:30:08] user friendly it's very easy to use if you want to play you are very welcome if
+[2:30:14] you have any feedback also very welcome to receive it
+[2:30:22] question D you very tired hungry yes
+[2:30:30] please thank you I have an question in order to increase the more accurate
+[2:30:37] result uh we can use uh so value right and why the software only just uh
+[2:30:44] recommended less than 100 and one 1,000 and 500 thank
+[2:30:52] you so value so I uh sorry yeah I yeah I read the
+[2:31:00] manual there is a so value explanation right
+[2:31:06] so value yes right yeah so thank
+[2:31:12] you uh Global sensitivity analysis okay
+[2:31:20] so which is the number of uh of um soble
+[2:31:28] numbers you may use in literature they say the
+[2:31:36] 1,500 normally they are a very good sample okay that's the reason why the software starts with
+[2:31:43] this you can the software allow you if you click on Advanced option you make
+[2:31:50] change this so you can put whatever number of um of Quasi random numbers you
+[2:31:57] would like to have so you can improve this you can increase this all the simulation we did confirmed
+[2:32:05] the literat so saying that if you go even for 100,000 soqu random numbers the
+[2:32:14] Precision of the result to stay the same so just for sing time because of course you know the number of computation and
+[2:32:22] if you have
+[2:32:30] uh okay you might have a problem with 100 option Okay then if you start having
+[2:32:40] 100 option and 100,000 simulations you mean that okay will not take days but it
+[2:32:46] will take hours but we not will not improve Precision very much so by
+[2:32:53] default the software is using 100 1,500 you can improve if I mean if you
+[2:33:01] have a very very uh specific problems where you think that the Precision has
+[2:33:08] to be really at whatever decimal you can try but really normally doesn't change
+[2:33:15] much almost nothing
+[2:33:27] yes thank you uh I have a question uh uh we know that uh in every problem there
+[2:33:36] is some alternative but we also have time reference right maybe now the alternative one or two is the best but
+[2:33:44] then uh letter number three and four going better and uh in the future maybe
+[2:33:50] five and six is uh the most uh possible so in the in the concept of
+[2:33:57] circularity and sustainability we come back to that that uh we can uh what we
+[2:34:05] we can uh change the solution by time right so oh how about the this problem
+[2:34:14] uh where we can uh add uh the time reference uh thank you I see
+[2:34:22] C willing to answer this question I saw you no just to say that we encounter
+[2:34:29] this issue in a practic case stud this is smaller room um so yes
+[2:34:40] indeed we encounter this option in a real case study that one uh um this case one option was better in
+[2:34:47] the short term uh another one was better in the long term because environmental impact will change what we do um this is
+[2:34:55] an ethical issue I think and it has to be discussed by the decision maker with
+[2:35:02] stakeholders Etc so I think that um I don't know it's not something that the algorithm can solve you know it depends
+[2:35:10] on how much importance you attribute to to this criteria you might also consider having two types of evaluations so not
+[2:35:18] putting everything a model but taking them aside for do the short term do the long term and then
+[2:35:25] consider yeah I just want to I would say exactly the same thing you remember when I showed this you might see the public
+[2:35:35] side the private side the local side the global side the shortterm side the
+[2:35:41] longterm side you can already put the all this information in your starting
+[2:35:48] model and and then obviously what you get finally is still the let's
+[2:35:56] say what is a balance solution between all these conflicts when you go for the local
+[2:36:04] sensitivity and you know exactly what happens if you only take the the local or the global the shortterm or the long
+[2:36:12] term other possibility is another one depends on what you meant if you mean at Time Zero
+[2:36:21] what I know this is the only way I can model that if it if the question is what
+[2:36:29] happens if a long time I get more information about my problem then obviously the only thing you can do is
+[2:36:37] Rerun the whole model so you might have that a different stage if you rerun the model you get
+[2:36:47] different result but just because you changing your information this is very
+[2:36:53] reasonable if as the example of the car I was going to buy the car but then there is a new car on the market okay I
+[2:37:02] will look at it okay may change the result if I was going to buy a car but I
+[2:37:08] I look at the TV and they said okay now I it's compulsory to have a car with
+[2:37:15] some green characteristics so if you buy a new one okay say oh no then I I wait I
+[2:37:23] I have to know better which is this green characteristics that new car must have and maybe you will buy a new car so
+[2:37:32] this depends very much if the learning process if the condition are changing whatever but then the only solution you
+[2:37:40] have is to rerun the model because you are changing the The impa Matrix the scores of the impa Matrix the other way
+[2:37:49] as kinel say is if in that moment you want to consider in different time frame
+[2:37:57] you can do but then this you have to simulate in your problem you can also do another thing there are two different
+[2:38:04] impact matri a shortterm one and long-term one as if they arrive the same result or not so you can play a lot with
+[2:38:13] this type of things remember was I what I told you yesterday the multicriteria modeling per
+[2:38:21] se is very flexible can be adapted to completely different type of problems really completely different okay we are
+[2:38:29] making examples that are completely different one another so it's very flexible is up to
+[2:38:36] you how to use this flexibility obviously flexibility doesn't mean
+[2:38:43] subjectivity too much above all when it begins arbitrariness remember the idea
+[2:38:50] is putting transparency in the decision process so helping a policy maker
+[2:38:58] but enlighting a lot the consequences of the basic assumption if I want to play
+[2:39:06] say no I want this I will justify because I just choose this Vector of weight that gives this solution but then
+[2:39:14] somebody say hey what happen if I change weights you have troubles Okay so we have to be sure we light as much as
+[2:39:22] possible our problem transparen is really very important again if we are in a framework
+[2:39:31] that we think that kind of democracy is important the social actor involvement is important okay these are the starting
+[2:39:40] premises of course
+[2:39:46] question that's criticism man very
+[2:39:54] happy I thank you also for the very technical questions by the way so I saw that you read the papers and thank you
+[2:40:03] just want to make one some comments um that there are many things involved and this I talk about from experience for
+[2:40:12] example uh we are talking about participation but uh sometimes people will take positions uh with a very
+[2:40:20] biased or very skuid uh information or suspicious and you're talking about
+[2:40:29] transparency so it's a very big challenge for the technical uh people in charge of the world to uh
+[2:40:38] somehow uh expose the reality of the facts let's say for example uh Rao which
+[2:40:45] is a big issue if you ask me r causes cancer my honest answer will be yes if
+[2:40:54] certain conditions exist for the exposure to the gas and that we know will depend on the concentration of radum and the time of exposure of the
+[2:41:04] person to the gas then if there is a continuation of the exposure over certain periods of time of course the
+[2:41:13] probability to have uh lung cancer in the person will increase uh
+[2:41:20] proportionality is there possibility to have uh exposures to raid on in open
+[2:41:26] air particularly let's say we have a tailings site and we are talking about a
+[2:41:33] community that is located 20 km away from the tailings I would say uh the
+[2:41:40] probability of having uh significant concentrations of rad in that Community
+[2:41:47] is particularly zero because there is a delusion there is a
+[2:41:53] Decay and uh no R the hypothesis will still be the
+[2:41:59] same uh rad and cancer but the exposure situations simply will not be there but
+[2:42:06] I had the experience of dealing with situations in which the population was
+[2:42:15] in discussions with uh scientific papers in uh International journals making this
+[2:42:23] kind of correlation based on uh some evidence that was questionable so this for me is a very
+[2:42:31] difficult thing to deal with because that will affect the opinions of the
+[2:42:37] people the other point is uh and and this is a basic aspect of remediation
+[2:42:45] when we say about uh we have not proposing uh return to
+[2:42:52] background conditions some people may wish to have a return back background
+[2:42:59] conditions that technically could even be achieved but then we need to understand uh the costs that are
+[2:43:07] associated with this right uh then uh there is also some ideas of a uh benign
+[2:43:16] or eco-friendly Solutions like a f remediation that has been exposed and
+[2:43:23] then or uh bio remediation using bacteria in ground water and uh
+[2:43:30] experience shows that this type of solutions uh need to be seen with a very
+[2:43:37] careful uh eyes because of uh a series of um technical issues that they
+[2:43:45] entail um other thing that you need also to take into consideration the life
+[2:43:53] cycle of the remediation solution so you're not thinking about something that we work for one year for two years but
+[2:44:02] we are talking about things that need to work for hundreds of years and definitely some of the solutions you
+[2:44:10] have will not be able to be uh totally uh functional over this long
+[2:44:19] periods of time other point that I want to understand that you want need to understand is if you have a private
+[2:44:27] entity that is implementing Remediation in its own activities at some point of time this uh private entity will
+[2:44:36] relinquish will be relinquished from the responsibility from the liability and will transfer this liability to the
+[2:44:45] institutional control institutional control is essentially responsibility of the state so the cost associated with
+[2:44:53] the maintainance of this remediation will no longer be in the private entity but will be in the state and that means
+[2:45:02] we'll be on the taxpayer for The Eternity for at least hundreds
+[2:45:09] of years so I think that when we have these conversations uh with different
+[2:45:17] stakeholders it's very important and take into consideration the transparency aspects
+[2:45:24] and the ethical aspects it's very important that all these uh elements all
+[2:45:31] these uh questions are clearly and demonstrated because otherwise uh you
+[2:45:40] may incur in some preferences that uh you frustrate
+[2:45:49] uh those that were involved because they will not uh materialize and there are examples and I'm not sure the opinions
+[2:45:57] of jph and K we didn't talk about it uh when you have uh frustrated
+[2:46:04] expectations it's very difficult because uh you lo you lose the the trust and anything else that you want to do later
+[2:46:13] on uh will be more complicated but as I was discussing with Thiago
+[2:46:19] I guess that as more people can understand the situation and more people can get in contact with the with a with
+[2:46:28] a problem in hand better it is trying to uh sometimes do what I see happening in
+[2:46:37] some parts of the everywhere to hide information to
+[2:46:44] not present things uh the way they are this is really the the the best solution
+[2:46:51] for failure because things sooner or later will be uh revealed there will be
+[2:46:58] always somebody working in the uh the company in the uh particular site that
+[2:47:06] will eventually be frustrated with the company and will reveal something that is not going on well and then that will
+[2:47:15] trigger some investigations and then those problems will be uh will be apparent yeah so I don't I don't believe
+[2:47:25] that uh hiding those informations hiding those pieces of information is at all
+[2:47:32] useful I Am pro proarc because even if the situation is not very nice today
+[2:47:39] it's better that it is understood and worked together for the solution in the long term than simply uh hide it from
+[2:47:47] the people in the expectation that things can be solved without that kind of uh uh interaction so this points that
+[2:47:56] I wanted to to mention from the technological point of view there are things we can
+[2:48:03] achieve there are things that are more difficult to achieve because the existing
+[2:48:09] Technologies uh if can be implemented whether they will be very expensive
+[2:48:16] whether they will not uh deliver what is expected to deliver or they will not perform for the period of time they were
+[2:48:25] supposed to perform this is uh number one number two is about false uh
+[2:48:31] information that need people to have uh misunderstanding and make their uh form
+[2:48:39] their opinion based on facts that are not uh really real and this is also
+[2:48:45] something that uh needs to be taken into consideration and uh the third thing is
+[2:48:52] about the transparency that is necessary to sustain uh this conversation I guess
+[2:48:58] that from what I have seen so far these are really important things to consider
+[2:49:05] and bring to this uh whole process so that we can understand the limits the boundaries of what uh can can be
+[2:49:13] achieved and moreover understanding the time frame in those things need to be achieved there are some situations which
+[2:49:22] is are which are complex sites that you cannot uh achieve the desired end state
+[2:49:29] in less than 100 years so you have Generations that will be involved in the
+[2:49:36] process because uh you cannot do Miracles inah we could but uh we we it's
+[2:49:46] not really really forceful right there are limitations uh not only of budget but the way things uh have to be done so
+[2:49:55] for example in Fukushima the the commissioning of the reactor uh the Dage reactor Fukushima one will be his plan
+[2:50:04] to take 60 years 60 years is a lifetime and this has to be uh uh understood
+[2:50:12] right and what is important in those cases is to demonstrate a continuous gain
+[2:50:19] over time show that the schedules are being uh met you know with proper allocation of funds so that everybody
+[2:50:28] sees and can follow up what is is going on so these are some of the
+[2:50:35] um comments I would like to make and say that in the agency we work in different
+[2:50:42] uh different uh fronts right there are documents that talk about uh technology
+[2:50:49] there are documents that talk about um let's say um planning about
+[2:50:57] costing so all these aspects are dealt with and this initiative here is trying to bring all these things together in
+[2:51:06] the frame of a decision making process right and I just forgot to say that uh I maybe have I would needed to show that a
+[2:51:15] bit of the structure of the I yeah because regarding this issue we have three main departments that deal with
+[2:51:23] subject one is of uh Department of nuclear safety that take care essentially of safety and Regulatory
+[2:51:32] issues I don't deal with that I understand all these issues it's part of what I do but this is not my
+[2:51:40] responsibility I'm in Department of nuclear energy that focus on mainly implementation issues and we have a
+[2:51:49] minor contribution of the Department of nuclear science and application because uh in some uh occasions they can also uh
+[2:51:58] have a b contribution so you need to understand that because somebody here talk about Rex
+[2:52:06] Sun somebody participated in the Rex Sun regulatory uh whatever of uranium Mining
+[2:52:13] and more so this is not under my uh my uh resp responsibility it is a
+[2:52:21] project developed by colleagues in in nuclear safety so you need to see I know that for you agency is
+[2:52:29] something a unique thing but in within the agency there are different responsibilities okay I just wanted to
+[2:52:37] make this point and add to the brilliant presentation of than you may I just add one
+[2:52:45] consideration just to reinforce what just say transparency can be seen as a constraint
+[2:52:52] by some policy maker but sometimes it also helps policy makers in which sense
+[2:53:00] let's imagine what or say no we may have something that is clearly showed by science but the
+[2:53:09] expectation of people are different as in the example I showed you if I ask opinion people would like
+[2:53:19] to have something different of what the science and the Technology based Matrix
+[2:53:26] is finally saying but you have to consider that the
+[2:53:33] that opinion of people was expressed before knowing what
+[2:53:40] the the science based that's evidencebased information would say
+[2:53:49] so if everything was did in a very transparent way the policy maker can
+[2:53:56] decide okay people would like to have something completely different but it's very clear that science and all the even
+[2:54:04] considering all the possible impa Dimensions said it's very clear that something is is what we should do Kine
+[2:54:12] and I we are working in a case study real world where we had this okay what's the the the evidence is saying what the
+[2:54:21] people would expect is different but then the policy maker the real one said okay no problem we will try to explain
+[2:54:30] to the people why it is different so which are the Assumption we have used which was the scientific assessment of
+[2:54:39] the option and why no way what they would like is something we can
+[2:54:47] Implement and I think in this case our approach was helping them okay because it's so transparent and say okay please
+[2:54:55] look at it for example one uh one action they proposed is let's try to take the most educated of the
+[2:55:04] various community and let's try to explain very well of the science everything is behind a while this is
+[2:55:13] what should be done whatever they argue so I mean it can depends the way you use
+[2:55:20] the tools transparency can be seen as a problem for a policy maker but can be also something very
+[2:55:28] helpful the last thing I forgot to say if you have your data they stay they
+[2:55:36] stay on your brows so don't be don't be scared nobody will look at them
+[2:55:44] but if you just do the same bottom they stay on the cach of your browser meaning
+[2:55:51] that you might have a very bad surprise that you lost you lose everything so it's very important that now and then
+[2:56:00] you go to this manage bottom and then you do backup project meaning that you save
+[2:56:07] of the project you have on your computer or you do this export okay that again is
+[2:56:16] each single project if you back up projects you have are transferred from where you are in your you want your
+[2:56:24] computer if you do export is export is Project by project please don't forget
+[2:56:33] to do this because at some stage you get V surprise because you clean the cash and you lose
+[2:56:41] everything have a nice lunch sor
+[2:56:50] just to agree on that uh first of all uh we won't be coming after lunch directly to
+[2:56:57] here okay we you are uh you can leave your things here the lunch so you don't need to carry everything with you but
+[2:57:06] you go back to the place that you were uh yesterday right and then of course about coffee break is up to you to
+[2:57:15] decide because you'll be focused on the ex size right so uh we go to the but
+[2:57:22] before we go back because we before we finish we come back here right uh let's
+[2:57:30] say half past 4 so that we can round up uh check if there is something uh ping
+[2:57:39] and I will have some uh additional information I want to just to give to you uh regarding the word
+[2:57:49] important thing is uh coordination because an element of this type of thing
+[2:57:55] is how you get organized to do the work so have a good coordination and have distribution of tasks make the work
+[2:58:04] follow flows better but there is a need to have uh one coordinator for that that
+[2:58:11] may assign all these uh this tasks and the the person will be eventually
+[2:58:18] speaking on behalf of the group and the group will be coming not here but will
+[2:58:25] come to the to the stage to present the results and everybody should understand
+[2:58:31] what uh has been done my experience with these exercises is that no one can cover
+[2:58:39] everything one can coordinate but with UH responsibilities and eventually for more detail the person who is in
+[2:58:47] coordination can ask colleagues to complement the the general information not the kind of thing is anybody has any
+[2:58:55] to to say in addition to what I said that's not necessarily the the best way but everybody should understand
+[2:59:02] everything some some up because we will be asking questions to the group we will be pushing you on some issues to see not
+[2:59:11] if you are good or bad that's not the idea but to what extent the concepts that we share with you were assimilated
+[2:59:18] we are part we are particularly assessing our work not your capabilities
+[2:59:25] of uh assimilating the work but what how we were able to transfer the information
+[2:59:31] okay so back here at 430 and good like and definitely uh I will be pre here I
+[2:59:40] would have some some things to do but if you have any doubt don't hesitate to uh
+[2:59:47] consult if you have have laptops you can find a lot of information in the internet to address the issues and and
+[2:59:54] yesterday somebody asked me oh is Teflon is a Teflon an is no forget about Teflon there is no Teflon in the
+[3:00:02] exercise teon was the pollutant in which the study the the real case that this
+[3:00:10] study case was based came from but there is no nothing about the FL on this thanks for asking because that was m
+[3:00:18] forget about the CL

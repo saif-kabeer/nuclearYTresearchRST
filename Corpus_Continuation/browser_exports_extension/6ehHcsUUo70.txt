@@ -1,0 +1,34 @@
+YouTube transcript
+Video ID: 6ehHcsUUo70
+Language: en
+Captions: YouTube transcript panel
+Retrieved with: YouTube transcript panel in the browser (caption API rate-limited)
+Tracks: transcript panel
+
+[0:06] [Music]
+[0:17] hi my name is kim mancosa i'm one of the lead sales engineers here at act and if you're like me you watch that netflix documentary on the partial
+[0:25] meltdown at tmi here in lancaster we're quite close to three mile island and so seeing the concern of the citizens and
+[0:33] how they were very afraid of nuclear after that happened is something that is interesting i find that nuclear is one of the only
+[0:40] technologies that can actually replace coal and get us out of using typical fossil fuels other renewables such as wind hydro
+[0:48] solar are awesome but they're very geographically based and are not reliable on demand unless we have some sort of thermal storage
+[0:57] so the idea here is to actually adapt and change into a nuclear that is sufficient and more widely accepted in the community
+[1:05] we'll take a look at what the common reactor is so our standard reactor is similar to three mile island you have your uranium
+[1:11] 235 fuel rods that go through a fission reaction the vision reaction splits the atom into two different atoms
+[1:19] that fission releases a ton of thermal energy the thermal energy is absorbed in the cooling fluid in the reactor
+[1:27] cool the fluid then moves through the steam generator steam reactor the steam then goes to the turbine turbine spins and generates electricity
+[1:36] so that's how we convert our nuclear energy to electric energy now in a newer micro reactor we actually
+[1:45] use heat pipes so you have the same sort of application here you have your uranium 235 fuel rods but then we actually have heat pipes right next to
+[1:53] those fuel rods and the heat pipes move the heat to our heat exchanger which then our heat exchanger is used to generate electricity or for whatever else we need
+[2:02] that heat now breaking down the heat pipe we have our thermal energy in a heat pipe is a passive two phase heat transfer device
+[2:11] you have your envelope material your working fluid and your work structure so as the heat comes in at that hot spot the working fluid vaporizes the vapor
+[2:18] then moves to the center of the tube due to a slight pressure difference that occurs and then condenses at the area that's cooler and releases that thermal
+[2:27] energy to our heat exchanger the condensed fluid then returns back to the hot spot either via gravity or
+[2:34] capillary action of that wick structure now we'll pick a working fluid based on the temperature of the operation so for nuclear we're looking in that
+[2:43] 650c range which typically will use some form of alkaline metal like a sodium or potassium
+[2:51] this is going to operate in that widely accepted nuclear range and is most commonly used in these types of microreactors
+[2:59] so the next time you're watching that tmi documentary and wondering where the nuclear industry has turned and what they're doing think of act and heat
+[3:07] pipes and microreactors and get excited about where the realm of energy is turning and how we're going to be able to get off fossil fuels in the near
+[3:15] future thank you thanks for watching an episode of engineers with markers we'd appreciate if you like this video
+[3:24] and subscribe to our channel then make your way on down to the description for more resources if you've got a question leave it in the comments or visit the
+[3:32] contact page on our website to talk with an engineer
+[3:35] [Music]

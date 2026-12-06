@@ -1,0 +1,29 @@
+YouTube transcript
+Video ID: ijEj174dVFw
+Language: en
+Captions: YouTube transcript panel
+Retrieved with: YouTube transcript panel in the browser (caption API rate-limited)
+Tracks: transcript panel
+
+[0:00] [Music]
+[0:12] Welcome to For Science Sala Loti channel. We're used to seeing the world through light, cameras, telescopes, our own eyes. They all create images from
+[0:21] photons. But what if you wanted to see solid objects to peer inside one of humanity's most powerful machines? For
+[0:28] that you need a different kind of vision. Imagine capturing an image not with light but with subatomic particles called neutrons. This is the power of
+[0:36] thermal neutron imaging. Unlike light, neutrons can pass through materials and interact with an atoms nucleus, revealing internal structures completely
+[0:44] invisible to any other method. These aren't just any neutrons. They are thermal neutrons, meaning they've been slowed to the perfect energy level to
+[0:53] interact effectively with atomic nuclei, making them ideal for creating high contrast detailed images. In this
+[1:00] groundbreaking research, scientists began by using a modest array of 17 neutron detectors. The initial images
+[1:07] were promising but low resolution, a valuable proof of concept that hinted at a much greater potential. To achieve true precision, they meticulously
+[1:16] designed and engineered a dense 36x36 detector matrix. That's 1,296 individual sensors working in perfect
+[1:24] harmony. The engineering challenge was immense, not only in manufacturing the sensors with high uniformity, but also in designing the electronics to
+[1:32] withstand the extreme conditions inside an operating reactor. This powerful grid was installed directly at the surface of
+[1:39] a nuclear reactor core. Each of the 1,296 sensors precisely measures the intensity of thermal neutrons passing through,
+[1:48] acting like a pixel in a highly advanced digital camera. The system then compiles this data, creating astonishingly
+[1:56] detailed neutron images that reveal the reactor's dynamic inner behavior, allowing us to visualize neutron flux and monitor the health of fuel
+[2:04] assemblies in real time. This innovation is a leap in nuclear diagnostics like going from a blurry photograph to a
+[2:11] highdefinition movie. For safety, it means operators can spot potential anomalies like coolant flow blockages or material degradation long before they
+[2:20] become critical, providing direct visual confirmation that the reactor is operating as designed. Beyond safety,
+[2:27] this technology accelerates research, helping to validate new reactor designs and optimize the production of life-saving medical isotopes. It's a
+[2:36] versatile tool that empowers both safety and scientific discovery. Behind this achievement is a brilliant interdisciplinary team from the military
+[2:44] technical college in Cairo. Nuclear engineers professor Dr. Ahmed Omar and Professor Dr. Moan El Samra provided the
+[2:52] core expertise in reactor physics and operations. They were joined by their colleagues, Professor Dr. from Muhammad Al-Had who applied
