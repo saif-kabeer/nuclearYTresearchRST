@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: William Magwood (captions 'Maggood')
+identity_basis: captions
+field_stated_in_captions: not stated (role: Director General of the NEA, former NRC commissioner and DOE director of nuclear energy)
+evidence_block: B31 William Magwood says rising demand for abundant, reliable and affordable electricity changes both the economics and the strategic importance of nuclear energy.

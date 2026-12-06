@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Mark Nelson
+identity_basis: captions
+field_stated_in_captions: master's degree in nuclear energy from Cambridge University
+evidence_block: B7 Mark Nelson says life-cycle analysis puts existing nuclear plants at three or four grams of CO2 per kilowatt hour, lower than wind or solar.

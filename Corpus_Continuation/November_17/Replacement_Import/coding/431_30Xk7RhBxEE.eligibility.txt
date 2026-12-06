@@ -1,0 +1,5 @@
+decision: Not eligible
+scientist: none (Matilde Leandro makes substantive claims, but the description identifies her as a school student who plans to read physics; she has no science degree or research role)
+identity_basis: description
+field_stated_in_captions: not stated
+evidence_block: none

@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Tsung-Kuang Yeh (captions 'Professor Zong Wang', 'Tongang', 'Tong Wang'); also Andrei Covatariu (captions 'Andre Kovataru')
+identity_basis: captions
+field_stated_in_captions: Tsung-Kuang Yeh: 'dean of the Nuclear Science College at National Chinua University' (host, B2); Andrei Covatariu: 'a non-resident senior fellow at the Atlantic Council Global Energy Center' (host, B2)
+evidence_block: B6 Tsung-Kuang Yeh says SMRs below 300 MW are inherently safe because even in a loss-of-coolant accident the core can be cooled by natural air circulation.

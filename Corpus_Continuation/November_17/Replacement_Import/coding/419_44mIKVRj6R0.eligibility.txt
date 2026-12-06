@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Katie Huff (captions 'Dr Katie Huff')
+identity_basis: captions
+field_stated_in_captions: not stated (role: assistant secretary for nuclear energy at the US Department of Energy)
+evidence_block: B5 Katie Huff says nuclear power provides a resilience that renewables lack, and weather-dependent renewables will rely on nuclear as backup to reach zero-carbon electricity.

@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Dominic Fritz
+identity_basis: captions
+field_stated_in_captions: assistant professor in the nuclear department (nuclear engineering)
+evidence_block: B14 Dominic Fritz says small modular and micro reactors drive carbon-free electricity, have a lower upfront cost and can power remote places where fossil fuels are hard to transport.

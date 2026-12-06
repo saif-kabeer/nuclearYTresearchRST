@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Kim Mankosa (captions 'kim mancosa')
+identity_basis: captions
+field_stated_in_captions: 'one of the lead sales engineers here at act' (B1)
+evidence_block: B1 Kim Mankosa says nuclear is one of the only technologies that can replace coal and fossil fuels, while wind, hydro and solar are geographically limited and not reliable on demand without storage.

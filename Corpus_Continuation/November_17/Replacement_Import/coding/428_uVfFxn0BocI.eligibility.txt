@@ -1,0 +1,5 @@
+decision: Not eligible
+scientist: none (the description names Deberjeet Usham, Scientist-C at BARC, but the captions are English fragments of a Manipuri interview with no visible turns, so no claim can be attributed to him)
+identity_basis: description
+field_stated_in_captions: 'Scientific officer' (B1)
+evidence_block: none

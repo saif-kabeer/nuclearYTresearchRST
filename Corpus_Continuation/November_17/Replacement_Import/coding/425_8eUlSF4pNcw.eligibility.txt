@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Tom Wellock
+identity_basis: captions
+field_stated_in_captions: not stated (role: 'the historian at the NRC', B2)
+evidence_block: B10 Tom Wellock says the Three Mile Island accident involved a small loss-of-coolant accident and human error, exactly the kinds of risk the Rasmussen Report had identified.

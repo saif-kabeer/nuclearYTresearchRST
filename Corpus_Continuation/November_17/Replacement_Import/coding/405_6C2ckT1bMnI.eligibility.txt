@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Leo Cui
+identity_basis: channel owner
+field_stated_in_captions: not stated (self-described 'I'm a VC')
+evidence_block: B8 Leo Cui says nuclear became expensive because each plant was a bespoke project, citing Vogtle's rise from 14 to 36 billion, and argues factory-built small reactors could change that.

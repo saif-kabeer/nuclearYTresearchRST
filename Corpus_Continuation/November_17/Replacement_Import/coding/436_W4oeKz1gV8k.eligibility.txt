@@ -1,0 +1,5 @@
+decision: Not eligible
+scientist: none (the hosts report news on the Palisades restart in a comedy format; turns are not marked, and Will Grant's stated field is science communication)
+identity_basis: captions
+field_stated_in_captions: 'an associate professor in science communication' (Will Grant, B2)
+evidence_block: none

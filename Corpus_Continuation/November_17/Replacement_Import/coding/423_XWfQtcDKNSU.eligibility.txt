@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Matthew Meyer (captions 'matthew myringer', 'matthew meyer'); Miguel Trenco Lopez (captions 'miguel trenco lopez')
+identity_basis: captions
+field_stated_in_captions: Matthew Meyer: 'my academic background is nuclear engineering so i am a nuclear engineer' (B10); Miguel Trenco Lopez: 'assistant engineer at magnox limited' (chair, B7)
+evidence_block: B41 Matthew Meyer says fossil-fuel pollution kills about eight and a half million people a year prematurely and nuclear does not emit that pollution.

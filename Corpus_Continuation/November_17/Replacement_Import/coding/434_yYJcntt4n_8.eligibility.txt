@@ -1,0 +1,5 @@
+decision: Not eligible
+scientist: none (Frank Chambers makes substantive claims, but he is introduced as a third-year law student; law is outside the eligible fields)
+identity_basis: captions
+field_stated_in_captions: 'a thirdy year law student' (B2)
+evidence_block: none

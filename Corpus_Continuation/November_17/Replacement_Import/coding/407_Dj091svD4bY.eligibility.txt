@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Nima Ashkeboussi (captions 'nima ashkabowsi')
+identity_basis: captions
+field_stated_in_captions: not stated (role: 'senior director for the fuel cycle in radiation safety program at the nuclear energy institute')
+evidence_block: B4 Nima Ashkeboussi says deep decarbonization needs safe and clean energy, nuclear meets both, and no credible model reaches it without nuclear.
