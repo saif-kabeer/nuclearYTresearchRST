@@ -1,0 +1,639 @@
+YouTube transcript
+Video ID: 6_BGHy4sfMs
+Language: en
+Captions: manual
+Retrieved with: youtube-transcript-api (caption track, not the browser transcript panel)
+Tracks: en, en(asr)
+
+[0:00] What do you think is the best
+energy source? and what I really
+[0:03] mean is what's the cheapest?
+[0:05] So gas power plants are pretty
+cheap to install,
+[0:07] coal power plants can run fairly
+constantly,
+[0:10] solar panels don't need much
+maintenance.
+[0:12] And the huge wind turbines that
+are popping up in greater
+[0:15] numbers every year are very
+efficient.
+[0:18] So I make a lot of videos about
+renewable energy and wind
+[0:20] turbines especially. And I often
+talk about efficiency and ways
+[0:24] to improve it. And every time I
+do that, I get dozens of totally
+[0:28] reasonable comments to the
+effect of "who cares about
+[0:31] efficiency when the wind is
+literally free." And then the
+[0:34] commenter will suggest that the
+more relevant topic is the cost
+[0:37] of the generator, or how many
+you can fit in a certain area,
+[0:40] or which has the lowest
+maintenance cost, basically,
+[0:43] which is the best and
+ultimately, which is the
+[0:44] cheapest energy.
+[0:46] So I want to make this video to
+address all of these concerns.
+[0:51] It isn't actually very useful to
+compare just one or another of
+[0:55] these factors without
+considering them all together.
+[0:57] And there is a standard way to
+combine all of these important
+[1:00] things. And that's by
+calculating the levelized cost
+[1:03] of energy LCOE. That will give
+you a single number for the
+[1:07] overall cost of energy. So then
+you can compare different
+[1:10] technologies with each other.
+LCOE is calculated using this
+[1:14] equation. And I've actually
+heard that some people don't
+[1:17] find equations that exciting. So
+for those few people who don't
+[1:20] find equations, very exciting,
+I'm going to use a race car
+[1:23] analogy to explain it today.
+[1:25] So this method of analysis was
+basically invented by Lazard,
+[1:28] and their latest version of the
+analysis has just come out in
+[1:31] this very exciting report. So we
+can use their up to date figures
+[1:35] to see how the cost of energy
+compares for renewables versus
+[1:39] fossil fuels.
+[1:40] Alright, so let's go to the
+race. We're on our way to the
+[1:42] start line. And we've got coal
+gas, solar and offshore wind
+[1:46] ready to go and the grid
+positions will be determined by
+[1:49] how much the generators cost. So
+let's say 500 megawatts,
+[1:53] including the equipment cost and
+everything else that you need to
+[1:56] pay to transport, install and
+connect to the grid. 500
+[2:00] megawatts worth of utility scale
+solar panels is the cheapest of
+[2:03] the four so it gets pole
+position. Second is combined
+[2:07] cycle gas closely followed by
+onshore wind and coal power
+[2:10] comes in most expensive, by a
+really long way actually at over
+[2:13] $3 billion. So the capital cost
+for 500 megawatts of nameplate
+[2:19] capacity gives us our starting
+grid, but the real race hasn't
+[2:22] even started yet, because it's
+not the capacity that you know,
+[2:26] that we use.
+[2:27] When we get our electricity
+bills, we don't buy watts, or
+[2:30] kilowatts or megawatts. Those
+are instantaneous measurements
+[2:33] of power, kind of like how fast
+water is coming out of the hose.
+[2:38] When we buy electricity, or we
+buy a megawatt hours on a
+[2:41] household scale kilowatt hours,
+which is energy, more like how
+[2:44] many buckets of water. So to
+calculate the cost per megawatt
+[2:48] hour, we need to know how many
+megawatt hours the generator
+[2:50] will produce over their
+lifetime. How many buckets of
+[2:53] energy if you like.
+[2:55] To calculate the cost of energy,
+we need to divide the total
+[2:58] production over the generator's
+lifetime by its cost. And the
+[3:02] lifetimes typically vary between
+20 and 40 years for the
+[3:04] generator types were comparing.
+if they were running 24/7 at
+[3:08] 100% of their nameplate
+capacity, then you would get 4.4
+[3:12] million megawatt hours each year
+of their operating lifetime. But
+[3:16] no generator operates that much.
+solar doesn't work at night or
+[3:19] on cloudy days. Wind turbines
+don't turn when there's no wind,
+[3:22] coal and gas power plants ramp
+up and down depending on demand
+[3:26] and all kinds of generator have
+a little downtime for sheduled
+[3:29] and unexpected maintenance. If
+we look at the average figures
+[3:32] in the latest LCOE report, we
+see coal with the highest
+[3:36] capacity factor at 66% and solar
+with the lowest at 23%. So to
+[3:41] compare those, you would need
+three times as much solar
+[3:44] capacity as coal to get the same
+output. And because the coal
+[3:47] plant last longer to 40 years
+for coal versus 30 for solar,
+[3:51] overall, you'd need about four
+times as much solar panels to
+[3:54] get the same total amount of
+energy over their life as one
+[3:58] one coal power plant.
+[3:59] So gas here has a 50% capacity
+factor, which is average for
+[4:03] combined cycle gas. But peaking
+gas plants are run with a low
+[4:07] capacity factor - on average
+about 10%. They only run to
+[4:10] supply demand spikes. The
+Australian government is
+[4:13] planning to build a new gas
+peaker in Kurri Kurri. And it's
+[4:16] only expected to have a capacity
+of 2%. So that means it's
+[4:19] unexpected around on average a
+total of about one week per
+[4:22] year. And to continue digging in
+just to fill out the picture.
+[4:26] The average capacity factor
+given for wind is 38%. That's
+[4:29] for onshore wind, and there is a
+trend more towards offshore
+[4:33] wind. And this is mostly because
+you can get really good capacity
+[4:36] factors offshore over 50% is
+pretty normal there. But that
+[4:41] does come with a trade off that
+equipment and other costs are
+[4:44] higher offshore.
+[4:45] So combining all this once you
+factor in lifetime capacity
+[4:48] factor, we get a cost per
+megawatt hour based purely on
+[4:51] how much the equipment costs and
+how much electricity it will
+[4:53] produce in its lifetime. So
+let's go back to the race and we
+[4:57] can see things have changed a
+lot. Solar is still the
+[4:59] cheapest. But gas is now close
+behind, followed by wind. And
+[5:03] coal has caught up most of its
+initial handicap due to having
+[5:06] the highest capacity factor and
+the longest operating life.
+[5:09] So the race is really heating
+up. But that's just for the
+[5:12] capital cost. So we need to add
+everything else. So now we head
+[5:15] to the next corner, which is
+financing costs: how much it
+[5:19] costs the company to get the
+money it needs for the project.
+[5:23] Using a weighted cost of capital
+of 7.7%. Over a 20 year project
+[5:27] lifetime, the capital recovery
+is going to double the cost. For
+[5:31] longer project lifetimes, it's
+more. and that assumes all
+[5:35] energy types have access to the
+same rates. But in reality,
+[5:38] these days we're seeing coal
+projects having trouble
+[5:40] accessing good finance terms
+compared to renewables projects.
+[5:44] That's because wind and solar
+projects are seen as less risky
+[5:46] than coal and they therefore
+attract more favorable terms. So
+[5:51] you can imagine that building a
+new coal power plant now with an
+[5:53] expected 40 year lifetime. So if
+you're a bank that wants to lend
+[5:57] to that project, you need to
+factor in the chance that in 40
+[6:00] years things will change. And
+that coal power plant may very
+[6:03] well not be profitable anymore
+and might not be able to pay
+[6:06] them back.
+[6:07] After we add in financing costs
+gas has overtaken solar and
+[6:10] snuck into the lead. But can it
+stay there? Oh, what's this gas
+[6:16] and coal are pulling in for a
+pitstop they need fuel! but the
+[6:20] wind and sun are free, so they
+don't need to stop. they're
+[6:22] making up time.
+[6:23] To calculate the fuel cost per
+megawatt hour, we need to know
+[6:27] the energy content of the fuel
+and its cost put this into the
+[6:30] LCOE formula, we use the heat
+rate which is a slightly weird
+[6:32] unit, BTU per kilowatt hour. BTU
+is British thermal units and BTU
+[6:37] and kilowatt hours are both
+energy, just in different
+[6:40] systems. There are 3412 kilowatt
+hours in a BTU so you can divide
+[6:45] the heat rate by that to get the
+efficienc. the efficiency is
+[6:48] kilowatt hours of heat energy
+compared to kilowatt hours of
+[6:51] electricity that comes out of
+the generator. And just to
+[6:54] complicate things even further,
+the heat rate varies depending
+[6:58] on the quality of the fuel
+source. So for coal, it's
+[7:00] between about 8,700 12,000
+normally, but sometimes can be
+[7:05] lower for very good quality
+coal. And for combined cycle
+[7:08] gas, it's about 6000 to 7000.
+[7:11] So putting that in terms of
+efficiency, it's around 28% of
+[7:14] our coal power plant and 50% for
+combined cycle gas. And if we
+[7:19] just want to compare that to the
+efficiency of renewable energy
+[7:21] sources, a good wind turbines a
+little over 50% efficiency and
+[7:25] solar panels somewhere around
+20%. But as you guys like to
+[7:29] point out: who really cares?
+because the wind and the sun
+[7:32] come for free.
+[7:33] For coal and gas, though the
+fuel cost matters a lot.
+[7:36] Obviously, the price of these
+commodities goes up and down.
+[7:39] And at the time of recording
+this, the price of gas in Europe
+[7:42] was through the roof as high as
+110 euros per megawatt hour a
+[7:46] few weeks ago, which is about 37
+US dollars per million BTU -
+[7:51] more than 10 times its recent
+average of $3.45. If you add
+[7:55] that cost in and your LCOE for a
+gas generator, it just becomes
+[7:59] ridiculous. as unfortunately,
+Europeans are learning the hard
+[8:02] way right now. But let's just
+assume that will probably
+[8:06] eventually settle down again. So
+let's use average prices to
+[8:10] estimate how much fuel costs are
+going to add to the LCOE of gas
+[8:13] and coal power.
+[8:14] So where do we end up after our
+fossil fuel pitstop coal took a
+[8:19] $24 per megawatt hour hit and
+gas when you use average prices
+[8:23] $17. By the time gas and coal
+get back on the race course
+[8:27] solar and wind have gone
+through. And so now we have
+[8:30] renewables leading the race as
+they go to the final corner.
+[8:35] The homestretch of our race cars
+is operations and maintenance.
+[8:40] Each generator type has fixed
+maintenance cost each year, no
+[8:43] matter how much was generated,
+which is kind of like how you
+[8:46] still need to change the oil in
+a petrol car, even if you barely
+[8:48] ever drive it. And those fixed
+costs include the cost of
+[8:52] leasing land. And then fossil
+fuels also have a variable
+[8:55] maintenance cost per megawatt
+hour generated, which is kind of
+[8:58] like replacing the timing belt
+in a car every, every time you
+[9:01] drive 100,000 kilometers. for
+O&M in total solar has the
+[9:05] lowest cost by a long way
+followed by gas. And then wind
+[9:08] has a fair amount of maintenance
+required, as does coal so their
+[9:12] costs are higher.
+[9:12] And that was the last component
+of our LCOE calculation for each
+[9:16] technology. So after all that
+here's the chequered flag. in
+[9:19] 2021 Solar comes in the winner
+followed by wind, then the
+[9:23] fossil fuels are actually a
+fairway back.
+[9:26] So that is LCOE by way of race
+car analogy. And I mentioned at
+[9:30] the start that the values for
+each of these parameters were
+[9:33] taken from Lazard's latest LCOE,
+which is version 15. That report
+[9:38] gives a range of values for each
+technology. And we use the high
+[9:41] case in this analysis shown by
+the pink dots here. You can see
+[9:44] in this chart the contribution
+that each component of LCOE made
+[9:48] for each technology, and if you
+want to play around with the
+[9:51] assumptions, then you can head
+to keynumbers.com And they have
+[9:54] a really good dashboard where
+you can play around with each
+[9:56] parameter and see the effect
+that it has including adding a
+[9:59] price on carbon emissions in
+case you think that there should
+[10:02] be an incentive to, you know,
+not treat the atmosphere like a
+[10:06] free public sewer.
+[10:07] So when I was doing a bit of
+sensitivity analysis on the
+[10:10] LCOE, I was a bit surprised
+actually to see how big of an
+[10:13] influence the financing costs
+have on the LCRA. And then also
+[10:18] the fuel cost. These two
+combined are probably the most
+[10:21] unpredictable aspects of the
+future LCOE. So if we see fuel
+[10:25] costs stay high in the future,
+and financing costs rising for
+[10:30] fossil fuels compared to
+renewable energy projects, then
+[10:34] these two things together could
+really dramatically widen the
+[10:36] growing cost advantage that
+renewables have over fossil
+[10:39] fuels.
+[10:40] Lazard publish an updated
+version of the LCA every year
+[10:43] and since 2015 wind and solar have been the cheapest.
+[10:47] in fact by now even the marginal
+operating costs of operating a
+[10:51] fossil fuel power plant, so that
+like assumes an older power
+[10:54] plant where they've already paid
+paid off the cost of the
+[10:58] capital. Even in that case, the
+marginal cost of fossil fuels is
+[11:02] higher than new build wind and
+solar in a lot of situations.
+[11:06] So that's it right, wind and
+solar are the cheapest and getting cheaper, end of story
+[11:11] energy transition solved, yeah?
+[11:13] If renewable energy is the
+cheapest, then anybody who likes
+[11:15] money should have already
+stopped building fossil fuel
+[11:18] power plants as soon as
+renewables got cheaper than
+[11:21] fossil fuels. But that happened
+six years ago. And we are
+[11:25] gradually using less fossil
+fuels. But it's certainly not
+[11:27] disappearing completely, yet.
+Why?
+[11:31] So it is true that wind and
+solar have won the race for the
+[11:34] cheapest electricity production.
+But that was pretty much just
+[11:38] the easy part of the energy
+transition. As we get more and
+[11:41] more variable renewable energy
+in the grid, that cost of energy
+[11:44] becomes less and less relevant.
+And we start to have to worry
+[11:47] about the availability more. And
+so LCOE on its own can only take
+[11:52] us so far, when we compare
+different energy sources. I used
+[11:55] the analogy earlier - and yeah,
+I know I've used like really a
+[11:59] lot of analogies in this video -
+I compared megawatt hours of
+[12:02] electricity to buckets of water.
+But there's a key flaw with that
+[12:06] analogy. You could put coal in
+buckets and wait to make
+[12:09] electricity with it when you
+want. But you can't put like
+[12:12] wind and solar generated
+electricity in a bucket for
+[12:15] later. you have to use it when
+it's made.
+[12:18] So super cheap, renewable
+electricity is great, but only
+[12:20] if you can use it when it's
+generated. If you want
+[12:21] electricity at night, it can't
+come from solar on its own. In
+[12:23] that way, it's not 100% relevant
+how cheap solar has become, it's
+[12:32] not the full story, there's
+obviously a time of use
+[12:34] component that we need to add to
+LCOE if we want to get the more
+[12:38] complete picture. And there is a
+concept to do this. It's called
+[12:42] Value adjusted LCOE VALCOE. And
+it does that by comparing not
+[12:46] just the cost of the electricity
+generated, but also its value at
+[12:50] the time of production.
+[12:51] And this chart from the IEA
+shows how the value of different
+[12:54] energy technologies will change
+as we increase the proportion of
+[12:57] variable renewable generation up
+to 50%. So when there's a lot of
+[13:01] solar power in an electricity
+grid, it all comes on at a
+[13:04] similar time, if you know the
+solar panels are near each
+[13:06] other, leading to an oversupply
+at those times, and therefore
+[13:10] lower and sometimes even
+negative prices. The cost of
+[13:13] that solar energy calculated
+with LCOE is very low. But the
+[13:17] amount of energy that the solar
+panel owner can get for that
+[13:20] energy is also low. So the value
+adjusted LCOE reflects that.
+[13:25] And at the other end of the
+spectrum, we have gas turbines,
+[13:27] which have a high cost per
+megawatt hour, but the operators
+[13:31] can choose when to turn them on.
+So they'll only generate at
+[13:34] times when wholesale prices are
+fairly high, which might be
+[13:38] because there's not that much
+wind or solar available, or you
+[13:41] know, maybe a coal power plant
+exploded or something like that.
+[13:44] So they don't operate all that
+much. But when they do they get
+[13:47] paid well, so they have a high
+value adjusted LCOE.
+[13:50] It's worth noting that this
+infrequent operation also means
+[13:54] that their greenhouse gas
+emissions are reduced relative
+[13:56] to if they were operating with a
+high capacity factor. So that's
+[13:59] one reason why I think we'll
+probably see gas turbines
+[14:02] continue to fill gaps in wind
+and solar generation well into
+[14:04] the future and you know, then
+gradually reducing as other
+[14:08] energy storage options come on
+board like batteries.
+[14:11] And I'm not that worried about
+it. I'm not that worried about
+[14:13] the emissions from new gas
+generator like the Australian
+[14:17] Government Kurri Kurri one. If
+it's only used a tiny bit, then
+[14:21] it will only release a tiny
+amount of emissions. So it might
+[14:25] be a big waste of public money,
+but at least it won't have that
+[14:28] much of a climate impact.
+[14:30] So value adjusted LCOE, it adds
+something, but it's still not
+[14:34] telling the full picture because
+it projects into the future
+[14:37] based on today's operating
+environment. In reality, no
+[14:40] one's going to be investing in
+more solar farms if they're
+[14:42] mainly working during periods
+where there's negative
+[14:44] electricity prices. But if we
+continue to see a lot of
+[14:48] negative prices on sunny days,
+followed by price spikes in the
+[14:51] evenings and that's the basis of
+this duck curve chart, which
+[14:54] you've probably seen before. If
+this persists, well then
+[14:58] batteries and other forms of
+energy storage are gonna start
+[15:00] to look pretty attractive to
+investors who want to do a
+[15:03] little energy arbitrage.
+[15:05] They'll get paid to charge their
+batteries on sunny days and then
+[15:08] get paid even more to sell that
+power back in the evenings. So
+[15:11] the more storage we get online,
+the less price extremes we'll
+[15:14] see smoothing out that famous
+duck curve a bit. And meaning
+[15:18] that the real value adjusted LCA
+when we reach 50%, variable
+[15:22] renewable generation, it will
+probably look really different
+[15:25] to how it's predicted to now. If
+you want to hear more about
+[15:29] these kinds of changes in the
+energy system, then check out
+[15:31] this video I made with renewable
+energy finance experts, and
+[15:35] podcasters, Laurent and Gerard
+earlier this year.
+[15:38] And if you want to support the
+channel to make more videos like
+[15:41] this, then you can join the
+engineering with Rosie Patreon
+[15:43] team. And we would love to
+welcome you to the exclusive
+[15:46] Discord server to chat all
+things cleantech and help shape
+[15:49] the future of the channel.
+[15:50] I just wanted to pop back in
+because while I was editing this
+[15:54] video, I could tell that there
+was a bit of a gap. And I knew I
+[15:58] knew I would get comments
+telling me that dollars are not
+[16:01] the only value that's relevant
+here. And I definitely agree
+[16:03] with that.
+[16:04] So I wanted to mention that
+whilst we've been really focused
+[16:08] on the cost, bringing the cost
+of renewable energy down over
+[16:11] the last decade, which is a
+great thing. Obviously, there
+[16:14] are other values that are
+important. There is also the
+[16:16] value of not emitting co2 into
+the atmosphere, which I did
+[16:19] mention briefly. But I also just
+want to add, there's a bunch of
+[16:22] other factors I didn't mention
+earlier, like biodiversity,
+[16:25] having uninterrupted views,
+having local jobs, health
+[16:29] impacts from particulate
+pollution, all of these things,
+[16:32] and many more are relevant to
+which energy source we choose.
+[16:36] And I don't really think we've
+done a great job at making
+[16:38] conscious decisions about which
+of these we value as
+[16:41] communities. And it's something
+that I hope that's gonna we're
+[16:44] going to get better out over the
+next decades, I'd really like to
+[16:47] see sensible discussions about
+the trade offs that we need to
+[16:50] make between all of these
+factors since you know, no
+[16:52] technology is impact free. and
+waiting for a perfect energy
+[16:56] technology to come along is just
+going to guarantee climate
+[16:59] catastrophe because it's just
+never going to happen.
+[17:02] Anyway, that's pretty off topic,
+maybe something for another day.
+[17:06] I just want to finish by giving
+a big thanks to John Poljak, the
+[17:10] founder of key numbers, he did
+all the calculations for this
+[17:13] analysis. And he also picked up
+in a draft I showed him what
+[17:16] would have been an embarrassing
+mistake in one of the figures.
+[17:20] And he was the one who suggested
+the racing analogy. So thanks,
+[17:23] John, for making this video more
+interesting and more accurate.
+[17:27] And thanks to you all for
+watching. I'll see you in the
+[17:29] next video.

@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Mike Laufer (captions 'MIKE' only)
+identity_basis: description
+field_stated_in_captions: not stated (role: Kairos Power CEO per header and description)
+evidence_block: B9 Mike says nuclear power suffers from high cost and cost uncertainty, which together make new project development extremely challenging.

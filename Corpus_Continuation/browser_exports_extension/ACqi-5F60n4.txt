@@ -1,0 +1,67 @@
+YouTube transcript
+Video ID: ACqi-5F60n4
+Language: en
+Captions: auto-generated
+Retrieved with: youtube-transcript-api (caption track, not the browser transcript panel)
+Tracks: en(asr)
+
+[0:00] How do you split an atom?
+[0:01] >> So here's how it works. You have nuclear
+[0:03] material, which in most cases is uranium
+[0:05] 235. So the 235 isotope of uranium has
+[0:09] fewer neutrons than the normal naturally
+[0:11] occurring isotope, which means it's
+[0:12] unstable. And that instability means
+[0:14] that when you hit it with a neutron, it
+[0:15] will split into fragments. And that
+[0:17] explosion into fragments at the atomic
+[0:18] level produces an enormous amount of
+[0:20] heat. How do you make sure that those
+[0:21] neutrons hit those atoms? Essentially
+[0:23] what you do is that you assemble uranium
+[0:25] into a certain pattern with what's
+[0:27] called a a moderator. So a moderator
+[0:29] scatters neutrons geometrically. So
+[0:31] there's sort of a a configuration of
+[0:33] moderator, which in our case is
+[0:35] graphite. We use pure graphite. It's
+[0:36] essentially crystalline carbon and
+[0:38] uranium. And if you configure it the
+[0:39] right way, you can model it where if a
+[0:42] uranium atom splits, it releases a
+[0:44] neutron and that neutron will hit the
+[0:46] graphite and it'll scatter around and
+[0:47] then it'll eventually hit another
+[0:49] uranium atom. And that uranium atom will
+[0:50] split, release two more neutrons and
+[0:51] those will scatter around. Hopefully
+[0:53] those two will hit uranium. Those will
+[0:54] cause two more splits and so you have
+[0:55] four neutrons and then eight and then
+[0:57] 16, 32, 64, 128, 256, 512. That's an
+[1:00] exponential growth function. So you have
+[1:02] an exponential growth of neutrons that
+[1:03] are essentially more and more neutrons
+[1:05] scattering around inside of this
+[1:06] graphite core and the graphite is
+[1:08] responsible for making sure they scatter
+[1:09] back in to hit more uranium. And
+[1:12] eventually you have heat production.
+[1:13] That neutron production rate goes up and
+[1:15] up and the heat goes up and up and so
+[1:17] now you have a hot core. So what you do
+[1:18] then is you take a fluid and you pass it
+[1:21] through the core and the fluid gets hot
+[1:22] and so you have hot fluid coming out of
+[1:24] the reactor and you can use that hot
+[1:25] fluid for useful things. You can spin a
+[1:27] turbine with it. You can create hydrogen
+[1:28] with it. You can heat a home if you
+[1:30] really wanted to. And so you cool that
+[1:32] as you run it through something useful
+[1:33] and then it comes back into the reactor
+[1:34] and gets heated up again. So you have
+[1:35] essentially a heat loop and you're
+[1:36] heating it up with uranium that's
+[1:38] undergoing fission in a nuclear core.
+[1:40] Actually mechanically pretty simple.

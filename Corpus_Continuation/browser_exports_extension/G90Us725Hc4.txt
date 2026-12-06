@@ -1,0 +1,693 @@
+YouTube transcript
+Video ID: G90Us725Hc4
+Language: en-IN
+Captions: manual
+Retrieved with: youtube-transcript-api (caption track, not the browser transcript panel)
+Tracks: en-IN, en(asr), fr-FR(asr), de-DE(asr), hi(asr), id(asr), it(asr), pt-BR(asr), es-US(asr)
+
+[0:00] Hello everyone, welcome to another episode of Panya Impact Academy, where we help
+ambitious professionals build exceptional career in the impact sector.
+[0:09] Today we have Nitin Akhade.
+[0:11] Welcome Nitin.
+[0:12] Thank you so much for making the time.
+[0:15] Thank you Arpitha and it's equally pleasure to interacting with you and sharing some of
+the learnings on the way.
+[0:26] Um, Nitin, I wanted to start with your journey because it's quite unusual.
+[0:31] what I call nonlinear.
+[0:33] You began with electrical engineering in Raigad then moved into energy and nuclear
+engineering, studied across Europe.
+[0:42] You also spent time in Israel learning about clean technologies.
+[0:47] Later, you pursued a PhD from Germany.
+[0:50] Take us through this journey.
+[0:51] What were you curious about at each stage?
+[0:55] And how did each transition lead to the next?
+[1:00] Yeah, I think the journey all started I was very excited from the beginning how energy
+that is electricity can make life difference in lives of people and that also
+[1:13] predominantly came from my family background right.
+[1:20] We were in the small village in a Karjat taluka or block we say in Maharashtra.
+[1:28] which is almost like 150-160 kilometers from Mumbai.
+[1:33] So I have seen a lot of energy power plants since my childhood because of my father
+working in hydroelectric power plant.
+[1:43] My brother is working in thermal power plant now in Mumbai.
+[1:48] Both of Tata group Tata power and that excited me but the more excitement was how
+[1:58] Energy can make difference in lives of people with energy you can have clean water uh with
+energy you can have electricity powering different processes.
+[2:10] So electrical engineering was an excellent choice to go for understanding uh the power
+plant side.
+[2:20] And after that, think going to nuclear engineering was interesting.
+[2:25] It was a time also when Fukushima happened back then, how the nuclear generation was
+seeing.
+[2:32] But it is an exciting time learning a lot of amazing things on atoms for peace, right?
+[2:41] And then what excited me was more like how a small uranium fuel can really
+[2:48] power an entire house for 18 months if you use because there are no nuclear reactors for
+households but it's more for large power generation but seeing the fuel intensity that was
+[3:01] also important and it was a uh Erasmus scholarship also so it helps us right to save some
+money but before
+[3:10] doing starting my PhD in Technical University of Munich?
+[3:13] I have a good experience of 10-12 years working actually in the rural areas.
+[3:18] I left that job because I felt I can contribute more by going to the rural communities.
+[3:23] So from 2016-17, I started hitting the roads, visiting almost around 600-700 villages in
+India, covering almost 26 states before.
+[3:35] moving to Africa and seeing like how my knowledge that was generated or learned in India
+can be used for larger good.
+[3:45] So that's the evolving journey, the quest right for can energy make a difference in lives
+of people and how the journey where it started I think it was the right place we were at
+[3:59] the juncture in India also that late 90s where
+[4:06] we felt energy was still picking up.
+[4:09] Now we are almost like 99 % electrified but there was exciting times.
+[4:15] Yeah.
+[4:18] For someone hearing these terms for the first time, Nitin, what exactly do you do?
+[4:23] What are the technologies and problems You spend most of your time thinking about I saw
+that you work on distributed renewable energy, productive use of uh renewable energy.
+[4:33] What exactly do you do?
+[4:37] So, we keep it very simple how electrons or the energy from any generation source can be
+used for economic development.
+[4:48] For example, I will give you some stories from different parts of the country to make it
+more palatable.
+[4:58] If you go to Hazaribagh district of Jharkhand, there we have lot of
+[5:06] production of toor dal.
+[5:08] But with four generations of our uh after independence in that part the land holding has
+become small.
+[5:15] So the productivity has got small.
+[5:18] But with the productivity the farm mechanisation has not been able to cope up.
+[5:23] So farmers are not moving are moving away from production of toor dal and to believe we
+are importing 30-40 percent of toor dal from Mozambique to meet our local consumption.
+[5:33] India is a protein rich country.
+[5:36] So, what we thought back then six years, can we have integrated ah renewable energy
+powered small scale toor Dal processing machine.
+[5:47] So, we identified the pain point there and then we developed that machine which can be
+powered through solar or any renewable source.
+[5:55] Why?
+[5:56] Because still there is a challenge of reliable electricity.
+[6:00] So, it's a hybrid system.
+[6:02] you develop a machine for processing at small scale.
+[6:06] So you identified a pain point, you developed a solution and then you took that solution
+and developed it into a commercial business that is now run by one of the social
+[6:16] enterprise which we are supporting is Krishijiv in Jharkhand.
+[6:19] So that was one of the example I can give what we do.
+[6:23] Similarly in Meghalaya if you go in Khasi Hills or river district
+[6:31] There is a traditional weaving culture of Eri silk.
+[6:35] It's Ahimsa silk.
+[6:37] But with climate change, they are not able to generate a lot of cycles around the year.
+[6:41] Usually we should do five to six cycles in a year.
+[6:45] Each cycle is 40-45 days of a worm, then silkworm.
+[6:49] Why?
+[6:50] Because climate change has happened.
+[6:51] So we identified what can be done.
+[6:53] So developed a temperature controlled solution.
+[6:56] to match the climate which was predominantly existing.
+[7:00] So, we develop a temperature controlled room where there is a temperature of 24 to 26
+degree and a humidity of 80 percent.
+[7:07] So, now from moving from two cycle, we are almost hitting on this pilot almost like six
+cycles.
+[7:16] So, that is how we are defining solution, right with community.
+[7:22] person understanding the challenge and going.
+[7:25] Similarly in Africa I feel we understood that a lot of maize milling happening but there
+are less technologies for doing the maize milling efficiently and with clean energy.
+[7:36] So developing the portfolio.
+[7:38] Similarly oil expelling also.
+[7:40] So really the technologies that serves the purpose of the grassroot we are trying to work
+on those develop those and train local entrepreneurs to scale them up.
+[7:50] So that's in a nutshell I think what
+[7:52] we do not fascinating job, it is creating employment at grassroots and also solving a lot
+of oh drudgery or right uh long term sustainability of interventions.
+[8:07] Hope I think I didn't put much jargon of technicality here.
+[8:11] No, you made it really simple.
+[8:12] Uh that's what I've been appreciating also as I hear this.
+[8:16] Um Nidin, take us through the different job roles you have had since startup hour and um
+as you talk through these job transitions, I also want you to focus on what you thought
+[8:31] was the impact side of each of the roles you held.
+[8:36] Yeah, I think the experience I have collected over the last 14-15 years has been
+tremendous in shaping what I do now.
+[8:46] So the experience started way back when I was in engineering first year of my electrical.
+[8:51] So most of my semester or winter breaks, summer breaks and winter breaks, we are doing
+internships in power plant or in some industries.
+[9:00] That really helped me like to understand how the power plant works.
+[9:04] ah
+[9:06] So that was my first role right where I really worked one month in a power plant as an
+intern and really understood.
+[9:14] ah
+[9:19] how power plant works and that really gave me some confidence.
+[9:24] The time when I was in...
+[9:25] oh
+[9:28] Second year of engineering, took technically one class for my whole peer on power plant
+engineering.
+[9:34] And I think the experience I got during my training, I was able to replicate to my uh
+peers, my colleagues, my engineering fellow students.
+[9:43] So that excited me.
+[9:44] OK.
+[9:44] And then I continued doing my second, third, final year also as an intern during my summer
+break or winter break in Tata Power, in thermal power station, understanding how power
+[9:54] plant works.
+[9:55] uh
+[9:57] The second important job role was that was like project training for my master bachelor
+thesis in that about it was exciting understanding thermal power plant.
+[10:05] India is one of the oldest thermal power plant.
+[10:07] Super not super critical, but it was more like 500 megawatt unit.
+[10:13] After that, know all in Indians, we all get jobs in software engineering.
+[10:17] So I also got an offer from one of the good company.
+[10:21] I will not name them.
+[10:23] That was my first job offer, but I was always
+[10:25] I wanted to do something related to energy.
+[10:27] So I didn't took that job offer and then I started preparing for exam like what everybody
+does government exams in India.
+[10:36] ah But I wanted to do something related to energy sector like going into NTPC or
+something.
+[10:46] So it's a national thermal power corporation.
+[10:50] But I also feel interested to do higher studies.
+[10:53] So what I did, I used my these two years because I like teaching what I understood from
+the early stage of my life.
+[10:59] Whether it is from class eight to class almost final year of engineering, I was the class
+monitor.
+[11:06] Every time I used to be ah doing some of the other class representation.
+[11:10] And final year I was the general secretary also of the university, at the same time the
+president of electrical engineering student association.
+[11:18] So it's a good leadership role.
+[11:20] You have good headache and
+[11:22] good opportunity to steer some of the amazing programs.
+[11:26] I studied two years, it was interesting.
+[11:31] Studied it, technically taught two years in father, I knew was she it's one of the good
+college in Mumbai.
+[11:36] And I taught to almost final year students, electric machine design and power plant
+engineering that I just use that time to earn some money and also prepare GRE and TOEFL,
+[11:46] which helped me to get the scholarship and opportunities.
+[11:51] Spain and France to study my nuclear engineering.
+[11:55] Yeah, then I think when I was in the final semester, I got job in Lloyds registered as a
+nuclear consultant, safety consultant, worked couple of years there.
+[12:05] ah It is really amazing field, but I think my calling was not.
+[12:10] doing safety analysis, really going to work people talking to them, finding challenges and
+developing solutions.
+[12:16] So that's where I joined Clean Energy Access Network.
+[12:18] It's an industry body, one of the India's decentralized energy industry body, which I
+joined as a intern as a project associate and it was amazing time of my life, three years
+[12:32] till pandemic, three and a half years going around doing some five, six amazing summit
+national level.
+[12:39] I know small team so that gave me lot of exposure what India is all about so that was
+still my pandemic yeah so the best part was they told we will pay for your travel and stay
+[12:55] and you have to travel across India and meet all these amazing enterprises and what they
+are doing and what they need from an industry association like clean so literally 20-25
+[13:06] days
+[13:08] from that moment till now in a month I am on the field now also I am on the field for
+20-25 days either it is in India, Africa now mostly with my job role so I have travelled
+[13:21] amazing like in north east out of 116 I have covered 83 districts going through each
+district understanding what they are growing for example if you tell me in Arunachal we
+[13:31] installed some 19 solar based dryers in 8 districts
+[13:35] from Pasighat to Roing Namsai.
+[13:38] These are amazing places of our country, Northeast, then in Meghalaya, Nagaland, going to
+Manipur, Mizoram also during that time.
+[13:48] So meeting amazing people, developing solutions, co-creating solutions and seeing like how
+the network can be built from the grassroots.
+[13:56] So that was a very interesting job.
+[13:59] That led me to Israel also, right, to learn about clean technologies, especially
+irrigation.
+[14:05] So, it was fascinating and I joined Customized Energy Solutions as an independent
+portfolio to scale these technologies across India and now in Africa.
+[14:15] So, this has been an evolving journey.
+[14:17] Some decisions I took got my salary almost five times less after nuclear engineering to
+join an NGO in India.
+[14:25] So, that was the biggest challenge, right, which my family also played.
+[14:29] Living a high paid job and going into the villages and developing solutions.
+[14:35] So that was different roles that I got and that all roles have taught me right.
+[14:39] I think it's something or the other which helped me in the journey.
+[14:44] What is CES as an organization's goal today and wh how do you contribute Nitin
+[14:51] Oh Customized Energy Solution.
+[14:53] It's an amazing organization.
+[14:57] oh It's headquartered in Philadelphia, US, but we also have different country operations
+in India, Japan, Vietnam.
+[15:08] The parent business is more on energy services and consultancy.
+[15:12] oh But when I joined our president and India MD, they wanted
+[15:19] CES to give back something to the community and they wanted somebody to go and hit the
+villages, understand the pain points and get solution done, get actual delivery on focus,
+[15:29] focus on delivery, right?
+[15:30] How things can be implemented rapidly.
+[15:34] So they got me and the best part was I think the people I found is in organizations.
+[15:39] I think that's helped me to really stick to the organization for a long time and serve
+them.
+[15:45] oh I was with Clean Energy Access Network.
+[15:49] and it is a small organization and technology portfolio is even smaller.
+[15:54] So when I told my management I will have a opportunity but they told there is nobody right
+who can have transition.
+[16:03] So customized energy solution waited eight months right for me just to join it and they
+gave me offer later on day one.
+[16:10] So I think that's also you meet right people on your journey they appreciate what you have
+done and that's why now
+[16:17] They have also allowed me to be on the board of Clean Energy Access Network as a
+president.
+[16:23] it's life has come full circle, joining as an entry level back in 2016-17.
+[16:29] Now on the board of the Clean.
+[16:31] I want to do much more, but I am also with my other responsibilities.
+[16:39] Little boots trapped, but I'm trying to serve so at CS.
+[16:44] It's very interesting We do same thing what I did with clean but more like focused across
+India couple of value chains We are working on silk value chain food processing value
+[16:54] chain in Nagaland feed making value chain very interesting Job profile and but the whole
+idea is developing local entrepreneurs who take on this we invest We develop solution
+[17:05] co-create solutions
+[17:07] and over a period of 5-6 years we see like that it grows and then technically we hand it
+over to a cooperative or a private company which we develop in a process over that and
+[17:18] same thing we took that learning and came to Africa.
+[17:21] So that's about CES
+[17:24] How wonderful.
+[17:25] And as president of CLEAN and also a member of CES, what are your next five years looking
+like?
+[17:33] What are the impact visions, key mission or vision statements you're working on?
+[17:44] Well, uh...
+[17:47] Fire is all about like in CLEAN I have one year to go as a presidential ship unless I run
+for the second term.
+[17:55] So at CLEAN I think we are trying to see how this organization moves into more ah value
+driven and market based organizations so members get a lot of value and their businesses
+[18:10] grow.
+[18:11] So we are in the transition process.
+[18:12] We are trying to identify how the next leadership of CLEAN looks like.
+[18:16] oh and also make it more vibrant and see what we do differently for the members of CLEAN
+nationally and we are trying to see how CLEAN's experience can be taken to Africa
+[18:29] continent which is technically now at the same position where India was 25 years back on
+energy front and they have an opportunity to live, rock and learn from the mistakes what
+[18:38] we have made and we can really accelerate their energy transition journey together.
+[18:44] So we are trying to see how these experiences are used, which have been benefited in
+Zambia, Uganda and Nigeria, where I work from my CES hat.
+[18:54] So learning from those experiences, how policy can be made, how technologies can be
+diffused, how an entrepreneurial ecosystem can be created.
+[19:02] So that's on clean side.
+[19:04] On CES side, we have a 10 year plan, how we expand in India.
+[19:08] Africa and Latin America.
+[19:10] So we'll also have some operations in some of the countries in Latin America understanding
+on different value chains, but not really just providing technology, providing a package
+[19:21] and creating local entrepreneurship in those countries.
+[19:24] So not like having more local Indians in these countries, but really creating local
+workforce to understand what we do, what we did in India.
+[19:34] And they're very capable, smart people across.
+[19:36] the countries I work in Zambia, Uganda, Nigeria or some countries in New York, Peru also
+or Latin America, other countries.
+[19:45] So 10 year we want to really see we develop something that is scalable.
+[19:48] It can be one or two solutions, but it really spins off not just one of pilots or
+something and that generate revenue.
+[19:56] Not only we cover our investment, which we infuse on developing a solution testing them
+and doing some pilots, also
+[20:05] have a proper clear exit strategy when we exit the things should not fall apart.
+[20:11] So that's the plan ah for next 5 to 10 years from JNIC.
+[20:15] It's really aspirational.
+[20:17] Nitin, as part of my work as a strategy consultant over the past three plus years, I've
+supported uh forty to fifty sorry forty to fifty clean tech enterprises and a few circular
+[20:31] economy businesses.
+[20:33] And I understand how tricky it is to work at the confluence of technology and business.
+[20:40] So, how do you approach some of the wicked problems of energy transition in Africa or
+other parts of the world?
+[20:49] What is your approach to bring together both the science and the commerce?
+[20:55] Yeah, I think it's not that easy technology people are good at designing technology, but
+to commercialize that it really need some understanding on how the cash flow works or how
+[21:09] it benefits the communities.
+[21:13] So.
+[21:15] It was very interesting initially we used to develop technologies in initial stage of my
+career, but we were happy right some solutions are working, but I think.
+[21:24] one of pilots here and there are not making sense.
+[21:27] So now what we observed is going to make things commercially viable.
+[21:32] You have to spend time with the technology, understanding the user experience,
+understanding the productivity of the technology in terms of throughput, how much it can
+[21:41] make per hour per day and uh what is the entire cash flow analysis.
+[21:47] So we also learned it a hard way.
+[21:49] oh But I think it is working.
+[21:51] uh
+[21:53] well now.
+[21:57] The whole idea is from the day one if you in inculcate the principle that we are to sell
+this technology or we want to make sustainable business model out of this technology from
+[22:08] day one.
+[22:09] I think then you are in a long understanding and that mindset also you give to your team.
+[22:16] We are not joining to get the developed solution just but we are going to make this
+solution work and sellable and people generate money so they can
+[22:26] pay back their investment and also create a business for them.
+[22:32] So, I think having a mindset from the beginning when you start developing the solution,
+guys, we want to make this as an enterprise or a solution that is scalable, sustainably.
+[22:42] I think that sets us apart, right, which we want to really continue forward.
+[22:50] Nitin, I have these discussions with different people uh in the ecosystem, entrepreneurs,
+investors, leaders, with the goal that a young person who wants to follow your footsteps
+[23:03] gets a blueprint.
+[23:05] So help us understand a week or a significant chunk of time in your current role.
+[23:13] Uh how much of it is technology, how much of it is people management, how much of it is
+finance, how much of it is stakeholder relationship management with government,
+[23:25] individuals, investors.
+[23:28] Help us paint a picture of what your role and how your responsibilities look like, how
+varied are they?
+[23:37] Yeah, in my current role I think it's more about...
+[23:44] Everything mix of all means how you define a project, which geography you want to enter.
+[23:49] oh
+[23:53] how you develop some solutions and see like now where there is a need.
+[23:57] But most of the time I do lot of networking, which is about going to the communities.
+[24:02] I think that's the best part of my job.
+[24:05] Hearing the end users where I work more predominantly um and then developing the solution.
+[24:14] So that's what uh I was being able to really.
+[24:20] So it's to codify, I think what has helped me in last few years of my life.
+[24:27] oh
+[24:32] being close to the problem that is helping us to understand or.
+[24:41] ah Just give me a minute.
+[24:49] Sorry, I was just trying to.
+[24:53] Okay, so every day comes as a different thing, right?
+[24:58] If you are in different content and different meeting different people, it's very exciting
+how you take your journey.
+[25:05] So most of the day goes in the field really with the team understanding the solution,
+decoding them.
+[25:11] But a lot of time I do spend with now technology developer if you want to develop some
+technology, whether it is institutes.
+[25:19] um whether it is existing enterprises who is having that capability, but they don't know
+this is a market or this is a solution and good amount of time goes on knowledge or this
+[25:31] information dissemination also to different stakeholders, whether it is financiers,
+whether it is policymakers or whether it is civil societies or NGOs, right?
+[25:44] Because a lot of our work which we do, there a lot of NGOs actually involved.
+[25:48] So how we work in a collaborative manner that the technology developed can be also used by
+them.
+[25:54] So it's more like now.
+[25:56] um
+[25:58] an ecosystem enabler job but the roots always like if you are in good understanding of
+what the technology can bring and at what price point that really helps.
+[26:12] What are some of the skills that a young person needs to develop to be successful in the
+kind of energy transition, venture building role that you are in?
+[26:26] Yes.
+[26:26] So...
+[26:31] I think one is definitely having one very important skill is observation.
+[26:38] Observation is about solution also and observation about from that observation what
+opportunities can come.
+[26:45] So that's very important skill you can have or you can develop over a period of time.
+[26:50] So and it's not about jumping to the conclusions in the beginning.
+[26:58] It's more about
+[27:00] hearing your customer or end user what they are developing for that one skill is very
+important which i think i tell most of the student also when i am interacting with them
+[27:09] how you can observe things and tap opportunity from them second important is being patient
+definitely i like to get solution develop faster get implemented but giving right time for
+[27:26] that solution to diffuse
+[27:30] in the ecosystem.
+[27:31] uh And most of the engineers or the people we see if they want to have a right balance.
+[27:39] So, explore a role where you will get 360 facets of learning, not just technology, but
+interacting with the end user when you're designing solutions, or with the bankers right
+[27:49] how they see from the financing lanes, or when you disseminate some knowledge, how it
+should touch to the audience you're speaking to don't get to vague.
+[28:00] about the solution.
+[28:02] So, one is definitely observation when are in the field or you are also talking to people.
+[28:09] Second is being in that game for long time being little perseverance or patient about your
+solution.
+[28:16] And third is very important.
+[28:18] oh
+[28:23] What I felt when you grow.
+[28:26] You also have to develop.
+[28:28] Internal capabilities within your team.
+[28:31] So when you scale, I think then ah there should be less burnout.
+[28:36] So you develop second third line of leadership within your team and transfer that
+knowledge from you as an individual person to an organization.
+[28:45] So that's very important three things I think.
+[28:48] ah I can share right I'm also.
+[28:52] the journey of learning ah at individual level, at team level and at organization level,
+how you want to scale that.
+[29:04] Which of these is the hardest?
+[29:07] Which of this is the hardest?
+[29:09] Yeah, observation and mapping opportunities from an observation is the hardest.
+[29:14] I think that comes naturally to you how you see things uh and type opportunities or these
+solutions can make difference in life.
+[29:23] But is it practical?
+[29:25] It is doable.
+[29:26] uh Equally hard is also interacting with people and developing them or coaching them.
+[29:33] But that's much easier if they manage.
+[29:37] have the equal bandwidth and vision of what you have.
+[29:40] oh
+[29:45] It's interesting, think, but having that neck of observation mapping opportunities is very
+important.
+[29:54] Yeah.
+[29:58] You have worked on varied things.
+[30:07] I'm
+[30:08] Nobody's.
+[30:11] Radio has gone.
+[30:12] Yeah.
+[30:14] Yeah.
+[30:16] Nitin, you have also worked on a varied number of capabilities.
+[30:22] You have built ecosystems around energy technologies.
+[30:25] You have continuously exposed yourself to new product development.
+[30:30] And I understand that you have also worked on certifications, uh standards and performance
+metrics for the new market uh creation work that you're doing for different organizations.
+[30:44] Can you give us examples of some of the hardest problems you have had to work on?
+[30:51] Yeah.
+[30:55] So I think one area right now when we started working in Northeast also.
+[31:02] um
+[31:06] Getting technologies easy, running technologies easy, but getting this technology ah to
+the end user and making it work with the end user together is a big challenge.
+[31:20] What I personally felt not challenge, but it's an opportunity for us also to because there
+is a gap right now, how you think at innovation level and execution level.
+[31:31] So I personally felt developing
+[31:36] solution is much easy, but taking the solution to the end user and making it work ah and
+making it work so that it generates revenue.
+[31:44] It's even more difficult.
+[31:46] So, for example, when we are doing this Jharkhand project, ah we were fascinated, we
+developed the solutions and all.
+[31:55] But when the processing to Ardhal came from that machine, it was really good.
+[32:00] It was organic.
+[32:02] was less polished and all, which is good.
+[32:06] But nobody brought our to our literally we went bankrupt in that venture.
+[32:12] ah We got everything to do.
+[32:15] We got sort X machine.
+[32:16] We got packaging.
+[32:17] We did nice brand.
+[32:19] I think what we learned from that is we have to give a long run for such things.
+[32:26] And also have your portfolio diversified.
+[32:28] So now it is working at the community level and with nice packaging.
+[32:36] and also we have a diversified portfolio.
+[32:40] So some things you will learn in the process.
+[32:42] If you want to grow a business, it is not one or two year job, right?
+[32:46] What we do as a CSR projects, which are good, right?
+[32:50] But when you are trying to build a venture around the technology or solving a problem,
+there should be a long term commitment to that initiative.
+[33:00] Similarly, in Meghalaya, if you went
+[33:03] on iri silk also we are doing amazing project value chain but just by having silk wont
+work silk need castor leaves to eat which is a big problem now feed them so understanding
+[33:17] the entire value proposition in that chain where my processes can get bottleneck whether
+it is at the
+[33:26] raw material or either it has a selling point.
+[33:29] So, it's very different, but I think over a period of time, you're able to understand and
+but if you can map all your risk proactively or anticipate the risk which might come in
+[33:45] path before like you go ahead.
+[33:47] You can't anticipate all of them, but some of them I think you'll be able to develop a
+good venture.
+[33:56] And what I learned also was, now I don't try to develop solutions uh randomly or based on
+pain points, which is good, but also understand the market now first.
+[34:08] If you want to develop something and you want to scale, is there an appetite right or it
+just a small solution that will solve the problem at village level.
+[34:17] But we want to scale that at country level, you need to really understand is there a
+market or appetite and then work around this.
+[34:25] So,
+[34:27] It is a learning curve with how you see the solutions and to what level you can scale.
+[34:32] Some solutions cannot be scaled, they can be just solved some problem.
+[34:40] Nitin in my experience also when I started working with the first um cleantech enterprise
+or the second cleantech enterprise, in often cases the founding team came with an
+[34:51] engineering background and where people like me were brought in was to patch in the
+business commercial knowledge of it.
+[34:59] I would often wonder
+[35:01] What uh would a generalist like me have to add to the technological team?
+[35:07] And then I soon learned what you just said, right?
+[35:11] Whether it's idea validation, understanding product market fit, understanding the nuances
+of market research, understanding the entire supply chain, uh taking them from a technical
+[35:23] readiness level of say two or three till seven or eight, that
+[35:30] Demonstrating value to the customers, scaling, getting finances in order, hiring the right
+people who can manage sales, building a thorough CRM system for managing different
+[35:43] internal operations.
+[35:45] There is a world of
+[35:48] Commercial saviness that is required when you deal with energy transition.
+[35:53] I am so glad to hear from you who is so technical, who has such a clear market view, also.
+[36:04] Sharing examples to validate this, it's personally exciting for me.
+[36:08] Um, one more question from
+[36:14] Your exposure to different markets, several countries in Africa, you have a leg in the US,
+you have worked so intimately in rural areas of India.
+[36:25] For those who want to have a global career in climate tech-related industry.
+[36:34] What is the lesson they should remember when they are transferring one energy solution
+designed for a specific geography to other areas?
+[36:43] How can, because climate, clean tech are problems that are not isolated to particular
+areas.
+[36:51] They are global.
+[36:53] What are the capabilities someone should develop when they are working with when they are
+working across borders transferring these solutions?
+[37:05] ah I think when you are working cross country the first and the foremost thing is ah
+understanding the context ah though the solutions might be same but the need might be
+[37:17] different for example ah in Zambia when we were working ah there is a clear market fit for
+milling machine like hammer mill and DLL they use maize as a staple food so they need to
+[37:31] mill that maize
+[37:33] but they need very fine mesh.
+[37:35] Okay, so in most of the countries the fine mesh is most like a talcum powder.
+[37:43] Right, so you need a fineness of that level.
+[37:45] uh
+[37:46] But lot of the machines which are developed, right, they do have meshes which can give
+that fineness, but some of most of them don't have.
+[37:54] So you need to really have a high speed machine to get that fineness.
+[37:58] Mesh is one thing.
+[37:59] So most of the machines which we used are two pole machines, 3000 rpm rather than four
+pole machines, which is 1500 rpm.
+[38:07] So really understanding what you need.
+[38:09] So what we did before going, we really went before starting milling operation also went to
+the households and collected the atta or the flour.
+[38:17] and saw the fineness and then started working on the problem.
+[38:21] So, I think you need to understand for whom you are doing the solution and what is that
+local know-how that's very important.
+[38:33] For oil extraction also we are doing lot of oil expelling through sunflower oil.
+[38:38] In India that is done through mustard mostly in northeast where we work, northeast or east
+of India.
+[38:43] But in Zambia oh
+[38:46] So now really understanding how that the process works, what kind of oil they required,
+can we live from generic oil processing to other oil processing.
+[38:59] So the one important thing of when we transfer the knowledge or technology understanding
+the local context is very important and customizing it.
+[39:07] oh Second skill set is
+[39:12] the cost benefit analysis.
+[39:14] So, once you take the technology from one place to another, it's not at the same price.
+[39:19] There is import, export, there are margins involved on how you are going to get the
+technology on the ground and cover your investments also.
+[39:30] So, understanding that and how you are going to have your supply chain resilient.
+[39:34] So, what we try to do mostly see how we can have some local assembly in the country itself
+in the long run.
+[39:41] So that's one thing I felt right.
+[39:44] And about career for global sometimes it's an opportunity that comes where you have to tap
+but I always felt that a lot of opportunity for global exposure but they are mostly in
+[40:00] think tanks you know where you tell people what to do but less opportunities when you get
+to actually implement the things on ground talk to people that's the unique.
+[40:12] oh place I am at now where you talk to decision makers also, but you are also interacting
+with the end users.
+[40:21] So there are for such opportunities.
+[40:23] I think the more idea is starting your career from oh understanding what are the
+challenges and really working with organizations who are more closer to the communities.
+[40:35] And I think over a period of 10 to 12 years you find right now where you can really take
+this
+[40:41] knowledge to different uh countries through different agencies.
+[40:46] For example, UNDP does a lot of amazing work across the globe.
+[40:51] ah Few multinational companies also work on solving key challenges or problems across the
+ground.
+[40:58] uh So opportunities will come.
+[41:00] think sometimes I never thought I'll be working in Africa or sometimes in Latin America.
+[41:06] But I think once you make yourself capable of understanding
+[41:11] what a community needs.
+[41:12] I think the opportunities will come.
+[41:14] So you have to prepare for that opportunities and be ready.
+[41:18] Most of the people don't take chance to go to African countries.
+[41:21] They feel it's not safe.
+[41:24] It's nothing like that.
+[41:25] I think I'm working for four years in these countries.
+[41:29] I feel pretty much safe that I mean, I feel safe in India or any part of the country.
+[41:36] Taking risk also.
+[41:38] to go people mostly go to US or UK or Europe or Singapore but also going to the
+communities where there is a need I think you need some commitment some sacrifice
+[41:52] knowledge comes right with experience but over top of that if you want to make real
+difference sometimes you have to have little commitment and sacrifice right to go to some
+[42:04] places which are not that comfortable.
+[42:07] Hm.
+[42:08] And which are these organizations?
+[42:10] Can you share a couple of names?
+[42:13] The organizations that appreciate folks with on ground implementation of technology or
+commercialization of a clean energy solution?
+[42:25] Yeah, there are many of them right now depends country to country Pacific in India.
+[42:31] We see if you go to Clean Energy Access Network written industry body and see the
+membership details, you will find such organizations doing amazing stuff in India.
+[42:42] Some are doing in Africa or other parts of the country.
+[42:47] Also, they're almost 300 400 in India itself.
+[42:50] So,
+[42:51] naming all of them will take our entire episode.
+[42:54] But I think I can share the details about them.
+[43:00] Similarly, there are multinationals.
+[43:01] oh What I mentioned, United Nations organizations, UNHCR also they work on energy side.
+[43:09] oh There are a lot of civil society organizations which work on wash, water and
+sanitation.
+[43:17] ah Most of them work on climate
+[43:20] solutions or climate adaptation on mitigation through governments.
+[43:27] And every country has the different sets of civil societies, private sector enterprises.
+[43:31] ah
+[43:34] So these are few of them.
+[43:37] There are companies like us, yes, which works on energy side, but they also play a role of
+development infrastructure development in the country's rights.
+[43:45] For example, a lot of our players we work on mini-grid players.
+[43:48] Mini-grid means they put an entire energy infrastructure in a village and give power.
+[43:53] So these are all private sector companies across the globe.
+[43:56] They have taken that mandate of connecting people to the last mile.
+[44:00] So we work with them.
+[44:02] Can they connect?
+[44:03] What can that energy be used for economic development, creating ruler industries or
+industries that can create jobs, understanding the local context, not doing differently,
+[44:16] right?
+[44:16] And then just one of showpiece of the technology.
+[44:21] It's not like that.
+[44:22] Yeah.
+[44:24] Nitin you have worked uh in the sector for fifteen plus years now.
+[44:30] What keeps you going?
+[44:31] What gives you meaning and makes your growth sustainable as an individual?
+[44:38] Yeah, I think solving challenges of our own times if you see
+[44:49] Improving the quality of the life of the people.
+[44:51] ah Giving electricity is one thing.
+[44:55] We have 700 million people without access to electricity still across the globe.
+[45:02] Once we solve that, the next challenge will be how we improve the life of the communities
+and solve pressing problems.
+[45:08] Right.
+[45:08] There were some challenges, right.
+[45:11] Where we what motivates me every day to get up and do this is
+[45:19] I see with one entrepreneur or one village developing the entire quality of life the
+services are getting changed.
+[45:27] For example, um when we did a small irrigation project drip irrigation project for a three
+hectare land with a farmer in Chipangali uh district of eastern province of Zambia.
+[45:42] After one harvest season the best thing was he told during a drought.
+[45:47] because of this system, I was able to feed my village.
+[45:52] So with those and that was very surprising.
+[45:56] He paid money back, right?
+[45:57] We are using this or putting the system as pay as you harvest for this three hectare.
+[46:03] Three hectare is a big land.
+[46:04] So if you can really with small interventions uh create meaningful impact, I think that's
+where it drives us every day.
+[46:15] And every day if you go, you'll have 100 challenges to solve.
+[46:19] That keeps you motivated.
+[46:21] You meet amazing people on your journey.
+[46:23] last 10, 15, 14, 15 years, I have met so many amazing people.
+[46:29] They have their own stories to tell.
+[46:31] They have solved their own problems in their own way for their communities.
+[46:35] I think that's...
+[46:39] And I also feel my knowledge of electrical engineering or energy sciences or now business
+management.
+[46:44] If that can be used for community, think nothing like that.
+[46:47] That can really help my fellow citizen back home.
+[46:51] And also I can see that knowledge or that skills can be taken and shared with other people
+across the country.
+[47:02] Fascinating.
+[47:03] Nitin, you have always uh tried to operate at the intersection of technology, market, and
+real-world implementation.
+[47:12] If you were to extract a blueprint of your career for a young person, what are some top
+two to three things that they must remember to work on for the coming five to ten years
+[47:25] for their own growth?
+[47:28] Yeah, I think still my journey is evolving.
+[47:31] think there is so much to learn for me also.
+[47:35] Rather than being an advisor, think that role I can preserve it down the line 20 years, 25
+years.
+[47:42] But I think as a people, at least back home or in Global South, we should have a zeal to
+go out of our comfort zone.
+[47:53] And that's very important if you want to really at least in early stage of your career,
+first 10, 12 years of your life, ah don't get bogged down by challenges or ah
+[48:05] compensation, right?
+[48:07] People are switching job, rest, light, center.
+[48:10] ah But if you stick to a problem, a company for a few years, I think that helps you to go
+much deeper into a problem.
+[48:17] So for people like work where they work also with me.
+[48:20] ah
+[48:22] It's always good.
+[48:23] They give a good amount of time in early stage and be out of comfort zone.
+[48:28] Yeah, it's good to have nine to five job and I appreciate work life balance.
+[48:35] But sometimes the magnanimity of the problem is so big where we have to really go little
+out of box or out of our comfort zone.
+[48:48] And I think the second thing is
+[48:51] the courage to continue sometimes failures will come.
+[48:55] Okay, and lot of time people see outcomes as the success and failure as a fatal right.
+[49:04] But it's the courage to continue in spite of this that counts the most.
+[49:10] So, a of people leave the job half away ah when things are not working or not going well.
+[49:17] There are funding issues just to keep that fire burning.
+[49:21] I think that's more important to continue on your journey.
+[49:28] Yeah.
+[49:30] Thank you so much, Nitin.
+[49:32] I know you have woken up at five o'clock to have this conversation from Ghana.
+[49:37] Really appreciate it and I'm sure the way I learned grit that came through the entire
+conversation.
+[49:48] I will remember you by the word grit.
+[49:50] I hope the listeners also
+[49:53] got a blueprint for their own career.
+[49:55] Thank you so much for spending this time with me.
+[49:59] Thank you, and hopefully I think ah with this learnings we all can do something meaningful
+to the communities we are serving in any part of the globe.
+[50:11] Thank you so much for the opportunity of sharing what I do, but also taking into larger
+audience.
+[50:18] Thank you so much.
+[50:20] Pleasure to have you, Nitin.
+[50:21] Bye bye.
+[50:22] Bye bye.

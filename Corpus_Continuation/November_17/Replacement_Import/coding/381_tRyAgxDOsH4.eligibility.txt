@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Tyler Folse (not named in the captions)
+identity_basis: channel owner
+field_stated_in_captions: not stated
+evidence_block: B5 The host says real reactor safety depends on containment, cooling systems and redundant shutdown mechanisms, and nuclear systems do not scale down like airliners.

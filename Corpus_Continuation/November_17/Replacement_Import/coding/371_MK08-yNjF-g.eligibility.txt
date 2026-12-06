@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Arjun Makhijani (captions '[Arjun]' only)
+identity_basis: description
+field_stated_in_captions: not stated
+evidence_block: B3 Arjun says nuclear works badly with large amounts of solar and wind because the cheapest sources must back off so nuclear can run.

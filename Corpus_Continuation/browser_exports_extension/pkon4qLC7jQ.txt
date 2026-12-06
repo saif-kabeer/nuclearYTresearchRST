@@ -1,0 +1,78 @@
+YouTube transcript
+Video ID: pkon4qLC7jQ
+Language: en
+Captions: auto-generated
+Retrieved with: youtube-transcript-api (caption track, not the browser transcript panel)
+Tracks: en(asr)
+
+[0:00] It's our second spooky science [music]
+[0:01] episode about the demon core. This was a
+[0:03] bare plutonium core, nearly weapons
+[0:06] grade, sitting right on the edge of
+[0:08] criticality.
+[0:08] >> It was intended to be used in a nuclear
+[0:10] bomb, but instead was used for
+[0:12] experiments [music]
+[0:13] after Japan surrendered. Specifically
+[0:15] criticality demonstrations and
+[0:17] measurements. The equivalent of moving
+[0:20] control rods manually while standing
+[0:22] next to the core. Don't do that.
+[0:24] >> This time, instead of using those
+[0:26] tungsten carbide [music] bricks to
+[0:27] reflect neutrons back to the core to get
+[0:29] it close to super criticality,
+[0:31] >> [music]
+[0:31] >> they used a beryllium dome. Beryllium is
+[0:33] a much better neutron reflector than
+[0:35] tungsten carbide, and it also slightly
+[0:38] acts as a neutron moderator. This means
+[0:40] reactivity will increase faster and more
+[0:43] efficiently. A more dangerous setup.
+[0:45] >> To keep some of the neutrons flowing out
+[0:47] so that it would not become [music] an
+[0:49] unshielded nuclear reactor,
+[0:51] >> They were trying to control neutron
+[0:52] leakage to stay below critical, but this
+[0:55] was not a reactor. A reactor has control
+[0:57] systems, cooling, and shielding. This
+[1:00] doesn't. They [music] propped the dome
+[1:01] up with a screwdriver. Infamous.
+[1:04] Completely unacceptable by today's
+[1:06] standards. Louis Slotin was
+[1:08] demonstrating this in a room with many
+[1:10] other people, including a security guard
+[1:12] and a photographer. He was highly
+[1:13] experienced, but experience does not
+[1:16] replace engineered safety system. No
+[1:19] shielding, no remote operation. Then,
+[1:22] the screwdriver [music]
+[1:23] slipped. Having human error be your
+[1:26] failure mode is a horrendous design, if
+[1:29] you can even call it that.
+[1:30] >> Immediately, there was a flash [music]
+[1:32] of blue light.
+[1:33] >> Likely Cherenkov radiation in air caused
+[1:36] by intense neutron radiation ionizing
+[1:39] the air, and possibly an ionization
+[1:41] glow.
+[1:41] >> There was heat, and Slotin ripped the
+[1:44] dome off of the core. Prompt critical
+[1:47] excursion. Enough to produce heat and
+[1:49] radiation, but not an explosion. Ripping
+[1:51] the dome off actually saved everyone
+[1:53] else in the room. A manual emergency
+[1:55] shutdown.
+[1:56] But [music] by then, he himself knew it
+[1:58] was too late. He got extremely high
+[2:00] neutron dose. He's reported to have
+[2:02] said, "Well,
+[2:05] that does it." Yep. He's the only one in
+[2:07] the room who received a fatal dose of
+[2:08] radiation. Now, the others were still
+[2:10] exposed and developed acute radiation
+[2:13] sickness, but they survived. Dose falls
+[2:15] off rapidly with distance via the
+[2:17] inverse square law. He was dead 9 days
+[2:20] later. That high dose, even with today's
+[2:22] technology, it's difficult to survive.

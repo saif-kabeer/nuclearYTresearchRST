@@ -1,0 +1,75 @@
+YouTube transcript
+Video ID: ZIejsTvEzgs
+Language: en
+Captions: auto-generated
+Retrieved with: youtube-transcript-api (caption track, not the browser transcript panel)
+Tracks: ar(asr), bn(asr), nl-NL(asr), en(asr), fr-FR(asr), de-DE(asr), iw(asr), hi(asr), id(asr), it(asr), ja(asr), ko(asr), ml(asr), pl(asr), pt-BR(asr), pa(asr), ru(asr), es-US(asr), ta(asr), te(asr), uk(asr)
+
+[0:00] When you blow air onto a pinwheel, the
+[0:02] blades spin.
+[0:03] >> Great analogy. Whether it's air, steam,
+[0:05] combustion gases, or water, you're just
+[0:08] transferring momentum from a moving
+[0:10] fluid to spinning blades.
+[0:11] >> What happens if you blast hot steam?
+[0:14] They spin the same way.
+[0:15] >> It's where nuclear power starts to look
+[0:17] less exotic than a lot of people think.
+[0:19] The nuclear reactor doesn't make
+[0:20] electricity, it makes hot steam. Once it
+[0:22] reaches the turbine, it's basically the
+[0:24] same physics as a coal plant, natural
+[0:26] gas plant, or geothermal plant. It's a
+[0:28] really fancy steam factory.
+[0:30] >> First, turbines were made in a simple
+[0:33] shape like this. But even after the
+[0:34] steam leaves the blades, still has a lot
+[0:37] of energy left.
+[0:38] >> Yep, instead of using it once and
+[0:40] throwing it away, multiple rows extract
+[0:43] more and more energy from it. Utilities
+[0:45] use dozens of them.
+[0:46] >> So, fixed blades change the direction of
+[0:48] the steam and spin the [music] turbine
+[0:50] blades behind them again. Steam that
+[0:52] comes out is redirected and used [music]
+[0:54] again. Steam carrying a large amount of
+[0:57] energy enters the turbine and strikes
+[0:59] the stationary blades.
+[1:02] As the steam changes direction, it hits
+[1:04] the rotating blades and generates an
+[1:06] upward force.
+[1:07] >> The stationary blades are accelerating
+[1:10] it to the perfect angle, so it strikes
+[1:12] the next moving blades as efficiently as
+[1:15] possible. The aerodynamics here
+[1:17] incredibly sophisticated, closer to an
+[1:19] aircraft wing than a fan.
+[1:21] >> That pushes them. By repeating this
+[1:22] process, the energy of the steam is
+[1:24] turned [music] into rotational force.
+[1:27] >> In a large nuclear plant, they typically
+[1:28] spin at 1,800 RPM, depending on the grid
+[1:31] frequency. And they're enormous. Some
+[1:33] low pressure turbine blades are over a
+[1:35] meter long.
+[1:37] >> This is the principle of a steam
+[1:38] turbine. Then, how does this rotational
+[1:40] force become electricity? The turbine
+[1:43] shaft is connected to a generator.
+[1:46] >> Electromagnetism takes over. You're
+[1:48] converting mechanical energy into
+[1:50] electrical energy using Faraday's law of
+[1:52] induction. Moving magnetic fields induce
+[1:55] current in coils of wire. Same thing
+[1:57] from a bicycle dynamo to a 1,400 MW
+[2:00] nuclear plant.
+[2:01] >> As coils and magnets move [music]
+[2:03] relative to each other, electricity is
+[2:05] generated.
+[2:06] >> Yep. And when the steam leaves the
+[2:07] turbine, it's not vented to atmosphere.
+[2:10] It's condensed back into liquid water,
+[2:12] pumped back to the steam generators,
+[2:14] heated again, and the whole cycle
+[2:16] repeats continuously.

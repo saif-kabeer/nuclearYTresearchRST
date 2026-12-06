@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Gordon Edwards; Chris Keefer (captions 'dr chris kiefer'); Mark Gobian (captions 'mark gobian')
+identity_basis: captions
+field_stated_in_captions: Gordon Edwards: academic background in math, physics and chemistry with a PhD, president of the Canadian Coalition for Nuclear Responsibility; Chris Keefer: 'dr', president of Canadians for Nuclear Energy; Mark Gobian: safety and technical research department, NWMO
+evidence_block: B16 Gordon Edwards says there is no evidence deep geological repositories work and that two German repositories failed, leaking waste into groundwater for 20 years.

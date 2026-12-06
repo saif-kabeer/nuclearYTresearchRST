@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Richard Ollington (captions 'Richard Allington')
+identity_basis: captions
+field_stated_in_captions: not stated (role: his 'big project is the global public attitudes towards clean energy polling'; the description calls him a researcher)
+evidence_block: B35 Richard Allington says nuclear is a zero-emissions energy yet half the public in most countries does not perceive it as low carbon.

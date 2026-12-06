@@ -35,7 +35,7 @@ Each replacement video gets a full contextual coding pass, in the same form as e
    - `field_stated_in_captions: <field or role as stated, or 'not stated'>`
    - `evidence_block: B<n> <one line: the scientist's own nuclear-sustainability claim>`
    - A video is Eligible only when a named scientist (a researcher, or an engineer with a nuclear or scientific degree or role, in any scientific field; not law or the humanities) discusses nuclear sustainability in their own words. Any dimension, evidence or justification claim counts. A host's framing or an introduction does not.
-   - Channel owners already verified: Tyler Folse (T. Folse Nuclear), Kyle Hill, Robert B Hayes, Sabine Hossenfelder, Dr Ben Miles, Rosie Barnes (Engineering with Rosie) and Chris Keefer (Decouple).
+   - Channel owners already verified: Tyler Folse (T. Folse Nuclear), Kyle Hill, Robert B Hayes, Sabine Hossenfelder, Dr Ben Miles, Rosie Barnes (Engineering with Rosie), Chris Keefer (Decouple) and Simon Clark (Simon Clark).
    - Credentials are checked separately from the eligibility file, so do not search the web.
 
 ## Do not

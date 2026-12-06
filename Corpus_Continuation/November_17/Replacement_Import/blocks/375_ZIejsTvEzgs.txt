@@ -1,0 +1,15 @@
+375 ZIejsTvEzgs | How Steam Spins a Turbine - Nuclear Engineer Reacts to Infinite Desk | T. Folse Nuclear
+B1 [0:00] When you blow air onto a pinwheel, the blades spin.
+B2 [0:03] >> Great analogy. Whether it's air, steam, combustion gases, or water, you're just transferring momentum from a moving fluid to spinning blades.
+B3 [0:11] >> What happens if you blast hot steam? They spin the same way.
+B4 [0:15] >> It's where nuclear power starts to look less exotic than a lot of people think. The nuclear reactor doesn't make electricity, it makes hot steam. Once it reaches the turbine, it's basically the same physics as a coal plant, natural gas plant, or geothermal plant. It's a really fancy steam factory.
+B5 [0:30] >> First, turbines were made in a simple shape like this. But even after the steam leaves the blades, still has a lot of energy left.
+B6 [0:38] >> Yep, instead of using it once and throwing it away, multiple rows extract more and more energy from it. Utilities use dozens of them.
+B7 [0:46] >> So, fixed blades change the direction of the steam and spin the [music] turbine blades behind them again. Steam that comes out is redirected and used [music] again. Steam carrying a large amount of energy enters the turbine and strikes the stationary blades. As the steam changes direction, it hits the rotating blades and generates an upward force.
+B8 [1:07] >> The stationary blades are accelerating it to the perfect angle, so it strikes the next moving blades as efficiently as possible. The aerodynamics here incredibly sophisticated, closer to an aircraft wing than a fan.
+B9 [1:21] >> That pushes them. By repeating this process, the energy of the steam is turned [music] into rotational force.
+B10 [1:27] >> In a large nuclear plant, they typically spin at 1,800 RPM, depending on the grid frequency. And they're enormous. Some low pressure turbine blades are over a meter long.
+B11 [1:37] >> This is the principle of a steam turbine. Then, how does this rotational force become electricity? The turbine shaft is connected to a generator.
+B12 [1:46] >> Electromagnetism takes over. You're converting mechanical energy into electrical energy using Faraday's law of induction. Moving magnetic fields induce current in coils of wire. Same thing from a bicycle dynamo to a 1,400 MW nuclear plant.
+B13 [2:01] >> As coils and magnets move [music] relative to each other, electricity is generated.
+B14 [2:06] >> Yep. And when the steam leaves the turbine, it's not vented to atmosphere. It's condensed back into liquid water, pumped back to the steam generators, heated again, and the whole cycle repeats continuously.

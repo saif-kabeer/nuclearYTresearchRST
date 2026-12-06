@@ -1,0 +1,191 @@
+YouTube transcript
+Video ID: BhGHfja_Y10
+Language: en
+Captions: YouTube transcript panel
+Retrieved with: YouTube transcript panel in the browser (caption API rate-limited)
+Tracks: transcript panel
+
+[0:00] Hey friends, welcome back to another episode of Going Nuclear. I'm here with a very special guest. Her name is Sonia Horeshi. She is the VP of projects and
+[0:07] the chief technology officer for Kexus, which is a very important organization in the Canadian nuclear industry and internationally. So, uh, Sonia, welcome.
+[0:17] Thank you. I really pleasure to be here, Osama. Thank you.
+[0:19] Sonia, let's start off. Let's start off with this rebranding. All right. So, Kexus is our new brand.
+[0:26] We were formerly the Kand do owners group. Um at a on April 2nd we rebranded. Um it's a really exciting time for us not only in the nuclear
+[0:34] industry but for our company as well. It was time to modernize. So there were a number of reasons we you know went ahead
+[0:40] with this rebranding. Uh one was you know to really reflect the work that we're currently doing at Kexus. And you
+[0:49] know a lot of people don't realize that the work that we're doing supporting the canoe technology and that will always be our bread and butter but we have been
+[0:56] supporting since 2018 advanced reactor technology as well. We have had SMR vendor participants SMR potential SMR
+[1:04] owners you know meeting and collaborating um at Kexus with us for for many many years and so we weren't really reflecting that in the name the
+[1:12] can do owners group um and it was you know not even reflective of the membership that we had. So for example, you know, we have um Clay Nuclear
+[1:20] Laboratories. They don't own or operate a candy reactor, but they're a very significant member um uh of our organization. Uh similarly, Bruce Power,
+[1:28] you know, they are um an operator of a Candy Reactor, but not the owner of the Candy Reactor. So there's a lot of, you know, little subtleties that maybe
+[1:35] weren't being realized in that name. Um and then last year we um actually onboarded two new members um at COG, a
+[1:43] previous COG um SAS power and SRC nuclear. Sashwan research council. So you know we were really evolving and it was just time to catch up to that
+[1:51] evolution. But in the end of the day we are very much still focused to support our cand fleet. Uh you know our
+[1:58] membership does own and operate many candi reactors not only in Canada but across the world and that is the research we do for them. We support them
+[2:07] with peer groups and workshops. we do projects for them and that will remain along with other you know opportunities
+[2:14] that we're going to see outside of uh the candid technology. So nice. So tell us a little bit about Kexus. What what is Kexus and what type of services do you offer?
+[2:25] So we are um we are a member organization. So our membership as I said before includes um operators and
+[2:32] owners of can do reactors around the world and in addition we have um members like SAS power, Canadian nuclear
+[2:40] laboratories and SRC nuclear that are also membership. We have many um areas of our lines of business. So our largest
+[2:47] um area is our research and development portfolio. We do you know over 45 to 50 million worth of just research and
+[2:54] development for our members. Um we also do a significant number of projects that can also be R&D but um you know they can
+[3:01] be procurement components for example or other um you know feasibility studies, engineering studies. So there's it's it's a little bit broader and a broader
+[3:10] range. We also have peer groups. So we exchange information amongst all our membership. So it's a great opportunity for subject matter experts. You know
+[3:18] you're an outage manager and you want to meet with other outages managers from around the world. You know we have a peer group for you. If you are a valve expert and you want to meet with your
+[3:26] valve counterparts in the other stations, you know, we have a valve workshop. So, we have a lot of opportunities for that. We also have a very large learning and development um
+[3:34] line of business and we've been um you know doing leadership training for many years. It was a transition uh from OPG
+[3:42] that we took over um their leadership development training program NPDS. Many leaders in our organizations all across the world have gone through this uh
+[3:50] program. It's a three-week long program, very successful and I would say that is one of the program areas that we've actually been working outside of the can
+[3:58] do technology for for you know decades and that's because it's a technology agnostic leadership uh training program.
+[4:06] We also do safety culture training also really important and in this day and age where there's so much activity happening and there's so much turnover of new
+[4:14] people and people entering the industry you know developing their leadership skills developing you know even their their safety culture skills so important
+[4:21] for us uh and for the industry to actually propel well and to do projects in a safe manner so yeah okay that's phenomenal I I think those
+[4:28] are some really really important roles in the industry let's talk about training and resource development um
+[4:35] Right now is such a critical time internationally in the nuclear industry.
+[4:40] There's a huge transition toward nuclear. So countries with existing nuclear plants are building new ones and there's even newcomer countries that
+[4:48] want to expand and there's a bit of a knowledge gap because a lot of these countries haven't built nuclear reactors in like 30 years.
+[4:56] So there's an aging workforce, new people are going to come in which requires a lot of training and resource development. Tell tell me a little bit about Kexus and their role in that.
+[5:05] Definitely. So um like I said we we have a really strong basis already for leadership development but we've seen like you've mentioned this attrition
+[5:13] that's happened in the industry and not only just in Canada obviously we see it a lot with our our large utilities like the Bruce Powers OPGs and New Brunswick
+[5:21] Power even but even overseas. um one of our um members in Romania, SNN, they had a very large turnover of staff a couple
+[5:29] of years ago where they lost uh you know to due to attrition, retirement, whatever it may be. um you know close to 500 people and they had to bring on
+[5:37] people not only new to nuclear but you know just new out of school and you know a lot of a lot of new faces into this
+[5:44] industry and so they actually have come to Kexus and said can you help us you know bring their engineering proficiency
+[5:51] up to a certain level. So we are actually developing right now um with some of our partners in the industry an engineering proficiency training program
+[6:00] um you know like very spe specific to their needs and the requirements but also very adaptable to others. So these are some of the things that you know
+[6:07] we're working on very actively right now to address this knowledge gap this resource and talent um issue that we have across the world.
+[6:16] Nice. I like that proactive approach. Uh what what are your thoughts on the this new nuclear renaissance? Well, I mean
+[6:23] it's exciting. Um I think we, you know, for me, I've been in the industry for almost 30 years. When I first started, you know, we were building in China, in
+[6:30] Korea, and so that was a very exciting time. And and then in Romania, but then it was there was a lull and there was really no activity. And we were we kept
+[6:38] hearing nuclear renaissance, nuclear renaissance is upon us, but it didn't really happen. It would fizzle away quite quickly. But now you feel it.
+[6:45] There is refurbishment, you know, very successful refurbishment projects that we've already completed. New projects on the way internationally. There's going to be some very large refurbishment
+[6:54] projects in Romania, in China, and then there's new build also in Romania.
+[6:58] There's also a new build right in our backyard here in Ontario with the SMR new build with um you know large nuclear new build potentially uh at Wesleyville
+[7:07] for OPG. And it's not just you know one unit, two units. They're talking about 10 you know 10 megawatts of power
+[7:14] bringing on into one site. So it's really exciting for us. I think, you know, one of our colleagues was saying, "Oh, I wish I was young again because I
+[7:22] want to be like starting this uh, you know, my career right now because it's the perfect time to enter the nuclear industry. You're going to have a career for life." Um, but I think, you know,
+[7:30] it's it's it's really exciting, but we also have to keep our eye on the ball.
+[7:34] We can't lose track of where we're heading. We have to, you know, follow our processes and and do our due diligence and do our homework to make sure that we're all successful, right?
+[7:42] And and every successful project leads to another successful opportunity. So I think that's really important for us. We all have to work together and there's a lot of opportunity right now for
+[7:50] collaboration and that's really what K connectsus is all about. We are about excellence through collaboration and we work with our industry peers our
+[7:58] industry you know experts to make sure that every project every R&D work that we do is um you know fulfilling a need in the industry or is bringing people
+[8:06] together is connecting people. Um I don't think I mentioned but one of the um the reasons why we ended up with the word Kexus is in Latin Kexus means
+[8:16] connected. And so that's what we do. We connect people, we connect industry, right? We we we try to make those connections so that to advance nuclear
+[8:23] energy, nuclear policies, you know, in the industry. So um yeah, it's really exciting. I I'm very excited to be part of the nuclear industry. It's the
+[8:31] perfect time to be here. This episode is being recorded live at the annual CNA conference, Canada's largest gathering
+[8:38] of professionals from across the nuclear industry. If you want to know more about the association's work, please click on the link in the description below. You
+[8:46] know, I I think that excitement is manifested here at the CNA conference.
+[8:51] There's so many uh leaders from across the nuclear industry like yourself um uh that have been coming to this conference
+[8:59] for years. cuz I think I remember meeting you uh back even when I was a student job hunting and uh it's great it's actually refreshing to see the same
+[9:07] faces again and again and I think that's how that's how collaboration is done that's how relationships are built uh tell me about your experiences coming to the CNA conference what what value do
+[9:16] you think it has provided you professionally yeah yeah well um I think the CNA is a fantastic opportunity for anybody in the nuclear industry to make those
+[9:24] connections like you said relationship building those connections with people is the most important in our industry and the CNA provides that platform for
+[9:33] you. Right there there are great panels to to go listen to to listen to our leaders in the industry but then there's also you know receptions and you know
+[9:41] having coffee with somebody grabbing a breakfast with somebody and there are so many people here everybody's here together right so everybody is leveraging that opportunity and having
+[9:49] side meetings and doing their business and you know that's what it's all about.
+[9:53] Um, I've been coming to the CNA, I don't even know, I can't even count anymore how many years I've been coming here.
+[9:58] But, you know, this year having it here at the Roger Center is amazing because, you know, the capacity is so much more.
+[10:05] I think, you know, I heard 1,700 people versus like 900 people normally and then there's a hundred or, I don't know, a couple hundred people on the waiting
+[10:12] list. So, you know, that's exciting to know that there's so many people interested in, you know, this is a Canadian nuclear association. And so
+[10:19] this is Canada's nuclear forum, but there's a lot of people internationally that have come here from, you know, all over the world because they want to take advantage of all these people, all these
+[10:28] experts being in one place and all these leaders being in one place. So you know, for me personally, I think coming to the CNA is so important. You get to meet
+[10:36] people you haven't seen for a year since the last CNA potentially or you get to meet people, you know, again, but in a in a different setting. So, you know, um, highly recommend coming to the CNA.
+[10:45] I think it's uh well worth every dollar that you spent coming here. Yeah, that's awesome. Are there any uh memorable experiences from past CNAs
+[10:54] that uh that always come back to you about like the value that this conference provides?
+[10:59] So me the memories I don't know if I'm allowed to share them public space because there's lots of receptions, lots of fun things happen at these receptions. What happens at CNA?
+[11:07] Yeah, stay at CNA. That's what I would say exactly. Um but no um I think you know actually having those business connections and meeting people for the
+[11:15] first time. You know sometimes you're just exchanging a business card and you don't realize that that opportunity or that discussion you had at CNA is going to turn into you know a multi-million
+[11:24] dollar contract later on. So you know though there have been opportunities like that where you start a conversation with somebody over a coffee over lunch and you know you're sitting at a table
+[11:32] with some new people and you introduce yourself and you know you you make these connections. So you know I think it's it's it's great. Um I I have memory
+[11:39] memories of um making those connections at CNA, but I don't think I want to, you know, be specific and say that this was
+[11:47] my favorite because I think every CNA actually delivers um a lot of great memories and I take back a lot um both professionally and uh personally when I come here.
+[11:56] For sure. I I I think uh the casual the the casual approach to making these
+[12:04] connections and connecting with people is it's exceptional. It's it's amazing, right? Because I feel like when you reach out to someone via email or via
+[12:11] via message on LinkedIn, sometimes it feels a bit transactional, but then when you when you put a face to a name and you shake someone's hand and
+[12:19] you're expressing yourself in a you know, in a in a non nonverbal way, there's there's so much more uh you know, it's it's a different type of
+[12:27] communication style. And so I think with the virtual world, there's al obviously advantages of like being connected with everyone. But um it just goes to show
+[12:36] that hey that one once a year event everyone here at the CNA looks forward to coming every single year. Yes. Yeah.
+[12:44] Yeah. No, I 100% agree with you. Uh obviously, you know, postco where we're very much in a hybrid world now where we
+[12:51] do a lot of teams meetings, but there's nothing that replaces that human interaction, right? So, like you said, um you know, talking to somebody, you
+[13:00] know, watching their reaction live in person and and seeing more than just their, you know, their neck expressions and their face expressions. You're
+[13:07] actually seeing their whole body language, right? And that really speaks to, you know, how you communicate well with somebody. And and it's so much easier to talk to somebody face to face,
+[13:16] you know, in person than it is to do it on a team's meeting there. That personal level is eliminated when you're kind of in a team's meeting um because you're
+[13:25] not there in front of them. So yeah, I I I completely agree. These types of conferences are uh great for for really bringing people together, having those
+[13:34] relationships being developed and um you know, moving that forward in business.
+[13:38] So they're really important uh as a chief technology officer of Kexis. What does collaboration mean to you?
+[13:46] So collaboration means the opportunity to do research like fundamental research for our members in a cost-effective manner.
+[13:56] Um, you know, that's really the premise.
+[13:58] Um, you know, Kexus is a nonfor-profit organization. So, you know, we're not looking to build revenue just for the sake of building profit. We we're are
+[14:06] covering our costs. Um, but we're here to serve our membership. And so if they want to do research instead of, you know, every member doing that same
+[14:15] research, you know, independently and not talking to each other, you know, we're able to bring together um those
+[14:23] specialists and those experts in the industry to say, can we work on this together? Come up with one solution, have some standardization, have
+[14:30] alignment in the industry. Because in the end of the day, when you have standardization and you have alignment amongst a fleet, it's going to save everyone money in the long run, right?
+[14:40] If everyone is designing a little bit differently or tweaking a little bit differently, then you're really, you know, making changes, which is fine and
+[14:49] we all want to innovate and change. But if you're doing it all in isolation, you may not be getting the best product. But bringing all those brilliant people
+[14:56] together and having those conversations and in an open environment, it really helps to drive innovation. So for us, that's what we're looking for. We have a
+[15:04] collaboration model that's been working for 40 years. So, it's it's not something that, you know, we take lightly. It's it's the bread and butter of our business, but it's also what
+[15:13] we're passionate about and our staff are very passionate about it and they're great collaborators. Collaboration is not an easy thing to do. Uh it is it
+[15:22] takes a lot of patience. Uh we work in many jurisdictions across the world, international borders. So, there's, you know, things that we have to know and
+[15:30] things that we have to do to make sure that we're doing everything correctly.
+[15:33] Um just in terms of export controls and whatnot. But when we do bring everyone together, there is so much more value that return on investment. If one person
+[15:41] is putting $1 in, another person is putting another dollar in, you know, their return on investment is leveraged so many times over. And so that's the real, you know, advantage and value of Kexus.
+[15:50] Nice. Yeah. I I I think I think collaboration is so important because I
+[15:58] was I was visiting uh a nuclear site uh in in in a part of a world where the
+[16:05] they're very specialized reactors and there's there's one of a kind type of reactor where no one else has these reactors. there uh there a technology
+[16:14] which is uh heavy water moderated but light water cool and the whole configuration is so unique and one one thing one challenge that I
+[16:23] heard was that they're like we wish we had a reactor type that other people have across the world because there's so
+[16:30] much oper operating experience there's so much opex there's so many lessons learned which are being transferred at all times and um that company just felt as though
+[16:40] they were a bit disadvantaged when it came to that reactor type. So, it just goes to show like for me it was a realization that wow like collaboration
+[16:48] is important. Um it's not just having the best technology or the latest gadget. It's about hey how has other
+[16:56] people's experience been operating that how can we save costs what research is ongoing and leveraging right I guess leverage
+[17:04] leveraging is is is very important and you know you you really struck a core there because that operating experience
+[17:10] those lessons learned are gold right um if someone has experienced an issue a problem and they've resolved it there is
+[17:18] a solution out there so the person that now is experiencing that maybe same problem or same issue. They don't have to think about reinventing the wheel.
+[17:28] They can go, you know, in in Kexus space, we have a community, right? We have an operating experience database with over 46,000 pieces of, you know,
+[17:37] information, data, events that they can, you know, look into at any time and in data mine and say, you know, did anybody have a problem in this area? And and
+[17:45] that maybe a solution will pop up. So there is a lot of um you know opportunities for our members to
+[17:52] leverage that knowledge. Knowledge is the key. Um and sharing that knowledge is very important. Um I think that is really the whole reason why you know
+[18:01] after we had our nuclear incidents in the in the 70s you know Wano was formed right it was because we weren't sharing
+[18:08] right or the the nuclear industry wasn't sharing properly. And so they want they they they understood the importance of that sharing process. And so Kexus is
+[18:17] based on that learning and we do this constantly. We have a weekly screening meeting. So if there's any event across the world that has taken place all of
+[18:25] our members including our suppliers. So suppliers play a big role in this as well and and a big role in connects. We have a supplier participant program.
+[18:33] They all get on a call on a weekly basis and share and talk about the events that have happened in the industry over the past week. And this is not just Canada.
+[18:40] This is international. So, it's really important to make sure that we're, you know, listening to what's happening in the industry and taking action if we
+[18:48] need to, but also if there's a question that somebody has in one of our memberships, then they can post a question. We have a question and answer
+[18:55] um a kind of a a chat room that they can go into and say, "Hey, you know, I'm having a problem with pump, you know,
+[19:03] XYZ, and does anyone else have have this type of pump and have you experienced this type of problem?" and we'll get responses from our other um utility
+[19:12] stations or maybe a supplier. So, you know, we do um really take pride in allowing all of our members to have that
+[19:19] sharing opportunity to really learn from each other. And, you know, I think that's really important and and one of the basic principles of of Kexus.
+[19:28] No, that's really that's really interesting. I think like having that pulse on what's going on across the world at all times super important. I was just at uh Fukushima uh last week.
+[19:39] Oh wow.
+[19:39] And I was standing in front of the units and we learned about how that incident happened. It was just
+[19:46] um there's an element of negligence but there's also uh this uh this mindset
+[19:53] that hey there are no there there are no errors and this technology is bulletproof. However, I think the whole world learned so much from
+[20:01] that incident right like utilities from across the world.
+[20:04] Oh yeah. were just like significantly like way better better off because they they learned about those
+[20:12] vulnerabilities. So, you know, you were in the industry during Fukushima. How was that like that those lessons learned being shared?
+[20:18] Yeah. Know well um so I think Fukushima obviously uh you know we never want to repeat anything like that again. Um but like you said if we don't learn from
+[20:26] those types of mistakes or events then we you know we're not doing ourselves justice. And so the findings that came
+[20:34] out of Fukushima, the investigations that came out of Fukushima did result in many design changes for all of the stations across the world um including
+[20:41] the the Kandu fleet. And I know um you know Kexus was very deeply involved in making sure that those um design changes
+[20:51] were implemented across and shared. uh you know we had projects, we had um forums where we had uh workshops just to
+[20:59] make sure everyone was on the same page and was sharing you know these are the types of things that we're doing it and and they were mandated not only by the regulator but you know by by industry
+[21:07] itself they wanted to make sure that their plants are as safe as possible.
+[21:11] The the public wanted to to make sure that you know they're not vulnerable to anything as well. So there are many layers of changes that happen but
+[21:18] definitely you know having this collaborative framework already in existence when those types of events happen even co you know co it wasn't a
+[21:27] nuclear event but it was a world pandemic and it affected all of us so our nuclear stations were also affected
+[21:34] as soon as COVID hit we also at Kexus stood up you know daily calls with our utility members say how are you handling this how are people coming to your
+[21:42] station and we have to operate these reactors still people still have to come that everybody was scared to leave their house, right? Or they weren't allowed to leave and and so the nuclear industry
+[21:50] again had to really band together both domestically and internationally and learn from each other and say, "Okay, well, this is working in my station. You know, maybe you should implement this
+[21:58] here." So, you know, it's it's not just nuclear events. It's it's really any event. Um, you know, you just have to make sure that we're sharing properly and we're learning from those um
+[22:07] opportunities that, you know, that are put in front of us. I definitely think Kexus is um has such a unique value
+[22:14] proposition in the industry and it's uh it's phenomenal to kind of hear hear these um you know you synthesize the the
+[22:23] value proposition. Uh so I really enjoyed this discussion. Is there any last message that you'd like to leave with the audience?
+[22:29] Um I would say our maybe our last message would be that even though we're rebranded uh to Kexus, it doesn't mean that we're forgetting where we're coming
+[22:37] from. We have a 40-year legacy that we're very much proud of and we want to continue. We are supporting our can do
+[22:44] fleet members every day with our research, with our projects, with our peer groups and workshops and we will continue to do so. That is our main
+[22:52] focus. But we are also looking at supporting, you know, new advanced technologies and we will continue to do that as well. And so it's exciting time.
+[23:00] We're here to collaborate. We're here to help and um I think we can all move forward and actually have excellence through collaboration and and we're here to do that for you.
+[23:09] Well, that was a great message to end things off with. If you want if you'd like to learn more about Kexus, you can find more information about them in the
+[23:16] description below. And also, if you'd like to connect with Sonia, I'll have her uh LinkedIn in the bio below as well. So, if you want to reach out to
+[23:23] her, you can do that. Um so, uh appreciate you guys joining for this discussion and uh take care. Till next time. Bye.

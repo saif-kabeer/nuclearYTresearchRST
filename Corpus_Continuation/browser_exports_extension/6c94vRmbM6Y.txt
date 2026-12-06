@@ -1,0 +1,194 @@
+YouTube transcript
+Video ID: 6c94vRmbM6Y
+Language: en
+Captions: YouTube transcript panel
+Retrieved with: YouTube transcript panel in the browser (caption API rate-limited)
+Tracks: transcript panel
+
+[0:00] I'm going to show you something doubly misleading imagine that this tube represents all the energy Humanity used
+[0:07] in 2023 so that's electricity but also energy used in transport heating industry everything where did that
+[0:17] energy come from well the largest chunk was supplied by oil contributing 35.6% of total energy demand next coal
+[0:25] which contributed 29.7% and then gas natural gas which supplied
+[0:32] 26.2% of energy demand okay Hydro power contributed 2.8%
+[0:40] nuclear 1.8 and solar wind and all Renewables contributed
+[0:49] 3.9% so all Renewables together contributed
+[0:56] 6.7% of our energy and nuclear another 1.8 so just 8.5% of global energy in 2023 was
+[1:05] supplied by low carbon clean sources oh dear this is extremely bad
+[1:13] news because the vast majority of our carbon emissions are associated with our use of energy so if we want the world to
+[1:21] get to net zero emissions we need to get the percentage of clean energy from 8.5 to well 100 it doesn't seem possible
+[1:31] does it all our efforts to date and just 8.5% of our energy is clean in fact we can illustrate the scale of the problem with a simple calculation let's imagine
+[1:40] that we want to get all our energy from wind power a large onshore wind turbine produces three megawatts of power that's
+[1:47] its maximum power output at a given time over a year with some windy conditions but also some still conditions a
+[1:54] reasonable estimate for how much energy that will generate is about 6 gwatt hours last year the world used approximately
+[2:03] 180,000 terawatt hours of energy so 180 million gwatt hours if we divide that
+[2:10] number by the energy supplied by a wind turbine in a year we find that we would need approximately 30 million wind
+[2:18] turbines to supply the world's energy if you assume that each turbine needs 30 acres of land that would imply an area
+[2:25] of 900 million acres for our energy Supply that's roughly the area of land used for agriculture in the United
+[2:33] States a similar estimate for solar power assuming average conditions in the mid latitudes requires a little under 200 million acres of land to generate
+[2:42] the world's energy Supply obviously these are very broad estimates I have assumed one type of onshore wind turbine I've assumed one set of conditions for
+[2:51] the weather and as a retired engineer called Steve is writing in the comments right now I've also neglected the primary downside of Renewables their
+[3:00] intermittency the sun doesn't always shine and the wind doesn't always blow which means you need to build more Renewables than this simple estimate
+[3:07] implies if not using any kind of storage you might need five times as many wind turbines to guarantee power or with
+[3:15] large scale storage like batteries maybe twice as many let's be optimistic and say you only need 60 million wind
+[3:23] turbines to power the world could you theoretically build this many Renewables
+[3:29] yeah is anybody going to absolutely not no but what if I told you you don't need
+[3:36] to in fact you could power the world with clean energy in fact just with Renewables with nothing like this outlay
+[3:46] of space and money up to a point and it's because of this imagine that you
+[3:52] want to get light from a light bulb well that energy in the form of light is initially stored as energy in a fuel
+[4:01] let's say for the sake of argument coal that energy in the coal is referred to as the primary energy you then burn the
+[4:08] coal in a power plant to generate electricity but you don't get all of the energy trapped in the coal as electricity you lose some of it mostly
+[4:17] as heat then you have your electricity which is what we call secondary energy which needs to be transmitted to you in your home that also has losses
+[4:26] associated with it though nowhere near as much and then in your home you have electricity to supply to the bulb what
+[4:33] we call final energy but you don't perfectly convert final energy into useful energy in this case light from
+[4:41] the bulb in fact an old bulb like this actually converts most of the energy Supply to it into heat rather than light
+[4:48] so at every stage from primary energy to useful energy the thing we actually care about you experience energy losses in
+[4:57] the case of coal about 2/3 of primary energy is wasted as heat transmission losses tend to be about 5% and an old
+[5:05] bulb like this loses 95% of its energy as heat in other words for every thousand units of primary energy as coal
+[5:12] you only get 15 units of useful energy as light but what if instead of burning coal you generated electricity via a
+[5:22] wind turbine in this case you're not burning a fuel so there is no primary energy I mean technically it's the
+[5:29] kinetic energy of the atmosphere but you don't have to supply that so you just start with your electrical energy which
+[5:36] then experiences transmission losses as it's transmitted to you in your home and then losses again in the bulb going from final energy to useful energy but for
+[5:45] every thousand units of energy that enter the system you end up with over 47
+[5:52] units of useful energy so this tube represented the primary energy used by the world in 201 23 but as we have seen
+[6:02] comparing electricity generated by Renewables and nuclear with that generated by burning a fuel is misleading because a lot of the primary
+[6:10] energy in the fuel is just wasted if you crudely account for this thermal inefficiency with What's called the
+[6:17] substitution method you find that the world actually got 13.8% of its energy from Renewables and
+[6:25] another 4% from nuclear so in total 17.8% of global energy came from low
+[6:33] carbon sources almost exactly double what I previously said so if we want to get to 100% clean energy we're actually starting from a higher Baseline than we
+[6:42] thought or equivalently we need to generate less energy than we thought but hold on because this graph was doubly
+[6:49] misleading and here's why only 20% of final energy demand is in the form of electricity 30% is transport and about
+[6:59] 50% % is Heating in one form or another so far we've just talked about electricity because it's really easy to
+[7:08] generate clean electricity but it's the smallest part of the pie if you want to use only clean energy you need to work
+[7:16] out how to move things and heat things cleanly how do you do that well with some notable exceptions you Electrify
+[7:25] those things if you make something run on electricity then you can get that electricity from from clean sources but that's not all consider powering a car
+[7:34] most cars at the moment get their primary energy from oil which needs to be extracted refined into gasoline with
+[7:42] energy losses transported to the pump with some energy losses and then burned in the car with energy losses for a gas
+[7:49] powerered car in North America of the Thousand units of primary energy is crude oil approximately
+[7:57] 830 make it to the tank in the form of gasoline which is honestly incredible that's like a modern Miracle anyway
+[8:06] unfortunately the car only translates final energy into useful energy as motion with
+[8:13] 25% efficiency most of the losses there is heat in the engine so for every thousand units of primary energy you get
+[8:21] about 210 units of useful energy by comparison a car with an electric motor
+[8:28] converts five energy in the form of electricity into useful energy with an efficiency of about
+[8:35] 90% 70% if you don't have regenerative braking so with transmission losses being about 5% for every th000 units of
+[8:44] electrical energy you get between 665 and 855 units of useful energy of course
+[8:52] if you burn fuel to generate your electricity the efficiency is lower but analysis on Yale climate connections estimates that on average in the US an
+[9:00] EV uses a bit less than half the energy of a gasoline powered vehicle in states with clean grids it's much less and
+[9:08] before anybody says it yes it takes more energy and so more emissions to build an EV but analysis shows that the lifetime
+[9:15] environmental impact is much lower less than half the emissions of a gasoline car in the US and even lower in places with cleaner grids in general if you
+[9:24] Electrify a form of Transport not only can you make it run on clean energy you also require less energy to make it run
+[9:33] it's more efficient like replacing a filament bulb with an LED you are just reducing the energy losses going from
+[9:40] your primary energy to useful energy reducing the amount of energy you actually need to supply this is also the
+[9:49] case in heating especially if you're heating a building air source heat pumps have efficiencies of over 100% because
+[9:57] they extract useful energy from the surrounding air that's how they work so it actually doesn't matter how efficient your gas boiler is it's not going to
+[10:05] have an efficiency of above 100% an electrified world is an energy efficient world that requires less primary energy
+[10:12] to accomplish the same tasks and because transport and heating are such huge shares of all energy use that has
+[10:20] enormous implications for Global energy demand a study in 2021 crudely estimated that efficiency improvements from
+[10:28] electrifying Heating and transports would reduce Global energy Demand by 40% Hannah Richie has a neat write up of it
+[10:35] on her substack she has problems with it as do I a surprising additional reduction in final energy Demand by the way comes from international shipping
+[10:44] 40% of international bulk Freight is just moving coal oil and gas somewhere else to be burned so in a world with a
+[10:53] clean energy mix 40% of international Freight just doesn't happen any more in short if we replace our current Energy
+[11:02] System with a clean electrified system we don't need to fill this tube we need
+[11:08] to fill maybe this one we need to supply less energy than we currently do and
+[11:15] we're already supplying a decent fraction of what we actually need from clean sources you won't need 60 million
+[11:23] wind turbines the problem is half the size and of course in the real world you have a combination of energy sources
+[11:31] like wind but also solar Hydro geothermal and nuclear that compensate for each other's weaknesses it's a large number of Renewables still but it's
+[11:40] absolutely achievable except there are two huge problems standing in the way of powering the
+[11:48] world with just clean energy firstly not everything can be made to run on electricity Aviation for example current
+[11:56] technology only allows for the shortest distance flights to be electrified same goes for international shipping and
+[12:03] there are plenty of industrial processes that require high energy densities like for example cement kills and for the
+[12:10] time being these use cases and others require burning a fuel making that fuel clean is not an impossible obstacle to
+[12:18] overcome it's possible to grow carbon neutral biofuels though whether this is possible at scale remains to be seen and many industrial processors are also
+[12:26] looking to Green hydrogen as their fuel that's hydrogen produced by electrolysis of water powered by Clean electricity
+[12:33] definitely viable at scale for certain applications but the second problem is much much bigger this is how much
+[12:42] primary energy we needed in 2023 this is how much primary energy we needed in
+[12:49] 1965 the world has an ever increasing appetite for energy about 1 to 2% growth
+[12:58] in primary energy demand per year and to be clear this incredible rise in our use of energy has made the modern world
+[13:06] possible it has improved living conditions raised life expectancies around the world but if we're talking about transitioning to a 100% clean
+[13:14] energy system we have to account for the fact that demand for useful energy in that system will increase as that
+[13:22] transition is happening but also as systems get more efficient historically people have just started using those systems more often in what's called a
+[13:30] rebound effect historically this has been a 10 to 30% increase in demand for useful energy so on the one hand
+[13:39] electrifying systems reduces the amount of primary energy we need to supply but on the other hand growth increases the
+[13:46] amount of useful energy we need to supply which one of these factors will win well before I tell you though I can
+[13:54] only do this job thanks to the support of my patrons so I just wanted to take a moment to say massive thank you to them you can see some of their lovely names
+[14:01] on the screen right now if you would like to help me make more videos but also get exclusive extra content every month including a behind the scenes Vlog
+[14:09] here's a sneak peek of that and at producer tier and hire vote on a video topic a month you can sign up at patron.com
+[14:16] Ox Fizz TI start at just $3 a month and I'm not exaggerating when I say I couldn't do this job without the support
+[14:23] of my patrons so thank you with a special thank you to Damian Paul Mosa and Alan G now back to those two factors
+[14:32] which will win efficiency gains or growth well last month the UK climate change committee published their seventh
+[14:40] carbon budget this is advice written by an independent Committee of experts established by the 2008 climate change
+[14:47] act that's given to the government to help them get to their target of Net Zero by 2050 there's lots of interesting
+[14:54] stuff in this report notably it slashed the estimated cost of getting the UK to Net Zero by 75% since the last report in
+[15:03] 2020 but um that's not what we're talking about here I'm want to talk about this graph this shows the approximate flow of energy in the
+[15:10] current Energy System in the UK and what a clean energy system might look like in 2050 let's look at the big numbers today
+[15:18] we need 1,859 terawatt hours of primary energy which we convert into about 900 tatt
+[15:26] hours of useful energy compare that to the clean system which they estimate starts with
+[15:33] 1,249 tratt hours of primary energy which becomes 1,000 tatt hours of useful
+[15:40] energy so there's over 10% growth in useful energy demand but efficiency gains reduce the amount of primary
+[15:48] energy required by a third so the efficiency gains win out overgrowth by 2050 and the way this is done is largely
+[15:56] through electrification final energy in buildings industry and surface transport is overwhelmingly supplied by renewable
+[16:04] sources notably offshore wind the overall amount of electrical energy supplied is more than double what it is
+[16:11] today but overall final energy is much lower because of decreased energy losses
+[16:18] this was the case for the UK so an advanced economy not experiencing rapid growth it will not be the case for India
+[16:27] or Vietnam where primary energy demand will increase but the global transition
+[16:34] to a clean energy system will require far less clean energy capacity than simply looking at the growth in present
+[16:42] day energy demand implies even with the increase in demand in useful energy that will come I don't see the amount of
+[16:50] primary energy that we will need to supply in the midcentury to a clean power system being significantly larger
+[16:57] than what we Supply today day and over the past 60 years while energy demand has quadrupled the share of clean energy
+[17:05] in that mix has tripled as the world increasingly electrifies Heating and transport and continues to decarbonize
+[17:12] power maybe reaching 50% Renewable Power by 2030 this share of clean energy will increase faster and faster getting to a
+[17:21] clean energy system is going to be easier than it looks but we cannot get too optimistic here right now we are
+[17:28] burn more coal oil and gas than any time in human history and at the moment it is predicted that coal and gas demand will
+[17:37] Plateau but maybe not fall by 2030 while PE oil predicting that's like a Fool's errand I mean honestly who knows the Ia
+[17:46] think maybe before 2030 and what matters is the total emissions from burning those fuels we can't get wrapped up in the clean energy percentage it's the
+[17:54] absolute terms the absolute emissions from burning those fuels that matter and that we need to bring down but as I say
+[18:01] in a world where primary energy consumption is not really growing and clean energy systems are increasingly
+[18:08] cost competitive an increased share of clean energy in the overall system will reflect a decrease in the amount of fuel
+[18:16] we are burning but that clean energy percentage can't get to 100 if you look closely at this graph from the UK
+[18:24] climate change committee you'll see that not everything is running on clean electricity notably Aviation and shipping still requires oil hydrogen is
+[18:33] burned in some applications in industry and some gas is still burned for various purposes including generating electricity they've papered over that
+[18:41] and made net emissions zero with a not insignificant amount of carbon capture in any serious model of the energy
+[18:49] transition a small percentage of all energy is still not clean there are simply technological limitations to what
+[18:56] we can Electrify or make run on a clean fuel like green hydrogen we'll get to 50% clean energy easily 75% sure 90%
+[19:07] probably but that last Hurdle from 90% to 100% it isn't going to happen and that's okay as long as you have a plan
+[19:16] to account for to compensate for the emissions of that small percentage of dirty energy after all it's net zero
+[19:24] emissions not zero emissions though obviously obviously the smaller the percentage of dirty energy you have to worry about the easier your job doing
+[19:33] that is because our tools for compensating for emissions are limited there will almost certainly be some use
+[19:41] of carbon capture and storage overwhelmingly at the point where a fuel is burned like in a cement plant for
+[19:48] example but other tools are more low Tech notably improving carbon uptake by the natural world protecting forests and
+[19:56] wetlands planting new trees and M Groves which of course has the added benefit of protecting biodiversity but I cannot
+[20:03] stress enough offsetting emissions is not a viable route to Net Zero until you have overwhelmingly decarbonized your
+[20:12] Energy System we are not going to plant enough trees or suck enough carbon out of the air to offset an 80% dirty Energy
+[20:20] System a 5% system maybe even a 10% system sure it's for this reason that some gas is still burned in the high
+[20:28] pathetical 2050 clean grid for the UK not because it's impossible to get to a 100% Renewables grid many academic
+[20:37] Studies have shown this to be possible but because a 98% clean grid is much more feasible and cheaper rather than
+[20:46] having enough battery storage to see you through a monthl long period with no wind and no sunlight build enough to get you through 2 weeks those extra two
+[20:53] weeks a year with limited use of gas power plants if you capture their emissions in some way achieves the same end result for Less at least based on
+[21:02] current technology this is something shown in this hypothetical UK 2030 Grid gas kicks in for less than 2% of the
+[21:08] time in the darkest windfree days compensating for such limited emissions is definitely feasible but again we
+[21:17] cannot do this at scale we can't keep doing what we are doing and just capture the carbon it's not feasible it's not
+[21:24] going to happen so you are not going to power the world on 100% clean energy not because Renewables and nuclear aren't up
+[21:32] to the task they can absolutely generate enough energy especially if you consider the massive efficiency gains that electrification brings you're not going
+[21:40] to do it because there are certain specific applications that require high energy densities and based on current Technologies it is just not feasible to
+[21:49] Electrify those applications or make them run on a clean fuel and that's okay up to a point as long as you have a plan
+[21:58] and if you want to be part of the road to nearly 100% clean energy there's an obvious way to do that if you can
+[22:05] Electrify processes in your life even if your electricity mix is not particularly clean if you Electrify the way that you move yourself around and the way that
+[22:14] you heat your house again if you can then you are reducing the amount of primary energy required and reducing our
+[22:22] Reliance on dirty energy once the world works out how to price electricity in Renewables dominate at grid properly and
+[22:30] so electrified systems become massively cost competitive you will see this tube fill up and it's going to be quicker
+[22:37] than you think I just hope it's quick enough of course another way that you can be part of the journey to nearly
+[22:44] 100% clean energy is working in the field of electrification so installing and maintaining electrified systems or
+[22:53] even inventing new ones doing that requires specialist knowledge such as how circuits work if you would like to learn the physics of electricity then an
+[23:01] excellent place to do that is with this course on circuits which you can access for free with this video's sponsor brilliant is an app offering thousands
+[23:09] of interactive lessons and subjects across math science and computer science their course on circuits assumes no prior knowledge and is broken down into
+[23:17] bite-sized chunks ideal to do in a few minutes each day on your phone building an effective learning habit all of their
+[23:24] courses are this interactive they're designed by an award-winning team of researchers and teachers from Google MIT
+[23:31] Stanford lots of places because Interactive Learning has been shown to be effective learning where you solve
+[23:38] problems as you're introduced to New Concepts has been shown to be six times more effective than just watching lectures and of course if you would
+[23:46] rather learn about data visualization AI or calculus they have you covered with a huge library of courses either to learn
+[23:53] in self-directed study or to support learning in the classroom something I definitely would have done at University to get access to everything brilliant
+[24:02] has to offer head to brilliant.org Simon Clark which is linked in the description and in the QR code on screen right now
+[24:09] and if you find that the 30 days you get there aren't quite enough for you you can also use that link to get a 20% discount on an annual subscription that
+[24:18] link again brilliant.org Simon Clark thank you so much for watching the video I hope that you enjoyed it I cannot wait to see my arguments be misrepresented in
+[24:27] the comments over and over again if you did like the video please do the YouTube pleasantries drop it a like share it with somebody subscribe to the channel if you're not already and if you'd like
+[24:34] to watch something else from me then here's two videos I prepared earlier that just needs me to say thank you again for watching and I'll see you in
+[24:42] the next one

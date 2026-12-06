@@ -1,0 +1,5 @@
+decision: Not eligible
+scientist: none (the guest is named only as 'Katherine', first name only, so she cannot be verified; see record 329)
+identity_basis: captions
+field_stated_in_captions: 'a sort of classic nuclear energy fision person' (B42); 'not a fusion scientist', works in nuclear (B51)
+evidence_block: B25 Katherine says wind, solar, geothermal and nuclear are all magnitudes safer than fossils per terawatt hour and that 'nuclear is safe'.

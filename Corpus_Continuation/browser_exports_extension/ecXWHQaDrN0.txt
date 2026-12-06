@@ -1,0 +1,766 @@
+YouTube transcript
+Video ID: ecXWHQaDrN0
+Language: en
+Captions: auto-generated
+Retrieved with: youtube-transcript-api (caption track, not the browser transcript panel)
+Tracks: en(asr)
+
+[0:01] [music]
+[0:06] [music]
+[0:13] [music]
+[0:22] >> I have been afraid
+[0:24] >> [music]
+[0:25] >> to make this story.
+[0:29] The story of history's most famous
+[0:31] radiological accident.
+[0:37] I've been avoiding it for years because
+[0:40] I knew just how much time and effort it
+[0:42] was going to take to tell this story
+[0:44] correctly and accurately.
+[0:48] But after reading through 546 pages of
+[0:52] material and taking 28 [music] pages of
+[0:54] notes, I am not afraid of this story. I
+[0:58] am furious
+[0:59] >> [music]
+[0:59] >> about it.
+[1:03] What you're about to hear is not the
+[1:05] simple retelling of Hisashi Ouchi and
+[1:07] the Tokaimura criticality accident.
+[1:08] [music]
+[1:09] You can find that anywhere. No,
+[1:11] this is the real story of how history's
+[1:15] last criticality accident became nuclear
+[1:19] misinformation.
+[1:23] >> [music]
+[1:34] [music]
+[1:42] >> Japan is a beautiful country, full of
+[1:44] history, brimming with culture, and
+[1:46] populated by a hardworking industrious
+[1:49] people, perhaps to a fault.
+[1:51] If Japan lacks anything, geopolitically
+[1:53] speaking, it's energy.
+[1:56] Unlike energy-rich countries like the
+[1:57] United States or Russia, the island is
+[2:00] relatively bare and has to import around
+[2:02] 90% of its energy from other countries.
+[2:05] It's not surprising then that despite
+[2:07] Japan's complicated history with the
+[2:09] splitting of atoms, it is one of the
+[2:10] world's top nuclear energy producers.
+[2:13] Nuclear in Japan is a solid source of
+[2:15] energy security whose share has
+[2:17] fluctuated before Fukushima between 20
+[2:20] and 30%.
+[2:21] Japan has long sought to take this
+[2:23] security one step further by
+[2:24] implementing what is called a closed
+[2:26] nuclear fuel cycle.
+[2:28] >> [music]
+[2:28] >> Instead of disposing of spent fuel in
+[2:30] interim dry cask storage or deep
+[2:32] geological repositories, it's one of the
+[2:34] very few countries with the capacity to
+[2:36] close the loop to reprocess spent fuel
+[2:38] for further use via chemical [music] and
+[2:40] nuclear processing facilities.
+[2:42] This infrastructure remains today,
+[2:44] despite history's most famous
+[2:46] criticality accident happening at one of
+[2:49] these very facilities.
+[2:52] Japan, September 30th, 1999. Tokaimura,
+[2:56] [music] a large village 120 km northeast
+[2:59] of Tokyo.
+[3:00] The JCO uranium conversion facility.
+[3:03] Inside one of three conversion buildings
+[3:05] at JCO, three men were preparing to
+[3:07] purify a solution of enriched uranium
+[3:09] using chemicals, agitation, and
+[3:11] precipitation to do so. The fuel that
+[3:13] goes into most nuclear reactors contains
+[3:15] around 3 to 5% fissile uranium 235.
+[3:19] On this day, the men were handling an
+[3:21] 18.8% [music]
+[3:23] solution for an experimental reactor, a
+[3:25] concentration with enough nuclear
+[3:27] material that it necessitates multiple
+[3:29] steps to ensure that the liquid can
+[3:30] never be arranged into a state where a
+[3:32] self-sustaining nuclear reaction,
+[3:35] criticality, can be achieved.
+[3:37] JCO facility technicians Hisashi Ouchi,
+[3:40] Masatosh Inohara, and Yutaka Yokokawa
+[3:43] were rushing to finish a special batch
+[3:45] of fuel.
+[3:46] Ouchi, usually denoted as worker A in
+[3:48] the many reports that would follow, had
+[3:50] never been in this building [music]
+[3:51] before.
+[3:53] He and his colleagues were pressured to
+[3:54] hurry out fuel via a new procedure for
+[3:56] the experimental Joyo fast reactor. But,
+[4:00] it was the first time either Ouchi or
+[4:02] Shinohara were following this new
+[4:03] process.
+[4:05] It should save a lot of time. Instead of
+[4:08] dissolving uranium in a large tank,
+[4:10] moving it through multiple specially
+[4:12] shaped columns, and having those columns
+[4:14] slowly dole out the mixture to a
+[4:16] precipitation tank where the purified
+[4:18] uranium could fall out and be [music]
+[4:19] separated, the most recently approved
+[4:21] procedure was now to mix significantly
+[4:23] enriched uranium liquid in a simple
+[4:26] stainless steel bucket and pour it
+[4:28] directly into the tank.
+[4:30] The day before, on September 29th,
+[4:32] workers had already poured four batches
+[4:34] of liquid into the tank this way.
+[4:37] The steel bucket and the direct pour
+[4:39] method worked fine.
+[4:41] The batches that Ouchi and Shinohara
+[4:43] were now adding to the tank were 2.5 kg
+[4:46] of uranium solution each.
+[4:48] However, this was not the limit for
+[4:51] batches. This was the mass limit for the
+[4:54] entire tank, and on September [music]
+[4:57] 30th, it was already 300% over that
+[5:00] limit. But, Ouchi and his colleagues
+[5:02] didn't know that. Workload was high.
+[5:05] Financial pressure was on.
+[5:06] >> [music]
+[5:07] >> None of the workers that day were
+[5:08] thinking about the dangers of pouring so
+[5:10] much nearly weapons-usable uranium into
+[5:13] a single vessel because no one had
+[5:14] explained to them what criticality
+[5:16] safety even was.
+[5:18] Why?
+[5:19] Because the operator and regulator
+[5:21] believed that a criticality accident was
+[5:23] impossible at this type of facility, and
+[5:26] in Japan, periodic inspection during
+[5:28] operation seemed not to be a legal
+[5:30] requirement.
+[5:32] And then, this Titanic
+[5:34] >> [music]
+[5:34] >> hit the iceberg.
+[5:36] At 10:35 a.m., Masato Shinohara was
+[5:39] standing above the precipitation tank
+[5:41] with a seventh [music] bucket of
+[5:42] enriched uranium solution, which would
+[5:44] bring the total in the tank to 16 kg
+[5:47] instead [music] of two.
+[5:49] Hisashi Ouchi was standing with the
+[5:51] funnel and Yutaka Yokokawa was sitting
+[5:53] at a desk 4 m away.
+[5:55] This short distance would end up saving
+[5:58] his life.
+[5:59] The moment the seventh bucket was
+[6:00] poured, the men reported blue-white
+[6:02] flashes, a shockwave, and sounds they
+[6:04] had never heard before. Radiation alarms
+[6:07] on the ceiling were blaring.
+[6:09] "RUN FOR YOUR LIVES!" YOKOKAWA SHOUTED.
+[6:12] Within just minutes of escaping to the
+[6:14] nearby changing room, Hisashi vomited
+[6:17] and lost consciousness.
+[6:22] In nuclear science, criticality is the
+[6:24] term for when the number of neutrons
+[6:26] produced by the [music] splitting of
+[6:27] atoms, fission, equals or exceeds the
+[6:30] number of neutrons lost in some material
+[6:32] or machine. In each case, the reaction
+[6:35] is self-sustaining, but the conditions
+[6:36] matter. In a nuclear reactor,
+[6:38] criticality is basically [music] one.
+[6:41] For each fission event, there is on
+[6:43] average an additional fission event.
+[6:45] This is a controlled release of energy.
+[6:47] In a nuclear bomb, criticality is much
+[6:49] higher than one, and this exponential
+[6:51] increase in fissions releases the power
+[6:53] of the atom almost instantaneously.
+[6:56] That's how a butterfly's weight of mass
+[6:58] converted directly into energy killed
+[7:01] 140,000 [music] people in Hiroshima.
+[7:04] The first critical reaction assembled by
+[7:06] humans happened in a squash court
+[7:08] underneath the stands of Stagg Field at
+[7:10] the University of Chicago on December
+[7:12] 2nd, 1942. [music]
+[7:14] The first critical arrangement of
+[7:16] uranium on Earth that we know of,
+[7:18] however, happened at least 2 billion
+[7:20] years ago in the Oklo deposit in Gabon,
+[7:23] West Africa.
+[7:25] But if nuclear power and weapons is all
+[7:26] about ensuring criticality, actually
+[7:28] working with and handling nuclear
+[7:30] material is all about preventing it.
+[7:32] There are nine different ways to control
+[7:34] criticality.
+[7:36] One, through mass and volume. More
+[7:38] neutrons escape from smaller amounts of
+[7:40] material.
+[7:41] Two,
+[7:42] >> [music]
+[7:42] >> enrichment. The more fissile isotopes
+[7:44] you have, the less of it you can safely
+[7:46] bring together.
+[7:48] Three, [music] geometry and shape. If a
+[7:50] sphere is the best way to put the most
+[7:51] material between two points in every
+[7:53] direction, using shapes that promote
+[7:55] neutron leakage is safer.
+[7:58] Four, interaction and separation.
+[8:00] Neutrons are highly penetrating, so you
+[8:02] have to think about not just one fissile
+[8:04] object, but any fissile objects nearby.
+[8:07] Five, moderation.
+[8:09] Like needing a certain velocity to best
+[8:11] sink a golf putt without skipping over
+[8:13] the hole, certain materials in the
+[8:14] presence of fissile ones can make a
+[8:16] chain reaction more likely to happen by
+[8:18] slowing neutrons down.
+[8:20] Because they contain water, even human
+[8:22] bodies are good at this.
+[8:24] Six, [music] reflection. If too many
+[8:26] neutrons are leaking from a volume to
+[8:28] make it critical, reflecting those
+[8:30] neutrons back into the volume can make
+[8:32] up the difference. It's the reflector
+[8:34] that caused [music] history's first
+[8:35] criticality accident at Los Alamos in
+[8:37] 1945.
+[8:39] Seven, concentration and density.
+[8:42] Closely related to mass, volume, and
+[8:44] enrichment, the higher the density of
+[8:45] fissionable atoms in some solid or
+[8:47] liquid, the more likely [music] it is to
+[8:49] go critical.
+[8:50] Eight, neutron poisons. You can have a
+[8:53] critical assembly under control if you
+[8:55] artificially decrease the number of
+[8:56] neutrons available in a volume. This is
+[8:59] what neutron absorbing materials in
+[9:01] reactor control rods are for.
+[9:03] Finally, nine, heterogeneity. A safe
+[9:06] mixture of material can be made unsafe
+[9:09] if how it is spread out has changed.
+[9:12] This is how Cecil Kelly died after a
+[9:14] liquid mixture of plutonium was spun up
+[9:17] by a machine.
+[9:18] In the nuclear industry, there are many
+[9:20] practical applications of all these
+[9:22] interrelated factors.
+[9:23] In this figure here, for example, you
+[9:25] see containers on a wall with safe
+[9:27] geometry, spaced apart next [music] to a
+[9:29] passing technician who has a safe
+[9:31] boundary line he is following, and his
+[9:33] own container fitted into a cart that
+[9:35] specifically prevents it from being both
+[9:37] loaded with more material and placed too
+[9:39] close to other containers. There are
+[9:41] many, many more ways criticality [music]
+[9:43] can be safely controlled.
+[9:45] That is when the all too human desire to
+[9:48] make things as quick and as easy as
+[9:49] possible doesn't override them.
+[9:52] What went wrong when Masatoshi Shinohara
+[9:54] dumped the seventh [music] bucket of
+[9:56] uranium into the JCO precipitation tank?
+[9:59] He broke the mass limit with a highly
+[10:01] enriched material in liquid form in a
+[10:03] tank with unfavorable geometry and a
+[10:06] water jacket around it that absorbed
+[10:07] heat but also reflected neutrons.
+[10:10] All of this acted to greatly reduce the
+[10:12] effective critical mass of the uranium
+[10:14] mixture such that the instant these
+[10:16] failures came together
+[10:24] while Ouchi, Shinohara, and Yokokawa
+[10:26] were being rushed to a hospital in
+[10:28] Chiba, authorities were rushing in to
+[10:30] control the situation.
+[10:32] >> [music]
+[10:32] >> They were quickly stopped by radiation
+[10:34] rates 8,000 times higher than background
+[10:36] and even 6 hours after criticality
+[10:38] occurred, the neutron dose rate was
+[10:40] higher than that, meaning that not only
+[10:42] did something go critical, it [music]
+[10:44] was still critical. Oscillating over
+[10:47] time as liquid reacted, released energy,
+[10:49] and rearranged itself in the
+[10:51] precipitation tank. And the fact that
+[10:53] neutrons were being released was a
+[10:54] problem bigger than the building.
+[10:57] Electrically neutral and relatively
+[10:58] massive, neutrons are both the most
+[11:00] penetrative and most damaging of all
+[11:03] radiation. So, 4 and 1/2 hours after the
+[11:05] accident started, authorities started
+[11:07] evacuating residents within 350 m of the
+[11:10] plant. Thanks to the inverse square law,
+[11:13] this was more than enough.
+[11:15] But this was also Japan's first [music]
+[11:17] criticality accident, so authorities
+[11:20] overreacted.
+[11:21] 12 hours into the accident, the
+[11:23] evacuations and warnings were expanded.
+[11:25] 310,000
+[11:27] people [music] were ordered to remain
+[11:29] indoors, schools were closed, roads were
+[11:31] blocked, and trains [music] were
+[11:33] stopped. The governor of the prefecture
+[11:35] didn't know what kind of danger he was
+[11:37] dealing with, and so he also told
+[11:39] residents to avoid hospitals and
+[11:41] suspended the harvesting of crops.
+[11:43] Neutrons don't contaminate the
+[11:45] environment like a failed nuclear
+[11:46] reactor does,
+[11:48] >> [music]
+[11:48] >> and this confusion would have a similar,
+[11:50] though much smaller, economic and mental
+[11:52] health impact [music] as Fukushima a
+[11:54] decade later.
+[11:56] Back at the facility, experts realized
+[11:58] that the cooling water jacket around the
+[12:00] precipitation tank was likely acting as
+[12:02] a neutron reflector, and thus continuing
+[12:04] criticality. So, teams suited up and
+[12:06] prepared to drain the water. At 2:30
+[12:09] a.m. the next morning, October 1st,
+[12:11] success. To further decrease reactivity
+[12:14] at around 6:30 a.m., they used a fire
+[12:16] hose to pump boric [music] acid, a
+[12:18] neutron poison, into the tank.
+[12:20] Just a few minutes later, dose rates
+[12:22] were back below the detection limit.
+[12:24] >> [music]
+[12:24] >> The governor lifted shelter-in-place
+[12:26] advisories by that afternoon.
+[12:28] Unfortunately, the situation was not
+[12:31] over.
+[12:32] Fission reactions create fission
+[12:33] products like radioactive cesium and
+[12:36] iodine, and neutrons can activate, or
+[12:38] make radioactive, other materials. So,
+[12:41] the assembled task force placed
+[12:42] shielding like concrete [music] and sand
+[12:44] all around the building, and limited
+[12:46] their personal exposure by limiting the
+[12:48] amount of time they could [music] work
+[12:49] in the area. From beginning to end, the
+[12:52] radiological incident at the uranium
+[12:53] conversion building in Tokaimura lasted
+[12:56] about 20 hours. But for Hisashi Ouchi,
+[12:59] the disaster had just begun. The
+[13:02] 35-year-old technician was about to go
+[13:04] through 83 days of medical misery.
+[13:07] And partly because this was the first
+[13:09] time in history a radiation victim's
+[13:12] struggle was [music] being documented
+[13:13] widely and publicly in real time,
+[13:16] low-effort internet horror [music] slop
+[13:18] would eventually scrape up the details
+[13:20] of Ouchi's story and distort it [music]
+[13:22] into dangerous misinformation.
+[13:30] >> Normally I don't get on camera for these
+[13:32] kinds of videos.
+[13:33] That's because it's not about me. It's
+[13:36] about the history and the context and
+[13:38] storytelling and education. But in this
+[13:41] case I felt compelled to speak to you
+[13:43] directly because with this I am just so
+[13:47] disappointed.
+[13:48] Like any good nuclear enthusiast, I was
+[13:50] aware of Hisashi Ouchi and his death
+[13:53] well before making this piece. It was
+[13:55] always one of those not suitable for
+[13:57] work oddities on the internet. And
+[13:59] according to those oddities, what I'm
+[14:01] supposed to say next is that Hisashi
+[14:03] Ouchi was the most radioactive man in
+[14:05] history and that his doctors kept him
+[14:07] alive against his will and that his body
+[14:10] basically [music] disintegrated. Well,
+[14:13] only that last part is true. Hisashi
+[14:16] died after 83 days of intensive medical
+[14:18] care over which he lost all the white
+[14:20] blood cells in his body and all of the
+[14:22] skin on the front of his body fell off.
+[14:25] It's a [snorts] gruesome way to go,
+[14:27] which we've covered before, and I don't
+[14:30] feel like we need to indulge in it here.
+[14:32] Why I'm so disappointed in the modern
+[14:35] understanding of Ouchi's story is that
+[14:37] first of all, he was not the most
+[14:40] radioactive man in history. He died
+[14:42] after encountering around 20 sieverts
+[14:44] while Robert Peabody, who we've also
+[14:46] made a video on, died after encountering
+[14:49] over 100. More importantly though, Ouchi
+[14:52] was not kept alive by his doctors
+[14:54] against his will like some experiment in
+[14:57] human suffering. And this narrative
+[15:00] continues to warp people's ideas of
+[15:03] medical care and professionals, in my
+[15:05] opinion, to this day. Finally, almost
+[15:08] all of the photos, almost all of them,
+[15:10] you see associated with Ouchi are either
+[15:13] fake or not him. I know this because I
+[15:17] read the book.
+[15:19] This is the book A Slow Death. It was
+[15:21] compiled from an award-winning NHK TV
+[15:24] report on the accident. You can buy it
+[15:26] right now, or you can read it for free
+[15:28] using the link in the description. This
+[15:31] is the primary source, 141 pages of
+[15:34] direct reporting and first-hand accounts
+[15:36] from the doctors and nurses who actually
+[15:39] treated Ouchi. In my mind, if you're
+[15:41] going to make any kind of art about this
+[15:43] story [music] and make money from doing
+[15:45] so, you must read this book. Many videos
+[15:49] on this platform have not done so. I
+[15:52] know this because they craft an entire
+[15:54] narrative around a single quote.
+[15:56] After the first few days of invasive and
+[15:59] painful treatment, [music]
+[16:00] Hisashi blurts out, "I am not a guinea
+[16:02] pig."
+[16:04] Misleading videos like this one from the
+[16:06] Infographic Show then take [music] this
+[16:08] one line and use it to inaccurately
+[16:11] infer the intentions of Ouchi's
+[16:13] physicians like this. [music] He begged
+[16:15] the doctors to let him go. "I can't take
+[16:17] it anymore. I am not a guinea pig."
+[16:19] Unfortunately, the doctors, partly
+[16:21] thanks to Ouchi's [music] own family
+[16:22] wishes, didn't listen. This happens in
+[16:24] videos all over YouTube. They make a
+[16:26] controversial decision though and decide
+[16:28] that whether Ouchi likes it or not, he
+[16:30] is now going to serve as a guinea pig
+[16:32] for treating radiation illness. This is
+[16:34] after all a once-in-a-lifetime medical
+[16:36] opportunity.
+[16:37] >> Either way, we're not sure which side of
+[16:39] the story to believe.
+[16:41] It's like the doctors found a lab rat
+[16:43] and they were doing all types of
+[16:45] experiments. He was kept alive against
+[16:47] his will for 83 days and subjected to
+[16:49] unimaginable agony.
+[16:52] It is my contention that this single
+[16:54] line has forever twisted Ouchi's tale in
+[16:57] the public consciousness. You might even
+[17:00] buy the mad scientist narrative when you
+[17:02] first hear it. However, that's only if
+[17:05] you don't read, you know, the rest of
+[17:07] the book. Keep this medical horror story
+[17:11] framing in mind as I read you some
+[17:13] context from the primary source, okay?
+[17:17] So, the criticality accident at JCO had
+[17:19] been contained and Ouchi had entered
+[17:22] medical care.
+[17:24] Radiologically speaking, there wasn't
+[17:25] much reason to try and prolong Ouchi's
+[17:27] life. But in Japan's culture of honor,
+[17:30] the physicians considered it their sworn
+[17:32] duty to help Ouchi and his family
+[17:33] [music] until the very end.
+[17:35] 83 days of fighting against a fatal dose
+[17:38] of radiation does seem like a kind of
+[17:40] torture, but keep in mind that the
+[17:41] doctors and nurses were working in the
+[17:43] dark on a case that no doctor in Japan
+[17:46] had ever seen.
+[17:48] No one had survived as high of a dose
+[17:51] for as long as Ouchi did, and the
+[17:53] doctors believed in the small chance
+[17:55] this incredible resilience gave them.
+[17:58] Ouchi's life, or what was left of it,
+[18:01] was therefore not just medically
+[18:02] significant, but internationally
+[18:04] important.
+[18:05] Accordingly, his doctors worked not as
+[18:08] mad scientists, but as heroes, basically
+[18:11] living in the hospital with Ouchi,
+[18:13] spending hours [music] and hours
+[18:14] cleaning bandages just to make him look
+[18:17] better for his family, renovating the
+[18:19] waiting room just to make his wife, son,
+[18:21] mother, and father more comfortable.
+[18:24] During this time, everyone, doctors,
+[18:26] nurses, technicians, international
+[18:28] specialists, everyone thought about
+[18:30] Ouchi's suffering. Everyone was
+[18:32] questioning themselves.
+[18:34] After his heart stopped three times in 1
+[18:36] hour, something that many bad YouTube
+[18:38] videos will focus on, the family still
+[18:40] believed in Ouchi, but not in continuing
+[18:43] his life at any cost.
+[18:46] "The next time his heart stops," the
+[18:47] lead doctor told the family, "I think
+[18:49] it's best that [music] we don't
+[18:51] administer resuscitation."
+[18:53] The family said,
+[18:55] "We understand." [music]
+[18:56] When Ouchi finally passed, the medical
+[18:58] team's physicians shed tears while
+[19:01] accompanying his body to the morgue, and
+[19:03] a small [music] flower bouquet offered
+[19:05] by the nurses was placed on top of the
+[19:07] coffin.
+[19:08] "I've learned to ask the doctor to
+[19:10] change the treatment method [music] so
+[19:11] the patient won't suffer." One nurse
+[19:14] said, contradicting the common narrative
+[19:15] directly,
+[19:17] "I feel more strongly about being on the
+[19:19] patient's side."
+[19:20] Ouchi's wife, with tears in her eyes,
+[19:22] reportedly said,
+[19:23] >> [music]
+[19:24] >> "Thank you for everything. You took such
+[19:27] good care of him."
+[19:29] If this doesn't sound like medical
+[19:30] compassion in the face of impossible
+[19:32] odds to you, [music] it did to Ouchi's
+[19:34] family.
+[19:35] They saw him almost every day, listened
+[19:38] to and approved every treatment plan,
+[19:40] and despite Ouchi's deteriorating
+[19:42] condition, they still had complete and
+[19:45] total faith in his doctors and what they
+[19:47] were doing [music] for him, not to him.
+[20:04] As a member of the medical care team, I
+[20:06] know I shouldn't talk about guilt.
+[20:08] I still haven't come up with the answer.
+[20:10] I want Mr. Ouchi to answer.
+[20:13] I don't mind what the answer is. I just
+[20:14] want him to reply. He can be angry at
+[20:17] me, and he can tell me that it was
+[20:18] awful, that he suffered. I don't care if
+[20:21] he doesn't thank me, or if he really
+[20:23] gets angry at me. I just want to have an
+[20:25] answer from him.
+[20:28] I cried when I first read that.
+[20:31] When you have first-hand evidence like
+[20:33] this, it is at the very least
+[20:34] embarrassing when you don't include the
+[20:37] proper context, and at most, it is
+[20:40] shameful. You are dishonoring Ouchi, his
+[20:42] family, his international care team of
+[20:45] doctors, nurses, scientists, and
+[20:47] specialists. Can you even imagine
+[20:50] telling his head doctor that he treated
+[20:53] Ouchi like a lab rat, when after Ouchi's
+[20:56] death, the lead doctor questioned even
+[20:59] being a doctor anymore, because he was
+[21:02] so distraught?
+[21:08] Not only is the most popular narrative
+[21:09] objectively wrong, so too are most of
+[21:12] the photos you see accompanying this
+[21:13] story.
+[21:15] The following contains extreme graphic
+[21:17] imagery.
+[21:17] >> [music]
+[21:18] >> Discretion is advised.
+[21:19] It's shocking, but necessary.
+[21:22] This is the horrific image most
+[21:24] associated with Hisashi Ouchi.
+[21:27] But this is not him.
+[21:29] >> [music]
+[21:29] >> It's an image of a burn victim first
+[21:31] published in the burn journal's
+[21:32] treatment of extreme full body trauma,
+[21:35] fourth edition, total burn care, third
+[21:37] edition, and principles of burn surgery.
+[21:40] Just like Even Byers, a random image got
+[21:43] attached to the story and the internet
+[21:45] did the rest.
+[21:47] As one Redditor who did a deep dive on
+[21:49] this ghastly photo concluded, quote,
+[21:51] pretty much everything that has ever
+[21:53] been written online about this photo for
+[21:55] the 11 years that it has circulated has
+[21:57] been complete
+[22:00] The second most famous of Ouchi is also
+[22:02] objectively not him.
+[22:05] These are the only verifiable photos of
+[22:07] Ouchi before the accident. Very little
+[22:09] exists of him afterwards except for what
+[22:11] was in press photos and news reports.
+[22:14] Here is a rare photo of Hisashi being
+[22:16] escorted into the hospital. You can see
+[22:18] that his right arm, the part of his body
+[22:20] closest to the precipitation [music]
+[22:22] tank, is already bright red.
+[22:25] There are more photos, but most of the
+[22:27] best ones are again in the slow death
+[22:29] book.
+[22:31] This is the end of graphic images.
+[22:36] If you're interested in this story, I do
+[22:37] recommend reading this entire book.
+[22:39] Again, it is free as a PDF down in the
+[22:42] description. It's short, it's relatively
+[22:45] well written for a translation, and it's
+[22:47] clinically clear. [music]
+[22:49] It's clear though that many people
+[22:51] haven't read this story when they want
+[22:53] to make a story of their own about it.
+[22:55] >> [music]
+[22:55] >> Too often now I've seen horror slop that
+[22:58] leaves out context that can change the
+[23:00] entire angle of a piece,
+[23:03] the human element. When you have an
+[23:05] amazing source of the human element at
+[23:08] your disposal, you are compelled to
+[23:11] include it. Only then might you start to
+[23:13] understand how one man could endure so
+[23:16] much pain and how you can prevent his
+[23:19] memory from experiencing [music] more.
+[23:27] In the end, it was determined that the
+[23:28] criticality accident at Tokaimura
+[23:31] resulted primarily from human error and
+[23:33] serious breaches of safety principles.
+[23:34] [music]
+[23:36] Safe geometry was completely bypassed by
+[23:38] Ouchi, Shinohara, and Yokokawa.
+[23:41] The change was proposed by the workers
+[23:42] themselves [music] to alleviate the
+[23:44] pressures of producing a special batch
+[23:46] of uranium fuel for an experimental
+[23:48] reactor. And in this rush, the fatal
+[23:51] change was made just the day before the
+[23:53] accident. As the science of risk
+[23:55] management points out, even what appears
+[23:57] at first sight to be a simple equipment
+[24:00] breakdown can usually be traced to some
+[24:02] prior human failure.
+[24:04] Human factors dominate.
+[24:07] Thankfully, [music] though what became a
+[24:08] naked reactor in the Tokaimura
+[24:10] conversion building emitted an estimated
+[24:12] 500 quadrillion neutrons, no one outside
+[24:16] of the building experienced [music] any
+[24:17] health effects. No radioactivity in the
+[24:20] water or on the ground. This makes
+[24:22] perfect sense when you know what
+[24:23] neutrons are and what they can do.
+[24:25] However, the public, by and large, does
+[24:27] not know what neutrons are and what they
+[24:29] can do. And so at Tokaimura, there was
+[24:31] confusion and panic. Approximately
+[24:34] [music] 10,000 residents requested
+[24:36] medical checkups, stressing the local
+[24:38] health care system.
+[24:39] >> [music]
+[24:39] >> Journalists in a helicopter took photos
+[24:41] of a building damaged by a fire and
+[24:43] published them as though they were the
+[24:45] JCO facility.
+[24:47] Much of the information was inaccurate.
+[24:49] Neither JCO nor other local nuclear
+[24:52] industries had websites to provide
+[24:54] [music] factual information.
+[24:55] As a result of non-existent science
+[24:57] communication, residents suffered from
+[24:59] evacuation and misinformation-induced
+[25:02] physical and mental health effects.
+[25:04] Goods were returned. There were
+[25:06] boycotts.
+[25:07] Tourists canceled their visits to the
+[25:09] prefecture.
+[25:10] Unfortunately, it wouldn't be the last
+[25:12] or even [music] most costly unnecessary
+[25:15] evacuation of Japanese citizens.
+[25:18] Three months after the accident, the
+[25:19] entire JCO plant was shut down and its
+[25:22] operating license was revoked. The first
+[25:25] plant operator in history to be punished
+[25:26] under Japan's nuclear regulatory laws.
+[25:29] The company president resigned in
+[25:31] disgrace.
+[25:32] >> [music]
+[25:32] >> By April of the following year, economic
+[25:34] measures taken to calm this hysteria had
+[25:36] cost over 12 billion yen.
+[25:39] On October 11th, [music]
+[25:40] 2000, Japan arrested six officials from
+[25:43] the JCO plant and charged them with
+[25:45] professional negligence. Among them was
+[25:47] none other than Yutaka Yokokawa,
+[25:49] Shinohara and Ouchi's supervisor sitting
+[25:52] at his desk that morning.
+[25:54] Anti-nuclear activists seized on the
+[25:56] accident to condemn Japan's commitment
+[25:58] to nuclear energy. A poll indicated that
+[26:00] 70% of the Japanese public now opposed
+[26:04] nuclear power.
+[26:05] Masato Shinohara had also died of
+[26:08] multiple organ failure from acute
+[26:09] radiation syndrome earlier that April.
+[26:13] You may get a sense from these stories
+[26:14] that accidents like this are happening
+[26:16] all the time, but they are the
+[26:18] exception, not the rule.
+[26:20] What happened to Hisashi Ouchi and
+[26:22] Masato Shinohara was actually just the
+[26:24] 60th [music]
+[26:25] recorded accident in the 58 years since
+[26:28] Enrico Fermi first went critical beneath
+[26:30] the University of Chicago.
+[26:32] This is around one accident per year.
+[26:34] [music]
+[26:35] I say just one accident per year because
+[26:38] as a comparison, in 2023 alone, a worker
+[26:41] died every 99 minutes from a
+[26:42] work-related injury in the United
+[26:44] States.
+[26:45] The report [music] submitted to the IAEA
+[26:47] years later would hope that Tokaimura
+[26:49] would be the last fatal criticality
+[26:52] accident [music] in Japan. And there
+[26:54] hasn't been another criticality accident
+[26:56] in Japan in the ensuing 27 years. Or
+[26:59] [music]
+[27:00] anywhere else.
+[27:02] Tokaimura was the world's last fatal
+[27:05] criticality accident.
+[27:09] While Ouchi's family waited for their
+[27:10] daily briefings [music] and visiting
+[27:12] hours in the University of Tokyo
+[27:13] Hospital, they spent their time and
+[27:16] anxiety folding paper cranes.
+[27:20] By the time Hisashi died at 11:21 p.m.
+[27:23] on December 21st, [music]
+[27:24] 1999,
+[27:26] they had folded nearly 10,000 [music]
+[27:29] of them.
+[27:31] A portion of the nearly 10,000 paper
+[27:34] cranes folded by Ouchi's family was left
+[27:36] in the hospital waiting room.
+[27:38] Colored paper with soft pale hues were
+[27:41] carefully folded one by one, stacked and
+[27:44] secured by beads at the bottom.
+[27:47] Head nurse Shihoko Kobayashi says,
+[27:50] "These paper cranes are full of prayers.
+[27:53] I can't bear to take them down."
+[27:55] Still bearing the family's hope, the
+[27:57] paper cranes continued to shine in the
+[28:00] soft light that flooded through the lace
+[28:03] curtain.
+[28:06] Until next time.
+[28:32] >> [music]
+[28:36] [music]
+[29:02] >> Mhm.
