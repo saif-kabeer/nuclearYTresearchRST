@@ -191,7 +191,7 @@
 199 N L
 200 P A x nuclear science and engineering (PhD)
 201 N J
-202 N Y
+202 P A x nuclear engineering; engineering physics (MS)
 203 N X
 204 O A s energy studies
 205 N L
@@ -373,7 +373,7 @@
 381 P E r head of engineering at a reactor developer
 382 N X
 383 N X
-384 N J
+384 O H x medicine (emergency physician)
 385 N U
 386 O E s geoscientist by background; radioactive waste management and dose assessment
 387 C A s meteorology and climate science
@@ -390,7 +390,7 @@
 398 N J
 399 P A x nuclear engineering (PhD)
 400 N J
-401 N J
+401 B S x biological sciences (BSc)
 402 N J
 403 N U
 404 N J
@@ -436,7 +436,7 @@
 444 P G s probabilistic safety assessment
 445 N G
 446 N G
-447 N J
+447 O H x medicine (emergency physician)
 448 N U
 449 SPLIT
 450 P Y x nuclear fusion engineering (PhD)
