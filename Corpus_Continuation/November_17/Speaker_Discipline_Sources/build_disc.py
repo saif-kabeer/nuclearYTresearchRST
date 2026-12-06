@@ -3,7 +3,12 @@ S=sys.argv[1]; out=sys.argv[2]
 rows=list(csv.DictReader(open('Speaker_Affiliations.csv')))
 G={'P':'Physical/nuclear','C':'Climate','B':'Biological/ecological','I':'Interdisciplinary','O':'Other field','N':'Field not stated'}
 R={'A':'Academic/researcher','E':'Engineer/technical practitioner','H':'Physician/health','S':'Science communicator','G':'Official/regulator','X':'Industry/executive','V':'Advocate/activist','J':'Host/journalist/presenter','L':'Politician','T':'Student','U':'Unidentified','K':'Professional body','Y':'Policy analyst/think tank','W':'Legal professional'}
-C={'v':'Verified profile','s':'Field stated','r':'Field implied by role','':'Not applicable'}
+C={'v':'Verified profile','s':'Field stated','r':'Field implied by role','x':'External profile','':'Not applicable'}
+# External profiles (confidence x): row|speaker|profile_url|video_link|degree_or_role|verified_on
+PROF={}
+for l in open(S+'/profiles.psv'):
+    if l.strip() and not l.startswith('#'):
+        f=l.rstrip('\n').split('|'); PROF[(int(f[0]),f[1])]=f[2:]
 dec={}
 for l in open(S+'/disc_dec.txt'):
     p=l.rstrip('\n').split(' ',4)
@@ -24,18 +29,21 @@ for i,r in enumerate(rows):
         sp=r['speaker'].lower()
         items=[(r['speaker'],['N','J' if re.search('narrator|presenter|host|reporter',sp) else 'U'])]
     for name,d in items:
-        g,ro=d[0],d[1]; rest=' '.join(d[2:]).split(' ',1); c=rest[0] if rest[0] in ('v','s','r') else ''; note=(rest[1] if len(rest)>1 else '') if c else ' '.join(d[2:])
+        g,ro=d[0],d[1]; rest=' '.join(d[2:]).split(' ',1); c=rest[0] if rest[0] in ('v','s','r','x') else ''; note=(rest[1] if len(rest)>1 else '') if c else ' '.join(d[2:])
         sp=re.search(r'SP0\d\d',note)
-        basis={'v':'Earlier verified profile '+(sp.group(0) if sp else ''),'s':'Captions or on-screen introduction','r':'Captions or on-screen introduction (role)','':'Captions; no field stated'}[c]
+        basis={'v':'Earlier verified profile '+(sp.group(0) if sp else ''),'s':'Captions or on-screen introduction','r':'Captions or on-screen introduction (role)','x':'External profile linked to the video','':'Captions; no field stated'}[c]
         key=sp.group(0) if (sp and c=='v') else None
         nn=norm(name)
         if not key:
             unnamed=re.match(r'(unnamed|unidentified|host|two |moderators|committee|orn|keepers|chair|bloomberg|cnbc)',nn)
             key=ALIAS.get(nn) or (f'row{i}:{nn}' if unnamed or not nn or len(nn.split())<2 else nn)
+        pr=PROF.get((i,name),['','','',''])
+        if c=='x' and not (pr[0] and pr[1]): sys.exit(f'row {i} {name}: confidence x needs profile_url and video_link in profiles.psv')
         o=dict(r); o['speaker_entry']=name
+        o.update(profile_url=pr[0],video_link=pr[1],degree_or_role=pr[2],verified_on=pr[3])
         o.update(discipline_group=G[g],secondary_group=SEC.get(i,''),role_type=R[ro],field_evidence=note,evidence_basis=basis,confidence=C[c],needs_review='yes' if (i in REV or 'grouped' in note) else '',person_key=key)
         out_rows.append(o)
-cols=list(rows[0].keys())+['speaker_entry','discipline_group','secondary_group','role_type','field_evidence','evidence_basis','confidence','needs_review','person_key']
+cols=list(rows[0].keys())+['speaker_entry','discipline_group','secondary_group','role_type','field_evidence','evidence_basis','confidence','needs_review','person_key','profile_url','video_link','degree_or_role','verified_on']
 w=csv.DictWriter(open(out,'w',newline=''),fieldnames=cols,lineterminator='\n'); w.writeheader(); w.writerows(out_rows)
 print(len(rows),'source rows ->',len(out_rows),'speaker rows')
 named=[o for o in out_rows if o['role_type']!='Unidentified']

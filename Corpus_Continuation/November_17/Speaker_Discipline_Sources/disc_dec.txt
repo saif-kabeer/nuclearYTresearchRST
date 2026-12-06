@@ -4,7 +4,7 @@
 5 P S s self-described nuclear physicist ("Elena" in these captions); surname not stated, so SP004 not applied
 7 P E v SP001
 8 O H s physician
-9 N V
+9 O V x mathematics (PhD); external profile
 10 N L
 11 N L
 13 O A s structural engineering
@@ -29,7 +29,7 @@
 34 P G v SP006
 35 N U
 36 N J
-37 N A
+37 O A x energy policy research; external profile
 39 P G r career in atomic energy programme
 40 N J
 41 N X
@@ -38,7 +38,7 @@
 44 P E v SP001
 45 N J
 46 P E v SP001
-47 N G
+47 O G x geophysics; external profile
 48 N V
 49 I A v SP015
 51 P A s nuclear science
@@ -78,7 +78,7 @@
 86 P A r radiation protection council president
 87 P H s attending physicist in medical physics; radiation safety officer
 88 N G
-89 N A
+89 O A x energy conversion engineering (PhD engineering physics); external profile
 90 P E r reactor plant engineering
 91 P E s probabilistic risk assessment engineering
 92 N Y
@@ -131,11 +131,11 @@
 139 N U
 140 N X
 141 N J
-142 N A
+142 P A x physics (PhD); external profile
 143 N S
 144 P X r reactor company chief technology officer
 145 P A v SP012
-146 N A
+146 O A x solar energy research; external profile
 147 N A
 148 N U
 149 N V
