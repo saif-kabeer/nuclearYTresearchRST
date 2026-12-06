@@ -105,7 +105,7 @@
 113 SPLIT
 114 N K
 115 N V
-116 N E
+116 O E x materials engineering (degree)
 117 SPLIT
 118 N X
 119 N G
@@ -160,12 +160,12 @@
 168 N V
 169 N L
 170 N J
-171 N A
+171 P A x nuclear engineering (PhD; adjunct nuclear engineering faculty)
 172 N A
 173 P A v SP008
 174 O E s utility engineering
 175 N A
-176 N Y
+176 P Y x nuclear energy technology research (PhD)
 177 N S
 178 N J
 179 P A r nuclear waste research
@@ -281,7 +281,7 @@
 289 N G
 290 N X
 291 N V
-292 N A
+292 O A x electrical engineering (PhD)
 293 SPLIT
 294 N L
 295 P X v SP021
@@ -289,7 +289,7 @@
 297 SPLIT
 298 N U
 299 N X
-300 N G
+300 O G x geology (PhD)
 301 N U
 302 P X s nuclear engineering MPhil (stated in record 137)
 303 N A
@@ -302,8 +302,8 @@
 310 N G
 311 N X
 312 N X
-313 N K
-314 N A
+313 P A x nuclear environmental engineering
+314 P A x nuclear criticality safety research
 315 P A s reactor safety and licensing
 316 O E s safety and assurance engineering
 317 N G
@@ -326,7 +326,7 @@
 334 N J
 335 N X
 336 N Y
-337 N V
+337 P V x physics (PhD)
 338 P A s nuclear engineer by training (stated in record 65)
 339 N J
 340 N U
@@ -357,7 +357,7 @@
 365 O T s geoscience
 366 N U
 367 N U
-368 N A
+368 P A x nuclear fuel and waste management research
 369 N V
 370 I A v SP015
 371 N V
