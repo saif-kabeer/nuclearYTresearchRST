@@ -49,7 +49,7 @@
 56 B V s introduces themself as having started as a computational and systems biologist; now works in tech and advocates
 57 N A
 58 N X
-59 N S first name only; author of a book on nuclear power; identity not stated, so no profile applied
+59 P A v SP005; captions give author of "Going Nuclear" working at Sellafield
 61 N K
 62 N K
 63 P E s nuclear engineering
@@ -253,7 +253,7 @@
 261 N L
 262 N G
 263 O G x chemistry (PhD)
-264 N A
+264 P A x nuclear waste immobilisation (PhD)
 265 N G
 266 N U
 267 N U
@@ -386,7 +386,7 @@
 394 C A v SP011 (captions here say civil and environmental engineering)
 395 N K
 396 N X
-397 N X
+397 O X x mechanical engineering (MS)
 398 N J
 399 N U
 400 N J
@@ -401,7 +401,7 @@
 409 N G
 410 N G
 411 N G
-412 N X
+412 P X x nuclear engineering (PhD)
 413 N X
 414 P Y x nuclear energy technology research (PhD)
 415 O G s hydrology
@@ -414,7 +414,7 @@
 422 N X
 423 P G x nuclear engineering (ScD)
 424 P V x physics (PhD)
-425 N X
+425 P E x nuclear probabilistic risk assessment engineering
 426 N K
 427 N K
 428 N X
@@ -458,10 +458,10 @@
 466 P V x physics (PhD)
 467 N G
 468 P G x nuclear engineering (BS)
-469 N X
+469 P E x nuclear engineering (SB, SM)
 470 N G
 471 N X
-472 N X
+472 P E x nuclear risk-informed engineering (role)
 473 N G
 474 N G
 475 N X
@@ -470,9 +470,9 @@
 478 N T
 479 N U
 480 P G x nuclear engineering (BS)
-481 N X
+481 O X x chemical engineering (BS)
 482 N G
-483 N G
+483 O G x mechanical engineering (BEng hons)
 484 P G r atomic research centre director
 485 P X x nuclear engineering (BS)
 486 N J
