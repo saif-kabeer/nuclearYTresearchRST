@@ -32,7 +32,7 @@
 37 O A x energy policy research; external profile
 39 P G r career in atomic energy programme
 40 N J
-41 N X
+41 P X x nuclear waste treatment and reprocessing R&D (role)
 42 N K
 43 P A r atomic research centre division
 44 P E v SP001
@@ -166,7 +166,7 @@
 174 O E s utility engineering
 175 N A
 176 P Y x nuclear energy technology research (PhD)
-177 N S
+177 O S x physics (university study; science communicator)
 178 N J
 179 P A r nuclear waste research
 180 P A r decommissioning scientist
@@ -237,7 +237,7 @@
 245 N U
 246 P X v SP014 (provisional)
 247 O H s physician
-248 N A
+248 O A r materials research (captions: researchers funded under an ANRF early career research scheme, on extreme materials)
 249 N V
 250 N V
 251 O A s law
@@ -300,7 +300,7 @@
 308 N X
 309 N K
 310 N G
-311 N X
+311 P E x nuclear probabilistic risk assessment engineering
 312 N X
 313 P A x nuclear environmental engineering
 314 P A x nuclear criticality safety research
@@ -467,7 +467,7 @@
 475 N X
 476 O E s utility cable engineering
 477 N X
-478 N T
+478 O T s structural and nuclear engineering research (captions: PhD student at UNIST presenting seismic fragility analysis of nuclear structures)
 479 N U
 480 P G x nuclear engineering (BS)
 481 O X x chemical engineering (BS)
@@ -543,7 +543,7 @@
 551 N X
 552 P A x physics (PhD); nuclear, plasma and radiological engineering
 553 N X
-554 N E
+554 O E x materials science and mechanical engineering
 555 N V
 556 O W s environmental law
 557 SPLIT
