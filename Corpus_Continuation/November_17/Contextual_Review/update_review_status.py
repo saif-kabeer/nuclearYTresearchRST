@@ -25,7 +25,7 @@ for path in sorted(root.glob('Contextual_Review*/Review_Coverage.csv')):
             (path.parent.name, record['review_scope'], imported)
         )
 
-project = root / 'Nuclear_Sustainability_Continuation.mqda'
+project = root / 'Nuclear_Sustainability_Scientists_300.mqda'
 connection = sqlite3.connect(project.as_uri() + '?mode=ro&immutable=1', uri=True)
 names = {identifier: name for identifier, _, name in connection.execute(
     'SELECT ID,TID,Name FROM Texts ORDER BY TID'

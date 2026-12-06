@@ -20,6 +20,7 @@ sources = [
     continuation / 'Browser_batch' / 'browser_transcripts_coded.rtf',
     continuation.parent / 'First_Transcript_Pilot' / 'Ready_to_import' / 'uXVuhLJQpLg_coded_transcript.rtf',
     root / 'Extension_Import' / 'Extension_Transcripts.rtf',  # records 301-320 (extension draw)
+    root / 'Replacement_Import' / 'Replacement_Transcripts.rtf',  # records from 321 (scientist-only replacements)
 ]
 token = re.compile(r'\\par\n?|\\u(-?\d+)\?|\\([\\{}])|([{}\r\n])|(.)', re.S)
 block_header = re.compile(r'^\[(?:\d\d:\d\d:\d\d\.\d{3} - \d\d:\d\d:\d\d\.\d{3}|[\d:]+; last cue starts [\d:]+)\] \S+_B(\d{4}) \| Caption cues \d+-\d+$', re.M)
@@ -63,7 +64,7 @@ def original_texts():
         video = 'uXVuhLJQpLg' if name.startswith('uXVuhLJQpLg') else name.split('_', 1)[1][:11]
         by_video[video] = text
     with (root / 'Contextual_Review_Status.csv').open(encoding='utf-8-sig', newline='') as handle:
-        rows = [r for r in csv.DictReader(handle) if r['collection_state'] in ('Previously imported', 'Extension import')]
+        rows = [r for r in csv.DictReader(handle) if r['collection_state'] in ('Previously imported', 'Extension import', 'Replacement import')]
     return {r['shortlist_no']: (r['native_document'], r['video_id'], by_video[r['video_id']]) for r in rows}
 
 
@@ -88,7 +89,7 @@ def units(text):
 
 if __name__ == '__main__':
     texts = {name: text for name, _, text in original_texts().values()}
-    connection = sqlite3.connect((root / 'Nuclear_Sustainability_Continuation.mqda').as_uri() + '?mode=ro&immutable=1', uri=True)
+    connection = sqlite3.connect((root / 'Nuclear_Sustainability_Scientists_300.mqda').as_uri() + '?mode=ro&immutable=1', uri=True)
     names = dict(connection.execute('SELECT ID,Name FROM Texts'))
     matched = mismatched = 0
     for document, start, end, length, preview in connection.execute('SELECT TextID,SegPos1X,SegPos2X,Area,Preview FROM Codings WHERE ID NOT IN (SELECT RowID FROM undo_Marker WHERE TopicID=10 AND FieldID=0 AND Exist=0)'):

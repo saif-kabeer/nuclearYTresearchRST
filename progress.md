@@ -389,3 +389,10 @@ The 300-document corpus was coded before the protocol's full-review and speaker-
   - It was imported into a copy of the continuation project. 74 documents have eligible = 0 and 226 have eligible = 1.
   - The 226 were activated for Home > Project from Activated Documents, to be saved as `Nuclear_Sustainability_Scientists_300.mqda`.
   - The continuation project is unchanged.
+- **MAXQDA rebuild, step 1 done (6 December 2026).**
+  - `Nuclear_Sustainability_Scientists_300.mqda` was created with Project from Activated Documents. Read-only check: 226 documents, all eligible, and 12,986 codings, equal to the source's codings in those documents.
+  - The 23 eligible replacements of batch 1 were imported as structured text (`Replacement_Transcripts.rtf`).
+  - Batch 109 (`Contextual_Review_109`, 412 decision rows; rows sharing a block range were merged) was transferred by Teamwork. The one-character length prompts were accepted as before.
+  - `verify_contextual.py`: 249 documents, 13,964 assignments, all 978 new assignments equal to the native batch, all code text verified, no whitespace trimming.
+  - MAXQDA collapses repeated spaces in document names on import. `prepare_replacements.py` now collapses them too, and `verify_contextual.py` compares names with spaces normalised.
+  - The coding scripts (`build_contextual.py`, `original_text.py`, `verify_contextual.py`, `update_review_status.py`) now read the scientist-only project.

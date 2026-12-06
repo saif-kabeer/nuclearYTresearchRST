@@ -21,7 +21,7 @@ def read_project(path):
             for identifier, _, name in connection.execute('SELECT ID,TID,Name FROM Codewords ORDER BY TID')
         }
         assignments = Counter(
-            (documents[document], codes[code], start, end)
+            (' '.join(documents[document].split()), codes[code], start, end)  # MAXQDA collapses repeated spaces in document names
             for document, code, start, end in connection.execute(
                 'SELECT TextID,WordID,SegPos1X,SegPos2X FROM Codings WHERE ID NOT IN (SELECT RowID FROM undo_Marker WHERE TopicID=10 AND FieldID=0 AND Exist=0)'
             )
@@ -32,7 +32,7 @@ def read_project(path):
 
 batch = Path(sys.argv[2]).resolve()
 root = batch.parent
-project = root / 'Nuclear_Sustainability_Continuation.mqda'
+project = root / 'Nuclear_Sustainability_Scientists_300.mqda'
 snapshot = batch / 'Before_Import.json'
 document_count, current = read_project(project)
 
@@ -41,7 +41,7 @@ if sys.argv[1] == 'snapshot':
     print(f'Saved {document_count} documents and {current.total()} assignments')
     sys.exit(0)
 
-before = Counter(map(tuple, json.loads(snapshot.read_text(encoding='utf-8'))))
+before = Counter((' '.join(d.split()), c, x, y) for d, c, x, y in json.loads(snapshot.read_text(encoding='utf-8')))
 assert not before - current, 'Earlier assignments were removed'
 added = current - before
 suffix = batch.name.removeprefix('Contextual_Review_')
@@ -55,7 +55,7 @@ with ZipFile(stem.with_suffix('.qdpx')) as archive:
     xml = ET.fromstring(archive.read('project.qde'))
     code_names = {code.get('guid'): code.get('name') for code in xml.findall('.//q:Code', namespace)}
     for source in xml.findall('q:Sources/q:TextSource', namespace):
-        document = source.get('name')
+        document = ' '.join(source.get('name').split())
         source_path = 'Sources/' + source.get('plainTextPath').removeprefix('internal://')
         text = archive.read(source_path).decode('utf-8').encode('utf-16-le')
         for selection in source.findall('q:PlainTextSelection', namespace):

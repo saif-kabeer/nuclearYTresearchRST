@@ -76,7 +76,7 @@ def existing_spans(document, code):
     global _project_spans
     if _project_spans is None:
         import sqlite3
-        connection = sqlite3.connect((root / 'Nuclear_Sustainability_Continuation.mqda').as_uri() + '?mode=ro&immutable=1', uri=True)
+        connection = sqlite3.connect((root / 'Nuclear_Sustainability_Scientists_300.mqda').as_uri() + '?mode=ro&immutable=1', uri=True)
         names = dict(connection.execute('SELECT ID,Name FROM Texts'))
         words = dict(connection.execute('SELECT ID,Name FROM Codewords'))
         _project_spans = {}

@@ -29,13 +29,24 @@ source = {r[cols.index('Video ID')].lstrip("'"): dict(zip(cols, r)) for r in poo
 
 paras = []
 rows = list(csv.DictReader(open(OUT / 'replacement_selection.csv', encoding='utf-8')))
+NOV = ROOT / 'November_17'
+def read(path):
+    with path.open(encoding='utf-8-sig', newline='') as f:
+        r = csv.DictReader(f); return r.fieldnames, list(r)
+def write(path, fields, data):
+    with path.open('w', encoding='utf-8', newline='') as f:
+        w = csv.DictWriter(f, fieldnames=fields, extrasaction='ignore', restval=''); w.writeheader(); w.writerows(data)
+review_fields, review = read(NOV / 'Contextual_Review_Status.csv')
+status_fields, status = read(NOV / 'corpus_status.csv')
+review = [r for r in review if int(r['shortlist_no']) < 321]   # replacement rows are rebuilt from the selection
+status = [r for r in status if int(r['shortlist_no']) < 321]
 for row in rows:
     number, vid = int(row['shortlist_no']), row['video_id']
     meta_row = source[vid]
     file = ROOT / 'browser_exports_extension' / f'{vid}.txt'
     meta, cues = parse(file)
     title = meta_row['Title']
-    name = f"{number:03}_{vid}_{re.sub(r'[^A-Za-z0-9 _-]', '', title)[:42].strip()}"[:63]
+    name = re.sub(' {2,}', ' ', f"{number:03}_{vid}_{re.sub(r'[^A-Za-z0-9 _-]', '', title)[:42].strip()}"[:63])  # MAXQDA collapses repeated spaces in names
     paras.extend([
         '#TEXT' + name, title,
         f"Source: {meta_row['Video URL']} | Shortlist: {number}",
@@ -52,7 +63,19 @@ for row in rows:
         paras.append(text)
         view.append(f'B{n} [{cues[a]["timestamp"]}] {text}')
     (OUT / 'blocks' / f'{number}_{vid}.txt').write_text('\n'.join(view) + '\n', encoding='utf-8')
+    common = dict(shortlist_no=str(number), video_id=vid, title=title)
+    review.append(dict(common, collection_state='Replacement import', native_document=name, native_assignments='0',
+        caption_review_scope='Full available captions', contextual_batches='Replacement_Import/coding',
+        contextual_import_status='Pending', speaker_and_audio_status='Speaker verified against profiles; audio not checked'))
+    status.append(dict(common, channel=meta_row['Channel'], video_url=meta_row['Video URL'], published_date=meta_row['Published at (UTC)'],
+        screening_stage='Description screen and full caption review (replacement draw)', selection_reason_and_limits=row['reason'],
+        work_status='Caption file collected', import_status='Prepared for structured-text import', document_name=name,
+        coding_method='Contextual review', language=meta['Language'], caption_type=meta['Captions'], cue_count=str(len(cues)),
+        eligibility_status='Eligible (verified scientist, own-words claim)', collection_state='Replacement import',
+        raw_path=f'browser_exports_extension/{vid}.txt', first_cue_start=cues[0]['timestamp'], last_cue_start=cues[-1]['timestamp']))
 
 (OUT / 'Replacement_Transcripts.rtf').write_text(
     '{\\rtf1\\ansi\\ansicpg1252\\deff0\\uc1{\\fonttbl{\\f0 Calibri;}}\\f0\\fs22\n' + escape('\n'.join(paras)) + '\\par\n}', encoding='ascii')
-print(len(rows), 'replacement records prepared')
+write(NOV / 'Contextual_Review_Status.csv', review_fields, review)
+write(NOV / 'corpus_status.csv', status_fields, status)
+print(len(rows), 'replacement records prepared;', len(review), 'review rows;', len(status), 'status rows')
