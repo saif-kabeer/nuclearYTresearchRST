@@ -88,7 +88,7 @@
 96 N G
 97 N J
 98 P E s chemist at a nuclear fuel company
-99 N S
+99 O S x civil and environmental engineering (BS)
 100 N J
 101 C A v SP011
 102 C A v SP011
@@ -189,7 +189,7 @@
 197 P S v SP005
 198 N L
 199 N L
-200 N A
+200 P A x nuclear science and engineering (PhD)
 201 N J
 202 N Y
 203 N X
@@ -270,10 +270,10 @@
 278 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
 279 N J
 280 N J
-281 N U
+281 P A x nuclear engineering (PhD)
 282 N U
 283 N J
-284 N U
+284 P A x nuclear engineering (PhD)
 285 N X
 286 N G
 287 P G v SP006
@@ -293,7 +293,7 @@
 301 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
 302 P X s nuclear engineering MPhil (stated in record 137)
 303 N A
-304 N J
+304 P S x theoretical physics (PhD)
 305 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
 306 SPLIT
 307 N X
@@ -312,7 +312,7 @@
 320 N X
 321 N X
 322 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
-323 N J
+323 P S x theoretical physics (PhD)
 324 N J
 325 N J
 326 N J
@@ -322,7 +322,7 @@
 330 N A
 331 N G
 332 O W r general counsel
-333 N U
+333 P A x nuclear engineering (PhD)
 334 N J
 335 N X
 336 N Y
@@ -353,20 +353,20 @@
 361 N J
 362 SPLIT
 363 N U
-364 N U
+364 P A x nuclear engineering (PhD)
 365 O T s geoscience
-366 N U
-367 N U
+366 P A x nuclear engineering (PhD)
+367 P A x nuclear engineering (PhD)
 368 P A x nuclear fuel and waste management research
 369 N V
 370 I A v SP015
 371 N V
 372 N V
 373 N V
-374 N J
+374 O S x mechanical engineering (PhD)
 375 N V
 376 P T s nuclear science and engineering
-377 N U
+377 P A x nuclear engineering (PhD)
 378 N J
 379 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
 380 N J
@@ -378,7 +378,7 @@
 386 O E s geoscientist by background; radioactive waste management and dose assessment
 387 C A s meteorology and climate science
 388 N U
-389 N J
+389 P S x theoretical physics (PhD)
 390 O S r engineering presenter
 391 N X
 392 N U
@@ -388,7 +388,7 @@
 396 N X
 397 O X x mechanical engineering (MS)
 398 N J
-399 N U
+399 P A x nuclear engineering (PhD)
 400 N J
 401 N J
 402 N J
@@ -421,7 +421,7 @@
 429 N J
 430 N X
 431 N X
-432 N U
+432 P S x theoretical physics (PhD)
 433 N J
 434 P X x nuclear engineering (BS)
 435 N J
@@ -447,7 +447,7 @@
 455 P V x physics (PhD)
 456 N J
 457 N X
-458 N S
+458 O S x mechanical engineering (PhD)
 459 N X
 460 N L
 461 O X x mechanical engineering (BS, MS)
@@ -485,7 +485,7 @@
 493 N A
 494 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
 495 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
-496 N J
+496 P A x nuclear engineering (PhD)
 497 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
 498 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
 499 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
@@ -502,7 +502,7 @@
 510 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
 511 N X
 512 N Y
-513 N U
+513 P A x nuclear engineering (PhD)
 514 P E v SP001
 515 P E v SP001
 516 P E v SP001
@@ -563,3 +563,4 @@
 12 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
 14 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
 27 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
+60 O A x environmental geoscience (PhD)
