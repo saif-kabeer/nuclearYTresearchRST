@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Jonathan Cobb (captions 'Johnson Kopp', later 'Jonathan')
+identity_basis: captions
+field_stated_in_captions: not stated (role: 'the spokesperson at the world nuclear Association')
+evidence_block: B5 Jonathan Cobb says nuclear adds fuel diversity and security and generates low carbon electricity around the clock with very high reliability.

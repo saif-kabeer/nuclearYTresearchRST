@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Joanne Lackenby (captions 'joanne lackenby')
+identity_basis: captions
+field_stated_in_captions: not stated (role: 'president of the australian nuclear association')
+evidence_block: B6 Joanne Lackenby says the statistics show nuclear is as safe and as clean as wind, solar and hydro and meets all the criteria for climate change.

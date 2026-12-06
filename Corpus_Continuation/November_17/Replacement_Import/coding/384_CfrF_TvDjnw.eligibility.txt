@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Mark Nelson (captions 'mark nelson')
+identity_basis: captions
+field_stated_in_captions: not stated (role: 'managing director at radiant energy group')
+evidence_block: B5 Mark Nelson says once Finland's plant entered service, imports, prices and carbon emissions sharply dropped and the plant will last 100 years.

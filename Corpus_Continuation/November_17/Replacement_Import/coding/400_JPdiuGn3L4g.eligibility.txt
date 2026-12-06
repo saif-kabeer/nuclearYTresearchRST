@@ -1,0 +1,5 @@
+decision: Not eligible
+scientist: none
+identity_basis: description
+field_stated_in_captions: not stated
+evidence_block: none

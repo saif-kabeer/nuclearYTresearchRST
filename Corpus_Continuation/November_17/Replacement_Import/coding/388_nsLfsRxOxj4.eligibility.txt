@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Maria Korsnick (captions 'Corsnik')
+identity_basis: captions
+field_stated_in_captions: not stated (role: 'chief executive officer for the Nuclear Energy Institute')
+evidence_block: B30 Maria Korsnick says the only form of energy that is clean and reliable is nuclear, so it is the way to future-proof the grid.

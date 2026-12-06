@@ -1,33 +1,89 @@
 YouTube transcript
 Video ID: 6-Rj0lSDw5U
 Language: en
-Captions: YouTube transcript panel
-Retrieved with: YouTube transcript panel in the browser (caption API rate-limited)
-Tracks: transcript panel
+Captions: auto-generated
+Retrieved with: youtube-transcript-api (caption track, not the browser transcript panel)
+Tracks: en(asr)
 
-[0:00] Nuclear fusion reactors for caveman in 60 seconds. Man, those barely cooperate with us.
-[0:06] Tribe energy problems and cook mammoth all at once.
-[0:09] Fusion has great energy density, even better than uranium. The problem is the plasma wants to behave like an angry sun and instantly escape containment.
-[0:17] Step one, extract special hydrogen pebbles from sea.
-[0:21] Dutyium. [laughter] So, it's everywhere in seawater. Oceans contain enough fusion fuel to power civilization for geological time scales.
-[0:29] Step two, pray to lithium cave spirit for [laughter] super duper special hydrogen pebbles.
-[0:34] Lithium is used to breed tridium, the other fusion fuel isotope. It's radioactive and rare naturally, so
-[0:41] fusion reactors would likely manufacture their own fuel internally using lithium blankets.
-[0:47] Step three, ask blacksmith Norc to make magnetic fusion confinement called PAMAC. He's a really good blacksmith.
-[0:54] After all, that holds lightning shaped like a donut using magnetic fields stronger than MRI machines at temperatures hotter than the sun's core.
-[1:03] Lorc's about to become the greatest human engineer ever to trap hydrogen pebbles inside.
-[1:08] So, nothing solid touches the plasma. At that hot, everything vaporizes instantly. The plasma levitates magnetically like an extremely violent floating smoke ring.
-[1:18] Give Norc Wolf Pelt as thanks.
-[1:20] [laughter] Step four, heat hydrogen to 100 million Kelvin by massaging reactor really fast.
-[1:26] That's not far off. Use microwave heating, electromagnetic compression, and plasma current to get the insane
-[1:33] energy levels that you need until nuclei overcome the coolum barrier. Pebbles hug and make bake hot.
-[1:40] A tiny amount of mass converts into enormous energy because the fusion products have a lower mass than their initial nuclei. That's how stars work.
-[1:49] Careful, don't touch. Step five, use Big Hot to make water steam.
-[1:54] Yes, after all the ultra advanced plasma physics, superconducting magnets, and neutron blankets, you're just boiling
-[2:02] water, which is still pretty advanced for a caveman.
-[2:04] Steam push wind circle to make lightning. [laughter] Turbine and generator. Still one of the greatest machines ever invented.
-[2:12] Now you can make cave central heating with spa and sauna. Nice.
-[2:16] Also cook infinite mammoths. So, the fuel supply is practically inexhaustible, but you still have to build all the supporting infrastructure.
-[2:24] But don't give any to Grock. He's still radioactive.
-[2:27] Fusion produces less long-ived waste than fision. The bigger problem is neutron activation of the reactor walls.
-[2:34] So Crog probably isn't glowing grain, but he might need a doseimter before stepping into said sauna.
+[0:00] nuclear fusion reactors for cavemen in
+[0:02] 60-seconds.
+[0:03] >> Man, those barely cooperate with us.
+[0:05] >> Solve tribe energy problems and cook
+[0:07] mammoth all at once.
+[0:09] >> Fusion has great energy density, even
+[0:10] better than uranium. The problem is the
+[0:12] plasma wants to behave like an angry sun
+[0:15] and instantly escape containment.
+[0:17] >> Step one, extract special hydrogen
+[0:19] pebbles from sea.
+[0:21] >> Deuterium. [laughter]
+[0:22] So, it's everywhere in seawater. Oceans
+[0:24] contain enough fusion fuel to power
+[0:26] civilization for geological time scales.
+[0:29] >> Step two, pray to lithium cave spirit
+[0:31] for super-duper [laughter]
+[0:32] special hydrogen pebbles.
+[0:34] >> Lithium is used to breed tritium, the
+[0:36] other fusion fuel isotope. It's
+[0:38] radioactive and rare naturally, so
+[0:41] fusion reactors would likely manufacture
+[0:44] their own fuel internally using lithium
+[0:46] blankets.
+[0:47] >> Step three, ask blacksmith Nork to make
+[0:50] magnetic fusion confinement called
+[0:52] tokamak.
+[0:52] >> He's a really good blacksmith. After
+[0:54] all, that holds lightning shaped like a
+[0:56] donut using magnetic fields stronger
+[0:59] than MRI machines at temperatures hotter
+[1:02] than the sun's core. Nork's about to
+[1:04] become the greatest human engineer ever.
+[1:06] >> To trap hydrogen pebbles inside.
+[1:08] >> So, nothing solid touches the plasma. At
+[1:10] that hot, everything vaporizes
+[1:11] instantly. The plasma levitates
+[1:13] magnetically like an extremely violent
+[1:16] floating smoke ring.
+[1:18] >> Give Nork wolf pelts as thanks.
+[1:20] >> [laughter]
+[1:20] >> Step four, heat hydrogen to 100 million
+[1:23] Kelvin by massaging reactor really fast.
+[1:26] >> That's not far off. Use microwave
+[1:28] heating, electromagnetic
+[1:31] compression, and plasma current to get
+[1:32] the insane energy levels that you need
+[1:35] until nuclei overcome the Coulomb
+[1:37] barrier.
+[1:38] >> Pebbles hug and make big hot.
+[1:39] >> You. A tiny amount of mass converts into
+[1:42] enormous energy because the fusion
+[1:44] products have a lower mass than their
+[1:46] initial nuclei. That's how stars work.
+[1:49] >> Careful, don't touch.
+[1:51] Step five, use big hot to make water
+[1:53] steam.
+[1:54] >> Yes. After all the ultra-advanced plasma
+[1:56] physics, superconducting magnets, and
+[1:59] neutron blankets, you're just boiling
+[2:02] water. Which is still pretty advanced
+[2:03] for a caveman.
+[2:04] >> Steam push wind circle to make
+[2:06] lightning.
+[2:07] >> [laughter]
+[2:07] >> Turbine and generator, still one of the
+[2:09] greatest machines ever invented.
+[2:11] >> Now you can make cave central heating
+[2:13] with spa and sauna.
+[2:15] >> Nice.
+[2:15] >> Also cook infinite mammoths.
+[2:17] >> So, the fuel supply is practically
+[2:20] inexhaustible, but you still have to
+[2:22] build all the supporting infrastructure.
+[2:23] >> But don't give any to Krog. He's still
+[2:25] radioactive.
+[2:27] >> Fusion produces less long-lived waste
+[2:29] than fission. The bigger problem is
+[2:31] neutron activation of the reactor walls.
+[2:34] So, Krog probably isn't glowing green,
+[2:36] but he might need a dosimeter before
+[2:37] stepping into said sauna.

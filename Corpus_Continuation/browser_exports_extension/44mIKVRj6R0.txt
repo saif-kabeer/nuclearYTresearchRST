@@ -1,0 +1,441 @@
+YouTube transcript
+Video ID: 44mIKVRj6R0
+Language: en
+Captions: YouTube transcript panel
+Retrieved with: YouTube transcript panel in the browser (caption API rate-limited)
+Tracks: transcript panel
+
+[0:05] foreign
+[0:58] foreign
+[1:39] so ladies and gentlemen we will start our event
+[1:47] on nuclear and Renewables to partner to achieve Net Zero so it's my pleasure to invite the speakers to the stage uh Dr
+[1:57] Katie Huff assistant secretary firm for nuclear energy at the U.S department of energy
+[2:05] then Diane Cameron head of the division of nuclear technology development and economics at the oecd Nea
+[2:15] then she'll join us momentarily dtoyan from EDF in charge of climate change impact
+[2:23] and Kirsty Gogan a managing partner of Terror Praxis
+[2:35] so we've heard this week from uh in a number of events
+[2:42] um from iea Dr bhole for example that wind and solar will uh likely uh represent the bulk of the decarbonization efforts in the next
+[2:51] three decades but at the same time that we will need all options to get to Net Zero and the nuclear is one of the options
+[3:00] and it's making a comeback not only for climate reasons but also for uh energy
+[3:07] security concerns and last night here at the cop 27 uh in
+[3:15] a U.N Side Event entitled interplay of low carbon Technologies for resilient
+[3:21] Net Zero Energy Systems uh we heard from the dgs of iaea unido and the executive
+[3:30] secretary of the UN economic commission for Europe that we will also likely need wind solar nuclear
+[3:39] and ccs to achieve our Net Zero objectives so really there's no opposition between nuclear and
+[3:47] Renewables um but so we want to dig deeper in today's event and understand how
+[3:57] nuclear and Renewables uh work together complement each other and perhaps challenges related to the
+[4:07] integration of those two technologies and all this discussion is taking place in the context of uh of the of the cop
+[4:15] so with the concerns about mitigation about resilience against climate change
+[4:22] and extreme weather events concerns about having affordable energy leaving no one behind and secure
+[4:30] security of energy Supply not only from the point of view of fuel but also of critical minerals that are essential for
+[4:38] the transition and of course uh energy low carbon energy to support Economic Development
+[4:46] and emerging economies so I will ask each of the speaker to uh uh let us share their thoughts and let
+[4:55] us know what they are thinking about uh when when we're talking about nuclear Renewables and then and then we will have a
+[5:03] conversation I have a couple of questions so Katie would you like to start please uh sure thank you and you know I think a
+[5:10] lot of you have heard from me already so I'll keep my comments fairly brief write my role in the United States government is to oversee the office of nuclear
+[5:18] energy and so we think a lot about how nuclear energy fits in our broader climate strategy our energy strategy for
+[5:26] the United States and I think the critical component here is that to get to our extremely aggressive climate
+[5:34] carbon reduction goals uh you know zero carbon electricity by 2035 which is like
+[5:41] tomorrow and a net zero economy by 2050 will have to have Renewables backing up
+[5:47] wind and solar and or sorry we're going to have to have nuclear backing up Renewables where we currently have a lot of natural gas
+[5:55] there's only so much carbon capture and sequestration that can be achieved some decarbonization is totally impossible
+[6:03] with without some level of heat direct heat and primary source of heat in the United States of course we've just
+[6:10] passed this historic climate Bill the inflation reduction act and before that the bipartisan infrastructure law both
+[6:18] of them recognize that Renewables and nuclear need to work together there are some really good examples of this where oh
+[6:27] that's a bad sound where yeah I know that's not us but it's
+[6:34] distracting so I think that um there are a few examples of this in those bills where like there's a
+[6:43] technology agnostic tax credit that applies to all clean energies and nuclear plants can take part in that uh there is nuclear as part of our broader
+[6:52] hydrogen initiative but most importantly I think the important part here is that nuclear power provides a resilience that
+[7:01] we can only get from you know nuclear or fossil fuels and Renewables alone particularly those that rely on the weather
+[7:08] will heavily rely on nuclear power as backup in order to get to that zero carbon that lasts 20 percent of the
+[7:15] electric grid is really hard and lots of process heat applications and um you know decarbonization of sectors
+[7:25] like the construction of the making of concrete for example cement requires chemically it it releases carbon right
+[7:34] how are you going to capture and sequester that carbon for a Net Zero economy you need to power a carbon capture and sequestration unit
+[7:42] that takes a clean energy system that's constantly running at the pace of that cement plan it can't be some variable wind generation so you know nuclear will
+[7:51] fit into those Niche places so anyway you've heard from me a lot this week so I'll turn it over to Diane
+[8:01] uh good morning good afternoon good afternoon everyone it's my pleasure to be here and thank you so much to the iaea for an invitation
+[8:11] excuse me to speak about this really important topic how nuclear and Renewables can partner together to achieve Net Zero it's a topic that we
+[8:18] think a lot about a lot at the nuclear energy agency where I have the pleasure to head the division for nuclear technology development and economics we
+[8:27] think about how these Technologies how nuclear energy Technologies fit within a larger context so I have a short slide
+[8:34] deck and next slide please and the context for the presentation is this um this challenge of the energy systems
+[8:43] of the future how do we integrate together at a systems level all of the pieces of the puzzle that we know have a role to play we know that there will be
+[8:51] a rule for wind and solar there will be a rule for carbon capture and sequestration but there will also be a rule for hydropower and nuclear power
+[8:59] and we need to couple and and hybridize or combine and integrate these different sources of non-emitting heat and Power
+[9:08] in order to serve a variety of Market needs and and so that's sort of what this this uh illustration from Idaho
+[9:15] National Labs helps us to start thinking about is that systems level integration so at the nuclear energy agency next slide please when we think about this
+[9:24] one of the things that concerns us is at that systems level what do the costs look like how do we understand the costs
+[9:32] of the integration of these different sources of of power and heat so I'm going going to set out our framework for
+[9:40] thinking about systems level costs and the integration of nuclear with Renewables you know all within that framework of driving to Net Zero I'll
+[9:48] start with a few definitions some general concepts and some conclusions for policy makers and decision makers next slide please so in order to have
+[9:57] this conversation I think it's necessary to define a couple of of terms um and and what we have here is three
+[10:04] levels to our analysis and when we're looking at the economics and the costs of Power Systems the first level of the
+[10:12] analysis is plant level costs plant level costs are as it as the name implies these are the costs that are
+[10:20] incurred at the level of the plant so this includes the the costs of construction the cost of pouring concrete the costs of acquiring your
+[10:29] fuel and the cost of paying your uh your labor force for example now often we
+[10:36] hear economists and energy policy makers talk about the levelized cost of electricity when they say lcoe or levelized costs they're talking about
+[10:44] plant level costs and those are really important costs but they're not a complete picture we have to we have to
+[10:51] take a step back up to look at the grid level costs to paint a more complete picture so the next level of our analysis is
+[10:59] grid level costs these are costs that are incurred again as the name implies at the level of the grid and let there be no doubt
+[11:07] um variable sources of power generation impose higher grid level costs on the overall system this includes maintaining
+[11:15] spinning reserves and the ability to compensate for variability and uncertainty and intermittency
+[11:23] then the last level of analysis if we really want to understand the full costs of providing electricity to a system we
+[11:31] have to think about the social and environmental costs and at this level at the level of Social and environmental full costs we include in our analysis
+[11:38] things like positive and next and negative externalities so if there is no price on carbon this is the level at
+[11:46] which we start to think about what is the the the the the the implications or the overall societal costs of carbon
+[11:55] pollution and so it really you know there's these three levels of analysis that are necessary turning to the next slide please
+[12:03] so I mentioned plant level costs when we add plant level costs with grid level costs that's what we Define to be
+[12:10] systems level costs at the Nea and grid level costs that includes connection transmission and distribution in order to get the power from where it's
+[12:18] produced to where it needs to be consumed and balancing costs to um to compensate for uncertainty and
+[12:26] profile costs to compensate for variability and intermittency so this is these are the grid level costs that
+[12:33] allow us to smooth out variable generation to meet the actual demand patterns because the wind doesn't always
+[12:41] blow the sun doesn't always shine and it certainly doesn't always happen at the moment when Society needs to consume power Journey to the next slide please
+[12:50] on this slide I'm showing the results of an i-e-a-n-e-a study where we looked at
+[12:58] over 20 of Our member countries combined and we did an analysis here at the plant level of the costs of generation from
+[13:07] different power sources and we found that long-term operation of nuclear power so that is the maintenance and
+[13:15] refurbishment of existing nuclear assets to be able to operate them in the long term is hands down the lowest cost
+[13:24] option for low carbon and in fact for any source of power generation we also
+[13:31] find that new nuclear and under some circumstances smrs the wave of new innovation small modular reactors
+[13:40] can be a very competitive source of power especially in some markets turning to the next slide please
+[13:48] what we find though is that there's a range right there's you saw the bars and whiskers there's sort of a range of anticipated costs and that is driven
+[13:56] primarily by the regional endowments so in some jurisdictions that are very blessed with a lot of hydropower or
+[14:04] they're blessed with a lot of wind and those sources of Power are more economic in other contexts where Hydro is not
+[14:12] available and the costs become more competitive so for for for nuclear for example so nuclear competes
+[14:21] very well in many but not all markets and what it's driven by is in part the the regional endowments but we also now
+[14:29] when we look Beyond plant level to the grid level we see that the profile cost so if you remember from the definition those are the costs of
+[14:37] compensating for uncertainty and intermittency really drive the system level costs and my next slide
+[14:45] is really sort of the the most important um and and quite profound conclusion from from the work that we've done at
+[14:53] the Nea on system costs modeling what what I'm showing here is a three-dimensional graph and and I want to just take a minute to walk you
+[15:01] through it because I think it is quite quite profound and has significant policy implications so the vertical axis
+[15:09] is system costs on the horizontal axis heading off to the right
+[15:15] is the share of variable Renewables in the mix so from a very low share of variable Renewables at the front edge to
+[15:24] I think we go up to about 80 85 percent variable Renewables at that back Edge the axis that goes off to the left
+[15:32] that's the carbon constraint at the green line you can see we're cutting the system at a carbon
+[15:40] constraint of about 50 grams per kilowatt hour and that corresponds in many jurisdictions roughly to their 2030
+[15:48] targets and at the red line at the back we're going to Net Zero so if you impose a carbon constraint of Net Zero on the
+[15:56] system you end up at that red line at the back which is for many countries in many jurisdictions the 2050 Target so
+[16:03] now let's talk about the shape of the graph you can see that at some point in the system
+[16:10] as you introduce more and more variable Renewables into the system you start to make the system costs rise and they
+[16:20] start to rise dramatically so why is that the reason is because you have to compensate for the variability you have to back stop those variable Renewables
+[16:27] with either storage batteries or some firm base load like hydroelectricity or nuclear power now if you're if you're
+[16:37] focused on 2030 and you see that green line where there is a societal preference for variable Renewables there
+[16:44] is a price premium to be paid if you want to get your system to a very high share of variable Renewables and in some
+[16:51] social contexts that price premium might be acceptable there might be a sufficient preference in the citizenry that they want to pay that price premium
+[17:00] but take a look at what happens as we drive the carbon constraint from the 2030 targets to Net Zero the
+[17:06] differential the the the the the extent of that Surplus this system costs driven by those profile costs to compensate for
+[17:14] variability has become even more extreme and that's what we call we call it the system causes Cliff so if you were at 75
+[17:22] variable Renewables you've set yourself on a path to success for 2030 but probably the costs of maintaining 75
+[17:30] variable Renewables on your grid for that 2050 zero carbon constraint become prohibitive so why do the system costs
+[17:38] become more and more expensive as you go to zero the reason for that is because the options for backstopping variable Renewables become increasingly scarce
+[17:47] increasingly complicated increasingly expensive as you have to take natural gas off the system and you have limited
+[17:54] battery storage and you really need to be deploying other options for backstopping so the shape of this curve we think is
+[18:02] universal the fact that it is exponential growth in the one dimension as carbon goes to zero and the fact that it's an s-shaped graph or f-shaped curve
+[18:12] in the other direction as you go as you increase the share of variable Renewables now the height of that system costs grid depends on Regional
+[18:20] endowments so we do country specific studies because the height of this graph and
+[18:29] exactly where the point of inflection and where the the hockey stick curve occurs varies by country by country but
+[18:35] the shape of it is a universal truth variable Renewables impose higher system costs my last slide
+[18:43] are the conclusions and systems level thinking is necessary because if you are only looking at plant level costs you're looking at incomplete information
+[18:52] incomplete information leads to bad decisions the grid level costs imposed by variable sources of power growing increasingly
+[19:00] expensive as the share of variable Renewables rise and the unique characteristics resource endowments and policy conditions of the electricity system in a specific country
+[19:08] or jurisdiction is what is going to determine the extent of those system costs and so I thank you for the opportunity to uh to provide this uh
+[19:18] this overview because it really goes to how we at the nuclear energy agency think about what are the challenges and in this case the cost implications of
+[19:26] integrating nuclear with variable Renewables thank you thank you Diane and uh now we'll have a I would say another
+[19:34] uh view of this uh analysis but from the point of view of France
+[19:42] you're uh from EDF and you're you're going to talk about recent scenario studies that were done in France exactly
+[19:50] right send qre for inviting me and thank you also for the introduction because I guess we need a really data to take the right decisions and based on facts are
+[19:59] not on opinions and that's a really really important so thank you so it is based on a
+[20:06] scenarios that were made by RTE actually uh The Entity responsible of the Grid in France that is subdiviary 100 of EDF and
+[20:14] it was made at the request of the government and it highlights some scenarios with 100 Renewables up to a
+[20:22] large mix with a with nuclear I hope ah it's not gonna work
+[20:31] sorry okay it's working this one okay good
+[20:40] okay so first uh as you see we are already largely decarbonized facility
+[20:46] utility uh with more than 90 percent of our production energy production that is based on low carbon uh either nuclear or
+[20:56] Renewables and of course we have some complements with gas and we are quite phase out from fuel from fuel on a coal
+[21:04] unfortunately we got to restart a call a coal plant this year due to the crisis so this study was made of course before
+[21:12] the crisis that we face right now uh so it's a main message
+[21:18] it's going too fast I'm in trouble
+[21:25] I'm going too fast obviously okay
+[21:34] good so maybe we shall go to as now the next one next one next next
+[21:45] one okay so one of the basics of this is that actually
+[21:53] um that's the reason why there is no competition between the energies because currently uh the current uh consumption
+[22:01] is around 1600 character and only 25 percent of it is electricity and even if you are lower by 40 terminal
+[22:10] consumption by 2050 you need to increase dramatically the level of electricity
+[22:17] production to phase out fossil so the main message right now is that even if
+[22:24] you're really gain a lot of sufficiency and efficiency in terms of consumption you need to increase dramatically your
+[22:33] electrification in order I mean to achieve fossil fuel out so there is no compaction between energy because we
+[22:40] cannot achieve currently with our mix what is necessary to achieve Net Zero by 2050. so whatever it's nuclear or
+[22:49] whatever it's renewable so clearly we need both in order I mean to face this challenge uh that's the reason why
+[22:57] um uh RT provided some scenarios either in terms of consumption in terms of electricity so it goes it's ranging
+[23:05] between 550 terometer to uh 750 terawatta depends on of the level of sufficiency and efficiency or a full
+[23:14] range visualization process of a front where we go we will get back some industry in France in order to to get a
+[23:23] more products produced in France and also maybe next slide
+[23:29] okay and some also uh scenarios in terms of generation mix whatever it's largely
+[23:36] Renewables or it includes a large part also of nuclear mix including existing
+[23:43] Central existing nuclear power plants or new build including also smrs so you see that the recent discussion that we have
+[23:51] with the government LED necessarily with a mix with a maximum of a new build and to extension of our nuclear problem but
+[24:00] still it's something that it's good because even the data are not exactly in line right now with the current crisis with CC order magnitude is quite is
+[24:10] quite important to to have in mind and we see clearly uh that currently we we need the sinking team in terms of
+[24:18] tower Tower and not in terms of gigawatt because a lot of people are talking about gigawatt installed and they make a confusion between what we need to
+[24:27] produce this terrible Tower and what we need to install is gigawatt and you see on this on this graph that actually if
+[24:33] you move to New only new Renewables you need to install twice time then if you keep into the business uh
+[24:43] nuclear essentially due to the load Factor so maybe you can move to the next slide
+[24:51] uh so actually it's quite the same as you uh presented uh but from the French
+[25:01] perspective I would say in terms of cost yeah and you see that actually all the scenariosis three scenarios with most
+[25:09] Renewables are on the left and including uh nuclear on the right and you see clearly that more you include the
+[25:17] Renewables what the cost is essentially due to the fact that you need to include in your business flexibility for the
+[25:24] grid essentially what you mentioned the cost is higher if you have a large part of a renewable in the business and you
+[25:32] need to address it because actually when the wind is not blowing or the sun is not shining in this case you need to back it up and if it's not by fossil you
+[25:41] need to bucketed by batteries hydrogen production or whatever and of course it increases a lot of cost
+[25:48] but conversely if you have a lot of nuclear in the business the flexibility is less and the load
+[25:56] base is insured by nuclear and you can back it up renewable that's a reason why we are talking about a partnership between the Renewables and and nuclear
+[26:05] of course if you want to achieve this increased massive increase of electricity production it's difficult with only nuclear because nuclear takes
+[26:14] time I mean to be built we should have taken the decision maybe 20 years ago it's not the case so clearly we need to live with our existing Fleet and with
+[26:23] new builds but it will take time to build them and we need to increase our Renewables in order I mean to meet the Target and in this case nuclear will
+[26:31] back it up in terms of trade sufficiency so it's clearly the need if you go to the next slide and you have exactly the
+[26:40] same thing for carbon footprint it's not my fault huh carbon footprint you have exactly the
+[26:47] same issue actually when you go to to Renewables when you go to your Renewables the
+[26:55] carbon footprint sits higher and essentially to the life cycle essentially to the life cycle we have
+[27:03] made an analysis in front of the life cycle of a nuclear power plant and we found that actually we we spend around 4
+[27:12] grams per kilowatt it very low essentially because in front also part of the process is fed by low carbon
+[27:19] energy and so it's a it's really a I would say a virtue cycle but clearly if
+[27:26] you take into account the full cycle of life sometimes it's difficult I mean to to compete with nuclear so nuclear is
+[27:34] clearly a good option also for food for carbon footprint and it's all so good in terms of material consumption because when you
+[27:43] take into account I mean the metal that is needed for windmill or whatever clearly it's not competing with a
+[27:51] nuclear with very low consumption in terms of materials and it's also in terms of land use
+[27:58] we are facing right now some difficulties to have land use because people they don't want to artificialize
+[28:05] uh so clearly the mix between nuclear and Renewables it's absolutely mandatory uh first because we cannot afford I mean
+[28:13] to completely met meet all the requirements of electrification with only one type of energy and second because nuclear really bring into this
+[28:23] game a real net advantage in terms of low carbon footprint and actually cost
+[28:30] especially for the flexibility for the green thank you thank you uh dtso Kirsty when
+[28:38] uh when we talk about nuclear and Renewables what does it what does it mean for you what are your thoughts for
+[28:45] this discussion thank you Henry um and thank you for inviting me to contribute my name is Kirsty Gogan I'm the co-founder of terapra Praxis which
+[28:54] is a non-profit organization working on developing really scalable climate Solutions particularly targeting parts
+[29:01] of the economy that actually can't easily be electrified or decarbonized by wind and solar because of course the thing about nuclear energy is that it
+[29:10] produces not only potentially very low cost power but also Heat and the technologies that are being demonstrated and commercialized will be coming to
+[29:18] Market in the late 2020s uh will produce even high temperature heat so let's look at how these Technologies could be
+[29:26] working in partnership with with Renewables oh one other thing to say which is that you know we absolutely have to you know completely decarbonize
+[29:35] the electricity grid and then expand it to enable electrification but we also have to decarbonize other parts of the
+[29:42] economy including transport heavy transport like shipping and Aviation as well as industry and other heat
+[29:49] applications so um there's four ways that I want to tell you about today in which nuclear energy
+[29:56] can can complement Renewables in the system so firstly of course flexible generation in the electricity grid this is a very straightforward one of course
+[30:05] we know that nuclear power plants today can already operate flexibly but it's not super economic for them to do so because they'd much rather run all the
+[30:14] time but if you couple um uh nuclear power plants or small modular reactors with thermal energy
+[30:21] storage then you can actually have the nuclear plant running at its 90 or more capacity Factor charging the battery
+[30:30] which is the thermal energy storage and then dispatching to the grid when wind and solar aren't generating electricity
+[30:36] now if you do have a grid made up of low carbon sources like wind and solar and nuclear energy there's a risk you're
+[30:44] going to have low power prices all the time because they have very low operating costs so we do need to consider a very careful Market design to
+[30:52] enable low-carbon Technologies to be built uh contracts for difference regulatory acid-based models to support the investment required in these Capital
+[31:01] uh intensive Investments or and indeed a capacity markets which we found can really make a huge difference to
+[31:10] investments in nuclear so that's flexible generation in the grid I've got three more one is co-generation of
+[31:18] hydrogen heat and Power so you know in this case you can have a nuclear power plant which could actually
+[31:25] be a conventional light water gigawatt scale power plant or it could be one of the newer Technologies more modular
+[31:33] reactors or Advanced reactors coming to Market linked up to the electricity grid but also with the potential to generate
+[31:41] hydrogen or Supply heat directly to Industrial users or other heat users the
+[31:48] size will be a plant that's being planned in the UK right now is incorporating you know these options to
+[31:55] enable you know a really broad value proposition for a local energy users as well as to the larger grid so that's
+[32:04] co-generation of heat and power and hydrogen and the next is dedicated hydrogen production now in this case you're
+[32:13] really transforming the traditional electricity LED business model for nuclear energy because rather than being constrained by size of the electricity
+[32:22] grid access to long-term power purchase agreements grid connections if you're making a hydrogen-based synthetic fuels
+[32:31] which are Commodities that you can store and transport and Export to Global markets then you can really locate your
+[32:38] facility where it's convenient for you and you can also expand the size of the facility dramatically so we have a an
+[32:48] example of this called the hydrogen synthetic fuels gigafactory which is sized to be like a Refinery scale
+[32:56] production facility with a fully integrated manufacturing installation and production facilities all co-located
+[33:05] which enables very large production 20 gigawatts thermal in this case producing two million tons of hydrogen per year at
+[33:13] a dollar a kilogram the scale of the of the manufacturing facility enables those very low costs and then
+[33:22] the last one that I want to mention is the opportunity to apply the small modular reactors for the
+[33:29] application of heat to replace the coal boilers at existing coal plants now coal represents almost a third of our Global
+[33:37] carbon emissions and there's two terawatts of coal operating today globally so if we could
+[33:44] replace those coal boilers with small modular reactors using thermal energy storage to match the Steam and heat requirements at those existing coal
+[33:52] plants then you could actually see a very low cost very scalable very repeatable opportunity to essentially repower those coal plants and continue
+[34:01] using the existing transmission and infrastructure that's there as well as of course helping to protect those jobs
+[34:08] so my final remark Henry and then I'll start by promise is that none of these
+[34:15] applications are being properly represented in Energy Systems modeling but actually when we do start to represent achievable costs and these
+[34:24] applications at scale in Energy Systems modeling it has a transformative effect on our prospects for achieving that zero
+[34:31] in a timely and affordable way so that was that would be my my last call to action thank you thank you Kirsty and and that actually gives us the the segue
+[34:39] to the to to the questions because uh um right now on the sort of policy making
+[34:46] uh front uh we we're not hearing uh very much the arguments that you've uh you've
+[34:53] reached uh uh put forward so I'll start with the with the Dr Huff so you know the nuclear Community has been saying
+[35:02] for for I would say quite a few times a few years now that the nuclear is the right partner with Renewables can help
+[35:09] with integration uh into low carbon Energy Systems yet uh the renewable Community or the renewable sector is not
+[35:18] necessarily very receptive to those arguments so why is that why are we not
+[35:25] maybe are we not communicating well and what do you think needs to be done to uh to address this uh uh better
+[35:34] representation well um so here we go let's switch on
+[35:43] all right uh thanks for this I think it's really important because I think if you ask this question 10 years ago we would say
+[35:51] oh well actually you know the renew the nuclear Community has occasionally made enemies of the Renewables Community by saying oh well you know that we're
+[36:00] better than these variable sources in X number of ways and you know nuclear could do it all better and I don't think that helped and I think we've learned
+[36:08] that lesson and now we really are in a place where the nuclear Community is communicating well but how do we really sort of
+[36:16] um how do we deal with other pieces right the broader renewable community that you see around cop you know is very
+[36:24] open-minded to Solutions today I think there is a recognition of the existential threat of climate change among this community the like the
+[36:33] potential for you know fossil fuels to continue to execute eco-terrorism basically and I think engaging on those
+[36:42] topics where we agree is a critical component of becoming part of a single team it sounds all very sort of motherhood
+[36:51] and apple pie but I I fully expect that if each one of us left this Pavilion occasionally and went out to you know
+[37:00] discuss with the World Bank what you know what what is your stance on nuclear power you know Finance right now and
+[37:07] what would change it and then close our mouths and listen a little bit we might get somewhere with some of these
+[37:14] organizations because um one most people
+[37:21] would rather fail than change and so you do need to hear from people but this community this
+[37:29] Renewables community and clean energy Community would not rather fail than change uh no one here in this Pavilion
+[37:37] wants to fail right and I think we can start there another component of this is actually just engaging on policies we're
+[37:45] working together we will beat the enemy right and the enemy is carbon emissions right or actually quite a lot of
+[37:52] emissions and the destruction of our oceans working together we now have a carbon um a tax credit that's technology
+[38:00] neutral in the United States at 25 a megawatt hour and actually you know to your point we have this sort of we have
+[38:09] an estimate of what the social cost of those system costs would be and it's 25 a megawatt hour right your graph takes it all the way up to 100 150 dollars a
+[38:18] megawatt hour for this High penetration of Renewables we're not going to get there with the social costs um you know our biggest attempt at this
+[38:26] is it's 25 five dollars that's what they that's what America is willing to pay for like high you know introduction of low carbon
+[38:33] um sources so I mean to get to this you know we must address people's concerns where they are right
+[38:42] um we need to address the sort of General Public's dread fear of accidents not
+[38:50] just with facts and increased information it is certainly the case that incomplete information leads to bad decisions but it is also the case that
+[38:59] there are real reasons for the fear and concern that people have uh and we need to disambiguate nuclear Powers
+[39:09] relationship to nuclear weapons you know I think the newer generation is less impacted by this conflation but uh
+[39:18] conflating the dangerous dread of nuclear weapons and the history of nuclear weapons production with the
+[39:25] current nuclear power industry has damaged the sort of the view that most humans have of nuclear power I think the
+[39:34] younger generation doesn't have this as much as say my parents generation does but it's worth addressing that these are distinct things much like the combustion
+[39:43] engine is not a weapon like it's not a gun they use the same technology it's basically a piston and an explosion right
+[39:51] um I think we really need to address some of these things and I think in particular you know
+[39:58] it is important for nuclear people to find their way into other conversations we should go and wander these Pavilions
+[40:06] and have a few conversations and listen um and I think we'll come back with better ideas I think we'll come back
+[40:13] with partners and friends I think it's less scary out there than you think it is um and I really I would really encourage us to find ways to inject ourselves into
+[40:22] other conversations with like-minded individuals seeking a solution to climate change like everyone we're doing this right here today thank you thank
+[40:31] you Dr Ahab so we're definitely in the right place but we we need to to to go around the Pavilions a little more but I
+[40:39] I just want to ask you another question reported on this grid grid study uh
+[40:47] performed in France and we have seen in in recent months grid operations doing a reliability studies is the case in
+[40:55] Germany whether that was influential and postponing let's say the phase up but
+[41:03] also in California there's been a great reliability study about uh that played an important role on on Diablo Canyon
+[41:11] can you say a few words about the role of grid operators they are the ones that are going to make our own low-carbon grid systems work
+[41:20] yeah that's right oh wow I think it's us
+[41:32] okay um so there's um there's a serious concern from you know
+[41:41] the average American that when they turn the lights on it will not turn on right because we've now seen fires and extreme
+[41:48] weather events impact our grid uh California who has historically been like you know looking toward a future
+[41:55] with pure 100 Renewables is now very cognizant of the need for Diablo Canyon to remain running so that their grid
+[42:03] does not effectively collapse in particular in the event of a broader you know fire like season Challenge and uh
+[42:12] these sorts of extreme weather events grid reliability in the United States is a public health concern it is true for
+[42:20] the whole world that access to energy is critical it is particularly true in infrastructure like we have in the United States where everything relies on
+[42:29] access to energy and that humans have really gotten used to having you know on demand access to electricity this helps
+[42:37] with public perception and public awareness I think the need for grid reliability combined with the need for
+[42:44] clean electricity means that we do have to find alternatives for fossil fuels that back up our renewable variable
+[42:52] energy sources and I think nuclear is the one and I think approached in this way you know policy makers and decision
+[43:00] makers utility operators you know all sort of can recognize the importance that nuclear can play as this backbone
+[43:08] greater liability studies are very sobering in the United States uh we really do have an incredible speed of
+[43:16] increase in the production of variable renewable energy that is not being met with the like right amount of clean
+[43:24] backup on-demand firm power and the firming nature of nuclear power certainly is valuable um to those folks and I think it's
+[43:33] valuable to folks who invest in infrastructure in general um you know and I think there is an opportunity for us to sort of
+[43:41] communicate that better to the American public but I think this is one of the key reasons why the nuclear power Provisions in the
+[43:49] inflation reduction act and in the bipartisan infrastructure law were incredibly bipartisan is that you know thankfully our you know elected representatives and our Administration
+[43:58] are actually quite aware in the United States of the sort of National Security and public health implications of a reliable grid
+[44:05] thank you thank you very much Diane uh you you highlighted the shortcomings of uh uh only talking about uh uh levelized
+[44:15] cost of electricity and you stress the importance of taking the the system cost approach
+[44:21] um but we know the the lcoe way of thinking is a really well well
+[44:28] established and and last night actually in the UN Side Event on on the interplay of low carbon Technologies there was a
+[44:36] question to one of one of the speakers about the cost of nuclear is uh is much higher than the cost of of wind and
+[44:44] solar so why are you supporting uh um the use of nuclear power so how do we how we do do we communicate this system
+[44:54] approach and and in a way that policy makers will uh understand and and and and act
+[45:01] accordingly I I think that's the challenge right and lcoe levelized electricity that plant
+[45:10] metric is widely used and it's widely used because it's easy to understand and it's easy to calculate um the challenge that we face is that
+[45:18] it's incomplete information and systems level costs have to they're more challenging to calculate because they
+[45:26] vary by System they vary country to Country even within a country they vary regioned region or Province to Province state to state
+[45:34] um and they depend on local conditions they it's not um so it is more difficult to calculate
+[45:41] but I think what we see and this ties to your first question um to Dr Huff is that the system
+[45:48] operators and the power utilities who are responsible for the system level Grid they understand this and and so I
+[45:58] think it's it's a question of energy policy experts um analysts in governments but also
+[46:05] International organizations working with those utilities and system operators to try to communicate this concept and to
+[46:13] make sure that the modeling is complete and the modeling shows the the the full system costs for
+[46:21] system and I and I think maybe I would add to this that and we also need to
+[46:28] measure what matters because we manage what we measure and electricity Market
+[46:35] design needs to Value what matters most to society and to policy makers and so
+[46:43] increasingly that means putting a price on carbon because we've we need to value the emissions free feature of certain
+[46:51] power generating options but beyond a price on carbon we need to Value reliability availability flexibility
+[47:00] dispatchability we need to value in the market design those attributes that will create the energy security
+[47:08] that the society and the citizenry expect thank you thank you DJ I'm going to ask you a similar question because your your
+[47:17] presentation of the the RT study highlighted the the the role of this or the contribution of the additional
+[47:25] flexibility uh that the different mixes have on the on the overall cost so how can we get
+[47:34] policy makers to uh the grid operators to come together on on agreeing to the
+[47:41] importance of uh of the these flexibility requirements and their cost implications well I guess it's a difficult question I
+[47:50] mean how to convince politics and so on uh and that's the reason why it's absolutely mandatory to work some data in fact based Solutions and not
+[47:58] something that is uh based on our own opinions but clearly this um this study that was made by RT at the request of
+[48:05] the governor already gave some results because the current position of the government is to move forward on a new
+[48:13] build program of 14 or epr that it's a maximum that he is currently in the scenario so already people are convinced
+[48:20] uh but we need also to make sure that this kind of decision will not be turned uh turn around in the future so it's
+[48:28] necessary to go to a debate also with a lot of people in terms of public Acceptance in order that we can freeze
+[48:38] this kind of policy based on datas and not opinions to a complete debate and then to freeze this solution
+[48:47] for a long term because unfortunately this capital investment is so intensive for the player we cannot shift uh two
+[48:54] years ago we were supposed to be too close at 12 reactors and right now we are supposed to extend the life of our current reactors and to build Fortune
+[49:03] new ones obviously it's a little bit uh difficult so and and clearly we need to stabilize
+[49:11] that and of course to include the grid uh the grid flexibility into the cost needs to be made based on a financial
+[49:20] analysis and as I mentioned we need to make a regulation people need to not to think in terms of gigawatt install but
+[49:27] gigawatt hour what we produce and what is necessary for the demand to to respond to the demand and we need to
+[49:34] have a global access a global impact access and then also to include the carbon footprint if you don't do so you
+[49:42] take only part of it and then in this case uh the result is quite fake I would say thank you uh Kirsty yeah I think in
+[49:50] your uh uh uh first statement you you highlighted all the the complementary benefits of nuclear power Advanced
+[49:59] nuclear power you mentioned cogeneration you mentioned hydrogen um but we know that the rate of deployment of nuclear is uh much slower
+[50:08] than the rate of deploying wind and solar so is there anything that can be learned for the nuclear sector but by
+[50:17] looking at how the renewable sector has uh um developed thanks Henry
+[50:25] um yeah so um a couple of things firstly I think until
+[50:32] very recently I think really prompted by the Russian invasion of Ukraine there has been a
+[50:40] sort of a hidden uh assumption inside almost every single
+[50:48] country's so-called Net Zero plan which was a very strong dependence on gas
+[50:55] and I think now in light of the energy security and affordability concerns that have been raised recently
+[51:03] but very strongly of course in Europe but I think recognized around the world that we really need to transition away
+[51:10] from a dependence on imported gas for our decarbonization and affordability and energy security goals and that has
+[51:17] generated a huge demand for new nuclear energy and the big challenge for the industry to to get back to your question
+[51:26] Henry is how can we deliver fast enough and at the scale that's needed to meet that demand
+[51:32] um now although actually nuclear plants can take a long time to build as we've seen recently in the Europe and in the United States even old colloto for
+[51:41] example which I apologize for my pronunciation in The Finnish plant which took 16 years to build
+[51:49] still is in like the top top set of fastest deployments of zero carbon energy
+[51:58] in a 15-year period per capita because even though it took a long time to build by the time it was built it actually
+[52:04] represents a really large fraction of finish electricity so you know it would even though solar and wind projects are
+[52:12] faster builds they're small in other words and you'd have to build a thousand of them to kind of start to match the sort of outputs that you get from a
+[52:19] large gigawatt scale conventional Nuclear Plant however we have to move away from the traditional project-based
+[52:27] construction model because it is too slow and it will not get us it will not enable us to respond to the global energy crisis it will not enable us to
+[52:35] decarbonize fast enough so moving from project-based construction into high productivity manufacturing-based environments by which I mean a factory
+[52:44] based construction um of products which are very standardized and therefore should be
+[52:51] much easier and faster to license and then to deliver design for manufacturing assembly on site
+[52:59] or indeed shipyards are high productivity manufacturing environments that already make gigantic very complex
+[53:06] high performance highly regulated machines with astonishingly short schedules enabled by parallelization and
+[53:15] Automation and you know modern methods of manufacturing that can achieve much faster costs than
+[53:22] a sequential traditional build so um we will need to take that very seriously we'll need to bring The
+[53:30] Regulators with us we'll need to bring Finance in to enable this to be done we should find it easier to finance these
+[53:37] kind of projects because a lot of the risk associated with you know the long duration of construction of a bespoke
+[53:45] nuclear plant will be eliminated through this standardization product based approach okay thank you very much uh we're coming
+[53:52] to an uh the end of this event so I'd like each of you to maybe make a one minute statement or the message you would like
+[54:01] to share but because since you have the microphone you can start and then we'll uh we'll move towards uh towards Dr Huff
+[54:10] well I have to say that at this cop I've never seen such a a large presence of nuclear energy and I think that's a
+[54:18] recognition of the fact that we're not making enough progress on our it's carbon emissions reduction and that we
+[54:25] need to diversify the options available to us and that's combined with the recognition that nuclear energy can bring incredible value to the
+[54:34] electricity sector as it already is but also to the larger decarbonization Challenge and it's it's fantastic to be here on the atoms for climate Pavilion
+[54:43] so thank you for inviting me well just to clearly uh all the energies are not competing itself we need to to
+[54:51] have massive electronification into the carbonize and obviously nuclear is really a good asset in this business so
+[54:58] to to make it uh to make it carbon free I think I would close with um what I
+[55:06] think is very encouraging that that there has been um an increase in the seriousness of the conversation about what are the true and
+[55:14] real and achievable options in front of us uh the climate crisis has been compounded by an energy security crisis
+[55:22] and which is a a travesty but what it has done is it has created a seriousness
+[55:31] to the conversation and as the the timelines and the emergencies and the crises become more acute
+[55:38] we are forced as a global Community to to be very real about what we can
+[55:44] achieve uh immediately and what that is doing is it's forcing certain aspiration
+[55:51] and perhaps a bit Fantastical um options to to fall to the side and one of the things that has happened is
+[55:59] an increase in the the um seriousness about nuclear energy as in terms of long-term operation of existing fleets and we've seen
+[56:08] announcements in countries that have reversed decisions around phase out we saw Diablo cannon in the U.S even
+[56:16] Germany talking about considering Life Time extension and and other fleets in Europe as well and nuclear new build and
+[56:25] we have heard very ambitious announcements from um from the UK from France from others
+[56:32] from Korea we have in small modular reactors and novel Technologies generation four Technologies for heat
+[56:41] and hydrogen we see very big commitments and steps being taken in the U.S in Canada and elsewhere so I think that
+[56:49] we're seeing a real she as a real sea change a real build in momentum and there's a tremendous opportunity in
+[56:57] front of us as the nuclear sector to step into this role to do what we know we can do and what we must do
+[57:05] towards climate Solutions but but there's also a call to action
+[57:12] here and we need a paradigm shift in how we deliver projects in the nuclear sector we need to drive down our costs
+[57:19] we need to engage with the public build public Trust And so there's a lot of things that we need to do right so it's not just a call to action it's it's a
+[57:28] call to succeed and there's an urgency yeah I mean it's all been said but I
+[57:36] will certainly say like you know if if we leave with nothing else it's that there is a huge amount of work to do it cannot be done by Renewables alone even
+[57:45] if we just stick to our lane and do the things nuclear is the only thing is good for right like replacing coal plants in
+[57:52] a very sort of direct way we will have more work than we can manage so you know I think it's really important to note that as we think about the integration
+[58:01] of nuclear and Renewables there is so much to do there's enough space for everyone to play and to play together things like hydrogen really allow us to
+[58:11] sort of be more flexible Advanced reactors we'll hear about in the next session I see we've got some of our Crown Jewel companies here to talk about
+[58:20] that and I think those those reactors will be more flexible and they present an opportunity for us to really think
+[58:26] ahead about strategic work on building out new nuclear where it is the best positioned to succeed and where Renewables couldn't do doing on their
+[58:35] own in that way we'll be a good team complimentary rather than competition here is the name of the game and our
+[58:42] policies already reflect that in the United States we're lucky to have this these two new bills that came out with historic numbers of dollars across the
+[58:50] clean energy sector we've got Earth shots in hydrogen Earth shots in process Heat and the department of energy really sees nuclear as part of the envelope and
+[58:58] so you know I really expect that at least in the United States we'll be running with it full steam so thank you very much Dr Huff thank you very much to
+[59:07] all the speakers this is an excellent conversation and I would say let's let's meet at cop 28 and continue the
+[59:16] conversation on nuclear and Renewables but perhaps let's meet before culture of the eight and and continue the conversation hopefully with the
+[59:24] renewable sector as well uh as I said we need we need to have that engagement uh outside outside the nuclear sector thank
+[59:33] you very much everyone and a big clap for the speakers please
+[59:37] [Applause]
+[59:42] apologies for the sound and the microphone

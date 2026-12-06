@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Mark Nelson
+identity_basis: captions
+field_stated_in_captions: not stated
+evidence_block: B2 Mark Nelson says life cycle emissions of operating nuclear plants are three or four grams of CO2 per kilowatt hour, about 10 times cleaner than solar in Germany.

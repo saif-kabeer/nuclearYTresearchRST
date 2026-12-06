@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Aidan Morrison (captions 'Aiden Morrison')
+identity_basis: captions
+field_stated_in_captions: not stated (role: 'director of energy research')
+evidence_block: B7 Aidan Morrison says counting embodied carbon, using nuclear is a much better and easier way to reach net zero by 2050.

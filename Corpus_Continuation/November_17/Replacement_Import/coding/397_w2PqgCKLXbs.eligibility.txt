@@ -1,0 +1,5 @@
+decision: Not eligible
+scientist: none (Dave Kraft makes the claims, but his stated background is clinical psychology and community mental health work; no science research or engineering role is stated)
+identity_basis: captions
+field_stated_in_captions: 'my training was actually in clinical psych' (B56); 'my previous background was in community mental health' (B44)
+evidence_block: none

@@ -1,0 +1,285 @@
+YouTube transcript
+Video ID: KPFQnuUZMNA
+Language: en
+Captions: YouTube transcript panel
+Retrieved with: YouTube transcript panel in the browser (caption API rate-limited)
+Tracks: transcript panel
+
+[0:00] - [Allison] Welcome.
+[0:01] As part of CNL's Nuclear Science Week activities, we're excited to welcome CNL's Larkin Mosscrop to give a nuclear 101 talk.
+[0:11] Today's presentation will be made available on CNL's YouTube page and shared on our social media channels.
+[0:18] With that, I will hand it over to Larkin. - Thanks Allison. Good afternoon everyone.
+[0:24] I'm really excited to have you here to talk to you about nuclear.
+[0:27] So this is kind of targeted towards folks who might not be familiar about nuclear and wanting to learn more.
+[0:33] So it's gonna start with the atom, how nuclear energy is used and how it produces electricity, and then all the way through to kind of what's new for nuclear.
+[0:44] So really simple. Nuclear energy starts with the atom. That's also why sometimes it's called atomic energy.
+[0:51] So the atom has a nucleus that's then surrounded by a cloud of electrons, and these electrons are the land of chemistry.
+[1:00] So we won't really talk too much about electrons from here.
+[1:04] Now, those protons and neutrons are really where the magic happens for nuclear, 'cause in fact the amount of protons and neutrons are what makes the atom and the atomic weight of that atom.
+[1:15] And inside that nucleus is where that fission or fusion reaction can actually happen.
+[1:21] So those protons are positively charged and they don't really wanna stay together.
+[1:26] But when they're with neutrons, they can stay together in the nucleus.
+[1:31] But if you bounce one of those neutrons out, it makes the nucleus unstable and wants to break apart, releasing other neutrons.
+[1:42] So some common terms that you might hear when talking about nuclear or even just atoms are things called nuclides,
+[1:48] which are atoms that contain a particular number of protons and neutrons. So we have some nuclides here.
+[1:55] Deuterium, protium or hydrogen and tritium.
+[1:59] You can see that in protium there's one proton, but there's no neutrons. In deuterium, you have proton and a neutron.
+[2:07] And in tritium you have one proton and two neutrons.
+[2:11] So these are all hydrogen, but they're all different weight because of the amount of protons and neutrons.
+[2:18] You might hear the word isotope, and this is just nuclides that have the same atomic number, but they differ in the number of neutrons.
+[2:25] Again, these are isotopes of hydrogen.
+[2:30] Now, radioactive nuclides are atoms that disintegrate by the emission of a particle.
+[2:34] So this basically means that this atom will want to break apart and when it does it emits energy.
+[2:42] We'll talk a little bit about radiation and what that is a little bit later on. Now, nuclear fission and nuclear fusion are opposites.
+[2:51] Nuclear fusion, nuclear fission, sorry, I'll start with, is a nuclear reaction that splits the atom in half or the atom's nucleus in two parts.
+[3:01] This will form two new atoms and normally it emits radiation by different neutrons coming out.
+[3:07] So it changes the actual atom.
+[3:12] Nuclear fusion also changes the atom, but normally it's when you combine two smaller atoms into one larger atom.
+[3:19] So nuclear fusion actually happens all the time and we're all really familiar with it. It happens on the sun. And so nuclear fusion is the source of all life on earth.
+[3:30] So looking at fission specifically, fission happens when a neutron goes and hits a target nucleus.
+[3:39] That target nucleus then breaks apart into two fission products. They're also called daughters and emits neutrons.
+[3:48] In this example, we're seeing U-235 or uranium-235 getting hit by a neutron, releasing three neutrons and two fission products.
+[3:59] Now, those fission products are generally where you see a lot.
+[4:03] Those also tend to be quite radioactive and those fission products will then continue to last longer time in terms of the radioactivity than even say the target nucleus.
+[4:15] During this breaking apart of the atom's nucleus, you release a ton of energy on top of those neutron getting released, and that energy is in heat.
+[4:26] And that heat is what we use to produce electricity from nuclear energy. So, how exactly does it work?
+[4:34] Well, it works a lot like any type of thermal energy production. So, here you can see the number one.
+[4:41] Number one is the reactor core.
+[4:43] At this place, this is where the fuel is going through a bunch of nuclear fission reactions,
+[4:50] releasing all of that heat as well as those neutrons, which then are going to create more nuclear fission reactions.
+[4:59] Those nuclear fission reactions are controlled by things called control rods. We aren't very creative in our terminology, but it works.
+[5:07] Then what happens is all of that heat is turned into steam.
+[5:12] That steam then turns a steam turbine, just like what you would have at any other thermal plant.
+[5:19] And that steam turbine, which is number four, then creates energy and that energy ships off through a transformer, which is six, off to the grid.
+[5:32] So, also in here, you might see that on the far bottom of there, you see a bunch of fuel sitting in a pool.
+[5:40] That pool is where we move spent fuel bay, a fuel to go sit and cool because not only is the fuel hot to the touch
+[5:48] when it comes out, but it's also radioactive, really hot. So you really wouldn't wanna be touching it anyway.
+[5:55] And it sits in the pool and cools both radioactively and temperature-wise until it moves into a dry cask.
+[6:05] So where does nuclear energy really fit?
+[6:07] Well, I think it's a partner for climate and in fact, Greta Thunberg recently said, it would be a mistake to close down any nuclear plants that are operating.
+[6:16] So it's starting to seem like a lot of places around the world are starting to really understand the role that nuclear can have in climate.
+[6:24] Here you can see that the CO2 emissions by energy source demonstrate that coal and oil and natural gas, of course, are really high in CO2 emissions.
+[6:35] Those things are high carbon and they are fossil fuels.
+[6:40] Now moving down the way you find that hydro is the lowest CO2 emissions and this is because of the fact
+[6:48] that a lot of the hydro already exists, but also that it can continue to produce energy without actual a lot of upkeep in terms of repo and concrete or making new reservoirs.
+[7:00] That's really where those CO2 emissions come from.
+[7:03] The waterway itself is not creating that, but the decomposition of the plant matter, for example, when you flooded out a reservoir is where those CO2 emissions come from.
+[7:13] Life cycle, 'cause these are life cycle types of greenhouse gas emissions.
+[7:18] Now you can see that nuclear is at 16, and this is because of the construction of the actual nuclear power plant
+[7:25] requires a lot of concrete and steel, but also the mining operations associated with bringing uranium to the plant and also operations in general.
+[7:37] However, the actual nuclear fission reaction releases no CO2 emissions.
+[7:43] And so ongoing operations of a nuclear power plant have very little CO2 emissions.
+[7:49] So, you can see in this other figure to the right that there's many grids who have been decarbonized.
+[7:56] And in fact, Ontario did this through nuclear. We have about 60% of our energy from nuclear power.
+[8:04] These are from our stations, Pickering, Darlington and Bruce Power.
+[8:10] The Bruce station is actually the largest nuclear generating station in the entire world, and they're all CANDU reactor.
+[8:18] This CANDU reactor technology was designed here at Chalk River Laboratories, and it's continued its legacy through many different builds all around the world.
+[8:29] Now, you can see through this diagram that if you have a lot of water, so hydro, it's easy to have a fairly decarbonized electricity grid.
+[8:39] But if you don't have that same access to hydro, what's gonna happen is you're gonna really rely on nuclear in order to have a decarbonized grid.
+[8:49] What I love so much about this is that it's not just one thing, and I think that's the most important thing to remember,
+[8:56] is that although nuclear and hydro can provide really base load clean power,
+[9:02] that there is a place for things like wind, and geothermal, and solar energy.
+[9:08] But because wind and solar can be kind of intermittent, in order to really decarbonize your grid, you need to have hydro or nuclear energy.
+[9:19] So, if you look at France for example, there's not a lot of access to hydro, but there's 74% of its electricity comes from nuclear.
+[9:29] You'll note that here, Germany is not on here, and this is because as they shut down their nuclear plants,
+[9:36] they're relying more and more on coal and other fossil fuels.
+[9:41] Luckily, Germany just decided to not shut down the remaining three plants and to extend their life operation.
+[9:49] So the common things that I get asked about nuclear and that you might wanna know about, is about the waste. What about it?
+[9:56] Well, when we think about nuclear waste, we need to think about the three different streams.
+[10:01] The first stream is low level waste, and that's about 90% of the waste.
+[10:06] This is things like rubber booties, or Tyvek suits, or things that might be contaminated.
+[10:13] So, here at Chalk River, while we're moving through a lot of decommissioning, we are looking at getting rid of some of our buildings and those buildings could have legacy contamination.
+[10:25] So those building materials may also be part of that low level waste. 90% of that waste is low level.
+[10:33] About 7% is intermediate level.
+[10:35] Which means that it's either highly contaminated or that itself is low,
+[10:41] is not highly reactive or radioactive contamination and particles that are left.
+[10:47] So only about 7% is intermediate level waste.
+[10:50] And intermediate level waste can be handled in above ground storage while you wait for some of these shorter half-life elements to decay
+[10:59] or that they can also be stored in some of our deep geological repositories, eventually.
+[11:07] Or, again, in some of the disposal facilities or storage facilities that we currently have.
+[11:13] We being also not just Chalk River, but also other utilities.
+[11:18] All utilities around the world currently store all of their own waste as there's no operational deep geological repository worldwide, although Finland is pretty close.
+[11:28] Now, only about 3% of the waste associated with nuclear is high level waste.
+[11:34] And although nuclear has been operating for many decades, in Canada alone, the amount of waste
+[11:41] that is high level waste from the nuclear industry would be about the size of a hockey rink.
+[11:49] We're getting into that season and probably up to this height of a player without their skates on.
+[11:56] And so, all across the many decades that we've been getting clean power, we have quite a small amount of high level waste.
+[12:05] Now, if all the power you got in your lifetime from nuclear, it could all fit in a soda can.
+[12:15] That's how small and energy dense nuclear really is.
+[12:20] Now, I found this picture on the far left, really interesting.
+[12:24] This is actually showing the inside of a storage canister for dry storage.
+[12:31] You can actually see the individual fuel bundles, that's exactly what a CANDU fuel bundle looks like, where there's many fuel rods full of uranium pellets that are just sitting inside of these canisters.
+[12:44] These canisters are currently stored on site and all of our utilities, as well, here at Chalk River, we have several fuel storage as well.
+[12:54] Now up at the top right that looks like a fancy hill and concrete, that's our near service disposal facility that's being proposed at Chalk River labs.
+[13:02] And this would be for low level waste.
+[13:05] And again, it's taking that low level waste and finding a place for it to sit long term. Now, oops, sorry.
+[13:14] At the bottom you can see what might be a deep geological repository.
+[13:18] Meaning, it takes all of the fuel assemblies and then stores them in a canister underground.
+[13:25] Now underground storage is important because some of these radio isotopes are going to have half lives in hundreds of thousands of years, which means that they're still going to be radioactive.
+[13:37] And so, we need to have a long term strategy.
+[13:40] And the Nuclear Waste Management Organization has that long term strategy.
+[13:46] I get asked a lot about safety, and safety might not be the right word, but I'm gonna tell you a little bit
+[13:52] about why reactors might seem so complicated and really where safety comes into play.
+[13:59] Now, deaths per terawatt hour is what we're talking about. Fukushima had zero deaths.
+[14:06] Chernobyl between 32 and 4,000 depending on what you can perceive as a death related to the actual accident or long-term exposure to higher levels of radiation.
+[14:20] Air pollution from fossil fuels results in 6 million deaths a year.
+[14:25] That's because of the impact of both coal, oil and gas on our lungs and pollution.
+[14:33] In fact, one of the reasons that Ontario supports nuclear power so strongly
+[14:39] is because Ontario has the asthma rates since we became a nuclear province
+[14:46] have gone down drastically, that Canadians for nuclear energy is led by a doctor and the reason he got into nuclear energy
+[14:56] and supporting nuclear was because he saw the impact of nuclear in Ontario.
+[15:01] So atomic energy or nuclear energy is responsible for, it has an associated death rate, sorry,
+[15:08] of 0.04 deaths per terawatt hour, which is the smallest. Wind and solar even have more.
+[15:16] And in fact, the likelihood of having a death from energy production related to nuclear is significantly lower
+[15:24] than even as being a teacher, for example, and significantly lower than being a construction worker.
+[15:31] Now, safety is an interesting thing to talk about when you talk about the nuclear industry.
+[15:36] And not only is this because we had only three accidents over like large, big accidents,
+[15:43] again that's Fukushima, Chernobyl and Three Mile Island, but also because many people believe our safety
+[15:50] might be complicated because the reactors themselves are complicated. But in fact, this is because of defense in depth. Defense in depth is really simple.
+[15:59] You can see it in this diagram.
+[16:01] Basically what defense in depth means is that we take multiple types of defenses between the hazard and causing an injury or an event.
+[16:11] The more types of defenses we have, the less likely it is that we're gonna have an injury, an event.
+[16:17] So this is how the design for a reactor is come up with, is having engineered defenses, having procedures,
+[16:26] having a culture that's called safety culture and that's a really big thing here in the nuclear industry. And then having oversight and supervision.
+[16:33] And these are what make nuclear reactors seem very complicated.
+[16:37] But in fact, I used to draw a schematics of them on the board when I teach young students. So then they themselves are not that complicated.
+[16:46] However, there's so many layers that allow us to have this record of safety. But what exactly is radiation?
+[16:55] Well, radiation is all around you and in fact, on this demonstrated slide, I'm only showing you ionizing radiation, but there's other types of radiation as well.
+[17:07] So here we have alpha.
+[17:09] Alpha is a type of radiation that is very highly ionizing, which means it will cause a lot of damage to cells, but it could be stopped by just a sheet of paper.
+[17:22] So it doesn't have the energy to go through that.
+[17:25] Beta rays have high energy electrons and it is still highly ionizing, but it can go through that paper,
+[17:33] so it can also go through your skin, but a thin layer of aluminum can actually stop those beta.
+[17:40] Now, gamma and x-rays are both high energy electromagnetic radiation and it can be ionizing.
+[17:48] So those x-rays, that's why you get covered in a lead blanket when you go for an x-ray.
+[17:53] It's to prevent any damage to other organs that might be exposed.
+[17:57] Those gamma rays and x-rays can easily move through paper and thin aluminum, but does get stopped by thick lead.
+[18:06] Now the final type and associated with the nuclear reactor, specifically are those neutron rays.
+[18:12] Neutrons come off of that fission reaction and those neutrons can be stopped by water and that's why a lot of the time we have water in our reactors.
+[18:22] Is because it prevents those neutrons from going where you don't want them to go.
+[18:28] But also that's why we store our fuel that we remove from the reactor in water bays, because it helps us to prevent neutrons from going where we don't want them to go.
+[18:41] So what's next for nuclear?
+[18:43] It's a really exciting time for nuclear and I'm really excited about the future.
+[18:47] Canadian Nuclear Laboratories is doing a lot about the future of nuclear, and I'm gonna touch on a few of those things right now as well as what's happening in nuclear today.
+[18:57] So hybrid energy.
+[18:58] Hybrid energy is the future of energy to reach net zero targets.
+[19:03] It's moving from this conceptual idea of pieces and parts and different energy sources working together into a reality.
+[19:12] The reality where you have a reactor connected to a smart grid with both wind and solar
+[19:19] and batteries and hydrogen production where you have clean energy for your vehicles, and your transport as well as your heat and your home.
+[19:28] Now, up in this picture you can see both supply and demand.
+[19:33] The demand is over in the orange or yellow kind of color and this demand is what sets the grid, what kind of needs that the grid has.
+[19:44] Now that grid needs to be smart, it needs to be smarter than it is right now, and that's because it needs to balance what the demand is as from the production.
+[19:54] And right now we have large nuclear power plants, thermal power plants, and hydro power generation.
+[20:02] All of these are large systems that are usually at the grid scale.
+[20:06] When we talk about grid scale, we talk about big scale.
+[20:10] You're not looking at small things when you're talking about the grid.
+[20:14] Then with those large producers, they can be supplemented by things like wind and solar, but because of the intermittency wind and solar can't be the only source of electricity on a grid.
+[20:27] Now, wind and solar can also have batteries and those batteries can connect into that smart grid to help even out the distribution
+[20:35] because again, demand is going to vary, but there's gonna still be a base load level of demand.
+[20:42] So when you hear about base load, it's what is the average or the base load requirements of the grid.
+[20:51] And most of the time that base load is supplied by those large thermal generation stations or hydro.
+[20:59] Now, at Canadian Nuclear Laboratories we develop the HESO model.
+[21:02] The HESO model is Hybrid Energy System Optimization, and it's one of the first models
+[21:08] that's been able to take all of these types of features and actually come up with the best optimized hybrid energy system.
+[21:18] Now, the hybrid energy system is because there's a huge variety of energy generation storage and conversion technologies that you can use,
+[21:27] so storage things like thermal storage or chemical storage, there's conversion, so making hydrogen for example, and then different types of generation.
+[21:37] Of course, moving away as much as we can from natural gas and coal.
+[21:45] Then moving into things like hydrogen and solar as well as small nuclear. The next thing is more nuclear.
+[21:54] Not only do we need large conventional reactors such as the CANDU, but we're also looking at small modular reactors.
+[22:01] Small being less than 300 megawatts, modular being able to be constructed in a factory
+[22:09] and then shipped on even the back of a truck perhaps, and set up outside of a city or a small town
+[22:16] or even at a remote mining site or even up north to replace diesel generation.
+[22:23] Modularity is also great because you're able to add units as you need to address your electricity requirements.
+[22:32] These small modular reactors are also a lot towards advanced technologies that have higher heat.
+[22:38] And those higher heat allow us to also use thermal capacity of these small modular reactors to heat spaces such as greenhouses or even homes through a thermal loop.
+[22:51] Now, we also have micro reactors and these micro reactors are really awesome because they allow us the flexibility
+[22:58] to get way outside of grid and move to addressing the need in a community
+[23:05] and using these micro reactors outside of where you might typically think, it needs a lot of energy.
+[23:13] These micro reactors are huge opportunity for Canada, especially because of our demand for up north and these remote mining sites
+[23:22] who might need a little bit less energy than a typical small modular reactor.
+[23:26] These micro reactors are getting developed all around the world and we're looking forward to having a micro reactor probably in the Canada's north,
+[23:35] at least hopefully in Canada's north within the next 10 years.
+[23:41] As I mentioned, there's a lot of new technologies associated with nuclear. These new technologies can be called advanced reactors. I have a few here.
+[23:49] And the pebble-bed reactor is really cool because it uses fuel that's actually in a ball and this ball is some, this type of fuel is kind of melt resistance.
+[24:01] So it's not able to actually melt down or have that same type of accident as you think of when you think of Chernobyl or Fukushima.
+[24:10] But it works the same way with cold fluid coming from the turbine and the heating fluid that's getting heated up through the fission reaction out to the steam turbine.
+[24:21] The molten salt reactor works in a different way, but again, very high temperatures because molten salt is actually
+[24:32] can be up to thousands of degrees and the same function again.
+[24:37] Now, molten salt is actually one of the reasons I fell in love with advanced nuclear and it's actually that cool little freeze valve right there.
+[24:43] Basically what happens is, if your molten salt or the molten salt reactor becomes too high
+[24:53] in heat, what's gonna happen is that freeze valve will melt and the whole molten salt reactor will dump into that holding tank,
+[25:00] stopping the reactions and allowing you to have fail walk away safe.
+[25:07] And that final picture, and I'll give bonus points to anyone who could have guessed it, but that's actually eater, that is the proposed thing for our fusion reactor.
+[25:17] That eater is planning on building.
+[25:20] Fusion, of course, being the opposite of fission, where we're putting elements together to create energy.
+[25:28] So I had to add fusion because it's kind of like the Rube Goldberg machine where it's everlasting energy.
+[25:37] And finally, one of the things that we're doing is advanced medicine.
+[25:40] Advanced medicine right now is in research stages where we're learning how to target the cancer specifically and how we can best create the isotopes.
+[25:52] And here at CNL, we are doing alpha therapy research.
+[25:57] This is allowing us to take an alpha isotope from Actinium-225 specifically, attaching it to a targeting molecule
+[26:05] that's basically like the key to the cancer specific receptor lock, and allowing us to treat cancer
+[26:12] without having the same radiation impacts as you would have from typical cancer treatments
+[26:19] such as your gamma ray treatments or your typical cobalt-60.
+[26:25] So advanced medicine is one of the really cool things that's at the future of nuclear
+[26:31] and is opening so many doors to advance treatments and allowing us to better the lives and the success of medicine in nuclear medicine.
+[26:44] So I hope that you've got a great overview of nuclear now and I hope that you have a bit more of an understanding
+[26:51] of how nuclear fits in to the overall picture of Canadian Nuclear Laboratories,
+[26:57] but also of how the world and sustainability is going to develop over the next 30 or 40 years.
+[27:04] And if I have to say one thing, it's that net zero needs nuclear. Nuclear is climate change partner.
+[27:12] And it's not only that, it's sustainable development's partner supporting agriculture, medicine,
+[27:18] transport, healthy lives of people and livestock as well as supporting the infrastructure needs and desalination for water support across the world.
+[27:31] So I appreciate your time today and I think I'll open this up to questions. - [Allison] Thanks so much Larkin.
+[27:39] We do have a few questions and we encourage anyone who is listening in to type your questions into the Q&A box at the top of your screen.
+[27:52] So the first question is, if a country gets nuclear energy, what stops them from pursuing?
+[28:02] - Yeah, I...
+[28:04] You cut out a little bit, but I think you said nuclear weapons.
+[28:07] And you know, this is a great question 'cause even when you speak to really young students, some of the first things they think of with nuclear is nuclear bombs and nuclear weapons.
+[28:16] Now the reason why is 'cause there's a non proliferation agreement that says, if you have nuclear energy, then you're not allowed to have nuclear weapons.
+[28:24] And so although there are places that have both, that is in order to now get nuclear energy as a new country, you would have to sign onto these agreements.
+[28:35] Now, this doesn't prevent them from necessarily, however, once you sign onto this agreement and have nuclear energy,
+[28:42] the International Atomic Energy Association is monitoring your fuel and all of your fuel waste.
+[28:51] And so, I think that this is, energy is prosperity.
+[28:56] All it really takes is anyone to look at that picture of Korea, where you have South and North Korea and North Korea is dark and South Korea is bright.
+[29:07] South Korea has nuclear energy, has access to it. North Korea does not. It has nuclear weapons.
+[29:15] And so, all it takes is to see how much nuclear energy has changed Koreas
+[29:22] and how nuclear weapons is not producing that prosperity that you would expect or that energy would have.
+[29:31] So I think energy equals prosperity.
+[29:33] Without energy countries cannot grow and meet their potential.
+[29:39] So that's kind of what stops people from moving from nuclear energy to having nuclear weapons. - [Allison] Great, thank you.
+[29:48] So next question. What do you feel is the biggest misconception about nuclear?
+[29:56] - So I think that the biggest misconception about nuclear is that it's dirty and that there's a lot of waste that's really dangerous and we don't know what to do with it.
+[30:06] Now, what I usually say is, you might not be able to see. Oh, there you go, you can. This is a plastic bottle.
+[30:13] This plastic bottle, when I'm done with it might be recycled if it's the right kind of plastic, but it might also end up in the garbage, as does a lot of different types of plastic.
+[30:24] This plastic bottle will last for decades, not even decades, hundreds of years, probably thousands of years, and as microplastics maybe even millions of years.
+[30:35] So this plastic bottle made by Contigo doesn't have but any other plastic bottle.
+[30:42] It doesn't have a waste stream planned. But all of our nuclear waste does. This is one of the really interesting things about nuclear.
+[30:50] It is the only industry that produces energy as well as medicine and so many other things for the world that has to plan its waste and decommissioning.
+[31:00] And not only planned, but have money set aside for waste and decommissioning at the beginning when it was initiated, when you start to build.
+[31:10] And so, I'm like this plastic bottle that might go to the landfill and last for millions of years.
+[31:17] We actually in nuclear know more and understand more about our waste than any other industry does.
+[31:25] The other thing is that it's unknown and dangerous.
+[31:29] The people who work at these reactors are highly trained and know how to operate their systems and know how to understand
+[31:36] when things are not going the way they're supposed to or when things are going great.
+[31:41] We can also detect it easily with something called a Geiger counter. The Geiger counter beeps every time a atom breaks apart.
+[31:48] So if it's beeping a lot, then there might be contamination there.
+[31:52] As someone who used to work in remediation, if I went into a field that was full of lead, I wouldn't have known that
+[31:59] until I send the sample off to the lab and get the results back a couple weeks later.
+[32:03] But in nuclear, I can walk around with this Geiger counter and I can know that there's contamination right there.
+[32:10] So that alone allows us a little bit more understanding of contaminants and what things are than if we were just using other types of contamination.
+[32:21] And those other types of contamination can actually be more dangerous for you.
+[32:25] For example, cyanide is way more dangerous for you than say thorium, even though thorium is radioactive.
+[32:35] - [Allison] Great, thank you. And you're clearly very passionate about nuclear.
+[32:40] What do you tell people interested in pursuing a career in nuclear science?
+[32:46] - So, I think it's that you don't have to be a nuclear physicist to get into nuclear. Nuclear.
+[32:51] I'm actually a biologist who studied environmental remediation and environment, and I ended up at CNL, fell in love with nuclear and now I can't get enough.
+[33:02] I'm doing my PhD in public policy about energy and it's because I think it's so important.
+[33:08] But also in nuclear, everyone is needed and everyone is welcome.
+[33:13] We need people from nuclear physicists, 'cause don't get me wrong, they're pretty important, to material scientists, engineers, drafts people,
+[33:22] lawyers, administrative staff, and even like you Allison, communication staff. We need everyone in nuclear.
+[33:31] So if you are excited about energy, if you're excited about climate change or if you wanna be involved in industry that is a partner for climate
+[33:39] and a partner for sustainable development, then nuclear is that industry, no matter what your background. - [Allison] Thank you again.
+[33:49] For everyone who's listening in, just a reminder that this will be posted on YouTube and we're sharing it across our social media channels.
+[33:57] So if you've tuned in and you have some questions, please feel free to actually just put them in the comment section of whatever post you're watching this in.
+[34:07] And we would love to get back to you with some answers. So thanks again, Larkin.
+[34:12] And you know, it's been a great Nuclear Science Week and we're looking forward to another webinar tomorrow. So hopefully everyone can tune in then as well.
+[34:21] Thanks again. - Thanks. Bye guys.

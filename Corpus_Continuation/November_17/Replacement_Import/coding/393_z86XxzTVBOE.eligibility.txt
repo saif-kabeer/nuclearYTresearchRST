@@ -1,0 +1,5 @@
+decision: Not eligible
+scientist: none (Aidan Morrison speaks, but nuclear appears only in one passing reference, B3; the segment is about AEMO's independence)
+identity_basis: captions
+field_stated_in_captions: not stated (role: 'energy expert')
+evidence_block: none

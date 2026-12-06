@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Charlyne Smith (captions 'Dr Charlene Smith')
+identity_basis: captions
+field_stated_in_captions: one of 'three nuclear Engineers' (host); 'senior nuclear energy Analyst at the Breakthrough Institute'
+evidence_block: B4 Charlyne Smith says nuclear is one of the most reliable consistent solutions to rising demand, which Jamaica needs to keep power through extreme weather.

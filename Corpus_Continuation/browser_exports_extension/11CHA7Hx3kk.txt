@@ -1,0 +1,368 @@
+YouTube transcript
+Video ID: 11CHA7Hx3kk
+Language: en
+Captions: YouTube transcript panel
+Retrieved with: YouTube transcript panel in the browser (caption API rate-limited)
+Tracks: transcript panel
+
+[0:00] okay I'm Ken Keller representing any 42 uh uh offset fuel cycle and uh and supply chain
+[0:08] um Bill Makai is the director who's away from town right now we have three major areas in our in our
+[0:16] r d program uh systems analysis um uranium Supply or hey move and then fuels development
+[0:24] systems analysis might be of a lot of interest to the university folks it's where we step away from the
+[0:31] micromanaging of fuel Composites and Alloys and step back and and look at systems usually Energy Systems this can
+[0:40] be technical or economic and um so this might be a really good entry for universities that maybe don't have the
+[0:48] Deep nuclear engineering departments and still want to get involved in in energy in the energy
+[0:55] field so that's an air systems analysis um since analysis they have technical
+[1:03] people staffed and then they they go out and use whatever resources needed whatever expertise needed be it an
+[1:10] economist or a nuclear physicist or an engineer um right now there's a lot of uh near-term interest in advanced reactors
+[1:19] that need to use enrichment Beyond five percent uranium and so the commercial industry isn't set up for that right
+[1:27] they're set up for just a low enriched uh commercial reactors right now so we have a couple areas we work on there to
+[1:36] get uh this High assay low Rich geranium which is basically between five and twenty percent usually going towards the 20 percent
+[1:43] uh one one way we can get our hands on uh uh really high in Rich geranium and then down blend it that's one program we
+[1:51] have another program we have is uh from the old ebr2 reactor um we uh there's basically our
+[1:58] environmental radiation program to process the spent fuel there and there's a lot of good uranium not a lot but High
+[2:06] concentration of good uranium in there so we're getting uranium there and because we're kind of caught between the chicken and egg on uh on reactors
+[2:16] needing a fuel supply and then a commercial vendor supplying it right now there isn't the demand or to supply what what should start first so that's where
+[2:24] doe is stepping in and working on centrifuge Technologies for a demonstration to provide a small amount
+[2:32] of uh Halu to kick-start uh these Enterprises that want to demonstrate Advanced reactor technology
+[2:40] not a lot of opportunity there for universities this is pretty much the one program to develop some centrifuge
+[2:47] technology that's pretty mature now and and in the demonstration phase and then the next area is fuels
+[2:55] um two major categories we handle in any 42 is uh excellent tolerant fuels for the existing light Water Reactor Fleet
+[3:02] and then Advanced reactor fuels um the accident tolerant fuels is interesting it was initiated by a response to the Fukushima accident and
+[3:11] the steam exposure of the fuels and the failure of the fuels so that was the direct um work and there's been a lot of
+[3:18] success near term some neat technological options and then there's there's long-term options that are that are more challenging and one interesting
+[3:27] feature once you increase the performance of your fuel say with cladding then you drive your
+[3:34] um your fuel harder and you get new phenomena the current phenomena is uh fuel fragmentation relocation and
+[3:42] dispersal it's something where current burn UPS uh ceramic uranium oxide fuel wasn't it wasn't much of a concern but
+[3:49] now that we're going to potentially have this more robust cladding that allows us to keep the fuel in longer longer we might actually experience different fuel
+[3:58] damage mechanisms so one solution leads to new problems which needs leads to further Solutions that's the excitement
+[4:05] of nuclear engineering and then of course in the advanced reactor fuels area mostly we're focusing on metal fuels these would generally be for first
+[4:14] fast Spectrum reactors and these are going to all of these they accentonic Fuel and the advanced reactor fuels will be Amplified
+[4:22] um tomorrow in in specific uh talks there so that's that's a basic summary for any 42. thank you
+[4:32] thank you Ken now we'll move on to our next presentation by Stephen Kung for the office of materials and chemical
+[4:40] Technologies I'm gonna unmute Stephen can you hear me
+[4:47] yes we can hear you please go ahead all right great thank you very much okay hi good morning
+[4:54] um thank you for joining us this morning my name is Steven Kohn uh I'm the office director for the material and chemical
+[5:03] technology in E43 I'm going to give you an overview of an E3 43 program so at
+[5:10] least my contact information my phone number and the email below feel free to contact me if you have further questions
+[5:16] later on next slide please here is a presentation outline I'll
+[5:24] start with a I will start with uh our organ in your
+[5:34] organization and any 43 program managers and then I will inform you our an E43 uh programs to worship and the r d
+[5:42] approaches which include material recover and the waste phone development mrwfd and also our mpac material
+[5:51] accounting protection accounting and control Technologies and lastly we have a new activity called the Innovative
+[5:59] nuclear material in him so then I will cover some U.S program and the international collaborations so this
+[6:06] will show you where r d work was conducted in the U.S institutions and then lastly I'll go over our 2023 uh
+[6:16] cinr Topics in the rng43 related topical Scopes and specific
+[6:24] topical areas so next slide please here is um our overall and E
+[6:32] organization structure I highlight into red boxes are the any four organization we are talking about and you we are
+[6:39] under any four and next next please oh yeah yeah okay so our test our Deputy
+[6:47] assistant factories and the graphics you can see that in E4 and any43 just off some material and chemical technology
+[6:53] under that program there so next slide please okay here's a uh staff within office of
+[7:02] material and chemical technology my name is Stephen Cohn here I'm the office director I'm also the acting program
+[7:10] manager for aqueous separation hypersex demonstration and we have uh two students
+[7:17] she's a material engineer she helped coordinate any material RNG program and
+[7:24] also within the uh NE as well as Poe inter-office of coordination uh slew
+[7:33] also represented is the noise for me or from the background
+[7:44] let me check on that Stephen and see if there is someone that I need to mute here
+[7:53] okay go ahead please thank you sorry about that okay all right no problem and Sue also represents uh office of nuclear
+[8:00] energy in a lot of this uh interagency coordination effort so sue is all all Googling material Material Science here
+[8:09] and the next one is uh Kimberly gray she is the general engineer she she's she oversees off obstacles and wasteful
+[8:18] development and the next one is the pencil selectler here's a nuclear engineer she helps manage ebr2
+[8:25] acceleration and material protection accounting and control technology the the impact campaign and lastly we have
+[8:33] Dr Jim gullet is a engineer nuclear engineer is not a stranger to the multi-self chemistry
+[8:41] Community uh he has 30 years experience at Arkham National Labs she just recently joined daily or become a vet in
+[8:51] our program in E43 so next slide please all right here's our programs dealership
+[8:59] within nuclear and E43 so the first one is the material recovery and the waste form development so this this program
+[9:07] overs to develop the advanced a few recycling technology our goal is to improve a resource utilization and
+[9:16] reduce waste generation and limit the provision risk so we think this program there are three Focus area we're going
+[9:24] to cover in the knee up South Station the first one is the aqueous technology the second one is the multi-install technology and third one is the off gas
+[9:32] and the wasteful and Technology this is under the materials so we want to develop an advanced materials for off gas capture and advanced material for
+[9:41] Waste form so our research priority are informed and guided by Workshop reports
+[9:48] so I list the two Workshop reports down here the first one is a technology and apply RNG needs for molten cell
+[9:55] chemistry this was co-chaired by David Williams and Philip in 2020 2017. so you
+[10:05] can find the report or download the report from the link I provide below and the second one is innovative separation r d need for advanced field Cycles so
+[10:14] this was conducted the last year organized by Bruce Moyer and the Greg lamata so you can find again uh using
+[10:23] the link I provide here to get more information of those priority research area identified within those reports
+[10:32] besides this to reports we also use a National Academy of Science reports
+[10:39] and other doe report to help us to inform all all research priorities there all right next slide please
+[10:47] here the second topic within our program scholarship is material protection accounting and control technology impact
+[10:54] content so in this area we seek to have an Innovative Safeguard and material control and accounting technology tools
+[11:03] and integrated methods for say for a few Cycles there's a counterpart in reactor sites
+[11:11] in this area so tencel will talk about this topic on Thursday I believe so the third area is the Innovative nuclear
+[11:20] materials so we focus on longer term new core and cladding material Discovery and
+[11:27] aging testing so this is a kind of not serve the current reaction needs of all
+[11:33] the the current generation needs we are looking for 10 20 years down the road what's The Nest coming to the to the
+[11:41] play so we are looking for Next Generation in-core climbing materials so next please
+[11:49] okay this tells you where our investments are locate so here's the five I'm sorry eight National Laboratory
+[11:57] next next please yeah here's uh all our uh University as
+[12:05] well uh as a National Labs so we have about eight International laboratory and about 30 some universities in the past
+[12:13] couple years we spend all our investments here most in the U.S institutions here so next slide please
+[12:23] yeah here tells us uh our International Partners please note we do not support any of this International collaboration
+[12:31] using any extra money we just leverage our existing program to work with like-minded democracies in in the world
+[12:40] trying to advance our technology here those including UK in this case uh the
+[12:46] base and the UK and NL and Japanese and uh like uh JEA crappy and the and the
+[12:54] friends the cea and a Korean so KR k-e-a-r-i career atomic energy research
+[13:00] institution so just give you a flavor of what we are doing in the office of an E43 so next slide please
+[13:10] okay next go next yes to to continue to the old stuff
+[13:18] probably I should put them on just let's go next next hey that's good thank you all right so this tells you our only 43 solar station
+[13:27] areas so we I inform you will have three area and the material requirement which one they are listening the greenhouse uh
+[13:33] blue uh uh green colors here so the first one is increase operation and then we support a chemical uh r d in chemical
+[13:42] speciation complexation radiation and process control chemistry our goal is to predict and improve the exercise
+[13:50] separation efficiencies and the second item is the molten cell chemistry and Pyro processing so we we trying to
+[13:57] understand better instance of chemistry r d and to enable a tailing and organizing thought properties and then
+[14:05] the third one is off gas and the wage form for materials discoveries so this fourth one is a m pack so the last one
+[14:14] is the nuclear material Innovative nuclear material so we just covered already so the the next slide
+[14:22] I think this is my last slide I hope I didn't run over time so here the specific topical areas so I will be
+[14:30] talking about uh aqueous separation chemistry tomorrow and on Thursday we have a advanced reactor core and
+[14:38] structure materials so let's go we'll give that talk and then also Kimberly gray will cover material for fuel cycle
+[14:45] applications under mn4 and then the 10 10 cell will cover LS3 with her
+[14:52] counterparts Savannah on Thursday for advanced reactor and a few Cycles facility material counting control and
+[14:59] physical protection and lastly Jim Willard will cover molten salt separation and solution country tomorrow
+[15:07] all right I think uh that's all for my presentation
+[15:16] thank you very much Stephen thanks for presenting okay next we'll go to sweebelle schoepner and she will talk
+[15:24] about the office of nuclear energy Technologies I am the director for the office of
+[15:34] nuclear energy Technologies in my office is responsible for the cross-cutting research under the nuclear energy
+[15:41] enabling Technologies program and the university and competitive research so I will provide a brief overview on the r d
+[15:49] programs under my office to highlight the type of research that's being conducted you will get more details under the different
+[15:57] world scope areas and what work we are currently doing or have done to provide information that may help avoid
+[16:04] duplication and I see you move to the slide so um the the slide shows how the programs
+[16:11] are organized under two teams we have the enabling technology teams that conducts r d and Innovative and
+[16:19] cross-cutting Technologies in support of nuclear energy technology development and the comp the university and competitive research team that provides
+[16:28] competitive opportunities in support of universities and Industry so I will cover the r d programs in the
+[16:35] next couple of slides but I like to highlight the programs under the university and competitive team here
+[16:42] so looking at the right side the nuclear University nuclear energy University program and
+[16:50] eup which is leading the consolidating Innovative nuclear research efforts this week and you will get uh
+[16:58] more overview presentation today to highlight activities and our plans for 23. uh the next is the research reactor
+[17:08] infrastructure that provides fresh Fuel and removal of use fuel to 25 U.S University Research reactors that are
+[17:16] located in 24 universities and the other program we have is um the university nuclear
+[17:24] energy leadership program which is the former integrated University program iup that provides
+[17:31] undergraduate scholarships and Gradle fellowships to students pursuing nuclear energy relevant careers
+[17:38] and now under the industry support we have the industry funding opportunity announcement
+[17:44] uh which is titled U.S industry opportunity for advanced nuclear technology development and that provides
+[17:51] an opportunity to Industry for competitive cost share technical Partnerships to accelerate the develop deployment of advanced nuclear energy
+[18:00] Technologies the next one is the Gateway for Accelerated Innovation and nuclear gains that provides access to the technical
+[18:09] Regulatory and financial support necessary to move Advanced nuclear reactor designs towards
+[18:16] commercialization and manage the any game vouchers which provide competitive support to accelerate commercialization
+[18:23] of innovative nuclear energy Technologies um the third one is the sbir CTR any
+[18:31] program that managed any funding and r d topics under the doey funding opportunity for small business research
+[18:38] managed by the office of Science and and he also participates in the technology commercialization fund program led by
+[18:47] the office of Technology transitions staff funds competitive Awards to National Laboratories to help bring promising Technologies to
+[18:55] commercialization next slide please okay uh the nuclear energy Advanced
+[19:03] modeling simulation program names develops and deploys a set of predictive modeling and simulation tools to support
+[19:11] and in some cases enable improved operation of the current Fleet and the development and deployment of advanced
+[19:18] reactors name supports the highest priority modeling simulation capabilities to meet industry and
+[19:25] nuclear Regulatory Commission needs to speed commercial deployment of advanced reactors names is a multi-lab effort
+[19:33] that aims to develop and deploy predictive computer methods for the analysis and design of light water reactors and non-liable reactors it is
+[19:42] important to highlight that the means tools are for others to use therefore close coordination with industry and NS
+[19:50] r d program is vital the graph here shows all the names goals that are being developed to support multi-scale steel
+[19:58] performance and Structural Materials degradation modeling reactor physics multi-scale thermal fluids multiphysics
+[20:07] and workflow management names work is informed by experimental capabilities and data to best support
+[20:15] reactor deployment and operation in summary means goal is for stakeholders
+[20:22] to use this code to support their needs next slide please the Advanced Materials and manufacture
+[20:31] Technologies is providing an integrated approach to support the development of Advanced Materials Advanced
+[20:39] manufacturing methods and environmental effects studies in support of nuclear reactor Technologies ammt research is organized under the
+[20:48] three areas listed on the left a development qualification and demonstration to focus on the development and qualification of
+[20:56] Advanced Materials and Manufacturing Technologies for nuclear reactor environments in expedient and efficient
+[21:03] manner focused on demonstration the second capabilities development and transformative research to focus on
+[21:10] capabilities needed to support the material development through improved techniques and Technologies such as
+[21:17] modeling simulation machine learning and artificial intelligence and collaborative research and development to focus their research to
+[21:26] support the nuclear energy Community needs with a broad set of options in summary amnt research Alliance materials
+[21:34] design modeling simulation manufacture and R D and D efforts towards Focus goal-driven processes and products whose
+[21:44] end users can be adapted to market conditions this will be accomplished through the implementation of domestic economically viable technology
+[21:53] developing coordination with the stakeholders next slide please Advanced sensors and instrumentation is
+[22:02] developing Advanced sensors instrumentation and controls for monitoring and controlling existing and advanced reactors ASI focuses on the
+[22:12] development testing and commercialization of reliable cost-effective real-time accurate and
+[22:19] high resolution measurement of the performance of existing and advanced reactor cores and plant systems the
+[22:26] research is organized in five areas as shown in this graph first area communication focus on resilient and
+[22:34] real-time transmission of data to support monitoring and analytics second a big data machine learning and artificial intelligence focus on
+[22:43] technology for semi-autonomous operation and maintenance by Design third area Advanced control system focuses on
+[22:51] increasing plant performance through near real-time controls fourth area Material Science focuses on Innovative
+[22:58] sensors materials and Manufacturing for Harsh environments and fifth area detector performance modeling supports predictive
+[23:07] capabilities and integration in digital twins in summary the ASI program focuses primarily on activities to improve the
+[23:15] performance of sensors and instrumentations for example durability reliability harsh environment tolerance
+[23:23] enabling its wide adoption for future for future applications and nuclear reactors and field cycle development
+[23:31] next slide please nuclear cyber security research program focuses on Cyber Technologies and
+[23:39] techniques for nuclear-specific applications it focuses on addressing the Cyber needs of a nuclear plant as
+[23:46] part of the design and development to support efficiency and performance this is not a security program but coordinates with other cyber Security
+[23:55] Programs to leverage technology that can be utilized for nuclear applications the key r d product listed in this live
+[24:04] summarize the nuclear cyber security support provided from design through deployment to address any potential cyber security threats to nuclear power
+[24:13] infrastructures in a more efficient and effective way next slide please
+[24:20] the nuclear science user facility program provides universities industry and National Laboratory access at no
+[24:29] close to the researchers to world-class nuclear research facilities technical expertise for an experienced scientists
+[24:36] and engineers and assistance with experiment design assembly safety analysis and examination to characterize
+[24:44] the behavior of fuels and materials in the nuclear reactor environment nsuf offers access to Neutron ion and
+[24:53] gamma radiation hot cells and shielded cells low activity Laboratories beam lines and high performance computers and
+[25:01] 19 partner institutions around the country and one international affiliate as listed on this slide every year an
+[25:10] suf competitively solicits an award facility access through open competitive proposal process through the cinr and
+[25:19] through the rapid to run our experiments you will get to hear more about the nsuf program today and the World Corpus let's
+[25:28] go work scope areas um next slide please okay so this concludes my overview
+[25:36] presentation more information of any of the programs presented is available at any website under the initiatives uh
+[25:45] under the enabling Technologies tab so thank you for your attention thank you very much sweet bell next
+[25:54] we're going to hear from Alison Hahn from the office of nuclear reactor deployment go ahead Allison
+[26:03] hello can you hear me yes we can hear you just fine thank you fantastic good day everybody thanks for
+[26:12] joining us I'm Allison Hahn director for the nuclear reactor deployment office um let's go to the next slide please
+[26:20] so you just heard from suavel and she covered that kind of left side of the column and I'm going to focus more on the right side now
+[26:28] um the office of nuclear reactor deployment is broken into two teams we've got the reactor optimization and modernization team they support research
+[26:37] to enhance the economic competitiveness and then also diversify electrical and
+[26:44] non-electric products in both the existing Fleet and advanced reactors and then the second team we have is the
+[26:52] advanced reactor development team and they are focused on Advanced reactor r d and the tools and Technologies necessary
+[27:00] to support their timely um demonstration next slide please
+[27:07] so the first program the light Water Reactor sustainability program was created to demonstrate the technical basis for materials reliability but with
+[27:17] the growing number of subsequent licensed renewal submittals and many of the material and Technical questions associated with operating out to 80
+[27:25] years resolved the the word sustainability has since transitioned to address their most immediate need which
+[27:33] is ensuring their economic viability so the program has five pathways and you can see them listed here the plant modernization pathway is working to
+[27:42] significantly reduce the technical financial and Regulatory risk of Inc modernization and then also modernize the business model of the nuclear
+[27:50] industry by applying an um integrated operations approach the flexible plant operation and generation pathway evaluates and demonstrates those
+[27:59] integrated energy systems that competitively produce electricity and non-electrical products to optimize
+[28:05] Revenue generation with clean energy uh next so a primary focus of the risk
+[28:12] and Forum systems analysis r d is developing Advanced monitoring and data analysis Technologies to better manage
+[28:21] plant assets these uh Technologies are essential to support activities like for instance predictive maintenance strategies
+[28:29] the materials research goal is to understand and predict long-term environmental degradation behavior of materials in nuclear power plants kind
+[28:37] of our our bread and butter over here including detecting characterizing and mitigating aging degradation and then lastly the physical security r d pathway
+[28:46] is improving the efficiency of the physical security posture of the existing Fleet program staff are working with utilities to deploy Advanced
+[28:54] security Technologies like remote operated weapon systems and deliberate motion algorithms to reduce nuisance
+[29:00] alarms subtopics RDO 2 LS1 and nm1 will be presented tomorrow which are focused
+[29:08] on activities that improve the economic competitiveness of the existing and advanced reactors enhanced pra tools and other Innovative assessment
+[29:16] methodologies and understand and predict environmentally assisted fatigue of ldb or core and Structural Materials
+[29:23] next slide please currently the existing Fleet of nuclear reactors were deployed of course to
+[29:31] specifically produce and provide electricity to the today in the very near term we are rethinking how we use our current generators to do more than just put
+[29:39] electrons on the grid though and in the longer term systems are being designed uh specifically both small and large to use heat electricity and radiation to
+[29:47] drive many of the pro many other processes these Future Energy Systems will need to be highly flexible and responsive integrated Energy Systems
+[29:56] will couple nuclear variable variable renewable energy sources and fossil energy sources to produce electrical and
+[30:04] non-electrical Energy Products like heat to make hydrogen or ammonium the benefits of such systems include of course a more secure resilient and
+[30:12] sustainable energy infrastructure resource efficiency National economic stability and international competitiveness through the integrated energy systems
+[30:21] program we're working to provide Technical and economic assessments enable front-end engineering and design demonstration and deployment develop probabilistic risk assessment and
+[30:30] possible license approaches and enhance stakeholder engagement subtopics RDO 3 and LS2 will be presented tomorrow which are focused on
+[30:38] activities along these lines to develop reference designs for nuclear integrated Industrial Systems and to evaluate the
+[30:46] safety implications of utilizing heat from both existing nuclear power plants and future Advanced reactors for industrial applications
+[30:54] next slide the advanced reactor safeguards program is working to address near-term
+[31:01] challenges that Advance reactor vendors face in meeting our U.S domestic material control on accounting and
+[31:09] physical security protection system requirements some specific Focus areas for the ARs program include physical
+[31:16] security we're evaluating a combination of new technologies and approaches to physical security seeking to reduce
+[31:23] those upfront costs and operational costs to help improve the economics the pebble bed reactor mcna approach
+[31:31] this is based around three item control areas the fresh Pebble storage the reactor and Pebble handling system and
+[31:39] then the spent Pebble storage for micro reactors we're working to develop a domestic licensing framework
+[31:45] for microreactors as a function of design options physical protection is the more challenging area since a number
+[31:53] of microreactor designs are seeking to develop efficient physical protection with limited on-site protection and then
+[32:01] mcma is really relatively straightforward since most of these designs either use solid fuel assemblies or sealed cores that will really be
+[32:09] tracked as a unit for the liquid-fueled reactor an mcna approach is being developed based on staff level NRC
+[32:17] discussions more work is needed to understand how inventories and radiation levels will vary with time and then those last two columns there we have
+[32:25] international considerations and vendor engagements so subtopic LS3 will be presented tomorrow which is focused on approaches
+[32:34] to develop or expand and CNA and or physical protection systems for advanced reactors
+[32:41] next slide please so n e has long recognized the potential
+[32:49] benefits of advanced SMR Technologies including the safety costs citing flexibility resilience carbon free Power
+[32:56] and economic and job growth so we are supporting two private Public Partnerships to deploy an lwr SMR the
+[33:04] first project is with new scale which will complete the standard licensing activities for their new scale power module and establish supply chain
+[33:12] Readiness the second project is with the carbon free Power project which will actually enable the demonstration of a
+[33:18] six module new scale plan on the Idaho National Laboratory site by 2029. this project includes all required activities
+[33:26] to achieve commercial operation of an NRC license first of a Kind new scale SMR plan which is very exciting thanks
+[33:33] bye please nice the mission of the advanced reactor
+[33:40] Technologies program is to support the development and commercialization of innovative non-light Water Reactor
+[33:46] concepts by working with external stakeholders such as National Labs universities industry other federal
+[33:53] agencies like NRC and DOD as well as some International entities within this program there are four research
+[34:01] campaigns so first we have the fast reactor Campaign which is focused on the development of Technologies using liquid
+[34:09] metal coolants and operating in the fast Spectrum the primary focus of the fast reactor research campaign include de-risking and demonstrating fast
+[34:17] reactor components and Technologies providing validated codes and experimental databases to support licensing and code qualifying Advanced
+[34:26] Structural Materials to reduce costs and increase safety margins next we have the gas reactor Campaign which supports the development and
+[34:35] deployment of high temperature gas reactors the concepts under development in the U.S today use helium gas as the coolant these reactors operate at very
+[34:43] high temperatures in the 750c range and because of that they are able to efficiently support a number of industrial applications that require
+[34:52] those high temperatures this campaign is focused on alloy qualification and scaled experiments to
+[34:59] support design and Licensing then we have the molten salt reactor research campaign this campaign provides support for the two variants of the
+[35:08] molten salt reactor one which has the fuel dissolved in the molten salt coolant and then one which uses the solid trisophil form the MSR research
+[35:16] campaign is focused on investigating fundamental salt properties materials models and fuels to support these
+[35:24] finally we have the micro reactor research program and microreactors are a cross-cutting category of very small reactors that can use any of the
+[35:33] coolants under development by any because of their small size and other features they are uniquely able to service those non-traditional energy
+[35:42] markets such as off-grid communities remote locations military bases and disaster relief missions this program is
+[35:49] focused on non-nuclear system testing supporting commercial demonstrations and end user applications as well as
+[35:56] maturation of innovative components and semi-autonomous operation we're also actually working to establish
+[36:03] the microreactor applications research validation and evaluation or the Marvel reactor which is a lot easier to say at
+[36:11] the Idaho National Lab marble will serve as a unique nuclear test platform to demonstrate microreactor operations and
+[36:19] those end use applications operation of Marvel will result in Lessons Learned for commercial developers and will also create momentum Champion rapid
+[36:28] technology maturation and engage micoreactor and user companies directly we are currently planning for Marvel to be in operation at inl in 24.
+[36:40] topic Area 1 and irp1 will be presented tomorrow at 10 A.M Eastern include a number of subtopics related to Advanced
+[36:48] reactor development and optimization next slide please so trisol triso fuel is a robust fuel
+[36:57] form that has demonstrated excellent safety performance for high temperature nuclear energy applications because of this numerous U.S companies are pursuing
+[37:05] the use of trisofuel in their Advanced high temperature reactor Concepts triso fuel reactors are often also often use
+[37:13] nuclear grade graphite as a moderator and fuel Matrix and so graphite development must occur in parallel with
+[37:20] the development of the trisofuel itself so since 2004 the office of nuclear energy has been supporting the trisofuel
+[37:28] qualification program the program included a number of a radiation experiments followed by pie to generate
+[37:35] the data needed to enable U.S Advanced reactor developers to license reactors that use trisofuel for Operation the
+[37:43] tracel fuel qualification program also developed fabrication techniques for choice of fuel which is helping to establish
+[37:50] a domestic commercial trisofuel fabrication capability the graphite qualification program similarly includes a number of
+[37:58] irradiation experiments characterization and Pie of existing nuclear grades of graphite the graphite qualification
+[38:05] program aims to qualify nuclear grade graphite and establish design roles for use in high temperature gas reactor
+[38:13] cores and so here's subtopic fl2 will be presented tomorrow and is focused on activities that enable the goal of
+[38:21] Licensing and operating nuclear reactors that utilize trisofuel next part
+[38:29] through our Advanced reactor it's hard to see flew up through our Advanced reactor regulatory development program the office of nuclear energy coordinates
+[38:38] closely with the NRC and Industry to address and resolve key regulatory framework issues that directly impact
+[38:46] Advanced reactor demonstration and deployment so a key part of this program has been supporting an industry-led project to develop proposed guidance for
+[38:54] an NRC license application through the technology inclusive content of applications project or TCAP the cost
+[39:01] shared project Builds on the outcomes of the NRC endorse licensing modernization project or that the LMP projects risk
+[39:09] informed and performance-based approach and proposes a structure to really right-size license application content through guidance that is flexible clear
+[39:17] and appropriate for industry applicants planning to use that approach so this program also supports targeted r
+[39:25] d to reduce the technical and Regulatory risks by providing the bases for the establishment of Licensing technical requirements work in this area generally
+[39:33] addresses topics that are Beyond private sector capabilities or that can be significantly accelerated using National Laboratory resources
+[39:43] uh subtopic LS4 will be presented on Wednesday and is seeking proposals that address technology-specific gaps in
+[39:51] licensing technical requirements for advanced reactors and reduce the regulatory risks associated with those designs
+[39:58] next slide please the national reactor Innovation Center or Enric led by Idaho National Lab is
+[40:07] providing a range of capabilities to support nuclear technology demonstrations including the establishment of demonstration test beds so these test beds will provide the
+[40:16] infrastructure where developers can demonstrate and test their Technologies such as a fueled test reactor and obtain the data that they need to support their
+[40:25] designs and Licensing applications the demonstration and operation of microreactor experiments are Dome test
+[40:32] fed will support demonstration of micro reactor Technologies and is expected to be ready for the first planned test in 2024.
+[40:40] we're also supporting establishment of a second test bed which will be capable of citing experiments that use hu or plutonium and we expect this second test
+[40:49] bed to be ready for the first test in 2026.
+[40:52] and then also earlier this year Enric initiated the Advanced Construction Technologies initiative with which will which is aiming to reduce cost overruns
+[41:01] and schedule slippages that have plagued the construction of nuclear power plant projects Enric in collaboration with industry Partners will develop Advanced
+[41:08] nuclear plant Construction Technologies that can drive down costs and speed up the pace of advanced nuclear nuclear deployment
+[41:17] there are a number of subtopics in this area which would be supportive of the nreg mission including irp1 and in all
+[41:24] subtopics within topic area one next slide please thank you so that wraps up our
+[41:31] directed r d programs but we also support a number of other private Public Partnerships in December of 2020 we
+[41:38] announced the selection of five projects to be funded through the ardp risk reduction pathway so these projects are aimed at reducing the risk and Technical
+[41:47] uncertainty for a broad range of advanced reactor designs the first project is led by cairo's power and will support the design construction and
+[41:54] operation of the Hermes test reactor which is based on the fluoride high temperature reactor technology this test reactor is planned to be NRC
+[42:02] license and will be cited at the East Tennessee Technology Park in Oak Ridge Tennessee we then have the two microreactor
+[42:10] projects led by Westinghouse and bwxt westinghouse's design is a heat pipe cool design while the bwxt banner
+[42:18] reactor will be a high temperature gas cooled microreactor then we have whole Tech which will support early stage design and Licensing
+[42:26] activities to accelerate development of a light water cooled SMR and so this project is actually the only white water white water design supported through the
+[42:35] advanced reactor demonstration program and then finally we have a project led by Southern Company to design construction and construct and build a
+[42:43] molten chloride reactor experiment on my Cree McCree will be cited at the Idaho National Lab and will not be NRC
+[42:50] licensed but will be authorized by DOA next slide please and then last slide I promise uh this is
+[42:58] the advanced reactor Concepts 20 or Arc 20 Awards uh they support Innovative Advanced reactor designs that could potentially have a significant impact on
+[43:06] Future Energy markets about in the mid-2030s or later in December 2020 again we announced the selection of three projects to be supported through
+[43:15] this program the first award is to the advanced reactor Concepts clean energy LLC which supports the conceptual design
+[43:22] of a sodium cooled fast reactor design the second award uh to General atomics supports the development of a conceptual
+[43:30] design for their gas fast reactor concept and will enable research to to verify metrics and fuel safety and
+[43:36] operational performance and finally the third award to MIT is maturing the design of their modular gas cooled reactor concept from the preconceptual
+[43:45] to conceptual stage um and I just want to to point out that these three of these projects proposed to use
+[43:54] um the trisofuel in their reactors which is covered under fl2 most of the awards also include engagement with NRC which
+[44:03] would be relevant to topic area six and for all three of these awards does providing 80 cost share with the
+[44:11] industry teams providing 20 percent um and then next slide please I think that
+[44:18] is it thank you thank you very much Allison now we're going to move on to the
+[44:26] presentation from the office of spent Fuel and waste Science and Technology by John Orchard
+[44:34] okay my name is John presentation for Bill Boyle who's the office
+[44:42] spent Fuel and we'll find some Technology Program and go to the next slide if you like
+[44:54] okay as our country continues to deploy nuclear energy as a solution for decarbonization increasing access to energy and tackling climate change we
+[45:03] need to make progress on the back end of the fuel cycle which is us the U.S department of energy uh office of spent Fuel and waste
+[45:11] disposition is responsible for managing the nation's spent Fuel and high-level radioactive waste including finding sites and storm dispose of the spending
+[45:20] nuclear fuel to focus on this challenge the office of uh spent Fuel and waste disposition has established two offices the office of
+[45:29] Integrated Waste Management which is the applied side that focuses on the design and sighting of Consolidated interim
+[45:36] storage and preparing for transportation to the interim storage yes and the offices spent waste science
+[45:43] and technology which focuses on the r d side that's uh the mission for the office of spent Fuel
+[45:50] and waste science and technology is to provide a sound technical basis for the Safety and Security of long-term storage transportation and disposal of spent
+[46:00] nuclear Fuel and high-level radioactive waste from commercial nuclear power plants next slide
+[46:09] wow as I said we got two divisions and the disposal research the mission of the disposal reason is to provide the sound
+[46:18] technical basis for Assurance that the U.S has multiple viable disposal options for mine deep geologic repository
+[46:25] available on the national policy is ready we also identify and research generic sources of uncertainty that challenge
+[46:34] the viability of the various disposal Concepts we like to increase the confidence and with the robustness of the geologic
+[46:42] disposal Concepts to reduce the impact it's like specific complexity we're looking at Gea to um
+[46:50] generic sites and we want to reduce the impact on when we do so I like to like specific
+[46:58] disposal site uh and we developed the science and engineering tools required to address
+[47:05] the needs of Bob next slide the other Mission our storage and
+[47:14] transportation Mission it developed the technical basis to demonstrate spent fuel Integrity for extended storage periods
+[47:22] to supply Fuel retrievability and transportation after the support Fuel retrievability and transportation after
+[47:30] expended storage and for the transportation of high burn up fuel
+[47:36] that's our mission we have um two topics that we'll present tomorrow afternoon
+[47:45] that's my presentation thank you very much John Let's look and
+[47:52] see if we have any questions
+[48:01] at this time we do not have any questions for this session and so at 12
+[48:10] 30 PM eastern time we will start the next session on the Consolidated Innovative nuclear research foa overview

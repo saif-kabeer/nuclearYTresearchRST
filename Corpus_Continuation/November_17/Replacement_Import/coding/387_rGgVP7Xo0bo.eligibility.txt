@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Bret Kugelmass (captions 'Brett coogleness')
+identity_basis: captions
+field_stated_in_captions: not stated (role: 'from the energy Impact Center in Washington DC'; self-description 'as nuclear experts we')
+evidence_block: B4 Bret Kugelmass says nuclear is the only power source that can scale, power carbon removal and fully account for its own emissions.

@@ -1,0 +1,74 @@
+YouTube transcript
+Video ID: 8eUlSF4pNcw
+Language: en
+Captions: YouTube transcript panel
+Retrieved with: YouTube transcript panel in the browser (caption API rate-limited)
+Tracks: transcript panel
+
+[0:00] In nuclear
+[0:22] power,  the term risk combines the probability  and consequences of a potential reactor accident.
+[0:30] In the 1950s, there was so little operating  experience that experts could only say the
+[0:35] risk of a major accident was very low.  Quantifying that risk would have required
+[0:41] a complex probabilistic risk assessment, or  PRA, that could require thousands of engineering
+[0:48] hours to develop with uncertain results. Nevertheless, in 1975, the NRC published the world
+[0:55] s first PRA, the Reactor Safety Study, nicknamed  the Rasmussen Report after its principal author.
+[1:03] The Rasmussen Report aimed to prove that the  risk of a serious accident was negligible.
+[1:08] The claim was controversial, flawed, and,  for a time, repudiated by the NRC itself.
+[1:15] Yet, today, the study is considered the foundation  of the risk assessment profession and its methods
+[1:21] are used by the aerospace, aircraft, chemical,  and, even, medical device industries, as well
+[1:28] as government agencies, including the NRC. I m Tom Wellock, the historian at the NRC.
+[1:34] In this video, I will trace the birth, death, and  rebirth of PRA as an essential tool to safety.
+[1:45] In 1957, the NRC s predecessor agency, the  Atomic Energy Commission, published WASH-740,
+[1:53] a report on the hypothetical consequences of  a major reactor accident where the Up to 3,400
+[2:04] deaths were possible. While the AEC believed the  chance of such an accident was exceedingly low,
+[2:10] it admitted that reliable accident probability  calculations were impossible, and no one knows now
+[2:18] or will ever know the exact magnitude of this low  probability. As AEC Chairman Dixy Lee Ray put it,
+[2:26] WASH-740 was an albatross around our necks  that the agency could not live down.
+[2:33] The AEC, however, did not rely on probability  estimates to ensure safety. It simply assumed
+[2:40] that a major event could happen, such as a large  loss of coolant accident, and it designed safety
+[2:46] systems conservatively with extra margins of  material strength and redundant components,
+[2:52] an approach it called deterministic design. By the late 1960s, however, the AEC s approach to
+[3:00] safety was thrown into doubt. The growing size of  nuclear reactors meant that in a loss of coolant
+[3:07] accident, the fuel could get so hot that it might  melt right through the bottom of the containment
+[3:12] building, a hypothetical accident popularly  called The China Syndrome. Environmentalists
+[3:19] and Congress pressed the AEC to prove that  the China Syndrome had a low probability.
+[3:26] By the early 1970s, hope grew for defensible  probabilistic methods as aerospace and nuclear
+[3:33] experts developed Fault Trees that  broke down safety systems into logic   diagrams and could roughly estimate  safety system failure probabilities.
+[3:44] Some experts thought such methods could be used  in regulation. Chauncey Starr, a veteran of the
+[3:51] Manhattan project, called for making quantitative  comparisons of the risks and benefits of various
+[3:57] technologies. This approach, he wrote, could  give a rough answer to the seemingly simple
+[4:02] question How safe is safe enough? The pertinence  of this question to all of us, and particularly
+[4:09] to governmental regulatory agencies, is obvious. The AEC got the message. In 1972, it hired Norman
+[4:18] Rasmussen, an engineering professor at MIT,  who, along with AEC staffer Saul Levine, led a
+[4:26] 60-member team of regulatory staff and contractors  to create a probabilistic risk assessment.
+[4:33] AEC leadership hoped the  report would bury WASH-740.
+[4:39] Published in 1975, the Rasmussen Report came  to several groundbreaking conclusions. The
+[4:46] probability of a major accident was higher than  previously thought, but its consequences were much
+[4:53] lower than WASH-740 s estimates. And, importantly,  the greatest risk was not from a large loss of
+[5:01] coolant accident but a collection of lesser  mishaps such as small loss-of-coolant accidents,
+[5:06] human error, and station blackouts, events that  had received only limited attention by the NRC.
+[5:13] Yet, the flaws of the report came in for intense  public scrutiny. Most glaring were the explicit
+[5:20] risk comparisons between nuclear power and  well-known technological and natural hazards,
+[5:26] which indicated nuclear power risk  was extremely low and comparable to
+[5:32] freakish deaths from meteor strikes. Critics countered that the report s
+[5:37] estimates had large potential error due to limited  data and dubious calculational techniques.
+[5:43] An NRC appointed committee reviewed the Rasmussen  report and rendered a jarring combination of
+[5:51] approval and harsh criticism. It praised the  report s innovative use of fault trees and called
+[5:57] for greater use of PRA in regulation. But the Committee excoriated the report
+[6:03] s calculational techniques and agreed with  critics that its absolute estimates of risk
+[6:08] had potential error bands so large that  they could not be used in comparison to
+[6:14] other well-known risks. The report, its chairman  concluded, overstepped the state of the art.
+[6:22] In January 1979, the NRC Commission announced  that while the Rasmussen report made many
+[6:28] praiseworthy advances, it withdrew support  for the executive summary that contained the
+[6:34] flawed risk comparisons, and it cautioned the  staff to make limited use of PRA in regulation.
+[6:42] The press treated the announcement as  a repudiation of the entire report. The
+[6:47] future of PRA in regulation seemed bleak. Two months later, the accident at the Three Mile
+[6:55] Island nuclear power plant in Pennsylvania  destroyed a reactor, but it saved PRA.
+[7:02] The accident involved a small loss-of-coolant  accident and human error due to inadequate
+[7:07] training exactly the kinds of risk the  Rasmussen Report identified. Post-accident   review committees criticized the NRC for not  using risk assessment more in its regulations.
+[7:19] On this turn of fortune, the Rasmussen Report's  co-author, Saul Levine, glimpsed vindication.
+[7:26] The NRC s attitude, he wrote, has now come almost  full circle. . . . The nuclear power community
+[7:32] is finally taking to heart the words of Cicero:  Probabilities direct the conduct of wise men .
+[7:40] In the coming decades, the NRC sought to use PRA  wisely, remaining sensitive to its limitations
+[7:46] and the value of a traditional deterministic  approach to safety. This led to what we now
+[7:53] call risk-informed regulation. We will cover  that part of the story in our next video on   the history of PRA. Thanks for watching.

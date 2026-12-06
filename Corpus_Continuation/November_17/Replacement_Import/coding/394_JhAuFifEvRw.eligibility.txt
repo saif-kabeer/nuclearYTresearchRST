@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Aidan Morrison (captions 'Aiden Morrison')
+identity_basis: captions
+field_stated_in_captions: not stated (role: 'director of energy research')
+evidence_block: B4 Aidan Morrison says nuclear plants run at over 90% of capacity against about 15% for rooftop solar, so the 4% claim is nonsense.
