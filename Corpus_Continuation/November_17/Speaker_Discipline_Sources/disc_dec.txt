@@ -42,7 +42,7 @@
 48 N V
 49 I A v SP015
 51 P A s nuclear science
-52 N Y
+52 O Y x energy systems research (postgraduate physics)
 53 N J
 54 P A s physics
 55 P A r nuclear science and engineering professor
@@ -103,7 +103,7 @@
 111 N A
 112 N Y
 113 SPLIT
-114 N K
+114 P K x nuclear safety (PhD geotechnical engineering; ANSTO OPAL reactor)
 115 N V
 116 O E x materials engineering (degree)
 117 SPLIT
@@ -222,7 +222,7 @@
 230 N J
 231 P X s nuclear physicist
 232 N J
-233 N Y
+233 O Y x energy systems research (postgraduate physics)
 234 P A s nuclear engineering
 235 P X v SP014 (provisional)
 236 N L
@@ -252,7 +252,7 @@
 260 P X s nuclear engineering MPhil
 261 N L
 262 N G
-263 N G
+263 O G x chemistry (PhD)
 264 N A
 265 N G
 266 N U
@@ -288,7 +288,7 @@
 296 N A
 297 SPLIT
 298 N U
-299 N X
+299 P X x nuclear reactor safety and design research (postdoctoral, UC Berkeley)
 300 O G x geology (PhD)
 301 N U
 302 P X s nuclear engineering MPhil (stated in record 137)
@@ -342,14 +342,14 @@
 350 N G
 351 N G
 352 N K
-353 N G IPCC Bureau; field not stated in captions
+353 C G x environmental science; IPCC Working Group III vice-chair
 354 N G
 355 N Y
 356 N K
 357 N V
 358 N J
 359 N U
-360 N G
+360 P G x physics (BS)
 361 N J
 362 SPLIT
 363 N U
