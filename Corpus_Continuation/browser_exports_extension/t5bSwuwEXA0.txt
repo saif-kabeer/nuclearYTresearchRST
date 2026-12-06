@@ -1,0 +1,67 @@
+YouTube transcript
+Video ID: t5bSwuwEXA0
+Language: en
+Captions: YouTube transcript panel
+Retrieved with: YouTube transcript panel in the browser (caption API rate-limited)
+Tracks: transcript panel
+
+[0:00] - We've got an issue. We need a lot more energy.
+[0:04] To improve standards of living across the globe and account for population growth, we need to produce many times more electricity than we make today.
+[0:12] There's mounting pressure to do that while also reducing emissions.
+[0:16] But imagine a future where technology somehow enabled us to create such abundant clean energy that carbon emissions were no longer a part of the conversation.
+[0:24] That's hard to conceive. But what if the technology to do that already existed? And has been in existence for decades?
+[0:31] Nuclear power, using the energy generated from the splitting of atoms to produce electricity, is one of the most controversial technologies of modern history.
+[0:43] But what if it's not as scary as we thought?
+[0:46] And what if it's the key to unlocking the abundant clean energy future we all desire? And what if we actually can't afford to live without it?
+[0:54] This is the timeline — the past, present, and potential futures of the most important technologies of our time.
+[1:05] In 1942, underneath the University of Chicago football stadium, scientists working under Enrico Fermi create the first controlled nuclear chain reaction.
+[1:14] The experiment was part of the famed Manhattan Project, the beginning of the development of the atom bomb.
+[1:21] But the experiment also laid the foundation for nuclear power, a highly efficient method of electricity generation that notably releases zero carbon emissions.
+[1:30] That's steam, by the way.
+[1:31] Nuclear power's founding story is important because the technology's history is inextricably intertwined with that of nuclear weapons
+[1:38] and shadowed by the fear of the latter has produced in a generation brought up in the wake of World War II. Commercial nuclear power plants start being built in the late fifties.
+[1:49] Throughout the sixties and seventies, dozens of nuclear plant construction projects are started to meet growing energy demand, and despite scattered local protests, public sentiment toward the technology remains generally favorable.
+[2:02] In 1979, a non-deadly partial meltdown at the Three Mile Island power plant creates a media firestorm and stokes national fear around nuclear power safety.
+[2:10] Raising regulatory scrutiny, and contributing to rising construction costs as public opinion toward the technology wanes. The United States doesn't order a new plant for the next 30 years.
+[2:21] Chernobyl in ‘86 and Fukushima in 2011 don't help.
+[2:24] From the nineties to 2024, nuclear power accounts for around 20% of the US's electricity production.
+[2:30] With public support for the technology rising steadily over the last few years, this desire for clean energy grows and new generations, unhaunted by the shadows of World War II, have come into positions of influence.
+[2:43] Where does nuclear stand today?
+[2:46] This is Dr. Mark Nelson, a proponent of nuclear power we spoke to about energy demand.
+[2:51] - If the world were to live at, let's say, European standing of living, but the entire world, we would need several times more energy than we currently produce.
+[3:01] In terms of electricity, as electricity is the best hope for high quality of life with reduced emissions and environmental impact, we're going to need a level of electricity production many times that of today.
+[3:13] - In 2023, the US Energy Information Administration did a series of studies of projections for energy usage and carbon emissions through 2050 based on current laws.
+[3:24] What they found was despite energy-related CO2 emissions decreasing overall in the United States, those emissions increased globally in almost all scenarios they modeled.
+[3:35] In other words, we're not on track for net zero by 2050. - We're going to need a lot of whatever produces the steady on-demand power.
+[3:43] Nothing does that better over lifetime spans like nuclear energy.
+[3:49] - Nuclear power is actually really safe. Despite the panic it caused, Three Mile Island had no adverse health effects from radiation, and Chernobyl was in operation for 14 years after its very public meltdown.
+[4:00] This chart from “Our World in Data” shows the deaths from accidents and air pollution per unit of electricity and shows nuclear in the bottom three with wind and solar.
+[4:08] What about radioactive fuel?
+[4:09] Turns out there are already technical solutions to that problem being built in other countries.
+[4:14] Recognizing the potential of nuclear power, 22 countries stepped forward of the U.N. COP 28 Summit to make a public declaration to triple nuclear energy capacity by 2050 to reach global net zero targets.
+[4:25] The problem is costs.
+[4:27] While costs for solar and wind have fallen in recent years, costs for nuclear construction have risen steadily over decades.
+[4:34] The question is: Can we get the cost down to build more nuclear to meet our energy needs and emissions targets?
+[4:41] There's a lot of excitement around the potential that so-called “advanced nuclear reactors” could bring in the coming decades with many startups coming into the space with supporting venture capital.
+[4:50] These technologies are varied, but share a common focus on improved safety through passive safety systems, sustainability, efficiency, and perhaps most importantly, lower costs.
+[5:02] Part of the movement is a push to build smaller reactors with things called small modular reactors, SMRs, and microreactors being explored to bring the efficiencies of factory fabrication to nuclear construction.
+[5:14] But what role could these new technologies play in our rush to decarbonize the grid?
+[5:18] A recent study projected that advanced nuclear projects could, over time, bring the cost of new plants down by as much as 64% in the US.
+[5:26] But what about the world?
+[5:27] We spoke with Dr. Jessica Lovering, an expert on advanced nuclear, about a study to project demand for advanced nuclear reactors globally.
+[5:34] - They looked at every country in the world.
+[5:37] If a country is, you know, ready for nuclear by 2030 and they have large growth in demand for electricity, you can kind of come up with some estimates for how much of that could be met by nuclear.
+[5:47] - What the study found was based on growing electricity demand in a six-stage scale, they developed to determine readiness for nuclear.
+[5:53] A total of 95 countries could be markets for advanced nuclear reactors by 2050.
+[5:58] - They actually predicted, and this was before the COP pledge, that capacity of nuclear could triple by 2050, and so you know, there's definitely a realistic pathway there.
+[6:09] - What that could look like would be advanced nuclear reactor companies building and exporting their reactor technologies while more traditional large-scale reactor projects continue to be built.
+[6:19] It would take a lot, but this is at least one path to potentially tripling capacity as part of an effort to help us reach net zero.
+[6:26] We've done aggressive buildups of nuclear capacity before and countries are doing it again.
+[6:31] It's now down to whether these new technologies deploy and license on time and utilities are willing to put in the orders to get the industry off the ground.
+[6:43] There are countless scenarios for what decarbonization could look like.
+[6:46] But it stands to reason that if we want to decarbonize and hit net zero emissions targets while economically growing capacity, there's realistically no proven
+[6:54] alternative to building up nuclear power because solar and wind alone don't provide the base load stability we need for the electrical grid.
+[7:02] Beyond net zero, dramatically increasing our energy supply would enable electricity intensive technologies and industries to finally become a reality.
+[7:09] Efforts like desalination, hydrogen production, electric cars, buses, and water recycling. Vertical takeoff and landing aircraft, and hyperloop transportation.
+[7:19] All of this and more could materialize in the coming decades.
+[7:22] Or at least more quickly than otherwise, if we once again: Give nuclear a chance to thrive.

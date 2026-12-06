@@ -1,0 +1,45 @@
+YouTube transcript
+Video ID: c-FYR1KiNCQ
+Language: en
+Captions: YouTube transcript panel
+Retrieved with: YouTube transcript panel in the browser (caption API rate-limited)
+Tracks: transcript panel
+
+[0:02] Electricity powers our lives.
+[0:07] It brings us light, [music] heat, charges our devices, and helps get us to where we need to be.
+[0:24] While electricity has [music] always existed in nature, it was Benjamin Franklin's 1752 experiment [music]
+[0:32] that famously demonstrated that lightning is electrical.
+[0:37] Ah, my experiment is a [music] failure.
+[0:47] This was the spark that helped advance our understanding of electrical forces.
+[0:54] But it wasn't for another century and a lot more experimentation before that spark would lead to the production [music] of electricity at scale.
+[1:06] [music]
+[1:08] From
+[1:12] [music]
+[1:16] the very first coal fired power plants that came online almost 145 years ago
+[1:21] [music]
+[1:23] to today's ability to harness the power of the wind and sun to generate clean renewable electricity. Engineers [music]
+[1:31] have continually found new ways to meet our electricity needs. [music] But that need for electricity is
+[1:38] increasing at a rapid rate. [music] According to Ember, in 2024, the global
+[1:45] electricity demand increased by 4%, [music] the third largest absolute increase in electricity demand ever. The
+[1:54] International Energy Agency, IEA, predicts global electricity demand will double by 2050.
+[2:03] Factors such as the shift to electric transport and the growth of energyintensive industries such as data centers and AI is driving [music] this rise in electricity demand.
+[2:15] According to the World Economic Forum, data centers are expected to consume more electricity than Japan by [music] 2030.
+[2:26] The challenge is meeting this rising demand without increasing emissions,
+[2:30] [music]
+[2:32] which means deploying lowcarbon technologies at scale. [music] The answer doesn't necessarily lie in
+[2:41] new technologies, but scaling proven technology that has existed [music] for decades. Enter nuclear.
+[2:50] Nuclear power is an established part of the world's electricity mix, providing about 10% of electricity worldwide.
+[2:59] That is equivalent to the output of more than 40 of the world's largest nuclear power station, Japan's Kashiwazaki
+[3:07] Kariwa, which has a capacity of 7.96 gaw.
+[3:14] Nuclear power is a predictable and reliable source of large scale power.
+[3:19] And unlike gas or coal fired power plants, its carbon emissions are very low.
+[3:26] In very simple terms, a nuclear power plant uses heat from splitting atoms, a process called nuclear [music] fishision
+[3:35] to boil water into steam. The steam then turns a turbine that drives a generator to produce electricity.
+[3:43] The UK is betting on nuclear power. But to enter this new golden age of nuclear energy, it needs to invest in more power
+[3:52] stations. And while the [music] UK was the first country to open a commercial nuclear power station in the 1950s, the
+[4:00] last time a new one was built was back in 1995.
+[4:04] And although one new plant is currently under construction and another has been approved, the UK's electricity output from nuclear
+[4:13] has fallen from its historical heyday levels.
+[4:18] The challenge is that nuclear power plants take a lot of investment and a lot of time to build, sometimes a decade
+[4:26] or more. [music] And that raises a big question. If traditional nuclear is too slow to deploy at the pace the future
+[4:33] may demand, what comes next? In part two, we explore the technology aiming to change that

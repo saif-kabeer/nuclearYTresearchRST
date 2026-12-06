@@ -1,0 +1,329 @@
+YouTube transcript
+Video ID: XKzEgT2MQGg
+Language: en
+Captions: YouTube transcript panel
+Retrieved with: YouTube transcript panel in the browser (caption API rate-limited)
+Tracks: transcript panel
+
+[0:00] - Getting electricity is really a defining moment, from a cultural perspective, of people being able to cook food or to light their surroundings.
+[0:10] There's a lot of places in the world that that's not the case. And in fact, that's what it's providing to us, right?
+[0:16] It's that 24/7, round the clock, carbon-free energy.
+[0:24] - For decades, several high-profile accidents have led to negative perceptions and poor public trust,
+[0:30] slowing progress and obstructing nuclear power's potential to deliver clean, affordable, and reliable energy to the masses.
+[0:39] - As we come forward to today, it's really the conversation around energy security and climate security that's saying,
+[0:49] "You know what, nuclear makes a lot of sense." There is no solution that does not involve nuclear power.
+[0:56] - My guest today is Maria Korsnick, president and CEO of Nuclear Energy Institute, an organization that works closely with policymakers,
+[1:04] investors, and the broader public to help address challenges and shift attitudes on the development of new nuclear technologies.
+[1:13] Then later, we'll visit Kairos Power, a company working to upend the sector by rethinking the traditional development cycle.
+[1:20] We'll explore their cutting-edge fuel form, visit their manufacturing facility, and get a firsthand look at their non-nuclear test reactor.
+[1:28] Stay tuned as we tackle a variety of topics from the realistic risks and challenges of nuclear energy's progress
+[1:36] to its widespread implications on politics, the environment, and most importantly, our day-to-day lives.
+[1:43] The only way to solve our biggest problems is to have the audacity to try.
+[1:48] Welcome to "In the Arena with Evan Baehr." Maria, it is such a delight to be in conversation with you,
+[1:56] something we'll get to explore in this conversation, the prospects and the promises of what nuclear energy could do for national security, for climate change, for driving the future of industry.
+[2:06] In some ways it feels like this panacea, but was basically on the shelf for a really long time, and what you guys are working on is making the conditions possible to explore that.
+[2:16] Remind us the basics of when we think about using nuclear energy, what are some of the stats that make it the standout method of producing power?
+[2:24] - Well, just look at the fleet that we have today. So we have 93 reactors today here in the United States. Those 93 reactors produce 20% of the nation's electricity.
+[2:34] That's pretty powerful.
+[2:36] And they provide carbon-free energy equivalent to taking 100 million cars off the road.
+[2:44] So you say, "Wow, 100 million cars," that's 97% of the cars that operate in the United States.
+[2:50] So just to give you a view of the power of the current fleet, that's what it's providing to us, right?
+[2:56] It's that 24/7, round the clock, carbon-free energy, and don't just stop at carbon, right?
+[3:02] It doesn't produce NOx, it doesn't produce Sox, so nitrous oxides or sulfur oxides; highly reliable power source.
+[3:10] And think about the landmass, right?
+[3:12] Oh, I don't know, maybe a square mile, these plants, you know, operate on for this volume of energy that they produce.
+[3:20] You know, a fuel pellet is maybe the size of my thumbnail, and you know, that's equivalent to a ton of coal.
+[3:29] So when you think about nuclear, its basic value proposition is its energy density.
+[3:35] - You have an important job of being the CEO of the Nuclear Energy Institute.
+[3:40] The internet tells me, at least, that you are a titan of industry.
+[3:44] I might call you a nerd for nuclear, but start there- How did you get into the category?
+[3:50] - It was Three Mile Island back at the time when I was graduating from high school, going into college,
+[3:58] and it actually caused me to be attracted to nuclear energy, because it was just a lot of confusion about what was happening and was it bad or really bad or whatnot.
+[4:07] And it just stuck in my mind that if I lived next to that plant, I would wanna better understand it. So I went to nuclear and chemical.
+[4:15] So I have a minor in chemical engineering, and I worked in power plants for over 30 years in my career,
+[4:22] and I got to the point where, "How could I actually help the industry?" We operate a really strong fleet here in the United States.
+[4:31] We have a greater than 92% capacity factor, that probably sounds kinda geeky; it just means they run 92% of the time,
+[4:38] which is a very high value, and we've done that for over 20 years.
+[4:43] The United States should be very, very proud of the nuclear fleet that they have today.
+[4:47] But I look at them and I say, "It's an unsung hero." There's a lot that nuclear does and provides, but really doesn't get that recognition.
+[4:56] And so I left the commercial industry, and I came to the Nuclear Energy Institute.
+[5:01] We're the trade association for the industry, we work to put policies and regulation in place that support commercial nuclear energy, and we also work internationally.
+[5:11] - During this massive new attention around climate change, global warming, decarbonization, etc., nuclear did not make the short list
+[5:19] of the technologies to pursue- if you are right that when compared to these other sources, it wins on so many factors, why was it not at the top of that list?
+[5:29] - Well, nuclear takes a while to build when you haven't built in a while.
+[5:33] So now you're in the '90s and you already haven't built for maybe 15 years or so.
+[5:39] And so you also have a regulator that hasn't been in a position to make decisions on licensing new plants.
+[5:48] We were deregulating the electricity market, so there was a lot going on in that timeframe.
+[5:54] And so anyway, as we come forward to today, it's really the conversation around energy security
+[6:04] and climate security that's really coming together that's saying, "You know what?
+[6:09] Nuclear makes a lot of sense." If you think about this nuclear plant, you put that fuel that you want to run in that plant,
+[6:17] it operates for 18 months, 2 years- that's today's technology. So think about other ways that we produce energy.
+[6:23] Maybe you need a pipeline, maybe you need a constant flow of something, could be coal, for example.
+[6:29] And so, you know, all of those things can be disrupted, right?
+[6:33] Those are ways that you can sort of get into the operation of that particular asset. Well, nuclear's a bit standalone, right?
+[6:39] I already put all that fuel in the core, that's already there. It's already locked in. I'm good to go for a couple of years of operation.
+[6:46] Again, very attractive when you start talking about some issues and some challenges from a resiliency perspective.
+[6:54] I mean, if you think about it across the globe, getting electricity is really a defining moment and from a cultural perspective of people
+[7:02] being able to cook food or to light their surroundings, you know, after the Sun goes down.
+[7:08] - Right. - And things that you know, you and I just take for granted, but there's a lot of places in the world that's that's not the case.
+[7:15] And in fact, that's really again, another reason that we have to take a look at how are we gonna produce this energy?
+[7:23] You're not gonna look to these folks and say, "I'm sorry, we have electricity and you can't have any," right?
+[7:29] Because now we understand in those ways of making electricity, it harms the environment or it does this, or it uses critical minerals or it does all this.
+[7:37] So it's really on us to figure it out. It's on us to say, "Okay, got it.
+[7:42] Let's now look and say we need that electricity, we need it very reliably.
+[7:47] We need to be kind to the environment when we produce it." Nuclear uses the fewest critical minerals, I might add.
+[7:55] Again, how much land are we using to make these megawatts?
+[7:59] And when you really look at it from that perspective, there is no solution that does not involve nuclear power.
+[8:06] There's no credible solution that doesn't involve nuclear power.
+[8:10] - So even relative to some other carbon-free or renewable sources, solar or wind, some of the attributes you just listed,
+[8:17] the sort of ecological and geographic footprint is way smaller than putting in a giant wind farms.
+[8:23] Something we think a lot about in Texas is when the wind is not blowing or the Sun is not shining, it's not producing electricity onto the grid.
+[8:30] So the reliability, the always on, help me understand the basics around the cost.
+[8:36] - I think you have to begin with the plants that we have today, because the conversation that you're having today about building new plants today
+[8:45] is not that different than the conversations that were happening back in the 1980s. We had a different situation.
+[8:52] You had rising interest rates, you had a lot of challenges, and there were plants that were being built there, and people were very concerned about those costs.
+[9:00] And then you look at those same power plants today that are still producing electricity that initially they were envisioned for a 40-year life, that 40-year life has become a 60-year life.
+[9:10] We're now having those plants go through a subsequent license renewal to take 'em from 60 years to 80 years.
+[9:17] When you think of nuclear power, you need to think of infrastructure. And they're built very solid.
+[9:23] And it's not just that they're built that way, they're maintained that way.
+[9:27] Components are replaced, things are constantly refurbished. These plants are very, very well taken care of.
+[9:33] - So when you add up that entire stack, what are the rough comparisons of price per kilowatt hour versus crude or natural gas or the other renewable sources?
+[9:42] - It's hard to draw that comparison.
+[9:43] Some people get tax credits at the state level, some people get tax credits at the federal level.
+[9:48] And in fact, that's really one of the challenges that nuclear has is just to try to get on an even playing field.
+[9:54] And you know when you build the first of something, whether that's a nuclear plant or whether it's a car, the first time you build it is not gonna be your least expensive, right?
+[10:03] You're gonna innovate, you're gonna figure it out, you're gonna figure it out.
+[10:05] So from a nuclear perspective, we say that fourth or fifth plant of the same design, that's when you're kind of getting into nth of a kind.
+[10:14] Compare that to the first one.
+[10:15] There's probably a 30% to 40% cost reduction from that first one to the fourth or the fifth one.
+[10:22] And that's really what we're trying to do is to bring people together and say let's look at the total picture.
+[10:27] - Right. - And also, you know, you have to look at the community. There's a lot of jobs in nuclear.
+[10:31] And so you know, you step back and you say, "Geez, I get energy security. That's good for national security.
+[10:37] I get high reliability, I get carbon-free, I get good jobs, support the community." - From my layman's understanding,
+[10:45] it feels like we are in a real tipping point, a real renaissance of policy measures at the state and the federal level. Give us a snapshot of what's happening today.
+[10:54] - Oh my gosh, sea change is how I would start that.
+[10:58] There's very few things that get approval on both the Republican and Democrat side in Washington, D.C., okay? Nuclear power is one of those things.
+[11:06] Now, they might agree for different reasons, but nonetheless there's a support for nuclear. Now you've seen the signature for that in a couple of ways.
+[11:16] Some pretty important legislation.
+[11:18] In the bipartisan infrastructure package, there was $6 billion for nuclear in what was called the Civil Nuclear Credit Program.
+[11:27] There was also over $2 billion for advanced nuclear, the advanced reactor development, ARDP projects.
+[11:36] So those are two just examples, big chunks.
+[11:38] There was also something in there for producing hydrogen from nuclear. That was passed in a bipartisan fashion.
+[11:45] And then later in the IRA, we went to Congress and we said, "Really, we want to be called clean energy
+[11:53] and make a clean energy tax credit, not a wind tax credit, not a solar tax credit, not a nuclear tax credit.
+[12:00] Make it a clean energy tax credit.
+[12:02] And anybody that produces that clean energy should be able to get it." And so the federal level has definitely made inroads,
+[12:11] if you will, in shining a light that this is something that's interesting. Let's talk about the state level.
+[12:16] If 5 years ago we would've even had 10 bills that had anything to do with nuclear, commercial nuclear power across the state legislatures, that would've been interesting.
+[12:25] Okay, this year alone, over 200 bills have been introduced at state legislatures having to do with commercial nuclear.
+[12:32] So when I say that there's really been a sea change in interest for nuclear, I can't emphasize enough really how significant that this sea change has been.
+[12:43] - It seems like some minds were changed in the last few years to make this bipartisan consensus possible; you were probably in a lot of those conversations yourself.
+[12:51] Take us to maybe one or two that come to mind: A few years ago, someone who had arguments against nuclear, and how did you persuade them?
+[13:00] - Yeah, maybe I'll just point broadly to environmentalists who maybe historically have not had such a strong affinity for nuclear.
+[13:09] I think the realization by people like the Intergovernmental Panel on Climate Change from the United Nations
+[13:18] doing evaluations and putting out studies that, again, essentially shows you that there's no credible path to carbon reduction without the use of nuclear.
+[13:30] I think you have people that begin to realize the value proposition of nuclear, in other words, the volume of power that can be produced from one nuclear power plant.
+[13:41] So I think people have just begun to peel back the data, I'll be quite honest, and starting to look at it and say, "What's it really gonna take?"
+[13:49] - So it sounds like public sentiment is coming around that's being reflected in the legislatures, lots of bills moving forward- as someone really interested in innovation in terms
+[13:57] of venture capital and outside startups entering the space of nuclear energy, is it happening and how does that relate to sort of the big industry players?
+[14:06] - So I think it is just beginning.
+[14:08] The innovation pipeline, as I would describe it, for U.S. technology is chockablock full-
+[14:15] great ideas that individual companies partnering in many cases with our national labs have come up with designs, products that they're getting ready to build.
+[14:25] When you think about nuclear today, you just think about these really large plants, you know, 1,000 megawatts, you know, a gigawatt,
+[14:33] but this new nuclear that's coming down the pike, you know, it's a little smaller; some of them are really small.
+[14:38] So now you're talking a couple hundred megawatts, you might be talking two megawatts, right?
+[14:43] Well, when these things get smaller, that's a smaller chunk from an investment perspective as well, right?
+[14:49] And so this isn't really a space that, you know, venture capitalists maybe had played in, I don't know, 20 years ago or 30 years ago,
+[14:57] but it is now a place where that money can in fact be encouraged, be applied,
+[15:05] and that they can see that there's different technologies that are working their way through.
+[15:10] So whether or not you want high-temperature steam, whether you want electricity, mentioned hydrogen earlier, we can root hydrogen as well.
+[15:17] And so, you know, all of a sudden, you know, nuclear is in a really interesting spot to be highly reliable and very versatile.
+[15:26] - Let's head to New Mexico and visit Kairos Power, an energy company who's flipping the script on traditional nuclear development.
+[15:33] What makes Kairos special is that they focus on both engineering and manufacturing.
+[15:38] This allows them to iterate on reactor design and adjust where necessary, making the process quicker, safer, and ultimately cheaper.
+[15:48] - The engineering test unit is essentially part of a series of non-nuclear tests.
+[15:53] And so there's no nuclear fuel in here, and we're able to essentially deploy and test out a lot of our systems.
+[15:59] - This is Ravi: Director of Engineering Integration at Kairos Power, and he's giving us a brief tour of their test reactor, they call the ETU 1.
+[16:08] - When you take in something that is this scale, which is very prototypic of what our Hermes Demonstration Reactor will be, the learning is really valuable.
+[16:16] Here, we're basically going under some of the main salt loops that we've got.
+[16:20] This over here is actually a system, we thought we'd want that capability, but our experience through this test has said we don't actually want it.
+[16:27] - The ETU 1 is one component of what Kairos has dubbed their 'iterative design approach.' A process they say is flexible, reduces risks,
+[16:36] and cuts costs- something that is quite distinct from traditional nuclear development.
+[16:40] - One of the challenges with big nuclear projects is the development timelines are traditionally around 30 years.
+[16:47] If you work on one very large project, you're working through risk reduction for that project, and you're not gonna get answers about what is constructable, what is manufacturable, until later into that process.
+[16:58] Part of what we're doing here is trying to break that problem into smaller chunks, so we get that feedback earlier in the process.
+[17:04] - By dividing their processes into smaller tests, Kairos gains invaluable insights early on, which can help shorten the development cycle considerably.
+[17:13] - We're learning a lot about how things perform.
+[17:16] We learn a lot about the supply chain, who can provide what.
+[17:19] We learn a lot about what's constructable, how we can do that work, and then we wanna operate the facility and learn how it actually behaves.
+[17:26] All of those learnings are coming in earlier prior to that commercial deployment.
+[17:30] We're able to incorporate those learnings into our product and really make those improvements earlier on.
+[17:40] - Right now we're on the floor of Kairos Tower Southwest here in Albuquerque, New Mexico.
+[17:45] And you will hear and see a lot of activity around us as we go through the shop.
+[17:50] - By bringing the majority of manufacturing in-house, Kairos is not only able to speed up production, but has the freedom to experiment.
+[17:58] - One of the main advantages with vertical integration is you're not reliant on an outside party schedule.
+[18:04] What we manufacture, it really is depending almost, I would say weekly, but sometimes daily. And that's a little bit of the speed that we function in.
+[18:13] - When there are things that don't work, we can immediately bring them back over and start to make modifications to make new parts, to test new ideas really, really quickly.
+[18:22] That allows us to keep the assembly on schedule.
+[18:25] - If an engineer has a change spec that he needs to change on the fly, he can send it down to us, and we can put that in the model and make a quick, fast adjustment.
+[18:33] - Not only has Kairos reinvented the development cycle for nuclear energy, they've embraced a proven, safe, and robust fuel technology
+[18:40] called fluoride-salt-cooled, high-temperature reactor technology, or FHR for short. And it's essentially the size of a golf ball.
+[18:50] - So one of the great features of our technology is some of the inherent safety features.
+[18:54] So our safety case really starts with a combination of our coolant, FLiBe.
+[18:58] FLiBe is a funny acronym: It stands for a combination of fluorine, lithium, and beryllium.
+[19:03] And it's a combination of that FLiBe coolant with our fuel form.
+[19:07] It basically builds off the historical gas reactor experience with which are called TRISO particles.
+[19:12] And these are basically poppy seed-size particles that house the nuclear fuel.
+[19:17] These actually provide additional barriers for potential release scenarios that we might be concerned with.
+[19:23] - These TRISO particles can withstand temperatures higher than a reactor could realistically reach, providing a unique alternative to other fuel on the market.
+[19:35] Kairos is currently in the process of taking their learnings from the ETU 1 and applying them to ETU 2,
+[19:42] as well as their first nuclear iteration, the Hermes Demonstration Reactor, which they plan to build in Oak Ridge, Tennessee.
+[19:49] - For the Hermes Reactor, Kairos, will not only be the entity that actually does the design work, does a lot of the manufacturing and supports construction management,
+[19:57] we'll also be the owner/operator of that facility- and so that's an important relationship.
+[20:03] Being the same entity as the vendor, we know exactly what we're developing, where the risks fall, and really our engineering test unit series
+[20:10] is providing a lot of that risk reduction that will enable us to build the facility on time and on cost, and also de-risk a lot of the operational challenges.
+[20:19] - When you look at renewables, you look at other conventional power resources, the world is energy-hungry,
+[20:26] and nuclear is a key solution towards being able to provide reliable power across the global community.
+[20:33] - So it's been very difficult to innovate, it's been very difficult for the technology to evolve.
+[20:37] And so getting new technologies in for basically civilian reactor deployment, that's one of the things that Kairos is really trying to bring to bear.
+[20:47] - Very exciting to hear about companies like Kairos challenging the status quo.
+[20:52] Let's head back to the studio where we'll dive deeper into the current and future state of nuclear deployment across America and the world.
+[21:02] Let's pick up on geopolitics: Is the United States losing the game of nuclear to China or Russia?
+[21:10] - So that's a really interesting question.
+[21:12] Okay, a few years ago, I would've told you yes, because if you looked at China, for example,
+[21:18] today they're building 20 different reactors and they have a solid game plan to continue to grow- - To clarify, they're building 20 right now, and the United States in the last 20 years has built one.
+[21:28] - Just finished one.
+[21:30] - Okay, so they're at least 20x our volume of new developers. - And they're continuing on.
+[21:33] So it's really part of their strategy to continue to build, and not only to build in their own country, but to build in other countries.
+[21:41] And so it kind of comes back to energy security is national security.
+[21:46] The U.S. from a commercial nuclear perspective, you know, was sort of on the downhill trend and some other countries more on the uphill trend,
+[21:55] because they were building and they look ahead and said, "Yes, I look ahead and I see nuclear as a thriving market." That's changing right now.
+[22:03] We've had probably 18 different countries come through our offices this year alone.
+[22:09] People that are very interested, maybe they were gonna build with Russia, and now they're interested to build U.S. technology.
+[22:17] So there's a lot of attention really right now. Again, very much at an inflection point. And I think that's very important. And why is that?
+[22:25] Because from a commercial nuclear perspective, it's really a geopolitical play, right? You build a 100-year relationship with these countries.
+[22:35] You're gonna design it, you're gonna build it, you're gonna operate it for 80 years, you're gonna decommission it.
+[22:41] It could be longer than 80 years you're gonna operate it, and then you're gonna decommission it- that's a long-term relationship.
+[22:48] Who do you want that long-term relationship with? Well, we would like it to be with the United States. So when you say sort of who's the leader right now?
+[22:56] I'm just being honest, it doesn't feel good to say it, but I'm just saying, you know, China is really, you know, has moved out from the innovation perspective in terms of what's built.
+[23:07] I would say the U.S. wins the innovation award in terms of what's coming, right?
+[23:12] The small modular reactors, the micro reactors, these other designs. - I've gotta ask you though about risks.
+[23:18] We're talking about 1,000 potentially of these smaller-scale reactors.
+[23:24] As a strange hobby of mine, I enjoy reading regulations.
+[23:28] And what's really crazy in a lot of regulations is the allowances that we have and a lot of our food regulations that say something like,
+[23:35] "You can have so many dead rats per bushel of corn." And you're like, "That sounds crazy.
+[23:40] We want no rats in the corn!" Well, if you have a million vats of corn, like there will be some rats, right?
+[23:46] So we're obvious, we are often thinking about risks and what amount can we tolerate.
+[23:51] If we have 1,000 reactors, it can't be that there's a 0% chance of a leak, a spill, a security incident.
+[24:00] Are there attributes to some of the new technologies that, at least to the lay person, makes them seem safer, sort of less likely to have a risk, a leak, a accident?
+[24:10] - Sure, I mean, the plants we have today are incredibly safe.
+[24:13] Some of the designs of tomorrow are gonna rely a little bit more on passive safety.
+[24:19] And so that means something doesn't have to be turned on in order to open or close.
+[24:24] So think about gravity, you know, you're just counting on gravity to act in order for something to stay safe.
+[24:32] And so some of these newer designs are gonna credit a little bit more of that passive safety instead of requiring an action in order to maintain safety.
+[24:41] - What could happen?
+[24:43] I mean, there's examples like in airlines, which are largely very safe, but probably once a year, a plane goes down.
+[24:49] And I think as a passenger, as a citizen, as an investor, like I love it, I love airplanes.
+[24:54] I'm sad when one crashes, it's still safer than driving.
+[24:57] It's a risk I'm willing to live with, because the benefits are amazing.
+[25:02] What could possibly happen at one of these small-scale reactors?
+[25:06] - Well, I mean, let's imagine that you, you know, develop something that's going on in a system, you know, and it leaks or whatever. I mean, you just shut it down.
+[25:13] I mean, it's not like you can't stop the reactor from working.
+[25:18] It's not like you can't put it in a safe condition. - Right.
+[25:20] - So there's business risk, there's things you're gonna say, "I want this to operate all the time," and maybe it operates 90% of the time instead of 100% of the time. - But does it
+[25:27] like explode like a nuclear bomb and like kills a whole city? - No, no. - What happens? What happens if there's an explosion or a leak?
+[25:34] What does that mean that it leaks?
+[25:36] - Well, it depends on what's leaking, but I mean, if it's coolant that's leaking out, okay, it's leaking out, it's contained, and you just shut it down.
+[25:44] You know, it's like you're saying, you know, "I got a leak on my car." "Oh my God, what am I-" well, it depends on what's leaking on your car, right? - Right. - Is it the radiator fluid? You know, is it oil?
+[25:53] You know, so just imagine, you know, a power plant's an engine, sort of very much similar to that.
+[25:58] You monitor all of the different features just like you monitor things that are going on in your car engine.
+[26:03] - Right. - And you know, you take care of things, right?
+[26:06] You take things outta service, you fix 'em, something develops a leak of some sort, you analyze it, you know, you shut it down. So it's not like to say nothing can ever happen.
+[26:15] I'm simply saying, anything that happens at a plant can be dealt with. - Right.
+[26:18] - And it's not something that is needing to concern or worry, you know, or anybody that's outside of the power plant.
+[26:26] - Right, I just wonder if that's part of the conversation when you're talking with people that still have some misconceptions, still have some security fears to say, "Here are a lot of reasons why this is not like Three Mile Island.
+[26:37] This is what happened there.
+[26:38] And in our new vision, here is what if something like that happened, this is why it does not cause a lot of harm." Is that at the top of the list of the misconceptions in your conversations you have with people?
+[26:49] Is it some cataclysmic fear of a meltdown or an explosion?
+[26:55] - Really not so much, and I think it's because the U.S. fleet has operated so well for so long- - Right.
+[27:01] - As I mentioned, greater than a 92% capacity factor for over 20 years, that I think people have looked at it
+[27:08] and said, "Well, if it was gonna be a challenge, if there could be something like, 'Why wouldn't I have heard about something happening?' And there's all those plants operating and they're operating just fine.
+[27:18] And actually I see the benefits of it." If the people that have the highest positive perception about nuclear are the ones that live right next to nuclear plants, right?
+[27:31] And if you think about it, it's like, 'Well, they know it a little bit better. They've probably gone and toured it. They probably know people that work there.
+[27:37] They probably understand the safety standards that very high, you know, safety standard ethics, you know, at folks that work at the power plant.'
+[27:45] So if the people that work closest to these plants have the highest favorability, that's a pretty good statistic.
+[27:52] - I wanna talk about what nuclear can be used for: This idea that if we have ways to dramatically lower our cost of electricity or industrial heat or any of these sources of energy, it can actually enable a real renaissance.
+[28:03] If your input cost of electricity to produce some new kind of material, make a car, design, or produce something,
+[28:11] if that cost goes way down, it invites all sorts of new investments and can unleash all kinds of innovation.
+[28:17] - Absolutely, and I love the fact that you just highlighted that because when we talked, you know, hey, back in the '70s, '80s, '90s,
+[28:25] actually the ramp up of electricity, it really wasn't so much the demand or load growth was really kind of flat, you know, for a long time.
+[28:33] And now as people are looking ahead, they're really seeing a pretty significant ramp up and you're like, "Well, what's going on there?"
+[28:39] Well, the data centers are really hogs of energy and completely separate from the data centers,
+[28:47] things that are using artificial intelligence and sort of AI, you know, supported technology, also very hungry for energy.
+[28:56] So things that we're gonna be bringing new to our society- - Right. - Actually demand quite a bit of energy.
+[29:02] - And funny thing too about emerging markets, imagine if we had nearly free energy, what you could do for running desalinization plants and create clean water for-
+[29:11] - Oh my gosh. - Billion plus that don't have it, the applications of cheap, clean, nearly free energy, particularly for emerging markets. It's really a, it's a human rights issue.
+[29:19] It's how you access the ability to sterilize surgical instruments and perform surgeries and do healthcare.
+[29:25] - Absolutely. - And clean water, food, transportation, so many of these things, it's really exciting to think about what this could mean for emerging markets.
+[29:33] But I'm feeling a little mixed, because we were just saying that China is coming in saying to Ghana and all these countries, you know, "Let me run your nuclear."
+[29:40] If we don't want China to run those things, what is the path forward for emerging markets to access nuclear do you think? - We gotta get hot, right? We gotta get going.
+[29:47] We have American technology, we have American innovation, we have it in the pipeline. You've already mentioned our regulator.
+[29:53] We need to make sure that our regulator is being safe, but also letting those products get through that pipeline and getting out. And we need investment.
+[30:01] We need people to say, "I understand the value of this. I need to get to nth of a kind.
+[30:07] Let's build that one, two, three, and four." Watch it come down the cost curve.
+[30:11] You know, the export market for commercial nuclear between now and 2050 is estimated at $1.9 trillion, $1.9 trillion, okay?
+[30:23] We're crazy if we don't really get involved and engaged and being a part of that export market.
+[30:29] And I can tell you right now, we're perfectly positioned, because people wanna do business with the United States. They prefer to do business with the United States.
+[30:37] We gotta get these items out of that innovation pipeline and into the market.
+[30:42] - Hearing about all of the benefits and the possibilities of nuclear energy, it makes me at least frustrated, if not mad,
+[30:51] that we kind of left this technology on the shelf in some sense for half a century.
+[30:57] I mean, imagine early days of the internet, it's the '90s, we have the worldwide web, we have BBSs- people are hooking these things up, and the U.S. government says, "I'm not sure if this is right for us now.
+[31:08] Let's just put it on the shelf and we'll come back to it in 2050." I mean, it will be totally insane for that to happen.
+[31:15] Do you share that anger or frustration that it wasn't fully on the shelf, but it was massively stymied for our entire lifetime?
+[31:24] - Yeah, it is frustrating.
+[31:25] It's frustrating because I think that, again, I go back to nuclear being an unsung hero.
+[31:31] When you're not building new things and you're not talking about building new things, it kind of falls off the radar screen a little bit. - Right.
+[31:37] - And I think the commercial nuclear that we have today, a bit like that, it became background, kind of became the wallpaper.
+[31:42] You know, people just kind of expected it to be there, whatever it is that it was doing.
+[31:47] It's not sort of fresh and different and cool and being talked about, and I think that worked against nuclear by not sort of being part of the conversation.
+[31:56] And so I am really interested as we look ahead, again, I'm so proud of our national labs.
+[32:02] I'm proud of the different, many different companies that have brought these new and innovative ideas.
+[32:06] When we say they're new and innovative, it's not that the idea is new today, it's just that they're putting it on a model of today. As I mentioned, some of these ideas are back to the future.
+[32:15] They were tried back in the 1960s. They were developed back in the 1960s.
+[32:18] So the fact that we're actually harvesting some of the wonderful time and talent that has been put in and is now coming to market, that's impressive to watch.
+[32:28] You should be very proud of what the folks here in the United States have done.
+[32:32] - I want to get into the head space of 1,000 small-scale reactors around the country.
+[32:37] First, if we have 1,000 around the country, what is the rough makeup of U.S. energy production look like?
+[32:45] If we have 1,000 of these nuclear, are there any other forms of energy production even needed?
+[32:51] - Oh, yeah, I think there is, you know, just like an investment portfolio, I don't need to tell you this with your background, but you should always have a diversified portfolio, right?
+[33:00] And I think that that's very important for us, and I think it'll continue to be important for us, right?
+[33:06] And so today, we talk about nuclear being about 20% of the mix.
+[33:10] You know, I can see, actually for nuclear to just stay 20% of the mix, we're gonna have to build a lot more nuclear because we imagine that there's gonna be more energy produced, right?
+[33:20] - But why not 50%, 75%, 100%?
+[33:22] - I can, yeah, I can easily see, you know, 40%, even higher than than 40%.
+[33:27] I actually feel, and maybe we'll look back on this, you know, 10 years from now, but I think we're gonna get back to large reactors.
+[33:35] So we're not gonna start with large; I think here in the United States, we're gonna build these small and sometimes really small and kind of get a better view,
+[33:43] and we're gonna watch how we can build better as, bring down the cost curve. - Yeah.
+[33:48] - And I think it's gonna build our appetite too going back to, do I wanna build three of something or do I wanna build one of something?
+[33:56] So I think in that future mix, it's gonna be a combination.
+[33:59] I think you're gonna have some of those small modular reactors, but I think we'll have some large reactors too.
+[34:04] - Given all the things that you know, and the sea change that we're in the middle of right now, as you described it, fast forward, what are the next 10 years look like for American consumers?
+[34:15] - Well, one thing I think it's gonna be very interesting.
+[34:17] Again, you think of nuclear today, it's this big plant far off someplace.
+[34:21] Maybe you understand where it is, but it has an access road, and you can't quite see maybe the power plant at the end of it.
+[34:28] When we start saying nuclear is gonna get smaller, it's also gonna get closer.
+[34:33] You know, you're gonna have nuclear potentially, maybe it's gonna power your hospital, maybe nuclear is gonna power your town.
+[34:39] Maybe nuclear is going to power your, a place that you work at, your manufacturing facility.
+[34:46] And so I think our relationship with nuclear is gonna change, because we're gonna get a little bit more intimate with an understanding that it's not too far away.
+[34:56] And that's gonna happen, because these innovations that we're talking about are gonna come to pass.
+[35:01] So this decade in the '20s, you're gonna have micro reactors that are gonna be coming out, that are gonna be being built.
+[35:09] And starting at the end of the '20s into the early '30s, you're gonna have small modular reactors being built.
+[35:15] And so people are really gonna sort of see and feel that new nuclear firsthand.
+[35:20] - Many of our conversations are with founders who are getting term sheets and pitch decks and building technology companies, but there are certainly industries
+[35:28] that no matter how amazing, creative a founder you are, you can't break into the industry unless the regulations make it possible.
+[35:36] And I don't know if you describe yourself as an entrepreneur, I would certainly describe you as an entrepreneur, because of the amazing resources that you've assembled
+[35:44] and your opportunity to, like we said earlier, make the conditions, so that something can be possible.
+[35:50] It invites all these entrepreneurs to be able to get into the game.
+[35:53] That is a great service, yes, to the founders, but man, a great service to Americans and people all over the world that will get to have access
+[36:00] to this clean, reliable, inexpensive energy- and you deserve a huge congratulations for that. Thank you for that work and for being with us today.
+[36:08] - Well, thank you very much. I've enjoyed our conversation.

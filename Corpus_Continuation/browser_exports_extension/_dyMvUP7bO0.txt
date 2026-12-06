@@ -1,0 +1,1214 @@
+YouTube transcript
+Video ID: _dyMvUP7bO0
+Language: en
+Captions: YouTube transcript panel
+Retrieved with: YouTube transcript panel in the browser (caption API rate-limited)
+Tracks: transcript panel
+
+[0:01] could be leader
+[0:13] and started. Okay.
+[0:19] Good morning, good afternoon.
+[0:31] Welcome to Welcome to Ben webinar series webinar
+[0:38] number 19 on nuclear energy in Bangladesh
+[0:49] global coordinator
+[1:02] Bangladesh is New York time.
+[1:16] for number.
+[2:02] Water resources management, heat waves, transportation, energy issues,
+[2:11] waste management issues, Foreham
+[2:35] drum among Ben fellow Ben Amad
+[2:43] expert speaker Dr.
+[3:00] Special thanks to all these people
+[3:08] knowledge repository
+[3:24] annual conference organiz conference.
+[3:52] We
+[4:09] issue nuclear energy in Bangladesh alternative energy out of fossil fuel.
+[4:22] Bangladesh.
+[4:38] environmental field.
+[5:19] Bangladesh next
+[5:29] topic Dr.
+[5:46] Astrophysicist
+[6:06] Bangladesh science fiction Dr.
+[6:48] question.
+[6:51] So, welcome back again everyone. Over to Dr.
+[7:04] Preliminary.
+[7:21] We will present our talks in English. But either way is okay.
+[7:31] comfortable already
+[7:52] instruction participation.
+[8:03] Zoom window.
+[8:24] Fore
+[8:36] chat
+[9:04] Dr. Ahmed, Dr.
+[9:08] Dr. Mohammed
+[9:33] Bangli American energy scientist
+[9:45] Nuclear energy sector detector nuclear power plant.
+[10:06] career and it crosses various US research and educational institutions. He he earned
+[10:15] his PhD from PhD in nuclear engineering and science from Rancellor Polytenic
+[10:21] Institute Troy in 1979 actually chair
+[10:39] Dr.
+[10:49] Dr. Zaman, please start.
+[11:01] poor, right?
+[11:23] lower right basically.
+[11:37] So from beginning from beginning
+[12:01] your screen sharing what's
+[12:14] from beginning. Share. Okay.
+[12:25] Yeah.
+[12:49] Stop. Share. Okay.
+[12:56] account share PowerPoint slideshow.
+[13:02] Okay. Okay.
+[13:29] Okay.
+[13:32] Quest for energy fix Bangladesh
+[13:48] context. It's important to put it in the context. Why nuclear?
+[13:56] So ku I'm going to put some facts that I know.
+[14:05] You all know that energy is really a major determinant of a country's economic future and Bangladesh needs a lot of energy to grow.
+[14:16] In my view, Bangladesh has two energy sectors.
+[14:21] rural domestic where we have been using traditional fuels for a very long time and we have successfully begun to
+[14:29] transition to rooftop solar. We now have amad gram people have access to grid electricity in many places. uh people
+[14:38] are using advanced cook stoves and I view this as a major success among in fact in 2018 at Ben 20th
+[14:47] anniversary I gave a talk and we published it in a paper in journal of Bangladesh studies
+[14:53] the second and u track and which is today's subject is the urban industrial
+[15:01] commercial sector by the way for the longest time the rural domestic sector involve more than
+[15:09] 50% of the country's population and but we mostly heard about
+[15:16] electricity
+[15:26] because that's how you know our weather is. So electricity has been a very challenging undertaking in Bangladesh.
+[15:36] We built the kapai project. It's only 138 megawatt.
+[15:42] So in the 60s when natural gas came in, we started using natural gas and the
+[15:49] domestic natural gas has positively altered the country's economy.
+[15:54] But its reserves as identified now are declining.
+[16:00] One comment I would make here is that there is significant addition of reserves possible.
+[16:07] Unfortunately, in the last 10, 15, 20 years, domestic gas exploration has been minimal. I'm not sure why. I I I like to
+[16:17] learn why. But there have been several electricity generation projects in the last two decades.
+[16:24] Interestingly, all of these are based on imported fuel. Coal.
+[16:29] The last government pushed coal and there was a lot of push back on it. LG, imported LG.
+[16:38] I'm not sure why we're importing LG and instead of trying to explore what we have and we do have lot of resource. We
+[16:45] may not have it as a reserve but we have it as a resource. liquid fuel and
+[16:52] nuclear. Now there is even a push for wind and solar by some people. Some people their foreign advisors are
+[17:01] suggesting that we use agricultural land for putting solar farms in a country where uh we have limited land
+[17:11] and another thing I noticed in Bangladesh there are a lot of foreign consultants.
+[17:15] Every time I go I get get a lot of calls.
+[17:19] So my question is do the above projects all make sense. It's not that it they don't
+[17:27] it's a question that I have been thinking about or are there other options. So that will be my introduction
+[17:34] and the context of nuclear. Nuclear is one of the components an important component and so we're going to talk about it today.
+[17:43] So two questions to ponder on nuclear for me.
+[17:47] Yes, nuclear is a very dangerous technology but it's a very exciting technology
+[17:54] and um in my introduction Dr. Deepen Bhachara mentioned that I was a physicist and I was and I'm still a
+[18:02] physicist but we I switched to nuclear engineering in 1973 when I saw the Arab oil embargo and what
+[18:09] it did to Bangladesh and what it did here. So the so I am for nuclear
+[18:18] But my comments today may not make it seem that way. So let me tell you two questions. Does nuclear power make sense in Bangladesh?
+[18:27] If the answer is yes. Does Rukpur nuclear plant make sense?
+[18:33] Now one comment about Rukpur. The Rukur project is a government to government agreement project.
+[18:40] It was not an open bit project.
+[18:43] The reason it was government to expedite the timeline and presumably that would ensure that we
+[18:52] get technical support but it was without a competitive bid.
+[18:58] So to understand why nuclear let's look at the government's electricity master plans. There have been several over the last 20 years.
+[19:07] uh first in 2010 then in it was updated in 2016 and then it was revised in uh 2017 and
+[19:16] I'm sure there have been other revisions.
+[19:21] So this is what the Bangladesh energy scene looked like in the top figure in
+[19:27] uh 2010 or and it's all I'm talking about electricity only
+[19:36] we produced about 7,300 megawatt electric of which 82% was from natural gas.
+[19:45] The government in its master plans uh went wanted to go to 37,750 megawatt electric. It's a huge jump.
+[19:57] And their plan was it will be 50% coal, uh 25% natural gas, 10% oil and 15% other.
+[20:09] And this 15% other includes nuclear about 10% from nuclear in 2017 and there was a lot of push back
+[20:17] uh Ben people remember that against coal so the government modified
+[20:25] its plan and just a um story I was in 2017 at a ban conference
+[20:34] and I was sitting next to the energy secretary at the time and We introduced each other and he said yeah I know you guys are opposed to coal so we are going to reduce to to 30%.
+[20:45] So he got up in his talk told us that the coal would be 30%. Still nuclear
+[20:52] remained about 10%. So why is nuclear attractive?
+[20:58] Well this is the reason and this is what I teach my students at Berkeley and remember Berkeley is a very liberal
+[21:06] university. There's a lot of opposition to nuclear. There's a lot of opposition to fossil fuels. And everybody wants to do solar and wind at Berkeley.
+[21:15] So look at the two items. Fuel required per day by coal, oil, natural gas, nuclear which
+[21:23] is uranium in my case, solar and fossil fuel with carbon capture sequestration.
+[21:30] If you're going to get um thousand megawatt plant from coal every day you need 9,000 tons of coal.
+[21:41] It's a huge carbon footprint almost 950 metric tons per hour.
+[21:50] Oil you need 4,000 megawatt per day you would need 40,000 barrels. You need a one tanker full of oil.
+[21:59] Little less carbon footprint, but huge.
+[22:03] Natural gas, 22 240 million standard cubic feet. Still a large uh footprint, though not as big as oil or coal.
+[22:15] Nuclear, on the other hand, you would need a very small amount of fuel, 165
+[22:22] pounds of natural uranium in most US nuclear plant designs. And I'm sure most pressurized water reactors including uh
+[22:31] the one uh being built at Rupool would have a similar number. So you need a very small amount of fuel and you get a
+[22:38] huge amount of energy. Its carbon footprint is negligible.
+[22:44] Same thing with solar. Its carbon footprint is negligible. The sun is free
+[22:50] but solar electricity is not. Remember that the sun is free but the solar electricity is not. You need to do some
+[22:58] things and pay some money and is a huge cost. Uh if you want to do that and of course if you do carbon capture
+[23:06] sequestration you are putting the carbon dioxide into the ground so you're reducing the carbon footprint but it's still pretty high.
+[23:16] The story of US as you probably know in the US we produce 20% of our electricity
+[23:24] from nuclear somewhere between 19 and 20%.
+[23:29] But it is 55 to 60% of our carbon free electricity
+[23:37] because nuclear doesn't have a significant carbon footprint and this is a huge plus.
+[23:44] also nuclear power technology led to growth of nonpowered nuclear techniques to improved our lives and economy.
+[23:54] So this is another aspect of nuclear that people don't talk about. I've done a lot of work in this.
+[24:00] So there are a lot of positives of nuclear.
+[24:04] Are the above positives sufficient for Bangladesh to go to nuclear power?
+[24:09] That's a question that I would like to think through during this presentation.
+[24:18] So nuclear power, what is the acceptance criteria for nuclear power? Well, the IAEA has a code of practice. They put it out in 1988.
+[24:29] There are two elements, major elements.
+[24:32] Governmental organization for regulation of nuclear power plants. Do you have one? Yes. Bangladesh. now has one
+[24:40] safety. There are several components in the safety. One is plant sighting and I'll going to talk a little bit about
+[24:47] it. This is a huge concern for me. So I'll talk a little bit about it. And the second element that I put in there are
+[24:55] actually two more. After the Fukushima accident, UN Secretary General put out a recommendation
+[25:03] that countries considering nuclear as part of their energy generation need to reassess plans for nuclear plants and
+[25:11] I'll go to that a slide later. But nuclear has a lot of other criteria that you need to look at before you bring in
+[25:20] nuclear into your energy mix. So what are these other criteria? Cost. It is very expensive.
+[25:28] It needs a long construction duration.
+[25:30] 70% of nuclear cost is capital cost and but Rupur is almost ready and I my
+[25:37] congratulations to the team in Rupur that they were able to do that. They're a little behind but not as behind as
+[25:44] some of the American plants uh that I can talk about.
+[25:50] Does Bangladesh have a culture of safety that you need in the world? Sorry about the spelling. Did the Rana Plaza tragedy teach us any lesson?
+[26:02] If Rana Plaza happened, can Rupur have a bad accident?
+[26:11] Are there satisfactory cooling water bodies? Yes. Badma river is there. Lot of other vulnerabilities. These are
+[26:17] people talk talk about for Bangladesh the relevance is safety cost cultural
+[26:24] safety uh and of course several disaster issues. One question I was talking to
+[26:32] Dr. Butter yesterday and came to mind is the agricultural land contamination.
+[26:38] There have been ground contamination in the US from nuclear power plants in Vermont and other places in the east coast.
+[26:47] Does Bangladesh have institutions to manage nuclear power? And I think they have set up institutions. I give them
+[26:54] credit for that. Now another question I notice some people are very upset about that this was not done through a open
+[27:01] bidding process. I don't really hold Bangladesh government to that because this was an important project that
+[27:09] needed to get government involvement and they did. So I'm going to ignore that.
+[27:14] I'm going to mainly focus on Rupur on the safety issue and of course a little bit on cost.
+[27:23] So let's look at what Rupur is. So the Rupur nuclear plant this yellow dot here I don't know whether you can see that
+[27:32] near the Indian border and it is in is deep
+[27:38] originally I put 10 megawatt plant in 1964 people have talked about 100 megawatt it has gone all over in the
+[27:47] 2000s people started talking about a large plant and now we're about to have a 2400
+[27:54] megawatt plant with two reactors which will be roughly 10% of the country's electrical capacity 8 to 10%.
+[28:04] Expected completion we're almost ready for fuel loading and that's a significant accomplishment.
+[28:12] The reactor type is VBR1200.
+[28:16] It is Russian pressurized water reactor with enhanced safety features, not their standard reactor. And I'm sure
+[28:25] we'll hear more about it from my nuclear colleagues from Bangladesh.
+[28:30] What does a pressure water reactor look like? Those of who you are uh engineering types.
+[28:38] This is what the re the red thing that's going around. That's what the reactor called vessel looks like. You put in
+[28:45] fuel rods. Fuel rods look like this about less than a centimeter diameter.
+[28:51] It's made of zero cladding. And you put in uranium inside the enrichment of the
+[28:57] uranium is about 3 to 4% uranium 235 and rest almost rest of is uranium 238
+[29:06] and the vessel holds the bundles of nuclear rods in water.
+[29:10] It's superheated water that goes through and goes through the steam generator and there's another line
+[29:19] of water that comes in from the uh turbine side and they exchange heat but the two do not mix. So the water and
+[29:28] steam that goes out to run the turbine is not radioactive. This is something I get a lot of question and they take
+[29:36] great care in making sure that it does not happen.
+[29:40] The other element here that you need to pay attention is the containment structure.
+[29:46] This is a thing they put around with concrete and steel and all kinds of other stuff. It can withstand a big plane hitting it.
+[29:55] In fact, it is the containment structure that prevented radioactivity release from the 3M island accident in 1979 in Pennsylvania.
+[30:06] in Chernobyl in in in in uh Soviet Union they did not have a containment
+[30:13] structure and that was the major reason why the radioactivity escaped from the
+[30:20] top and spread into Europe because they their reactor did not have any containment.
+[30:26] Now the I'm sure the Rupur plant has a containment. Now what is BV1200?
+[30:32] As I said it has added RA safety features compared to their earlier design. Earlier design was planned for
+[30:40] Rupool but they have now installed the VVR 1200 reactor.
+[30:48] My question is yes it is a Gen 3 reactor but is it a Gen 3 in the true sense like
+[30:55] the Westinghouse AP1000? In other words, you can improve the safety features by putting more valves, more pumps or you
+[31:04] can completely redesign the emergency cooling system and place it differently and use gravity drainage to to come in.
+[31:12] So I would like to learn from my colleagues in this talk uh in this session what kind of um gen 3 plant is this one?
+[31:25] Plant sighting. Now in plan sighting Rupur is in Ishi Pabna is 15 milesi from Pabna city and 76 miles from Dhaka.
+[31:39] So do they meet the usual sighting code practice that I cited from the uh IAEA?
+[31:44] I'm sure they do. I mean they have had IAEA in the consultant. Do you have a 10 mile exclusion zone? This is a question I've been asking.
+[31:54] So, so if there is an exclusion zone zone around which you don't have any significant population, what is the extent of that in Bangladesh?
+[32:03] Do you have suitable appropriate cooling water? It was the P the river but the river change direction and what I understand is that you now have a lagoon
+[32:12] where the water is stored to keep the reactor cool.
+[32:19] Next question. Did Bangladesh perform the UN Secretary General's suggested post Fukushima reassessment?
+[32:28] And I'll in the next slide I'll show you why it is important.
+[32:33] And one more question I have on this slide that I hope my colleagues would help me with. Can we get access to the
+[32:40] plants environmental impact assessment document?
+[32:45] Several years ago, uh I tried getting access to it as in my role as a ban
+[32:51] energy channel panel chair. I did not. I was able to get the rampal EIA document but not the rur. So I'm just
+[33:00] asking whether that's available now now that the plant is almost complete.
+[33:07] Now what is the secretary general's post Fukushima recommendation? Fukushima was a major disaster.
+[33:15] And it happened in one of world's most industrialized technology advanced countries.
+[33:22] The UN system did a study after their accident to understand
+[33:31] the implications of the accident and they published a report in September uh 2011.
+[33:39] And the major recommendation that the secretary general made was countries for countries considering nuclear power in their energy mix.
+[33:51] They need to include in their analysis the likelihood, magnitude and environmental consequences of severe
+[33:59] accidents with nuclear power compared to other electricity alternatives.
+[34:07] It's a mouthful.
+[34:08] In other words, we need to reassess the likelihood of accident magnitude and the consequence.
+[34:17] So my question I it's not clear. I looked for data on this. Did Bangladesh do such an reassessment and why is this reassessment important?
+[34:30] In my view and I'll show you in the next slide. Look at the location of Rupur.
+[34:38] It is sitting here upstream in Padna river.
+[34:44] If you look at the population density of around the area in 2011 when the Fukushima accident happened, Rashai
+[34:52] division had about 2600 people living in one square mile land. Fukushima
+[34:59] prefecture means district they had about 400 people living there. So the population impacted on an accident was
+[35:07] about much bigger. So if I did the calculation right, we'd have to evacuate about 1 million
+[35:16] people, 800,000 to 1 million people versus 200,000 that were evacuated in Fukushima.
+[35:24] Do we have the infrastructure to move so many people? Do we have the room to put those people?
+[35:32] So that brings me to a question. Is there a credible evacuation plan for
+[35:38] Rupur? I'm not saying it is not there. I try to look for it. I know there is a mention that the government has prepared
+[35:46] a um a response plan and so on so forth.
+[35:52] But I also noticed a lot of criticism of it. But I don't really have a credible document on that. So I'd like to learn about it from you guys.
+[36:02] proximity rupur is only 76 miles from Dhaka. Fukushima was 148 miles from Dhaka. Yeah, Tokyo.
+[36:12] And the third point here is if you have such a leakage as there that happened in Fukushima
+[36:20] and where would the radioactivity go? In Fukushima, it went into the ocean.
+[36:27] in Rupur. It's going to go into the Pada river and travel downstream
+[36:34] impacting hundreds of communities and millions of people. Are we ready for that? Are we ready to mitigate that? I'm
+[36:43] not saying we're not. I'm just looking for a credible plan to do that.
+[36:49] So for me there is a lot of learning and I hope we can be open about some of this stuff so that we can run this plan.
+[36:58] Cost of course is fantastic. It's $13 billion. We could have built four to fivefold capacity with this amount. So
+[37:06] the question some people are asking was it a financially sound investment? But it's more than just the number. There are a lot of other considerations you have to take in to answer that question.
+[37:19] What are you going to do with the radioactive waste that you will generate?
+[37:24] People call nuclear clean. It's clean because it's it doesn't produce CO2, but it has a huge
+[37:31] dirty dangerous um output.
+[37:36] My understanding is that Russia will take the highly radioactive spendful assemblies.
+[37:42] My question is that correct? If so, what will be the remedy if they do not?
+[37:49] Similar thing happened in Hungary in 2001. Hungary had a very similar deal and the Russian parliament was upset with them and they voted we're not going
+[37:58] to take the spend fuel anymore. Of course, they smooth that issue out. But what happens in Bangladesh if that arises?
+[38:09] So that brings me to alternatives.
+[38:13] Should we abandon nuclear option in general? I would say no, not yet.
+[38:19] Because there are alternative nuclear options. There are more novel concepts every day. They're more likely to be
+[38:27] relevant for Bangladesh. I can give you an example during Q&A if anybody has a question.
+[38:34] So over the years, Ben and myself personally have made a number of recommendations.
+[38:41] One was the Ben energy palent report that was published in 2007.
+[38:47] We sent it to the energy secretary at the time who later became an adviser.
+[38:54] In personally in several conferences I brought up this issue in 2009 at the BDI conference at Harvard.
+[39:04] I was on the panel with the person who would later become energy adviser and I had a long conversation with them. So we
+[39:12] in Ben and people in the diaspora especially have tried different things.
+[39:17] Some of the suggestions were yes nuclear can be in the Bangladesh energy mix but with a big butt. So we suggested we
+[39:26] should rethink the use of convention and large expensive plants and rethink rupur start small with nuclear to gain
+[39:35] experience and to avoid massive risky outlays and grow a culture of safety.
+[39:42] Safety is not just a bunch of gadgets. You need a culture of safety.
+[39:48] Consider safer advanced nuclear concepts.
+[39:52] Plant sighting cited appropriately away from large population centers near large water bodies that do not flow through population centers or change direction.
+[40:04] But the change direction and rupur if any accident were to happen the water will radioactive water will flow through large propulsion centers.
+[40:15] We also suggested stay informed of the asband nuclear concepts.
+[40:21] Okay, other countries are gaining experience with them. In the US and other countries, several several new plants
+[40:29] are being built. One of the designs I have in my u examples, China just built
+[40:35] one and they're lot safer than this current generation or even the Gen 3 nuclear plants that we're talking about.
+[40:45] Interestingly, we never received any formal response on the Abab recommendation, not even from the energy
+[40:52] secretary at the time. I'm not sure anybody paid any attention to that.
+[41:03] So, I'm going to end with a couple of questions. And so, I'm really personally, as you can see, very
+[41:11] concerned about Rupur. Is it the long wrong wrong location? There are many safety issues. Do you have sufficient safety processes in place?
+[41:23] Now I could suggest two options at this point based on my concern. Abandon or cancel Rupur.
+[41:32] But would that be a wise suggestion at this point? We have come very far.
+[41:39] Or the other alternative may be we collectively help ensure that the plant is operated with a culture of safety
+[41:48] because we have spent a lot of money on it. We have built a lot of hopes. So maybe that's the option that you should look at rather than abandon.
+[41:58] So how can you do that?
+[42:01] Can or should organizations like Ben or people in the Bangladeshi diaspora play a role here? Do we have a role here?
+[42:12] So I'm going to listen very carefully to the two nuclear experts from Bangladesh.
+[42:18] I would love to learn as I said yes I'm concerned about Rupur but I also want to learn
+[42:25] at the end of their presentation and during Q&A I'll have a couple of suggestions
+[42:32] for us to consider and for Ben leadership to consider. You remember Dr.
+[42:37] Khalik asked me to take this up issue up with the government. So I have some suggestions and with that I'm going to
+[42:47] conclude my remarks and hand it back to Dr. Bachara. Did I am I on time?
+[42:55] I I can't hear you.
+[42:58] Uh you're on time. It's exactly 30 minutes now. So I didn't give you any warning. That's why. Uh okay.
+[43:05] Yeah. Sure. So please bring me back at the Q&A if I forget. I have a slide where I have some suggestions especially
+[43:13] in view of the recommendation Dr. that Dr. Khalik had. I'd like to show them.
+[43:19] Thank you very much. Thanks for the attention. Thank you. Please unshare.
+[43:26] Okay.
+[43:28] U Thank you Dr. Bud Zaman.
+[43:33] As you can see, safety is act.
+[44:00] So chat Dr.
+[44:20] Dr. Mohammed,
+[44:29] managing director of NPC actually NPCL, right?
+[44:39] power managing director expert in nuclear engineering and energy.
+[44:47] Born in 1966, he completed his honors and master's degrees in physics at the University of Dhaka
+[44:55] PhD in energy from Saga University Japan. Uh he served in BAEC and was
+[45:02] project director at the Nupur nuclear power plant project. taught reactor engineering at the University of
+[45:08] Kentucky and served as the IAEA uh country coordinator for the nuclear knowledge management project.
+[45:26] Dr. Zah.
+[45:46] Thank you. Please. Thank you very much.
+[45:52] So I am very glad that you have invited to join in this webinar and to provide
+[45:59] the few uh information to you about the Rupern Niclar power plant project. My
+[46:06] previous uh speaker has raised several issues. Um according to my understanding that if I want to provide that the
+[46:15] answer of to those uh uh lecture then it will take more than 20 minutes time but you have allocated me 20 minutes it will
+[46:23] be not sufficient for me to explain everything even though I am trying my best so I think that you would consider
+[46:30] that one and you will allocate some time for me next to provide all those answer.
+[46:34] I will try my best to provide all this answer to you and uh if uh I cannot
+[46:42] fulfill all those things I will later try to provide all those answer to you and I according to my understanding
+[46:50] according to my understanding according to my understanding video streaming is not good here so
+[46:58] that's why I'm trying to talk with the off my camera is not good good enough so anyway Okay. So I am trying to provide all
+[47:06] those information and my understanding is that so I can provide all those information to you regarding the questions which you have raised in the
+[47:15] previous lecture. Anyway I try to provide the schedule lecture and in within the schedule lecture I will try to provide the answer of those and if I
+[47:24] fail I will you you would allocate some time for me.
+[47:28] Sure. So I want to share the lecture what schedule lecture what I have provided
+[47:37] prepared and uh going to present to you.
+[47:59] So the simple topics what I have chosen here the nuclear power in Bangladesh that is the financial viability
+[48:07] justifications of the nuclear power plant that why we have introduced here in Bangladesh the safety feature of the
+[48:14] plant and at the same time I'll try to touch the post focus preparedness and what we have incorporated in our rupuni nuclear power plant.
+[48:30] So in this presentation or I have to incorporate the justification,
+[48:36] safety features, financial viability and Fukushima lesson learned from the Fukushima and how we have implemented
+[48:45] those about the justification and the need of nuclear power plant in Bangladesh.
+[48:54] So if we assess the PBS demand growing in the electricity so the annually that
+[49:01] the demand growth is 8 to 10%. And most of the electricity what we have received
+[49:08] that is from the gas. And the gas reserve is very declined. And according to our understanding that is total
+[49:16] proven reserve in Bangladesh is a 10 TCF. And what we are using in per year
+[49:23] that is 1 TCF. And if we consider without the growth of this demand then within 10 years our gas will be decline
+[49:32] and it will be become zero if we don't get any new gas reserve and reliances of the imported LG and oil
+[49:41] it is increased too much and exposure of global price botality and supply risk renewable alone cannot ensure fully base
+[49:49] load power that means that renewable cannot work in Bangladesh as a base load.
+[49:55] And according to the our understanding the present um uh construction that is installations is 25,000 where 16,000 to
+[50:05] 18,000 is the demand. So according to our understanding that renewable cannot play a role in the base load. That's why
+[50:13] nuclear provides a stable 24/7 uh large scale power.
+[50:18] Yes, the nuclear power plant cost is very high but uh construction cost is very high but in the other hand it fail
+[50:27] cost only 10 to 15%. And the its lifetime is 60% 60 plus 20 years that is total 80 years. And the nuclear power
+[50:36] plant has the high capacity factors. It is more than 90% and it is a stable and productivity electricity pricing and
+[50:45] reduce fuel import dependency and economic risk.
+[50:50] According to our understanding what we are trying to gather the information from various sources of uh nuclear power
+[50:58] plant cost about the BBR 1200 we have gathered this uh information from world nuclear associations and
+[51:06] nuclear NS energy and according to that information so we have found that 2BBR
+[51:14] cost is according to the year it is more than 10 billions and from Here we do
+[51:21] don't provide our price here as for the confidentiality. So I cannot share this information but you can get those price
+[51:28] from anywhere. So according to that understanding we understand that for the two nuclear power plant the price is more than 10 billions and it is growing
+[51:37] the uh according to the inflation of money. So and only one area that is
+[51:45] Kudam Kalam nuclear power plant that is much lower than Bangladeshi price. The reason here is that the Kurdam column price is lower. Uh the reason here is
+[51:54] that construction there is a civil construction is done by the Indian uh sub subcontractor only the
+[52:03] equipment and equipment and their equipment related systems is imported from Russian Federation. That's why they
+[52:11] signed that contract which price is much lower than Bangladesh. But in the other hand, so all other nuclear power plant in including Bangladesh uh the
+[52:20] construction in the construction site civil construction is done by the Russian contractor that is under the general contract.
+[52:32] Energ environmental justification that is already my previous lecturer he provided this environment justification
+[52:39] which also provide the information about that uh yes Bangladesh in Bangladesh according to the environmental
+[52:47] constraint so we can choose that's why in my previous lecture what he provided does nuclear power makes sense does
+[52:54] rupur make sense according to our understanding that the present energy
+[53:00] scenario we have imported so LNG and oil and our gas reserve is very low within
+[53:06] 10 years it will be it will become zero and if that increase our according to demand increase and if we construct the
+[53:15] gas-based power plant then within six to seven years our proven reserve will be
+[53:21] uh finished. So that's why it is um it is very wise to search an alternative and that's why according to the power
+[53:30] system master plan power system master plant so six nuclear power plant is incorporated and under the power system
+[53:38] master plan we have chosen this nuclear power plant and we have chosen these two nuclear power plant to construct in
+[53:45] rupur. So in that aspect so it could our understanding is yes Rupon nuclear power makes sense to construct here in
+[53:52] Bangladesh this is the construction modality of Rupon nuclear power plant. Yes my previous lecture I also mentioned that
+[54:00] under G2G government to government so this nuclear power plants are constructed. So I served in this organization more than 30 years. So
+[54:09] during that time I had experience uh to uh to face uh the con the financial
+[54:16] aspect of this nuclear power plant. So we have uh we tried to find the financing of nuclear power plant in Bangladesh and none other than this
+[54:25] Russian federation so showed their interest to construct that nuclear power plant. So everybody paid their interest to construct the nuclear power plant. um
+[54:34] uh the money should be coming from the our government but we did not we did not had that kind of reserve to proceed with
+[54:43] a nuclear power plant construction that's why we have chosen the Russian federations and Russian federation provided 90% of the total construction
+[54:52] code as a loan and we have selected that nuclear power plant under the Russian federation loan that's why it is a G2G
+[54:59] and I showed you my previous slide that compared to other countries what we have chosen that is it is financially viable
+[55:08] and comparable that's why what we have chosen here that is a financially it is very justified and in this aspect G2G is
+[55:17] justified and this contract is formant fixed contract so over the time period uh that total price should be same it should be
+[55:26] the fixed and it will not be increased even the inflation goes beyond the our thinking
+[55:36] So my previous my colleague told me that is in his lecture that uh the safety
+[55:42] culture. So yes the safety culture I do agree with my previous lecturer the safety culture is one of the most
+[55:50] important issue. So how could we assess that one? So and how could you assess ourselves that we are very much capable
+[55:59] that in order we are very much capable to run the nuclear power plant. So I cannot if I tell it will not be
+[56:07] accepted but if somebody tell then it will also not be accepted. That's why we have conducted in last year that five
+[56:16] inspections. So five inspection international inspection we invited and they have visited Bangladesh and they
+[56:24] have concluded this inspection. They they have assessed the total safety feature of this nuclear plant. They have
+[56:31] assessed the total readiness of the nuclear power plant. They have assessed our operator's capability, our safety
+[56:38] culture, our academic background as well as our experience and how we prepared
+[56:45] ourself to proceed with the operations of this nuclear power plant. They have assessed all those. The first inspection it was done that is the pre-operational
+[56:54] safety review team test. It was conducted in 9 March 2025 and later on
+[57:01] the pre-operational safety review team OSERT which is conducted by IEA the team comprise from uh eight uh countries
+[57:11] including France including USA Japan. So there are several countries
+[57:18] expert came to here and they have conducted this PIO mission review which was led by IEA and uh IEA expert has
+[57:27] provided this and this is the plant readiness later we have conducted another another self inspections that
+[57:35] self inspection is done by the Russian operator and that Russian operator including the Bangladesh Atomic Energy
+[57:43] Commission's experts Russian operators and also NPC bill we conducted a self inspection in the October later we
+[57:53] invited international physical protection advisory service mission which is conducted by international atomic energy agency they have conducted
+[58:01] this IPAS mission in 13th November and finally in November we have invited our
+[58:08] comprehensive regulatory inspection byra has provided their comments and their position about this nuclear power plant.
+[58:17] What kind of inspections they have conducted? This is test result. That is one of the second item is the most
+[58:24] important which is the most important and that kind of mission is conducted by the IIA to every nuclear power plant before going to the operations of the nuclear power plant.
+[58:37] that recommendation what they have provided 13 recommendation and four which I want to disclose here the 17 but
+[58:45] that kind of nuclear power plant recent past you will not find any nuclear power plant other than Bangladesh has received
+[58:52] so low recommendation and suggestion in the area of B oert so this is very much
+[58:59] a great success by our operating team who has received that kind of recommendation if you consider that the
+[59:06] recent past BBR technologies that is the Bellarus. If you Google then you will find that even in the Bellaros they have
+[59:14] received 21 recommendations and suggestion which is much lower than the Bellarus in our case. So and selfch
+[59:23] check inspection all sorts of self inspections were concluded international physical protection advisory which is
+[59:30] not related we did not get any sorts of recommendations but the recommendation which we have received this is related
+[59:38] with the long-term and we have very successfully we concluded that that mission and finally the comprehensive
+[59:46] regulatory inspection which conducted by Bangladesh atomic energy regulatory body with their technical support
+[59:53] organization that is bio safety world famous Russian organization. They have a vast experience to conduct that kind of
+[1:00:01] regulatory inspections and with the help of regul ROS technoser that is the Russian regulatory body and we have
+[1:00:08] concluded just today we have concluded all sorts of comments here and we are expecting to receive the license and perip for the commissioning and fuel
+[1:00:17] loading. So this is the this is the very much exciting moment for us that we have concluded all those inspections. So from
+[1:00:25] those inspections what we we are now showing you that it is a very right time for us that we have concluded all those
+[1:00:33] comments and facts which we have received from var teams which are conducted in the last year and it is
+[1:00:41] very much uh very much important moment for us that we have concluded all those uh comments
+[1:00:50] and facts and eliminated the comments and facts and finally we are expecting to receive the permit.
+[1:00:59] So I want to share the safety concept of prop nuclear power plant. So this is this is the famous famous slide that is
+[1:01:07] the uh that is the that is the safety feature during that design of any nuclear power plant. What is the most
+[1:01:15] important part here is that defense in depth of IIA defense in depth is should be considered in order to proceed with
+[1:01:22] the site selection and prevention of abnormal operations. So we have investigated the site criteria. We have
+[1:01:30] investigated all sorts of all sorts of criteria that means I want to tell you very shortly about that what kind of criteria there. So site for the systemic
+[1:01:38] criteria. So whether this site is suitable for to construct a BB 1200.
+[1:01:43] Yes, the site was selected and site preparatory measures are taken in order to meet the systemic city for the flood.
+[1:01:53] Yes, we have considered site. So our last flood flood history of 100 years that is 14 m in the hard bridge point.
+[1:02:03] So we have constructed the site in 19 m heights. So for the sysmicity so we have considered the sysmicity. So we have
+[1:02:11] considered high cysmic condition we have considered here all sorts of equipments all sorts of systems we have built and constructed or considering that
+[1:02:19] cysmicity I want to provide this information here that for the systemicity we have selected 0.33G
+[1:02:27] even here the systems and equipment especially bulbs which we have imported here the prototype prototypes of those
+[1:02:34] bulbs were tested under the 3G and so 4G horizontal and vertical ical accelerations. So that kind of high
+[1:02:42] constant value were incorporated and in applied to those construction and um manufacturing of those kind of bulbs and
+[1:02:51] system and we have implemented there even the that is that the there are many sensitive areas of the equipments we
+[1:03:00] have incorporated very stringent systemic constraint and systemic condition to manufacture this one. So
+[1:03:07] all sorts of normal operation systems we have conf incorporated. So I will explain later on. So what kind of
+[1:03:15] Fukushima what kind of lesson we have learned from the Fukushima and how we have implemented and what kind of what kind of recommendation we have
+[1:03:24] incorporated during the manufacturing during the construction and during the implementation of the rupun nuclear power plant in this site.
+[1:03:35] So this is the basic safety principle that is the three kind of principle in the generation 3 plus BBR reactor and
+[1:03:42] the generation there is a control of reactivity removal of decay heat and confined reactivity in the generation of 3 plus. So this is another very
+[1:03:51] well-known slide. So you can Google it and you can find here that what kind of nuclear power plant we have construction
+[1:04:00] in our vicinity of countries there are uh generation 2 Pakistan nuclear power plant, generation 3 kamangulum nuclear
+[1:04:07] power plant and generation 3 plus rupun nuclear power plant. I have I try to compare those but it is very technical
+[1:04:14] jargon so you can read it later and we try to show you that what kind what kind of advanced feature we have included
+[1:04:22] here in detail in the next slide. So control of reactivity. So we have incor incorporated two kinds of system passive
+[1:04:30] safety system and active system. There are three kinds of system here we have incorporated to control the reactivity.
+[1:04:38] The one is the uh re that is the reactor emergency protection system. All 21 control rod assemble fall inside the
+[1:04:46] core due to selfwire. This is one kind of very advanced feature. Those kind of control rod are incorporated those in
+[1:04:54] case of any emergency situation those rod will be fall under the gravity. Then the active safety system to control the reactivity we have included here
+[1:05:03] emergency boron injection system and at the same time emergency and plant cool down system. There are two other system
+[1:05:10] under certain boric acid solution those were injected in the primary circuit and or the reactor core which by which we
+[1:05:18] can control the reactivity of this rup nuclear power plant in case of removal of decay heat. So the first stage
+[1:05:26] hydrocomulator and second stage hydro accumulator in the first there are 12 tanks we have installed in the top of our reactor containment building but in
+[1:05:35] the first uh hydro accumulator it will be operated under 5.9 megap pascal pressure our reactor will be operated
+[1:05:43] under 16 megap pascal so if any loss of colon accident happen that kind of water will be flooded in the reactor core and
+[1:05:52] that removal of decay heat will be occurred and at the same time second stage of hydrocomulator and in the
+[1:05:59] passive system that is even in the stem generator there are heat removal system and that heat removal system there are
+[1:06:07] multiple channels and multiple pumps are operated to operate the passive safety system and there are also removal of
+[1:06:15] heat there are active safety system and there is steam generator emergency cool down also emergency and plan cool down there are two systems for one will be
+[1:06:24] operated in low pressure and other will be operated in the high pressure. Even for the beyond design basis accident we
+[1:06:31] have incorporated outside the reactor hall that is by another closed circuit with fan cooling tower which is used for
+[1:06:38] design basis accident. There is another part confinary activity. Yes, my
+[1:06:45] previous uh speaker has mentioned that what kind of cont containment building we have used there are double containment inner and outer
+[1:06:54] that is active. So I try to skip this as you have mentioned the Fukushima lesson what we have learned from the Fukushima
+[1:07:01] we try to incorporate we have assessed as my previous lecture mentioned that whether we have assessed or not yes we have assessed that one that loss of
+[1:07:10] offsite and on-site power lead to code damage failure of active cooling system hydrogen explosion due to buildup in containment need for protection against
+[1:07:19] extreme natural events in importance to severe accident management strategies Yes, coach safety improvements those
+[1:07:27] systems were improved here in the rrookur. We have incorporated all those things the Fukushima what the
+[1:07:34] recommendations IIA has provided and in the generation 3 plus reactor we incorporated all those in the uh in our
+[1:07:43] rupu nuclear power plant. What kind of passive heat removal system 70 without power without intervention of any personnel. So that will be operated.
+[1:07:52] Those kind of system will be operated.
+[1:07:54] It will be removal heat process will be activated. Core catcher for sever accident mitigation. One of the various 700 tons core catcher is installed
+[1:08:03] beneath the reactor vessel which will help the core meltdown situation will to address the core meltdown and that kind
+[1:08:11] of core catcher is installed. Double containment structure. Double containment structure is installed here
+[1:08:18] in the width of this containment is 1.2 Two and even it is the airplane strike.
+[1:08:24] If you strike any airplane in the accident scenario case that kind of containment will be sustained and it is the double layer and it is a leak proof
+[1:08:32] and leak type and that leak type system is used to confine the reactivity inside
+[1:08:39] the inside the containment as there is a pressure gradient installed between the inside of the
+[1:08:47] containment and outside of the containment building. So design resistance as already we have mentioned the earthquakes, flooding and external impacts of uh any nuclear power plant.
+[1:08:59] So I cannot provide all those answer what my previous lecturer has raised. So I think that in the next uh if you allow
+[1:09:07] me some time then I will provide the rest of the questions which he raised in his previous lecture and also I have provided a very summarized form of 20
+[1:09:17] minutes uh information about the rup to you. If you have any questions any queries any sorts of confusion about my
+[1:09:25] presentation or any other things whatever you like you may ask me I'm ready to provide this answer. Thank you very much sir.
+[1:09:33] Thank you so much. Um Dr. Zahed uh it was a very very informative presentation definitely and we saw many things that we haven't seen before.
+[1:09:50] PowerPoint so I think that I personally will be very much interested to see the safety feature
+[1:09:58] slides. There are two of them and it would be quite important
+[1:10:22] overall publication.
+[1:10:35] we are lacking and I think this was important
+[1:10:48] alternate cycle diesel generator was inoperable
+[1:11:01] I think it was important and why it was a three plus generation reactor that's also an important
+[1:11:09] drud whether rupur can be considered a three plus generation or not but I think that
+[1:11:18] you have provided part of the answers here we are running a little bit late
+[1:11:26] Dr. Mohammadigulam department of nuclear engineering professor Dhaka University. He served
+[1:11:34] previously as a visiting professor MIT the visiting professor Chillan under fullbrite visiting scholar program. Um
+[1:11:42] his research focuses on nuclear reactor safety uh nuclear security and sustainable energy policy for emerging
+[1:11:49] economies. He has authored more than 100 publications in German.
+[1:11:55] Okay. Yes, right. He has authored more than 100 publications in journals and conference
+[1:12:02] proceedings and also a writer and columnist on nuclear energy and energy uh policy. Dr. Kislam presentation slide.
+[1:12:14] Thank you very much for the kind introductions.
+[1:12:18] I I'm truly honored to be invited to to today's seminar and to address the esteemed participants from different
+[1:12:26] stakeholders organizations. Assalamu alaykum. Very good evening and good morning.
+[1:12:33] Today I'll be presenting key technical and institutional consideration for rupur especially
+[1:12:42] uh reactor technology re nuclear reactor safety nuclear reactor security nuclear safeguards and
+[1:12:50] grid reliability and radioactive waste management and spine fuel management nuclear economics considerations and HID
+[1:12:58] challenges actually understand that there are so many topics I'm trying to ever but I will I will briefly touch on
+[1:13:07] the on those points. I I hope you will be uh getting uh updated information.
+[1:13:14] Before I begin before I begin let me briefly explain the motivation behind this presentations.
+[1:13:24] The introduction of audience.
+[1:13:29] Thank you. Okay. The introduction of nuclear power marks a historic milestone for Banglad's sustainable energy future.
+[1:13:37] Understanding its technology, safety features and long-term benefits is essential for building public confidence
+[1:13:45] and ensuring the successful implementation of the national nuclear power program.
+[1:13:52] As we see that I have structured the presentations into five sections.
+[1:13:59] Section one includes reactor technology and nuclear safety features, security features, safeguard features and
+[1:14:07] addition release during the accidental uh case, severe accident case and routine operational case and grids reliability.
+[1:14:15] Section two includes addictive waste and spend fuel management and third section includes HR challenges and the fourth
+[1:14:25] section includes economics and financial implications and and finally I'll draw a conclusion and recommendations actually say I think
+[1:14:34] everybody will be will be very interested to know about the economic financial implications. Basically I I
+[1:14:43] heed from the uh from co prespenter the MD of nuclear power and company he asked
+[1:14:51] about the economic viability but I will give you my I give you the actual the the cost of the nuclear power for
+[1:15:00] Bangladesh case. I hope you will be love this uh data and study.
+[1:15:07] So all of you know there are 19 infrastructures to build a nuclear power plant for a
+[1:15:14] newcomer nuclear country. So among the 19 infrastructures I'll not cover all those in infrastructures. I will cover
+[1:15:23] the eight important issues as I mentioned from my uh first section say radiation protections or electricity
+[1:15:32] grid or or safeguard safety security or human resources etc.
+[1:15:41] So from this slide you can see the generation of the react technology. So generation was initially it was designed
+[1:15:49] after the second world war. So generation one reactors are normal in operating. Generation two mostly the generation two reactors are operating
+[1:15:57] globally. Generation three three plus reactors are are very very few are operating at this moment. I'll discuss
+[1:16:05] uh in the next slide say how many reactors are operating and what kind of the generations uh and generation four
+[1:16:12] will be the revolutionary design which will be the future highly safe nuclear reactors. It will there will be no chance of nuclear accident.
+[1:16:23] Probability of accident will be very very low. But for example there that can be say very high temperature reactor,
+[1:16:31] gas cooled first reactor, molten salt reactor, lead cool first reactor and super critical water reactor. Also very
+[1:16:39] interesting features of the generation 4 could be uh will be the small modular reactors, microoctors.
+[1:16:46] So as of new all of all of you may know about say small modular reactor uh will
+[1:16:53] be the very attractive and also micro will be attractive for data center or energy uh not only energy productions
+[1:17:00] for water dellinations uh heat generations and process heat applications many and hydrogen green hydrogen
+[1:17:08] generations. So as you see so most of the accidents occurred of the generation two reactors the GMI was TM accident
+[1:17:16] occurred in 1979 and Chenville occurred in 1986 and Fukushima action occurred in 2011. All those reactors were generation
+[1:17:25] 2 reactors. So generation 3 and 3 plus reactors are highly highly enhanced safety features compared to generation 2
+[1:17:34] reactors. What are what are the differences? I'll talk about this.
+[1:17:39] You see that in large reactors the power capacity will be between,000 to 6,600 megawatt and the initial investment cost
+[1:17:48] could be 3 to 10 billion and construction times could be 5 to 10 years. For the case of small modular
+[1:17:54] reactors, the um the power will be maximum 300 megawatt and for micro modular reactors will be maximum 10 10
+[1:18:02] megawatt. And you see the investment cost is very low compared to the large reactors and microoctors also compared
+[1:18:09] to the most uh lowest and the construction times also will be less than one year for the micro
+[1:18:17] modular reactor and for small modular reactor will be 3 to 5 years.
+[1:18:23] And you see the as I mentioned earlier say generation for reactors will be not only used for power electricity
+[1:18:30] generations will be there for multiple purposes. Even the micro modular retorators could be used in the transport as well. And then submarine
+[1:18:37] will be very attractive nuclear submarine because a 10 megawatt uh construction is very I mean say uh short
+[1:18:45] period of time investment is low and also the highly safe compared to the large reactors due to the enhanced
+[1:18:52] safety features and you see then this pie chart you can understand say about the different kinds
+[1:19:01] of rea technology. The PWR type uh is uh is possess possesses about 67%. Next is
+[1:19:09] the BWR is 15% and kind of heavy reactor is 11% and gas school director is 4% and
+[1:19:17] 2% first beta reactor mostly is running as a piloting as a piloting project in Russia, China, India, Japan and France.
+[1:19:26] So altogether there are about 440 reactors are operating mostly as I mentioned earlier say for uh mostly the
+[1:19:34] generation 2 reactors are operating and among them only a few generation 3 plus reactors mostly for the cases uh 30
+[1:19:44] reactors for uh in all together generation 3 plus 36 a generation of one
+[1:19:51] also is one type of reactor is operate is under construction is operating in uh
+[1:19:59] Russia. So all these together you can understand say why we have why the country of Bangladesh has selected PDL
+[1:20:09] technology water technology reactor rather than gas cool or first reactor because majority of the reactor
+[1:20:16] technology is based on PW which is same same as to VVR reactor.
+[1:20:24] So the western design technology name of the technology is called PWR type.
+[1:20:29] Russian design type is called VVR reactor technology. Also the there are there are few differences between the PW
+[1:20:38] type design and BVR type design. So mainly the uh steam generator reactor containment and pressure vessel. Uh and
+[1:20:47] in the western design PD reactor the steam generators is located at the
+[1:20:53] vertically and for Russian design the steam generators are located in horizontal and there are other f
+[1:21:02] geometry differences and other uh geometries also some small changes are there. So I think that from safety point
+[1:21:10] of view the most safety attractive safety features is is got into the PWR
+[1:21:18] technology and which is which is similar to the BVIR. So as the country Bangladesh has selected the Vivier
+[1:21:25] technology the Russian technology you see the brief history of the development of Russian Vivia technology. It started
+[1:21:33] from 1958 from generation 1 to generation 2, generation 3, generation 3 and generation 3 plus and generation 3
+[1:21:39] plus also the more advanc safety we were toy. So during the case of reactor selections I was uh presented um in the
+[1:21:49] seminar uh I was involved actually say what technology should be better for Bangladesh. So I I suggested to select
+[1:21:57] generation 3 plus because it has a reference plant in Russia. It has added safety features compared to
+[1:22:04] western design PW0000 model. So it it has designed against the post focus accident
+[1:22:14] limitations of challenges. So in this case as you see you can see the safety features between generation 2 gener
+[1:22:21] generation 3 generation 3 plus and generation 3 plus the latest model of the generation 3 plus BBR to300
+[1:22:29] capacity of of that reactor. So mostly you can see the if you compare the safety features compared to generation 3
+[1:22:37] and 3 plus generation 3 mainly is a say u is a core catcher which is a very attractive instrument uh safety features
+[1:22:45] specific safety features no need to run need to uh run this core catcher for for
+[1:22:51] active power electricity. So it can operate uh without electricity and if if the accident if the reactor uh could
+[1:23:01] fall an accident so the all the molten material will be gripped into the poor catcher so there will be no chance to
+[1:23:09] release radioactivity into the atmosphere if there would be the severe accident. So this is a very very important safety features compared to
+[1:23:17] any western designs or or Japan or Korean design or Chinese design. So that's why I say uh in a
+[1:23:26] densely populated areas like Lupur. So the the government of Bangladesh was very or very serious about to ensure the
+[1:23:35] safety of the people and and and population. So in that case that's why you see the if you compare the um the
+[1:23:42] parameters between the two or three. So you can find the the generation three will be the very would be the very uh
+[1:23:50] promising and as the micros presenter already mentioned about various safety features
+[1:23:59] of the gen 3 plus reactor. So I will not uh repeat this one. So there are many many safety features compared to the uh
+[1:24:06] AP,000,000 western design. So I'll not repeat you can see say the there will be the uh
+[1:24:14] minimum exclusion zones compared to the uh other design. So uh but uh but there is a plan uh we should have a plan until
+[1:24:23] uh 30 kilometer radius from the center because of the over safety or over protection of
+[1:24:31] the nearby resident. So that's why I say but actually the exclusion J will be 800 m and steriliz June will be 35 km and emergency planning J will be 30 maximum.
+[1:24:41] So at this case but but if there would be accident but there is a no chance to release adjectivity if the core cer
+[1:24:48] works properly because this is the this is the first time introduced uh core cer
+[1:24:56] in a generation 3 plus reactor. That's why I said there is no uh proven data because this is the first time
+[1:25:03] introduced in this technology. So you see you can see the core catcher molen core catcher is a unique safety device
+[1:25:12] designed by Russian engineers. It is installed considering the site condition safety requirements. So it it can it can engrave molten material until 150 tons.
+[1:25:22] So if the whole structure got melted uh uh then it it could be uh it could
+[1:25:28] becomes say less than 150 tons of material. So it can give all these materials including structures and all
+[1:25:35] these things. That's why if it could protect oil about the core corium of the molten materials there will be no chance
+[1:25:43] to release addictivity into the environment. That is the main main important issues compared to the other
+[1:25:50] safety uh features of the of the nuclear technology and the generation 3 plus new nuclear technology. You can see that it
+[1:25:56] also be proven uh it should be protected against the against the security issues.
+[1:26:02] I not talk about the safety issue as the my uh co-presenter already mentioned about the um safety features. So I'll
+[1:26:09] talk about the security features. So if the adversary or terrorist attack uh by
+[1:26:15] plane crash so it can protect the nicely. So in this case say but the present security systems also changes a
+[1:26:24] lot because the present security the previous security concept is like that say guards guns and gates in in but
+[1:26:34] presently it is also it also added another security issues which is called cyber attack. So geeks. So in that case
+[1:26:42] there are four important issues needs to be considered to protect security issues of our nuclear institutions. So in this
+[1:26:50] case I will I'll be giving you the uh I will give you give you the more important informations about the safety security and safeguards. You see the
+[1:26:58] safety issues means the system failure or human error or natural disaster. But security issues is the sabotage or
+[1:27:07] malicious act external attack or inside a threat cyber attack and safeguard issues is the diversion on misuse or of nuclear material nuclear material.
+[1:27:17] for proliferation issues. So in that case it is clear. So so we are talking about the we're talking about very much
+[1:27:24] about the safety concern but nowadays the global insecurity dynamics and geopolitics geopolitical issues security
+[1:27:33] is the most important issue as well also. So that's why say in our in a third world country or in in in
+[1:27:42] considering our geopolitical issues so our critical installations for example rupur power plants we have to be very
+[1:27:50] careful about the security issues how do you protect against terrorism nuclear
+[1:27:56] terrorism or or ter terrorist acts that's why say we need to consider about this issues but we normally we all the
+[1:28:05] international convention and protocols we normally party of those safety issue
+[1:28:10] safety cases. So I also we have national
+[1:28:19] laws about the uh framework for nuclear safety for examples.
+[1:28:27] So and regarding the security also we are also part of the all security frame in international security frameworks. We
+[1:28:33] have to be very uh respondent about the uh about the about the um in order to
+[1:28:40] fulfill the fulfill the fulfill the condition of those agreements once we we are the party of those agreements. So
+[1:28:48] that's why say security all those internal instruments we are part of those also we have
+[1:28:55] some security national security frameworks for example Banglad regulatory act chemical weapons act and
+[1:29:03] money laundering act and antitarism act we are the party of those safeguard also we are very good track record of
+[1:29:10] safeguard issues so we are we are very uh regularly we are reporting to the uh
+[1:29:17] intent Atomic energy agency about the uh accountancy and control of the nuclear material since 1986
+[1:29:25] we have a uh research as you know so that's why so we are all part of this and we are very good record about the principal application of nuclear
+[1:29:33] technology why evacuation is very important for a nuclear power plant so as you understand say I I'm going to
+[1:29:40] talk about the uh grid reliability so you can understand say that nuclear power plant for large type uh
+[1:29:49] last step large type plant so it has the 1200 mega megawatt per unit so it's a
+[1:29:57] big size so that's why I say to evacuate this uh this amount of electricity to the national grid uh it's uh there that
+[1:30:06] is a question of maintaining the voltage and frequency of the national grid that's why I say in order to in order to
+[1:30:14] confirm the grid stability so uh we have to have a very special care care in that
+[1:30:20] case if there is if there would be the national grid uh blackout of the national grid there'll be that could be
+[1:30:28] a severe consequences uh for the safety of nuclear power plant in this case say the cooling system would could be disrupted or safety
+[1:30:37] equipment could not be operated due to the uh due to the not supplied electricity then there will be the economic issues because if the plant
+[1:30:46] could not be operated 24 hours or 7 days uh there will be the huge loss of I mean power generations which is the meaning
+[1:30:53] of is that the significant loss of economy in that case as you see as a thumb rule so normal normally you can
+[1:31:02] understand say the grid requires the spinning reserves for example say normal fluctuation of demand actually it is
+[1:31:10] about 2 to 3% of the total load and possible lost of the larger genetic unit in that case For example, our load capacity is 15,000 megawatt. So it could
+[1:31:20] be said 2 to 3% mean 250 plus 1200. So we have to have a spinning reserve of those amount. So it is very difficult in
+[1:31:28] case of the uh in case of Bangladesh because sometimes our variation of the seasons and demands we have lot of
+[1:31:36] fluctuations of demand that's why it is very difficult to maintain stable grid.
+[1:31:40] In that case there are many operating situations in this case for the case of NPP. So normal operation so that should be maintain
+[1:31:49] about the frequency uh 50 plus minus 5 means.1.2 hertz and voltage will be.5%. Plus - 5%.
+[1:32:01] So you can see two minutes you have two minutes or two.
+[1:32:05] So sorry. So this case you see understand say there are many is a protection system for ways to protect this grid. So in that
+[1:32:14] case say I grid is already already installed and and and it will be operable I hope uh with the reliable
+[1:32:23] condition. So the regarding the grid I will not say accident situation I would say simply say if if severe accident
+[1:32:32] could occur say the high level of those will be generally released into the environment so it could go into the
+[1:32:39] India as well as China not only affected Bangladesh it will go into the India up to the India and also China 200
+[1:32:46] kilometer it might go into that level so that's why I say depending on the weather situation dry the and wet other
+[1:32:53] situation. So in that case uh and uh in that case there should be some protection systems for whole body
+[1:33:02] protection system or thyroid gland protection system or evacuations when it is would be required that there is there there is an international guide also
+[1:33:10] national guide we need to follow those uh guidelines during the normal operations there will be actually no
+[1:33:17] there will be uh there will be no uh I think say uh additional release of radioactivity to the environment during the normal operation will be the very close to the background radiation level.
+[1:33:28] So that's why there will be no worried about the about the radiation level when it will be operated at uh for 60 years or something like it will be
+[1:33:36] unfortunately be not accident. So radive waste I think say you see there are many kinds of types of radioactive waste.
+[1:33:43] Normally the span fuel is the highly reductive waste. It is supposed to be sent back to the Russia. There is an
+[1:33:51] agreement but it should be it should be revisit or something like that. But other level of radioactive waste we have to manage locally and we have to
+[1:34:00] and it also deposit uh permanent deposit we have to deposit permanently in our country. So we have to have a strong
+[1:34:07] nuclear waste management policy. We need to have a company as well. So regarding the human resources say you see there
+[1:34:14] are three milestone and three phases during the construction of a nuclear power plant. How many people will be recruited during the three phases of the
+[1:34:23] construction lifetime. So the it is given as a regulatory body or nuclear power plant operating organization what
+[1:34:30] how many people will be recruited based on the construction progress. So normally the operating organizations uh
+[1:34:37] the the people total staff could be 1200 for two units normally the as a thumb rule per mega.5
+[1:34:45] fulltime equivalent people and regulatory will be the 150 regulatory people. So as as you see say there's a
+[1:34:53] uh uh staffing distributions based on the discipline say mechanical will be 47% and electrical 20 chemical is you
+[1:35:01] see that this IA guidelines is mentioned about that one and also there will be no PhD no masters basically and there will
+[1:35:09] be the basically the bachelor's and vocational or diploma level and you see that and then and mostly you can see the NPC the total staff is now at this
+[1:35:17] moment is 800,800 and ETA there regulatory body means B ad the total staff is presently 80 and mostly you see
+[1:35:27] the graduate engineer 20 and diploma level two and scientist 34 and non techchnician 24 but and balance atomic
+[1:35:35] is the mother organization at this moment they have the 800 staff but the very important comments I would like to say no nuclear engineers recruited at
+[1:35:44] BSA as of now you see say until so financial for this is most important issue is the financial part. So I can
+[1:35:52] just yeah I can you see that this slide you see that this slide say about the
+[1:35:59] per unit generation cost will be the when I calculated in 2020 it was $53
+[1:36:06] per megawatt hour per yeah per megat hour and now it is 84 and compared to the coal you see the 181085 per megat
+[1:36:15] and gas 65 and HFO 145 and solar and F8 88 and 85. If you see say if you
+[1:36:23] consider again with the car if you consider with carbon tax say $50 per ton of carbon dioxide emissions you see nuclear there will be no effect and for
+[1:36:32] coal will be 100 and and and with carbon considering tax 150 and gas 65 will be 6
+[1:36:40] 87.5 you see the what you can understand easily say nuclear case it will be the
+[1:36:47] long-term consideration if you consider long-term then nuclear will be highly viable compared to other energy sources as well. So the power agreement will be
+[1:36:56] like that. Say for example this is very important site my recommendations say regulatory body should be independent and nuclear waste management there should be uh established nuclear waste
+[1:37:04] management company and decommissioning strategic funding that should uh should be arrangement of decommissioning citizen funding accommodations and
+[1:37:12] emergency response center is not yet established at this moment I know should have some materialize of the of the
+[1:37:21] emergency response center and international legal comm community communic We are the most the party and f cycle policy. We should have assured long-term
+[1:37:30] fail cycle policy. We should not have one single country dependent. We should have multi-country leasing or backup options for remain and we should also
+[1:37:38] have a local domestic fabrication capability. We should look for for long-term fuel security and grid stability already mentioned and financial technical support
+[1:37:47] organization. We need to establish technical support organization for tech for operational maintenance purposes and liability and insurance. We have to have
+[1:37:55] mechanisms. We have have we have at this moment got but we need to detailing of those financial
+[1:38:02] mechanism liability insurance mechanism and human resource already is I have answered about that there are other
+[1:38:10] three important issues say I should I should draw your kind attention there's a nuclear intelligence. So nuclear intelligence, nuclear diplomacy is a
+[1:38:18] very very important issue for for for considering the emerging nuclear country of Bangladesh. That's why Banglades say
+[1:38:26] most of the events occur due to the not right information by the intelligence groups. So that's why the Iran issues
+[1:38:34] and other issues intelligence how do we detect the actual informations and then other things and datas and proven record and all these things. So that's why
+[1:38:42] nuclear intelligence should have a good manpower and should should have a good unit of nuclear intelligence and with
+[1:38:49] proper skill, manpower and cap and infrastructure development and training as well and nuclear diplomacy also we
+[1:38:56] should have other countries not only only dependent not only considering the single country uh dependent nuclear
+[1:39:04] diplomacy we should have also for expanding nuclear power we should have western or Japan or other countries actually That's why we need to have a
+[1:39:12] very good uh planning for successful successfully implementing the nuclear power program of Banglad and also stakeholder communications good there is
+[1:39:21] a uh missing of good communications among stakeholders border guards postgards and other I think universities
+[1:39:30] and uh police and our mission all these things. So and then promoters and I think promoters and operators and
+[1:39:38] regulators all together we need to have a good communication strategy otherwise it will be difficult to run. Thank you so much. Thank you for your kind attention.
+[1:39:49] Yeah.
+[1:39:54] Actually Dr. Islam thank you very much for your presentation.
+[1:40:07] chat box overall
+[1:40:29] power
+[1:40:42] overall public awareness Dr.
+[1:40:50] actually important recommendation from international bodies inspection
+[1:40:59] total recommendation which is a positive thing
+[1:41:14] both Dr.
+[1:41:19] Generation 3 3 plus especially with passive cooling catcher
+[1:41:44] basically generation 1 gawatt,000 megawatt plant.
+[1:41:51] Why don't we consider like 150 megawatt or 300 megawatt even
+[1:41:59] advanced technology gas reactor
+[1:42:20] micro reactor.
+[1:42:28] Bangladesh how it can actually use itself in future
+[1:42:43] that's for sure earthquake systemically we are in a very hazardous
+[1:42:51] regionable
+[1:42:59] stable. So in general
+[1:43:15] that would be foolish actually
+[1:43:25] dependent geopolitical situation.
+[1:43:33] There has to be other options given these are specials
+[1:43:39] which are not western structure and things like that
+[1:43:47] how we can diversify. So for example, IAEA if I understand
+[1:43:54] there is a repository lowenriched has some kind of special reserve.
+[1:44:08] We need to diversify that thing for sure.
+[1:44:15] years but
+[1:44:26] there is not only waste product nuclear material but the waste product involves the building itself in a sense
+[1:44:48] material including their other
+[1:45:08] They have a problem with the ion exchange resin go through the ion exchange
+[1:45:16] radioactive material and then it goes to the main reactor. So they got a leakage into the main reactor
+[1:45:38] independence of regulatory bodies regulatory body
+[1:45:46] there has to be totally independent there should not be any type of This is a very important thing.
+[1:45:58] Safety culture is not only that in a sense it's a mindset itself. Drah knows this very well.
+[1:46:16] there will be thousand things can go wrong you know in in especially in the testing period but I I'll leave it at that for the time
+[1:46:26] being I think I'll be very grateful to get to that level.
+[1:47:04] Okay. Go ahead.
+[1:47:15] It's a very very nice presentation.
+[1:47:47] Thank you Dr. Imran.
+[1:47:56] Thank you very much to providing this question to us. So yes, we addressed this issue earlier in 2017.
+[1:48:06] So that's why Bangladesh government has signed an agreement between Rossatam and Ministry of Science and Technology. So
+[1:48:15] in that agreement we agreed to export all sorts of uh spent fuel to Russian
+[1:48:21] federations and uh we can we can uh store our spend fuel
+[1:48:29] in our reactor full for the decay heat for 10 years and we have that capacity
+[1:48:36] and within this uh period we will export our span fuel to Russian Federation that
+[1:48:43] kind of government to government agreement. Thank you very much.
+[1:48:58] Okay, we can come back to later dr please go ahead
+[1:49:27] matrix PreF
+[1:49:56] standard, leadership standard. for loading.
+[1:50:22] The argument is very clear. fallacy.
+[1:50:34] That is a completely wrong argument.
+[1:50:39] Costs probability becomes very key issue. Expected benefits versus expected cost.
+[1:50:47] Expected cost.
+[1:51:05] Thank you. Both Dr.
+[1:51:15] I'll come back to Dr. Z right after that.
+[1:51:21] basically safety culture
+[1:51:35] Everything is everything.
+[1:51:55] NPConsibility
+[1:52:22] responsibility safety issued totally.
+[1:52:32] services.
+[1:52:50] of security competure.
+[1:53:23] Thank you. Let me go to Dr. Zad Hassan.
+[1:53:34] Thank you sir. I tried I I'm facing some problems. Anyway, I am I try my best to provide the answer. So the first
+[1:53:42] questions uh which is related with the PIOTert mission review. Sir yes sir when you conduct a mission anywhere the team
+[1:53:51] will provide some uh comments some facts to you and in the same time they will provide some sort of recommendations and
+[1:54:00] in the same time we have received some recommendations some suggestions from the international atomic energy commissions that team was comprised as
+[1:54:10] was already I mentioned with eight countries citizens so we have received this And
+[1:54:17] what did you do? We have received those comments. We eliminated those and according to the POSER team
+[1:54:27] recommendations that all sorts of eliminations action taken need to be supplied to the regulatory authority and
+[1:54:36] we have submitted all sorts of actions what we have taken to eliminate those kind of facts and we submitted those and
+[1:54:44] after careful review of those elimination they have provided the comments and at the same time so if we
+[1:54:53] successfully get we will get the license otherwise we will get we will not get the license and we will not get the permit to proceed with the fuel loading
+[1:55:01] this is one point another point is that preoert recommendations action plan what we have taken we submitted to the IEA
+[1:55:10] just last week we have submitted to the IEA so so I has the good communications with our regulatory body and they had
+[1:55:18] several meetings with our regulatory body to check the recommendation what they have made and how we have
+[1:55:25] eliminated this is the questions I think that what he asked to us so if if we fail we will not get the permit to
+[1:55:34] proceed with the f loading another part uh Dr. Shi he has asked before going to
+[1:55:41] Dr. Shi what is the question Dr. fix you have asked so could you please once again
+[1:55:49] no I have no questions I just answered about the uh safety issues that's it only question has provided the safety
+[1:55:58] that whether we have assessed our safety culture or not so you have raised this issue very good questions and thank you very much for your excellent
+[1:56:06] presentations so I'd like to share with that in my slide I showed you that we conducted five inspection
+[1:56:13] One of the inspection is the self inspection and it was very comprehensive internal inspection, self inspection and
+[1:56:21] when we proceeded with that self inspection we invited the Russian operators and Russian operators they joined with us and together with the
+[1:56:30] Russian operators and at the same time so we conducted that inspection and we
+[1:56:37] identified our problems and that problems number of problems is uh very and we try to resolve those and at the
+[1:56:46] same time we submitted all the self inspection report which we conducted by the Russian operator and by us we submitted to the regulatory authority.
+[1:56:56] So without submitting all those and if we fail to eliminate this we will not get the permit from the regulatory body.
+[1:57:03] Thank you very much and at the same time I want to add some comments which has raised by Dr. Shi. I want to give that
+[1:57:12] yes uh we have yes m I think that there are some miss there the according to the
+[1:57:20] grid code so frequency 4950.5 so we can operate that nuclear power plant under that frequency range and we
+[1:57:28] discuss this issue with our BPDP and we provided that what kind of spinning reserve need to be uh reserved that BPD
+[1:57:37] has also already they have a great concern about this they work a lot in order to address and in order to take
+[1:57:44] and they have PGCB had constructed the grid lines and we have a grid lines we have the evacuation plan and when we
+[1:57:53] will evacuate start the evacuation we hope that we'll successfully evacuate our power to the grid thank you very
+[1:58:01] much thank you Dr.
+[1:58:14] grid power not under the perview of the nuclear operators development.
+[1:58:23] So I think there is this power fluctuation.
+[1:58:33] So these are kind of very core points.
+[1:58:43] That's another point. So this is kind of a quite technical at that point. Thank you Dr. Please go ahead. Thank you.
+[1:58:55] One of the best webinars in the sense of attendance 50 people.
+[1:59:02] I mean concerns
+[1:59:28] on paper million evacuate. Dr.
+[1:59:44] 100year 01%
+[1:59:52] used to be 100 related country
+[2:00:05] flooding condition zone enough
+[2:00:28] problem.
+[2:00:41] In fact,
+[2:00:53] US Bangladesh reciprocal trade deal Thank you.
+[2:01:07] Dependute. Unmute. Sorry.
+[2:01:22] Is that okay?
+[2:01:28] because I told you requested that at the end I have a slide that I want to show with my recommendations.
+[2:01:36] So I answered those questions at the time and I also comment on the role of IAEA. I am one of the consultants. Uh
+[2:01:44] you know so I I have some comments on that but I'll
+[2:01:52] come to that later. So let people ask questions.
+[2:02:16] for incentive.
+[2:02:43] Safety matters.
+[2:02:47] Diesel system backup power system.
+[2:03:13] So we become very comfortable with it
+[2:03:20] continuously monitor you need a separate set of people
+[2:03:28] they are not connected to the other set that are technically operate could say not operators but you need another set
+[2:03:36] of monitors I'm not talking about IAL
+[2:03:45] borrow agency if you have problems government calls them up and then they check but I'm talking about continuously
+[2:03:52] observation system okay thank you
+[2:04:01] nuclear regulatory committee already go ahead and then we can come back to Dr. regulator.
+[2:04:12] So go ahead I want to start from the last questions.
+[2:04:16] So about the oversight of a rupunuclear power plant there are multiple organizations that who will
+[2:04:26] oversight and at the same time now they are oversighting. So one of the most important prestigious organization is the Bangladesh Atomic Energy Commission.
+[2:04:33] they have the various kinds various areas of expertise in the from the from
+[2:04:41] financing uh to the OS dealing. So they have numerous kind of expertise of the Bangladesh atomic energy commissions.
+[2:04:48] Another organization is that is newly born that is in 2012 from the law of
+[2:04:55] this country that is the Bangladesh Energy Regulatory Authority. There are few hundreds of expert and they are working and at the same time they have
+[2:05:04] uh the uh agreements with the Russian regulatory bodies as already I mentioned that so the numerous kind types of
+[2:05:13] inspections were conducted in Bangladesh with the help of Russian regulatory authority and regard regulatory authority and Bangladesh regulatory
+[2:05:20] authority combinedly conducted those inspection and at the same time Bangladesh Atomic Energy Regulatory Authority they have the TS technical
+[2:05:29] support organization they have a long-term contact with technical support organization who name of this organization is BU safety which is a
+[2:05:37] famous has a long history of technical support to the Russian nuclear power plants which is B safety and he's a
+[2:05:44] technical support organization of uh Russian regulatory body so they have conducted numerous uh numerous kind of
+[2:05:51] inspection in uh nuclear power plant rupu nuclear power plant so as already one of the most important part they have
+[2:05:59] raised the cost. Yes sir. So the few months back so we have re revised our project Bangladesh atomic energy
+[2:06:07] commission this is not the NPC we are operating organization and Bangladesh atomic energy commissions they have
+[2:06:14] revised the project and that kind of project price hike it is written everywhere it is not the price hike
+[2:06:23] already I told you that this contract contract between Bangladesh atomic energy commission and Russian atoms to export construction construction company
+[2:06:32] that contact was farm and fixed contract not a single dollar raised but the
+[2:06:38] dollar price dollar dollar price in increased so that's why you we are telling that the project cost is
+[2:06:45] increased so in after 10 years if dollar to exchange ratio if the dollar and exchange ratio has changed then you can
+[2:06:54] tell that yes the Bangladeshi in Bangladeshi ta the project project cost is increased No project cost is fixed
+[2:07:02] and it will fix till the end of the construction up to the provisional takeover and up to the final takeover of the plant. Thank you very much.
+[2:07:21] Professorability.
+[2:07:41] How do you take care of that risk? Thank you.
+[2:07:52] In case of station blackout nuclear power will be very risky in that case in Auxiliary.
+[2:08:02] Multiple alternatives.
+[2:08:18] in addition
+[2:08:42] 49 49 50 W 50 volage plus%
+[2:09:11] amount of Power in case of station
+[2:09:34] in case of grid instability maximum
+[2:09:41] free governor mode operation black startup alternative
+[2:09:48] protection Bangladesh
+[2:10:04] Most are the same.
+[2:10:26] Evacuation line 230 K 400
+[2:10:44] consuming areas for example
+[2:11:13] is ready because 230
+[2:11:24] for project cost. Fine.
+[2:11:58] Only plant level
+[2:12:18] only Russia.
+[2:12:36] That means depreciation
+[2:13:01] That is very important. Thank you. Thank you. Excuse me. I have a thing.
+[2:13:32] That's up to you.
+[2:13:44] questions already
+[2:13:58] safety.
+[2:14:16] Second observation,
+[2:14:31] National Regulatory Commission, National Atomic Energy Commission Commission
+[2:14:46] safety standard kind of
+[2:15:05] interaction. I'm waterfrch.
+[2:15:37] Overriding
+[2:15:56] concern billion1
+[2:16:05] interest
+[2:16:20] again.
+[2:16:56] enough forch.
+[2:17:13] for
+[2:17:24] PD
+[2:17:49] engagement.
+[2:17:59] for billion dollar billion
+[2:18:18] in transparency. foreign.
+[2:18:42] Thank you.
+[2:18:57] Right. Right.
+[2:19:19] We will kind of try to wrap up last very briefly chat.
+[2:19:30] Thank you. Go ahead.
+[2:19:37] Whe
+[2:20:04] I I don't remember radio activity specialist or something
+[2:20:17] radiation
+[2:20:34] environment.
+[2:20:51] Surveillance system.
+[2:21:11] 3.2 2 kilome.
+[2:21:18] I think Atomic Commission Standard
+[2:21:31] Security justification
+[2:21:58] Bangladesh Bangladesh Bangladesh.
+[2:22:23] False promise.
+[2:22:28] Fore
+[2:22:49] thank you Dr.
+[2:23:03] Allow me to provide the answer.
+[2:23:19] Go ahead, Dr.
+[2:23:37] evacology.
+[2:24:31] 9 cent per kilowatt hour which is about $90 per megawatt hour
+[2:24:43] $84. 4 per megawatt hour.
+[2:24:50] Cost of electricity.
+[2:25:12] So generation
+[2:25:22] numbers
+[2:25:37] medium cost 69 USD per megawatt
+[2:25:46] $75 per megawatt hour
+[2:26:01] 60 to 80 year longm
+[2:26:08] $32 Medum cost
+[2:26:20] $84. dollar almost
+[2:26:45] Netflix Brazil Simple
+[2:26:57] Radiotherapy
+[2:27:13] illumin drill.
+[2:27:41] capacity at the cost of what? It cannot be at the cost of human lives.
+[2:27:52] Dr. Go ahead.
+[2:28:03] Thank you sir. So I want to provide my sincere thanks to Nosul sir. He provided very interesting question to us about
+[2:28:11] the water. Yes, we are using water from the Poda river and we have studied the
+[2:28:19] re the water flow of Pa river and during the summer season and we have studied
+[2:28:27] last 50 years data and uh we considered the minimal flow of for the river and
+[2:28:33] considering that minimal flow how much water we can take and we found that the
+[2:28:40] 1% water of minimum flow So at that time we took that water and using that water
+[2:28:47] we operate the nuclear power plant and that makeup water will be only be
+[2:28:54] extracted from the poda river that's why we have used four cooling tower this is very interesting for rup nuclear power
+[2:29:02] plant that it is different from other nuclear power plant for two units we are using two four cooling tower that and we
+[2:29:11] are using very low amount of makeup water and we don't uh dispose our water
+[2:29:18] to the river. Just we will use the makeup water to make up our system to
+[2:29:24] cool. And if even if we dispose any water to the river that will be tested
+[2:29:32] and the temperature obviously that will be everything will be tested and if we found that this is safest and only and only then we can dispose this water to
+[2:29:41] the river and that's why we have installed several monitoring station over the
+[2:29:50] uh all over the area 23 monitoring station all over the area of Rupur and Baramara as well as the the vicinity of
+[2:29:58] the Rupur nuclear power plant and constantly we are monitoring the various parameters from the environment and we
+[2:30:05] are collecting regularly the samples from various positions and we are trying to provide this information to our
+[2:30:14] that is on-site station and we have installed two uh we have installed a dhaka three stations that is monitoring
+[2:30:22] stations and one in the City monitoring station that is our far from the rupur that is and from the city monitoring
+[2:30:31] station all sorts of 600 parameters can be observed from Dhaka we can observe 600 parameters about the Rupern Nikura
+[2:30:40] power plant sitting at the Dhaka that we installed that city center at near the Shahabak our old atomic energy center
+[2:30:48] one in Aaro that is our NPC head officeish another one Bangladesh atomic energy commission head office is the
+[2:30:55] second questions No raised about the public engage engagement. Yes, this is a very good suggestions and we try to
+[2:31:03] follow that one and if you investigate our uh national newspaper last few
+[2:31:10] months I have provided uh I have contact the reply what I provided reply what I
+[2:31:17] provided to the journalist more than 20 or maybe 30 30 news published in the
+[2:31:24] name of myself I provided information to provide to the public. So if you Google those news then you can find those. Even
+[2:31:32] though I sincerely take the no comments we will try to provide uh institutionally those information to the
+[2:31:40] public and we will engage our team and we will enhance our team about the public awareness.
+[2:31:47] So next person Dr. Sultana so what she's provide she has provided a information
+[2:31:54] which is recently published. So radiation you understand that radiation is everywhere the same even it is in the nuclear power plant or in the hospitals.
+[2:32:06] So all sorts of radiation activities is the same. So the person what you have mentioned she has more than uh 9 years
+[2:32:14] experience to work with the radiation equipment. She has the experience to handle the radiation and she has
+[2:32:22] completed her masters from a very public reported reported public university and
+[2:32:29] after pro after after participating in a competing exam they were recruited. We
+[2:32:36] have recruited several engineers and physicist nuclear engineers and our
+[2:32:43] recruitment policy is too strict. We did not conduct our recruitment by ourself.
+[2:32:48] NPCL did not conduct the recruitment by the who conducted this recruitment that is Dhakai University and Bu. So we have
+[2:32:59] hand over all our responsibility to Dhaka University and Buu. Bu and Dhaka University they contacted the
+[2:33:06] examinations they they prepared the question papers and they conducted the examinations and after competitive exams
+[2:33:14] they were recruited. So uh that is the answer of this her first question and about she mentioned about the overite.
+[2:33:23] Yes. Before construction of the starting of the construction of the Rupur nuclear power plant, the organization
+[2:33:30] independent organizations were formed under enacted a law which is named as Bangladesh Atomic Energy Regulatory Act.
+[2:33:38] According to that act, that institution that organizations was formed in 2012
+[2:33:45] and that responsibility was given to that independent organizations to oversight to regulate and to monitor all
+[2:33:54] sorts of activities of nuclear power plant and the nuclear power plant related activities. Another third
+[2:34:02] question she raised about our capability. So again I want to tell that IA a mission was conducted not to assess
+[2:34:10] any foreigners a mission were conducted to assess the NPC operators. So those who will operate
+[2:34:20] the nuclear power plant that international atomic energy agency assess and mission are conducted to
+[2:34:28] assess our personnel and after reviewing after thoroughly 3 weeks long long three
+[2:34:36] weeks investigations they have assessed and they have provided the recommendation and suggestions. So and we have eliminated
+[2:34:46] all those suggestion is submitted back and I told you that we have submitted the report to atomi regulatory authority. It is a close tie between
+[2:34:54] that inspection osert team with our regulatory authority and we want to tell another information that so we send our
+[2:35:03] 1,000 1,000 engineers scient engineers physicist chemist as well as nuclear
+[2:35:12] engineers to Russian federations and they have received 12,000 men month that
+[2:35:19] means in average every person has received one year training from Russian Federation. Uh and that training was
+[2:35:27] divided into class lecture, exam, participation in the Russian nuclear power plant and the highest training for
+[2:35:36] a single person. Those who will in the prime locations, they have received 42 months training, those who will operate
+[2:35:44] 36 persons in each unit, they will perform the main task and they have performed that main task. They have
+[2:35:52] received 42 months training from Russian federations from the theoretical training from the practical as well as
+[2:35:59] the on training in the Russian nuclear power plant. After coming back here those personnel has to proceed with an
+[2:36:08] knowledge assessment exam. That knowledge assessment exam was conducted by our specialist senior specialist
+[2:36:16] under the guidance of the nuclear power plant board. And after knowledge assessment those who have passed they
+[2:36:24] have participated in the on job training here in Rupur nuclear power plant on job training after completion of the on job
+[2:36:31] training uh there those who will participate in the main task they has to
+[2:36:38] there has to go through a exam in which is conducted by the Bangladesh atomic energy regulatory authority and after
+[2:36:46] getting license only they can already they have received the license and only after that one we are allowed to proceed
+[2:36:54] with the uh that is independent independent work permit otherwise we cannot provide. So after completion all
+[2:37:01] those critical and very complex complex assessment procedure they have assigned
+[2:37:08] the independent work permit and without that independent work permit without fulfilling those they are not allowed to
+[2:37:16] proceed with that one. Even though for the first few months or few year we are trying to take a minimal number of very
+[2:37:25] high level expert from Russian federations but after that we understand that we are independent we can independently run the nuclear power
+[2:37:33] plant but for the confidence so I think that government might think still we don't have any decision government might think but if if the government does not
+[2:37:43] think that we don't need any external help but we will proceed with if the regulatory body provides any source of
+[2:37:50] recommendation we will pro follow that part the third persons that uh Dr. what
+[2:37:57] he has provided the evacuation and drill except that is evacuation process bit different according to Russian normative
+[2:38:06] documents as it is a gener generator generation 3 plus reactor that evacuation scheme is different than
+[2:38:14] other nuclear power plant. So this this uh jones were developed according to the
+[2:38:22] Russian normative documents and we have proceeded all sorts of deal that is in case of emergency because it is the most
+[2:38:31] important area which is also investigated by the international atomic energy commissions. only one area we
+[2:38:39] have uh we are waiting we will proceed with that one after discussing with the disaster management that any sorts of we
+[2:38:47] will proceed with any kind of drill whether it is needed or not still today we don't feel that we need any
+[2:38:54] evacuation of the vicinity because according to the Russian nominating documents that's what we are following
+[2:39:02] because they are using plenty of nuclear power plant in their country so that kind drill is not required but in order
+[2:39:09] to evacuate or any other reason so 19 districts were incorporated and we have developed all sorts of documentations
+[2:39:17] that what we need to do in case of any sort of emergency so last that is another question that
+[2:39:24] the grid expansion yes grid expansion what I want to tell you that when we
+[2:39:30] started our nuclear journey in 2015 2016 PGCB Our grid company Bangladesh
+[2:39:37] Limited, they have engaged one organizations from Russian Federation to investigate our grid and they have
+[2:39:45] provided a very serious recommendations and study report to our grid company and the grid company now are following to
+[2:39:53] address the nuclear power plant in order to incorporate that nuclear power plant in the grid and we hope that that the
+[2:40:00] Russian company the study report what they have provided this is the sufficient an for the first year's time
+[2:40:08] being but in case of in the further nuclear expansion of the nuclear power plant obviously we need to address the
+[2:40:15] smart grid about the cost of this one this Dr. he
+[2:40:21] has provided the $69 which is 7 cents per kilowatt hour that means the 8 to 8
+[2:40:28] to 9 taka already Dr. Shafi he has provided the same types of information similar 9.6 six taka. So which is very
+[2:40:36] much similar. So that their study report it is the it is the economical study report. We have conducted both kind of study that is economical and financial.
+[2:40:47] According to that study report, what I can claim to you that even the last few years successively we have stud
+[2:40:56] conducted that kind of calculations and we found that the nuclear power plants price of electricity is much more
+[2:41:03] cheaper than any other options whatever you can select.
+[2:41:08] Another part is the long-term cost double yeah I think go ahead Dr. Go ahead. Yeah.
+[2:41:16] Uh PPS about the about the the sapotas insider threat that is any kind of
+[2:41:24] missing of any nuclear materials. So yes that is thoroughly we thought about this issue that's why we engage Bangladesh
+[2:41:33] army to proceed with the physical protection system. The Bangladesh army has contact with the Russian
+[2:41:40] federations. They have a small contact with rad Russian federation. They have built this physical protection system in
+[2:41:48] Rupur nuclear power plant. So Bangladesh army they are working with us and we are very strong collaboration with army and
+[2:41:55] we hope that that kind of situation never will happen but obviously we have to very cautious. We have to address all this. So I we cannot say that that can s
+[2:42:05] never be happen but sometimes might happen but we know that we um we are trying to address all those issue and we
+[2:42:12] are trying to uh we can hope that that kind of situation might not be happen. Thank you Dr.
+[2:42:19] So any others issue so if yeah we have to wrap this up uh gradually. Yeah. Okay. Thank you very much sir.
+[2:42:27] Yeah. Thank you for Thank you very much sir. Ami um Dr.
+[2:42:32] will take the stage.
+[2:42:40] So, uh we'll try to finish it within 3 hours at least. So, go ahead.
+[2:42:58] Fore engagement.
+[2:43:28] Maximum 2° 2°
+[2:43:53] systemately.
+[2:44:16] Thank you Dr. Go ahead.
+[2:44:28] I learned a lot.
+[2:44:43] Organizational issue These organizations are all connected.
+[2:44:55] They are not separate.
+[2:45:02] Energy Commission Economic Energy Commission was broken up into the Department of Energy and
+[2:45:11] Nuclear Regulatory Commission. The concern was the AEC was promoting nuclear power and AEC
+[2:45:20] was also regulating nuclear power. The Shenanoi department of energy became the promoter and nuclear regulatory
+[2:45:27] commission became the regulator completely separate. In fact,
+[2:45:38] I used to work for We could not socialize with the
+[2:45:46] regulatory people because we do not want to mix up
+[2:45:55] we can be influenced and that's I don't see very separate connections connection but
+[2:46:04] they are not separate independent so that's a very critical item evacuation plan.
+[2:46:11] That is a big concern for me. That is not enough.
+[2:46:26] MIT nuclear power plant 1 in a billion.
+[2:46:39] So we cannot say it a chance zero. In fact they kept asking is it zero? No no no stand.
+[2:46:49] So I cannot get that zero accident.
+[2:46:55] I do not see any option.
+[2:47:02] You're going to affect millions of people. What is the medication for that? Power instability is a big issue and Dr.
+[2:47:12] Thank you for that water temperature is a critical item.
+[2:47:29] The water temperature was not enough to provide the water that is needed to cool the reactors. So they had to derate the power plants.
+[2:47:47] Dr. Interesting pointion.
+[2:47:59] This is small change. If you cause a disaster costing a trillion dollars Bangladesh
+[2:48:07] accident, I'm telling you that
+[2:48:24] please no additional nuclear plants especially with the old techn
+[2:48:36] Even if it is Gen 3, I'm not going to go for that. Let's not do that. Yes, consider other nuclear options, safer
+[2:48:44] options, but more than likely we should really look at non-uclear alternatives and but carefully.
+[2:48:54] We need to assure that the country has the capability to operate rupur safely, successfully and cost
+[2:49:03] effectively. At this point, I don't see that from the discussion I heard. So, we need to set up a process.
+[2:49:13] Let's set up a process maybe a consultative body so that we can communicate to the public
+[2:49:21] to everybody and have a reporting mechanism.
+[2:49:27] We should explore if Bangladeshi diaspora can partner with you for example
+[2:49:37] to be a part of their process. I would request the RPUR people to share with us their environmental impact assessment statement.
+[2:49:50] I'd like to see a copy of the evacuation plan if there is one so that we have a
+[2:49:57] public discussion and have an outside assessment of this stuff.
+[2:50:02] And as I said, I will explore with Ben leadership if Ben could or would or
+[2:50:08] should help mediate this landscape with trust. Ronald Reagan
+[2:50:17] trust but verify. We need to verify what's going on. There's a lot of documents out there. I have tried to read all of them and
+[2:50:26] to from today's discussion, I'm even more confused. Yes, we must grow domestic expertise.
+[2:50:34] But the expertise doesn't grow just because you got a degree or you got thousand hours of training.
+[2:50:40] It comes from doing.
+[2:50:43] Okay. And finally, keep an eye on the Ukraine war.
+[2:50:52] We are now relying on Russia for everything.
+[2:50:55] And honestly Russian track record has a lot to be desired if you look at other parts of the world. Chonovable accident
+[2:51:05] nobody heard of the radioactivity release till Swedish monitors picked up the radiation leak.
+[2:51:13] We cannot have that kind of intransparency. We have to be transparent. We're dealing with millions of lives here.
+[2:51:20] So on the Ukraine war, uh Hungary has a plan they call packed nuclear plant uh complex all Russian designed and stuff.
+[2:51:30] They're having trouble with that supply chain partly because of the European Union. Hungary is a member of the European Union and they have raised
+[2:51:38] questions of of the Russian uh design and concepts. We need to be aware of that. In fact, they're already talking
+[2:51:45] to the Americans. I I just saw it on the uh internet yesterday that they're talking to the Americans and on my slide
+[2:51:53] which I will share at the end of the u in the presentation thing there's a link if you want to find out more about that.
+[2:52:01] So overall we need to keep asking these questions.
+[2:52:05] We had a great discussion I learned a lot. Am I happy satisfied? No.
+[2:52:11] So with that I thank you all very much for the opportunity and I hope Ben leadership gives us the opportunity to
+[2:52:18] take this issue up and partner with you all. The issue is not Russia versus America or non-uclear versus nuclear. We
+[2:52:27] are dealing with people's lives and we need to be on the same page on it as Bangladesh is and that's what I hope we do. Thank you.
+[2:52:38] Thank you. We need to wrap up.
+[2:52:45] This is one of the most important or maybe the most important in some ways public engagement to come. I especially
+[2:52:52] thank Dr. Zulasan that he came forward and shared his expertise and what's the
+[2:53:00] future plan what happens if doesn't get certified or we're going for commissioning
+[2:53:17] I'll include it in the it'll be on the Right. So what I want to
+[2:53:24] do is that very quickly go through the
+[2:53:38] if you want to be engaged with this we'll be all on the same boat.
+[2:53:50] how we can help also in the process. So just
+[2:54:10] Sorry. Can I
+[2:54:21] just in terms of sight? I suppose my concern would be proximity to any known of estimated fault lines.
+[2:54:34] But then he talks about the Colombia University study of this thing. Um
+[2:54:40] sorry, how many points of failure have been
+[2:54:48] taken into account in the safety design already?
+[2:54:56] Thanks for the overview.
+[2:55:00] Which possible interventions are more feasible in safeguarding the major catastrophe?
+[2:55:06] Mohammed Khalikuza apparently for a 2.4 gawatt using rooftop solar will cost only $800 million but rup cost more than $12 billion. How does this make sense?
+[2:55:18] Again this is a longer thing uh to get to it. Um he came back and said that we should
+[2:55:26] thank Dr. Z for his effort to do this thing and also Dr. Budhu Zaman which Bodhu Zaman has noted that we should
+[2:55:35] continue to this dialogue as much as possible among Sheta already from this webinar if you can bring
+[2:55:43] something out which will be concrete and it will help the people operating the power plant also and then
+[2:55:53] will be more communicable yeah Dr.
+[2:56:01] Dr. Chan, the situation is ironic where nuclear power plants caters to merely 10% of our energy requirements in terms
+[2:56:08] of set and cost leaving 90% still problematic with vulner vulnerable energy mix. So that's another
+[2:56:15] philosophical point also Dr. Budhu Jaman has addressed this thing in many you know many presentations. Ms. Ajad lichen Dr.
+[2:56:24] for clear scientific presentation.
+[2:56:27] Cost comparison with solar should include capacity factor, storage and grid reliability.
+[2:56:33] Nuclear energy remains key for stable base load.
+[2:56:39] What is the detail of the double containment structure? This is important technical.
+[2:56:44] I would like to know what are the measure taken to ensure backup generators for cooling system if the so that cooling system does not fail. Do
+[2:56:52] you have sufficient redundancies? This what the you know generation 3 plus kind of try to address this. I'm assuming uh
+[2:57:00] he does talk about a multiple backup power system. So that goes back to what happens to the diesel data. I think both
+[2:57:09] kind of reiterated Dr.
+[2:57:14] The entity's total dependence on Russia for technology, fuel, manpower, safety, personnel compromises its reliability
+[2:57:22] for future. Uh then designed to six to seven rupees I think
+[2:57:29] that was per kilowatt hour. Oh sorry sorry this is earthquake 7 to RTOR scale
+[2:57:37] Dhaka is already getting 5.5 but I think this is also we'll come to this environment Dr.
+[2:57:47] environmental assessment. I'm sure this has been detailed.
+[2:58:00] This will add values to our webinar.
+[2:58:02] That'll be wonderful. That wonderful I think that this is this will help Dr.
+[2:58:06] also too already
+[2:58:19] atmospheric river flooding climate change
+[2:58:27] bulletin excellent topic choice from what I understood if there is
+[2:58:35] widespread outage of power. The resulting grid instability pose a risk.
+[2:58:41] I think this is in process a grid instability problem but Bangladesh I think they are aware of
+[2:58:48] it very much. Um Dr. Chan a very good panel um are there
+[2:58:56] any evacuation plan established in case anything happens wrong? Again we should go back to this evacuation plan and
+[2:59:03] environmental assessment to detail India's kundalumind
+[2:59:10] is located by the ocean 10 kilometer from kakumari was enjoyed lot of information we should be able to see the environmental impact
+[2:59:19] reports again we talked about it um I doubt Bangladesh can afford decommissioning cost that's I don't know
+[2:59:27] how much that is actually maybe2 to4 billion We don't know yet what the number will be in 60 years. So
+[2:59:36] the immediate question should rup be commissioned at all? I think
+[2:59:45] the cost fallacy is now widespread even among top economists. Is it too big to fail
+[2:59:51] ultimately? But is it okay we just keep it for the time?
+[2:59:59] I mean I'm speaking about now loading is coming up very soon right we should have a view are we ready
+[3:00:08] for this soon foil loading and starting out commissioning of the reactor Dr. just give yes and no answer and we'll go from here.
+[3:00:21] So thank you sir. Thank you sir. After
+[3:00:30] conducting after conducting five consecutive inspection in the last year.
+[3:00:35] So why not we can proceed with the fuel loading if we get the licenses from
+[3:00:42] regulatory body. So if we receive the license from the regulatory body after careful observation of that independent
+[3:00:50] regulatory body will observe and assess our competency our capability our safety functions integrity of the equipments
+[3:00:57] all sorts of investigations. If they provide the licenses then obviously we will proceed with the full loading. Thank you very much.
+[3:01:04] Thank you. team.
+[3:01:20] Right. Right.
+[3:01:41] And one of the presenters say confidential
+[3:01:57] in general. I think that we should keep on this dialogue going.
+[3:02:02] We will try to get a kind of report then we can see where we can go from there.
+[3:02:08] Um, how do we ensure that if some safety issues are not swept under the rug?
+[3:02:14] Again, independent regulation assessment Dr. is the water used for cooling can be
+[3:02:22] returned to the river with the processing already.
+[3:02:27] Um detailed uh scientific rigger applied to LS LTSBO accident scenarios and the grid stability rule of thumb
+[3:02:35] calculations. Impressive. Looking forward to more technical thing.
+[3:02:48] 6 25,539 cr additional cost hike uh forget about decommissioning cost the facilities
+[3:02:55] already in place uh in place everyone if we fail Bangladesh fails badly Dr. But we should be concerned about the
+[3:03:03] management and safety disposal of low radioactive waste if it may become an ongoing problem and contamination source. Majad bulin your observation if
+[3:03:12] we fail Bangladesh feels badly is shared by many. The project is now the conversation of national energy strategy cornerstone of national energy strategy intended to provide 9% of electricity.
+[3:03:24] Um the focus has shifted from should we have built it to how do we ensure the manage to manage it safely and transparently.
+[3:03:32] Um um reciprocal trade deal exempted rural
+[3:03:39] all the safety and security measures must be reviewed thoroughly before starting the reactor. Um Aidasan the question now is are we ready to commission it?
+[3:03:50] more than $13 billion spent. This is the s cost fallacy. Bolshin Ahmed Asan unless the project is up and running as
+[3:03:59] the sun cost might completely bury our energy sector.
+[3:04:05] The power energy sector was already in deep trouble.
+[3:04:16] I had broader issues about the energy sector options as well raised by professor Buddhan. We should another session on this surely we will have one
+[3:04:25] um address do not imply that we should commission the project as you know
+[3:04:34] not meaning to intro but what's the outcome if the NPP fails test or fails to operate at all what should we do then
+[3:04:42] and that was critical question Aas and Dr. Z kind of addressed this stuff. We know this. Um to a certain degree. Um
+[3:04:51] then Mushada Sutandish many of those who got training didn't get job there. Uh this is kind of you know I say that's a big thing about debating.
+[3:05:04] So um and then I could not be convinced with answers.
+[3:05:11] They seem to be vague to me. If this is what the public actually how engage itself sometimes it's confrontational
+[3:05:17] sometimes it's engagement helps actually presenters I would expect in future
+[3:05:25] given limited time this is a very important uh discussion and I think that it was helpful even
+[3:05:33] though it went over 3 hours Dr. with long-term operation. Um the
+[3:05:41] median cost is about 3 uh $32 per megawatt hour per IE. Our cost is $84.
+[3:05:48] Again, this is a money back and forth.
+[3:05:51] We can do this in future also information center. Difference between job requirements and qualification already.
+[3:06:02] Then sometimes institutions are created to
+[3:06:09] support the goals of the institution independence. So thank you all.
+[3:06:19] I was singing the same. So just as Gemini how much power can be operate generated from a 13 billion solar panel farm.
+[3:06:33] Sorry. Uh, I will just skip this for the time being. It's it's in the line. Um,
+[3:06:40] yeah, I'm not sure is right on that. I just did a big report for UNDP. That doesn't look like a correct cause.
+[3:06:46] So, I will just keep this for the timing. It's it's in here. Please look it up. Uh and then it varies depends
+[3:06:54] on location placeof
+[3:07:14] just so you know doesn't always do the right thing. Aa so then I let me just go to the very last ones. Moshad Sultana
+[3:07:22] Bchin Ben can propose an independent surveillance team. Aidasan we need third party validation. Absolutely. Zubada
+[3:07:30] Gulchan lichan preliminary and final safety analysis and continuous environment monitoring commitment are required of course for the design. We
+[3:07:38] agree that and then has a long rejoindander. There's no additional nuclear plants bulletin
+[3:07:46] already especially large ones with old technology. We talked a little bit about uh you know small microo ones here
+[3:07:58] assure the country that rupur can will be operated transparently with a culture of safety. Are we prepared to operate this plant successfully safety and cost
+[3:08:06] effectively? Set up a process that includes consultative body with communication and reporting mechanism.
+[3:08:12] Explore if the Bangladeshi diaspora bay etc can be part of the process. Share the e environmental assessment and the
+[3:08:20] evacuation plan. If any of the public discussion and outside assessment I will explore with Ben leadership if we and Ben could help mediate their landscape.
+[3:08:30] Bangladesh engage grow domestic expertise. Also keep an eye on the Ukraine war. Hungary is already facing questions on bulletin. Thank you for
+[3:08:39] joining this thing. I mean I hope I kind of covered everything.
+[3:08:43] Yes, very well covered actually. Thank you. It is not the right figure at all.
+[3:08:53] Absolutely not. Maybe it might be the oldm no
+[3:09:08] fine but long or something like that
+[3:09:21] please. Okay. Thank you. This is one of anyway number just so everyone knows.
+[3:09:25] Yeah. No, thank you everybody participating. I thank specially Dr. and Neon for organiz
+[3:09:33] this stuff please
+[3:09:43] I thank both Dr. Mahul Hassan to agreeing to come to this thing. This was one of the most important things we have ever done. Dr.
+[3:09:52] Islam also thank you so much for coming.
+[3:09:54] Appreciate it who carries the main burden on our behalf. Actually without him we will not
+[3:10:02] be doing anything like something like this. It's a giant giant undertaking in some ways. Thank you for uh uh coming
+[3:10:10] here and giving your expert opinions. I thank all the audience who are here. Um
+[3:10:16] and also um Khalik for our Ben coordinator and also Nosulhai our Ben
+[3:10:24] founder coming here and everybody else who has commented. Thanks for being with Ben.
+[3:10:31] about the cow.
