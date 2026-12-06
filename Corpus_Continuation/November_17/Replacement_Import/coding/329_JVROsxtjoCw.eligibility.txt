@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Andrew (first name only); Destin (first name only)
+identity_basis: captions
+field_stated_in_captions: Andrew: mechanical engineering student; Destin: PhD research in modelling and simulation (field not stated), formerly did instrumentation
+evidence_block: B123 Andrew says unirradiated fuel is 'pretty benign in this form' and the daughter products in used fuel are the more dangerous radiation hazard.

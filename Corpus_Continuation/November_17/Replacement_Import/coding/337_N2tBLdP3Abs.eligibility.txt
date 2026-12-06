@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Mark Winfield
+identity_basis: captions
+field_stated_in_captions: professor of environmental studies at York University
+evidence_block: B15 Mark Winfield says money is pouring into small modular reactors with very little thought whether they will contribute much to decarbonization targets or what their risks and impacts are.

@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Susan O'Donnell
+identity_basis: captions
+field_stated_in_captions: professor in the sustainability and environmental studies program at St. Thomas University; 'I'm a researcher'; 'I'm a social scientist' researching nuclear technologies
+evidence_block: B26 Susan O'Donnell says locking into long-lead nuclear puts off reducing carbon emissions and lowering power costs compared with wind and solar plus storage.

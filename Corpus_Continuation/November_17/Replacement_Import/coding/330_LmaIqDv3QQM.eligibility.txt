@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Chris Keefer (captions 'Chris Kiefer')
+identity_basis: captions
+field_stated_in_captions: Emergency Physician working in Toronto; President of Canadians for Nuclear Energy
+evidence_block: B18 Chris Keefer says lifecycle emissions are about 1,000 g CO2/kWh for coal, about 500 for gas and about six for nuclear, citing the UN Economic Commission for Europe.

@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Anil Kakodkar
+identity_basis: description
+field_stated_in_captions: not stated (interviewee says he presided over a conference organised by the IAEA)
+evidence_block: B18 The interviewee says reprocessing recycles 95 to 98 percent of spent fuel and separating actinides and long-lived fission products cuts the waste's half-life to a few hundred years.

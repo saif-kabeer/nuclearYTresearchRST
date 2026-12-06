@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Vincent Ialenti; Ed Liebow
+identity_basis: captions
+field_stated_in_captions: Vincent Ialenti: social scientist and cultural anthropologist at the U.S. DOE Office of Spent Fuel and Waste Disposition, PhD in Sociocultural Anthropology (Cornell); Ed Liebow: anthropologist, Executive Director of the American Anthropological Association, formerly at Battelle
+evidence_block: B12 Vincent Ialenti says spent fuel is stored safely at 70 sites but host communities never consented to keep it indefinitely, and inaction has cost taxpayers over nine billion dollars.

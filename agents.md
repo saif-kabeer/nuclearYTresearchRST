@@ -13,7 +13,8 @@ The final corpus is 300 videos, each with at least one verified scientist who di
 - Scientist: a researcher, or an engineer with a scientific or nuclear degree or role. Regulators and communicators count only with a science or engineering qualification. All fields count (Physical/nuclear, Climate, Biological/ecological, Interdisciplinary, Other field), but each Other-field person is checked against this rule.
 - Verification: the field must be stated in the captions or proven by an external profile (institutional page, ORCID, Google Scholar or publication record) whose URL is recorded. A profile counts only with a second link to the video (an affiliation in the captions, the description or an event page). Garbled caption names make same-name matches unsafe.
 - Identity of an unnamed speaker may come from the video description or the channel's About page. The field never comes from the channel or the title.
-- New videos must be at least 3 minutes long, uploaded 2021-01-01 to 2026-10-17, in English. Eligibility is never weakened to reach 300.
+- New videos must be uploaded 2021-01-01 to 2026-10-17 and in English. Videos of 3 minutes or more were screened first. Because that pool held too few eligible videos, clips of 1 to 3 minutes with a verified scientist were also allowed (researcher's decision, 6 December 2026). The scientist and own-words rules are never weakened to reach 300.
+- Replacement records are numbered from 321 and prepared with `Corpus_Continuation/prepare_replacements.py`. They are coded to `November_17/Replacement_Import/CODING_BRIEF.md`.
 
 ## Working file and the two-part copy on GitHub
 

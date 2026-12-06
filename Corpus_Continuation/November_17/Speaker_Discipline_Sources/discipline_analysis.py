@@ -7,7 +7,7 @@ import collections, csv, glob, re, sqlite3, zipfile
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-P = Path('Nuclear_Sustainability_Continuation.mqda').resolve()
+P = Path('Nuclear_Sustainability_Scientists_300.mqda').resolve()
 c = sqlite3.connect(P.as_uri() + '?mode=ro&immutable=1', uri=True)
 docs = {i: n for i, _, n in c.execute('SELECT ID,TID,Name FROM Texts ORDER BY TID')}
 codes = {i: n for i, _, n in c.execute('SELECT ID,TID,Name FROM Codewords ORDER BY TID')}
@@ -29,18 +29,18 @@ grp = collections.defaultdict(set)
 for o in spk: grp[o['shortlist_no']].add(o['discipline_group'])
 
 POS = ['Sustainable', 'Unsustainable', 'Conditional sustainability', 'Unclear or mixed']
-SCI = ['Physical/nuclear', 'Climate', 'Biological/ecological', 'Interdisciplinary']
-GROUPS = SCI + ['Other field', 'Field not stated']
+SCI = ['Physical/nuclear', 'Climate', 'Biological/ecological', 'Interdisciplinary', 'Other field']
+GROUPS = SCI + ['Non-science field', 'Field not stated']
 AFF = {'Academic or research institution', 'Advocacy group, NGO or think tank', 'Industry or commercial organisation',
        'Unidentified or affiliation not stated', 'Government agency or regulator', 'Independent communicator',
        'Media or journalist', 'Politician or party official'}
 OTHER = sorted({cn for _, cn, _, _ in cod if cn not in POS and cn not in AFF})
-records = sorted(vid2rec.values(), key=int)
+records = sorted({rec(n) for n in docs.values()}, key=int)   # documents in the project only
 def key(r): return '; '.join(x for x in SCI if x in grp[r]) or 'None'
 
 # ---- document variables
 K = [('Physical/nuclear', 'spk_physical_nuclear'), ('Climate', 'spk_climate'), ('Biological/ecological', 'spk_biological_ecological'),
-     ('Interdisciplinary', 'spk_interdisciplinary'), ('Other field', 'spk_other_field'), ('Field not stated', 'spk_field_not_stated')]
+     ('Interdisciplinary', 'spk_interdisciplinary'), ('Other field', 'spk_other_field'), ('Non-science field', 'spk_non_science_field'), ('Field not stated', 'spk_field_not_stated')]
 per = collections.defaultdict(lambda: collections.defaultdict(set))
 for o in spk: per[o['shortlist_no']][o['discipline_group']].add(o['person_key'])
 var_rows = [['Document group', 'Document name'] + [k for _, k in K] + ['scientist_groups_present']]
@@ -130,7 +130,7 @@ out.append('## 2. Reason, evidence and legitimation codes by group\n')
 docc = collections.defaultdict(set)
 for d, cn, a, b in cod: docc[rec(d)].add(cn)
 cols = [('Physical/nuclear', lambda r: 'Physical/nuclear' in grp[r]), ('Climate or Biological/ecological', lambda r: bool(grp[r] & {'Climate', 'Biological/ecological'})),
-        ('Interdisciplinary', lambda r: 'Interdisciplinary' in grp[r]), ('No scientist group', lambda r: key(r) == 'None')]
+        ('Interdisciplinary', lambda r: 'Interdisciplinary' in grp[r]), ('Other field', lambda r: 'Other field' in grp[r])]
 sets = [(n, [r for r in records if f(r)]) for n, f in cols]
 out.append('Percentage of documents in each group that contain the code at least once.\n')
 table(['Code'] + [f'{n} (n={len(s)})' for n, s in sets], [[cn] + [f'{100 * sum(1 for r in s if cn in docc[r]) / len(s):.0f}%' for _, s in sets] for cn in OTHER])

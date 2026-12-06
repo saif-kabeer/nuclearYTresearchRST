@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Dennis Whyte
+identity_basis: captions
+field_stated_in_captions: nuclear physicist at MIT and the director of the MIT Plasma Science and Fusion Center
+evidence_block: B60 Dennis Whyte says fusion's large energy release per unit of fuel is why 'we consider it the ultimate, like, environmentally friendly energy source'.

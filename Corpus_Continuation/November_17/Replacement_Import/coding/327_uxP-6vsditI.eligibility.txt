@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Cathy Foley (captions 'Dr folley')
+identity_basis: captions
+field_stated_in_captions: 'a chief scientist'
+evidence_block: B1 Dr folley says reports show nuclear is an expensive technology that would take time to build the capability for in Australia.

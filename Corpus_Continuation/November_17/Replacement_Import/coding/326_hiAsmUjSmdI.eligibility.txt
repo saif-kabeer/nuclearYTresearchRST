@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Allison Macfarlane
+identity_basis: captions
+field_stated_in_captions: not stated (role stated: used to work for the US Nuclear Regulatory Commission)
+evidence_block: B20 Allison Macfarlane says reprocessing was seen as a grave threat for nuclear weapons proliferation after India extracted plutonium from a CANDU reactor, so the US deferred it.

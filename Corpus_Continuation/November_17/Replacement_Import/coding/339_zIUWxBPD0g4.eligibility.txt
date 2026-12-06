@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Bjorn Lomborg
+identity_basis: description
+field_stated_in_captions: not stated
+evidence_block: B3 The interviewee says nuclear is the only large scale way to cut a large part of CO2 emissions from electricity.

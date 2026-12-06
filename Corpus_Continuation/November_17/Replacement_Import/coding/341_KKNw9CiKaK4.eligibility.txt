@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Jeff Brown
+identity_basis: captions
+field_stated_in_captions: adjunct professor of stanford school of earth energy and environmental sciences
+evidence_block: B43 Jeff Brown says learning-curve effects from a deep SMR order book would drive capital cost to about 3,000 a kilowatt, about 55 dollars a megawatt hour, competitive with gas.

@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Simon Taylor; John Parsons
+identity_basis: captions
+field_stated_in_captions: Simon Taylor: professor of finance, University of Cambridge; John Parsons: professor of finance, MIT Sloan School of Management, executive director of the MIT Center for Energy and Environmental Policy Research
+evidence_block: B88 John Parsons says subsidies to competing technologies have closed existing nuclear plants prematurely 'even though those plants are clearly very economical'.

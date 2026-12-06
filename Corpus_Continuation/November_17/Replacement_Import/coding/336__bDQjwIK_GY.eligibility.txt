@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Martin King; Paul Roberts
+identity_basis: captions
+field_stated_in_captions: Martin King: nuclear systems manager at Naval Solutions, career in nuclear submarine engineering including reactor primary component design at Rolls-Royce; Paul Roberts: senior engineer at Naval Solutions, 23 years in the submarine service
+evidence_block: B35 Martin King says that across the entire life cycle reactors are lower-carbon alternatives than LNG, biofuels or synthetic fuels.

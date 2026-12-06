@@ -1,7 +1,7 @@
 import csv,re,sys,collections
 S=sys.argv[1]; out=sys.argv[2]
 rows=list(csv.DictReader(open('Speaker_Affiliations.csv')))
-G={'P':'Physical/nuclear','C':'Climate','B':'Biological/ecological','I':'Interdisciplinary','O':'Other field','N':'Field not stated'}
+G={'P':'Physical/nuclear','C':'Climate','B':'Biological/ecological','I':'Interdisciplinary','O':'Other field','Z':'Non-science field','N':'Field not stated'}
 R={'A':'Academic/researcher','E':'Engineer/technical practitioner','H':'Physician/health','S':'Science communicator','G':'Official/regulator','X':'Industry/executive','V':'Advocate/activist','J':'Host/journalist/presenter','L':'Politician','T':'Student','U':'Unidentified','K':'Professional body','Y':'Policy analyst/think tank','W':'Legal professional'}
 C={'v':'Verified profile','s':'Field stated','r':'Field implied by role','x':'External profile','':'Not applicable'}
 # External profiles (confidence x): row|speaker|profile_url|video_link|degree_or_role|verified_on[|person_key]
@@ -42,6 +42,7 @@ for i,r in enumerate(rows):
         if c=='x' and not (pr[0] and pr[1]): sys.exit(f'row {i} {name}: confidence x needs profile_url and video_link in profiles.psv')
         o=dict(r); o['speaker_entry']=name
         o.update(profile_url=pr[0],video_link=pr[1],degree_or_role=pr[2],verified_on=pr[3])
+        if g=='O' and re.search(r'(?i)\b(law|legal|counsel|philosoph|ethics|history)\b',note): g='Z'  # field stated but not a science
         o.update(discipline_group=G[g],secondary_group=SEC.get(i,''),role_type=R[ro],field_evidence=note,evidence_basis=basis,confidence=C[c],needs_review='yes' if (i in REV or 'grouped' in note) else '',person_key=key)
         out_rows.append(o)
 cols=list(rows[0].keys())+['speaker_entry','discipline_group','secondary_group','role_type','field_evidence','evidence_basis','confidence','needs_review','person_key','profile_url','video_link','degree_or_role','verified_on']

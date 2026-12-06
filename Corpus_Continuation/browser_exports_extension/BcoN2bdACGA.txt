@@ -1,0 +1,434 @@
+YouTube transcript
+Video ID: BcoN2bdACGA
+Language: en
+Captions: auto-generated
+Retrieved with: youtube-transcript-api (caption track, not the browser transcript panel)
+Tracks: en(asr)
+
+[0:00] in the summer of 2024 I traveled to
+[0:02] Copenhagen Denmark to visit Copenhagen
+[0:04] atomics a startup company aiming to
+[0:07] revolutionize the nuclear industry by
+[0:09] mass-producing thorium powered molten
+[0:11] salt reactors in part one we explored
+[0:14] the specifics of this technology and the
+[0:17] promise of Thorin here in part two we
+[0:19] will dive deeper into the challenges of
+[0:21] bringing a new nuclear reactor to Market
+[0:24] but first a quick refresher when you
+[0:26] hear the term molten salt reactor you
+[0:29] might be thinking of molten table salt
+[0:32] well they're not using table salt here
+[0:34] but it's actually pretty close to the
+[0:36] truth you see chemically speaking a salt
+[0:38] is just any metal bonded to another
+[0:41] element through chemical processes NAC
+[0:44] is table salt this will eventually be a
+[0:48] salt of uranium or a salt of thorium
+[0:51] this isn't actually thorium or else I'd
+[0:53] be getting a radiated but this is a
+[0:55] standin to show people what it would
+[0:57] look like it's kind of like table salt
+[0:59] except it's a a lot finer and a lot more
+[1:01] pure now when this becomes molten there
+[1:03] are specific advantages principle among
+[1:06] them you can work with molten salt at a
+[1:09] much higher temperature than you can
+[1:10] work with water at water boils at 100° C
+[1:14] you can work with molten salt at
+[1:17] 700° C and it just happens to be
+[1:20] thermodynamically true that at a higher
+[1:23] temperature you get better power
+[1:25] efficiency there's been a renewed
+[1:27] interest in molten salt reactors all
+[1:29] around the world from Idaho to China but
+[1:31] the technology is much older than this
+[1:33] interest implies and at least according
+[1:36] to Copenhagen atomics the reason why
+[1:38] there isn't a single commercial thorium
+[1:40] reactor is more personal than
+[1:43] professional you might know that there
+[1:44] was a experimental reactor back in
+[1:47] the60s uh 1965 to 1969 in the US at oakr
+[1:51] Tennessee and that was designed by a guy
+[1:54] called Elvin Weinberg Elvin Weinberg was
+[1:56] one of the uh most important or most
+[1:59] influ people in the nuclear industry he
+[2:02] ran something called the oakd reactor
+[2:04] school where almost all reactor ideas or
+[2:07] concepts that has ever been invented
+[2:09] they were discussed in that reactor
+[2:10] School H he was also part of making the
+[2:12] very first reactor for the submarine
+[2:15] Nautilus really early on so he was part
+[2:18] of Designing the very first lightwater
+[2:20] reactors and it made a lot of sense to
+[2:22] put a lightwater reactor in submarine
+[2:24] but then later on they just scaled it up
+[2:25] and used it for energy production uh on
+[2:28] land but he already said said back in
+[2:31] the 1950s that this was a bad idea there
+[2:33] was other reactor designs that was
+[2:35] better and one of his favorite reactors
+[2:38] signs was this molens reactor and then
+[2:41] finally he got money to build one and
+[2:43] test it in the 1960s uh but
+[2:45] unfortunately in the end he was fired
+[2:47] because he disagreed with the people in
+[2:49] Washington about how the like budgets
+[2:52] should be used and so on and that's very
+[2:54] unfortunate because then that whole
+[2:56] research on molto reactors was stopped
+[2:58] and and then for me many many years
+[3:00] there was very little research and there
+[3:02] was not until 2006 or something like
+[3:05] that that there was people starting
+[3:07] looking at it again and there who really
+[3:09] like this idea and say why didn't we why
+[3:11] did we stop in the 60s why didn't we
+[3:13] continue this research because it's
+[3:15] clear when you look at the physics and
+[3:17] the engineering there's some great
+[3:19] opportunities here there's a possibility
+[3:21] of having better reactors and lower cost
+[3:24] and safer systems and something that can
+[3:27] be Mass manufactured while Dr Weinberg
+[3:29] may have figured out everything
+[3:31] theoretically there's still a lot of
+[3:33] work to be done practically even decades
+[3:35] later Copenhagen atomics is hard at work
+[3:38] on the private side and countries like
+[3:40] China are building msrs on the public
+[3:42] side but to date no one has solved the
+[3:45] so-called technology gaps that make
+[3:48] molten salt reactors thorium or
+[3:50] otherwise so appealing in the first
+[3:52] place no one has built a working molten
+[3:55] breeder which produces more fuel than it
+[3:57] uses no one has made the inline fuel
+[4:01] reprocessor which removes the fision
+[4:03] products from the liquid fuel during
+[4:05] operation extending the fuel's life and
+[4:08] reducing nuclear waste according to a
+[4:11] 2015 report by energy process
+[4:13] developments limited the first step in
+[4:15] bringing msrs to Market is to have
+[4:17] reactors that do not breed new fuel that
+[4:20] do not require inline fuel reprocessing
+[4:23] and use the well-established enriched
+[4:25] uranium fuel cycle instead of something
+[4:28] like thorium this this doesn't mean that
+[4:30] the technology is dead just that
+[4:32] companies like Copenhagen atomics and
+[4:34] countries like China are aiming to prove
+[4:36] the easier stuff first to its credit
+[4:40] Copenhagen atomics does seem ahead of
+[4:42] the curve on thorium they began this
+[4:44] project over a decade ago and are one of
+[4:46] the few private companies that have
+[4:48] actually solved some of the design
+[4:50] challenges in metal not paper King
+[4:53] atomics was started 10 years ago and it
+[4:55] was our opinion right from the beginning
+[4:58] that we should make them Fair small so
+[5:00] they can be Mass manufactured we we
+[5:02] scrambled a little bit in the beginning
+[5:03] to get enough money and we just started
+[5:05] building things and we knew right from
+[5:07] the beginning we could not start day one
+[5:09] to build a reactor that's too difficult
+[5:11] so we built sort of all the subsystems
+[5:13] with molten salt because there was a
+[5:14] whole technology step in order to get
+[5:17] the the molden Sal technology to to be
+[5:19] Advanced enough to handle that we did
+[5:21] that and now we've been doing that for
+[5:23] yeah almost 10 years and we're the only
+[5:25] company so far that have built fullscale
+[5:27] reactor prototypes for mold and salt and
+[5:30] we're testing them every day to make a
+[5:32] molden to reactor work the only moving
+[5:35] part or the only rotating part inside
+[5:37] the reactor is the pump it's not super
+[5:40] easy to make a pump that can run in this
+[5:43] environment with very high radiation
+[5:45] both gamma and neutron radiation very
+[5:47] high temperature 6 to 700° and also
+[5:50] these salts that are corrosive and you
+[5:53] know they will corrode most metals and
+[5:55] most materials when we started 10 years
+[5:57] ago there was nowhere anywhere in the
+[5:58] world that you could buy buy a pump for
+[6:01] fluoride salts at high temperature uh
+[6:03] and um and now there are sort of three
+[6:06] or four companies trying to make pumps
+[6:08] we are one of them uh we have made a
+[6:10] unique design where the the motor the
+[6:12] electrical motor of the pump can run at
+[6:15] 700° so basically it's glowing red hot
+[6:18] while it's running this has never been
+[6:20] done before at Le at least as far as we
+[6:22] could find out and we are succeeding
+[6:24] we're ahead of the others right now not
+[6:27] everything is solved though since Molten
+[6:29] radioactive salts are still salts
+[6:33] corrosion is one of the biggest
+[6:34] obstacles for all of this redh hot
+[6:36] Plumbing if you have lived near an ocean
+[6:39] you know that salt can be highly highly
+[6:43] corrosive so you can imagine if you're
+[6:45] working with 700° molten salt that can
+[6:48] corrode everything that you're working
+[6:50] with pipes pumps all of that it has
+[6:53] hindered a lot of molten salt technology
+[6:56] here's an example if you have just a
+[6:58] normal sample of stainless steel it
+[7:01] hasn't been touched by any of this hot
+[7:03] salt
+[7:05] yet this is what happens after it has
+[7:08] been worked over by the hot salt as you
+[7:11] can see if you want to run a nuclear
+[7:12] reactor for any amount of time you have
+[7:14] to solve this problem what's really
+[7:17] exciting about Copenhagen atomics is
+[7:20] that applying their processes it looks
+[7:23] like they may have done just
+[7:26] that there's of course making a pump
+[7:28] work and making it work for many years
+[7:31] without service because it's it's nearly
+[7:34] impossible to make service inside this
+[7:36] highly radioactive environment the next
+[7:38] problem is to uh handle the corrosion uh
+[7:41] back in the 1960s when they run the
+[7:43] molar reactor experiment they used a
+[7:45] material called hloy in which is a
+[7:47] nickel-based alloy and it's a little bit
+[7:50] more resistant to corrosion but it's
+[7:52] also much more expensive sort of in the
+[7:54] order of 50 times more expensive than
+[7:57] stainless steel and uh we had the good
+[7:59] fortune that uh one of the professors at
+[8:02] our University the techn Technical
+[8:04] University of Denmark he used to work at
+[8:06] oakd back in the' 60s and70s on molten
+[8:09] salts in all those years he he had a
+[8:12] group working on corrosion and and
+[8:14] molten salts and we were really proud to
+[8:16] sort of stand on their shoulders and and
+[8:18] build on the stuff they did and that
+[8:20] meant that uh really early on coing
+[8:22] atomics was able to get some impressive
+[8:25] results with removing some of the
+[8:28] corrosive problem s from the salt so
+[8:31] that we can use uh materials of lower
+[8:34] cost for example stainless steel and of
+[8:36] course you can imagine if you can build
+[8:38] the whole reactor out of of materials
+[8:40] that are uh 50 times less expensive uh
+[8:43] that is important and this allow us to
+[8:45] design reactors with less expensive
+[8:47] materials and therefore also we can get
+[8:50] energy price down and we can MH
+[8:52] manufacture it more easily those
+[8:54] difficulties aside um the inherent sort
+[8:58] of ADD additional U difficulties with
+[9:01] mul St reactors are like the high
+[9:03] temperature so there's not really an
+[9:05] industry that provides the components if
+[9:07] you were to build another reactor at a
+[9:09] much lower temperature you could Source
+[9:10] many of the components so that's sort of
+[9:12] an additional hurdle that you have to
+[9:13] overcome but that Haso been part of the
+[9:16] mode of why it hasn't been done before I
+[9:18] think so you have to get the funding to
+[9:20] go through that initial development to
+[9:22] sort of reach the other side 10 years
+[9:24] worth of work on red hot pumps corrosive
+[9:27] salts and radioactive liquid has
+[9:29] apparently paid off in a big way
+[9:31] Copenhagen atomics is one of the few
+[9:33] places in the world with a working
+[9:35] prototype of their technology decades
+[9:38] old designs engineering challenges and
+[9:40] physics all culminates in this one of
+[9:43] the very few working prototypes of a
+[9:45] molten salt reactor in the world right
+[9:48] now it's running just water through it
+[9:50] to prove all of its gizmos and gadgets
+[9:53] but in the near future hopefully
+[9:55] Copenhagen atomics will have molten salt
+[9:58] of thorium and and uranium coursing
+[10:00] through its stainless steel veins inside
+[10:03] you have multiple shells separating
+[10:05] heavy water thorium and uranium that
+[10:08] creates this sustained fision reaction
+[10:11] the advantage of having all of this in
+[10:13] molten form is that you can constantly
+[10:16] circulate nuclear fuel in and out and
+[10:19] you can take out all the vision products
+[10:21] as they're being generated this allows
+[10:24] for a much more energy-dense operation
+[10:27] than your typical light water Water
+[10:29] Reactor and it would also generate less
+[10:32] nuclear
+[10:33] waste this bad boy can fit so much
+[10:36] Thorium in it you wouldn't believe I
+[10:38] probably shouldn't have smacked it like
+[10:40] that Copenhagen atomics claims to be one
+[10:43] of the only companies with working
+[10:45] prototypes for many systems but to be
+[10:47] clear they haven't actually gotten their
+[10:49] hands on any thorium yet that requires
+[10:52] applications and licenses and partners
+[10:55] and that's what comes next some of the
+[10:57] next big Milestones say we've we've had
+[10:59] in applications for handling uh thorum
+[11:03] and uranium at this side and started to
+[11:05] do not start a reactor but just using
+[11:08] those salts and Manufacturing these
+[11:10] salts uh a little bit further down the
+[11:12] road we want to start the first reactor
+[11:14] and uh We've made a an agreement in
+[11:16] Switzerland where we can test the first
+[11:18] reactor uh and that's going to be in
+[11:19] 2026 and 27 so it's really important for
+[11:22] us to to get that up and running and
+[11:24] show that it actually works like we say
+[11:26] it does after that of course we have to
+[11:28] move forward and start doing commercial
+[11:30] deployment and um and that's again a
+[11:33] question you know what are the best
+[11:35] countries for deploying these new type
+[11:37] of reactors and uh we've already noticed
+[11:40] through these Last 5 Years that it's a
+[11:42] um being allowed to deploy a new type of
+[11:45] nuclear nuclear technology is is not
+[11:48] straightforward especially not in some
+[11:50] countries in some countries I would say
+[11:51] it's almost impossible uh but of course
+[11:54] there are almost 200 countries so I'm
+[11:56] I'm pretty sure there will be uh a hand
+[11:59] that would be very willing to test this
+[12:02] new technology as the first ones I would
+[12:04] say that we've reduced maybe more than
+[12:07] half the risk but the amount of work we
+[12:09] still a lot of work to be done we also
+[12:11] expect the team to grow and the industry
+[12:12] to grow we're planning to do a test
+[12:14] reactor to sort of drisk the technology
+[12:17] without going to a commercial stage
+[12:19] where there's like a lot higher Stakes
+[12:20] of being able to deliver energy at a
+[12:22] cost effective uh point on a startup
+[12:25] funding budget as opposed to a like
+[12:27] nation state budget a government program
+[12:30] this is not and it can't be Denmark
+[12:33] isn't nuclear in 1985 the Danish
+[12:36] parliament passed a resolution that no
+[12:38] nuclear power plants would be built in
+[12:40] the country but Copenhagen atomics wants
+[12:42] to move on thorium reactors right now at
+[12:45] scale everywhere so they're getting
+[12:49] creative yeah let's think big right so
+[12:53] uh of course we we know today that uh
+[12:55] the total world uh uses uh 20 ter hours
+[13:00] worth of uh energy and uh 80% of that
+[13:04] comes from cold oil and gas and there's
+[13:06] a little bit 1% from wind and 1% from
+[13:09] solar and some from hydro and almost 5%
+[13:12] from nuclear energy and sort of we
+[13:16] should think forward the rest of our
+[13:17] lives how do we want that pie to look in
+[13:21] 2050 and 2070 and so on in 2100 uh I
+[13:25] believe that half of all energy that
+[13:28] humans consume will come from Thor eny
+[13:31] and the reason I believe that is because
+[13:32] price is King as they say uh and I think
+[13:36] Thor eny can provide energy at a much
+[13:38] lower price than any other energy
+[13:39] technology I think it will become the
+[13:42] most important energy technology of the
+[13:44] century the end goal of all of this work
+[13:47] the true promise of thorium at least
+[13:49] according to Copenhagen atomics is
+[13:51] something like what you see behind me
+[13:54] maybe two dozen nuclear reactors using
+[13:57] molten salt to provide clean safe energy
+[14:00] and a gigawatt of it all in the space of
+[14:03] maybe a Walmart or
+[14:05] two the enthusiasm at a startup like
+[14:08] this is palpable the idea of bringing an
+[14:11] old technology into a new era has
+[14:13] brought a lot of people together
+[14:15] everywhere you look intelligent skilled
+[14:19] young scientists engineers and
+[14:21] technicians I started theoretical
+[14:23] physics and sort of uh didn't see any
+[14:27] exciting Avenues to sort of go in that
+[14:29] industry it seems like all the cool
+[14:30] stuff was done uh back in the' 40s and '
+[14:33] 50s uh and I sort of stumble upon mol
+[14:36] reactors and so like that is a really
+[14:38] cool technology that it doesn't seem
+[14:40] like enough of people are like working
+[14:41] on solving that so that's how I got
+[14:43] interested in like this is actually like
+[14:45] a field where you can as an individual
+[14:47] have a significant impact I think our
+[14:50] average age is just below 30 I think it
+[14:52] has to do with that it's new technology
+[14:55] and it's exciting it's changing the
+[14:57] world it has it's part of the the green
+[14:59] transition or revolution I think a lot
+[15:02] of the technology itself even if was not
+[15:04] nuclear the materials the systems the
+[15:07] technology here is very exciting to work
+[15:09] with that and and try to solve some of
+[15:12] the problems we're solving here like if
+[15:14] you want to be part of something that
+[15:16] can change the world that is usually
+[15:18] appealing to Young risk-taking and like
+[15:21] maker type go do it yourself individuals
+[15:23] so that's naturally what people who
+[15:26] graduate like uh like get attracted to
+[15:28] our project and the people will end up
+[15:30] hiring if you look at human history for
+[15:32] the last I don't know 500 years or 200
+[15:34] years uh you see how the changes that
+[15:37] were made usually came from young people
+[15:40] who had sort of this we want to make
+[15:42] some change we want to you make it dent
+[15:44] in the world but I think we have a huge
+[15:46] opportunity in the market that that
+[15:49] nobody else went for mol all reactors
+[15:51] and thorm and I think that technology
+[15:53] has a huge potential the the mo most
+[15:55] dangerous energy technology we have is
+[15:57] cold fire power plants and it's expected
+[16:00] that it kills roughly a million people
+[16:02] every year so you know since we had we
+[16:05] started having nuclear energy 70 years
+[16:07] ago so there a quick calculation that's
+[16:10] 70 million people that is more people
+[16:12] than died in the second world war and
+[16:15] and it's like we're not even allowed to
+[16:16] discuss it we need like many much more
+[16:19] than double the amount of nuclear
+[16:21] reactors uh like today nuclear provides
+[16:24] 5% of global energy I think it's
+[16:26] realistic to see that to 50% within like
+[16:29] my lifetime will our future really be
+[16:32] powered by thorium is this element
+[16:35] actually worthy for their part
+[16:38] Copenhagen atomics has made significant
+[16:40] strides in areas that no one else has in
+[16:43] 60 years whatever the future of nuclear
+[16:46] power may be it seems like it's bright
+[16:50] and I wish them all the best until next
+[16:53] time
+[16:57] [Music]
+[17:04] [Music]
+[17:06] for
+[17:13] [Music]
+[17:47] [Music]
