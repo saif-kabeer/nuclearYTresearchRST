@@ -116,7 +116,7 @@
 124 N V
 125 N V
 126 N U
-127 N V
+127 P V x physics (MS; PhD physics education)
 128 P G v SP006
 129 SPLIT
 130 P S s self-described astrophysicist; planetarium director
@@ -129,7 +129,7 @@
 137 N V
 138 P A r nuclear institute director
 139 N U
-140 N X
+140 P A x nuclear engineering (PhD)
 141 N J
 142 P A x physics (PhD); external profile
 143 N S
@@ -234,7 +234,7 @@
 242 I A v SP016
 243 N Y
 244 P K s physicist
-245 N U
+245 P A x engineering physics
 246 P X v SP014 (provisional)
 247 O H s physician
 248 O A r materials research (captions: researchers funded under an ANRF early career research scheme, on extreme materials)
@@ -246,7 +246,7 @@
 254 N J
 255 N J
 256 I A v SP015
-257 N U
+257 O G x atmospheric chemistry (PhD)
 258 N V
 259 O E r engineering academy; grid operation
 260 P X s nuclear engineering MPhil
@@ -255,9 +255,9 @@
 263 O G x chemistry (PhD)
 264 P A x nuclear waste immobilisation (PhD)
 265 N G
-266 N U
-267 N U
-268 N U
+266 O A x environmental science; environmental radioactivity (PhD)
+267 O A x materials science and engineering (PhD)
+268 P E x nuclear engineering (PhD)
 269 P K v SP014 (provisional)
 270 SPLIT
 271 N X
@@ -287,12 +287,12 @@
 295 P X v SP021
 296 N A
 297 SPLIT
-298 N U
+298 P A x nuclear engineering
 299 P X x nuclear reactor safety and design research (postdoctoral, UC Berkeley)
 300 O G x geology (PhD)
 301 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
 302 P X s nuclear engineering MPhil (stated in record 137)
-303 N A
+303 P A x materials science; nuclear fuel (PhD)
 304 P S x theoretical physics (PhD)
 305 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
 306 SPLIT
