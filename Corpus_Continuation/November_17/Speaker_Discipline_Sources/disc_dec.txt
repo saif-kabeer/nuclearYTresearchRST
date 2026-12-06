@@ -403,17 +403,17 @@
 411 N G
 412 N X
 413 N X
-414 N Y
+414 P Y x nuclear energy technology research (PhD)
 415 O G s hydrology
 416 C G s meteorology
 417 N G
 418 N G
 419 N X
 420 C A r chief scientist of an earth system model
-421 N G
+421 O G x materials engineering (NRC senior materials engineer)
 422 N X
-423 N G
-424 N V
+423 P G x nuclear engineering (ScD)
+424 P V x physics (PhD)
 425 N X
 426 N K
 427 N K
@@ -423,14 +423,14 @@
 431 N X
 432 N U
 433 N J
-434 N X
+434 P X x nuclear engineering (BS)
 435 N J
 436 N J
 437 P X v SP014 (provisional)
 438 N J
-439 N A
+439 P A x nuclear science and engineering
 440 N U
-441 N X
+441 P X x nuclear engineering (BS)
 442 N G
 443 N X
 444 P G s probabilistic safety assessment
@@ -439,25 +439,25 @@
 447 N J
 448 N U
 449 SPLIT
-450 N Y
+450 P Y x nuclear fusion engineering (PhD)
 451 N V
-452 N V
+452 P V x physics (PhD)
 453 N V
 454 N V
-455 N V
+455 P V x physics (PhD)
 456 N J
 457 N X
 458 N S
 459 N X
 460 N L
-461 N X
+461 O X x mechanical engineering (BS, MS)
 462 N J
 463 O A s geology
 464 N J
 465 N J
-466 N V
+466 P V x physics (PhD)
 467 N G
-468 N G
+468 P G x nuclear engineering (BS)
 469 N X
 470 N G
 471 N X
@@ -469,16 +469,16 @@
 477 N X
 478 N T
 479 N U
-480 N G
+480 P G x nuclear engineering (BS)
 481 N X
 482 N G
 483 N G
 484 P G r atomic research centre director
-485 N X
+485 P X x nuclear engineering (BS)
 486 N J
 487 N J
-488 N V
-489 N A
+488 P V x physics (PhD)
+489 P A x physics (PhD)
 490 N J
 491 P X s nuclear engineering MPhil (stated in record 137)
 492 N J
@@ -529,7 +529,7 @@
 537 O W s law
 538 O T s law
 539 N V
-540 N A
+540 P A x nuclear science and engineering
 541 N A
 542 P A r national nuclear laboratory reactor directorate head
 543 N G
@@ -541,7 +541,7 @@
 549 O E s energy transition engineering
 550 N V
 551 N X
-552 N A
+552 P A x physics (PhD); nuclear, plasma and radiological engineering
 553 N X
 554 N E
 555 N V
