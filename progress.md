@@ -350,3 +350,15 @@ The 300-document corpus was coded before the protocol's full-review and speaker-
   - Not verified, because no source gives a degree: Jonathan Cobb was accepted on his R&D role; Lindsay Fyffe, John Harries, Sarah Lawley, Jesús Pineda, Osama Baig, Elinor Tuffnell, Glenn Weinreb, Prasad Kadambi, Jon Facemire, Paul Amico, Paul Stein, Lars van Dassen, Nicola Barber, James Krellenstein, Cindy Folkers, Rauli Partanen and Patrick Moore stay Field not stated. For Moore, the description does not show who speaks.
   - **61 documents** still have no speaker in a scientist group or Other field. Their speakers are mostly narrators, journalists, hosts and politicians.
 - **Next:** Phase 2. For each of the 300 documents, check that a verified scientist discusses nuclear sustainability in their own words. Also check each Other-field person against the qualification rule (policy analysts and executives without a science or engineering degree do not count).
+- **Phase 2 eligibility (6 December 2026).** `Speaker_Discipline_Sources/eligibility.py` writes `Eligibility_300.csv` (one row per document, with decision, method, evidence cue and reason) and `Eligibility_Review_Queue.csv`. Caption and passage decisions are recorded in `eligibility_manual.psv`.
+  - Rules, applied in order:
+    1. A manual decision, where one exists.
+    2. A document with no verified scientist is not eligible. Law, philosophy, ethics and history do not count as Other-field science.
+    3. A document with no contextual passage coded is not eligible.
+    4. The scientist is the only speaker.
+    5. A position passage is attributed to the scientist by name or as the single speaker.
+    6. A coded passage has the scientist as its subject and is not an introduction.
+  - Speaker-affiliation codings are ignored, because they name every speaker.
+  - **Result: 226 eligible, 74 not eligible.** By method: sole speaker 114, caption check 69, position attribution 22, named in a coded passage 21. Not eligible: 68 with no verified scientist, 4 with no coded passage, and 2 Decouple episodes (213, 255) where only the host is verified and he does not argue a point.
+  - Eligible documents by group present: Physical/nuclear 167, Other field 56, Climate 9, Interdisciplinary 7, Biological/ecological 5.
+  - **74 replacements are needed** to reach 300.

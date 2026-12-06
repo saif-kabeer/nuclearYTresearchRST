@@ -1,0 +1,301 @@
+shortlist_no,video_id,decision,method,evidence_cue,scientists,groups,reason
+1,uXVuhLJQpLg,Eligible,sole speaker,P1,Unidentified speaker,Physical/nuclear,every coded passage is by the only speaker
+2,Ud_E5YD5D38,Not eligible,speaker verification,,,,no speaker verified as a scientist
+3,5RQ9lId46uE,Eligible,caption check,B2,Robin Taylor,Physical/nuclear,"first speaker discusses fuel recycling, disposal and low-carbon policy"
+4,ATg13k_SfO0,Eligible,sole speaker,B3,Unnamed guest,Physical/nuclear,every coded passage is by the only speaker
+5,j7f-K73aMW8,Eligible,sole speaker,B1,Elena (caption wording),Physical/nuclear,every coded passage is by the only speaker
+6,pZTUF7lB89M,Eligible,sole speaker,B1,Unidentified commentator,Physical/nuclear,every coded passage is by the only speaker
+7,XyAgY1dBZMo,Eligible,sole speaker,B2,Tyler Folse (captions 'Tyler false'),Physical/nuclear,every coded passage is by the only speaker
+8,LvMC8TK025w,Eligible,position attribution,B6,Dr Chris Keefer; Dr Gordon Edwards,Other field,position passage attributed to Dr Chris Keefer
+9,Ptrdh1waEzU,Eligible,sole speaker,B1,Unidentified speaker,Physical/nuclear,every coded passage is by the only speaker
+10,XsVgbIa3IYk,Eligible,sole speaker,B4,Professor Whittaker (captions 'Whitaker'),Other field,every coded passage is by the only speaker
+12,eERCUCwq2xY,Eligible,sole speaker,B1,Unidentified commentator,Physical/nuclear,every coded passage is by the only speaker
+13,929B8sgOOTM,Eligible,sole speaker,B1,Tyler Folse (captions 'Tyler folz'),Physical/nuclear,every coded passage is by the only speaker
+14,ke2xijcJYd0,Eligible,sole speaker,B2,Tyler Folse (captions 'Tyler Foote'),Physical/nuclear,every coded passage is by the only speaker
+15,HqelV0ewakE,Eligible,sole speaker,B1,Elizabeth Sooby,Physical/nuclear,every coded passage is by the only speaker
+16,SXq2oLfS2gk,Eligible,sole speaker,B1,Tyler Folse (captions 'Tower Falls'),Physical/nuclear,every coded passage is by the only speaker
+17,GfpCDsAOxoY,Eligible,sole speaker,B1,Tim Gregory,Physical/nuclear,every coded passage is by the only speaker
+18,fc_Ec0LXnfw,Eligible,sole speaker,B1,"Alex Zylstra (captions 'zylstra', 'zillstrom')",Physical/nuclear,every coded passage is by the only speaker
+19,wfGrrE4RauU,Eligible,sole speaker,B1,Dr Mark Bankhead (captions 'banker'),Physical/nuclear,every coded passage is by the only speaker
+20,xHoqouV2j_U,Eligible,sole speaker,B4,Daniel Speyer (captions 'Daniel Spire'),Physical/nuclear,every coded passage is by the only speaker
+21,hA3BY-KEu_c,Eligible,named in coded passage,B55,Dr Edith Gardell,Other field,coding rationale names gardell
+22,HTtowbN9hBA,Not eligible,speaker verification,,,,no speaker verified as a scientist
+23,pDfhcR8YWS0,Eligible,sole speaker,B1,Unidentified speaker,Physical/nuclear,every coded passage is by the only speaker
+24,UvX3TWjDW34,Eligible,sole speaker,B1,Professor Ian Plimer (captions 'Ian pler'),Other field,every coded passage is by the only speaker
+25,m__cVgTzOHg,Eligible,sole speaker,B1,Unnamed official,Physical/nuclear,every coded passage is by the only speaker
+26,F-UWYEn630k,Eligible,caption check,B2,Dr Anil Kakodkar (captions 'kakoda'),Physical/nuclear,"guest discusses nuclear share, climate and dispatchable power"
+27,ofPknoD6S0I,Eligible,caption check,B2,Dr Katy Huff,Physical/nuclear,"interviewee discusses fleet, spent fuel and energy security"
+28,vib-WK_rib0,Eligible,sole speaker,B1,Unidentified speakers,Other field,every coded passage is by the only speaker
+29,B3TnevLv1yM,Eligible,caption check,B4,Paul Dorfman,Other field,"guest discusses cost, EU taxonomy and accident risk"
+30,RaauIwFn1zg,Not eligible,speaker verification,,,,no speaker verified as a scientist
+31,3-rhPPLxzgk,Eligible,caption check,B7,Professor Anil Kakodkar (captions 'Kakutkar'),Physical/nuclear,lecturer discusses energy access and the Indian programme
+32,tdl345hbpVo,Eligible,sole speaker,B1,Dr Jonathan Cobb,Physical/nuclear,every coded passage is by the only speaker
+33,l8RdmmQOvfc,Eligible,caption check,B5,Anand (captions),Physical/nuclear,"lecturer discusses fuel cycle, waste and dose limits"
+34,1kSYxtrRRMM,Eligible,caption check,B21,Tyler Folse (captions 'Tyler folse'),Physical/nuclear,commentator discusses dry cask safety and recycling
+35,tUkbQLK0uWE,Eligible,sole speaker,B1,Tyler Folse (captions 'Tyler Folz'),Physical/nuclear,every coded passage is by the only speaker
+36,gD_Rw9Wktq0,Eligible,sole speaker,B4,Dr Lassina Zerbo (captions 'Talasina Zarbo'),Other field,every coded passage is by the only speaker
+37,BXd_BX2dzbU,Eligible,caption check,B2,Dr Ramana,Interdisciplinary,"speaker discusses cooling, waste, radiation and decline of nuclear"
+38,w7ijVjXTU3A,Not eligible,speaker verification,,,,no speaker verified as a scientist
+39,VRfjqd00kc8,Eligible,sole speaker,B1,Unnamed speaker,Physical/nuclear,every coded passage is by the only speaker
+40,QtevFOTMwPw,Eligible,sole speaker,B1,Aidan Morrison (captions 'Aiden Morrison'),Other field,every coded passage is by the only speaker
+41,MZ7fIyJ0fOw,Eligible,caption check,B3,Dr Robert Davies,Physical/nuclear,physicist discusses thermal load of a nuclear complex
+42,634DAKTwWO4,Eligible,sole speaker,B2,Unnamed professor,Physical/nuclear,every coded passage is by the only speaker
+43,a-WC7c4cBmk,Eligible,caption check,B2,Guido (first name only),Biological/ecological,"first presenter discusses climate, accident deaths and coal pollution"
+44,8pZomcDOQkQ,Eligible,sole speaker,B7,Tim (first name only; author of 'Going Nuclear'),Physical/nuclear,every coded passage is by the only speaker
+45,Mby5oFWK3w8,Eligible,sole speaker,B1,Unidentified speaker,Other field,every coded passage is by the only speaker
+46,K_S1zKs8ubs,Eligible,caption check,B13,Alex Wheeler,Physical/nuclear,speaker discusses waste and recycling
+47,gEb2OIHPBKs,Eligible,position attribution,B6,"Dr Walter Tromm (captions 'thomas balter', addressed as 'walter'); Professor Armin Grunwald (captions 'amin gronvald'); Professor Eberhard Umbach (captions 'eberhard umar'); Professor Rafaela Hillerbrand (captions 'hillaband')",Other field; Physical/nuclear,position passage attributed to Professor Rafaela Hillerbrand (captions 'hillaband')
+48,s-kQPMpS_Ho,Eligible,caption check,B12,Dr Ian Fairlie (captions 'fairley'),Interdisciplinary,speaker discusses health effects and sustainability of nuclear
+49,Ol2GJFb2plo,Eligible,caption check,B1,Dr Foley (captions 'folley'),Physical/nuclear,"chief scientist discusses cost, time and waste"
+50,qlbAof7-RLo,Eligible,sole speaker,B1,Unnamed presenter,Physical/nuclear,every coded passage is by the only speaker
+51,6v35VrNMfaU,Eligible,sole speaker,B1,Professor Hans Fynbo,Physical/nuclear,every coded passage is by the only speaker
+52,8p8UzQQROes,Eligible,caption check,B79,Jonathan Samet; Spencer Wheatley,Other field,risk researcher discusses dread of radiation and accident risk
+53,sUVun8jcxz8,Eligible,sole speaker,B1,Jennifer Ajaneda (caption wording),Physical/nuclear,every coded passage is by the only speaker
+54,ss3O4-_emtk,Eligible,named in coded passage,B1,Dr Kathryn Held (captions 'Catherine held'); Dr Larry Dauer (captions 'dower'); Terry Brock,Physical/nuclear,coding rationale names brock
+55,CugJV62qgQA,Eligible,sole speaker,B1,Jonas Kristiansen Nøland (captions 'Yas Christian nand'),Other field,every coded passage is by the only speaker
+56,aGGodW0S5q4,Eligible,caption check,B5,"Dr Christer (captions 'christopher', 'firster'); Glenn Lawson",Physical/nuclear,speaker discusses grid modelling and SMR design
+57,ZONxGP__cPo,Eligible,position attribution,B83,Isabel Bosman (captions 'Bosman Burnett'); Olena Lapenko,Other field,position passage attributed to Olena Lapenko
+58,COgk1CfPwEE,Eligible,caption check,B6,Dr Carl Steele,Physical/nuclear,speaker discusses UK legacy waste and policy
+59,NDkXOp4jV3c,Eligible,sole speaker,B3,Unnamed science communicator,Other field,every coded passage is by the only speaker
+60,8amURVt_KUg,Eligible,caption check,B5,Professor Mark Jacobson,Climate,guest discusses renewables against nuclear
+61,ME14hbgrX0Q,Eligible,sole speaker,B2,Mark Jacobson,Climate,every coded passage is by the only speaker
+62,wiFFjKrQrz8,Not eligible,speaker verification,,,,no speaker verified as a scientist
+63,g9zJIgsI_eI,Eligible,position attribution,B11,Chris,Other field,position passage attributed to Chris
+64,OV-5bLw_APM,Eligible,caption check,B3,Dinara Ermakova (caption wording),Physical/nuclear,nuclear advocate discusses just transition and financing
+65,SWB01A9sY0Y,Eligible,named in coded passage,B11,Aditi Verma,Physical/nuclear,coding rationale names verma
+66,uhTLjaf6atg,Eligible,position attribution,B6,Dr Joanne Lackenby; Heather Hoff,Other field; Physical/nuclear,position passage attributed to Heather Hoff
+67,pnf8lvGddIA,Eligible,caption check,B2,Arjun Makhijani,Physical/nuclear,"guest discusses justice, proliferation and cost"
+68,hztGVKrMSzI,Eligible,named in coded passage,B13,Aditi Verma,Physical/nuclear,coding rationale names verma
+69,kgCBLG4ci9g,Eligible,caption check,B57,Amory Lovins (captions 'anne-marie levins'); Ben Wheeler (caption wording),Other field; Physical/nuclear,physicist argues nuclear is not a climate solution; Ben discusses SMR economics (B50)
+70,FhisrcnC-Xo,Not eligible,speaker verification,,,,no speaker verified as a scientist
+71,c-AmonqiOEs,Eligible,sole speaker,B1,Unnamed activist,Physical/nuclear,every coded passage is by the only speaker
+72,hTLxcr4rL8o,Eligible,caption check,B1,Dr Katy Huff,Physical/nuclear,official discusses climate role and spent fuel
+73,rYNkpYAomxQ,Eligible,named in coded passage,B15,Neil deGrasse Tyson; Peter Keleman (caption wording); Tammy Ma,Other field; Physical/nuclear,coding rationale names ma
+74,VogbDUTv6FU,Eligible,caption check,B21,Adrian Bull,Physical/nuclear,professor discusses the sector and workforce
+75,1Uy6aGhaYqA,Eligible,sole speaker,B1,Unnamed speaker,Physical/nuclear,every coded passage is by the only speaker
+77,KBk54q4H9K4,Eligible,sole speaker,B1,Unnamed speaker,Physical/nuclear,every coded passage is by the only speaker
+78,-lFQ4QEog3U,Eligible,position attribution,B96,Richard Wolfson,Physical/nuclear,position passage attributed to Richard Wolfson
+79,2a4CeJ6XjUE,Eligible,caption check,B9,José Reyes,Physical/nuclear,CTO discusses SMR construction and safety
+80,VNmPiOofFt8,Eligible,sole speaker,B1,Nigel Marks,Physical/nuclear,every coded passage is by the only speaker
+81,9UjnUjhEbW0,Eligible,caption check,B12,Thomas Reindl,Other field,researcher discusses fuel energy density
+82,6vRduf9uVPw,Not eligible,speaker verification,,,,no speaker verified as a scientist
+83,ZvS6jWIfPQk,Not eligible,speaker verification,,,,no speaker verified as a scientist
+84,3h-OgUkVUzE,Not eligible,speaker verification,,,,no speaker verified as a scientist
+85,EKszV0ipCnk,Eligible,sole speaker,B1,Mark Jacobson,Climate,every coded passage is by the only speaker
+86,R0nmGh-SLf8,Not eligible,speaker verification,,,,no speaker verified as a scientist
+87,7q932bOqwQY,Eligible,caption check,B1,Barry Brook,Biological/ecological,professor discusses net zero and nuclear
+88,sEp8YtWim5w,Not eligible,speaker verification,,,,no speaker verified as a scientist
+89,VsPW30Ltyt4,Eligible,caption check,B2,Mike Bluck,Physical/nuclear,"moderator discusses net zero, cost and load following"
+90,BCM-L8ntAJQ,Eligible,caption check,B1,Suniva Rose (caption wording),Physical/nuclear,physicist discusses life-cycle emissions and land use
+91,6k-GRbgqwzQ,Eligible,position attribution,B48,Dr Tracy Glynn,Other field,position passage attributed to Dr Tracy Glynn
+93,pU8ng5dviW0,Eligible,caption check,B2,Sola Talabi,Physical/nuclear,engineer discusses plant safety under attack
+94,LSAvKlH2LKo,Eligible,named in coded passage,B11,Jacopo Buongiorno,Physical/nuclear,coding rationale names buongiorno
+95,iFCeoZ68MbY,Eligible,caption check,B8,Roberta Brown,Other field,engineer discusses defence in depth and spent fuel
+96,yBBkbIIHFFg,Eligible,sole speaker,B3,Dr Adam Stein,Physical/nuclear,every coded passage is by the only speaker
+97,qHhEy7syrlc,Eligible,sole speaker,B1,Dr Yakob (caption wording),Other field,every coded passage is by the only speaker
+98,osjvcb3vI1Q,Eligible,caption check,B5,Dr Rick Shaw (caption wording); Dr Simon Norris (caption wording); Professor Kath Morris (caption wording); Tamar Sagiva (caption wording),Interdisciplinary; Physical/nuclear,research fellow discusses waste and geological disposal
+99,tFPGVRfF69A,Eligible,caption check,B2,Mark Nelson,Physical/nuclear,consultant discusses spent fuel and risk
+100,BZUMZl4OsPI,Eligible,caption check,B4,Dr Katherine Huff,Physical/nuclear,official discusses gas prices and fuel security
+101,FAgUU367g_c,Eligible,position attribution,B9,Christine King,Physical/nuclear,position passage attributed to Christine King
+102,s2W8EmrmL4o,Eligible,position attribution,B29,Dr Patricia DeMarco; Dr Sandra Steingraber; Dr Tommy Rock,Biological/ecological,position passage attributed to Dr Sandra Steingraber
+103,n49xjPFcbwM,Eligible,caption check,B9,Dr Tim Gregory,Physical/nuclear,author discusses political consensus and support for nuclear
+104,QK_0UVYfBY4,Eligible,sole speaker,B1,Unnamed researcher,Physical/nuclear,every coded passage is by the only speaker
+105,LfaXegkH8gE,Eligible,caption check,B12,Jim Petroski,Physical/nuclear,guest discusses cost history and reactor safety
+106,QQNMIObsQbw,Eligible,caption check,B7,Daniel Kammen,Other field,professor discusses plant economics and SMR timing
+107,T9TvNmGBlhs,Not eligible,speaker verification,,,,no speaker verified as a scientist
+108,Fct1XunA4_Q,Eligible,caption check,B3,Dr Pamela Jones,Biological/ecological,scientist discusses land use and emissions
+109,rjA45-gd4Sk,Eligible,named in coded passage,B6,Dr Yazan Alwadi (caption wording),Other field,coding rationale names alwadi
+111,BnmxKUhPYj0,Eligible,position attribution,B63,Professor Anura Wijayapala,Other field,position passage attributed to Professor Anura Wijayapala
+113,87SqZvYQ8Vs,Eligible,named in coded passage,B35,Alan Wassyng (caption wording 'Ellen Warsing'); John Thomas; Mark Vernacchia (caption wording 'for Nokia'); Paul Bouchard (caption wording); Shem Malmquist (caption wording 'Sham Mccoist'),Other field; Physical/nuclear,coding rationale names vernacchia
+114,A3WSSG5yUNA,Eligible,sole speaker,B1,Professor Shinji Tokonami (caption wording),Physical/nuclear,every coded passage is by the only speaker
+115,S3uzzY5sL18,Eligible,caption check,B1,Jordi Bal (caption wording),Physical/nuclear,speakers discuss environmental radiation protection
+116,nys9js2XK-o,Eligible,caption check,B6,Professor Ram Prasad Prajapati; Professor Suraj Kumar Sinha,Physical/nuclear,"professors discuss demand, safety and cost"
+117,J81tZs-vsvc,Eligible,caption check,B1,Gillam Sanchez (caption wording),Physical/nuclear,respondent discusses Spain's reactors and decarbonisation
+119,UKBw-Duf3p0,Eligible,position attribution,B47,M. V. Ramana,Interdisciplinary,position passage attributed to M. V. Ramana
+120,9DohvlwaGjY,Eligible,position attribution,B15,Kelvin Kemm (caption wording),Physical/nuclear,position passage attributed to Kelvin Kemm (caption wording)
+121,suQwUAknNOo,Eligible,position attribution,B3,Aidan Morrison,Other field,position passage attributed to Aidan Morrison
+122,Fc29y3tyP4M,Eligible,sole speaker,B1,Unnamed speaker,Physical/nuclear,every coded passage is by the only speaker
+123,u4aAHNWfggc,Eligible,sole speaker,B1,Dr Adi Paterson (caption wording 'Dr ad Patterson'),Physical/nuclear,every coded passage is by the only speaker
+124,1liS8C7PsQY,Eligible,position attribution,B27,Rob Parker,Physical/nuclear,position passage attributed to Rob Parker
+125,tAbqVGlAnvw,Eligible,caption check,B9,Professor Jim Smith,Interdisciplinary,professor discusses Fukushima water discharge and dose
+126,qMSIzPv_y3k,Eligible,caption check,B1,Dr John Harry (caption wording),Physical/nuclear,physicist discusses low carbon and reliability
+127,oxwopcYI5hc,Eligible,sole speaker,B2,Unnamed speaker,Physical/nuclear,every coded passage is by the only speaker
+128,3b7BfwZ6o1k,Eligible,sole speaker,B1,Dr Adi Paterson (caption wording 'Dr ad Patterson'),Physical/nuclear,every coded passage is by the only speaker
+129,dU6rqBc0sgM,Eligible,sole speaker,1:05,Chris Keefer,Other field,every coded passage is by the only speaker
+130,sdeJf9Ydt5w,Eligible,sole speaker,0:14,Dr Sujendra Das and team (caption wording),Other field,every coded passage is by the only speaker
+131,f6TOoWU-w5A,Not eligible,speaker verification,,,,no speaker verified as a scientist
+132,QXs-0bZm-mY,Eligible,caption check,5:17,Grace Stanky (caption wording); Scott Tinker; Shaja Talb (caption wording),Other field; Physical/nuclear,"Stanke discusses accident risk, waste planning and dispatchable supply"
+134,IuOBEirXanQ,Not eligible,speaker verification,,,,no speaker verified as a scientist
+135,gp-Kql35quc,Eligible,named in coded passage,5:08,M. V. Ramana (caption wording 'Romana'),Interdisciplinary,coding rationale names ramana
+136,mbhotCgLfII,Eligible,sole speaker,0:04,Unnamed speaker,Other field,every coded passage is by the only speaker
+137,6CcW4BreFbM,Eligible,caption check,2:44,Kieran O'Brien (caption wording); Mark Nelson,Other field; Physical/nuclear,first speaker discusses system adequacy and resilience
+138,P1aY7JuoX-Y,Eligible,caption check,16:13,Dr Fahid Majidi (caption wording); John Plotnick (caption wording),Other field; Physical/nuclear,laboratory director and National Academies witness discuss waste cleanup
+140,7hxS7UV00MQ,Not eligible,coding,,Unnamed speaker,Other field,no contextual passage coded in this document
+142,JnSIZiYKAWo,Eligible,sole speaker,0:29,Unnamed speaker,Other field,every coded passage is by the only speaker
+143,T7iO4svv47g,Eligible,sole speaker,0:09#2,Unnamed speaker (DOE Genesis Mission video),Physical/nuclear,every coded passage is by the only speaker
+144,HFbhn-L-1B4,Eligible,caption check,6:05,Adi Paterson (caption wording 'Eddie Patterson'),Physical/nuclear,host discusses SMRs as low-carbon firm power
+145,tCWJtfNc-Q4,Eligible,named in coded passage,2:07,Dr Katherine Huff,Physical/nuclear,coding rationale names huff
+146,IzQ3gFRj0Bc,Not eligible,speaker verification,,,,no speaker verified as a scientist
+147,hA2rGvP3hNE,Not eligible,coding,,Unnamed speaker,Physical/nuclear,no contextual passage coded in this document
+148,2RgzOYNdnLE,Not eligible,speaker verification,,,,no speaker verified as a scientist
+149,bPkY7D6UM9o,Not eligible,speaker verification,,,,no speaker verified as a scientist
+150,99b94_yfhaQ,Not eligible,coding,,Unnamed speaker,Physical/nuclear,no contextual passage coded in this document
+151,CVqDm1YPo64,Not eligible,speaker verification,,,,no speaker verified as a scientist
+152,RwVF_vW_Yso,Not eligible,speaker verification,,,,no speaker verified as a scientist
+153,X65-g3a6XXQ,Eligible,sole speaker,0:00,Unnamed speaker,Physical/nuclear,every coded passage is by the only speaker
+154,P2PRg-FvqJ8,Eligible,caption check,13:58,Katie Huff,Physical/nuclear,DOE official discusses decarbonisation goals
+155,Zvvvkd4Qee0,Eligible,named in coded passage,14:41,Michael Ross,Other field,coding rationale names ross
+156,uInxhNo2yjQ,Not eligible,speaker verification,,,,no speaker verified as a scientist
+157,Hszo307g4IQ,Not eligible,speaker verification,,,,no speaker verified as a scientist
+158,e8zk3MH9h-E,Eligible,position attribution,2:15,Leslie Dewan,Physical/nuclear,position passage attributed to Leslie Dewan
+159,FaOt4IkHVIM,Not eligible,speaker verification,,,,no speaker verified as a scientist
+160,_-cRwqHcs3Y,Eligible,sole speaker,0:07,Unnamed speaker,Physical/nuclear,every coded passage is by the only speaker
+161,LNQqmpyGTDk,Eligible,named in coded passage,5:53,Allison Macfarlane; Mike Laufer,Other field; Physical/nuclear,coding rationale names macfarlane
+162,7hWKNDn5GGo,Eligible,sole speaker,0:00,Unnamed speaker,Physical/nuclear,every coded passage is by the only speaker
+163,HE5LaYPZBJI,Eligible,sole speaker,0:00,Mark Nelson,Physical/nuclear,every coded passage is by the only speaker
+164,X-ICS1FzEIA,Eligible,sole speaker,0:33,Unnamed lecturer,Physical/nuclear,every coded passage is by the only speaker
+165,d96WHYOHoU8,Eligible,sole speaker,1:33,Unnamed presenter,Physical/nuclear,every coded passage is by the only speaker
+166,j30ZCGHrowY,Eligible,sole speaker,0:00,Unnamed speaker,Physical/nuclear,every coded passage is by the only speaker
+167,PhpsvB_Jg_k,Not eligible,speaker verification,,,,no speaker verified as a scientist
+168,AUdbWMr5hGg,Not eligible,speaker verification,,,,no speaker verified as a scientist
+169,UCayUvnibYA,Eligible,sole speaker,0:00,Tim Sande (caption wording 'Sandy'),Physical/nuclear,every coded passage is by the only speaker
+170,HzZBY5ws7JA,Not eligible,speaker verification,,,,no speaker verified as a scientist
+171,lZygenqahk0,Eligible,caption check,2:45,Dr Douglas Bowen; Steve Krahn (caption wording 'Crown'),Physical/nuclear,presenter discusses criticality safety
+172,hCPzfQoZxjg,Eligible,caption check,6:14,Arthur (caption wording); Chris (caption wording),Other field; Physical/nuclear,presenter discusses safety analysis
+173,poTh31C4ia0,Eligible,caption check,9:50,Brian Wagner,Physical/nuclear,NRC risk engineer discusses spent fuel risk
+175,8SjSP8w96iw,Eligible,sole speaker,0:00,Unnamed speaker,Physical/nuclear,every coded passage is by the only speaker
+176,aDUvCLAp0uU,Eligible,sole speaker,2:00,Unnamed narrator,Physical/nuclear,every coded passage is by the only speaker
+177,PmcrBzO8erY,Not eligible,speaker verification,,,,no speaker verified as a scientist
+178,nU94go_hKfY,Not eligible,speaker verification,,,,no speaker verified as a scientist
+179,ZLAmVFKy4II,Eligible,sole speaker,0:03,Unnamed narrator,Physical/nuclear,every coded passage is by the only speaker
+180,WPHBX7GXtds,Not eligible,speaker verification,,,,no speaker verified as a scientist
+181,U2TbMFeHTdM,Eligible,sole speaker,0:10,Unnamed MIT lecturer (captions: PROFESSOR),Physical/nuclear,every coded passage is by the only speaker
+182,Vrl7jCTJNv8,Eligible,sole speaker,0:12,Unnamed MIT lecturer (captions: PROFESSOR),Physical/nuclear,every coded passage is by the only speaker
+183,JItLPByGnHY,Not eligible,speaker verification,,,,no speaker verified as a scientist
+184,W99sKZtP1QI,Eligible,sole speaker,0:13,Unnamed speaker,Physical/nuclear,every coded passage is by the only speaker
+185,AIlbovU67wI,Not eligible,speaker verification,,,,no speaker verified as a scientist
+186,OeFCSD02K6o,Eligible,named in coded passage,14:33,Dr Edwin Lyman,Physical/nuclear,coding rationale names lyman
+187,0msIffLz2U0,Eligible,sole speaker,0:00,Aditi Verma,Physical/nuclear,every coded passage is by the only speaker
+188,PFhFClXmdv8,Not eligible,speaker verification,,,,no speaker verified as a scientist
+189,XkJJayW3L9c,Not eligible,speaker verification,,,,no speaker verified as a scientist
+190,eyHovWQ49MI,Not eligible,speaker verification,,,,no speaker verified as a scientist
+191,A1PQLeXzZMY,Eligible,caption check,0:03,Brent Wanner (captions 'brent waner'); Katie Huff,Other field; Physical/nuclear,NEA director general discusses low-carbon nuclear and climate targets
+192,TrW93DFdo8A,Not eligible,speaker verification,,,,no speaker verified as a scientist
+193,G9GK6fNtQvM,Eligible,caption check,4:09,Patricia (caption wording); Tatiana (caption wording),Physical/nuclear,national laboratory speaker discusses integrated energy systems
+194,znbl3_bKcQ8,Eligible,caption check,2:44,Eduardo Calvo,Climate,IPCC Bureau member discusses climate change and mitigation
+195,bD6mFZX6OF0,Not eligible,speaker verification,,,,no speaker verified as a scientist
+196,jPUdXx_GuDM,Not eligible,speaker verification,,,,no speaker verified as a scientist
+197,q5i6RHzgY6E,Eligible,sole speaker,0:12,Bill Magwood,Physical/nuclear,every coded passage is by the only speaker
+198,5IJ--pPkCt8,Eligible,caption check,3:46,Martin King; Paul Roberts,Physical/nuclear,guests discuss reactor types and maritime nuclear
+199,vWdrUwxR1Ys,Not eligible,speaker verification,,,,no speaker verified as a scientist
+200,9Rw8SVFu9PI,Eligible,sole speaker,0:00,Unnamed speaker,Physical/nuclear,every coded passage is by the only speaker
+201,UHwmV7RB7AE,Eligible,sole speaker,0:20,Katie Seals,Other field,every coded passage is by the only speaker
+202,nZROUeTyZSU,Eligible,sole speaker,0:00,Unnamed speaker,Physical/nuclear,every coded passage is by the only speaker
+203,uvaENq3K1LI,Eligible,sole speaker,0:00,Unnamed speaker,Physical/nuclear,every coded passage is by the only speaker
+205,M7DEG62NsVQ,Eligible,sole speaker,0:00,Dr Lindsay Krall (caption wording 'crawl'),Physical/nuclear,every coded passage is by the only speaker
+206,BkNeOR3tY4U,Eligible,caption check,1:57,M. V. Ramana,Interdisciplinary,"speaker discusses SMR economics, accidents and waste"
+207,nP5dEsiCicM,Eligible,sole speaker,2:13,Unnamed presenter,Other field,every coded passage is by the only speaker
+208,KuNnEmfheyc,Eligible,caption check,3:22,Assil Halimi,Physical/nuclear,"speaker discusses climate, emissions and fission"
+209,-Epvy9VjZc0,Not eligible,coding,,Unnamed speaker,Physical/nuclear,no contextual passage coded in this document
+210,T5d0ECPUQAs,Not eligible,speaker verification,,,,no speaker verified as a scientist
+211,jZZ_NuRIct8,Eligible,sole speaker,0:00,Unnamed speaker,Physical/nuclear,every coded passage is by the only speaker
+212,p204Uz6xsK8,Eligible,caption check,2:33,Paul (caption wording),Physical/nuclear,speaker discusses SMRs and net zero
+213,psmVjOVyJMc,Not eligible,caption check,0:36,"Chris (host, Decouple podcast)",Other field,the guest carries the discussion and his field is not verified; the host does not argue a sustainability point
+214,byQRoLQqXFc,Eligible,sole speaker,0:14,Nick King,Other field,every coded passage is by the only speaker
+215,ZskyM9Hdb6I,Eligible,sole speaker,1:55,Professor Helga Kromp-Kolb (caption wording 'heger comp corp'),Climate,every coded passage is by the only speaker
+216,COYdXXj303I,Not eligible,speaker verification,,,,no speaker verified as a scientist
+217,lT98At32U-A,Eligible,sole speaker,0:49,Unnamed narrator,Physical/nuclear,every coded passage is by the only speaker
+219,yuviwYAUxb8,Eligible,caption check,2:57,"Rosie (host, Engineering with Rosie)",Other field,"host discusses speed, cost and grid fit of nuclear"
+220,o7fYv6H6Us0,Not eligible,speaker verification,,,,no speaker verified as a scientist
+221,9b8ra54djRI,Eligible,position attribution,15:18,Kokua (caption wording); Mark Jacobson,Climate; Other field,position passage attributed to Mark Jacobson
+222,gjnSHCb4LDg,Not eligible,speaker verification,,,,no speaker verified as a scientist
+223,cGJk0P7nu7g,Eligible,caption check,0:00,Bret Kugelmass,Other field,speaker discusses climate and nuclear abundance
+224,YHgeFAtZe-8,Eligible,sole speaker,0:08,Unnamed speaker,Physical/nuclear,every coded passage is by the only speaker
+225,Ql0ZN91O9uk,Not eligible,speaker verification,,,,no speaker verified as a scientist
+226,glM80kRWbes,Eligible,sole speaker,0:57,Unnamed presenter,Biological/ecological,every coded passage is by the only speaker
+228,cxDd3Whl_9s,Not eligible,speaker verification,,,,no speaker verified as a scientist
+229,Hm074Trcg9I,Not eligible,speaker verification,,,,no speaker verified as a scientist
+230,9evj--EOL1Q,Not eligible,speaker verification,,,,no speaker verified as a scientist
+231,KWtk4HaxIkk,Not eligible,speaker verification,,,,no speaker verified as a scientist
+232,uPVLMCrDC-M,Eligible,caption check,3:49,Rishi Kumar Sharma,Physical/nuclear,lecturer discusses safety and emissions
+235,lvVy_c7vctY,Not eligible,speaker verification,,,,no speaker verified as a scientist
+236,RbTktHkGp50,Eligible,caption check,26:43,Adam Stein; Jennifer Yule (caption wording),Physical/nuclear,industry institute vice president discusses residual risk
+237,1hTjLFaz-Ew,Eligible,caption check,4:58,Joe Kanney; Kevin Quinlan; Ruby Leung,Climate; Other field,NRC meteorologist discusses climate hazards to plants
+238,RDQm_1n8ztw,Eligible,caption check,10:28,Andrea Veil (caption wording 'Andrea Bell'); David Petti (caption wording 'David Petty'); Ed Lyman,Other field; Physical/nuclear,advocacy panellist discusses Part 53 and safety
+239,EoAxqN_izmc,Eligible,sole speaker,0:01,Dennis Henneke,Physical/nuclear,every coded passage is by the only speaker
+240,kbX8tGzK16U,Not eligible,speaker verification,,,,no speaker verified as a scientist
+241,z20b44yxeCs,Not eligible,speaker verification,,,,no speaker verified as a scientist
+242,QFEd5RkotFE,Not eligible,speaker verification,,,,no speaker verified as a scientist
+243,GXhk3HIFYuc,Not eligible,speaker verification,,,,no speaker verified as a scientist
+244,5EsBiC9HjyQ,Eligible,sole speaker,0:43,Unnamed speaker,Physical/nuclear,every coded passage is by the only speaker
+245,afO0cy1l7Qo,Not eligible,speaker verification,,,,no speaker verified as a scientist
+246,hb6pr2I2Ubk,Eligible,sole speaker,0:00,Maria Korsnick (named in the title),Physical/nuclear,every coded passage is by the only speaker
+248,NfNgRc4sJt8,Not eligible,speaker verification,,,,no speaker verified as a scientist
+249,82dc6bC5urs,Eligible,named in coded passage,1:09,Dr Adi Paterson (caption wording 'Addie Patterson'),Physical/nuclear,coding rationale names paterson
+250,mXkvA0ev4Yk,Not eligible,speaker verification,,,,no speaker verified as a scientist
+251,Z8dKcaVFTsA,Eligible,sole speaker,0:10,R. Scott Kemp,Physical/nuclear,every coded passage is by the only speaker
+252,yJLXCyWj_Gk,Not eligible,speaker verification,,,,no speaker verified as a scientist
+253,a_9EIMW_omc,Eligible,sole speaker,0:50,Maria Korsnick,Physical/nuclear,every coded passage is by the only speaker
+254,9kznq6zOw8M,Eligible,caption check,5:44,Shane (caption wording),Physical/nuclear,industry institute officer discusses safety and risk
+255,s1_3e6kXXJE,Not eligible,caption check,0:00,"Host (Decouple podcast, caption wording 'Decca Pole')",Other field,the host only frames the episode; the guest's field is not verified
+256,y9s5_hmxZQY,Eligible,caption check,7:04,Arjun Makhijani (caption wording 'makajani'); Ed Lyman,Physical/nuclear,keynote discusses renewables against nuclear
+257,Lw-b9Mmse9U,Eligible,position attribution,28:35,Dr Edwin Lyman,Physical/nuclear,position passage attributed to Dr Edwin Lyman
+258,PgArv-feugQ,Not eligible,speaker verification,,,,no speaker verified as a scientist
+259,H_47LWFAG6g,Eligible,sole speaker,0:20#2,Rosie Barnes,Other field,every coded passage is by the only speaker
+260,JFu4MD-FEqA,Eligible,caption check,5:37,Chris Levesque,Other field,TerraPower CEO discusses demand and advanced reactors
+261,x1zaboX8J9M,Eligible,caption check,0:53,Professor Ian Plimer (caption wording 'Ian pler'),Other field,"guest discusses baseload, waste and alternatives"
+262,rO_gHy-H1jo,Not eligible,speaker verification,,,,no speaker verified as a scientist
+263,OJxCN_8g_Dc,Eligible,named in coded passage,0:18,Edwin Lyman,Physical/nuclear,coding rationale names lyman
+264,chHQSUwetuY,Eligible,caption check,7:54,Amir Afzali; Mike Franovich (caption wording); Victoria Anderson,Physical/nuclear,NRC risk director discusses risk-informed regulation
+265,lhmkPfC4DO4,Eligible,caption check,26:25,Jessica Bach (caption wording),Other field,utility cable engineer discusses ageing management risk
+266,zL48IaE9PV8,Eligible,sole speaker,0:35,Chanyong Kim,Other field,every coded passage is by the only speaker
+267,F0KPBqC--bw,Eligible,named in coded passage,9:06,Doug True; Mark Foy; Mike Franovich,Other field; Physical/nuclear,coding rationale names franovich
+268,kkR-CjjF3iE,Eligible,sole speaker,0:34,Shri Kumar Pillai (caption wording 'Kumar Villa'),Physical/nuclear,every coded passage is by the only speaker
+269,GZ9I7BmpM6A,Eligible,sole speaker,0:29,Maria Korsnick,Physical/nuclear,every coded passage is by the only speaker
+272,hG959WLno2k,Not eligible,speaker verification,,,,no speaker verified as a scientist
+273,HgmxZ3U3qjM,Eligible,named in coded passage,0:58,Edwin Lyman,Physical/nuclear,coding rationale names lyman
+274,MOvTSGcvxi4,Eligible,sole speaker,2:16,Friederike Friess (named in the title),Physical/nuclear,every coded passage is by the only speaker
+275,isgu-VrD0oM,Eligible,caption check,2:46,Mark Nelson,Physical/nuclear,guest discusses French nuclear and decarbonisation
+276,Mch7fmZpIfY,Not eligible,speaker verification,,,,no speaker verified as a scientist
+277,iOOQ2SXQweQ,Not eligible,speaker verification,,,,no speaker verified as a scientist
+279,stGw8yzN9Iw,Eligible,sole speaker,0:10,Unnamed presenter,Physical/nuclear,every coded passage is by the only speaker
+280,Roax0AeLIU8,Eligible,sole speaker,0:05,Unnamed presenter,Physical/nuclear,every coded passage is by the only speaker
+281,Fnf6hylm904,Eligible,sole speaker,0:00,Unnamed presenter,Physical/nuclear,every coded passage is by the only speaker
+282,Y6QT2uSBvQg,Eligible,sole speaker,0:00,Unnamed presenter,Physical/nuclear,every coded passage is by the only speaker
+283,Zb2-3iNmfC8,Eligible,sole speaker,0:00,Unnamed presenter,Physical/nuclear,every coded passage is by the only speaker
+284,siVpKs_GdYI,Eligible,sole speaker,0:00,Unnamed presenter,Physical/nuclear,every coded passage is by the only speaker
+285,UXUV_YvNV3E,Eligible,sole speaker,0:00,Tyler Folse (caption wording),Physical/nuclear,every coded passage is by the only speaker
+286,j91P2PGPiAE,Eligible,sole speaker,0:16,Tyler Folse (caption wording),Physical/nuclear,every coded passage is by the only speaker
+287,-jXCFCecO7Y,Eligible,sole speaker,0:17,Unnamed presenter,Physical/nuclear,every coded passage is by the only speaker
+288,bZqlWUZ0Oz0,Eligible,named in coded passage,0:33,Dr Adi Paterson (caption wording 'Dr Patterson'),Physical/nuclear,coding rationale names paterson
+289,LMBu8ocV5Hk,Eligible,sole speaker,0:09,Tyler Folse (caption wording 'Tyler fols'),Physical/nuclear,every coded passage is by the only speaker
+291,YZ1Bl0RnM48,Eligible,sole speaker,0:08,Tyler F (caption wording),Physical/nuclear,every coded passage is by the only speaker
+292,fy2OwDzRbas,Eligible,sole speaker,0:11,Unnamed presenter,Physical/nuclear,every coded passage is by the only speaker
+293,Bo3jNXzdgkY,Eligible,sole speaker,0:17,Unnamed presenter,Physical/nuclear,every coded passage is by the only speaker
+294,nPGaE8slNeg,Eligible,sole speaker,0:14,Unnamed presenter,Physical/nuclear,every coded passage is by the only speaker
+295,CNyb9uw7XWg,Eligible,sole speaker,0:06,Unnamed speaker,Physical/nuclear,every coded passage is by the only speaker
+296,klzVc1BDzsE,Not eligible,speaker verification,,,,no speaker verified as a scientist
+297,iPBPAIznW8I,Eligible,sole speaker,0:00,Unnamed speaker,Physical/nuclear,every coded passage is by the only speaker
+298,wFKFsxTyOmE,Eligible,sole speaker,0:14,Tyler Folse (caption wording),Physical/nuclear,every coded passage is by the only speaker
+299,y64iqxpcsxk,Eligible,sole speaker,0:00,Tyler Folse (caption wording),Physical/nuclear,every coded passage is by the only speaker
+300,0RZ4Ix1mUEQ,Eligible,sole speaker,0:09,Tyler Folse (caption wording 'Tyler folz'),Physical/nuclear,every coded passage is by the only speaker
+301,wshSZiAdWZ4,Eligible,sole speaker,B1,Tyler F (caption wording),Physical/nuclear,every coded passage is by the only speaker
+302,NGlABqLP8rA,Eligible,position attribution,B9,Dr Adi Paterson (caption wording); Professor Ian Plimer (caption wording),Other field; Physical/nuclear,position passage attributed to Dr Adi Paterson (caption wording)
+303,cJCWuNOLwKo,Eligible,position attribution,B9,Alice (caption wording 'kunya da silva'); Atte Harjanne (caption wording),Climate; Physical/nuclear,position passage attributed to Atte Harjanne (caption wording)
+304,KLKie_vWfxE,Not eligible,speaker verification,,,,no speaker verified as a scientist
+305,qdEsUWw36PA,Eligible,named in coded passage,B7,Dr Ram Kumar Singh,Physical/nuclear,coding rationale names singh
+306,Ini3tXWM3Jo,Not eligible,speaker verification,,,,no speaker verified as a scientist
+307,Hm0z5ubPUeo,Not eligible,speaker verification,,,,no speaker verified as a scientist
+308,2h1K_WYLIr0,Eligible,sole speaker,B2,R. Scott Kemp,Physical/nuclear,every coded passage is by the only speaker
+309,3_2KvmfdUAw,Eligible,position attribution,B3,Ali (caption wording),Physical/nuclear,position passage attributed to Ali (caption wording)
+310,kuuKRRozDHc,Not eligible,speaker verification,,,,no speaker verified as a scientist
+311,dXqRVPbbiVg,Eligible,position attribution,B84,Dr Logan Mitchell,Climate,position passage attributed to Dr Logan Mitchell
+312,DwawZtcUZ80,Eligible,position attribution,B37,Nick Fitz Morris (caption wording),Other field,position passage attributed to Nick Fitz Morris (caption wording)
+313,0g0_sg98J8o,Not eligible,speaker verification,,,,no speaker verified as a scientist
+314,c1QmB5bW_WQ,Eligible,sole speaker,B1,Professor David Ruzic (caption wording 'ruzick'),Physical/nuclear,every coded passage is by the only speaker
+315,PZncrOwiTZg,Eligible,named in coded passage,B14,"Matt (caption wording 'Wles', 'Waples')",Other field,coding rationale names matt
+316,-4upY461OrM,Not eligible,speaker verification,,,,no speaker verified as a scientist
+317,xKX9mFtBuew,Eligible,named in coded passage,B33,Dr Nana Kwamena,Other field,coding rationale names kwamena
+318,Bo-JTg9-CDo,Eligible,sole speaker,B1,Elina,Physical/nuclear,every coded passage is by the only speaker
+319,6c_H69pj26s,Eligible,sole speaker,B6,Unnamed presenter,Physical/nuclear,every coded passage is by the only speaker
+320,afjYFxL9118,Not eligible,speaker verification,,,,no speaker verified as a scientist
