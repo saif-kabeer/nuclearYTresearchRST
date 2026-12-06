@@ -370,3 +370,22 @@ The 300-document corpus was coded before the protocol's full-review and speaker-
     - `prepare_replacements.py` builds `Replacement_Import/Replacement_Transcripts.rtf` and per-video block files (records numbered from 321) from `replacement_selection.csv`. That file is provisional for now and lists the 30 collected candidates.
   - Blocked: YouTube returned IpBlocked after the bulk page fetch. The rest are waiting to be collected.
   - Note: `collect_extension.py` needs Python 3.10 or later. Run it with `.venv/bin/python`, because the system python3 is 3.9.
+- **Phase 3–4, replacement batch 1 (6 December 2026).**
+  - Clips of 1 to 3 minutes are now allowed (researcher's decision), because the 3-minute pool held too few eligible videos.
+  - Thirty candidates (records 321–350) were coded to `Replacement_Import/CODING_BRIEF.md`. The results are in `Replacement_Import/coding/` (one `.psv` and one `.eligibility.txt` per video). Every file passes `check_coding.py`: field count, block ranges and allowed codes. Mismatched caption quotes come from ellipses or removed '[music]' markers.
+  - After review (`replacement_decisions.psv`), **23 are eligible**. Not eligible:
+    - 322: the chemist makes no sustainability claim.
+    - 324: unnamed narrator.
+    - 329: student given by first name only.
+    - 338: nuclear is peripheral to the lecture.
+    - 340: the political scientist makes no sustainability claim.
+    - 341: the panellist is a finance professional with an MBA.
+    - 342: space power only.
+  - 331 was changed to eligible: the speaker is a verified physician.
+  - Verified profiles for the new speakers are in `Replacement_Import/profiles_pending.psv`.
+- **Non-science field.** `build_disc.py` now gives Other-field speakers in law, philosophy, ethics or history their own group, "Non-science field" (12 people). `discipline_analysis.py` counts Other field as a scientist group, reads `Nuclear_Sustainability_Scientists_300.mqda`, uses only documents in that project, and has no "No scientist" column.
+- **MAXQDA rebuild (in progress).**
+  - `Speaker_Discipline_Sources/eligibility_variable.py` wrote `Eligibility_Variable.xlsx`.
+  - It was imported into a copy of the continuation project. 74 documents have eligible = 0 and 226 have eligible = 1.
+  - The 226 were activated for Home > Project from Activated Documents, to be saved as `Nuclear_Sustainability_Scientists_300.mqda`.
+  - The continuation project is unchanged.
