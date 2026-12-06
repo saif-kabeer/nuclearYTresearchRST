@@ -333,3 +333,20 @@ The 300-document corpus was coded before the protocol's full-review and speaker-
 - **Sizing.** Of the 192 documents, 104 have at least one named speaker (196 people to look up) and 88 have only unnamed speakers. 108 documents already have a scientist. The replacement pool has 1,146 candidates of at least 3 minutes inside the date window, not counting records 301-320.
 - **Phase 0.** Git tag `pre-scientist-rebuild` marks commit 39ebdbe. The new working project `Corpus_Continuation/November_17/Nuclear_Sustainability_Scientists_300.mqda` was created from that commit's file (300 documents, 16,590 codings, integrity check ok). `project_parts.py` now splits and joins the new file. `Nuclear_Sustainability_Continuation.mqda` stays unchanged as the audit trail.
 - **Phase 1 pilot (external profiles).** `build_disc.py` accepts a new confidence code `x` (External profile). Each such row needs an entry in `Speaker_Discipline_Sources/profiles.psv` (row, speaker, profile URL, the link between the profile and the video, degree or role, date), or the build stops. Of 8 named speakers looked up, 7 were verified: Edwards (mathematics PhD), Dorfman (energy policy research), Zerbo (geophysics), Nøland (energy conversion engineering) and Reindl (solar energy research) as Other field, and Makhijani (nuclear fusion engineering PhD) and Wolfson (physics PhD) as Physical/nuclear. Jonathan Cobb stays Field not stated because no source gives his degree. The rebuilt `Speaker_Disciplines.csv` keeps all 587 rows, and only those 7 rows changed.
+- **Phase 1 speaker verification (6 December 2026).** Batches 1-9 were committed and pushed one at a time. `profiles.psv` holds 94 external-profile rows. Each row has the profile URL, the link between the profile and the video, and the degree or role. An optional seventh column gives one person key across videos, so a channel host counts once. Results:
+  - Channel hosts were identified from the channel; their field comes from a verified profile:
+    - Tyler Folse (SP001), 20 videos;
+    - Robert B. Hayes, 10;
+    - Sabine Hossenfelder, 4;
+    - Ben Miles, 4;
+    - Rosie Barnes, 2;
+    - Kyle Hill;
+    - the AsapSCIENCE hosts;
+    - Chris Keefer as Decouple host, 2.
+  - Speakers were identified from video descriptions: Kathryn Huff (SP006), Hannah Ritchie, Michael Short, Leslie Dewan, Peter Lund, Jim Smith, Streit Cunningham, Rick Vilim, Tony Roulstone, Lynda Williams, Nana Kwamena, Jim Petrosky and Praveer Sinha. Dame Sue Ion was named on the Gresham College lecture page.
+  - The two lectures captioned only "PROFESSOR" (records 181 and 182) belong to R. Scott Kemp's MIT course 22.04J.
+  - Adi Paterson (SP014) is confirmed (PhD materials engineering, ANSTO CEO 2009-2020). His 6 rows are no longer provisional.
+  - Two researchers are stated in captions: the ANRF-funded team (record 130) and a UNIST PhD student (record 266).
+  - Not verified, because no source gives a degree: Jonathan Cobb was accepted on his R&D role; Lindsay Fyffe, John Harries, Sarah Lawley, Jesús Pineda, Osama Baig, Elinor Tuffnell, Glenn Weinreb, Prasad Kadambi, Jon Facemire, Paul Amico, Paul Stein, Lars van Dassen, Nicola Barber, James Krellenstein, Cindy Folkers, Rauli Partanen and Patrick Moore stay Field not stated. For Moore, the description does not show who speaks.
+  - **61 documents** still have no speaker in a scientist group or Other field. Their speakers are mostly narrators, journalists, hosts and politicians.
+- **Next:** Phase 2. For each of the 300 documents, check that a verified scientist discusses nuclear sustainability in their own words. Also check each Other-field person against the qualification rule (policy analysts and executives without a science or engineering degree do not count).
