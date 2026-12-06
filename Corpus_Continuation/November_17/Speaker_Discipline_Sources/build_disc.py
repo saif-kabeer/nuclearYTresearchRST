@@ -17,7 +17,7 @@ split=collections.defaultdict(list)
 for l in open(S+'/disc_split.txt'):
     i,n,d=l.rstrip('\n').split('|'); split[int(i)].append((n,d.split(' ',3)))
 SEC={73:'Biological/ecological',209:'Biological/ecological',238:'Other field',522:'Politician (role)'}
-REV={235,246,269,437,504,520}
+REV=set()  # SP014 (Adi Paterson) confirmed 6 Dec 2026: PhD materials engineering, University of Cape Town; ANSTO CEO 2009-2020 (https://uow.edu.au/media/2017/ansto-chief-honoured-for-contribution-to-australian-science-and-engineering.php)
 def norm(n):
     n=re.sub(r"\(.*?\)","",n); n=re.sub(r"^(Dr|Professor|Prof|Mr|Ms|Commissioner|Governor|Ambassador)\.? ","",n.strip())
     return n.strip().lower()

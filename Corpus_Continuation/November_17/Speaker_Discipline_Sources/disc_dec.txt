@@ -224,7 +224,7 @@
 232 N J
 233 O Y x energy systems research (postgraduate physics)
 234 P A s nuclear engineering
-235 P X v SP014 (provisional)
+235 P X v SP014
 236 N L
 237 N X
 238 P E s civil engineer with nuclear science masters
@@ -235,7 +235,7 @@
 243 N Y
 244 P K s physicist
 245 P A x engineering physics
-246 P X v SP014 (provisional)
+246 P X v SP014
 247 O H s physician
 248 O A r materials research (captions: researchers funded under an ANRF early career research scheme, on extreme materials)
 249 N V
@@ -258,7 +258,7 @@
 266 O A x environmental science; environmental radioactivity (PhD)
 267 O A x materials science and engineering (PhD)
 268 P E x nuclear engineering (PhD)
-269 P K v SP014 (provisional)
+269 P K v SP014
 270 SPLIT
 271 N X
 272 N L
@@ -426,7 +426,7 @@
 434 P X x nuclear engineering (BS)
 435 N J
 436 N J
-437 P X v SP014 (provisional)
+437 P X v SP014
 438 N J
 439 P A x nuclear science and engineering
 440 N U
@@ -493,7 +493,7 @@
 501 P E v SP001
 502 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
 503 N L
-504 P X v SP014 (provisional)
+504 P X v SP014
 505 P E v SP001
 506 P E v SP001
 507 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
@@ -509,7 +509,7 @@
 517 P E v SP001
 518 N J
 519 O A s geology (stated in records 24 and 261)
-520 P X v SP014 (provisional)
+520 P X v SP014
 521 N K
 522 C L s former meteorological institute researcher
 523 N K
