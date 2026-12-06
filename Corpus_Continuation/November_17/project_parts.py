@@ -1,12 +1,12 @@
 """Keep the MAXQDA working project under GitHub's 100 MB file limit.
 
-The working file, Nuclear_Sustainability_Continuation.mqda, must always be complete on disk.
+The working file, Nuclear_Sustainability_Scientists_300.mqda, must always be complete on disk.
 GitHub rejects files over 100 MB, so once the working file reaches 95 MB it is stored in
 the repository as two halves plus a checksum, and the full file is no longer tracked:
 
-    Nuclear_Sustainability_Continuation.mqda.part1
-    Nuclear_Sustainability_Continuation.mqda.part2
-    Nuclear_Sustainability_Continuation.mqda.sha256
+    Nuclear_Sustainability_Scientists_300.mqda.part1
+    Nuclear_Sustainability_Scientists_300.mqda.part2
+    Nuclear_Sustainability_Scientists_300.mqda.sha256
 
 Usage (run from this folder or anywhere):
     python project_parts.py join    # before working: rebuild the full .mqda from the parts
@@ -22,7 +22,7 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-FULL = HERE / 'Nuclear_Sustainability_Continuation.mqda'
+FULL = HERE / 'Nuclear_Sustainability_Scientists_300.mqda'
 PARTS = [FULL.with_name(FULL.name + '.part1'), FULL.with_name(FULL.name + '.part2')]
 SUM = FULL.with_name(FULL.name + '.sha256')
 LIMIT = 95 * 1024 * 1024

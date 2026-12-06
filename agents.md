@@ -2,11 +2,22 @@
 
 Read `progress.md` for the latest verified state and full progress history. Use `Corpus_Continuation/November_17/corpus_status.csv` for source availability and `Contextual_Review_Status.csv` in that folder for transcript review coverage.
 
-Continue in `Corpus_Continuation/November_17/Nuclear_Sustainability_Continuation.mqda`. Use MAXQDA's normal import and export workflows, preserve existing assignments and verify each import against its batch ledger. Record the results in `progress.md`.
+Continue in `Corpus_Continuation/November_17/Nuclear_Sustainability_Scientists_300.mqda`. Use MAXQDA's normal import and export workflows, preserve existing assignments and verify each import against its batch ledger. Record the results in `progress.md`.
+
+`Nuclear_Sustainability_Continuation.mqda` is the earlier 300-document project, coded before eligibility review. It is kept unchanged as the audit trail (git tag `pre-scientist-rebuild`). Do not edit it.
+
+## Eligibility (from 6 December 2026)
+
+The final corpus is 300 videos, each with at least one verified scientist who discusses nuclear sustainability in their own words: any dimension, evidence or justification passage, not only an overall verdict. Being present is not enough.
+
+- Scientist: a researcher, or an engineer with a scientific or nuclear degree or role. Regulators and communicators count only with a science or engineering qualification. All fields count (Physical/nuclear, Climate, Biological/ecological, Interdisciplinary, Other field), but each Other-field person is checked against this rule.
+- Verification: the field must be stated in the captions or proven by an external profile (institutional page, ORCID, Google Scholar or publication record) whose URL is recorded. A profile counts only with a second link to the video (an affiliation in the captions, the description or an event page). Garbled caption names make same-name matches unsafe.
+- Identity of an unnamed speaker may come from the video description or the channel's About page. The field never comes from the channel or the title.
+- New videos must be at least 3 minutes long, uploaded 2021-01-01 to 2026-10-17, in English. Eligibility is never weakened to reach 300.
 
 ## Working file and the two-part copy on GitHub
 
-The working file `Nuclear_Sustainability_Continuation.mqda` must always be complete on disk; it holds everything. GitHub rejects files over 100 MB, so once it reaches 95 MB it is stored in the repository as two halves (`Nuclear_Sustainability_Continuation.mqda.part1` and `.part2`) with a checksum file (`.mqda.sha256`), and the full file is git-ignored.
+The working file `Nuclear_Sustainability_Scientists_300.mqda` must always be complete on disk; it holds everything. GitHub rejects files over 100 MB, so once it reaches 95 MB it is stored in the repository as two halves (`Nuclear_Sustainability_Scientists_300.mqda.part1` and `.part2`) with a checksum file (`.mqda.sha256`), and the full file is git-ignored.
 
 - Before working, from `Corpus_Continuation/November_17`, run `python project_parts.py join`. It rebuilds the full working file from the two parts after a fresh clone or pull and verifies the checksum. If the parts are absent the file is still tracked whole and nothing is needed. It refuses to overwrite a working file that differs from the parts, because that file may hold newer work.
 - After working and before committing, run `python project_parts.py split`. Below 95 MB it does nothing; at 95 MB or more it refreshes both parts and the checksum and stages them. Commit and push the parts, never the full file.
@@ -37,7 +48,7 @@ Speaker attributions live in `Corpus_Continuation/November_17/Speaker_Affiliatio
 
 ## Speaker disciplines
 
-Discipline is recorded per speaker in `Corpus_Continuation/November_17/Speaker_Disciplines.csv`. The groups are Physical/nuclear, Climate, Biological/ecological, Interdisciplinary, Other field and Field not stated. Assign a group only when the field is stated in the captions or introduction, implied by a stated role (confidence "Field implied by role"), or taken from a verified profile in `speakers_snapshot.json`. Never use the channel or the title. Change decisions in `Speaker_Discipline_Sources/disc_dec.txt` (index = row of `Speaker_Affiliations.csv`, 0-based) or `disc_split.txt`, then rebuild with `build_disc.py`. Count unique persons with `person_key`, not rows. Document-level variables (`spk_*` counts of unique speakers per group and `scientist_groups_present`) are imported from `Discipline_Document_Variables.xlsx`; MAXQDA imports variables only from .xlsx, .xls or .sav. It writes variable values to `sys_Values` (TopicID 5) only when the project is closed, so switch projects before verifying. Re-importing does not update documents outside a document group; correct those in the Data Editor. Rebuild the analysis and variable files with `python3 Speaker_Discipline_Sources/discipline_analysis.py`.
+Discipline is recorded per speaker in `Corpus_Continuation/November_17/Speaker_Disciplines.csv`. The groups are Physical/nuclear, Climate, Biological/ecological, Interdisciplinary, Other field and Field not stated. Assign a group only when the field is stated in the captions or introduction, implied by a stated role (confidence "Field implied by role"), taken from a verified profile in `speakers_snapshot.json`, or proven by an external profile as set out under Eligibility. Never use the channel or the title as evidence of field. Change decisions in `Speaker_Discipline_Sources/disc_dec.txt` (index = row of `Speaker_Affiliations.csv`, 0-based) or `disc_split.txt`, then rebuild with `build_disc.py`. Count unique persons with `person_key`, not rows. Document-level variables (`spk_*` counts of unique speakers per group and `scientist_groups_present`) are imported from `Discipline_Document_Variables.xlsx`; MAXQDA imports variables only from .xlsx, .xls or .sav. It writes variable values to `sys_Values` (TopicID 5) only when the project is closed, so switch projects before verifying. Re-importing does not update documents outside a document group; correct those in the Data Editor. Rebuild the analysis and variable files with `python3 Speaker_Discipline_Sources/discipline_analysis.py`.
 
 ## MAXQDA analysis exports
 
