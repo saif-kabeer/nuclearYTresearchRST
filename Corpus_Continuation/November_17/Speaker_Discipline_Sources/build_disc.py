@@ -4,7 +4,7 @@ rows=list(csv.DictReader(open('Speaker_Affiliations.csv')))
 G={'P':'Physical/nuclear','C':'Climate','B':'Biological/ecological','I':'Interdisciplinary','O':'Other field','N':'Field not stated'}
 R={'A':'Academic/researcher','E':'Engineer/technical practitioner','H':'Physician/health','S':'Science communicator','G':'Official/regulator','X':'Industry/executive','V':'Advocate/activist','J':'Host/journalist/presenter','L':'Politician','T':'Student','U':'Unidentified','K':'Professional body','Y':'Policy analyst/think tank','W':'Legal professional'}
 C={'v':'Verified profile','s':'Field stated','r':'Field implied by role','x':'External profile','':'Not applicable'}
-# External profiles (confidence x): row|speaker|profile_url|video_link|degree_or_role|verified_on
+# External profiles (confidence x): row|speaker|profile_url|video_link|degree_or_role|verified_on[|person_key]
 PROF={}
 for l in open(S+'/profiles.psv'):
     if l.strip() and not l.startswith('#'):
@@ -37,7 +37,8 @@ for i,r in enumerate(rows):
         if not key:
             unnamed=re.match(r'(unnamed|unidentified|host|two |moderators|committee|orn|keepers|chair|bloomberg|cnbc)',nn)
             key=ALIAS.get(nn) or (f'row{i}:{nn}' if unnamed or not nn or len(nn.split())<2 else nn)
-        pr=PROF.get((i,name),['','','',''])
+        pr=(PROF.get((i,name),[])+['']*5)[:5]
+        if pr[4]: key=pr[4]  # same person across videos (profiles.psv column 7)
         if c=='x' and not (pr[0] and pr[1]): sys.exit(f'row {i} {name}: confidence x needs profile_url and video_link in profiles.psv')
         o=dict(r); o['speaker_entry']=name
         o.update(profile_url=pr[0],video_link=pr[1],degree_or_role=pr[2],verified_on=pr[3])

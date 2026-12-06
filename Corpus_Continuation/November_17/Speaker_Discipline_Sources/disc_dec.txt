@@ -21,7 +21,7 @@
 25 N L
 26 N G
 28 O A s geology
-29 N G
+29 P G v SP006; identity from the video description, which names Dr Kathryn Huff
 30 N J
 31 N J
 32 P G r atomic energy commission leadership
@@ -267,7 +267,7 @@
 275 N Y
 276 N X
 277 N J
-278 N U
+278 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
 279 N J
 280 N J
 281 N U
@@ -290,11 +290,11 @@
 298 N U
 299 P X x nuclear reactor safety and design research (postdoctoral, UC Berkeley)
 300 O G x geology (PhD)
-301 N U
+301 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
 302 P X s nuclear engineering MPhil (stated in record 137)
 303 N A
 304 N J
-305 N U
+305 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
 306 SPLIT
 307 N X
 308 N X
@@ -311,7 +311,7 @@
 319 N X
 320 N X
 321 N X
-322 N U
+322 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
 323 N J
 324 N J
 325 N J
@@ -368,7 +368,7 @@
 376 P T s nuclear science and engineering
 377 N U
 378 N J
-379 N U
+379 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
 380 N J
 381 P E r head of engineering at a reactor developer
 382 N X
@@ -483,23 +483,23 @@
 491 P X s nuclear engineering MPhil (stated in record 137)
 492 N J
 493 N A
-494 N J
-495 N J
+494 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
+495 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
 496 N J
-497 N J
-498 N J
-499 N J
+497 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
+498 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
+499 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
 500 P E v SP001
 501 P E v SP001
-502 N J
+502 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
 503 N L
 504 P X v SP014 (provisional)
 505 P E v SP001
 506 P E v SP001
-507 N J
-508 N J
-509 N J
-510 N U
+507 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
+508 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
+509 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
+510 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
 511 N X
 512 N Y
 513 N U
@@ -558,3 +558,8 @@
 566 N K
 567 N G
 568 O G s formerly an economist
+0 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
+6 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
+12 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
+14 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
+27 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
