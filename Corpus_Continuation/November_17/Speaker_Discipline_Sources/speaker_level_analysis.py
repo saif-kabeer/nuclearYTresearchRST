@@ -25,10 +25,12 @@ COLS = [('Physical/nuclear', {'Physical/nuclear'}), ('Climate or bio/eco', {'Cli
         ('Interdisciplinary', {'Interdisciplinary'}), ('Other field', {'Other field'}), ('Field not stated', {'Field not stated'})]
 
 rows = []  # (batch, record, first, last, codes)
+in_project = {r['Document name'].split('_')[0].lstrip('0') for r in csv.DictReader(open('Discipline_Document_Variables.txt', encoding='utf-8-sig'), delimiter='\t')}
 for f in sorted(glob.glob('Contextual_Review_*/decisions.psv'), key=lambda x: int(x.split('_')[-1].split('/')[0])):
     for l in open(f):
         if l.startswith('#') or not l.strip(): continue
         p = l.rstrip('\n').split('|')
+        if p[0] not in in_project: continue   # record not in the scientist-only project
         rows.append((f.split('/')[0], p[0], p[1], p[2], set(p[3].split())))
 
 # ---- View A

@@ -77,7 +77,7 @@ for l in open('Speaker_Discipline_Sources/position_attribution.txt'):
     if l.startswith('#') or not l.strip(): continue
     r, first, idx, method, note = l.rstrip('\n').split('|')
     manual[(r, first)] = (idx, method, note)
-segs = []
+segs = []; unattributed = []
 for f in sorted(glob.glob('Contextual_Review_*/decisions.psv'), key=lambda x: int(x.split('_')[-1].split('/')[0])):
     for l in open(f):
         if l.startswith('#') or not l.strip(): continue
@@ -85,6 +85,7 @@ for f in sorted(glob.glob('Contextual_Review_*/decisions.psv'), key=lambda x: in
         for k, v in PC.items():
             if k not in p[3].split(): continue
             r = p[0]; cands = byrec[r]
+            if r not in rec2doc: continue   # record not in the scientist-only project
             hits = [o for o in cands if any(re.search(r'\b' + re.escape(t) + r'\b', p[4]) for t in toks(o['speaker_entry']))]
             if (r, p[1]) in manual:
                 idx, method, note = manual[(r, p[1])]
@@ -94,12 +95,14 @@ for f in sorted(glob.glob('Contextual_Review_*/decisions.psv'), key=lambda x: in
             elif len(hits) == 1:
                 who, method, note = hits, 'named', 'speaker named in the coding rationale'
             else:
-                raise SystemExit(f'unattributed {r} {p[1]}')
+                unattributed.append(f'{r}|{p[1]}|{p[4][:110]}'); continue
             segs.append(dict(batch=f.split('/')[0], shortlist_no=r, document_name=rec2doc[r], first=p[1], last=p[2], position=v,
                              speaker='; '.join(o['speaker_entry'] for o in who) or 'Unresolved',
                              discipline_group='; '.join(sorted({o['discipline_group'] for o in who})) or 'Unresolved',
                              role_type='; '.join(sorted({o['role_type'] for o in who})),
                              person_key='; '.join(o['person_key'] for o in who), method=method, note=note, rationale=p[4]))
+if unattributed:
+    raise SystemExit('unattributed position segments:\n' + '\n'.join(unattributed))
 with open('Position_Speaker_Attribution.csv', 'w', newline='') as f:
     w = csv.DictWriter(f, fieldnames=list(segs[0]), lineterminator='\n'); w.writeheader(); w.writerows(segs)
 

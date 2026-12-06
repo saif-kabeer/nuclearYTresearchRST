@@ -8,23 +8,26 @@ A document counts in a group if at least one speaker in it belongs to that group
 
 | Group | Documents | With any position | Sustainable | Unsustainable | Conditional sustainability | Unclear or mixed |
 |---|---|---|---|---|---|---|
-| Physical/nuclear | 91 | 51 | 42 | 3 | 8 | 3 |
-| Climate | 8 | 5 | 1 | 4 | 1 | 1 |
-| Biological/ecological | 4 | 4 | 3 | 1 | 0 | 0 |
+| Physical/nuclear | 172 | 70 | 53 | 7 | 12 | 5 |
+| Climate | 9 | 6 | 2 | 4 | 1 | 1 |
+| Biological/ecological | 5 | 4 | 3 | 1 | 0 | 0 |
 | Interdisciplinary | 7 | 4 | 1 | 4 | 0 | 0 |
-| Other field | 38 | 20 | 9 | 8 | 4 | 3 |
-| Field not stated | 255 | 100 | 68 | 23 | 13 | 6 |
-| All documents | 300 | 119 | 81 | 25 | 17 | 8 |
+| Other field | 74 | 30 | 16 | 7 | 8 | 3 |
+| Non-science field | 2 | 2 | 1 | 0 | 1 | 1 |
+| Field not stated | 125 | 72 | 46 | 18 | 13 | 5 |
+| All documents | 249 | 107 | 71 | 21 | 20 | 8 |
 
 By `scientist_groups_present` (the MAXQDA document variable):
 
 | scientist_groups_present | Documents | With any position | Sustainable | Unsustainable | Conditional sustainability | Unclear or mixed |
 |---|---|---|---|---|---|---|
-| None | 192 | 56 | 35 | 13 | 8 | 4 |
-| Physical/nuclear | 89 | 50 | 41 | 3 | 8 | 3 |
-| Climate | 7 | 4 | 0 | 4 | 1 | 1 |
+| Physical/nuclear | 156 | 64 | 49 | 6 | 11 | 4 |
+| Other field | 58 | 24 | 13 | 5 | 7 | 2 |
+| Physical/nuclear; Other field | 14 | 5 | 3 | 1 | 1 | 1 |
 | Interdisciplinary | 6 | 4 | 1 | 4 | 0 | 0 |
-| Biological/ecological | 4 | 4 | 3 | 1 | 0 | 0 |
+| Climate | 6 | 4 | 1 | 3 | 1 | 1 |
+| Biological/ecological | 5 | 4 | 3 | 1 | 0 | 0 |
+| Climate; Other field | 2 | 1 | 0 | 1 | 0 | 0 |
 | Physical/nuclear; Interdisciplinary | 1 | 0 | 0 | 0 | 0 | 0 |
 | Physical/nuclear; Climate | 1 | 1 | 1 | 0 | 0 | 0 |
 
@@ -32,106 +35,123 @@ By `scientist_groups_present` (the MAXQDA document variable):
 
 Percentage of documents in each group that contain the code at least once.
 
-| Code | Physical/nuclear (n=91) | Climate or Biological/ecological (n=12) | Interdisciplinary (n=7) | No scientist group (n=192) |
+| Code | Physical/nuclear (n=172) | Climate or Biological/ecological (n=14) | Interdisciplinary (n=7) | Other field (n=74) |
 |---|---|---|---|---|
-| Authorization | 90% | 92% | 100% | 61% |
-| Biodiversity and ecosystems | 37% | 75% | 86% | 31% |
-| Economic viability | 87% | 75% | 100% | 69% |
-| Empirical observations and experiments | 63% | 50% | 71% | 47% |
-| Energy security and resilience | 74% | 67% | 100% | 48% |
-| Justice and intergenerational impacts | 55% | 67% | 100% | 45% |
-| Low-carbon electricity | 76% | 92% | 100% | 62% |
-| Models and scenarios | 62% | 67% | 57% | 46% |
-| Moral evaluation | 41% | 75% | 71% | 35% |
-| Mythopoesis | 43% | 67% | 43% | 38% |
-| Professional experience | 56% | 42% | 57% | 36% |
-| Published studies and assessments | 69% | 67% | 100% | 43% |
-| Radioactive waste | 67% | 50% | 100% | 56% |
-| Rationalization | 46% | 67% | 43% | 78% |
-| Reliability | 66% | 83% | 57% | 45% |
-| Safety and health | 90% | 75% | 100% | 81% |
-| Standards of evidence and disciplinary boundaries | 64% | 58% | 43% | 54% |
-| Statistics and quantitative comparisons | 87% | 92% | 100% | 74% |
-| Uncertainty and limitations | 69% | 67% | 86% | 64% |
-| Water and resource use | 58% | 92% | 86% | 55% |
+| Authorization | 72% | 93% | 100% | 82% |
+| Biodiversity and ecosystems | 30% | 79% | 86% | 36% |
+| Economic viability | 76% | 79% | 100% | 84% |
+| Empirical observations and experiments | 55% | 43% | 71% | 64% |
+| Energy security and resilience | 61% | 64% | 100% | 69% |
+| Justice and intergenerational impacts | 47% | 71% | 100% | 58% |
+| Low-carbon electricity | 66% | 93% | 100% | 72% |
+| Models and scenarios | 55% | 71% | 57% | 55% |
+| Moral evaluation | 34% | 79% | 71% | 43% |
+| Mythopoesis | 40% | 71% | 43% | 45% |
+| Professional experience | 47% | 43% | 57% | 49% |
+| Published studies and assessments | 55% | 64% | 100% | 73% |
+| Radioactive waste | 60% | 50% | 100% | 70% |
+| Rationalization | 66% | 71% | 43% | 69% |
+| Reliability | 51% | 86% | 57% | 61% |
+| Safety and health | 86% | 79% | 100% | 86% |
+| Standards of evidence and disciplinary boundaries | 59% | 57% | 43% | 61% |
+| Statistics and quantitative comparisons | 80% | 93% | 100% | 86% |
+| Uncertainty and limitations | 66% | 71% | 86% | 72% |
+| Water and resource use | 51% | 93% | 86% | 69% |
 
 Codes overlapping position-coded segments (percentage of position segments that overlap the code at least once):
 
-| Code | Sustainable (n=157) | Unsustainable (n=61) | Conditional sustainability (n=22) | Unclear or mixed (n=10) |
+| Code | Sustainable (n=141) | Unsustainable (n=52) | Conditional sustainability (n=25) | Unclear or mixed (n=10) |
 |---|---|---|---|---|
-| Authorization | 34% | 31% | 45% | 10% |
-| Biodiversity and ecosystems | 16% | 8% | 0% | 10% |
-| Economic viability | 45% | 57% | 59% | 30% |
-| Empirical observations and experiments | 13% | 3% | 5% | 10% |
-| Energy security and resilience | 28% | 30% | 18% | 10% |
-| Justice and intergenerational impacts | 20% | 30% | 14% | 10% |
-| Low-carbon electricity | 72% | 75% | 50% | 70% |
-| Models and scenarios | 19% | 8% | 18% | 0% |
-| Moral evaluation | 12% | 21% | 9% | 10% |
-| Mythopoesis | 14% | 3% | 5% | 0% |
-| Professional experience | 4% | 5% | 0% | 0% |
-| Published studies and assessments | 21% | 15% | 27% | 10% |
-| Radioactive waste | 12% | 39% | 41% | 30% |
-| Rationalization | 17% | 15% | 14% | 70% |
-| Reliability | 41% | 7% | 23% | 10% |
-| Safety and health | 29% | 30% | 50% | 50% |
-| Standards of evidence and disciplinary boundaries | 13% | 10% | 5% | 20% |
-| Statistics and quantitative comparisons | 24% | 23% | 18% | 30% |
-| Uncertainty and limitations | 6% | 15% | 27% | 20% |
-| Water and resource use | 24% | 26% | 14% | 20% |
+| Authorization | 32% | 31% | 36% | 10% |
+| Biodiversity and ecosystems | 16% | 10% | 0% | 10% |
+| Economic viability | 46% | 56% | 68% | 30% |
+| Empirical observations and experiments | 14% | 4% | 4% | 10% |
+| Energy security and resilience | 29% | 29% | 20% | 10% |
+| Justice and intergenerational impacts | 22% | 33% | 8% | 10% |
+| Low-carbon electricity | 72% | 73% | 48% | 70% |
+| Models and scenarios | 21% | 6% | 20% | 0% |
+| Moral evaluation | 12% | 17% | 8% | 10% |
+| Mythopoesis | 12% | 4% | 16% | 0% |
+| Professional experience | 4% | 6% | 0% | 0% |
+| Published studies and assessments | 23% | 12% | 24% | 10% |
+| Radioactive waste | 12% | 35% | 36% | 30% |
+| Rationalization | 14% | 13% | 16% | 70% |
+| Reliability | 44% | 8% | 20% | 10% |
+| Safety and health | 27% | 25% | 56% | 50% |
+| Standards of evidence and disciplinary boundaries | 13% | 12% | 4% | 20% |
+| Statistics and quantitative comparisons | 26% | 25% | 16% | 30% |
+| Uncertainty and limitations | 6% | 13% | 28% | 20% |
+| Water and resource use | 25% | 27% | 16% | 20% |
 
 ## 3. Speaker discipline review
 
 | Group | Unique persons | Records |
 |---|---|---|
-| Physical/nuclear | 71 | 91 |
-| Climate | 6 | 8 |
-| Biological/ecological | 6 | 4 |
+| Physical/nuclear | 106 | 175 |
+| Climate | 7 | 9 |
+| Biological/ecological | 7 | 5 |
 | Interdisciplinary | 4 | 7 |
-| Other field | 46 | 38 |
-| Field not stated | 390 | 255 |
+| Other field | 70 | 77 |
+| Non-science field | 12 | 9 |
+| Field not stated | 325 | 195 |
 
-6 rows still need review: record 123 Dr Adi Paterson (caption wording 'Dr ad Patterson') (SP014 (provisional)); record 128 Dr Adi Paterson (caption wording 'Dr ad Patterson') (SP014 (provisional)); record 144 Adi Paterson (caption wording 'Eddie Patterson') (SP014 (provisional)); record 249 Dr Adi Paterson (caption wording 'Addie Patterson') (SP014 (provisional)); record 288 Dr Adi Paterson (caption wording 'Dr Patterson') (SP014 (provisional)); record 302 Dr Adi Paterson (caption wording) (SP014 (provisional)).
+0 rows still need review: .
 
 ## 4. Position segments attributed to speakers
 
-254 position decisions (from the coding decision files) were attributed: named 84, single 68, role 60, context 27, unresolved 13, multi 2. Methods: single = the only listed speaker; named = the rationale names the speaker; role = the rationale describes the speaker by a role that matches one listed speaker; context = the captions before the segment introduce or address the speaker; multi = several speakers share the segment; unresolved = not settled from captions. Role and context attributions are proposals for human checking.
+232 position decisions (from the coding decision files) were attributed: named 85, role 55, single 54, context 25, unresolved 11, multi 2. Methods: single = the only listed speaker; named = the rationale names the speaker; role = the rationale describes the speaker by a role that matches one listed speaker; context = the captions before the segment introduce or address the speaker; multi = several speakers share the segment; unresolved = not settled from captions. Role and context attributions are proposals for human checking.
 
 Segments by the attributed speaker's discipline group, with the number of different speakers in brackets:
 
 | Speaker group | Segments | Sustainable | Unsustainable | Conditional sustainability | Unclear or mixed |
 |---|---|---|---|---|---|
-| Physical/nuclear | 74 | 61 (29) | 4 (1) | 6 (6) | 3 (2) |
+| Physical/nuclear | 104 | 78 (36) | 8 (4) | 12 (10) | 6 (4) |
 | Climate | 8 | 3 (1) | 4 (1) | 1 (1) | 0 (0) |
 | Biological/ecological | 6 | 3 (3) | 3 (1) | 0 (0) | 0 (0) |
 | Interdisciplinary | 7 | 0 (0) | 7 (2) | 0 (0) | 0 (0) |
-| Other field | 22 | 9 (5) | 7 (3) | 4 (4) | 2 (2) |
-| Field not stated | 125 | 82 (54) | 29 (19) | 8 (7) | 6 (4) |
-| Unresolved | 13 | 5 (0) | 6 (0) | 2 (0) | 0 (0) |
+| Other field | 39 | 24 (10) | 7 (5) | 6 (6) | 2 (2) |
+| Non-science field | 2 | 1 (1) | 0 (0) | 1 (1) | 0 (0) |
+| Field not stated | 56 | 31 (26) | 18 (13) | 4 (4) | 3 (2) |
+| Unresolved | 11 | 5 (0) | 4 (0) | 2 (0) | 0 (0) |
 
 Segments attributed to speakers in the scientist groups:
 
 | Record | Stamp | Position | Speaker | Group | Method |
 |---|---|---|---|---|---|
+| 164 | 49:29 | Sustainable | Unnamed lecturer | Physical/nuclear | single |
 | 232 | 42:29 | Sustainable | Rishi Kumar Sharma | Physical/nuclear | context |
 | 208 | 43:29 | Sustainable | Assil Halimi | Physical/nuclear | context |
 | 208 | 54:51 | Sustainable | Assil Halimi | Physical/nuclear | context |
+| 257 | 28:35 | Unsustainable | Dr Edwin Lyman | Physical/nuclear | named |
+| 223 | 5:28 | Sustainable | Bret Kugelmass | Other field | context |
 | 206 | 10:56 | Unsustainable | M. V. Ramana | Interdisciplinary | context |
 | 275 | 2:46 | Sustainable | Mark Nelson | Physical/nuclear | role |
 | 154 | 20:25 | Sustainable | Katie Huff | Physical/nuclear | context |
+| 236 | 42:05 | Sustainable | Adam Stein | Physical/nuclear | context |
 | 212 | 6:35 | Sustainable | Paul (caption wording) | Physical/nuclear | context |
 | 144 | 6:05 | Sustainable | Adi Paterson (caption wording 'Eddie Patterson') | Physical/nuclear | context |
+| 127 | B2 | Unsustainable | Unnamed speaker | Physical/nuclear | single |
 | 85 | B1 | Unsustainable | Mark Jacobson | Climate | single |
 | 85 | B9 | Unsustainable | Mark Jacobson | Climate | single |
 | 15 | B4 | Conditional sustainability | Elizabeth Sooby | Physical/nuclear | single |
+| 6 | B15 | Sustainable | Unidentified commentator | Physical/nuclear | single |
 | 108 | B3 | Sustainable | Dr Pamela Jones | Biological/ecological | role |
 | 80 | B1 | Sustainable | Nigel Marks | Physical/nuclear | single |
+| 25 | B1 | Sustainable | Unnamed official | Physical/nuclear | single |
 | 87 | B1 | Sustainable | Barry Brook | Biological/ecological | role |
 | 128 | B1 | Sustainable | Dr Adi Paterson (caption wording 'Dr ad Patterson') | Physical/nuclear | single |
 | 126 | B1 | Sustainable | Dr John Harry (caption wording) | Physical/nuclear | role |
+| 40 | B1 | Sustainable | Aidan Morrison (captions 'Aiden Morrison') | Other field | single |
+| 40 | B9 | Sustainable | Aidan Morrison (captions 'Aiden Morrison') | Other field | single |
 | 42 | B15 | Conditional sustainability | Unnamed professor | Physical/nuclear | single |
 | 39 | B1 | Sustainable | Unnamed speaker | Physical/nuclear | single |
+| 106 | B7 | Conditional sustainability | Daniel Kammen | Other field | role |
+| 55 | B1 | Sustainable | Jonas Kristiansen Nøland (captions 'Yas Christian nand') | Other field | single |
+| 55 | B8 | Sustainable | Jonas Kristiansen Nøland (captions 'Yas Christian nand') | Other field | single |
 | 117 | B10 | Sustainable | Richard (host); Gillam Sanchez (caption wording) | Field not stated; Physical/nuclear | multi |
+| 67 | B2 | Unsustainable | Arjun Makhijani | Physical/nuclear | role |
+| 67 | B10 | Unsustainable | Arjun Makhijani | Physical/nuclear | role |
+| 77 | B1 | Sustainable | Unnamed speaker | Physical/nuclear | single |
 | 27 | B11 | Sustainable | Dr Katy Huff | Physical/nuclear | context |
 | 5 | B9 | Sustainable | Elena (caption wording) | Physical/nuclear | single |
 | 5 | B11 | Unclear or mixed | Elena (caption wording) | Physical/nuclear | single |
@@ -139,15 +159,20 @@ Segments attributed to speakers in the scientist groups:
 | 51 | B15 | Conditional sustainability | Professor Hans Fynbo | Physical/nuclear | single |
 | 17 | B1 | Sustainable | Tim Gregory | Physical/nuclear | single |
 | 17 | B22 | Sustainable | Tim Gregory | Physical/nuclear | single |
+| 59 | B55 | Sustainable | Unnamed science communicator | Other field | single |
 | 116 | B26 | Sustainable | Professor Ram Prasad Prajapati; Professor Suraj Kumar Sinha | Physical/nuclear | multi |
 | 20 | B33 | Sustainable | Daniel Speyer (captions 'Daniel Spire') | Physical/nuclear | single |
+| 24 | B1 | Sustainable | Professor Ian Plimer (captions 'Ian pler') | Other field | single |
 | 99 | B27 | Sustainable | Mark Nelson | Physical/nuclear | role |
 | 35 | B37 | Sustainable | Tyler Folse (captions 'Tyler Folz') | Physical/nuclear | single |
+| 97 | B43 | Conditional sustainability | Dr Yakob (caption wording) | Other field | single |
 | 14 | B55 | Sustainable | Tyler Folse (captions 'Tyler Foote') | Physical/nuclear | single |
+| 29 | B32 | Unsustainable | Paul Dorfman | Other field | role |
 | 13 | B36 | Conditional sustainability | Tyler Folse (captions 'Tyler folz') | Physical/nuclear | single |
 | 53 | B11 | Sustainable | Jennifer Ajaneda (caption wording) | Physical/nuclear | single |
 | 53 | B18 | Sustainable | Jennifer Ajaneda (caption wording) | Physical/nuclear | single |
 | 53 | B63 | Sustainable | Jennifer Ajaneda (caption wording) | Physical/nuclear | single |
+| 105 | B41 | Sustainable | Jim Petroski | Physical/nuclear | role |
 | 33 | B34 | Sustainable | Anand (captions) | Physical/nuclear | context |
 | 33 | B38 | Sustainable | Anand (captions) | Physical/nuclear | context |
 | 43 | B47 | Sustainable | Guido (first name only) | Biological/ecological | role |
@@ -159,6 +184,8 @@ Segments attributed to speakers in the scientist groups:
 | 46 | B74 | Sustainable | Alex Wheeler | Physical/nuclear | role |
 | 48 | B4 | Unsustainable | Dr Ian Fairlie (captions 'fairley') | Interdisciplinary | context |
 | 48 | B18 | Unsustainable | Dr Ian Fairlie (captions 'fairley') | Interdisciplinary | context |
+| 36 | B95 | Sustainable | Dr Lassina Zerbo (captions 'Talasina Zarbo') | Other field | single |
+| 36 | B250 | Sustainable | Dr Lassina Zerbo (captions 'Talasina Zarbo') | Other field | single |
 | 103 | B107 | Sustainable | Dr Tim Gregory | Physical/nuclear | role |
 | 72 | B1 | Sustainable | Dr Katy Huff | Physical/nuclear | role |
 | 37 | B78 | Unsustainable | Dr Ramana | Interdisciplinary | context |
@@ -175,16 +202,32 @@ Segments attributed to speakers in the scientist groups:
 | 31 | B106 | Sustainable | Professor Anil Kakodkar (captions 'Kakutkar') | Physical/nuclear | role |
 | 119 | B47 | Unsustainable | M. V. Ramana | Interdisciplinary | named |
 | 119 | B63 | Unsustainable | M. V. Ramana | Interdisciplinary | named |
+| 78 | B96 | Unclear or mixed | Richard Wolfson | Physical/nuclear | named |
+| 78 | B121 | Unclear or mixed | Richard Wolfson | Physical/nuclear | named |
 | 102 | B29 | Unsustainable | Dr Sandra Steingraber | Biological/ecological | named |
 | 102 | B32 | Unsustainable | Dr Sandra Steingraber | Biological/ecological | named |
 | 102 | B35 | Unsustainable | Dr Sandra Steingraber | Biological/ecological | named |
+| 111 | B63 | Unclear or mixed | Professor Anura Wijayapala | Other field | named |
+| 111 | B68 | Conditional sustainability | Professor Anura Wijayapala | Other field | named |
 | 120 | B15 | Sustainable | Kelvin Kemm (caption wording) | Physical/nuclear | named |
 | 120 | B24 | Sustainable | Kelvin Kemm (caption wording) | Physical/nuclear | named |
 | 120 | B91 | Sustainable | Kelvin Kemm (caption wording) | Physical/nuclear | named |
 | 120 | B100 | Sustainable | Kelvin Kemm (caption wording) | Physical/nuclear | named |
 | 120 | B111 | Sustainable | Kelvin Kemm (caption wording) | Physical/nuclear | named |
+| 96 | B3 | Sustainable | Dr Adam Stein | Physical/nuclear | single |
+| 8 | B6 | Sustainable | Dr Chris Keefer | Other field | named |
+| 8 | B12 | Unsustainable | Dr Gordon Edwards | Other field | named |
+| 8 | B63 | Sustainable | Dr Gordon Edwards | Other field | named |
+| 8 | B171 | Unsustainable | Dr Gordon Edwards | Other field | named |
+| 47 | B6 | Unclear or mixed | Professor Rafaela Hillerbrand (captions 'hillaband') | Other field | named |
 | 47 | B18 | Conditional sustainability | Dr Walter Tromm (captions 'thomas balter', addressed as 'walter') | Physical/nuclear | named |
 | 47 | B26 | Conditional sustainability | Professor Eberhard Umbach (captions 'eberhard umar') | Physical/nuclear | named |
+| 91 | B48 | Unsustainable | Dr Tracy Glynn | Other field | named |
+| 91 | B88 | Unsustainable | Dr Tracy Glynn | Other field | named |
+| 66 | B6 | Sustainable | Heather Hoff | Other field | named |
+| 66 | B15 | Sustainable | Heather Hoff | Other field | named |
+| 66 | B78 | Sustainable | Dr Joanne Lackenby | Physical/nuclear | named |
+| 66 | B79 | Sustainable | Heather Hoff | Other field | named |
 | 101 | B9 | Sustainable | Christine King | Physical/nuclear | named |
 | 69 | B57 | Unsustainable | Amory Lovins (captions 'anne-marie levins') | Physical/nuclear | context |
 | 69 | B69 | Unsustainable | Amory Lovins (captions 'anne-marie levins') | Physical/nuclear | context |
@@ -192,21 +235,52 @@ Segments attributed to speakers in the scientist groups:
 | 69 | B75 | Unsustainable | Amory Lovins (captions 'anne-marie levins') | Physical/nuclear | context |
 | 124 | B27 | Sustainable | Rob Parker | Physical/nuclear | named |
 | 124 | B42 | Sustainable | Rob Parker | Physical/nuclear | named |
+| 57 | B83 | Conditional sustainability | Olena Lapenko | Other field | named |
+| 63 | B11 | Sustainable | Chris | Other field | named |
+| 63 | B43 | Sustainable | Chris | Other field | named |
+| 63 | B65 | Sustainable | Chris | Other field | named |
+| 121 | B3 | Sustainable | Aidan Morrison | Other field | named |
+| 121 | B5 | Sustainable | Aidan Morrison | Other field | named |
+| 121 | B404 | Sustainable | Aidan Morrison | Other field | named |
+| 44 | B15 | Sustainable | Tim (first name only; author of 'Going Nuclear') | Physical/nuclear | single |
+| 44 | B24 | Sustainable | Tim (first name only; author of 'Going Nuclear') | Physical/nuclear | single |
+| 44 | B61 | Sustainable | Tim (first name only; author of 'Going Nuclear') | Physical/nuclear | single |
+| 44 | B124 | Sustainable | Tim (first name only; author of 'Going Nuclear') | Physical/nuclear | single |
+| 44 | B297 | Sustainable | Tim (first name only; author of 'Going Nuclear') | Physical/nuclear | single |
+| 44 | B486 | Sustainable | Tim (first name only; author of 'Going Nuclear') | Physical/nuclear | single |
+| 44 | B634 | Sustainable | Tim (first name only; author of 'Going Nuclear') | Physical/nuclear | single |
+| 319 | B29 | Conditional sustainability | Unnamed presenter | Physical/nuclear | single |
 | 318 | B12 | Sustainable | Elina | Physical/nuclear | single |
 | 318 | B16 | Unclear or mixed | Elina | Physical/nuclear | single |
+| 314 | B29 | Unclear or mixed | Professor David Ruzic (caption wording 'ruzick') | Physical/nuclear | single |
+| 314 | B30 | Sustainable | Professor David Ruzic (caption wording 'ruzick') | Physical/nuclear | single |
+| 312 | B37 | Unsustainable | Nick Fitz Morris (caption wording) | Other field | named |
 | 311 | B84 | Conditional sustainability | Dr Logan Mitchell | Climate | named |
 | 309 | B3 | Sustainable | Ali (caption wording) | Physical/nuclear | named |
 | 309 | B27 | Sustainable | Ali (caption wording) | Physical/nuclear | named |
+| 308 | B151 | Conditional sustainability | R. Scott Kemp | Physical/nuclear | single |
 | 303 | B9 | Sustainable | Atte Harjanne (caption wording) | Climate | named |
 | 303 | B24 | Sustainable | Atte Harjanne (caption wording) | Climate | named |
 | 303 | B36 | Sustainable | Alice (caption wording 'kunya da silva') | Physical/nuclear | named |
 | 303 | B111 | Sustainable | Atte Harjanne (caption wording) | Climate | named |
 | 303 | B115 | Sustainable | Alice (caption wording 'kunya da silva') | Physical/nuclear | named |
 | 302 | B9 | Sustainable | Dr Adi Paterson (caption wording) | Physical/nuclear | named |
+| 302 | B32 | Sustainable | Professor Ian Plimer (caption wording) | Other field | named |
+| 319 | B29 | Conditional sustainability | Unnamed presenter | Physical/nuclear | single |
 | 318 | B12 | Sustainable | Elina | Physical/nuclear | single |
 | 318 | B16 | Unclear or mixed | Elina | Physical/nuclear | single |
 | 158 | 2:15 | Sustainable | Leslie Dewan | Physical/nuclear | named |
 | 158 | 31:55 | Sustainable | Leslie Dewan | Physical/nuclear | named |
 | 221 | 15:18 | Unsustainable | Mark Jacobson | Climate | named |
+| 323 | B38 | Sustainable | Dr Chris kefir | Other field | named |
+| 325 | B58 | Unsustainable | Dr. Susan O'Donnell | Other field | named |
+| 328 | B58 | Sustainable | Dennis Whyte | Physical/nuclear | named |
+| 328 | B326 | Conditional sustainability | Dennis Whyte | Physical/nuclear | named |
+| 328 | B401 | Conditional sustainability | Dennis Whyte | Physical/nuclear | named |
+| 330 | B16 | Sustainable | Chris Kiefer (caption wording) | Other field | named |
+| 333 | B4 | Conditional sustainability | Mark chers (caption wording; also 'Mark Chalmers') | Other field | named |
+| 336 | B68 | Conditional sustainability | Martin King | Physical/nuclear | named |
+| 345 | B16 | Conditional sustainability | Kyle Hill | Other field | named |
+| 346 | B16 | Sustainable | Kyle Hill | Other field | single |
 
-Decision rows and MAXQDA position codings differ for these record and code pairs (decision rows, codings), usually because adjacent decisions were merged into one coding or a coding came from an earlier route: 66 Sustainable (6, 4); 127 Unsustainable (1, 2); 157 Sustainable (0, 1); 209 Conditional sustainability (0, 2); 304 Sustainable (4, 2); 318 Unclear or mixed (2, 1); 318 Sustainable (2, 1); 319 Conditional sustainability (2, 1); 320 Sustainable (2, 1).
+Decision rows and MAXQDA position codings differ for these record and code pairs (decision rows, codings), usually because adjacent decisions were merged into one coding or a coding came from an earlier route: 66 Sustainable (6, 4); 127 Unsustainable (1, 2); 318 Unclear or mixed (2, 1); 318 Sustainable (2, 1); 319 Conditional sustainability (2, 1).
