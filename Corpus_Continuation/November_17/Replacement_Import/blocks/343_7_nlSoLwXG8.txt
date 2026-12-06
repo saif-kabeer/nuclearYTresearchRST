@@ -1,0 +1,186 @@
+343 7_nlSoLwXG8 | How Nuclear Power Works - Nuclear Engineer Reacts to Animagraffs | T. Folse Nuclear
+B1 [0:00] There's a cement pad of cylinders. He's covering dry cask storage. Awesome. Today we're going to be looking at the heavily requested how nuclear power works by Animagraphs. Now, this looks like Vogal Unit 3 or Unit 4 in Georgia. Let's see.
+B2 [0:17] >> I'm Jake O'Neal, creator of Animagraphs.
+B3 [0:20] >> Okay.
+B4 [0:20] >> And this is how nuclear power works.
+B5 [0:23] >> [music]
+B6 [0:24] >> Wow, this is a great looking setup here.
+B7 [0:28] >> For our demonstration model, I've chosen a design that shares much of its DNA with historic reactors, but combined with updated safety systems
+B8 [0:37] >> [music]
+B9 [0:38] >> based on our learning from failures through the years.
+B10 [0:41] >> Okay, I think it is. I think it's an AP1000. Just even the external structure that he made looks just like Vogal Unit 3 and 4. Here's what they look like.
+B11 [0:52] >> And an overall goal to make a simpler reactor.
+B12 [0:55] >> Mhm.
+B13 [0:56] >> This is the Westinghouse AP1000 design.
+B14 [0:59] >> Called it. Good choice. And he's right. It is essentially the descendant of decades of pressurized water reactor evolution. It's in the generation three plus classification of reactor designs. So, which basically means general designs that have been around for a while, but have had a significant modernization. So, if you took an engineer from say 50 years ago or even 70 years ago and showed them this, they'd immediately recognize what they're looking at. There's no new exotic physics or anything like that.
+B15 [1:37] It's a streamlined design. It has dramatically fewer valves, pumps, pipes, cables than earlier design, which is great cuz the most reliable component ever is the one that you never installed.
+B16 [1:54] >> The reactor core is situated just below ground level.
+B17 [1:58] >> So, this is purely a defense in depth feature. A lot of people often imagine reactors sitting on the surface like factories, and you could potentially design a system that way, but this structure, this partially buried structure, is additional protection against severe weather such as tornadoes, hurricanes, earthquakes, and even aircraft events, aircraft impacts.
+B18 [2:24] So, yeah, this reactor containment building, the shielding that is designed here was all based on lessons learned for the past several decades of nuclear plant operation.
+B19 [2:37] >> [music]
+B20 [2:40] >> With 157 individual nuclear fuel assemblies in the
+B21 [2:43] >> That's also smaller. The plant that I worked at, which was a Westinghouse four-loop pressurized water reactor, is so basically a generation before this. This is generation 3 plus. That was regular generation 3. That plant was built in the '90s, designed back in the '70s. So, this is the more modern and streamlined version of that. And a lot of energy is packed into these fuel assemblies. One of the key advantages of nuclear power is its fuel is quite compact because this structure here, and here's a person for scale, is not very large considering how much power this generates for 18 to 24 months at a time.
+B22 [3:24] AP1000 could go either way, um, as far as how long that mainly depends on core design. That is to say, what the reactor engineers decide as the optimal layout, and also just outage scheduling, whether you want to operate on an 18-to-24-month cycle. A An AP1000 is very capable of doing a 24-month cycle, but there's always a range depending on who you work for.
+B23 [3:48] But, to give a sense of scale, you need entire train networks of coal to produce anything close to this amount of power.
+B24 [3:57] >> core.
+B25 [3:58] >> [music]
+B26 [4:03] >> Look [music] at that. Each
+B27 [4:06] >> I love all the zooming in. Yeah, cuz yeah, you see assembly close-up. This is great.
+B28 [4:10] >> with 264 fuel rods apiece.
+B29 [4:14] >> Yes. So, fuel assemblies are also known as fuel bundles and they're not loose. The uranium pellets are not loose. Each one is about the size of a pistachio, but they are sealed within pressure boundaries in these rods. Or sometimes these are referred to as individual rodlets, but the point is one assembly has a lot of rods and each rod has a lot of fuel pellets. And these this cladding, these zircaloy tubes that surround the fuel are one of the most important safety barriers in the entire plant. They are the first fission product barrier that protects the public from radiation dose. This little sleeve right here. Not including the fuel pellet, of course. The second one is the reactor coolant system. It's piping boundary is pressurized vessel and associated piping system. And the third one is the reactor containment building. So, the cladding is the first
+B30 [5:16] major engineered barrier.
+B31 [5:21] >> [music]
+B32 [5:25] >> Zooming in.
+B33 [5:27] >> enriched [music] uranium pellets is stacked end-to-end inside of these completely sealed welded rods.
+B34 [5:34] >> Yeah, you can see here where the the silver bit is the cladding, the zircaloy, and the pellets are black. Roughly the same color as pencil lead, kind of that metallic grayish black color. And that's uranium oxide. Like the hand for scale.
+B35 [5:53] >> There are about 430
+B36 [5:55] >> I can already tell this is this is going to be good. I really appreciate all of the recommendations for this video in a very short period of time.
+B37 [6:03] >> pellets in a rod.
+B38 [6:06] >> [music]
+B39 [6:08] >> So
+B40 [6:09] >> And each one of those contains roughly the energy of hundreds of gallons of oil or about a ton of coal for individual amount of those things. That That's quite impressive. But I guess I should predicate that as far as exactly how much does depend on your enrichment, depending on core design, but in this range we're talking 3 to 5%.
+B41 [6:31] >> So in all, that's around 16 million little uranium pieces in the entire reactor core.
+B42 [6:37] >> [music]
+B43 [6:39] >> And that's really not that much when you think of the scale of this thing that's designed to power a city. 16 million pistachio teeny tiny things is what does it for months, over a year at a time. Yeah, that's that's impressive.
+B44 [6:57] >> We'll get into exactly how the fuel works in a bit. The nuclear reaction in the core generates heat.
+B45 [7:05] >> Yep. Really, it's the same as any other plant operating in a steam cycle. The reactor is just the boiler, the the heat source. Well, technically the boiler is the steam generator, but the reactor is your heat source in this case. In other reactor designs, such as the boiling water reactor, the reactor is the boiler.
+B46 [7:29] >> And that heat is used to make steam.
+B47 [7:32] >> Mhm.
+B48 [7:32] >> There are two steam generators at either side of the reactor that take in super hot water from the reactor core.
+B49 [7:41] >> [music]
+B50 [7:41] >> Super hot, so not to be confused with superheated water. It is still liquid water, but it is quite hot.
+B51 [7:50] >> [music]
+B52 [7:52] >> And use it to boil a completely separate water feed.
+B53 [7:56] >> This is the key feature in pressurized water reactors. The primary and secondary systems are separated. Or one other way of looking at it is the primary, that is to say the reactor coolant system, is the tube side of the heat exchanger that is a steam generator. There are other types of reactors such as boiling water reactors where reactor water goes directly into the turbine, but not here. The hot and cold side do not mix. And this is great for dose control in the secondary plant, meaning that they're separated. So, no radioactive water goes in. And other safety systems that monitor in case you have a leaky steam generator tube, that is to say you have primary to secondary leakage, but and there are of course safety systems that help you manage it in that particular scenario. The design is no reactor water, no radioactive
+B54 [8:47] material in the secondary plant.
+B55 [8:50] >> Keeping these systems separate is crucial, as we'll see.
+B56 [8:53] >> Yep, the steam spinning the turbine is produced from clean secondary water. It's own separate system. And a lot of people are surprised by this. They assume that at a nuclear power plant, you have high radiation levels on the side or in the non-nuclear part of the plant, the uh the turbine building.
+B57 [9:11] That's just really not the case. Radiation levels are possibly lower than background because of all of the concrete and steel that you have in these structures attenuating a lot of natural radiation that you would get from the sun. So, that's one common misconception out there about nuclear power plants.
+B58 [9:35] >> The The resulting steam passes to the I love the transition building.
+B59 [9:47] >> To spin high and low pressure turbines.
+B60 [9:50] >> Okay, he's actually getting into the high and low pressure turbine part. That's that's awesome. A lot of people gloss over and just put a big box when they show these sorts of things and you might as well have a big box that just says here be steam or something like that. But, here he goes. He He shows in all the stages of the turbine. And yeah, after all the reactor physics, the plant becomes a steam plant. Yep. We split atoms to boil water. This same general technology that's been around years. Though, it's well refined over 200 years. If you were to show this sort of turbine to James Watt, he would think it's futuristic sci-fi.
+B61 [10:35] >> With the generator at the end of the combined shaft, we're making electricity.
+B62 [10:40] >> Mhm. They're all on All of these turbines and the generator are spinning on the same shaft.
+B63 [10:51] >> Our plant can power nearly 1 million US homes as a general figure.
+B64 [10:56] >> Yeah, it's funny how they always throw that around. I mean, one AP1000, well over a gigawatt. Some of that depends on your reservoir or your cooling towers, just like any other steam cycle operating using the Rankine cycle and it can vary with time of year. But, yeah, well over a gigawatt, which figures out to several thousand wind turbines, typically. Several square miles of solar and millions of tons of coal. So, lot of fuel use or land use in the case of producing electricity without nuclear power.
+B65 [11:38] >> [music]
+B66 [11:40] >> The steam There's the condensers.
+B67 [11:41] >> Steam having done its work is cooled, condensing it back into water so it can run through the loop again.
+B68 [11:47] >> And these green pipes that kind of go out, that's the tertiary loop. That is to say, the circulating water system and all that system does is cool the condenser. Just one big, very high volume, low pressure loop to cool the condenser. So, Rankine cycles are 33 37% efficiency. So, yeah, about a third of that goes on the grid and two thirds of it makes these condensers very hot, so that's where you need all that cooling water for. And that's would go to the cooling towers or the reservoir. The cooling towers have pretty much nothing to do with the primary system, the the nuclear part of the plant. And there's quite a few power plants out there that have those large hyperbolic cooling towers that have nothing to do with nuclear power. And yet they're associated with nuclear power for some reason.
+B69 [12:46] >> There's a cement pad of cylinders
+B70 [12:48] >> He's covering dry cask storage. Awesome. Okay, I appreciate the completionism here. That's that is remarkable.
+B71 [12:56] >> somewhere on the reactor lot for spent fuel rods in their permanent storage containers.
+B72 [13:02] >> Yep.
+B73 [13:05] >> Existing AP1000 installations over the world are often built in pairs, so two reactors would produce about 120 to 150 casks over the designed 60-year lifespan.
+B74 [13:19] >> Yep. Uh so, 60-year license, which is great cuz a lot of earlier nuclear plant designs only had the a design length of 40 years. Now, this can be extended. You just need to go through a license renewal process, which can consist of a lot of engineering reviews, system repairs, system upgrades, that sort of thing to say, "Hey, can this thing run safely, reliably for another 20 years?"
+B75 [13:43] And depending on how this plant was managed, the answer is probably going to be yes in a lot of cases. And that would also include adding on to the pad, for instance, among other things. But this right here, there is a massive misconception about waste that people think there's no solution for whatever reason. And yet you can store it clearly on site, even if no long-term underground repository ever gets developed, you still have an option to store it on site. And these are highly weather-resistant. Each one of these things weighs upwards of 50 tons. Now, a lot of that isn't the fuel itself, it's all the shielding around it. But compared to a coal plant that would have operated for this long, assuming one actually would, I don't think a coal plant has ever operated for 60 years, but you would have billions of tons of
+B76 [14:33] CO2 and millions of tons of ash that just go up into the atmosphere. So, yeah, this is better.
+B77 [14:43] >> I don't know why, but before researching this project, I never really understood what radioactive waste actually looks like.
+B78 [14:50] >> And a lot of people really don't because it's boring. And keep in mind, this is the high-level radioactive waste. There's intermediate-level waste, which the solution is processed through something like the advanced liquid waste processing system. You treat it, and in some cases you have short-to-medium-term products that you just put in waste hold-up tanks and wait for it to decay, treat it again, and then discharge into the environment once it gets below a certain threshold. And if like everything nuclear that number is highly conservative. And then you have low-level waste, which a lot of it is basically nuclear laundry. So things like uh protective clothing that a lot of uh decons use, among other things.
+B79 [15:36] But yeah, Hollywood trained everyone to look at green glowing sludge. When yeah, this looks like giant Coke cans. And the vast majority of it by mass and volume is not the waste itself, not the fission products. It's just shielding around the fission products.
+B80 [15:54] >> There are other kinds of waste produced, but this is the main nuclear fuel waste we hear so much about.
+B81 [16:01] >> This is the high-level waste, the transuranic waste, the spent fuel, the stuff that everyone is terrified of for some reason.
+B82 [16:10] >> 60 years of power for an entire city sitting right here on this pad.
+B83 [16:16] >> Yep. If you think about how much garbage you have generated in your house, like how many times you've rolled your garbage can out to the street for how much waste you generated or your household has generated over the course of 60 years, yes, it's going to be a lot bigger than this.
+B84 [16:36] >> [laughter]
+B85 [16:39] >> Though probably less radioactive. I don't know. I don't know what you do with your house.
+B86 [16:46] >> Now, let's look at how each system works in detail.
+B87 [16:50] >> Nice.
+B88 [16:51] >> We'll head down to our new unused fuel as it arrives at the power plant.
+B89 [16:56] >> I appreciate the level of detail. He's going to cover a new fuel receipt.
+B90 [16:59] >> A semi-truck carries two new fuel containers.
+B91 [17:02] >> And it comes in about a few months before an outage starts. And the new fuel containers, it's not everything. Well, first off, it wouldn't just be one truck. It'd be several trucks that bring in, I don't know, maybe 20 or so containers depending on how much is going to be fresh. But, only about 1/3 of the fuel is replaced completely when you chain during a new fuel cycle. You're also going to have some once burned and twice burned that you're just going to take out of the spent fuel pool and put back in. And the configuration's all going to depend on what the core designer says.
+B92 [17:39] And the reason why you have these diverse profiles, if you will, of once burned, twice burned, and fresh, it's all about organizing them to create an even heat profile and even neutron flux profile. So, you ensure the reactor is stable for the next 18 to 24 months of operation. And then the process repeats again when you shut down.
+B93 [18:04] >> Each container has two fuel assemblies inside.
+B94 [18:09] >> That's typical, yep.
+B95 [18:12] >> The containers are lifted off the truck by an overhead crane, thoroughly inspected, and moved to a covered dry storage pit.
+B96 [18:20] >> fuel right here is radioactive, but the cladding is enough to protect you from it. Cuz I mean, it's just the uranium oxide fuel. Uranium's mostly an alpha emitter. Most of it isn't even going to penetrate the cladding. So, the amount of dose you get is virtually negligible. So, you can have the fuel suspended, and you can put your hands on it. We're wearing gloves, of course, though that's mainly about protecting the assembly as much as it is protecting you. But, yeah, you're not getting an absurdly high dose of radiation. That would come from spent fuel. If you have spent fuel suspended in midair, that's bad. You'd be setting off all kinds of high red alarms.
+B97 [19:00] But, fresh fuel radiation safety precautions are quite modest, comparatively speaking.
+B98 [19:10] >> The fuel assemblies aren't meaningfully active yet, and so can be handled and stored in this simpler way before entering the core.
+B99 [19:17] >> Referring to active as they have not been irradiated yet, not no fissions have taken place, so you don't have fission products. Again, this is fresh fuel. Now, spent fuel, when you reload it, is all done using submarine cranes. Here, you can suspend it in midair and it's fine. The bigger hazard would be gravity. You just don't want to drop the thing cuz it's heavy, and you don't want to break it.
+B100 [19:44] >> Of course, this area is a sterile, high-security zone as fuel assemblies must be generally protected from damage and contaminants, even though sealed in metal tubes.
+B101 [19:55] >> It's an important asset worth protecting.
+B102 [20:00] >> Assemblies headed for the core are moved from dry storage into the spent fuel pool.
+B103 [20:08] >> Yes, you put it in the spent fuel pool, even though it's not actually spent. Now, it's mainly just pre-staging to make refueling operations occur more expeditiously.
+B104 [20:20] >> The new fuel elevator lowers them down.
+B105 [20:24] >> Even bringing up things like the new fuel elevator, a lot of people don't really think to talk about this aspect of the business, and but he did his research and it really shows. I'm impressed.
+B106 [20:39] >> So, they can be handled by the fuel handling machine, which is another crane with its own array of special tools and attachments for each dedicated task.
+B107 [20:49] >> Yes, and it has all kinds of interlocks to make sure you've grabbed the right one, you've latched on, there's enough there's the appropriate amount of tension in the cable when you hoist it up. You're not moving it too fast near the edges of with spent fuel or from one fuel assembly to fast to another. Yeah, there is all kinds of permissives. And when I got my senior reactor operator license, you had to know the ins and outs of that even if your job had nothing to do with refueling. Even if you weren't say the person on the bridge supervising the refueling, you still had to know the ins and outs just because it's that critical to the job and to keep that in the back of your mind when you're running the reactor.
+B108 [21:34] >> This is just the beginning. When handling a sensitive assembly worth a couple million dollars a piece where mistakes aren't really an option.
+B109 [21:44] >> [snorts]
+B110 [21:44] >> Yeah, so drop If you were to drop one of these, yeah, millions of dollars or worse, months of planning, which can get you well into the tens of millions of dollars if you're talking about delaying an outage. Everything is rehearsed. Everything is proceduralized. Everything is verified. Everything requires peer checking and supervisory oversight. It is almost religious in a way of moving the uh fuel assembly or really anything to do with nuclear fuel. It's There's even a few um personnel I worked with in the nuclear plant that would refer to it as reverence for the plant or reverence for nuclear safety. So, yeah, there is that kind of mindset with regards to anything to do with nuclear fuel. It's very much embedded within the culture. Oh, and by the way, you have a whole bunch of engineered safeguard systems like interlocks to prevent you from doing
+B111 [22:38] anything too silly with the uh fuel assemblies while you lift it on the crane.
+B112 [22:42] >> Every step must be planned out in advance.
+B113 [22:45] >> Mhm. Oh, yeah.
+B114 [22:47] >> [laughter]
+B115 [22:48] >> If something unexpected occurs, you have That's going to be a place it in a safe condition in a safe and analyzed condition. Usually, the spent fuel pool is a good choice for that. And get a team together, get a committee together to figure out what's wrong. And then don't start the refueling process again until it's sorted. The point being this isn't something where you cut corners in at all.
+B116 [23:15] >> New fuel will be transferred from this pool through the refueling canal and cavity and placed into the reactor during the refueling process.
+B117 [23:26] >> Now that's that's a fascinating piece of engineering right there. This thing that connects the spent fuel pool to the reactor cavity during an outage. That's the fuel transfer tube and it does exactly what it sounds like. It you move it you essentially bend it over, you rotate it like it's a big Tetris piece, like it's the straight piece. You rotate it so it goes through and then you stand it back up and then it goes into the reactor vessel. Yep.
+B118 [23:56] >> Let's skip over to the reactor now and see how fuel works when it's fully loaded and operational.
+B119 [24:01] >> Okay.
+B120 [24:02] >> And then we'll see the refuel process and more.
+B121 [24:05] >> Nice.
+B122 [24:08] >> We return to the uranium pellets inside a fuel rod as shown earlier.
+B123 [24:12] >> Wow, he's zooming in. That is cool.
+B124 [24:14] >> This is uranium 2
+B125 [24:16] >> That is a cool transition.
+B126 [24:18] >> 35 which generally means the atoms that make up this pellet each have 92 protons and 143 neutrons in the nucleus. It's all
+B127 [24:28] >> Interesting simulation of the electron cloud in the background. Yeah, they're No one ever talks about electrons in the context of fission because they're not occurring at a relevant range. They're small and relatively insignificant compared to what you're doing to the nuclei.
+B128 [24:43] >> altered or enriched from naturally abundant uranium 238. I'm showing little spheres here since it's what we're used to, but in reality these subatomic particles are more like a field or cloud of probability.
+B129 [24:59] >> Thank you. Yes, a lot of misconception that it's this one little node with all these things orbiting it in set intervals. No, it's all a probability function. A lot of things in nuclear physics are all a probability functions. Including the chance a neutron actually causes a fission.
+B130 [25:16] >> is not little glass marbles. What my model really says is this is how these subatomic particles reliably behave in these conditions.
+B131 [25:28] >> Sure.
+B132 [25:30] >> All the forces acting here get pretty complex. So, I'm just going to state some things play by play to simplify it while keeping it accurate.
+B133 [25:39] >> Let's see how it does.
+B134 [25:40] >> For example, there are forces that cause these individual bits to repel each other, but other forces that stick them together to make the nucleus.
+B135 [25:50] >> Uh repulsive force is going to be the electromagnetic force or the Coulomb force. It's enough people in fusion research regularly refer to that as the Coulomb barrier. And the thing that keeps them together is the strong nuclear force.
+B136 [26:03] >> So, there's a tension of opposing forces at play here.
+B137 [26:06] >> Mhm.
+B138 [26:09] >> With this altered uneven neutron count, the nucleus is actually at a sort of unstable higher energy level.
+B139 [26:15] >> So, when he said uneven neutron count, that doesn't necessarily mean you have to have the same amount number of neutrons and protons. It means that the nucleus is unstable and will decay, but it's not always a one-to-one ratio. When you get more massive, the geometry of a nucleus, you're going to need a lot more neutrons to maintain stability because you have this really, really big positive charge when you stick a bunch more protons together. So, that's why things like uranium 235 or uranium 238 for that matter have so many neutrons compared to number of protons compared to something like carbon or oxygen for instance. There is it's going to be one to one in most stable cases.
+B140 [27:00] >> If a free-floating neutron comes along and bumps into this nucleus, it will be attracted into the system and pair up in a way with that extra available neutron.
+B141 [27:13] >> Attracted by the strong nuclear force, a neutron has nothing to do with anything electromagnetic because it is chargeless.
+B142 [27:22] >> Causing the nucleus overall to settle into a more balanced, lower energy state. But the energy released by this pairing stays in the system and actually has the effect of deforming the entire nucleus. The main force gluing these
+B143 [27:40] >> Okay, so you're talking about So you're talking about absurdly slow time scales here from when it absorbs it and then when the fission actually occurs. Okay. Cuz it could. There's another probability that it would just absorbs the neutron and doesn't fission. Less so in the case of uranium 235 compared to to uranium 238, but okay, I'm with you. Just making sure we're talking about the same thing.
+B144 [28:02] >> parts together, the strong nuclear force as it's called, only works at very short distances.
+B145 [28:09] >> By very short distances, we're talking 10 to the minus 15 power meters, which makes atoms look big. Atoms, not nuclei. Nuclei is where this range becomes relevant.
+B146 [28:22] >> Once these particles are pushed far enough apart, they forcefully repel each other instead, causing the uranium atom to fragment into entirely different elements. If you weigh these elements on an atomic scale after this split, the parts actually weigh less in total than the original uranium atom.
+B147 [28:45] >> That's a good thing cuz without it we wouldn't have any energy released to ultimately create heat and run these reactors. That and the whole universe wouldn't work right. The sun wouldn't work right either. So, it's also a really good thing to have uh to have mass defects both in terms of fission and in terms of fusion.
+B148 [29:02] >> [snorts]
+B149 [29:03] >> So, some mass gets converted directly into energy. In our case, generating immense heat, but I don't
+B150 [29:10] >> That was a cool visual.
+B151 [29:11] >> pretend to understand things beyond that reality.
+B152 [29:13] >> I mean, that's basically it. E = mc squared. And as far as nucleus setting into a lower energy state, no energy's been created. It's already being stored in binding energy. Fission simply releases a little bit of it. And a little bit's relative because E = mc squared, C is a really big number. C squared is a really, really big number.
+B153 [29:34] And that's why nuclear power is so energy dense.
+B154 [29:37] >> The fracturing or fission process is based on probability.
+B155 [29:41] >> Yes.
+B156 [29:42] >> And though hundreds of fission products happen in the core, the most likely resulting elements are things like strontium, krypton, and barium or cesium because their proton and neutron balance results in the most stable nucleus.
+B157 [29:55] >> And here's what that distribution looks like. You can see it's different for uranium 235 than say plutonium 239 or uranium 233, which is the active ingredient used in thorium reactors. Nuclear engineers call this the Dolly Parton curve for highly scientific reasons.
+B158 [30:12] >> And because nature prefers those stable elements, free unused neutrons reliably get released that don't find a place, as it were, in the resulting products. At an average rate of about
+B159 [30:24] >> That sounded very philosophical. I've never looked at fission that way.
+B160 [30:28] >> [laughter]
+B161 [30:29] >> about two to three neutrons per fission event over the whole core. Those free neutrons now travel through the reactor core water until they interact with more uranium atoms.
+B162 [30:41] >> More fissions? I like the purple energy thingy. It's better than green.
+B163 [30:46] >> causing more fission events. By the way, there are multitude of energies, particles, waves, and whatnot released at the fission event.
+B164 [31:00] >> Oh, yes.
+B165 [31:00] >> And the resulting byproducts, which are just individual elements or atoms, might keep releasing their own stuff afterward trying to balance themselves out.
+B166 [31:11] >> [snorts]
+B167 [31:11] >> Yes, fission products are radioactive and that is why spent fuel is stored the way it was. That's the real radiation hazard. This is also where most reactor heat comes from after it is shut down. Even after shutdown, radioactive decay continues. I mean, that's why it's called decay heat. And that's why cooling systems remain important. Now, the AP1000 is great because it has a lot of passive safety systems to keep the reactor cool. That is to say, they don't require any electrical power in order to do so as as your backup systems. But, you also have residual heat removal pumps, for instance, to do what it sounds like, provide a cooling source to the reactor after it is shut down. And it's also used to cool down forcibly during an outage cuz you want to cool down and depressurize a lot faster than waiting for something to
+B168 [32:03] decay.
+B169 [32:04] >> This is radiation.
+B170 [32:07] >> Mhm.
+B171 [32:07] >> The fission byproduct strontium, for example,
+B172 [32:10] >> radiation and heat.
+B173 [32:11] >> Looks like calcium to organic life forms.
+B174 [32:13] >> Okay, so we're getting into the health effects here. Yeah, biology doesn't really care whether something's radioactive. Your body sees things like calcium, potassium, iodine, and uses them normally. So, radioactive isotopes can end up concentrated in specific organs, which is why radioactive iodine affects the thyroid so strongly. And when you do nuclear accident analysis, so a typical scenario that would involve a large early puff release, the most dangerous isotope is going to be iodine 131 for that specific reason. Though, it has a relatively low half-life, so it's not at all the case anymore if you were to go to say Chernobyl, all of that has long decayed away after the accident has occurred. But, iodine 131 is more of the immediate post-accident hazard, and there is a critical parameter you use in off-site dose calculation that's just called dose equivalent iodine 131 cuz it's going to
+B175 [33:13] be the biggest hazard.
+B176 [33:15] >> And when it gets integrated into living structures, but keeps shedding particles, energy, and so on, that's what causes radiation damage.
+B177 [33:23] >> Mhm. Yep. All in all, pretty good explanation for this stuff. A lot of people don't realize how it works.
+B178 [33:31] >> Continuing on, if we zoom out a little more and show uranium 235 atoms as a red circles in their atomic crystalline structure. Again, more of a visual metaphor.
+B179 [33:41] >> Sure.
+B180 [33:43] >> Once neutrons start flying
+B181 [33:44] >> One thing I will say is I know it's a metaphor, and he knows that the scale is going to be absurdly zoomed in when you look at the nuclei compared to say an atomic lattice like he's showing right here for like crystalline structures or any sort of If you're looking at any sort of chemical or materials process, you're zoomed way far out compared to where the nuclear stuff is happening.
+B182 [34:07] One good sense of scale is if an atom was a baseball field, a whole um major league ballpark, if you will, the nucleus would be a mosquito on second base that happens to consist of over 99% of its mass. That would be weird.
+B183 [34:28] >> [snorts]
+B184 [34:28] >> About Eventually, all usable fuel is cracked into other elements and the pellet is spent.
+B185 [34:37] >> Sure. Yeah, you've just that's just fuel depletion or burn up would be the reactor engineering term. We're going to go ahead and call it a part for now. Thanks so much for watching. Please stay tuned for part two.

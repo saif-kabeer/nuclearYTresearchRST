@@ -1,0 +1,120 @@
+YouTube transcript
+Video ID: l-3we_QTK24
+Language: en
+Captions: manual
+Retrieved with: youtube-transcript-api (caption track, not the browser transcript panel)
+Tracks: en
+
+[0:04] Research in the Pacific Northwest
+ National Laboratory
+[0:07] glass lab is aimed at improving
+ the Hanford cleanup mission.
+[0:11] The work will expand the range of waste
+ to be treated and reduce the overall
+[0:14] mission life for the Hanford tank
+ waste treatment and immobilization plant.
+[0:19] WTP's mission is to vitrify
+ millions of gallons of tank waste
+[0:23] produced at Hanford
+ during past defense production activities.
+[0:27] Waste was stored in 177 waste tanks,
+[0:30] each containing different mixtures
+ of chemicals and radionuclide.
+[0:35] The waste will be immobilized
+ in glass logs
+[0:37] to be safely stored
+ for hundreds of thousands of years.
+[0:41] As WTP transitions
+ from startup to full operations.
+[0:45] Researchers at PNNL are developing
+ advanced process control models
+[0:49] that will reduce uncertainties,
+ increase waste loading and improve
+[0:53] waste processing efficiency
+ compared to the baseline process.
+[0:57] PNNL invented the Joule-heated
+[1:00] liquid fed ceramic melter in the 1970s.
+[1:04] This is the baseline technology
+ for nuclear waste vitrification
+[1:08] not only a WTP, but at other nuclear sites
+ around the globe,
+[1:12] including Germany, Belgium, Japan, China
+ and India.
+[1:17] The melter uses heat up to 1150 degrees
+[1:20] Celsius, or 2100 degrees Fahrenheit,
+ to convert a mixture of waste
+[1:25] and glass-forming chemicals
+ to a molten glass,
+[1:28] which is then
+ poured into stainless steel canisters.
+[1:32] Once the glass is cooled and solidified,
+ there's no reworking it
+[1:36] and with constantly varying waste streams,
+[1:38] deciding what types and amounts of glass
+ forming chemicals to add that is,
+[1:42] the glass
+ recipe relies on sophisticated models.
+[1:46] The models were developed and verified
+ at PNNL, using experimental data.
+[1:51] Measurements were taken
+ from both radioactive and non-radioactive
+[1:54] glasses produced in the lab
+ and in melters at the Radiochemical
+[1:58] Processing Laboratory
+ with real tank waste.
+[2:01] The resulting models are agile and robust
+ to rapidly assess the variable waste
+[2:05] streams entering the melter and balance
+ waste feed composition against a long list
+[2:10] of processing constraints and factors
+ that affect your ability of the glass.
+[2:15] Simultaneously,
+ the models create recipes that optimize
+[2:18] waste loading without negatively
+ impacting processing rates.
+[2:22] The models have been incorporated
+ into advanced process control software,
+[2:27] and PNNL is continuing 
+[2:28] to develop additional models
+ focused on future waste streams.
+[2:32] Our systematic experimental approach
+ evaluates component changes
+[2:36] to determine the impact of varying glass
+ properties over the broader glass
+[2:40] compositional region to allow a wider
+ range of operating parameters at WTP.
+[2:46] This reduces
+ the need for chemical adjustments
+[2:48] to pretreat the waste prior
+ to vitrification.
+[2:51] Glass recipes developed
+ using the models have shown
+[2:54] significant increases
+ in waste loading for key waste streams
+[2:57] or troublesome components
+ like chromium, sulfur and aluminum.
+[3:02] For instance,
+ the maximum aluminum fraction in glass
+[3:05] has increased from 13%
+ in the baseline case
+[3:08] to over 30% for the advanced glasses
+ without any deleterious effects
+[3:13] on the quality of the glass
+ or processing rate.
+[3:16] The Department of Energy's
+ Office of River Protection
+[3:19] supports
+ the enhanced waste glass program at PNNL
+[3:22] for continuous improvement
+ in vitrification of the tank waste.
+[3:26] Advancements in glass science
+ offer higher waste loadings
+[3:29] and increased processing rates. 
+[3:31] This could significantly reduce
+ the amount of glass produced
+[3:34] and potentially the time
+ required to process all wastes.
+[3:38] These science advancements, along with the
+ ability to accept a wider range of waste
+[3:42] constituents for operational flexibility,
+ offers a clear return on investment.

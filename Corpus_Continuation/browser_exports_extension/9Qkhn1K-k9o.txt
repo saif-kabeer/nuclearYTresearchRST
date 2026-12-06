@@ -1,0 +1,931 @@
+YouTube transcript
+Video ID: 9Qkhn1K-k9o
+Language: en
+Captions: auto-generated
+Retrieved with: youtube-transcript-api (caption track, not the browser transcript panel)
+Tracks: en(asr)
+
+[0:00] [Music]
+[0:05] you're listening to carbon removal
+[0:06] Newsroom a weekly show about current
+[0:09] events in the world of carbon removal
+[0:11] from technology and Innovation to
+[0:13] policym and job growth brought to you by
+[0:16] Nori the carbon removal
+[0:20] [Music]
+[0:22] Marketplace hello everybody and welcome
+[0:24] to the June 11th version of carbon
+[0:27] removal Newsroom as always I am joined
+[0:30] with my great co-hosts Holly Jean Buck
+[0:32] assistant professor of environment and
+[0:34] sustainability at the University of
+[0:36] Buffalo how are you doing Holly I'm well
+[0:39] thank you and Chris bar are back this
+[0:43] week National policy director from the
+[0:45] American conservation Coalition glad to
+[0:47] have you back it's great to be back yeah
+[0:50] your co-host or your I mean your
+[0:52] colleague who was our co-host last week
+[0:55] I did have a little fondness for because
+[0:57] we're alumni from the University of
+[0:58] Washington so
+[1:00] I liked who you chose to sub and this is
+[1:03] radica movar head of supply and
+[1:05] methodology at Nori So today we're going
+[1:09] to learn a little bit more about nuclear
+[1:11] power a subject that is dear to Chris's
+[1:13] heart so he will be chatting us through
+[1:15] that and learn maybe if the benefits
+[1:18] outweigh the risks and is nuclear power
+[1:20] really the key to stopping things that
+[1:22] are happening around our second topic
+[1:25] which is the seemingly NeverEnding
+[1:26] drought in the west that is even
+[1:28] impacting Washington State a place with
+[1:30] a reputation for raining all day every
+[1:33] day and finally something a little more
+[1:35] wonky for the carbon nerds in the room
+[1:37] we're going to talk a little bit about a
+[1:39] bunch of new proposals all bipartisan
+[1:42] music to Chris's ears for carbon um
+[1:45] different carbon sequestration in the
+[1:47] manufacturing space with that I do want
+[1:50] to start with an unfortunate Grim
+[1:52] Milestone that this week the world Hit
+[1:55] the highest Global emissions and the May
+[1:58] carbon dioxide levels were at 419 parts
+[2:01] per million a0 5% higher amount than
+[2:05] last May so typically carbon dioxide
+[2:07] levels Peak in May before the Northern
+[2:09] Hemisphere seasonal vegetation growth
+[2:11] begins but really what's concerning
+[2:13] about that number is that we were shut
+[2:15] down for large parts of the Year during
+[2:18] the pandemic and apparently we were
+[2:20] there was no deductible emission
+[2:22] reductions in the at atmosphere so it
+[2:24] kind of begs the question like what are
+[2:26] we going to do because obviously we talk
+[2:29] about a lot of Solutions but it's not
+[2:31] clear to me that the solutions we've put
+[2:32] forth and are talking about a lot are
+[2:35] going to get us there which leads us to
+[2:38] nuclear power and maybe that being
+[2:40] really something we should be more
+[2:42] focused on like Chris is and Bill Gates
+[2:46] so Chris give us your perspective on it
+[2:48] which I think is pretty interesting sure
+[2:51] and and just quickly going off your your
+[2:54] point that you made about um we we
+[2:56] essentially shut down our economies and
+[2:58] societies for a little over over a year
+[3:00] and it apparently didn't have an impact
+[3:02] on carbon emissions um and and it's
+[3:05] interesting something that we talk a lot
+[3:07] about at the American conservation
+[3:09] Coalition is the importance of of
+[3:12] economic growth and capitalism and
+[3:14] markets in being a part of uh tackling
+[3:17] climate change because clearly when we
+[3:19] stop the entire economy it doesn't
+[3:22] really change much when it comes to
+[3:23] carbon emissions either and you have a
+[3:25] lot of people um kind of more on the
+[3:27] Socialist side saying we actually need
+[3:29] to stop economic growth and reverse it
+[3:31] we need a kind of a strategy of degrowth
+[3:33] because capitalism inherently is at odds
+[3:35] with the planet but clearly the strategy
+[3:38] of degrowth economy shrunk during uh the
+[3:41] pandemic didn't work so um I think it's
+[3:44] entirely justifiable to for you to say
+[3:45] that we need to be looking at other
+[3:47] Solutions um and and those are some of
+[3:49] the kind of solutions that we push at at
+[3:51] ACC um but going to nuclear I think
+[3:54] that's another very interesting topic um
+[3:57] and and really one of the reasons why I
+[3:58] want to talk about it this week is
+[3:59] because um last month there was a
+[4:02] nuclear power plant in New York state
+[4:04] that closed called Indian Point Nuclear
+[4:06] Power Station it was right outside New
+[4:08] York City um and actually provided 25%
+[4:12] of all of New York's uh New York City's
+[4:14] electricity needs um and it was closed I
+[4:17] believe on April 30th um and a bunch of
+[4:21] um Progressive environmental groups
+[4:22] including uh the N natural resources
+[4:25] defense Council um put out a bunch of
+[4:28] tweets saying how proud they were to to
+[4:29] have campaigned to close Indian Point
+[4:32] and how they're they're so happy we're
+[4:34] moving away from nuclear and then a few
+[4:36] weeks later um a study came out showing
+[4:39] that the uh the Lost production from
+[4:41] that nuclear power station was entirely
+[4:43] replaced by fossil fuels and instate
+[4:46] electricity emissions actually Rose 35%
+[4:50] in the month since they closed that
+[4:52] nuclear power plant and that just begs
+[4:54] to question why are these groups so
+[4:57] against nuclear if the point is to
+[5:00] reduce emissions and to tackle climate
+[5:01] change and their campaigning directly
+[5:04] led to higher emissions in New York
+[5:06] state um it's just it's just very
+[5:08] hypocritical so I guess that's the first
+[5:10] thing I'll say and we can talk a little
+[5:11] bit about that and then we can kind of
+[5:13] go into some of the other aspects of
+[5:15] nuclear yeah so um maybe my reaction is
+[5:19] the reason they're against it um and
+[5:22] we're seeing this trend in Europe too
+[5:25] right France just recently closed some
+[5:27] nuclear power plants is that people are
+[5:29] afraid because the in the risk benefit
+[5:33] analysis the cost can be so catastrophic
+[5:37] things like Fukushima Three Mile Island
+[5:40] and that leads to the environmental
+[5:42] community's desire to get rid of nuclear
+[5:45] power or parts of the environmental
+[5:46] Community what do you think about that
+[5:48] Polly as a soci you know our social
+[5:51] scientist yeah I mean I think we have a
+[5:53] lot of social science research about
+[5:56] acceptance of nuclear and then showing
+[5:59] that you know it's often low for those
+[6:01] reasons also waste disposal concerns
+[6:05] environmental justice concerns around
+[6:07] legacies of uranium mining all of that
+[6:10] stuff so I don't think it's a mystery
+[6:11] why people don't want to see it I mean
+[6:15] there's a there's a re response we call
+[6:17] dread in the literature right there's a
+[6:20] innate dread with you know messing with
+[6:22] things on that Atomic level but um that
+[6:26] said I support new nuclear I support
+[6:30] trying to keep Diablo Canyon and some of
+[6:33] these other places open Contra many of
+[6:36] my good friends and colleagues just
+[6:39] because of the situation we Face
+[6:41] obviously there's no perfect solution
+[6:43] there's tradeoffs in this big transition
+[6:46] and I just think that the way we think
+[6:48] about new technologies or even old ones
+[6:51] um and the whole energy transition
+[6:53] picture we don't really have the tools
+[6:56] to think about the tradeoffs I mean the
+[6:58] mental tools yet
+[7:00] how do you Holly think as you are I'm
+[7:04] I'm going to identify you with maybe the
+[7:06] more leftist side of the environmental
+[7:08] world that um Chris was talking about
+[7:10] how do you convince your friends and
+[7:12] colleagues of your perspective um how do
+[7:15] you get over
+[7:16] dread I'm not sure there's an easy way
+[7:19] to get over it I mean you can point to
+[7:23] safety track records but I think the The
+[7:26] Dread is more innate but I think that
+[7:28] climate change itself self has has a
+[7:30] real dread Factor too so it's like pick
+[7:34] which dread is worse I don't know it's
+[7:36] not easy I'm pretty sure if you told
+[7:38] somebody you're going to build a nuclear
+[7:40] power plant in their backyard many
+[7:42] people would have a would Revolt without
+[7:45] knowing anything and I I think that's
+[7:47] the Crux of the issue and maybe Chris
+[7:50] you have you have I'm sure additional
+[7:52] thoughts but with Bill Gates I don't
+[7:54] think it's totally a policy failure
+[7:55] because you do see Bill Gates being
+[7:57] funded his company with funding from the
+[8:00] US government launching a different type
+[8:02] of nuclear power plant in Wyoming so
+[8:04] it's not purely a policy failure I do
+[8:06] think there's a huge social issue that
+[8:08] we have to overcome yeah I mean there's
+[8:11] there's a million thoughts swirling in
+[8:12] my head so I'll try and structure them
+[8:14] for the purpose of of answering what
+[8:16] we're talking about um the first one
+[8:18] about um things people wanting people
+[8:21] wanting things in their backyard or not
+[8:22] I think that's valid for pretty much
+[8:24] anything people there's a lot of
+[8:26] opposition to solar and wind in people's
+[8:28] backyards there's opposition to just
+[8:30] homes in people's backyards there's
+[8:32] opposition to nuclear there's literally
+[8:34] the nimi attitude of not in my backyard
+[8:36] per pervades everything and I think
+[8:38] that's just kind of an aspect of human
+[8:40] nature that you you're kind of defensive
+[8:42] about where you live I actually lived in
+[8:45] the UK within 10 miles of a nuclear
+[8:47] power plant and that had been there for
+[8:49] decades and I never heard anyone ever
+[8:51] talk or complain about it so I think
+[8:53] it's one of those things when it's there
+[8:55] people don't mind as much but when it's
+[8:56] like oh we're going to bring this to you
+[8:57] and we're going to build this and
+[8:59] potentially ruin the landscape then then
+[9:01] it becomes a lot more uh unleashing
+[9:04] their emotions about it um but the idea
+[9:07] of of dread and kind of the the public
+[9:11] perception of nuclear is a very big
+[9:13] problem um I would argue that part of
+[9:16] that is because there have been
+[9:18] environmental groups like the Sierra
+[9:19] Club that have explicitly tried to push
+[9:23] this narrative that nuclear is dangerous
+[9:24] and the next apocalypse to get
+[9:27] governments to overregulation
+[9:30] there there there are quotes from some
+[9:31] of the founders of the siar club saying
+[9:33] that kind of stuff and I think if they
+[9:35] were to be more honest about this
+[9:37] talking about the sunrise movement the
+[9:38] Sierra Club the natural resources
+[9:40] defense Council some of these
+[9:42] Progressive environmental groups that
+[9:43] are pushing the climate conversation if
+[9:45] they were to be honest about the science
+[9:47] around nuclear and embrace nuclear that
+[9:49] would be a huge factor in reducing some
+[9:52] of this public negative perception of
+[9:54] nuclear um one other thing which I'm
+[9:56] sure Holly knows as well is there's a
+[9:57] huge generational divide when it comes
+[9:59] to public opinion polling of nuclear a
+[10:01] lot of people kind of my parents and and
+[10:04] people that are kind of more middle-aged
+[10:06] in the kind of Boomer category are grew
+[10:08] up in that time when they were very much
+[10:10] afraid of nuclear apocalypse because of
+[10:12] the cold war and the Soviet Union and I
+[10:14] never grew up with those kinds of fears
+[10:16] and so I naturally have less of an
+[10:17] instinctive negative emotional reaction
+[10:19] to nuclear um and so I do think that
+[10:22] more and more young people are embracing
+[10:24] this and I think that's a positive thing
+[10:26] that that they're less negative about it
+[10:28] um just one final thing I'll say about
+[10:32] um the need for education is when you
+[10:35] ask someone like you talked yourself
+[10:37] about the the nuclear disasters of uh
+[10:40] Three Mile Island and of Fukushima but I
+[10:43] would argue I mean they were bad purely
+[10:45] from a technical perspective but they
+[10:47] weren't actually disasters no one died
+[10:49] from Fukushima no one died from Three
+[10:51] Mile Island the only people that died
+[10:53] from Fukushima were from the the forced
+[10:55] evacuation and from the tsunami um
+[10:58] there's no evidence that anyone died
+[11:00] from radiation in either place um and in
+[11:03] many ways that actually shows the kind
+[11:05] of relative safety of these plants that
+[11:07] you literally had a tsunami hit a
+[11:08] nuclear power plant and no one died from
+[11:10] the accident because it had safety
+[11:12] mechanisms in place and the next
+[11:14] generation of nuclear um power plants
+[11:16] like the one Bill Gates is working on
+[11:19] have even more passive safety mechanisms
+[11:21] where it's literally impossible for
+[11:23] anything to go wrong so so I really
+[11:25] think that the the safety concerns are
+[11:27] massively overblown is a concern about
+[11:30] the nuclear waste but I think that's
+[11:31] also very overcomable but I think really
+[11:34] if you look at the statistics of any
+[11:36] energy source out there nuclear has the
+[11:38] fewest deaths of any more people die
+[11:40] every year in the US falling off their
+[11:42] roof while installing solar power than
+[11:44] from nuclear and I think that just puts
+[11:46] it puts the the issue in perspective so
+[11:49] Chris I'll I'll push back a little bit
+[11:51] on that I I don't disagree with a lot of
+[11:53] what you said but I do think that we
+[11:55] aren't always cognizant of the cause and
+[11:57] effect I think if you go to people who
+[11:59] who live in Richland Washington um which
+[12:02] has nuclear reactors was one of the um
+[12:06] most important sites for the development
+[12:08] of the nuclear program in the United
+[12:10] States early on there are a lot of
+[12:12] people who think that there might be
+[12:13] unknown health risks increased cancer
+[12:17] increased other health risks that we
+[12:19] just have not been able to identify so I
+[12:21] don't know if that's true or not but I
+[12:23] think it is an important thing to
+[12:25] acknowledge if you want to get over the
+[12:27] argument that it's safe that maybe that
+[12:30] exists and what about CH Chernobyl like
+[12:33] how are you how do you categorize that
+[12:35] where there were definit deaths yeah no
+[12:38] I mean that's that's entirely valid as
+[12:40] as um as a point to bring up um a lot of
+[12:43] that was pretty much kind of literal
+[12:45] communist um incompetence they just did
+[12:49] not know how to handle this and they
+[12:51] they they were too ashamed of the
+[12:54] Fallout that they didn't allow people to
+[12:55] come in to stop some of these things
+[12:57] from getting worse um and and so and the
+[13:00] technology has come a far away A Long
+[13:02] Way from that and something like
+[13:03] Chernobyl has never happened since
+[13:06] because people kind of learned their
+[13:07] lesson I could see it happening in China
+[13:10] though I mean if you look at the way
+[13:11] they've H handled the virus and the way
+[13:14] they've sort of been less than open you
+[13:17] could imagine them uh adopting some
+[13:20] nuclear power and having a catastrophic
+[13:22] accident and never acknowledging it I
+[13:24] mean you could see it happening in
+[13:25] Russia again right now so not that I'm
+[13:28] against nuclear power but I do think
+[13:30] there are some pretty thorny political
+[13:32] and social issues that are hard that
+[13:34] have to be really deeply thought through
+[13:36] to make it a successful type of
+[13:39] environmental impact have an
+[13:41] environmental impact and I am happy to
+[13:43] see that people like Bill Gates who have
+[13:46] the technology background are getting
+[13:49] involved and are actually launching
+[13:51] hopefully the next Generation that are
+[13:53] safer smaller Footprints less expensive
+[13:56] and time will tell and maybe by 2030
+[13:58] we'll know cu that's the goal right to
+[14:00] get it up in Wyoming before
+[14:02] 2030 hully any thoughts about that
+[14:06] whole yeah I mean I do think that the
+[14:09] governance and Regulatory environment is
+[14:11] critical I would say that the Trump
+[14:14] administration's early handling of the
+[14:16] pandemic gave me flashbacks to watching
+[14:19] the the Chernobyl um miniseries you know
+[14:23] just the way things were kind of papered
+[14:25] over and they weren't a problem until
+[14:27] they were and I I do worry about any of
+[14:30] our capacities to govern any of these
+[14:32] Technologies but you know we have to do
+[14:34] the best we can I think there's a
+[14:36] broader question of who's going to
+[14:38] Champion things that are so hard to love
+[14:40] like nuclear or carbon capture and
+[14:43] storage I think is in the same situation
+[14:45] which is why I appreciate the efforts of
+[14:49] you know the nuclear influencer isod do
+[14:52] for example trying to send a positive
+[14:55] message get the word out not
+[14:58] easy nope not easy at all and pivoting
+[15:03] and speaking of things that are not
+[15:04] going to be easy this summer it looks
+[15:06] like the weather is not going to be easy
+[15:08] for any part of this country I was just
+[15:10] talking to somebody in Minneapolis who
+[15:12] was telling me that the Midwest is
+[15:14] showing signs of extreme heat which will
+[15:17] mean lower corn yields which could be
+[15:21] something historic that the US has never
+[15:23] seen before corn yields below what we
+[15:25] need and as many of you probably know
+[15:29] uh I really enjoy the water so the Water
+[15:31] Crisis that's currently happening in
+[15:33] California Arizona across the West is
+[15:37] quite concerning so Holly I turn it over
+[15:40] to you to kind of give an overview of
+[15:42] what's going on in the west even though
+[15:44] I'm the only one who lives on this side
+[15:46] of the country but give you your turn
+[15:49] well I mean it's a huge region to cover
+[15:52] I think you know there's a discussion
+[15:54] about the Colorado River temporary
+[15:56] cutbacks there there's a discussion
+[15:59] about um the Central Valley in in
+[16:01] California um water deliveries there to
+[16:04] Farmers being cut the the snow pack is
+[16:08] basically gone in this yeara Nevada is
+[16:10] very early um and so then you also have
+[16:14] like Lake me I think also historically
+[16:17] low levels back to 1930 the last time it
+[16:20] was this low maybe 38% full um back to
+[16:23] the Colorado River again and then
+[16:26] obviously the potential for wildfires
+[16:29] the vegetation is exceptionally dry in
+[16:33] Northern California but other regions as
+[16:35] well so yeah I mean this has been kind
+[16:38] of a pattern since 2000 of a drought in
+[16:41] the west but you know some climate
+[16:43] scientists are considering if it's a
+[16:46] mega drought right I don't think there
+[16:48] there that's kind of the the status but
+[16:51] as for what we do about it now I mean
+[16:53] this has been really foreseeable you
+[16:54] could go retrospectively and say oh
+[16:57] maybe we should have developed the Sun
+[16:59] Belt differently over the last 50 years
+[17:02] but I don't know if that reflection
+[17:04] helps us in this exact moment so what I
+[17:08] am has particularly interesting to me
+[17:10] which I don't think we're going to solve
+[17:12] on this on this podcast is the whole
+[17:15] water rights regime that we have on the
+[17:17] west coast it's very different from what
+[17:19] happens on the East Coast but this
+[17:22] interesting like first in time mentality
+[17:24] that still exists is a little shocking
+[17:28] to me like that when you look at some
+[17:31] people in California will be entitled to
+[17:33] 75% of their share of water because they
+[17:37] were there before 1930 and some people
+[17:39] will get nothing and I just don't
+[17:43] understand that I don't understand why
+[17:45] we can't retroactively fit this fix this
+[17:49] water rights regime I leave I just push
+[17:52] put that out there to both of you if you
+[17:54] have any thoughts about that yeah it's
+[17:57] certainly a huge is issue and and on top
+[18:00] of that there's also been kind of um the
+[18:03] problem of different interest groups so
+[18:06] for example Farmers versus
+[18:08] conservationists lobbying government to
+[18:10] to get more rights over particular areas
+[18:14] or sources of water and then the
+[18:15] government kind of flip-flopping year to
+[18:17] year of over who gets the rights and
+[18:18] then there's kind of an incentive for
+[18:20] them to use all of it before it gets
+[18:21] given to someone else and it and it
+[18:23] doesn't actually conserve anything and
+[18:25] one of the interesting things is in in
+[18:27] the clth basin um in the in the west you
+[18:31] there was actually um a water Market um
+[18:34] design that they implemented where
+[18:36] people could essentially kind of
+[18:38] negotiate for how much water they used
+[18:40] and it wasn't like a first in time first
+[18:42] in right kind of model it was really
+[18:45] whatever you're willing to put into it
+[18:47] you can negotiate with others over what
+[18:49] that would look like how much you could
+[18:50] get how much you can sell to others Etc
+[18:53] and that allowed water uh levels to
+[18:55] recover and it allowed both farmers and
+[18:58] develop ERS and um conservationists to
+[19:01] be happy because they could kind of make
+[19:03] a cost benefit analysis of what this
+[19:05] water was worth to them and it made sure
+[19:07] that everyone thought of how much they
+[19:09] could conserve rather than how much they
+[19:10] could use up before others would take it
+[19:12] so that's that's I'm definitely not an
+[19:14] expert on this but I've seen some
+[19:16] interesting kind of water Market
+[19:17] proposals around that kind of stuff do
+[19:20] you know Chris how they deal with the
+[19:23] existing regime so in the clth Basin did
+[19:25] they already have a first in time kind
+[19:28] of right or did and they just took it
+[19:30] away what did they do yeah they they
+[19:33] they essentially as far as I know they
+[19:35] they took it away and replaced it with
+[19:36] this water Market model so there were no
+[19:38] kind of entrenched interest or or
+[19:40] lobbying power for people with more
+[19:42] money is basically you compete in a fair
+[19:44] market and the the consequence was that
+[19:47] water was a valuable asset rather than
+[19:49] something to be spent as quickly as
+[19:50] possible that's just that's that's
+[19:53] interesting and I think certainly I hope
+[19:56] something that uh states begin to
+[19:59] investigate though bringing Colorado New
+[20:01] Mexico Arizona California all to the
+[20:04] table it'll be quite a hercula effort
+[20:07] I'm sure hly one thing that struck me
+[20:10] and I'm wondering your thoughts on this
+[20:12] is the negative impact the
+[20:15] disproportionate impact on minority
+[20:17] communities and people of color because
+[20:20] of this water rights regime you know San
+[20:23] Francisco they kind of get as much water
+[20:25] as they want Central Valley where you
+[20:27] have a lot of immigrant labor not so
+[20:30] much how do you deal with that if at all
+[20:33] I'd also say you know don't forget about
+[20:36] Mexico right I in terms of the Colorado
+[20:39] River and where it goes or where it ends
+[20:43] um I don't know I think that social
+[20:46] movements have been trying to address
+[20:48] this for a long time I think that
+[20:51] there's a few different lines of
+[20:53] conversation we could have one is about
+[20:55] the balance between urban users in
+[20:58] agriculture and the question of you know
+[21:01] what sort of Agriculture should we be
+[21:03] having in some of these areas like the
+[21:05] Central Valley or the Imperial Valley a
+[21:08] lot of what's grown in the Imperial
+[21:10] Valley which has um very strong water
+[21:13] rights to the Colorado River like a huge
+[21:15] amount um that a lot of that is for
+[21:18] grass that's shipped to feed cattle in
+[21:21] other countries so there's a question
+[21:22] you could have about okay who owns this
+[21:25] land who's using the water who's
+[21:27] benefiting from it is it in the public
+[21:29] interest I don't think we're there I
+[21:31] mean these are very entrenched regimes
+[21:34] but I think that as things continue to
+[21:36] get worse there will there will be more
+[21:37] social contestation about all of this
+[21:40] yeah there was that interesting picture
+[21:42] of the of the truck removing the almond
+[21:45] trees that they were no longer going to
+[21:47] farm because they didn't have the water
+[21:50] to farm almond trees which are highly
+[21:52] highly irrigation dependent in a place
+[21:55] like California I think those are such
+[21:57] important questions and I I'm I hope
+[22:00] that policy makers are thinking about
+[22:02] them holistically because I think what
+[22:05] we're seeing is really state by state
+[22:07] them putting in different types of
+[22:09] solutions that aren't actually
+[22:10] addressing the fact that Colorado spans
+[22:13] multiple States and what I'm thinking
+[22:14] about right now is California and I
+[22:17] think Chris this is probably something
+[22:19] you would be interested in is that you
+[22:21] know California now is basically saying
+[22:24] you can't build in certain are or you
+[22:26] can build in certain areas but if you do
+[22:28] don't expect the California insurance to
+[22:31] back you up State insurance so I was
+[22:33] curious what you thought about that
+[22:35] because that's kind of pitting two
+[22:36] different private Industries against one
+[22:39] another and you know the insurance
+[22:41] companies who are saying we want out and
+[22:42] the building Industries who are saying
+[22:44] we need to build because people need to
+[22:46] have a place to live and the state
+[22:47] saying we're stepping back and we're
+[22:49] going to put in more regulation to make
+[22:51] sure that if you do burn if there are
+[22:53] burns your house stands up interesting
+[22:56] group of people involved in that
+[22:58] conversation I thought yeah I mean I
+[23:01] don't think it's the role of the state
+[23:05] to distort the market to the extent that
+[23:08] they're allowing or actively supporting
+[23:11] new homes to be built in an area that
+[23:13] risks literally endangering the people's
+[23:15] lives that live there and this is kind
+[23:17] of similar to the whole National flood
+[23:19] insurance program where millions of
+[23:22] homes around the country are um
+[23:25] essentially propped up by government
+[23:28] insurance home insurance um whereas they
+[23:31] get flooded frequently they're in areas
+[23:33] that will be increasingly vulnerable to
+[23:35] climate change um and and it's kind of
+[23:38] crazy that the only reason they're being
+[23:40] built there is because private insurance
+[23:41] doesn't want to build there and the
+[23:43] government is happily footing the bill
+[23:45] for it but the problem is that
+[23:48] especially in a lot of those places many
+[23:50] of the homes are actually second homes
+[23:52] for rich homeowners and so the
+[23:54] government is paying for those people
+[23:56] and for their Reckless decision to have
+[23:58] a home uh in a place that is likely
+[24:01] going to flood and actually if you look
+[24:03] at it it's not that Reckless of a
+[24:04] decision on their part because they're
+[24:05] not paying for it or or they're getting
+[24:07] a very good rate for it um so I think
+[24:09] it's it's it's very important to balance
+[24:12] the need for enough people to have homes
+[24:15] and making sure you're not building
+[24:16] homes where they're going to be burnt
+[24:18] down soon and then you go back to square
+[24:20] one to start with you've lost a lot of
+[24:21] money and lives in the meantime so I
+[24:24] think I think it's it's sensible for the
+[24:26] Californian government to kind of remove
+[24:27] itself from that
+[24:29] situation yeah I mean it'll be
+[24:32] interesting to see how how if it passes
+[24:36] because this is just a proposal from the
+[24:38] um from the government but it still has
+[24:40] to pass the California legislature and
+[24:42] I'm sure there's going to be a lot of
+[24:44] lobbying about it as we all know land
+[24:46] values in California are only going up
+[24:48] and housing is only getting more
+[24:50] expensive but Holly looks like you maybe
+[24:53] have something you wanted to
+[24:56] add no I just think that there's a lot
+[24:58] of people working on water issues in the
+[25:01] west and it's very
+[25:04] complicated yeah to say that again I
+[25:07] just I was struck though that this week
+[25:09] there was just so much press coverage
+[25:12] about it more than I've seen in a long
+[25:13] time it seems to have broken through
+[25:15] again in a way that I hadn't seen in a
+[25:17] few months so it caught my eye and I had
+[25:19] to want I had to talk about it so off to
+[25:22] our last conversation which is kind of
+[25:25] wonky um but I also think important
+[25:27] because and I also thought of Chris
+[25:29] again when I was reading about it
+[25:31] because it's so bipartisan and we are
+[25:34] trying to celebrate bipartisan wins on
+[25:36] this show so we have a whole bunch of
+[25:40] Acts that have come out in the last
+[25:43] couple weeks around carbon you know
+[25:45] incentivizing different types of carbon
+[25:48] mechanism carbon capture mechanisms so
+[25:50] maybe Chris you want to give a kind of a
+[25:52] quick overview and your thoughts and
+[25:54] where you think that where you think
+[25:56] we're going in Washington on this
+[25:58] sure well obviously the government has
+[26:02] become increasingly interested in kind
+[26:04] of helping scale up the technology for
+[26:06] carbon capture um and storage and so
+[26:10] they've been looking into that a lot and
+[26:13] um a while back there was um a a tax
+[26:17] credit called the 45q tax credit which
+[26:20] allowed um basically companies to
+[26:24] implement carbon capture projects and to
+[26:26] write some of that off in their tax
+[26:28] return and that vastly incentivized new
+[26:30] projects to come online um and so one of
+[26:33] the recent proposals is that this would
+[26:35] be um not only extended significantly um
+[26:38] I think a further 20 years um but also
+[26:42] that they would increase the dollar
+[26:44] value of each tax credit um and so the
+[26:46] essentially the idea is that we need to
+[26:48] rapidly scale up um carbon capture
+[26:51] Technologies around the country and this
+[26:52] would provide a a kind of cost-effective
+[26:55] financial incentive to do that um so
+[26:58] that's one of the major things and
+[26:59] that's been championed by both
+[27:00] Republicans and Democrats and it's
+[27:02] interesting this seems to be one of
+[27:03] those topics that they're converging and
+[27:05] coming up with policies that that gain
+[27:08] bipartisan support and that's really
+[27:10] really encouraging um another bill that
+[27:12] they're talking about is is the scale
+[27:14] act um which would
+[27:17] essentially expand the infrastructure um
+[27:20] necessary to be able to store the carbon
+[27:22] that is captured with these Technologies
+[27:24] and obviously that'll include um
+[27:27] transportation pipelines geological
+[27:30] storage all that kind of stuff um and so
+[27:32] you're right this is totally wonky but
+[27:34] it's cool to see Democrats and
+[27:36] Republicans coming together on what is
+[27:38] fundamentally kind of an innovation
+[27:40] problem and trying to figure out ways
+[27:42] for the the federal government to be
+[27:44] able to incentivize private innovators
+[27:47] and private companies to be able to come
+[27:48] up with these Solutions and I think it's
+[27:51] it's a rare and and encouraging example
+[27:53] of bipartisanship right now yeah so
+[27:56] Holly I'm curious as um how you feel
+[28:00] about tax credits that might be
+[28:02] benefiting the oil and gas
+[28:04] industry yes so we have the the catch
+[28:07] act which bumps the values of 45 Q up to
+[28:11] $85 a ton for Saline storage which I
+[28:14] think is great and $60 a ton for E so um
+[28:20] storage in depleted oil and gas
+[28:22] reservoirs which I am not in favor of I
+[28:25] don't buy the argument that e are is is
+[28:28] a bridge to Dedicated storage or to
+[28:32] scale I think it's just you know
+[28:34] handouts to the fossil fuel industry so
+[28:37] not so happy about that part of it but I
+[28:39] do think that 45q needs to be revised
+[28:42] and extended because it's hard for
+[28:44] developers to plan projects without
+[28:47] knowing what'll be the case down the
+[28:49] line um then also the carbon capture
+[28:52] Improvement act that involves bonds for
+[28:56] carbon capture Finance again I think
+[28:58] that's important and extending 45 Cube
+[29:01] for industrial emissions I think that's
+[29:03] probably a good step
+[29:06] too so kind of a mixed bag in all this
+[29:09] stuff yeah I I wonder and maybe Chris
+[29:12] you're you'd have a perspective on this
+[29:14] if that catch act the 45q tax credit
+[29:19] would have had bipartisan support
+[29:20] without the credit for the storage in
+[29:23] the oil and gas Fields the $60 that Oly
+[29:25] alluded to I think that was kind of
+[29:28] necessary for bipartisan
+[29:31] support yeah I mean one of the reasons
+[29:33] why you have Texan Republicans like Dan
+[29:37] khaw um kind of holding up 45q as a as a
+[29:41] good policy to uh as a good policy for
+[29:44] climate action is because they
+[29:46] understand that for their state which is
+[29:48] heavily relyant on natural gas and oil
+[29:51] that for those Industries to survive
+[29:53] they will have to innovate and adapt um
+[29:56] and be part of this transition um and so
+[29:59] many of those Republicans probably their
+[30:01] interest comes stems from that kind of
+[30:04] um understanding of what is important to
+[30:06] their state and their constituents and
+[30:08] um it probably is true that they they
+[30:10] wouldn't support it as much if it
+[30:11] weren't to include something like that
+[30:14] PA is that enough to make you feel okay
+[30:17] about it or you know at least it it'll
+[30:20] has a chance of passing at this point
+[30:22] and without that it might not you know
+[30:25] the sausage has to be made somehow
+[30:28] I don't know I'm not sure I would be
+[30:29] ready to compromise there if I was a a
+[30:32] lawmaker I mean I think some of this e
+[30:35] stuff risks stringing people Along by is
+[30:40] enhanced oil recovery for our
+[30:42] listeners this is supposed to be an
+[30:44] acronym free podcast um no I was I was
+[30:48] in the uh Oil Museum in Midland Texas
+[30:51] and there's this kind of exhibit trying
+[30:53] to attract people to work in oil and gas
+[30:56] and there are these questions like will
+[30:58] I still have a job if oil runs out and
+[31:01] then it'd be like no enhanced oil
+[31:03] recovery is coming online and this is
+[31:06] going to be a viable industry for
+[31:07] decades into the future and I'm like you
+[31:10] know a young person who has their life
+[31:12] ahead of them don't tell them that
+[31:14] something is going to be viable for a
+[31:16] very long time if it's not part of a
+[31:19] good climate future just thought it's
+[31:21] kind of misleading and that's my general
+[31:23] feeling about enhanced o
+[31:26] recovery I mean fair enough I have a I
+[31:30] have very mixed feelings about it I I am
+[31:34] always happy to see that two the two
+[31:36] parties working together I think anytime
+[31:39] you Republicans and I think Chris and
+[31:42] quill have both made this point can get
+[31:44] behind conservation types of activities
+[31:48] it's a really good thing because it
+[31:50] means we're moving the ball forward even
+[31:51] if not as fast as we needed to but I
+[31:54] also see your point Holly I mean do we
+[31:57] want to do we want to continue to prop
+[31:59] up that industry or do we kind of want
+[32:01] the forced retirement of that industry
+[32:04] and pivoting to other you know renewable
+[32:07] energy sources so instead of thinking of
+[32:09] themselves as oil and gas companies
+[32:10] thinking of themselves more as energy
+[32:12] companies which I'm sure they're folks
+[32:14] in their boardrooms are already doing
+[32:15] but oh I don't know such mixed feelings
+[32:18] I don't have an answer but I was happy
+[32:20] to see that more more attention is being
+[32:23] brought tax credits are awfully awfully
+[32:26] good way to get Innovation moving we saw
+[32:28] it in the Solar industry I think we and
+[32:31] I hope that we can um repeat it in the
+[32:35] this carbon capture area with that I
+[32:39] think it's time for sort of something
+[32:41] positive to end on though bipartisanship
+[32:43] is pretty positive to end on but Chris
+[32:45] do you have anything more you might want
+[32:47] to add to that happy story yeah I'll as
+[32:51] kind of my uh my happiness contribution
+[32:54] of the week um I read an interesting
+[32:57] article article about uh researchers at
+[33:00] Cornell University that are in the
+[33:03] process of developing a special type of
+[33:06] road that can charge electric cars by
+[33:09] virtue of driving on the road um and
+[33:12] obviously as people that know about
+[33:14] electric cars understand one of the big
+[33:16] problems for it is the fact that um a
+[33:19] the the mileage on them is still not as
+[33:22] good as it should be for it to be
+[33:25] convenient for a lot of people and the
+[33:27] in infrastructure is expensive and still
+[33:30] quite disperate across the country
+[33:32] obviously that's changing and and that's
+[33:34] potentially valuable but it'd also be
+[33:36] pretty cool to have um an actual road
+[33:39] that charges your batteries while you
+[33:40] drive and then they would have some kind
+[33:43] of like you know how you have the easy
+[33:45] pass on toll roads you'd have that on
+[33:46] your car and then they send you a bill
+[33:48] for how how how long you stayed on that
+[33:51] particular Lane and you don't have to be
+[33:52] on that lane so it's not being overused
+[33:55] and stuff like that so it's kind of pay
+[33:56] for playay um which I I don't know I
+[33:59] think that's a really interesting
+[34:00] concept and I always love to see that
+[34:02] kind of
+[34:02] innovation so some people might know um
+[34:06] but probably most listeners don't know
+[34:08] that before I started at Nory I was in
+[34:09] battery electric buses so I spent a lot
+[34:12] of time thinking about charging charging
+[34:14] stations all that good stuff and I heard
+[34:17] about a company like this when we were I
+[34:19] mean they weren't going to be relevant
+[34:21] for my specific area but out of Europe
+[34:24] is this one out of Europe that's doing
+[34:26] it and they were maybe Sweden and they'd
+[34:28] gotten some some funding from the
+[34:31] government
+[34:33] I honestly don't know that's okay just
+[34:37] keep or maybe it was Israel I you know
+[34:40] big difference between those two places
+[34:42] obviously but it was such an intriguing
+[34:45] idea and and I'm glad to see that maybe
+[34:48] it is picking up some more traction
+[34:50] because this was you know probably well
+[34:52] over a year ago that I heard about it
+[34:55] because I have thought the same thing as
+[34:56] I've been driving around in my ecar that
+[34:58] I can only go in the city in this and
+[35:00] this is kind of limiting and um
+[35:02] Washington state is going to be
+[35:05] outlawing um gas cars in 2030 I believe
+[35:09] and so that range issue really does need
+[35:12] to be solved because you can't even
+[35:13] drive across our state on most of these
+[35:15] single battery and charging takes a long
+[35:18] time so pretty exciting just one
+[35:22] interesting thing I point I'll add to
+[35:23] that is there's a in France a similar
+[35:26] concept where they try to make the road
+[35:29] basically one huge solar panel because
+[35:31] obviously the road is a lot of mileage
+[35:34] where you could have solar energy being
+[35:36] generated but they realized very quickly
+[35:38] that didn't work because solar panels
+[35:40] are turn out to be pretty fragile things
+[35:42] and having millions of cars drive over
+[35:44] them every day isn't a very good idea
+[35:46] especially the chemicals involved in all
+[35:48] that stuff so I'm not sure if that
+[35:50] similar problem would be for this but
+[35:53] yeah Innovations can sometimes sound
+[35:55] cool without being practical so we'll
+[35:56] have to wait yeah I'll have to wait and
+[35:58] see I mean that's pretty funny though I
+[36:01] I would have thought that was an
+[36:02] inherently known like solar panels seem
+[36:04] pretty fragile when I look at them on
+[36:06] roofs so I can't imagine them under a
+[36:08] car leave it to the French to to try and
+[36:11] do
+[36:12] that well thank you both Chris Holly for
+[36:17] another really fun
+[36:19] conversation and I will be talking to
+[36:22] you both next week until then to all of
+[36:25] our listeners thanks for hanging out
+[36:27] with us again and we look forward to
+[36:29] talking to you in a
+[36:36] week thanks so much for listening to
+[36:39] carbon removal Newsroom if you like the
+[36:41] show the best way you can help us is by
+[36:43] giving us a great rating and review in
+[36:45] apple podcast Following the show on
+[36:47] Spotify and by sharing the show on
+[36:50] social media tell your friends and help
+[36:52] us spread the word about what's
+[36:53] happening in the world of carbon removal
+[36:57] [Music]

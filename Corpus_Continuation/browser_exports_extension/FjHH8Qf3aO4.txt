@@ -1,0 +1,386 @@
+YouTube transcript
+Video ID: FjHH8Qf3aO4
+Language: en
+Captions: auto-generated
+Retrieved with: youtube-transcript-api (caption track, not the browser transcript panel)
+Tracks: en(asr)
+
+[0:00] looks like the hottest hot tub you could
+[0:02] possibly have you don't want to jump in
+[0:04] there no no
+[0:06] no what is the future of energy what is
+[0:10] the future of nuclear power I've once
+[0:12] again flown halfway across the world to
+[0:15] try to find a possible answer to that
+[0:17] question in the unassuming building
+[0:19] behind me Copenhagen atomics who thinks
+[0:22] that the solution to all of our problems
+[0:25] might be molten salt enough to power the
+[0:29] world
+[0:31] [Music]
+[0:35] C atomics is a startup company that
+[0:37] wants to bring a new technology to
+[0:40] Market uh that new technology is best
+[0:43] explained as thorum molden all reactors
+[0:46] it's a type of nuclear reactors that has
+[0:48] huge potential compared to classical
+[0:50] nuclear reactors the long-term goal for
+[0:52] the company is to mass manufacture these
+[0:55] reactors uh on ass simply lines and make
+[0:57] at least one reactor every day mass--
+[1:00] producing nuclear reactors one every
+[1:03] single day what are molten salt reactors
+[1:07] and how could they possibly scale like
+[1:10] this most nuclear reactors in the world
+[1:13] look like this fuel rods filled with
+[1:15] uranium pellets placed in a certain
+[1:17] orientation so that neutrons from fision
+[1:20] events continue a chain reaction
+[1:22] producing heat this reactor is suffused
+[1:25] with water which both keeps the fuel
+[1:27] from getting too hot and helps keep the
+[1:29] Chain Reaction going by slowing neutrons
+[1:32] down to suitable speeds water that gets
+[1:35] hot in the reactor is then moved past
+[1:37] colder water in a separate Loop
+[1:39] transferring Heat by simple
+[1:41] thermodynamics this heat is used to make
+[1:43] some of the water steam and that steam
+[1:46] is used to turn turbines generating
+[1:48] electricity the end goal of so-called
+[1:51] molten salt reactors is the same make
+[1:54] hot stuff that heats up gas to turn
+[1:55] turbines it's inside the reactor where
+[1:58] the goals diverge there are still
+[2:00] control rods but instead of fuel rods
+[2:02] filled with uranium pellets you have
+[2:04] liquid uranium fuel dissolved in a
+[2:07] molten salt this circulating salt
+[2:10] carries on a chain reaction that
+[2:12] produces heat again like a regular
+[2:14] reactor but because the fuel is a liquid
+[2:17] it can be moved in and out of the
+[2:19] reactor surrounding all of this is
+[2:21] another layer of radioactive liquid that
+[2:24] actually turns into more uranium fuel as
+[2:27] it's exposed to neutrons from the core
+[2:29] but we'll get to that later today's
+[2:32] episode is sponsored by radio code
+[2:34] Gamers I'm award-winning science
+[2:36] educator and nuke Hemsworth Kyle Hill as
+[2:39] of the filming of this video I am one of
+[2:41] the only people in the world to be
+[2:44] fortunate enough to explore the three
+[2:46] major nuclear disaster sites the
+[2:48] equipment that I've brought with me to
+[2:50] each of those sites the sponsor of
+[2:52] today's video radio code radio code
+[2:55] makes pocket sized radiation detectors
+[2:57] and spectrometers engineered
+[2:58] specifically for Science and enthusiasts
+[3:00] like you and me each radio code has an
+[3:02] isotope identifier Spectrum analyzer can
+[3:05] overlay radiation rates on Google Maps
+[3:07] provides energy and temperature
+[3:08] compensated dose rates and spectrums has
+[3:11] a food contamination testing mode and
+[3:13] has a mobile and PC app with awesome
+[3:16] features like spectrograms search events
+[3:18] lists and more one of my new favorite
+[3:20] things to do is track how radiation
+[3:22] increases depending on elevation so I
+[3:24] bring my radio code on every flight I
+[3:26] take to watch background radiation rates
+[3:29] increase by tens to hundreds of times it
+[3:32] really helps put some of the topics we
+[3:34] talk about here in proper context and if
+[3:36] you're watching this video you're
+[3:38] probably the kind of person radio code
+[3:40] makes these Sleek devices for go to the
+[3:42] link in the description Andor the
+[3:43] comments use my code Kyle to get 10% off
+[3:47] and support our nerdy work here so why
+[3:49] don't you get yourself a radio code and
+[3:51] be ready to cesium the
+[3:56] day as you can see molten salt reactors
+[3:59] are more complicated but with that added
+[4:02] complexity comes added benefits because
+[4:04] the liquid uranium fuel is mobile it can
+[4:07] be cleaned outside of the reactor
+[4:10] cleaned of the fision products that
+[4:12] normally accumulate in the fuel of
+[4:13] traditional reactors this means that the
+[4:16] fuel in a molten salt reactor can be
+[4:18] used until most of the file material is
+[4:20] used up dramatically extending the life
+[4:23] of the fuel and by surrounding the
+[4:25] Reactor with transmutable material a
+[4:28] molten salt reactor could also in theory
+[4:31] generate more fuel than it uses again
+[4:35] increasing efficiency you might be
+[4:37] wondering why molten salt and not
+[4:40] regular water it sounds a lot harder to
+[4:42] work with well it is but don't let the
+[4:45] language here fool you molten salt is a
+[4:48] lot more like water than you think so
+[4:51] first of all when you disolve your
+[4:54] nuclear fuel in the salt it's a little
+[4:57] bit like putting salt in water when you
+[4:59] put the salt in there salt water you
+[5:01] can't see the salt in there it's the
+[5:02] same if you dissolve uranium or thorum
+[5:05] in a salt it it's also you can't see it
+[5:07] it's just part of the now it's not water
+[5:10] it's called salt but uh that was really
+[5:12] surprising to me I had thought that
+[5:14] molten salt was going to be this hot
+[5:17] viscous liquid like lava but it's not
+[5:20] and that's the whole reason this design
+[5:22] works so the purpose of this test or
+[5:25] demo is to show the uh sort of the
+[5:28] viscosity of the Molen salt this is a
+[5:31] sodium chloride table salt table salt
+[5:33] yeah and there's like 30 lit something
+[5:37] in there and we will stir around it in a
+[5:39] little bit to see the viscosity and see
+[5:40] the color I think right now it's at
+[5:43] 850° C so I don't know what that is in
+[5:46] Fahrenheit yeah so I think uh going into
+[5:48] this if I was to think what molten salt
+[5:50] would look like and be like I think a
+[5:52] lot of people would think maybe it's
+[5:55] myself included more of like a slushy
+[5:58] like a slurry SL yeah but I think what
+[6:01] makes what people don't know and what
+[6:03] makes this technology really work is
+[6:04] that at this temperature molten salt the
+[6:06] viscosity is like water so you can
+[6:09] actually pump it around like water and
+[6:11] it's not this grainy kind of Sandy kind
+[6:14] of mixture yeah well let's see it for
+[6:16] ourselves yeah let's uh take
+[6:20] [Music]
+[6:35] wa
+[6:38] [Music]
+[6:39] who so now it's the time to uh end back
+[6:44] slightly see there's a crust on the top
+[6:47] yeah already from there but there's
+[6:49] almost no resistance it is it is like
+[6:52] water yeah it's like water you see it
+[6:54] sticks onto the pin because the pin
+[6:56] is is cold so freezes instantly when it
+[7:01] TR that's like it looks like deceptively
+[7:05] dangerous right that looks like the
+[7:07] hottest hot tub you could possibly have
+[7:09] you don't want to jump in there no no
+[7:11] no wow that is fast I I I would have bet
+[7:15] moneyy that it was more like lava when
+[7:18] you're stirring it but I I would have I
+[7:19] would have never expected
+[7:22] that molten salt reactors are designed
+[7:25] to work at much higher temperatures than
+[7:27] typical nuclear reactors this allows for
+[7:29] the liquefication of salts which again
+[7:31] unlike regular reactors can both be the
+[7:34] coolant and the fuel so instead of a
+[7:37] pressurized water reactor that keeps its
+[7:39] fuel in one place where it builds up
+[7:41] fision products and becomes less
+[7:42] efficient over time a molten salt
+[7:44] reactor is constantly circulating fuel
+[7:47] around the reactor removing fision
+[7:50] products as it does so this is the key
+[7:53] feature that could change the nuclear
+[7:55] economy uranium 233 doesn't exist in
+[7:57] nature it's a it's it must be made
+[8:00] inside nuclear reactors and and then
+[8:02] it's consumed right away in that process
+[8:05] and and converted into energy uh but
+[8:08] that process from thorum to uranium 233
+[8:11] in thermal spectrum is really efficient
+[8:13] so it's an opportunity to get nuclear
+[8:15] energy at much lower cost and working at
+[8:18] the melting point of salts these
+[8:20] reactors can get better thermodynamic
+[8:22] efficiency a lot better so the reason
+[8:25] why we want to put the fuel in the salt
+[8:27] is because that allow us to remove the
+[8:29] fishing product which is the sort of the
+[8:31] exhaust from the from the energy
+[8:34] creation process and those fishing
+[8:37] products are very radioactive and if you
+[8:39] can remove those from the salt you can
+[8:41] get much better fuel economy that means
+[8:43] your reactor going be smaller and you
+[8:46] the the price of the ND will be will be
+[8:47] lower so that's sort of the the core
+[8:50] idea of behind having molden salts I've
+[8:52] said before that nuclear power seems
+[8:54] complicated but at the end of the day
+[8:56] it's just spicy rocks making steam
+[8:59] Molten and salt reactors are more
+[9:00] complicated but in theory they can share
+[9:03] a similar Simplicity there's some
+[9:05] Physics but it's really not a lot
+[9:07] because most of this was like figured
+[9:08] out in the 40s and 50s so it's like at
+[9:11] most it's applied science and uh I would
+[9:14] usually call it like red hot Plumbing
+[9:16] because it's just pipes and pumps and uh
+[9:19] yeah a little bit of a special Source
+[9:21] from the nuclear material but in the end
+[9:23] it's just Plumbing the key to Copenhagen
+[9:26] atomics reactors the whole reason why I
+[9:28] flew to Denmark is the kind of molten
+[9:30] salt that they're using it's based on an
+[9:32] element named after the Norse god of
+[9:34] thunder the element I'm asked about when
+[9:36] it comes to nuclear reactors more than
+[9:38] any other
+[9:40] thorium thorium is a naturally occurring
+[9:43] slightly radioactive metal discovered in
+[9:45] 1828 by the Swedish chemist yanaka
+[9:48] Brazilia it was discovered to be
+[9:50] radioactive decades later in 1898 by
+[9:53] Carl Schmidt and in 1899 by Marie
+[9:57] K in fact it was the second radioactive
+[10:00] element ever discovered after uranium in
+[10:03] 1896 thorium has an incredibly long
+[10:06] halflife of 14 billion years roughly the
+[10:10] age of the observable universe and so is
+[10:12] only weekly radioactive via Alpha
+[10:14] radiation it's not very radioactive and
+[10:17] it's not file or splitable like uranium
+[10:20] 235 is so why have scientists looked to
+[10:23] thorium as a potential power source
+[10:25] since the 60s well the only natural
+[10:28] isotope of Thor thorium thorium 232
+[10:31] isn't file or able to continue on
+[10:33] nuclear chain reactions but it can be
+[10:36] made to
+[10:37] be physicists figured out that if you
+[10:40] could cram an extra Neutron into the
+[10:42] nucleus of thorium 232 it would become
+[10:45] thorium 233 and then Decay twice by
+[10:48] firing off electrons the first stop on
+[10:51] the Decay chain is protactinium 233 and
+[10:54] then uranium 233 uranium 233 is file and
+[10:59] can in theory be used in nuclear
+[11:01] reactors just like uranium 235 or
+[11:03] plutonium 239 and if you build the
+[11:06] reactor in the right way with more of
+[11:08] this so-called fertile thorium 232
+[11:11] around the neutrons that fly out after
+[11:14] the fision of uranium 233 can start this
+[11:17] chain all over again if only Alchemists
+[11:20] of old could see what we can do today if
+[11:24] this all sounds a lot more complicated
+[11:25] than simply enriching uranium and
+[11:27] putting it in a reactor it is is but
+[11:30] thorium as a power source has huge
+[11:31] potential benefits first of all it's
+[11:33] significantly more abundant in Earth's
+[11:35] crust it's one of the most abundant
+[11:38] heavy elements almost as abundant as
+[11:40] lead in fact thorium is so abundant that
+[11:44] its radioactive decay is the largest
+[11:46] single contributor to the Earth's
+[11:48] internal heat even if it wasn't as
+[11:50] common as it is Thorium can also make
+[11:53] more file fuel this ability in nuclear
+[11:56] circles shown in the Decay chain we just
+[11:58] went through is called breeding what is
+[12:01] breeding technically it's where you
+[12:04] produce more fuel than you consume so
+[12:06] that can seem sort of counterintuitive
+[12:08] but it comes from the fact that you need
+[12:09] one Neutron to drive the Chain Reaction
+[12:12] but every fishing event gives you a bit
+[12:14] more than two neutrons so you basically
+[12:15] have more than one Neutron spare that
+[12:17] you can utilize and then in our case we
+[12:20] utilize that extra Neutron to make new
+[12:22] fuel and that fuel then goes on to make
+[12:25] new fuel yeah yeah you get to that point
+[12:27] where you produce just as much fuel as
+[12:29] you need and then you can go a few per
+[12:30] beyond that and then you're in like the
+[12:33] the realm of compounding interest if you
+[12:35] can make a thorium reactor work it will
+[12:38] both be generating energy and making its
+[12:41] own fuel so the design has obvious
+[12:43] economic advantages too in Molen to
+[12:45] reactors you can get to a very special
+[12:48] situation where you can make a breeder
+[12:50] reactor and what is called thermal
+[12:52] Spectrum That's a Some Jen for nuclear
+[12:54] engineering saying that you slow down
+[12:56] the neutrons uh that means that you can
+[12:59] make the reactor smaller you need uh
+[13:01] less fuel that's something about the
+[13:03] nuclear engineering but in general the
+[13:05] the reactor becomes uh uh really
+[13:09] efficient when you can use slow neutrons
+[13:12] or thermal neutrons recall that thorium
+[13:14] reactors don't have static fuel it's
+[13:16] molten it's circula so not only can it
+[13:19] be efficient in that it creates its own
+[13:20] fuel by design a molten salt reactor has
+[13:24] the ability to actively remove the
+[13:25] fision products that build up in typical
+[13:28] reactor fuel Bund
+[13:29] increasing the efficiency of the fuel
+[13:32] itself in classical reactors the fuel
+[13:36] needs to be replaced every two years
+[13:38] because it it sort of runs out because
+[13:40] it's full of fishing products but in our
+[13:42] case we can use the fuel for 100 years
+[13:44] because it we can remove the fishing
+[13:46] products from the fuel while we're
+[13:47] running so it's completely different
+[13:49] right our fuel lasts for a long time but
+[13:51] our metal components only last for 5
+[13:53] years it's completely the opposite for
+[13:55] their
+[13:56] reactors by actively removing the lutant
+[13:59] that shorten the working life of fuel in
+[14:01] other reactors thorum molten salt
+[14:04] reactors would produce less nuclear
+[14:06] waste and that waste would be less toxic
+[14:09] China the only country that is
+[14:11] reportedly poised to commercialize
+[14:13] molten salt reactors estimates that the
+[14:15] Hazardous Waste production with thorium
+[14:17] will be a thousand times less than with
+[14:20] uranium eliminating the need for large
+[14:23] scale and or long-term storage the
+[14:26] radioactivity of this waste would drop
+[14:28] to safe levels in just a few hundred
+[14:30] years instead of many thousands another
+[14:33] potential benefit if China is successful
+[14:36] they are in an incredible position to
+[14:38] capitalize on thorium technology used
+[14:41] optimally one ton of thorium might
+[14:43] produce as much energy as 200 tons of
+[14:46] uranium or 32 million tons of coal
+[14:51] International experts also estimate
+[14:53] China doesn't disclose these things that
+[14:55] China has one of the largest thorium
+[14:57] reserves in the world enough to generate
+[15:00] the entire nation's energy needs for the
+[15:03] next 20,000 years a potential thorium
+[15:07] Dynasty if you will if a thorium molten
+[15:11] salt reactor could in theory be smaller
+[15:13] more efficient cheaper easier to mass
+[15:16] produce produces its own fuel produces
+[15:18] less nuclear waste and is harder to
+[15:20] weaponize because of the fuel that it
+[15:22] uses why isn't there a single operating
+[15:25] commercial reactor of this kind in the
+[15:28] world that's a good question a question
+[15:31] that people have been asking for 60
+[15:33] years now a
+[15:35] question for part
+[15:37] two until next time
+[15:43] [Music]
+[16:25] [Music]

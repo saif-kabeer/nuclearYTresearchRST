@@ -1,0 +1,411 @@
+YouTube transcript
+Video ID: KT5hYHdelmg
+Language: en
+Captions: auto-generated
+Retrieved with: youtube-transcript-api (caption track, not the browser transcript panel)
+Tracks: en(asr)
+
+[0:00] So, just a little while after partially
+[0:03] staking my reputation on it, it
+[0:05] happened. The United States is
+[0:07] functionally discarding linear no
+[0:09] threshold and ALARA
+[0:10] >> [music]
+[0:10] >> as the scientific basis for nuclear
+[0:12] regulatory policy. If you have no idea
+[0:15] what I'm talking about and why it
+[0:16] matters, [music] don't worry. We're
+[0:17] going to go through everything
+[0:19] step-by-step. But just to underscore why
+[0:21] this is important for you, even though
+[0:23] it is very esoteric sounding, one of the
+[0:25] scientists I spoke to describe the
+[0:27] effort to make this policy change as the
+[0:30] Apollo missions meets the Manhattan
+[0:32] Project.
+[0:34] That sounds really hard. My goal in this
+[0:37] video is to explain to you what is
+[0:39] changing, why it is changing, what it is
+[0:42] changing to, and why that matters to
+[0:44] you. However, of course, astute viewers
+[0:47] and observers of the nuclear space will
+[0:49] notice that I am extremely [music] late
+[0:52] to this news.
+[0:54] There's a good reason for that. I
+[0:55] actually wrote this video last year
+[0:57] before the news was public, and it was
+[0:59] supposed to come out in coordination
+[1:01] with the US Department of Energy to help
+[1:03] people understand it. But there's a lot
+[1:05] happening in US nuclear right now, and
+[1:07] the official ALARA news [music] release
+[1:09] kept getting pushed back. In the
+[1:10] meantime, what should have been a
+[1:12] straightforward industry update got
+[1:13] published early, and then published
+[1:16] independently. [music]
+[1:17] This had the obvious effect of making
+[1:19] the changes we're about to go through
+[1:21] seem all secretive and suspicious. Many
+[1:23] of you emailed me about it. But after
+[1:25] working with the professionals the
+[1:27] current administration actually charged
+[1:29] with making these changes since last
+[1:30] November, I can tell you that this was
+[1:33] not a trying to make sure the public
+[1:35] doesn't notice thing. It was more of a
+[1:37] important stuff getting lost in the
+[1:39] chaos of other administration stuff
+[1:42] thing.
+[1:43] You know what I mean. To be perfectly
+[1:45] clear with you, despite all of the other
+[1:50] stuff that is happening in United States
+[1:52] politics, [music] I still believe that
+[1:53] the elimination of LNT and ALARA is a
+[1:56] good move, and that's what we're going
+[1:58] to go through right now. Okay. From data
+[2:01] centers [music] to small modular
+[2:02] reactors to advanced thorium technology
+[2:05] to fusion, nuclear is so hot right now.
+[2:08] [music] In fact, world governments want
+[2:10] to triple global nuclear energy capacity
+[2:13] by 2050. One major obstacle holding the
+[2:15] industry back, however, is the
+[2:17] foundational assumption of radiation
+[2:19] regulation, [music]
+[2:20] the linear no threshold model.
+[2:22] If you want to know why this model
+[2:24] hasn't aligned with an evidence-based
+[2:25] approach to radiation protection for
+[2:27] decades, we explain why at length in
+[2:30] this video. But basically, LNT is a
+[2:32] model that says that no amount of
+[2:34] radiation is harmless and that any
+[2:35] amount increases cancer [music] risk.
+[2:38] Following this model, it makes sense to
+[2:40] regulate any radiation rate as low as
+[2:42] reasonably achievable, or ALARA, for
+[2:45] industry and the public. And so, this
+[2:48] has been the position of the United
+[2:49] States and the majority of world
+[2:50] governments for decades.
+[2:52] Radiation can cause cancer at very high
+[2:54] doses, and so get it as close to zero as
+[2:56] you can, even if there are only very low
+[2:59] doses.
+[3:00] The problem is that most of us will
+[3:02] never see radiation rates in these high
+[3:04] ranges, but our industries and homes and
+[3:06] environments are being regulated as
+[3:08] though we're bathing in the fallout of a
+[3:09] nuclear explosion.
+[3:12] Literally, LNT is based on atomic
+[3:14] [music] bomb survivors, not routine
+[3:16] X-rays.
+[3:18] LNT does not provide sufficient [music]
+[3:19] distinction between these extremes,
+[3:21] creating fear and phobia that I've
+[3:23] personally spent years trying to undo.
+[3:27] I
+[3:27] I've never seen that man in my life.
+[3:30] This painfully conservative approach to
+[3:32] radiation regulation can, and already
+[3:34] has, caused [clears throat] real harm.
+[3:36] Again, as I argue in this video, the big
+[3:38] news is that the current US
+[3:40] administration just happens to agree
+[3:42] with this assessment and has directed
+[3:44] regulatory bodies to do something about
+[3:46] it. And so, here we are today,
+[3:48] discussing some revolutionary policy
+[3:51] changes that the Idaho National
+[3:53] Laboratory and the US Department of
+[3:54] Energy are supposed to bring about soon
+[3:57] at the government's behest to usher in a
+[4:00] nuclear renaissance, as they call it. It
+[4:03] is no exaggeration to say that LNT has
+[4:05] been the most controversial thing in
+[4:07] nuclear for longer than I've been alive.
+[4:09] So, it shocked many in the US industry
+[4:11] when on May 23rd, 2025, the Trump
+[4:14] administration directed regulatory
+[4:15] bodies to quote, "reconsider that model
+[4:18] specifically and to see what could be
+[4:20] done about bringing radiation regulation
+[4:22] more in line with both modern science
+[4:24] and the modern desire for nuclear energy
+[4:26] and medicine."
+[4:27] Specifically, the administration
+[4:29] directed the Nuclear Regulatory
+[4:31] Commission or NRC to quote, [music]
+[4:33] "adopt science-based radiation limits
+[4:35] and reconsider reliance on the linear
+[4:37] no-threshold model for radiation
+[4:39] exposure and the as low as reasonably
+[4:41] achievable standard."
+[4:43] The order also seeks to turbocharge US
+[4:45] nuclear by fast-tracking licensing for
+[4:47] small modular reactors, adopting more
+[4:50] realistic risk assessments of reactors,
+[4:52] it's not 1986 anymore, and streamlining
+[4:55] public hearings. But, the really big
+[4:57] thing here is the government ordering
+[4:58] one of the most powerful nuclear
+[5:00] regulatory bodies in the world to
+[5:02] reconsider the bedrock of its policies.
+[5:04] It's why [music] Seth J. Cantor, the
+[5:06] health physics and radiological
+[5:08] engineering manager at INL, told me that
+[5:10] this was literally the most important
+[5:12] thing he's ever worked on in his storied
+[5:15] 50-year [music] career.
+[5:17] So, this is what Seth and his colleagues
+[5:19] stepped up to produce, [music]
+[5:21] a 78-page report reevaluating radiation
+[5:23] protection standards. As an industry
+[5:25] outsider, I'm happy to say that they
+[5:27] came to the same conclusions in this
+[5:29] report that I've independently presented
+[5:31] to you before, namely [music] that there
+[5:33] does appear to be a threshold where LNT
+[5:35] says there isn't one, around 100 mSv,
+[5:38] remember that for later, that you must
+[5:41] include biological repair mechanisms or
+[5:43] else regulations are unscientific, and
+[5:45] that LNT does not accurately predict
+[5:48] negative health outcomes below the
+[5:50] aforementioned limit. But so what? So
+[5:53] what if a regulation is so conservative
+[5:55] that it's not even true anymore? Isn't
+[5:57] it still safe for the general public?
+[5:59] The Union of Concerned Scientists seems
+[6:02] to think that changing this policy is a
+[6:03] bad idea, as does the Bulletin of Atomic
+[6:06] Scientists. [music]
+[6:07] And hey, they're atomic scientists.
+[6:09] Indeed, why would you ever want to
+[6:11] increase [music]
+[6:13] the the level of a of a bad thing that
+[6:15] you can have? Well,
+[6:17] >> [music]
+[6:17] >> that's because even limits on bad things
+[6:20] have a practical limit. One indication
+[6:23] that current regulations aren't exactly
+[6:25] realistic is that over the last 5 years
+[6:27] in the US nuclear industry,
+[6:29] >> [music]
+[6:29] >> the safest industry in the entire
+[6:30] country, by the way, there was only one
+[6:33] person who got near the regulatory limit
+[6:35] of 50 millisieverts per year, and not
+[6:38] even halfway there. In 2022, not a
+[6:41] single person working at a commercial
+[6:43] light-water reactor in the United States
+[6:45] got more than halfway to the yearly
+[6:47] radiation limit, not one.
+[6:50] It's a testament to just how much the
+[6:52] industry has learned over the decades
+[6:53] about effectively reducing doses.
+[6:56] Clearly, there is some room for
+[6:58] reevaluation here if literally no one in
+[7:00] an industry of tens of thousands has to
+[7:03] remind themselves what the rules even
+[7:05] are.
+[7:06] Maintaining ALARA has also significantly
+[7:08] impacted the expansion of nuclear power,
+[7:11] waste management, cleanup, and medicine
+[7:13] >> [music]
+[7:13] >> in the United States, and has warped
+[7:16] public's perception of radiation risk to
+[7:17] the point that they don't even know how
+[7:19] safe the industry is.
+[7:22] It's a common saying in the industry
+[7:23] that if the automotive industry was
+[7:25] regulated like nuclear is,
+[7:27] you'd bike to work.
+[7:29] But the public has a better
+[7:30] understanding of the risk of driving,
+[7:32] and so we've all decided to incur some
+[7:34] risk, a lot in the case of driving, to
+[7:37] get where we want to go faster.
+[7:39] Getting rid of LNT is the nuclear
+[7:42] industry trying to get to their [music]
+[7:43] destination faster by being realistic
+[7:46] with their risk.
+[7:48] Keeping linear no threshold around is
+[7:50] then kind of like keeping a workplace
+[7:51] safety sign around for roaming
+[7:53] knife-wielding Gary Buseys. Yes, that is
+[7:56] technically a dangerous thing that I
+[7:57] could encounter at my job, but it's so
+[7:59] unlikely that it's going to cost the
+[8:01] business a lot of unnecessary time and
+[8:03] money to make the workplace as
+[8:05] Busey-proof as reasonably achievable.
+[8:07] And it's going to give the public a
+[8:09] false impression of the frequency of
+[8:11] Busey-related incidents.
+[8:13] The chance is low,
+[8:14] but never zero.
+[8:16] So, ALARA in the United States is no
+[8:19] more. Reasonable will be replaced
+[8:21] [music] with reasonable science and
+[8:22] evidence, not overly conservative
+[8:24] extrapolation. Or, it will be
+[8:27] eventually.
+[8:29] Given the long history of LNT, specific
+[8:31] dose limits for public and industry are
+[8:32] the hardest things to change quickly.
+[8:34] And so, perhaps unsurprisingly, there
+[8:36] are no official changes to how much
+[8:38] radiation the NRC regulates down to for
+[8:40] the public or for industry. This is all
+[8:43] going to take a while, as it's going to
+[8:45] be a multi-phase process spread across
+[8:47] 17 different government agencies. And
+[8:50] you can imagine, with the state of US
+[8:52] politics, how easy that's all going to
+[8:54] be. But, experts at Idaho National
+[8:56] Laboratory and elsewhere do believe that
+[8:58] in the coming weeks, months, [music]
+[9:00] maybe even years, the United States
+[9:01] government will officially adopt dose
+[9:04] rate changes that will end up being the
+[9:06] final nails in the coffin for linear no
+[9:08] threshold in the United States.
+[9:11] Here's what they propose those final
+[9:12] nails should [music] be.
+[9:14] First, for those working in any
+[9:16] radiation-related industry, maintain the
+[9:18] annual dose limit of 5,000 mrem or 50
+[9:21] millisieverts, but eliminate ALARA
+[9:23] entirely below this threshold. Again,
+[9:26] this is huge. Instead of literally 100%
+[9:30] of DOE workers being below their yearly
+[9:32] limit, but still having to spend time
+[9:33] and money and advantage over countries
+[9:35] like China trying to get to zero. This
+[9:38] is acknowledging everything we've
+[9:39] learned about low radiation rates in the
+[9:41] last 80 years. The INL report also
+[9:44] contends that bringing up this dose
+[9:45] limit to 100 millisieverts per year
+[9:47] would be safe, though final regulations
+[9:50] are likely to stay at 50 with LNT ALARA
+[9:53] absent. Second, for the public, for you,
+[9:57] raise the annual limit from 1
+[9:58] millisievert per year to five. This is
+[10:01] also huge. One to five doesn't sound
+[10:03] like much, but relatively speaking, it's
+[10:05] like 400% increase. Such a big bump
+[10:08] should tell you just how overly
+[10:09] conservative LNT was in the first place.
+[10:11] >> [music]
+[10:12] >> INL notes that Americans already receive
+[10:14] an average of over 6 millisieverts per
+[10:16] year just from medical doses and
+[10:18] background radiation alone. Cosmic rays,
+[10:21] radon, uranium in the ground, etc.
+[10:22] [music]
+[10:23] And many other populated places on Earth
+[10:26] have much higher yearly doses than the
+[10:28] United States, all without observable
+[10:30] effects. The rest of the proposed policy
+[10:32] changes are administrative. Work with
+[10:35] other agencies to bring them in line
+[10:36] with the proposed limits. Actually
+[10:38] support science [music] that studies the
+[10:40] effects of low-level ionizing radiation
+[10:42] so that the limits can get even better.
+[10:44] And develop communication strategies for
+[10:46] communicating scientific evidence to the
+[10:48] public. Hey, that's that's what we're
+[10:51] doing right now. I should say that I am
+[10:54] on record that these dose rates could be
+[10:56] a lot higher. If we really acknowledge
+[10:58] how biological repair happens in your
+[11:00] DNA, if we acknowledge how cancer
+[11:03] treatment actually works, and helps
+[11:05] millions of people a year, we would be
+[11:07] giving people hourly limits on
+[11:09] radiation, not yearly limits. That could
+[11:12] be misleading and confusing. But hey,
+[11:14] not everyone has a Geiger counter, and I
+[11:16] guess we don't want to cause even more
+[11:18] confusion by making people track their
+[11:20] radiation doses hour to hour. I get why
+[11:23] the government was again conservative
+[11:25] with this. Before we end, I can sense
+[11:28] that some of you might still be a a
+[11:30] skeptical. Why would we want to increase
+[11:33] by 400%
+[11:35] something that is bad that has to deal
+[11:38] with public health and limits therein?
+[11:40] Well, I would like to point out that we
+[11:42] have done this in other areas of public
+[11:45] health to our [music] benefit. There is
+[11:47] similar concern and confusion around
+[11:49] changing the recommended schedule for
+[11:51] mammograms. Do we start at 40? At 50?
+[11:55] Every year? Every 2 years? Why would you
+[11:57] ever want to screen for breast cancer
+[12:00] less often?
+[12:01] Well, according to the data, more
+[12:03] frequent screenings could actually
+[12:05] stress both the medical system and
+[12:07] patients with unnecessary visits,
+[12:09] biopsies, false positives, all without
+[12:12] finding any more cancers. [music] It
+[12:14] sounds crazy, but the only way we can
+[12:16] really wrap our heads around
+[12:17] recommendations for millions, if not
+[12:19] billions, of people [music] is to follow
+[12:21] the data that removes stress and bias
+[12:24] and anecdote from the process.
+[12:27] So, after decades of regulations that
+[12:28] were overly conservative to the point of
+[12:30] being unscientific and actually deadly,
+[12:33] the United States is discarding ALARA in
+[12:35] favor of unbiased, unemotional data that
+[12:38] will, hopefully, not only revitalize and
+[12:41] turbocharge the nuclear industry in the
+[12:43] United States by getting rid of
+[12:44] time-and-money-consuming processes that
+[12:46] were in place for harmless radiation
+[12:48] levels, but also accurately communicate
+[12:51] the reality of radiation and its
+[12:52] potential harms to the public. So, that
+[12:55] is possibly once-in-a-lifetime nuclear
+[12:58] regulatory policy change. Of course,
+[13:01] given all the other [music] stuff the US
+[13:04] administration is
+[13:06] doing with varying degrees of
+[13:10] success, a lot of what we talked about
+[13:13] today might end up changing. But, it
+[13:15] does seem like the writing is on the
+[13:17] wall for LNT ALARA. If the Nuclear
+[13:20] Regulatory Commission, which is one of
+[13:21] the most influential nuclear regulatory
+[13:23] bodies in the world, ends up ditching
+[13:26] these policies, then it's likely the
+[13:28] rest of the world will, too. And then,
+[13:30] we can finally move on from a single
+[13:33] straight line about fruit fly mutations
+[13:36] in a paper from 1928.
+[13:39] Yeah, that's where LNT came from. But,
+[13:42] what do you think? As a member of the
+[13:44] public, does this seem like a good or a
+[13:46] bad idea as I have explained it to you?
+[13:49] If you work in the nuclear industry, as
+[13:51] many of you do, is this a sigh of
+[13:54] relief, or is this just additional
+[13:55] [music] scrutiny that you wouldn't
+[13:57] otherwise want? I understand both
+[14:00] perspectives. [music] As someone who
+[14:01] explains this or tries to for a living,
+[14:04] I would love to hear what you think down
+[14:06] there.
+[14:07] Until next time. Down Wait.
+[14:12] This is slightly higher than it usually
+[14:14] is.
+[14:17] I guess I'm just hot today.

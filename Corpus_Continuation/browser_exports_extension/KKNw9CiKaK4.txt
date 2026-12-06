@@ -1,0 +1,1733 @@
+YouTube transcript
+Video ID: KKNw9CiKaK4
+Language: en
+Captions: auto-generated
+Retrieved with: youtube-transcript-api (caption track, not the browser transcript panel)
+Tracks: en(asr)
+
+[0:02] um i am very excited to welcome our
+[0:05] speakers and begin the webinar
+[0:08] as a growing number of states and the
+[0:10] federal government
+[0:11] show interest in and support for
+[0:13] advanced nuclear technologies
+[0:15] there is a need to understand the
+[0:18] financial risks associated with bringing
+[0:20] these technologies to commercialization
+[0:23] during this webinar
+[0:25] experts in the nuclear industry will
+[0:27] share how risks can be mitigated in the
+[0:30] construction of new nuclear plants with
+[0:32] a focus on federal state coordination
+[0:35] risk mitigation through reactor design
+[0:38] and market development
+[0:40] development considerations
+[0:42] today we're going to hear from uh judy
+[0:45] greenwald the executive director of
+[0:47] nuclear innovation alliance
+[0:49] kirsty gogan co-founder of terra praxis
+[0:53] and managing partner of
+[0:54] lucid catalyst
+[0:56] and jeff brown managing director energy
+[0:59] futures financing forum and adjunct
+[1:02] professor of stanford school of earth
+[1:05] energy and environmental sciences
+[1:08] nehru staff will post the finalists full
+[1:11] bios in the chat
+[1:13] in the interest of time i will invite
+[1:15] judy to share her perspective followed
+[1:17] by kirsty in closing with jeffrey
+[1:20] following their presentations
+[1:22] we will open the floor to audience q a
+[1:25] please use the q a box at the bottom of
+[1:28] your screen to submit your questions to
+[1:31] the panelist at any time
+[1:33] and judy i'll turn it over to you
+[1:37] thanks so much to you commissioner anton
+[1:39] neruk for inviting me for those of you
+[1:42] who don't know the nuclear innovation
+[1:44] alliance or nia we're a small think and
+[1:47] do tank working to create the conditions
+[1:50] for success for advanced nuclear energy
+[1:52] to play a major role as a climate
+[1:54] solution
+[1:56] decarbonization is the biggest challenge
+[1:58] of the 21st century we need to reduce
+[2:00] carbon emissions not only from
+[2:02] electricity but also from transportation
+[2:05] industry and every other sector of the
+[2:07] economy
+[2:08] and we need to do so quickly if we want
+[2:10] to avoid the worst effects of climate
+[2:12] change
+[2:13] we need to develop demonstrate and
+[2:16] deploy new technologies rapidly and at
+[2:18] an enormous scale
+[2:20] each of these technologies cannot
+[2:22] operate alone they'll be part of a
+[2:24] complex system that must continuously
+[2:26] balance electricity supply and demand
+[2:28] across the country
+[2:30] many studies have shown that we're most
+[2:32] likely to achieve deep decarbonization
+[2:34] if we incorporate clean firm electricity
+[2:37] generation such as advanced nuclear
+[2:39] energy that can be dispatched when
+[2:41] needed and when abundant but variable
+[2:43] renewable energy isn't available
+[2:46] advanced nuclear energy can also help to
+[2:48] carbonize the industrial sector
+[2:50] for example industrial processes and
+[2:53] production of clean transportation fuels
+[2:55] like hydrogen or ammonia often need high
+[2:57] temperatures to operate most effectively
+[3:00] while these high temperatures can be
+[3:01] achieved through electric heating use of
+[3:04] high temperature process heat from
+[3:05] advanced nuclear energy could be much
+[3:07] more efficient and facilitate faster
+[3:09] decarbonization of these traditionally
+[3:11] hard to decarbonize activities
+[3:14] in order to play this large-scale role
+[3:16] as a climate solution
+[3:18] advanced nuclear energy must overcome
+[3:20] the challenges that conventional nuclear
+[3:22] energy has recently had in completing
+[3:25] projects on time and on budget
+[3:27] many root causes have been identified
+[3:30] for these construction delays and cost
+[3:32] overruns
+[3:33] first faulty project management project
+[3:36] management includes a set of skills and
+[3:38] practices that require significant
+[3:40] effort and learning from experience
+[3:42] second starting construction before
+[3:44] completing design without a subtle
+[3:47] design it's very difficult to do the
+[3:49] careful coordination of timelines and
+[3:51] schedules of contractors subcontractors
+[3:54] engineering and construction personnel
+[3:56] critical to maintaining a project
+[3:58] schedule and avoiding costly delays
+[4:01] third having reactors built entirely on
+[4:03] site also known as stick build
+[4:06] studies have shown that work is much
+[4:07] more efficient on higher quality when
+[4:09] completed in a controlled environment
+[4:11] such as a factory than in the field but
+[4:13] early nuclear plants were not designed
+[4:15] with this in mind
+[4:17] fourth having bespoke or custom built
+[4:20] reactors nuclear reactors have been
+[4:22] historically viewed in the united states
+[4:23] as projects and not products with every
+[4:26] reactor custom designed or engineered
+[4:28] for a specific customer or site
+[4:31] while customization has its benefits it
+[4:33] ultimately requires a significant number
+[4:35] of engineering and construction
+[4:36] modifications that could add delays
+[4:39] increase costs and limit the ability to
+[4:41] apply lessons learned from previous
+[4:43] projects to subsequent projects
+[4:46] fifth having a large reactor that is a
+[4:48] mega project with multi-year
+[4:50] construction schedules multi-billion
+[4:52] dollar budgets and tens of thousands of
+[4:54] workers across dozens of companies
+[4:56] mega projects regardless of industry can
+[4:58] be difficult to manage and are prone to
+[5:00] cost and schedule overruns as small
+[5:02] disruptions can have significant
+[5:04] cascading effects
+[5:06] construction delays affect the
+[5:07] availability of labor for key tasks
+[5:10] causing further delays and cost
+[5:12] increases the larger the project the
+[5:14] more prone to cost overruns and the
+[5:16] larger the overruns will be
+[5:18] advanced nuclear energy companies have
+[5:20] recognized these root causes and
+[5:22] historical experience and are working to
+[5:25] incorporate these lessons learned into
+[5:26] future deployments
+[5:28] reducing the financial and project risk
+[5:30] to new nuclear energy
+[5:32] advanced reactive developers are
+[5:34] incorporating a number of key design and
+[5:36] operational changes
+[5:38] first focus on having a complete design
+[5:41] before starting construction or ensuring
+[5:43] that designers engineers and
+[5:45] construction personnel have a plan for
+[5:48] incorporating changes efficiently into
+[5:50] the construction process microreactors
+[5:52] such as evinci from westinghouse will be
+[5:55] fully designed before construction so
+[5:57] that the risk of construction delays
+[5:58] will be minimized kairos power is
+[6:01] developing the kairos hermes reactor a
+[6:03] small test reactor that will enable
+[6:06] kairos to work through any design
+[6:07] changes at a small scale so the design
+[6:09] will be complete before it's attempted
+[6:11] at scale
+[6:13] second focus on incorporating modularity
+[6:15] and factory construction into the design
+[6:18] and construction of advanced reactors
+[6:20] and do it well
+[6:21] modularization and factory construction
+[6:24] can enable use of more efficient and
+[6:25] skilled labor to reduce errors and the
+[6:28] risks of on-site construction delays
+[6:30] the new scale reactors for example were
+[6:32] designed around factory construction and
+[6:34] modularization of their reactor systems
+[6:38] third focus on standardizing designs
+[6:41] standardization is critical to
+[6:43] repeatability and reducing construction
+[6:45] risk
+[6:46] transitioning advanced reactor projects
+[6:48] from projects to products
+[6:51] i'm sorry transitioning advanced nuclear
+[6:52] reactors from projects to products
+[6:55] enables advanced reactors to more
+[6:56] effectively utilize learning by doing in
+[6:58] factories through repeated processes
+[7:01] establish more robust and efficient
+[7:03] supply chains through ordering in bulk
+[7:06] and enable more efficient construction
+[7:07] and operation through standardized
+[7:09] practices
+[7:11] fourth focus on flexibility and
+[7:13] adaptability
+[7:14] the terrapower natrium reactor for
+[7:16] example is being designed with a heat
+[7:18] storage system that will enable a single
+[7:20] reactor to meet a wide range of
+[7:22] applications and power requirements
+[7:24] the heat storage system could be used
+[7:26] for industrial processes to enable more
+[7:29] effective load following to complement
+[7:31] renewable energy energy generation or to
+[7:34] meet a wide range of demand needs
+[7:36] this flexibility could enable a
+[7:38] standardized design to meet varying
+[7:40] customer needs
+[7:41] fifth focus on achieving the kind
+[7:45] significant lessons will be learned from
+[7:46] the construction and startup of a first
+[7:48] of a kind nuclear reactor leading to
+[7:51] gains in efficiency and productivity
+[7:53] associated with repeated construction of
+[7:55] a standardized product
+[7:57] aligning construction schedules and
+[7:59] having an order book of multiple
+[8:00] projects helps companies realize these
+[8:03] gains
+[8:04] advance reactor developers can seek to
+[8:06] build consortia among multiple customer
+[8:08] utilities so that first of a kind costs
+[8:11] and risks can be defrayed and learning
+[8:13] by doing can be realized over a larger
+[8:15] number of initial units
+[8:17] ge hitachi for example has developed a
+[8:19] significant order book of their bwrx 300
+[8:22] smrs and will have the opportunity to
+[8:25] incorporate lessons learned into the
+[8:26] construction of subsequent units
+[8:29] sixth most advanced reactors are smaller
+[8:32] than the reactors that we have today
+[8:34] making them easier to manage from a
+[8:36] project management standpoint with
+[8:38] smaller labor forces and shorter
+[8:39] construction timelines
+[8:41] this smaller size reduces the financial
+[8:43] risk for investors as they have to make
+[8:46] smaller investments with a lower
+[8:47] likelihood of significant cost overruns
+[8:49] due to their reduced complexity
+[8:52] these factors combine to lower
+[8:53] construction and financial risk
+[8:56] the x-energy xc100 reactor both has a
+[8:58] small reactor size and is modular
+[9:01] enabling the deployment of multiple
+[9:03] units to meet changing demand and
+[9:05] reducing the financial risk of any
+[9:07] single unit
+[9:08] seventh ensuring regulatory alignment
+[9:12] advanced reactors are pursuing different
+[9:14] licensing pathways with the nuclear
+[9:15] regulatory commission for their first of
+[9:17] a kind reactor designs to enable lessons
+[9:20] learned to be readily incorporated they
+[9:22] can use a more flexible process for
+[9:24] regulating a first of a kind design and
+[9:27] then adapt for more rapid regulation of
+[9:29] a standardized design
+[9:31] in summary advanced reactors are
+[9:33] positioned to incorporate lessons
+[9:35] learned from the delays and cost
+[9:36] overruns of prior new nuclear energy
+[9:38] projects
+[9:40] smaller reactor sizes both reduce total
+[9:42] project cost and risk and enable
+[9:44] modularization and more efficient
+[9:46] factory construction techniques
+[9:49] flexible regulatory pathways can reduce
+[9:51] the risks from first of a kind
+[9:53] construction while enabling advanced
+[9:55] reactor developers to transition to
+[9:57] faster licensing approaches once a
+[9:59] design is fully standardized
+[10:01] the importance of project execution puts
+[10:04] a premium on completing design work
+[10:06] before starting construction and
+[10:08] creating designs that minimize
+[10:10] construction impacts for changes that do
+[10:12] occur during construction
+[10:13] these tools can all help address the
+[10:15] challenges historically faced by nuclear
+[10:18] energy and de-risk advanced reactor
+[10:20] projects
+[10:22] and i'd be happy to take questions in
+[10:23] the q a section
+[10:33] all right thank you judy um
+[10:36] and i guess we go back to staff on this
+[10:39] do we want to move on to the next uh
+[10:42] speaker kirsty and then take questions
+[10:44] at the end or should we take questions
+[10:45] down
+[10:47] we'll save questions for the end but
+[10:48] encourage folks to submit in q a
+[10:50] throughout the webinar okay we'll go
+[10:52] ahead and move on to kirsty please
+[10:55] okay thank you so much um
+[10:58] and uh delighted to be here uh with you
+[11:00] all thanks for the invitation um so
+[11:02] these slides um are actually from a
+[11:04] report that we just published last week
+[11:07] uh called beautiful nuclear which is
+[11:09] available at lucid catalyst which is a
+[11:11] consulting firm
+[11:13] i'm the co-founder
+[11:15] along with eric ingersoll
+[11:17] and
+[11:18] our sort of primary sort of mission um
+[11:22] in in our consulting firm lisa catalyst
+[11:24] and in our nonprofit terror praxis
+[11:27] is really um focusing on designing very
+[11:30] scalable applications for nuclear
+[11:33] technologies to make
+[11:35] uh
+[11:36] useful contributions to the toughest
+[11:38] parts of our decarbonization challenge
+[11:41] matching renewables in future
+[11:43] electricity grids repowering coal
+[11:45] producing
+[11:46] uh low car low cost zero carbon
+[11:48] synthetic fuels
+[11:50] uh to tackle uh to tackle those areas in
+[11:53] particular so i encourage you to look at
+[11:55] the report i'll put links to all the
+[11:57] reports i refer to um in the chat
+[12:00] um and i hope you'll agree that not only
+[12:01] is it a beautiful report but also that
+[12:03] nuclear energy is beautiful as well not
+[12:05] only because of its tiny land use and
+[12:08] life cycle footprint that enables it to
+[12:10] protect nature while delivering
+[12:12] civilization scale abundant clean energy
+[12:15] which of course are fundamental to our
+[12:17] future health and well-being and
+[12:18] prosperity on this planet
+[12:20] but nuclear also helps meet all 17 of
+[12:24] the united nations sustainable
+[12:25] development goals and there is no other
+[12:27] electricity generation technology that
+[12:30] can match that diversity of beneficial
+[12:32] impacts if you could go to the next
+[12:34] slide please
+[12:35] so to make a meaningful contribution
+[12:37] towards clean reliable and economical
+[12:40] future energy systems nuclear plants um
+[12:43] uh
+[12:44] are going to need to be very cost and
+[12:45] risk competitive with other low-carbon
+[12:47] technologies and within very near-term
+[12:50] time frames um that's what i'll be
+[12:52] speaking about today of course we all
+[12:53] know that recent new builds in the
+[12:55] united states and in europe
+[12:57] have suffered from two phenomena firstly
+[12:59] they're very expensive in absolute and
+[13:01] relative terms
+[13:03] uh the cost per megawatt installed along
+[13:05] with the size of the plant makes them
+[13:06] very expensive power plants and secondly
+[13:09] they've all been delivered over budget
+[13:11] and late um
+[13:13] and that makes nuclear construction a
+[13:15] pretty risky investment and that in turn
+[13:18] increases the cost of borrowing money
+[13:20] for new projects so let's see how we can
+[13:22] address those those two big challenges
+[13:24] next next slide please
+[13:26] now as you can see from this chart which
+[13:28] is from a another study that we did for
+[13:30] the energy technologies institute the
+[13:32] nuclear cost drivers study
+[13:35] where we reviewed the 30 most recently
+[13:37] completed plants around the world
+[13:39] we found a very small sample of first of
+[13:42] a kind first in the generation plants
+[13:45] that you can see on the top left of the
+[13:46] chart here which had you know
+[13:49] high cost outcomes
+[13:51] but that they really were not a
+[13:53] representative sample of the costs that
+[13:54] are being achieved globally today in
+[13:57] fact the global average
+[13:59] uh
+[14:00] nuclear plant is uh being delivered
+[14:01] today for less than four thousand
+[14:03] dollars a kilowatt and with actually
+[14:04] very compelling uh schedules as well so
+[14:07] if you could go to the next slide please
+[14:09] so this this was a sort of very
+[14:10] evidence-based study um
+[14:13] and uh the result was that we identified
+[14:15] a very actually very small number of
+[14:17] factors that drive uh nuclear power
+[14:19] plant costs and judy has um uh superbly
+[14:23] outlined many of those so i i don't want
+[14:25] to repeat much of what she's said but
+[14:27] this chart is helpful i think in
+[14:30] sort of highlighting um
+[14:32] the characteristics that are common
+[14:33] amongst low-cost and and higher-cost
+[14:36] projects
+[14:37] so you can see the elements of capital
+[14:39] are being contrasted against four kind
+[14:41] of groups of nuclear power plant
+[14:43] projects firstly the high cost first of
+[14:45] a kind group which is based on the
+[14:47] recent experience in europe and the us
+[14:50] and then a benchmark plant which is
+[14:51] actually um
+[14:53] a sort of median
+[14:55] outcome for
+[14:57] the historic u.s nuclear fleet
+[15:00] and then that's
+[15:02] the third bar there you can see is is
+[15:04] showing the best performing u.s plants
+[15:06] that were delivered in that that first
+[15:08] sort of wave
+[15:10] of nuclear build um
+[15:13] uh in the sort of 80s and
+[15:15] 70s 80s
+[15:17] um and then finally the low-cost plants
+[15:19] that are based on the current experience
+[15:20] in the rest of the world row now the
+[15:22] first thing to notice is that despite
+[15:24] the wide variation that we see between
+[15:26] the current current u.s and eu and asian
+[15:29] labor costs
+[15:30] this category um uh hopefully you can
+[15:33] see the key there at the the bottom
+[15:35] right isn't the main driver
+[15:37] to the differences in cost outcomes the
+[15:40] second thing to notice is that the green
+[15:41] bars show the very considerable
+[15:43] differences in interest during
+[15:44] construction primarily that reflects the
+[15:46] duration of the construction and the
+[15:48] capital costs interest during
+[15:50] construction for our project was
+[15:52] levelized at seven percent so the the uh
+[15:55] the the cost of capital wasn't the
+[15:57] factor but the the projects that
+[15:59] experience really severe delays
+[16:01] do cost more so that's what you're
+[16:03] seeing there and then thirdly the
+[16:04] indirect services costs shown in dark
+[16:06] blue shows really substantial variation
+[16:10] and these are driven by
+[16:11] inefficiencies and design completion as
+[16:13] we heard from judy a moment ago and a
+[16:15] need to resolve quality and regulatory
+[16:17] issues that often entail extensive
+[16:19] engagements with regulators and
+[16:20] suppliers and rework and additional
+[16:22] design work and on-site rework and
+[16:24] delays and
+[16:26] and so there you have you know very
+[16:27] considerable driver of cost and the
+[16:29] small sample of highest cost nuclear
+[16:31] plants here are all just to remind you
+[16:33] first of a kind projects being built in
+[16:35] in the
+[16:36] europe and us after decades of
+[16:38] inactivity in construction
+[16:40] and by contrast the majority of those at
+[16:42] the low end of the scale are all end of
+[16:44] a kind units
+[16:45] if you could go to the next slide please
+[16:47] so
+[16:48] the evidence that we've been seeing so
+[16:50] far is that new build programs around
+[16:52] the world show that that first of a kind
+[16:54] plants represent actually a major
+[16:55] investment
+[16:56] in skills and capability and i really
+[16:58] think that's an important way of looking
+[17:00] at it we you know we sort of are really
+[17:03] trying hard to sort of frame the
+[17:04] experience at hinckley which is you know
+[17:06] our sort of first of a kind first in a
+[17:08] generation project in the uk similar to
+[17:10] experience really in some ways to vogel
+[17:13] it is a huge investment in establishing
+[17:15] skills and capability in the supply
+[17:17] chain the regulator the project
+[17:18] leadership teams and of course the
+[17:20] workforce as well and then once you've
+[17:22] made that investment you can gain
+[17:24] significant productivity improvements
+[17:26] and cost-effectiveness as you can see
+[17:28] here in this chart
+[17:31] which represents the sort of
+[17:32] programmatic
+[17:33] experience the end of a kind so those
+[17:36] first-of-a-kind costs you should only
+[17:37] have to spend them once to license the
+[17:39] design and qualify the supply chain
+[17:41] establish the skills and capability in
+[17:42] the workforce
+[17:44] and then you should be able to achieve
+[17:47] far lower costs and performance
+[17:48] improvements so the counterintuitive
+[17:51] conclusion here that i want you to to
+[17:53] take away is that the best thing that
+[17:55] the us could do after completing vogel
+[17:57] is immediately build another one okay
+[17:59] you've made a really big investment here
+[18:01] and you could benefit from these kinds
+[18:03] of programmatic cost reductions if you
+[18:05] can sequence across
+[18:07] uh to do another project
+[18:09] it's just worth noting here you've got
+[18:11] france and sweden
+[18:13] that in just under two decades sweden
+[18:16] decarbonized its in electricity grid
+[18:18] whilst decreasing of course its per
+[18:20] capita emissions by 75
+[18:22] and simultaneously growing its economy
+[18:24] and maintaining some of the lowest
+[18:26] electricity prices in the world and then
+[18:28] france of course is one of the very few
+[18:30] modern industrialized economies that
+[18:32] have actually managed to decarbonize
+[18:35] their electricity production almost
+[18:36] completely without the help of any
+[18:38] significant location dependent hydro or
+[18:40] geothermal
+[18:41] 56 reactors the majority were built in a
+[18:43] 15-year period so anyone tells you that
+[18:45] you know nuclear is too slow then you
+[18:47] know you can you can point to these
+[18:48] examples we have not decarbonized any
+[18:50] other modern industrialized economy with
+[18:53] uh
+[18:54] with variable renewables so
+[18:56] that's what success looks like from a
+[18:58] climate perspective and also you know
+[19:00] france now derives 70 to 75 percent of
+[19:02] its electricity from nuclear and
+[19:04] receives about 3 billion euros per year
+[19:07] for exporting clean electricity to its
+[19:09] neighbours it's the world's largest
+[19:11] exporter of electricity
+[19:13] so next slide please so here we have um
+[19:15] two lists
+[19:17] we have a joke um eric and i that uh
+[19:20] that we we sometimes think that the
+[19:21] project leaders for some of the uh
+[19:23] recent experience in u.s and and eu
+[19:26] got the lists mixed up and then
+[19:29] diligently followed them because what we
+[19:31] found in the
+[19:32] the sort of very bimodal
+[19:35] outcomes in our review of the global
+[19:37] nuclear um experience was was that you
+[19:40] know the low-cost plants
+[19:41] pretty much did tick off each of the
+[19:43] items there that you see as as the sort
+[19:45] of the key characteristics of a low-cost
+[19:48] outcome and equally unfortunately in the
+[19:50] high-cost outcomes as well as judy was
+[19:53] highlighting the lack of a completed
+[19:55] design before starting construction
+[19:57] um significant delays and rework
+[20:00] required um long schedules you know the
+[20:03] the these were all sort of features of
+[20:05] those of those plants now in the there's
+[20:08] an article that i would like to share
+[20:09] with you um in the chat which was a
+[20:12] journal article for the bridge
+[20:14] and that
+[20:16] provides a lot more detail around each
+[20:18] of the sort of cost drivers um
+[20:21] and actions that can that can be taken
+[20:23] um and that's now being actually
+[20:25] uh incorporated and implemented in the
+[20:28] uk industry this sort of very detailed
+[20:31] sort of best practice guide
+[20:33] for um for for getting good outcomes so
+[20:36] i'll share that link with you and of
+[20:37] course there are other studies the mit
+[20:39] future of nuclear study
+[20:41] is is excellent and highlights you know
+[20:44] uh things like for example um reducing
+[20:47] um uh the amount of nuclear grade
+[20:49] components and substituting concrete
+[20:51] with structural steel
+[20:53] um and you know the application of
+[20:56] prefabrication off-site fabrication you
+[20:58] know this kind of thing so there's
+[20:59] multiple units on a single site so
+[21:01] there's a there's a good long list so i
+[21:03] encourage you to to look at that if
+[21:05] you'd like to learn more so next slide
+[21:07] please so the the key idea here really
+[21:09] is that for traditional construction
+[21:11] you can apply a highly focused and
+[21:13] deliberate program and achieve really
+[21:15] pretty good cost outcomes and improve
+[21:17] the efficiency of the construction
+[21:18] process over time but as judy was also
+[21:21] saying you know if you really want to
+[21:22] get down to the sort of scale of
+[21:23] deployment the rate of deployment and
+[21:26] the very low costs that are going to be
+[21:28] required for nuclear energy to make the
+[21:30] kind of substantial contribution to our
+[21:32] climate and energy
+[21:34] needs then we're going to need to move
+[21:37] from a project-based approach to a
+[21:39] product-based approach and and you can
+[21:41] see here in the report that we outlined
+[21:43] this pathway
+[21:44] to very low costs um
+[21:47] so if we go to the next slide please
+[21:49] ultimately you know when we talk about a
+[21:51] product based approach we're moving
+[21:52] we're talking about moving from sort of
+[21:55] traditional construction
+[21:57] the products that are designed for
+[21:58] manufacturing assembly in high
+[22:00] productivity manufacturing environments
+[22:02] and i'm going to get to that in just a
+[22:03] moment but first
+[22:05] let's just remember that extending
+[22:07] long-term operation of the current fleet
+[22:08] is the most cost effective way to add
+[22:11] clean energy production this slide sorry
+[22:13] it's from our beautiful nuclear report
+[22:14] which is mostly focused on the eu but
+[22:17] really it doesn't matter whether plants
+[22:18] are prematurely closed in germany or in
+[22:20] the us they're being replaced by gas or
+[22:22] coal and this has to end
+[22:25] california is considering keeping diablo
+[22:27] canyon open which is very welcome and i
+[22:29] invite you to check out another report
+[22:31] which i'll stick in the chat which we
+[22:33] co-authored with mit and stanford and
+[22:35] assesses the potential for diablo canyon
+[22:37] to reduce not only power sector
+[22:39] emissions in california but also
+[22:42] to supply low-cost desalinated water and
+[22:44] green hydrogen
+[22:46] that would cost 50 percent less than
+[22:47] hydrogen produced from solar and of
+[22:49] course with a much smaller land
+[22:50] footprint
+[22:52] so you know i urge you the u.s please
+[22:55] move from premature closure of plants to
+[22:57] supporting policy and financing
+[22:59] frameworks for refurbishments of
+[23:01] existing plants that can be funded with
+[23:03] the lowest cost capital available so if
+[23:06] you could go to the next slide please
+[23:08] and i should do a little time check here
+[23:10] and i'm just going to speak um
+[23:13] now briefly about some future
+[23:14] opportunities so if you could just go
+[23:16] straight on to the next slide
+[23:18] which is our re-powering whole
+[23:21] program of work which is really taking
+[23:23] some of these insights and best
+[23:25] practices that we've been describing
+[23:26] today sort of logical conclusion this is
+[23:28] really moving to design from manufacture
+[23:31] and assembly with highly standardized
+[23:33] building system design that can it can
+[23:36] achieve
+[23:37] a very low cost very repeatable
+[23:40] um and uh and very large scale
+[23:42] deployment and to repower coal plants
+[23:45] which globally the two terra watts of
+[23:47] coal currently operating and still
+[23:48] frankly expected to still be operating
+[23:51] in 2050 contributes almost a third of
+[23:54] our total global carbon emissions so
+[23:56] this is a big one you could go to the
+[23:57] next slide please but closing down these
+[23:59] plants of course is very challenging and
+[24:02] it's actually threatening you know
+[24:03] frankly the prospect the devastating
+[24:05] prospect of closing down even old coal
+[24:07] plants in the us
+[24:09] is you know threatening to derail the
+[24:10] climate agenda um
+[24:12] and you know therefore we really have to
+[24:14] design
+[24:15] our climate strategies with
+[24:16] environmental justice and climate
+[24:18] justice at their hearts otherwise they
+[24:20] will fail they will not gain the public
+[24:22] and the political support that we need
+[24:24] so how do we design a building system
+[24:27] that can actually be deployed to repower
+[24:30] you know all the coal plants in the u.s
+[24:32] where we have to apply principles of
+[24:34] standardization
+[24:35] to meet different energy and heat
+[24:36] requirements at the coal plants um
+[24:39] to
+[24:40] accommodate different advanced heat
+[24:41] source technologies that are being
+[24:43] demonstrated and commercialized today
+[24:45] but we don't know yet
+[24:46] which ones are going to be successful we
+[24:47] hope they all will be but we don't
+[24:49] really know which ones will be yet
+[24:51] so our building system deployment
+[24:53] architecture is designed to accommodate
+[24:55] uh multiple advanced heat sources and
+[24:58] then of course designed for the uh site
+[25:00] layouts and local requirements as well
+[25:02] and if you could go to the next slide
+[25:04] please how how do we do that so
+[25:06] we're employing a bunch of different uh
+[25:08] innovations that are either being um
+[25:10] demonstrated
+[25:12] um and um and proven and uh uh agreed
+[25:16] with the like with the regulator
+[25:18] elsewhere or being in imported from
+[25:21] other sectors from uh where they've got
+[25:23] a very well established um track record
+[25:25] so the first idea here to say is that
+[25:28] we're intending to reuse the um majority
+[25:31] of the existing coal plant balance of
+[25:33] plant
+[25:34] um other than the course of the coal
+[25:36] boiler
+[25:37] so think of this as being a little bit
+[25:38] like um well we're using i'll i'll give
+[25:41] that analogy in a moment we're we're
+[25:43] using the heat transfer and storage
+[25:44] system that judy also mentioned that
+[25:46] natrium are um
+[25:48] developing there's a topical report in
+[25:49] the works of the nrc on this right now
+[25:51] too and the great thing about this is is
+[25:54] that it de-links the power island from
+[25:56] the heat island and i'll say more about
+[25:58] that in a moment but then we also have
+[25:59] um
+[26:00] uh taken out as it stripped out as much
+[26:02] of the safety grade components as
+[26:04] possible so we have as much as possible
+[26:06] in commercial grade buildings outside of
+[26:08] the regulatory scope
+[26:10] and and
+[26:12] the
+[26:12] standardized advanced heat source
+[26:15] system is incorporated included in a is
+[26:19] sorry integrated into a building system
+[26:20] which is incorporating seismic isolation
+[26:23] and seismic isolation enables
+[26:25] standardization it's actually the
+[26:27] seismic variance that drives a lot of
+[26:29] the site-by-site redesign that means
+[26:31] that every single nuclear plant is is is
+[26:34] different and has to be redesigned
+[26:36] leading to all of the
+[26:38] the costs and uncertainty and additional
+[26:40] regulatory engagement and licensing
+[26:42] uncertainty that we've been speaking
+[26:43] about so far
+[26:45] next slide please um
+[26:47] so here's the thermal energy storage
+[26:50] close-up so there's a bunch of benefits
+[26:52] here it means you can reuse the existing
+[26:54] coal plant and if the steam turbine
+[26:55] trips it's not going to propagate
+[26:57] through to create an issue with the heat
+[26:58] island so it's reducing the regulatory
+[27:01] scope
+[27:02] um just to the heat island which is
+[27:04] obviously a very cost-effective thing to
+[27:06] do
+[27:08] but it also enables the um
+[27:11] the the nuclear plant to run the heat
+[27:13] island to run at its full capacity
+[27:15] charging the battery um essentially and
+[27:18] making the plant into a very flexible
+[27:20] dispatchable plant which is
+[27:22] very valuable
+[27:24] in in grids with high penetrations of
+[27:27] renewables
+[27:28] next slide please
+[27:30] i think this might be my last one
+[27:32] yes so so we are um we're designing this
+[27:35] sort of the building system to be very
+[27:36] low-cost very fast and very repeatable
+[27:39] but the the whole transaction is
+[27:41] actually
+[27:42] um uh also going to be designed to
+[27:45] enable the coal plant owner to engage in
+[27:48] every step of the process in a way which
+[27:50] doesn't cost hundreds of millions of
+[27:52] dollars and take years and require
+[27:54] bespoke
+[27:55] one-off
+[27:56] approaches every time and we're working
+[27:59] with
+[28:00] microsoft
+[28:01] to design and host these digital tools
+[28:03] that enable the site screening the
+[28:05] initial site screening and project
+[28:06] definition and then pre-construction and
+[28:09] ultimately the construction and
+[28:11] operation um
+[28:13] to be uh to be done through a very
+[28:15] standardized
+[28:16] um approach including interactions with
+[28:18] the regulator with the supply chain with
+[28:20] the investors
+[28:22] and the advanced heat source vendors
+[28:23] each of the stakeholders will be able to
+[28:24] interact with this online platform
+[28:26] and then i think now on my last slide
+[28:28] thank you um
+[28:31] it just shows you the team that we're
+[28:32] working with you know you've heard of
+[28:33] some of these organizations um
+[28:36] uh
+[28:37] mit and the university of buffalo are
+[28:39] bringing
+[28:40] you know tremendous sort of technical
+[28:41] expertise and seismic isolation and the
+[28:44] thermal interface with the cold plants
+[28:46] and and then of course we also have our
+[28:47] customers um who are working with us to
+[28:50] define and test and iterate the the
+[28:52] tools that we're developing
+[28:54] next slide please
+[28:57] and here it is there's a rendering of
+[28:59] one of the coal plants um
+[29:01] now i have a couple of additional slides
+[29:02] making recommendations but i may be out
+[29:04] of time so if you if you wanted to skip
+[29:07] through those and then i'm sure they
+[29:08] would be
+[29:09] able to be shared
+[29:11] online um
+[29:13] but you know i i think they've made
+[29:15] these points um and uh the key quote
+[29:18] here is that without an important
+[29:20] contribution from nuclear energy the
+[29:21] global energy transition
+[29:23] will be much harder and this is fatty
+[29:25] bureau from the international energy
+[29:26] agency
+[29:28] and
+[29:29] i i'm sure we all agree with that so
+[29:31] thank you so much for your attention and
+[29:32] look forward to the discussion
+[29:35] well thank you kirsty and uh we'll still
+[29:38] hold questions to the end and we'll move
+[29:39] on to
+[29:40] jeff brown
+[29:42] all right
+[29:43] well um hello everybody and i'm jeff
+[29:47] right now i teach at stanford and have
+[29:49] my own consulting firm but
+[29:52] ex-energy secretary moniz asked me to
+[29:54] start up a project which i've done
+[29:57] underneath the auspices of his firm
+[30:00] energy futures initiative
+[30:02] it's called the energy futures financing
+[30:05] forum a mouthful
+[30:07] you know we call it ef cubed for short
+[30:09] but what it is all about is
+[30:12] how do you actually
+[30:14] take the things that we know we need to
+[30:16] do to decarbonize
+[30:18] and aren't easy to finance you know
+[30:20] things like carbon capture
+[30:23] long distance transmission small modular
+[30:25] reactors etc
+[30:27] how do you move them from now
+[30:30] where they're very difficult to finance
+[30:32] to making them much easier to finance in
+[30:36] the regular old
+[30:37] listed you know stock market
+[30:40] and investment grade debt market i.e the
+[30:43] markets the regulated utilities tab
+[30:46] and um if you go to the next page
+[30:49] what we're going to see is
+[30:51] and i didn't explicitly say it here but
+[30:53] it is implicit so i want to make it
+[30:55] explicit really
+[30:57] there is a very tight package of policy
+[31:01] technology and market rules and they all
+[31:03] have to work together or nothing works
+[31:06] at all
+[31:08] and
+[31:09] so my key concepts are
+[31:11] and many of these will overlap with what
+[31:13] judy and kirsty already said
+[31:16] but that
+[31:18] i call it the light at the end of the
+[31:19] tunnel effect which is
+[31:22] a small modular reactor first of a kind
+[31:26] will not find investors unless there's a
+[31:29] clear path from first to second to third
+[31:31] to fourth
+[31:32] and ultimately to driving your cost down
+[31:36] so that whatever your market benchmark
+[31:39] is right whatever it would take
+[31:42] the number of utility commissioners on
+[31:44] the phone whatever cost level it would
+[31:46] take
+[31:47] for you to be able to sign up for a new
+[31:50] nuclear assuming you have an epc
+[31:52] contract that's actually solid
+[31:54] right
+[31:55] but you have to be able to get down to
+[31:57] the level that you would happily sign up
+[31:59] for and rate base
+[32:01] because otherwise
+[32:04] it doesn't matter how many first of a
+[32:05] kind projects you do
+[32:07] how much doe grant money you get
+[32:10] you still basically got science
+[32:12] experiments unless you can hit your
+[32:14] market reference
+[32:15] and then the market reference point and
+[32:18] i've got numbers for this always have
+[32:20] numbers
+[32:21] um it's affected by dispatch rules and
+[32:24] the forms of contracts
+[32:26] right so the market competitive level
+[32:29] isn't something that comes out of the
+[32:30] technology or is handed down on raven
+[32:33] tablets
+[32:34] we can control that
+[32:36] uh what did i do i just started
+[32:39] just i you know with
+[32:41] public information on new scale that's a
+[32:44] light water reactor
+[32:46] and
+[32:47] uh i just tried to run the numbers and
+[32:50] see how they looked
+[32:52] so i used the capital cost of 6.1
+[32:54] billion for 720 megawatts which is about
+[32:57] 8 500 kilowatt
+[32:59] that's what the public number is
+[33:02] that probably has about 2 billion in it
+[33:04] for the nrc process
+[33:07] which means the real capex is more like
+[33:09] 5700 a kilowatt and there's a doe grant
+[33:12] by the way anticipated for 1.4 billion
+[33:15] i look to see
+[33:17] kind of like kirsty said you want to
+[33:18] drive costs down through manufacturing
+[33:21] well
+[33:23] there's a thing called learning curve
+[33:25] and experience curve
+[33:26] but if you keep making the same thing on
+[33:29] the same assembly line with the same
+[33:31] people
+[33:32] you usually do get an experience you get
+[33:35] better the more of them you build
+[33:37] like ships right it's not just
+[33:39] running shoes it's you know things like
+[33:41] ships
+[33:42] and with i look you know 15 per doubling
+[33:45] of cumulative volume
+[33:47] drop in cost
+[33:49] and
+[33:49] to see how much it takes to get you to
+[33:51] compete with an ngcc next slide please
+[33:55] so
+[33:56] important point what's the reference
+[33:59] and this is not uncommon you amp is
+[34:01] actually one of my old investment
+[34:02] banking clients
+[34:05] they said fine yeah we're happy to do
+[34:06] this as long as we're not paying more
+[34:08] than 55 bucks a megawatt hour
+[34:11] they're very typical
+[34:12] i was working on an igcc plant with
+[34:15] carbon capture we're going to sell it to
+[34:17] san antonio they said fine yeah we'd
+[34:19] love to pay you a capacity payment just
+[34:21] no more than uh you know five dollars
+[34:23] kilowatt month which is the same as an
+[34:26] actual gas combined cycle
+[34:28] and what i did is i just put in here
+[34:29] right now though
+[34:31] if you look at what appears to be the
+[34:33] deal capital cost
+[34:36] per megawatt
+[34:38] net of doe grant a municipal capital
+[34:42] recovery factor bond financed little o m
+[34:45] and if you believe the numbers they're
+[34:48] at 83 bucks so they either need more
+[34:50] grant or something
+[34:52] because whatever it is
+[34:54] they're not going to hit their level
+[34:55] based on these numbers
+[34:57] right next
+[35:00] so and there's i will not go over the
+[35:04] numbers but if you look here five
+[35:06] columns
+[35:08] a first of a kind where i took the
+[35:10] stipulated cost minus
+[35:12] some nrc financing which like kirsty
+[35:14] said yeah but the one time if you design
+[35:18] it perfectly and you get your license
+[35:21] uh
+[35:22] design certification and a combined
+[35:25] uh construction operating license for
+[35:27] the first one
+[35:29] you shouldn't have to pay that again if
+[35:30] you're building the same thing so now i
+[35:32] double to the second unit double again
+[35:35] to the fourth unit double again to the
+[35:36] eighth unit double again to the 16th
+[35:39] unit and gradually the capital cost
+[35:42] drops hold everything else more or less
+[35:45] the same
+[35:48] and you get down to 53 bucks so as a
+[35:51] thought experiment what does that say it
+[35:54] says you kind of need to see your way in
+[35:56] the next slide please you need you see
+[35:58] your way to about 16 a 16 unit order
+[36:00] book
+[36:02] before you're going to get down to this
+[36:04] market price reference it could be a
+[36:07] different one
+[36:08] but
+[36:09] let's look at that so what does that
+[36:10] mean
+[36:12] what would the feds have to do if they
+[36:14] bought everything right there's no cost
+[36:17] of carbon
+[36:18] public utility commissioners said
+[36:21] we will not do this unless it competes
+[36:23] with an unabated gas plant that's
+[36:26] running more or less baseline
+[36:29] so
+[36:30] there the what do the feds have to kick
+[36:32] in
+[36:33] this orange bar which is a two billion
+[36:36] ish number
+[36:37] and then
+[36:38] i went through and added up the sum of
+[36:41] all the costs
+[36:43] now in dollars not dollars per kilowatt
+[36:46] that would take
+[36:47] if you look across the
+[36:50] dark line is the 55 bucks a megawatt
+[36:53] hour
+[36:55] a
+[36:56] reference
+[36:57] and so to pick up all the excess of the
+[37:00] blue bars above the black line to pick
+[37:03] up that extra capital cost and until
+[37:05] you've driven cost down about another 8
+[37:08] billion so about a 10 billion federal
+[37:10] investment
+[37:11] to get us to market parity
+[37:14] and funny enough that's not that
+[37:16] different
+[37:16] it isn't than what was in the secretary
+[37:19] of energy advisory board uh report done
+[37:22] for secretary moniz a few years ago they
+[37:24] were guessing a program that took about
+[37:26] 10 billion
+[37:27] to get one smr up and running
+[37:30] if you go to the next page
+[37:33] here is where
+[37:35] you know that 55 dollar
+[37:38] bar
+[37:39] you know i'm trying to get below it
+[37:41] right so i got to 53.
+[37:44] that is not a god-given reference plan
+[37:47] because if what we decide to do here and
+[37:50] i did it say well i'm only going to run
+[37:52] this 60
+[37:55] okay well that changes and you can see
+[37:57] there meg what out you know megawatts
+[38:00] at 0.6 ncf
+[38:02] and then the rest of the time i'm sorry
+[38:04] i just have to dispatch to make room for
+[38:06] wind and solar because they're more
+[38:07] precious and beautiful pardon my being
+[38:09] blunt but
+[38:11] well that changes my cost
+[38:13] i have gotten i've driven the cost level
+[38:17] in top right yellow
+[38:19] i've driven the cost per unit per
+[38:22] kilowatt down to a level that should let
+[38:24] me be competitive
+[38:26] but i'm not going to run the plant like
+[38:27] it ought to be run
+[38:29] well now my cost is 75
+[38:32] i am not competitive
+[38:34] so again
+[38:36] the
+[38:37] you know the price benchmark i have to
+[38:40] hit
+[38:41] and whether i can hit it that is not
+[38:43] exogenously determined it's an
+[38:45] endogenous variable and it depends on
+[38:47] regulation
+[38:49] so uh next please
+[38:53] so this is my wrap-up slide judy knows
+[38:56] usually i try to do
+[38:58] 30 slides in 15 that i've learned in
+[39:00] seven slides in 15 minutes
+[39:03] so what do i think is the path to
+[39:05] successful nuclear deployment and by the
+[39:08] way this is not just for nuclear this is
+[39:11] as they say this is informed by both
+[39:14] work i've done for judy and for ernie
+[39:16] moniz
+[39:17] on nuclear but also on carbon capture
+[39:20] it's kind of similar
+[39:23] the federal government really does need
+[39:25] to pick up the 2 billion of licensing
+[39:28] expense for the first
+[39:30] foak unit
+[39:31] of each desired design
+[39:34] and by the way that's pretty consistent
+[39:35] with the recommendations of the whatever
+[39:37] 2016 secretary of energy advisory board
+[39:40] cost like christy kirsty said can be
+[39:43] driven down by replicating construction
+[39:45] of absolutely identical units
+[39:48] which is called the learning curve
+[39:52] um
+[39:52] smrs are gonna the
+[39:55] manufacturers they need to see light at
+[39:58] the end of the tunnel
+[40:00] they need to see a deep enough order
+[40:03] book
+[40:04] so that learning curve effects will
+[40:06] drive the real unit capital cost
+[40:08] unsubsidized down to about three
+[40:10] thousand a kilowatt
+[40:12] which would result in about a 55 buck a
+[40:15] megawatt hour power cost
+[40:17] sort of power cost obviously energy cost
+[40:20] which is competitive with gas assuming
+[40:23] that the nuclear is
+[40:25] operating on sort of a must run or take
+[40:27] if available contract
+[40:30] that would require
+[40:32] federal incentives the early capital
+[40:34] costs to get down to that level of about
+[40:37] eight billion plus the two of licensing
+[40:39] and expense
+[40:41] but now this does it circles back
+[40:44] to the market
+[40:46] which is
+[40:47] there would have
+[40:48] it is not coincidence
+[40:51] that virtually every
+[40:53] with one exception virtually every new
+[40:55] carbon capture
+[40:57] or nuclear project i can think of
+[41:01] has not been done in an organized market
+[41:04] one exception
+[41:06] uh which is petronova in texas carbon
+[41:09] capture project
+[41:11] but
+[41:12] all the other you know nuclear proposed
+[41:14] you know it's it's uh you know uaps or
+[41:17] grant county pud
+[41:20] and on the carbon capture side it's you
+[41:22] know a co-op in minnesota
+[41:25] goes on and on why
+[41:27] it's because they're not subject to
+[41:29] public utility commission rules
+[41:31] and in many cases they're not they're
+[41:34] exempt from
+[41:34] [Music]
+[41:36] uh organized market rules as well
+[41:39] in other words somebody like san antonio
+[41:41] in texas does not follow urgot rules
+[41:46] so what would the changes be
+[41:49] you know not so difficult in traditional
+[41:51] regulated markets for vertically
+[41:54] integrated
+[41:55] investor-owned utilities i mean
+[41:57] presumably if you can get
+[42:00] a federal grant to buy you down to a
+[42:03] level so that rate-payer
+[42:06] funds
+[42:08] plus federal funds cover the
+[42:11] uh fixed price
+[42:12] enter
+[42:13] engineer construct contract that ought
+[42:16] to do it
+[42:18] organized markets
+[42:20] which i always put in quotes
+[42:22] you know i i wish to call them
+[42:24] disorganized markets but that's not
+[42:26] popular
+[42:29] how would you do it well
+[42:31] either you need contracts
+[42:34] that are like renewables it's fixed
+[42:36] price take if available
+[42:39] energy only
+[42:41] and either must you know must run
+[42:43] dispatch
+[42:45] or some kind of tolling contracts that
+[42:48] cover everything
+[42:50] except for actual cash variable costs
+[42:53] so that if you were dispatched
+[42:56] meaning dispatched off told we don't
+[42:58] need your power
+[43:00] the utility the nuclear entity
+[43:04] could do something else with the juice
+[43:06] like make hydrogen
+[43:08] and would not have to worry about the
+[43:10] economics of that right when you have
+[43:13] and i was a solar developer when i sell
+[43:15] solar
+[43:17] if pacific gas and electric doesn't want
+[43:19] to take it fine but they still pay me
+[43:21] the price
+[43:23] um
+[43:24] [Music]
+[43:25] so you know that's kind of the way i
+[43:28] would see it breaking down but as you
+[43:30] can see again
+[43:32] i've got a mix of
+[43:34] in a sense government
+[43:36] industrial policy a dirty word but
+[43:38] somebody's going to have to make up
+[43:39] their mind
+[43:40] we
+[43:42] in the federal government
+[43:44] are going to sponsor this design
+[43:46] it was what was called down selecting
+[43:49] in the secretary of energy advisory
+[43:51] board report
+[43:53] and we're going to pursue this long
+[43:55] enough to drive costs down so that we
+[43:58] don't have to subsidize it anymore
+[44:01] and we're going to run the you know
+[44:03] licensing that way
+[44:05] and we're going to run
+[44:06] the federal incentives that way market
+[44:10] rules
+[44:11] the flip side of it is is
+[44:13] in the states especially those you know
+[44:16] regulated markets
+[44:18] you're gonna have to run them
+[44:20] like they need to be run and somehow
+[44:22] figure out how to treat uh nuclear as a
+[44:25] true base load resource
+[44:28] whatever the fur you know whatever the
+[44:29] ferc says
+[44:31] ferc may have to give way
+[44:33] and um you know the technology
+[44:36] in a sense that
+[44:38] kirsty laid out the technological
+[44:40] prescription and it makes sense it's
+[44:43] like ship building
+[44:45] you're building big complicated units
+[44:48] but you're building a lot of the same
+[44:50] and you get much much better it is the
+[44:52] same way
+[44:54] exxon
+[44:55] builds you know liquefied natural gas
+[44:58] trains in qatar
+[45:00] right you build one
+[45:02] you get more gas you build another one
+[45:04] you build another one you build more and
+[45:06] more of the exact same thing side by
+[45:08] side across miles of desert and you
+[45:11] don't change the design
+[45:13] so with that i'll
+[45:16] shut up and hopefully i made within 15
+[45:19] you guys
+[45:21] well thank you jeff
+[45:23] um
+[45:24] we'll go ahead and move to uh
+[45:27] staff to take any
+[45:28] questions that were developed during the
+[45:30] presentation
+[45:37] thank you commissioner um we did have a
+[45:40] couple of questions come in through chat
+[45:42] both relating to small modular reactors
+[45:44] the first question is what is considered
+[45:46] the optimal range of megawatt size
+[45:48] capacity for smrs
+[45:51] and the second was how to spend fuel for
+[45:53] smrs compared to conventional nuclear
+[45:56] on a per megawatt per megawatt hour
+[45:58] basis
+[46:02] would anyone like to particularly take
+[46:04] that question
+[46:05] it's a i think that's an open question
+[46:07] either judy kirsty or jeff
+[46:10] i i can start on the size um
+[46:12] the optimal size depends on the use case
+[46:15] which is gonna vary um there are still
+[46:19] places in the world where
+[46:22] power needs are growing in very very
+[46:24] large increments and very very large
+[46:26] plants might be a good solution in the
+[46:30] u.s we are our power is not growing that
+[46:33] rapidly and we also have a lot of
+[46:35] financing issues
+[46:36] and so a smaller plant at least
+[46:40] smaller than it's been and that's that's
+[46:42] uh saying a lot because you know typical
+[46:44] nuclear
+[46:45] plant in the past has been a thousand
+[46:46] megawatts and generally smaller than
+[46:49] that
+[46:50] is is more optimal in terms of financing
+[46:52] and in terms of matching the kind of
+[46:54] load needs that power companies have
+[46:57] probably similar in size to what we're
+[47:00] doing with natural gas you know more
+[47:03] like on the 250 megawatt type size
+[47:06] but the nice thing about advanced
+[47:08] nuclear is they can come in any size and
+[47:10] you can do them in modules so like for
+[47:12] example the new scale plant they're
+[47:14] planning to have 77 megawatt
+[47:18] modules and then you could
+[47:19] group them together and to match the
+[47:21] size that you need so having this
+[47:23] modularity gives you a chance to right
+[47:26] size for the need that you have and also
+[47:29] to add over time as your power needs
+[47:31] actually increase and not have to bet
+[47:34] that you're going to have substantial
+[47:36] power needs over time so i think the
+[47:38] right sizing really depends on the needs
+[47:41] we can go much smaller for some other
+[47:43] uses like in the industrial sector and
+[47:45] there's a lot of interest in micro
+[47:47] reactors for example for remote
+[47:49] locations or for where you have a very
+[47:52] small need and they can compete with
+[47:54] things like diesel generators or
+[47:56] or remote solar so the sizes can be all
+[47:59] over the place and some of those micro
+[48:01] reactors are in the order of 1 to 10
+[48:03] megawatts or 20.
+[48:05] hey judy if i could add to that that
+[48:07] aspect of the question
+[48:09] if you think empirically think how
+[48:11] natural gas has developed versus coal
+[48:14] right and that with natural gas
+[48:16] basically costing about 900 kilowatt and
+[48:19] a new coal plant without any kind of
+[48:21] abatement being more you know 22 2300
+[48:24] right
+[48:24] what's the difference the difference is
+[48:26] the gas plants they were deploying
+[48:29] you know two on one
+[48:31] maybe you know 200 meg
+[48:33] 200 megawatt absolutely standard turbine
+[48:37] another one
+[48:38] standardized hersick to match
+[48:41] standardized steam turbine to match
+[48:43] and relatively slow changeover between
+[48:46] models and driving costs down
+[48:49] of the same model coal
+[48:51] state built
+[48:54] and you know that's what so you can kind
+[48:56] of think about it and
+[48:59] sadly having worked on some mega
+[49:01] projects you realize that there may be
+[49:04] pointy-headed engineering economies of
+[49:07] scale right you know sort of like the
+[49:09] two-thirds rule you build bigger and
+[49:11] bigger you get volumetric economies
+[49:13] yeah and that's all great
+[49:15] but you have
+[49:17] dis economies of mobilization how many
+[49:20] f-150s can you fit on the road and in
+[49:22] the parking lot and you have
+[49:24] dis-economies on wall street projects
+[49:27] get so big they fall apart of their own
+[49:29] weight
+[49:30] and
+[49:31] seems like something along the line of
+[49:34] what new scale is doing which is say you
+[49:36] know building packages of four that'll
+[49:39] add up to 12 that'll add up to 720
+[49:43] just empirically that seems like the way
+[49:45] to go
+[49:53] any more questions from uh
+[49:55] the chat postings
+[49:59] i don't see any at the moment but i'll
+[50:01] continue to keep an eye on it make sure
+[50:03] if you have any questions you'd like to
+[50:04] i've got some backup questions which are
+[50:07] gonna be fun
+[50:08] um i'll put this one for judy and judy
+[50:12] um
+[50:13] how is the fourth generation nuclear
+[50:16] tech
+[50:17] addressing or mitigating mitigating
+[50:20] excuse me concerns that have been
+[50:22] associated with nuclear energy
+[50:27] that a lot of the concerns are about
+[50:30] costs and we've been talking about that
+[50:32] so i think we've probably covered that
+[50:34] uh but you know having these things come
+[50:36] in at a reasonable cost is is very
+[50:39] important and that's where a lot of the
+[50:41] focus is
+[50:43] on safety also
+[50:45] these advanced designs
+[50:47] have inherent safety features which you
+[50:49] know we think conventional nuclear
+[50:51] energy is quite safe but the um new
+[50:55] inherent safety designs make it easier
+[50:57] to keep them safe and it's just you
+[50:59] require a lot less action
+[51:02] to make to keep them safe they have they
+[51:04] take advantage of natural processes and
+[51:06] engineered systems that have a tendency
+[51:09] to stay in a safe mode so that's been uh
+[51:12] that's an important approach and then on
+[51:14] the waste front a number of these
+[51:16] reactors have interesting approaches to
+[51:20] spend fuel and um mass and waste
+[51:23] management and you know again we think
+[51:26] that um we're actually the nuclear
+[51:29] industry conventional nuclear industry
+[51:31] is is managing nuclear waste and spend
+[51:33] fuel quite well
+[51:34] um but again these um new designs have
+[51:38] some really interesting ideas about
+[51:40] potentially recycling fuel
+[51:42] potentially using the fuel more
+[51:44] efficiently
+[51:45] and
+[51:46] having the having forms of fuel that are
+[51:49] easier to manage and to
+[51:52] take care of so there's a lot of very
+[51:54] exciting innovation going on in the
+[51:57] spent fuel and waste space
+[51:59] well thank you
+[52:00] and i have a
+[52:02] question for kirsty
+[52:04] and uh
+[52:05] kirsty and this is something that you
+[52:08] know we've been actually looking at
+[52:10] in the louisiana sort of culture about
+[52:13] repowering coal as we have some sites
+[52:16] are being decommissioned but you know as
+[52:18] you and your colleagues have been
+[52:20] building and refining
+[52:21] the repowering cold citing tool
+[52:24] so what sort of feedback have you gotten
+[52:27] from potential users and how do you see
+[52:30] this tool being used to mitigate the
+[52:31] cost concerns and the risks that we've
+[52:34] discussed today
+[52:36] oh thanks yeah great question um you
+[52:38] know one of the uh just to pick up from
+[52:41] judy about the public acceptability
+[52:43] piece or the kind of demand you know
+[52:45] what we're seeing is you know incredible
+[52:46] demand from coal states in particular
+[52:50] that you know are really interested in
+[52:52] the coal to nuclear opportunity and
+[52:54] we're seeing you know states
+[52:55] uh overturning moratoria historical
+[52:58] moratorium nuclear
+[52:59] new build and light of this opportunity
+[53:03] um
+[53:04] and you know the nature implant in
+[53:06] wyoming for example had four communities
+[53:08] competing to host that plant and only
+[53:10] one got chosen and the other three would
+[53:12] still likely powered planting we're
+[53:13] talking the pacific core about how we
+[53:15] might be able to support that the
+[53:17] delivery and i think really the question
+[53:19] for the industry is you know how can we
+[53:21] meet that demand can we deliver
+[53:24] you know and if it's going to take 10
+[53:26] years or best part of a decade
+[53:28] to build one
+[53:30] plant one nude you clip onto the coal
+[53:33] site that's not gonna do it right that's
+[53:34] not gonna that's not gonna answer the
+[53:37] question for those communities
+[53:39] that you know want to see you know their
+[53:41] socioeconomic benefits and tax revenues
+[53:43] and jobs sustained and maintained
+[53:45] and expanded for them and for their kids
+[53:48] in their communities um
+[53:50] so you know that's that's what our
+[53:52] system is sort of seeking to do is
+[53:53] seeking to
+[53:55] enable a really dramatic acceleration in
+[53:57] the delivery of these projects at the
+[53:59] fleet scale so the tools that we're
+[54:01] developing will enable all coal plant
+[54:03] owners in the world but starting with
+[54:04] the us to evaluate their sites for
+[54:07] repowering from a financial perspective
+[54:08] carbon emissions reduction perspective
+[54:11] jobs that would be maintained and
+[54:12] sustained
+[54:14] and of course then the sort of finance
+[54:15] questions like what's it going to cost
+[54:17] me and how profitable will my plant be
+[54:19] after it's repowered and that should
+[54:21] produce sort of an initial business case
+[54:23] so we're developing that right now with
+[54:25] microsoft and kpmg or doing financial
+[54:27] modeling for us and bride and we're two
+[54:30] of the architects engineers developing
+[54:31] the building system so we should enable
+[54:34] every call plant owner in the us to be
+[54:35] able to use this tool for free by the
+[54:38] end of this year and the initial
+[54:39] response that we're getting
+[54:41] from
+[54:42] from the aeci
+[54:43] cooperative that i mentioned in missouri
+[54:45] as well as southern company and tva
+[54:48] and investors like breakwater north
+[54:49] which is an investment team that are
+[54:51] looking at going and buying up coal
+[54:53] plants because they recognize that these
+[54:55] are really important and useful assets
+[54:57] they've been you know powering america
+[55:00] for decades
+[55:02] um and um you know we really need to be
+[55:05] designing a future for these communities
+[55:06] and of course then enabling the
+[55:09] continued use of the transmission as
+[55:11] well which is a really big you know
+[55:13] risk to our transition so
+[55:15] the short answer is an incredible
+[55:18] response including from regulators who
+[55:19] are really interested in the application
+[55:21] of of these design innovations to reduce
+[55:24] their scope we're not trying to you know
+[55:25] change the regulatory regime we're just
+[55:27] trying to delight the regulator by
+[55:30] reducing the
+[55:31] the extent of their scope and then you
+[55:33] know enabling a process where you
+[55:35] license once and build many with a
+[55:37] genuinely standardized plant and that
+[55:39] represents you know quite we we think we
+[55:42] hope we're testing this a very
+[55:43] compelling prospect
+[55:45] for potential customers who then don't
+[55:47] have to embark on a huge unknown
+[55:48] quantity with regards to cost and
+[55:50] schedule um so we think it should be
+[55:52] attractive and obviously we just want to
+[55:54] bring that to communities where the
+[55:56] demand is we're not talking about trying
+[55:58] to impose it on anybody who who doesn't
+[56:00] who doesn't want it
+[56:02] well thank you
+[56:03] um i think that's a very important uh
+[56:05] element that you added in
+[56:07] about taking advantage of the
+[56:09] transmission interconnect of these sided
+[56:12] coal plants because they provide a very
+[56:16] critical value in brownfield development
+[56:18] and the utilization of existing
+[56:20] transmission without having to reinvent
+[56:22] the wheel on that
+[56:24] jeff would like to move on to you with a
+[56:26] question and i would like to point out
+[56:28] that i'm intrigued about what you've
+[56:29] been saying
+[56:31] simply because
+[56:32] uh when
+[56:33] um
+[56:34] automobile manufacturers build a car uh
+[56:37] they don't have any intention of just
+[56:38] selling you the first one which costs
+[56:40] millions of dollars to make
+[56:42] that the you know quantities of scale
+[56:44] make all the difference but from your
+[56:46] experience
+[56:47] in clean energy finance and project
+[56:50] development
+[56:51] do you see any parallels between
+[56:54] advanced nuclear technology
+[56:56] and early wind solar or battery storage
+[56:59] projects and
+[57:00] if so are there any best practices
+[57:03] or lessons that you could draw from
+[57:05] earlier in your career to help nuclear
+[57:08] developers better navigate these
+[57:10] challenges well it's funny because i
+[57:13] draw a very funny and i know we're out
+[57:15] of time but a funny lesson from wind and
+[57:17] solar which is
+[57:19] they were mandated
+[57:21] right
+[57:22] rps standards so i you know
+[57:25] my student stanford this of course i
+[57:27] have them do price 300 bucks a megawatt
+[57:29] hour for solar
+[57:31] right right
+[57:32] it was a competitively derived contract
+[57:36] so the states
+[57:38] basically made ratepayers pay what it
+[57:40] cost
+[57:41] and
+[57:42] um the feds added in a little bit of a
+[57:45] subsidy you know wind was similar
+[57:47] so
+[57:48] really the question is
+[57:50] if ratepayers are willing to bear
+[57:53] basically to bear the cost to drive
+[57:55] down
+[57:57] the ultimate long-term capital cost
+[57:59] then life is easy
+[58:02] um but they may not be and therefore
+[58:04] that's why you know
+[58:06] i was showing somebody needs to cover
+[58:09] the capital cost a gap the thing that
+[58:12] often people say just to wrap up sir is
+[58:14] that well
+[58:16] the market should just love this because
+[58:18] people will make such big profits later
+[58:20] on these manufacturers
+[58:23] should be willing to absorb some big
+[58:24] losses now and and you know in hopes of
+[58:27] reaping big profits in the future
+[58:30] but that starts sounding like you know
+[58:31] when i was a kid you know wimpy like you
+[58:33] know hamburger you know i'll gladly
+[58:34] repay you next tuesday for a hamburger
+[58:36] today i don't think designers believe
+[58:40] that there's a huge lucrative pot of
+[58:43] excess profits at the end of the rainbow
+[58:46] and so i think that's the lesson is we
+[58:49] probably have to pay what it costs
+[58:52] with like kirsty said a lot of the first
+[58:54] of a kind
+[58:55] being clearly subsidized
+[58:59] and
+[59:00] you know
+[59:01] who pays that cost is is open to
+[59:03] discussion
+[59:06] i just add one thing to jeff's that it
+[59:08] isn't necessarily the repay payers
+[59:10] although they have to pay some probably
+[59:13] but also taxpayers who by pull pooling
+[59:17] all of our resources and we give
+[59:19] essentially tax credits to the early
+[59:21] movers that can help us get over to the
+[59:24] hump so it isn't all on one set of rate
+[59:26] payers and then all of us get the
+[59:28] benefits of that so there does i think
+[59:30] that's one of the things we learned from
+[59:33] solar and wind is that you needed this
+[59:34] combination of federal
+[59:37] tax credits as well as state policies
+[59:39] that you all can do
+[59:41] as well as you know innovative
+[59:43] innovation and good project management
+[59:45] in the private sector that makes it all
+[59:48] work together so there's roles for for
+[59:50] many of us and making this a success
+[59:52] oh and julian but it's a quick follow-up
+[59:54] to that and one of the morals is
+[59:56] you do not make uh
+[59:58] your contracts can uh since your
+[1:00:00] subsidies
+[1:00:01] may be
+[1:00:03] manufacturing dependent
+[1:00:05] you know like wind then you try very
+[1:00:07] hard not to make your contracts
+[1:00:10] uh
+[1:00:11] fluctuate in volume because your
+[1:00:13] subsidies you know if you only run half
+[1:00:14] the time if you're getting a per
+[1:00:16] kilowatt hour subsidy
+[1:00:18] because of bad dispatch rules you just
+[1:00:20] cut the federal support path
+[1:00:22] so you have to that's where you know the
+[1:00:25] federal policy support and the
+[1:00:26] contractual mechanism has to be very
+[1:00:29] tightly aligned
+[1:00:31] well
+[1:00:33] thank you all i would like to say that i
+[1:00:34] think there's a
+[1:00:36] the technology is
+[1:00:38] incredibly interesting and i think one
+[1:00:40] thing we need to do is encourage
+[1:00:42] jealousy amongst all of the
+[1:00:44] utility companies to make them all want
+[1:00:46] them and
+[1:00:47] maybe they can be a group buyer at
+[1:00:49] costco
+[1:00:50] so um a big thank you to judy and kirsty
+[1:00:54] and jeff for their time and
+[1:00:56] the doe office of nuclear energy for
+[1:00:58] supporting this webinar
+[1:01:00] our next quarterly
+[1:01:02] uh
+[1:01:03] partnership meeting will be
+[1:01:04] on friday july 11th from 1 to 2 p.m
+[1:01:09] eastern time
+[1:01:10] a calendar invitation will be mailed to
+[1:01:13] members after this webinar
+[1:01:15] and we will hear from dr todd allen
+[1:01:18] and gabby hotel
+[1:01:20] of the university of michigan on the
+[1:01:22] fastest path to xero initiative
+[1:01:25] as well as neighborhood staff on some
+[1:01:27] upcoming partnership events and
+[1:01:29] resources
+[1:01:30] and you can find today's presentation
+[1:01:33] and recording on naric's website and
+[1:01:36] emailed to attendees next week
+[1:01:38] and please check navrik's website for
+[1:01:41] information on other upcoming activities
+[1:01:44] and please reach out to kara and jasmine
+[1:01:47] at neru with any questions or feedback
+[1:01:50] and thank you

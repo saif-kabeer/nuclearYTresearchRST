@@ -362,3 +362,11 @@ The 300-document corpus was coded before the protocol's full-review and speaker-
   - **Result: 226 eligible, 74 not eligible.** By method: sole speaker 114, caption check 69, position attribution 22, named in a coded passage 21. Not eligible: 68 with no verified scientist, 4 with no coded passage, and 2 Decouple episodes (213, 255) where only the host is verified and he does not argue a point.
   - Eligible documents by group present: Physical/nuclear 167, Other field 56, Climate 9, Interdisciplinary 7, Biological/ecological 5.
   - **74 replacements are needed** to reach 300.
+- **Phase 3 screening (6 December 2026, in progress).**
+  - Done:
+    - Watch-page metadata (title, channel, description, caption languages) was fetched for all 1,146 pool candidates (3 min or more, in the date window, not yet used). It is saved in `Replacement_Import/pool_screening_metadata.jsonl`.
+    - Screening found about 66 candidates with a named, credentialed speaker or a verified host. Examples: Kyle Hill (7), Tyler Folse, Kakodkar, Keefer (2), Brian Greene and Cathy Foley, Dennis Whyte, Mark Nelson, Makhijani, Aidan Morrison, Lackenby and Korsnick. From the descriptions, about 50 are likely eligible, against 74 needed.
+    - Captions were collected for 30 candidates (`browser_exports_extension/`).
+    - `prepare_replacements.py` builds `Replacement_Import/Replacement_Transcripts.rtf` and per-video block files (records numbered from 321) from `replacement_selection.csv`. That file is provisional for now and lists the 30 collected candidates.
+  - Blocked: YouTube returned IpBlocked after the bulk page fetch. The rest are waiting to be collected.
+  - Note: `collect_extension.py` needs Python 3.10 or later. Run it with `.venv/bin/python`, because the system python3 is 3.9.

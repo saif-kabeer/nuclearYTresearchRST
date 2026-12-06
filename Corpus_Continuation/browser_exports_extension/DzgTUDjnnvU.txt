@@ -1,0 +1,3217 @@
+YouTube transcript
+Video ID: DzgTUDjnnvU
+Language: en
+Captions: auto-generated
+Retrieved with: youtube-transcript-api (caption track, not the browser transcript panel)
+Tracks: en(asr)
+
+[0:00] good afternoon good morning
+[0:02] um good evening
+[0:04] wherever you are welcome to this
+[0:07] webinar by the nuclear energy agency and
+[0:10] the if-neck financing initiatives
+[0:13] on contractual structures and incentives
+[0:16] in nuclear
+[0:18] new build
+[0:19] other than contractual structures we'll
+[0:21] also be looking at liability
+[0:23] arrangements and risk management
+[0:26] and as well as incentives
+[0:29] and we have a very distinguished panel
+[0:32] composed both of industry experts
+[0:35] and
+[0:36] of academics
+[0:38] who will help us to
+[0:40] shine a light on this
+[0:42] important topic
+[0:44] and
+[0:46] to analyze its impact on the costs and
+[0:49] performance of
+[0:51] nuclear new build
+[0:53] our webinar
+[0:55] will try to identify what worked well in
+[0:58] the past
+[0:59] and what didn't work not so well also
+[1:02] and primarily will aim at developing
+[1:05] some perspectives for the future both
+[1:08] for the analyst and the practitioner
+[1:12] with that i would like to hand over to
+[1:15] diane cameron
+[1:17] who is the head of the nte division on
+[1:21] nuclear technology
+[1:23] development and economics of the nuclear
+[1:25] energy agency
+[1:26] she's a former director of nuclear
+[1:28] affairs in the canadian civil service
+[1:32] and
+[1:33] is overseeing this work at the nea jan
+[1:36] over to you
+[1:38] many thanks and welcome everyone it is
+[1:41] my pleasure to be here today to uh to
+[1:43] welcome you and welcome our panelists
+[1:46] and welcome the audience uh for what i
+[1:48] believe will be an excellent
+[1:49] conversation on a very important topic
+[1:52] um within the nuclear energy agency as
+[1:56] our chief economist jen kepler mentioned
+[1:59] i have the great privilege of serving as
+[2:01] head of the division for nuclear
+[2:03] technology development and economics
+[2:06] that includes overseeing a very
+[2:07] ambitious program of work that includes
+[2:10] um a lot of uh
+[2:12] forward analysis and research and
+[2:15] engagement in the area of nuclear
+[2:17] economics cost reductions financing
+[2:20] challenges as well as a program of work
+[2:22] in the technology area
+[2:24] and we like to undertake this work in
+[2:26] collaboration with strategic partners
+[2:28] and uh chief amongst our strategic
+[2:31] partners are some of our uh
+[2:33] fellow international organizations like
+[2:35] the international framework for nuclear
+[2:37] energy cooperation
+[2:39] today's event is part of a series of
+[2:41] webinars organized uh by the
+[2:43] international framework for nuclear
+[2:45] energy cooperation in collaboration with
+[2:47] the nea the nuclear energy agency the
+[2:50] series kicked off in january with an
+[2:52] introductory session on financing of
+[2:54] nuclear new build followed by a session
+[2:57] on financing of smrs in particular
+[2:59] focusing on challenges and opportunities
+[3:02] and and more recently in july a session
+[3:05] on taxonomies
+[3:07] esg financing so that's environmental
+[3:10] social and governance criteria for
+[3:12] financing the role of nuclear in these
+[3:15] green and clean energy climate financing
+[3:18] portfolios today's session we are
+[3:21] focusing on contractual structures
+[3:23] efficient risk allocation and incentives
+[3:26] in nuclear new builds and we are
+[3:28] building momentum through this series of
+[3:30] webinars for a high level policy
+[3:32] workshop on nuclear financing that will
+[3:34] be hosted in warsaw poland
+[3:37] we hope later this fall
+[3:39] if not in person than virtually
+[3:42] both the webinar on contractual
+[3:43] structures and the financing initiative
+[3:45] are part of a long-standing program of
+[3:47] work at the nea as i mentioned on
+[3:50] assessing the costs of nuclear new
+[3:51] building and
+[3:52] identifying options to reduce those
+[3:55] costs in the context of
+[3:57] ongoing decarbonization and the
+[3:59] electrification of
+[4:01] sectors across economies of the nea
+[4:03] member countries our current program of
+[4:06] work for 2021 and 2022 at the nea
+[4:09] includes a project on contractual
+[4:11] structures
+[4:12] which we expect will benefit will
+[4:14] benefit greatly from the insights and
+[4:16] inputs and put forward in today's
+[4:18] discussion look forward to a long-term
+[4:21] conversation extending well beyond this
+[4:23] webinar with the distinguished panelists
+[4:26] as well as the participants in the
+[4:27] audience uh this is an important
+[4:29] conversation for us we look forward to
+[4:32] learning from you and to engaging with
+[4:33] you i wish you i look forward to the
+[4:36] conversation today wish you the best of
+[4:37] luck back to you yen
+[4:40] thank you very much diane thank you for
+[4:42] putting this all in perspective and also
+[4:45] perspective of our work
+[4:47] and how important this uh webinar is is
+[4:49] for this for this work
+[4:51] this brings us to the to the panel to
+[4:54] our seven speakers let me very briefly
+[4:56] before handing it over to to simon
+[4:58] taylor from kramerge university uh very
+[5:01] briefly give you an outline how the
+[5:03] panel is organized
+[5:05] uh we'll first have an academic view
+[5:08] we'll then have a
+[5:10] view from somebody who can make sort of
+[5:12] the bridge between the academics and the
+[5:13] practical experiences then we'll have
+[5:16] three different
+[5:17] industry views and we'll finish again
+[5:20] with an academic view and finally with a
+[5:22] view from the international
+[5:24] organizations from the nea so you have a
+[5:27] little bit of an arc
+[5:28] twice the the academic or io view and in
+[5:32] the middle then the practical experience
+[5:34] with that the first speaker will be
+[5:36] simon taylor who is a professor of
+[5:39] finance at the university of cambridge
+[5:42] uh simon has a long experience both of
+[5:45] course in teaching and research but also
+[5:48] in the city in at
+[5:51] the major financial institutions and is
+[5:54] of course uh has become well known in
+[5:56] the last few years for his work on
+[5:58] nuclear financing
+[6:00] so
+[6:01] with no further ado simon over to you
+[6:04] please thank you and uh hello everybody
+[6:07] i'm going to talk about what in the uk
+[6:10] we call the rab model which i'll explain
+[6:12] in a moment
+[6:13] which essentially is a model which it is
+[6:16] now quite likely is going to be used for
+[6:19] the financing of the next new nuclear
+[6:21] power station in the uk
+[6:23] size well c
+[6:25] uh and uh i'm also going to add my view
+[6:28] that i think it's a model that's worth
+[6:29] uh worth considering it it has merit so
+[6:33] the starting point is that
+[6:35] as everyone probably knows one of the
+[6:37] most basic principles in finance is that
+[6:40] we
+[6:41] we we expect that risks will be related
+[6:44] to expected returns and this works out
+[6:46] very much in practice up to a point we
+[6:49] see low risk investments like government
+[6:50] bonds which have a low return we see
+[6:53] higher risk investments like public
+[6:55] equities which have a higher return
+[6:57] but there are some projects or
+[6:58] investments where
+[7:00] either because the risk is too high or
+[7:02] because it cannot be calculated or
+[7:05] estimated with any confidence there is
+[7:07] no private finance forthcoming not for
+[7:10] any prospective return uh that could be
+[7:13] there
+[7:14] one example is uh investing in the
+[7:17] higher risk developing economies
+[7:19] and another is of course investing in
+[7:21] brand new nuclear power stations there
+[7:24] is no
+[7:25] appetite from private finance for new
+[7:28] nuclear power stations without some
+[7:30] further incentive now if we have a
+[7:32] situation like this three things could
+[7:34] happen
+[7:35] first is nothing no investment takes
+[7:37] place a second is that the government
+[7:39] can try and fill the gap which
+[7:41] may be better than nothing but of course
+[7:43] governments are financially constrained
+[7:45] and in many cases maybe not the best
+[7:47] people to actually uh run such a project
+[7:51] the third is that the government or some
+[7:53] other credible entity provides some
+[7:55] degree of insurance that takes away the
+[7:57] more extreme
+[7:59] bad outcomes and that can then allow
+[8:01] private finance to come in
+[8:03] and in the case of developing countries
+[8:06] we have entities like export credit
+[8:09] banks we have the world bank and they
+[8:11] provide partial guarantees that in
+[8:13] effect
+[8:14] limit the risk to private investors and
+[8:16] on that basis some investment then takes
+[8:18] place and that's the essence of what is
+[8:21] probably going to happen in the uk
+[8:23] just to provide context as you probably
+[8:25] know the the british government has
+[8:26] remained very much uh on track to wish
+[8:29] to build or get built uh at least one
+[8:32] more nuclear power station in the uk
+[8:34] that's been a pretty consistent policy
+[8:36] over several years
+[8:38] the
+[8:38] policy in the past was constrained by
+[8:41] the government's uh refusal in effect to
+[8:45] uh take risk directly on behalf of the
+[8:47] of the government or the taxpayer that
+[8:49] policy has now changed or appears to
+[8:52] have changed
+[8:53] the power station under construction at
+[8:55] present hinckley point c was financed on
+[8:58] the basis that essentially if the
+[9:00] government would not take the
+[9:01] construction risk the investors must
+[9:03] take it they were willing to take it on
+[9:06] the basis that they would have a higher
+[9:08] expected return the original return was
+[9:10] put somewhere in the region of a 10
+[9:12] project return although if you allow for
+[9:14] leverage and debt yeah that could be
+[9:16] considerably higher now
+[9:18] the inevitable consequence of that is
+[9:21] that for us very capital intensive
+[9:23] project a higher cost of capital puts up
+[9:26] the electricity price which is then
+[9:28] consistent with making the whole project
+[9:31] work and as well known the strike price
+[9:33] agreed in the contract for the hinky
+[9:35] points c electricity is 92 pounds 50 in
+[9:39] 2012 prices it's indexed to inflation
+[9:43] it's already well over 100 pounds and
+[9:45] will it will keep rising for the
+[9:48] duration of the of the project and the
+[9:50] result is that we have a price which is
+[9:52] far higher than current wholesale prices
+[9:54] than in the uk market for electricity
+[9:56] which are in the region of let's say
+[9:58] around 60 pounds
+[10:00] so partly because the investors
+[10:03] including edf did not want to replicate
+[10:05] that model uh in future and partly
+[10:07] because the government was under
+[10:08] pressure to come up with a much lower
+[10:10] electricity price for future nuclear
+[10:12] there's been a rethink and the good news
+[10:15] is that what's come out of that is a
+[10:17] model which draws on existing uk utility
+[10:19] regulation and on a precedent which is
+[10:22] called the thames tideway tunnel a major
+[10:24] construction project currently uh
+[10:26] taking place in london so the first part
+[10:29] of this is that the uk adopted utility
+[10:31] regulation when it privatized its
+[10:33] utilities starting in the late 1980s
+[10:36] with first telecoms and then gas and
+[10:38] then electricity and water it looked to
+[10:40] the us for uh as it were a model the us
+[10:44] had a very successful in certain
+[10:46] respects regulatory model which
+[10:48] basically gave a guaranteed rate of
+[10:50] return for agreed uh increments of
+[10:53] investment now if your main goal is to
+[10:55] motivate investment that model works
+[10:57] very well
+[10:58] in the case of the uk at that point the
+[11:00] the goal was not so much new investment
+[11:02] but trying to make more efficiency
+[11:04] savings with the existing assets so the
+[11:07] uk introduced an incentive element
+[11:09] and effectively the typical utility
+[11:12] model uh regulation in the uk is that
+[11:14] the regulator sets revenues for a fixed
+[11:16] period of time typically five years
+[11:19] on the basis of an assumed rate of
+[11:20] return however if the utility is able to
+[11:23] cut its costs and economize within that
+[11:26] that fixed revenue uh framework it gets
+[11:29] to keep any additional profit until the
+[11:32] next setting of the prices which will
+[11:34] then of course take into account the
+[11:35] efficiency savings so the benefit is the
+[11:38] utilities are incentivized and over time
+[11:41] prices come down the customer is happy
+[11:43] everybody everybody benefits now
+[11:46] that system has the merit that it's been
+[11:47] in operation since the late 1980s it is
+[11:50] pretty much trusted
+[11:51] and and credible with investors
+[11:55] however what's become clear perhaps it
+[11:56] wasn't obvious at the beginning is that
+[11:58] over time as the incentives become more
+[11:59] and more limited because costs are
+[12:01] harder and harder to take out that
+[12:03] system in effect converges on a rate of
+[12:05] return uh formula more or less
+[12:09] and therefore most of the arguments that
+[12:10] go on in utility regulation in the uk
+[12:12] are about the cost of capital we've had
+[12:14] a big
+[12:15] dispute recently but it seems to have
+[12:16] been a result now
+[12:18] that framework can be used beyond
+[12:20] utilities
+[12:22] and it has now been adapted in the case
+[12:24] of a single project the thames tideway
+[12:26] tunnel project this is essentially a
+[12:28] large new sewage pipe under london to
+[12:31] increase the capacity of the
+[12:33] overstretched
+[12:34] london sewage system most of which was
+[12:36] built in the last century but one
+[12:38] and
+[12:39] this project was too big for the
+[12:40] individual utility thames water to take
+[12:42] on so it was created as essentially a
+[12:45] standalone new company
+[12:48] and
+[12:49] it draws on that utility regulation
+[12:52] approach the reason it's called the rab
+[12:53] model the regulatory asset base is
+[12:55] effectively for each
+[12:57] pound or dollar or euro of capital
+[13:00] invested the regulator will give you a
+[13:02] revenue corresponding to a certain rate
+[13:04] of return and that's very attractive to
+[13:07] investors because there is a huge market
+[13:10] particularly in the uk because we have a
+[13:11] lot of mature pension funds that want
+[13:14] low risk but very predictable low return
+[13:17] investments particularly long-term ones
+[13:19] however that still leaves a question of
+[13:21] who bears the construction risk and
+[13:23] although this is not a particularly
+[13:26] complex project nonetheless there are
+[13:28] there are risks and the key innovation
+[13:30] there is that the government in effect
+[13:32] has undertaken to provide the financing
+[13:36] if the project goes over a defined
+[13:38] threshold amount at that point regulate
+[13:40] the investors can if they wish put more
+[13:42] capital in but they're not obliged to
+[13:44] you know in effect the government is
+[13:46] insuring against the really uh as it
+[13:48] were extreme cost overruns which
+[13:51] hopefully won't happen but you know the
+[13:52] risk is not zero now that model has
+[13:54] worked very successfully in the sense
+[13:56] the project is under construction it
+[13:58] attracted plenty of funding and the uh
+[14:01] the the basic rate of return priced into
+[14:03] that system is two and a half percent in
+[14:06] real terms which even in today's uh
+[14:08] lowering
+[14:09] low interest rate well that's a pretty
+[14:11] low rate of return because the risks are
+[14:14] acceptable so at some point somebody
+[14:16] thought well can this be adapted to
+[14:18] nuclear conceptually there's no
+[14:20] fundamental difference between building
+[14:22] a large tunnel under london and building
+[14:24] a new nuclear power station
+[14:26] the question is partly one of scale so
+[14:28] uh the thames tideway tunnel is about
+[14:30] four billion pounds in total say five
+[14:32] billion euros
+[14:34] the uh size will see project is more
+[14:36] like 20 billion pounds
+[14:38] but
+[14:39] the uh and the other issue is of course
+[14:42] how
+[14:42] confident can the government be that it
+[14:44] won't actually end up picking up a large
+[14:47] part of the uh of the cost now this is
+[14:50] fundamentally all to be negotiated and
+[14:52] indeed negotiations are
+[14:54] already in process and we expect the
+[14:55] government to make an announcement
+[14:57] probably later this this autumn but the
+[14:59] basic building block of this is that if
+[15:01] the government is able to reach a point
+[15:03] where it is willing to in effect
+[15:06] ensure or underwrite
+[15:08] uh the the costs above a certain
+[15:10] threshold level it will leave private
+[15:13] investors with essentially a range of
+[15:15] returns which will go from low to
+[15:18] moderately high but probably not very
+[15:20] high
+[15:21] now you want there to be some incentive
+[15:22] left in the system and that is what the
+[15:24] thames tideway tunnel project has the
+[15:27] rate of return that i quoted is a kind
+[15:29] of an expectation but there is some
+[15:31] sharing of cost overruns between the
+[15:34] investors and the customers the point is
+[15:37] to constrain the range of outcomes but
+[15:39] to still leave some incentive for the
+[15:42] investors to manage the project and put
+[15:44] pressure on the on the contractors
+[15:47] because otherwise the risk is nobody
+[15:49] really cares what happens to costs
+[15:52] that is the framework which has now been
+[15:54] accepted by the government in the uk and
+[15:56] the evidence
+[15:57] it's not overwhelming but it's
+[15:59] reasonably encouraging is that there are
+[16:00] a lot of uk financial institutions which
+[16:04] are willing in principle to invest both
+[16:06] in equity and in debt
+[16:08] in a project
+[16:09] for size well c on that basis there's a
+[16:12] certain amount of detail that clearly
+[16:14] has to be agreed and one of the critical
+[16:16] things is what is the threshold for the
+[16:18] cost overruns i should emphasize that
+[16:20] this is not a free lunch the government
+[16:22] is on behalf of taxpayers
+[16:24] taking risk uh it's effectively
+[16:26] providing insurance or an option if you
+[16:29] prefer uh and in that sense that could
+[16:31] crystallize the government could uh in
+[16:34] some uh if the costs overrun badly could
+[16:37] end up having to put money into the
+[16:38] project from a political point of view
+[16:41] costing such uh
+[16:43] insurance or such promises is kind of
+[16:45] difficult and opaque and actually that
+[16:47] helps politicians because frankly the
+[16:49] the general public aren't likely to be
+[16:51] able to really understand what that
+[16:53] amounts to uh but from a from an
+[16:55] economics point of view we shouldn't
+[16:56] pretend that this is free nonetheless
+[16:58] the overall benefit is that with
+[17:00] reasonable assumptions about the
+[17:02] construction cost coming down and the
+[17:05] kind of rates return that might be
+[17:06] feasible it would be possible to get a
+[17:08] strike price for size well c for the
+[17:10] electricity in the region of 60 pounds a
+[17:13] megawatt hour now that's still above
+[17:15] what we've seen for recent offshore wind
+[17:17] auctions but of course this will be base
+[17:19] load power
+[17:20] and uh it also could be regarded as
+[17:22] having value as being a diversification
+[17:25] within the uk electricity generation and
+[17:27] of course that's the second basic
+[17:28] principle of finance the diversification
+[17:31] is a good thing so in in my view and the
+[17:33] view of my colleagues this is uh the the
+[17:36] least bad way should we say of going
+[17:38] about financing a new nuclear power
+[17:40] station in the uk uh it should be
+[17:42] feasible it is reasonably transparent um
+[17:46] i would say that there are
+[17:47] uh
+[17:48] there's some hostile press commentary on
+[17:50] this on this idea but uh it's oddly
+[17:53] enough it's focusing on the issue that
+[17:54] the companies the investors would
+[17:56] receive a return on an investment from
+[17:58] as soon as they put it in as opposed to
+[18:01] waiting for the project to be completed
+[18:04] and that is
+[18:05] i think that's politically the hardest
+[18:06] part of this
+[18:08] uh one person said well it's a bit like
+[18:09] paying for uh the restaurant before
+[18:12] you've even ordered your meal but you
+[18:14] know that's that that may be something
+[18:15] the government needs to somehow get
+[18:17] people comfortable with but of course
+[18:18] that is part of keeping down the cost of
+[18:21] capital and making it appealing to
+[18:23] particularly those institutional
+[18:24] investors that don't want to take too
+[18:26] much risk so in summary this looks like
+[18:29] a big improvement in my view over how
+[18:32] hinckley point c was financed and i
+[18:34] think it is worth
+[18:35] worth consideration elsewhere
+[18:37] thank you
+[18:39] thank you very much simon for uh getting
+[18:42] getting this webinar going with uh with
+[18:44] a very succinct and useful
+[18:47] uh sort of sort of backdrop of the rap
+[18:50] model which is increasingly becoming a a
+[18:53] reference
+[18:54] and uh you also worked out very well for
+[18:58] for for us and for for the participants
+[19:00] in in the audience
+[19:02] it's a bit of a tightrope walk between
+[19:05] insuring enough so that private
+[19:07] investors are interested but
+[19:09] not insuring too much so that incentives
+[19:12] are not completely stunted and if you
+[19:14] pay for your
+[19:16] your restaurant meal before you actually
+[19:19] ordered or saw it you definitely want to
+[19:22] want the cook to have the right
+[19:23] incentive
+[19:24] to uh to
+[19:26] prepare a good good meal
+[19:29] with that
+[19:31] i will
+[19:33] hand over to milt catlin who is the
+[19:36] president of mz consulting is now a
+[19:39] consultant has more than 40 years
+[19:43] in the nuclear industry
+[19:46] both advising governments working for
+[19:49] governments a system operator uh he has
+[19:53] a very clearly a a a superb network uh
+[19:57] throughout the canadian
+[19:59] nuclear industry and also beyond that
+[20:03] because he is the chair
+[20:05] of the
+[20:07] economics working group of the world
+[20:09] nuclear associations at wna and also
+[20:12] teaches in their world nuclear
+[20:14] university
+[20:17] milt is a very good transition between
+[20:19] the more academic point of view and the
+[20:22] more applied industry point of view so
+[20:25] melt please over to you
+[20:27] well thank you yen and good morning
+[20:29] everyone from
+[20:31] here in beautiful downtown toronto
+[20:32] canada where it is morning
+[20:35] and whoop
+[20:37] and what i want to do is i want to start
+[20:39] off by stepping back a little bit and
+[20:41] talking about some of the bigger
+[20:44] issues and
+[20:45] and why it's important we address them
+[20:48] and you know how did we get here right
+[20:50] if we look at the last
+[20:52] 30 years or so we had some driving
+[20:55] forces to sort of
+[20:57] uh shape how we want to manage risk in
+[20:59] projects one is starting in the early
+[21:01] 1990s we had the push towards
+[21:04] large-scale
+[21:05] market deregulation
+[21:07] and the other is
+[21:08] as we've had for years and decades in
+[21:11] large projects we've had a lot of
+[21:12] projects that
+[21:14] tend to have not performed as well as
+[21:16] they could have and unfortunately i
+[21:19] guess now in hindsight the risk model
+[21:21] that we all
+[21:23] moved to when we thought risks were too
+[21:25] high was to say let's push the risk on
+[21:28] someone else
+[21:29] let's try and make it so that someone
+[21:31] else takes all the risk and
+[21:33] predominantly let's try and push that
+[21:35] risk
+[21:36] down as far as we can
+[21:38] and we know now that you know that
+[21:40] doesn't work so well we've seen it in
+[21:42] some of the bigger projects in finland
+[21:44] you're going to hear some about what's
+[21:46] happened in the u.s and even though a
+[21:48] lot of the risk was pushed on to the
+[21:49] vendors that doesn't mean the projects
+[21:52] actually
+[21:53] came out with good outcomes and so where
+[21:55] we had the whoops i didn't put this on
+[21:59] where we actually had the aha moment
+[22:02] which is what drove the rab model that
+[22:04] simon just talked about is back in 2017
+[22:07] after the
+[22:08] national audit office did a review of
+[22:10] the hinckley point contract for
+[22:12] difference
+[22:13] uh model
+[22:15] buried in you know one of the little
+[22:16] appendices was this fantastic chart and
+[22:20] this chart
+[22:21] was
+[22:22] a big
+[22:23] wake up for many people now for most of
+[22:26] us that do this kind of work we've seen
+[22:28] this chart before
+[22:29] the nea puts out a beautiful report
+[22:32] together with the iaea called projected
+[22:34] cost of electricity every five years or
+[22:36] so and there's always a chart that shows
+[22:39] the cost of capital
+[22:40] compared to the cost of energy and we
+[22:43] can see that the slope is always very
+[22:45] steep but this
+[22:47] makes it real because exactly as simon
+[22:49] said
+[22:50] you know you can look at the hinckley c
+[22:53] model and say wow we're paying
+[22:55] 92 pounds 50 per megawatt hour for
+[22:58] energy and if we can find a model that
+[23:00] brings the cost of capital down to six
+[23:03] percent that could be a 60
+[23:06] or 60 pound per megawatt-hour cost of
+[23:09] energy you know how wonderful would that
+[23:11] be
+[23:12] now in theory it's easy to say that but
+[23:14] this is what gets people to think and
+[23:16] what it gets you to think is looking
+[23:19] we have to remember some big issues you
+[23:22] know when it comes to reducing the cost
+[23:24] of capital it requires a discussion
+[23:25] about risk and simon just went over that
+[23:28] in some detail and explained why you
+[23:31] know your different models have
+[23:32] different risk profiles but i think the
+[23:34] real lesson here and we learned it as
+[23:37] well i do independent oversight for the
+[23:39] darlington refurbishment project uh here
+[23:42] in canada and the next speaker zenna you
+[23:45] know who's one of the masterminds behind
+[23:47] that project will explain in detail why
+[23:49] that project's being very successful but
+[23:52] some of the sort of things that we have
+[23:54] to understand now is this model of
+[23:57] allocating risk
+[23:59] has issues with it because one thing you
+[24:02] have to realize if you're the project
+[24:03] owner
+[24:05] the risk resides with you it's your
+[24:07] project it's your money
+[24:10] you know there may be ideas where people
+[24:12] think wow you put a lot of risk on the
+[24:14] contractor in finland or in the us
+[24:17] but you know if the finished project is
+[24:19] you know a dozen years late
+[24:22] you know kind of how's that working for
+[24:23] you so in reality it's important that we
+[24:26] understand that transferring all risk to
+[24:28] contractors is an illusion
+[24:31] allocating risk is a form of risk
+[24:33] management it's how you help manage risk
+[24:36] to incentivize behaviors the risk does
+[24:39] not go away just because you want to
+[24:41] close your eyes
+[24:42] and tell
+[24:43] say you know i'm taking on this project
+[24:45] because someone else is worried about it
+[24:48] because remember this is i think an
+[24:50] important way to think about it there is
+[24:52] no scenario where your contractor fails
+[24:55] and you succeed
+[24:57] and once you realize that then you
+[24:59] realize you have to do something
+[25:00] different and it's also important to
+[25:03] maintain a structure with transparency
+[25:06] because one of the things that fix
+[25:08] pushing risks down too far is then the
+[25:10] contractor says to you i'm taking the
+[25:13] risk i don't need to tell you what's
+[25:15] going on don't worry the problem with
+[25:17] that is what the contractor will tend to
+[25:19] do is say everything's fine everything's
+[25:22] fine everything's fine and then go you
+[25:24] know oh crap we're in big trouble and
+[25:27] with transparency you can take action
+[25:29] early to try and correct issues rather
+[25:32] than worry about whose fault they are
+[25:34] and so
+[25:36] if you look at
+[25:38] some of the things you need to do you
+[25:39] have to remember one thing contract
+[25:42] structure cannot replace good project
+[25:45] management
+[25:46] if for a project to succeed you have to
+[25:49] have high quality project management and
+[25:52] what that means is
+[25:53] a few things that we can talk about now
+[25:56] one
+[25:57] be prepared
+[25:58] plan plan and plan some more and one of
+[26:02] the problems with putting too much risk
+[26:04] down the pipe is that nobody wants to
+[26:06] spend enough money to get ready before
+[26:08] they're forced to take on
+[26:10] that fixed price and then they get stuck
+[26:12] with a
+[26:13] cost and schedule they can't deliver to
+[26:16] you know i'm sure
+[26:17] john from mit is going to tell us ensure
+[26:20] adequate design completion before
+[26:22] construction
+[26:23] i mean we've been saying that for years
+[26:25] but not everybody does it but on the
+[26:27] other side of having your design
+[26:29] complete the other part of a big project
+[26:31] is you have to have your supply chain
+[26:33] ready
+[26:34] in a lot of projects what we've seen is
+[26:36] that the supply chain has been idle for
+[26:38] a long period of time and then they
+[26:41] struggle to get ready when the orders
+[26:42] come in
+[26:44] now most important in a big project you
+[26:47] have to create strong project metrics
+[26:50] and remember metrics is not is different
+[26:53] than a project statistic nothing is more
+[26:56] frustrating than when people report
+[26:58] percent complete on a project knowing
+[27:00] your project is x percent complete
+[27:03] doesn't tell you anything a metric
+[27:06] is something that compares that percent
+[27:08] complete to an expectation
+[27:11] and the reality is numbers don't lie
+[27:13] people made but numbers don't lie
+[27:16] and once you have proper project metrics
+[27:19] you also have to develop and implement a
+[27:21] robust project risk management program
+[27:25] and use that risk management program as
+[27:27] your basis for developing contingencies
+[27:31] and then once you get all these things
+[27:33] under control you can develop the
+[27:34] project financial structure
+[27:37] and you need one that supports
+[27:39] preparation before final commitment what
+[27:41] you'll hear from the next speaker is
+[27:43] they had a project definition phase
+[27:46] where they spent a significant amount of
+[27:47] money and only then after they had an
+[27:50] estimate that was deemed to be
+[27:53] class two and a project schedule that
+[27:56] they believe was credible did they then
+[27:58] get approval
+[27:59] to move that project forward and that's
+[28:01] why that project
+[28:03] you know
+[28:04] is still on time and on budget
+[28:06] and the final thing to remember projects
+[28:09] are about people
+[28:10] so you need to get the best people you
+[28:13] can
+[28:14] because everything that happens is is
+[28:16] keeping people incentivizing people and
+[28:19] having them focus on success so just to
+[28:22] bring this introduction to a close
+[28:25] i'm not saying exactly what type of
+[28:28] structure you should have here but in
+[28:30] the end what this graph tells you is if
+[28:33] i take a model
+[28:35] that ends up giving me
+[28:37] this kind of rate of return and i ha and
+[28:40] customers have to pay this price for
+[28:41] energy or i can find a model down here
+[28:45] the real question is very simple
+[28:48] is this difference worth it is the price
+[28:50] i'm paying for someone else to take that
+[28:52] risk worth what i'm getting in return
+[28:55] and in reality the chances on these
+[28:58] really big projects are no because once
+[29:00] the projects get underway even though
+[29:03] people say they're taking risks once the
+[29:05] project gets in trouble they come crying
+[29:07] to you and saying i want more money or
+[29:10] i'm going to abandon and that's not what
+[29:12] you want so just as key takeaways before
+[29:15] you hear about the details of the opg
+[29:18] project remember
+[29:20] big projects are hard
+[29:22] risk allocation does not ensure project
+[29:26] outcomes
+[29:28] it's very important that parties focus
+[29:30] on success a lot of the discussion about
+[29:33] project risk sharing especially when
+[29:35] you're trying to push risk on people is
+[29:37] about trying to figure out who suffers
+[29:39] when things fail and so remember
+[29:42] you know there is no scenario where your
+[29:45] contractor fails and you succeed so
+[29:47] focus on success not on what happens
+[29:50] during failure and then you can develop
+[29:53] contract structures that can incentivize
+[29:55] the kind of project management and
+[29:58] behaviors that you want and so i think
+[30:00] that's a good place for me to stop and
+[30:02] i'm looking forward to a good discussion
+[30:04] going forward thank you so much
+[30:08] uh
+[30:08] thank you milt uh that was very very
+[30:10] good
+[30:11] and i will certainly sort of uh
+[30:14] keep among the the sort of uh striking
+[30:18] sentences that sort of organize my my
+[30:20] thinking in this area
+[30:22] contract structure cannot substitute for
+[30:25] good project management uh that that is
+[30:27] really an important sentence and you
+[30:30] also gave uh gave some good pointers in
+[30:32] terms of transparency metrics planning
+[30:35] of course uh design completion and the
+[30:38] quality of the people so uh once we take
+[30:41] this work further that will certainly
+[30:43] stay with us
+[30:44] at the level of the panel uh we'll stay
+[30:47] in canada actually
+[30:49] will
+[30:50] move to zaina alhami
+[30:53] who is the vice president for commercial
+[30:56] and project assurance at ontario power
+[30:58] generation
+[31:00] and
+[31:01] she is
+[31:02] one of the people responsible for one of
+[31:05] the biggest nuclear projects anywhere in
+[31:08] the world
+[31:10] the
+[31:11] refurbishment
+[31:12] of
+[31:13] the
+[31:14] darlington
+[31:16] power station and she has a long uh long
+[31:20] years of experience not only in the
+[31:22] nuclear industry but also in the
+[31:25] aerospace industry
+[31:27] so uh we've long been talking also about
+[31:29] benchmarking and benchmarking new build
+[31:32] compared to other industry and so forth
+[31:34] so i don't know whether she will be
+[31:36] talking to us about this today but
+[31:39] definitely one we want
+[31:41] to hear about her experience with the
+[31:43] darling project zena over to you please
+[31:46] thank you uh thank you for for having me
+[31:49] and uh you know i i
+[31:52] i'm actually gonna focus
+[31:54] the discussion more around uh the
+[31:57] darlington refurbishment project and
+[31:59] some of our successes there a lot of
+[32:02] what mel talked about
+[32:04] resonated very well with me because he
+[32:06] really did highlight some of the things
+[32:07] that really drove our success on our
+[32:09] project and i wanted to kind of leave
+[32:11] you with some of uh you know key things
+[32:14] that we have done
+[32:15] uh that helped us along the way but
+[32:17] maybe first i thought i'd give you a
+[32:19] little bit of insight about the
+[32:21] darlington station just to kind of frame
+[32:24] it a bit and and let you know a little
+[32:25] bit about about
+[32:27] that mega project so the darlington
+[32:30] station
+[32:31] if you're not familiar with it is about
+[32:33] a an hour east of uh toronto it it was
+[32:38] put in service in 1990
+[32:41] and as part of its design it was
+[32:43] required to do a mid-life um
+[32:47] refurbishment to allow the extension of
+[32:49] service for another 30 years and and so
+[32:52] we've embarked on this project about uh
+[32:55] you know 10 years ago to to to uh uh to
+[32:58] do this refurbishment it's a four unit
+[33:01] uh it took us 10 years to plan
+[33:04] uh for that project milt highlighted the
+[33:07] importance of planning we really did not
+[33:09] take that lightly
+[33:11] and when i talk about planning here it's
+[33:13] not just about the estimates but also
+[33:15] about the infrastructure and the
+[33:16] staffing and the contract selection the
+[33:19] approval of our budget and then we've
+[33:21] got 10 years of actual execution work
+[33:24] to complete all four units um the dollar
+[33:28] magnitude of that project it's a 12.8
+[33:31] billion dollar investment
+[33:33] um that's a canadian dollar but that's
+[33:35] still very significant uh dollar value
+[33:39] uh our structure from a contractual
+[33:41] perspective
+[33:43] it's a
+[33:44] it's a multi-prime uh project with opg
+[33:48] uh ontario power generation working as
+[33:51] an integrator and just from a status
+[33:55] perspective the planning is all behind
+[33:57] us our first unit is already have been
+[34:00] completed and put into service and i'm
+[34:03] really pleased to say that it was on
+[34:05] budget and we are already about 40
+[34:08] complete on our second unit and we're
+[34:11] tracking on budget and on schedule in
+[34:14] fact we're a little bit ahead schedule
+[34:16] ahead of schedule so really when you
+[34:18] look at the magnitude of that project
+[34:20] and you look at a at the great
+[34:22] performance we've been having up-to-date
+[34:25] it's it's it's quite substantial quite
+[34:28] significant and we're really pleased
+[34:30] with uh where we're at but but i could
+[34:33] tell you it didn't quite start that way
+[34:36] we did do a lot of planning and we right
+[34:39] off the bat
+[34:40] things were were progressing well but we
+[34:43] did we did come to points where we
+[34:46] thought we saw ourselves
+[34:48] behind schedule we saw ourselves with
+[34:51] with technical difficulties that we had
+[34:53] to overcome we saw ourselves with with
+[34:56] vendors that were that were struggling
+[34:59] and we really took the approach of of we
+[35:04] needed to step in and do something about
+[35:06] it so when i when i was trying to think
+[35:10] about
+[35:10] really what drove our success
+[35:14] in that project yes the planning
+[35:16] absolutely great project managers
+[35:19] absolutely risks properly allocated yes
+[35:22] but also the agility that the team
+[35:25] brought to this to this area when we saw
+[35:28] our vendor not performing well
+[35:31] uh we did not want to step back and and
+[35:35] just watch them fail we did we we knew
+[35:39] that if if they fail we fail so what can
+[35:42] we do to make sure that this project is
+[35:44] successful that our vendors are
+[35:46] successful and we pivoted our way of
+[35:49] thinking and we really went forward with
+[35:53] a much more collaborative approach
+[35:56] with our vendor looking at issues in the
+[35:58] field supporting them uh really putting
+[36:01] in place a very strong lessons learned
+[36:04] program
+[36:05] um we've documented over 4 000 lessons
+[36:09] learned and and when i look at that
+[36:11] number i mean it's a huge number and not
+[36:14] all of them were you know some of them
+[36:16] were process improvements small things
+[36:18] but some were significant uh that we
+[36:21] really took the time and put in place
+[36:23] the processes that allowed us to really
+[36:25] put them in the field and capitalize on
+[36:27] those
+[36:28] and mill talked about transparency i
+[36:31] mean that was key for us
+[36:33] we really
+[36:34] take the time with our vendor
+[36:37] to look at our our budget to look at our
+[36:40] estimates we do uh we do what we call a
+[36:42] bottom up of of our estimates and we
+[36:45] create challenge meetings and
+[36:47] opportunities for us uh to collaborate
+[36:50] and have an open dialogue around our
+[36:52] risks around our financial around things
+[36:55] that are happening in the field and
+[36:57] really support the vendor in our insight
+[36:59] to make sure that the outcome is where
+[37:01] we need it to be
+[37:03] um
+[37:04] i wanted to add the long lead a material
+[37:07] item and i and that was another thing
+[37:09] actually melt uh highlighted and and and
+[37:12] although you would look at that and you
+[37:13] say well this is not quite an agile
+[37:15] mindset really uh but but it wasn't
+[37:18] extremely important for us especially as
+[37:21] the pandemic hit
+[37:23] you know when a lot of organizations
+[37:25] were struggling with supply chain
+[37:28] we were this was not an issue for us we
+[37:31] were already about 90
+[37:34] 95
+[37:36] uh complete as far as um
+[37:38] supply chain is concerned on our next
+[37:41] unit and about 40 complete on the unit
+[37:43] ahead of that and already in our
+[37:46] warehouse so it really created an
+[37:48] opportunity for us to to focus on other
+[37:51] elements
+[37:52] that the pandemic had thrown on us and
+[37:54] required us to pivot because supply
+[37:56] chain was really not not not an issue
+[37:58] for us and the last one i would say is
+[38:01] really
+[38:03] the relationship that we
+[38:06] have with our trade unions we've always
+[38:09] had a very strong relationship we
+[38:11] cherish that relationship but we were
+[38:13] really
+[38:14] you know put a lot of focus on
+[38:16] flourishing it even further because we
+[38:19] knew as our project is moving along as
+[38:22] challenges are coming along we needed to
+[38:25] pivot and having our our union
+[38:27] representative on our side and on our
+[38:30] champion through that was really an
+[38:32] important uh point for us
+[38:34] so to kind of leave you with a pretty
+[38:38] you know a little bit more direct things
+[38:40] that we've done
+[38:42] i've already talked about you know
+[38:43] moving from an oversight to an
+[38:45] integrated uh project model uh we
+[38:49] co-located our staff and seconded our
+[38:53] our key resources we actually
+[38:55] what i mean by that we really took the
+[38:58] time
+[38:59] uh to look at uh or chart organizational
+[39:02] chart and really looked at who are the
+[39:05] best people to be in what position and
+[39:08] if that was an employee within
+[39:11] opg then opg seconded that employee over
+[39:14] to the vendor so they can do the job for
+[39:17] them
+[39:17] and and really what that created the
+[39:20] mindset we had there we talked about
+[39:22] best athlete approach you know who is
+[39:25] the best person to do the job because
+[39:28] again if they succeed we succeed
+[39:31] and and the other thing we really spent
+[39:33] a lot of time on is creating a culture
+[39:36] that is positive that is transparent
+[39:40] that encourage the opportunity to
+[39:42] challenge uh people can speak their mind
+[39:45] and really what we branded that culture
+[39:48] we called it a one-team culture this is
+[39:51] a one-team environment between the owner
+[39:53] and the contractor and we really
+[39:56] took the time to set the behavior that
+[39:58] we want to see from from from both
+[40:01] parties
+[40:02] we worked with our vendors on that
+[40:04] um and we really do
+[40:07] we use one team became an adjective for
+[40:10] us right now if somebody behaves in a
+[40:12] certain way that it doesn't quite fit
+[40:14] what we expect you know people would say
+[40:16] this is not one team behavior you know
+[40:18] we expect you to adjust
+[40:20] and and the the other thing that we
+[40:22] really wanted to make sure it is
+[40:25] that that collaboration is so strong
+[40:27] that when people come into our facility
+[40:29] it is really hard for them to
+[40:30] distinguish who is the contractor and
+[40:33] who is the vendor and when people tell
+[40:35] us that when they visit us it feels good
+[40:37] we know we've achieved the vision that
+[40:39] we wanted to achieve
+[40:42] the other thing we did when we were when
+[40:44] our vendors were struggling from from a
+[40:46] disincentive perspective and so forth
+[40:49] we we set back and and we rebalance
+[40:52] their incentive and disincentive and
+[40:55] that was a really a a pivoting point for
+[40:58] us because
+[41:00] you know we we it's we didn't
+[41:01] necessarily want to get our vendor off
+[41:03] the hook on on poor performance but we
+[41:06] knew that this is a long-term
+[41:08] relationship that we were going to have
+[41:09] with that vendor and having a vendor at
+[41:12] the very early stage of the contract
+[41:14] already you know not seeing the
+[41:17] opportunity from an incentive losing
+[41:19] that hope that they're you know they're
+[41:21] going to be
+[41:22] doing quite well at the end of the road
+[41:24] it wasn't an environment that we really
+[41:26] wanted and we worked with them uh based
+[41:29] on a revised estimate that we're both
+[41:31] confident with to rebalance the
+[41:33] incentive and disincentives
+[41:35] and the one last thing that i would
+[41:36] leave you with is that when we did that
+[41:38] all along the way we never lost sight of
+[41:41] the risk allocation so we always went
+[41:44] back and looked who owned that risk who
+[41:46] who paid for that risk who is best to
+[41:49] carry that risk and we made sure that
+[41:51] all along and all these great things
+[41:53] that we've done to keep our project on
+[41:54] time and on schedule is that we've
+[41:56] documented from a contractual
+[41:58] perspective and we made sure that the
+[41:59] risk is it is clearly highlighted so
+[42:03] you know really pleased with where we're
+[42:05] at uh with the project we're not done
+[42:08] yet so we can't really quite celebrate
+[42:10] but we're heading in the in absolutely
+[42:12] the right direction we've got a team
+[42:16] that's quite focused on this principle a
+[42:18] vendor that is quite engaged and and
+[42:21] we're really pleased with how that's
+[42:23] going and the the learning that we had
+[42:27] on the refurbishment project the
+[42:28] darlington refurbishment project
+[42:30] specifically
+[42:31] we know the formula works and it worked
+[42:34] for us and we intend to continue to
+[42:36] apply that as we move forward and look
+[42:38] at the new nuclear and the contracting
+[42:40] strategies that we would be putting in
+[42:42] place and really we see a good great
+[42:44] momentum within our organization about
+[42:47] this model we're getting a lot of
+[42:49] projects who are outside of the nuclear
+[42:51] coming back into us and benchmarking and
+[42:53] saying you know what what can we learn
+[42:55] from what you have done so we can carry
+[42:57] that forward so with that um i hope you
+[43:00] can take away a couple of things that
+[43:02] we've done and made you think about your
+[43:03] project and and how you can uh how you
+[43:06] can apply that in your space
+[43:08] and i'll turn it over
+[43:10] back to you thank you thank you very
+[43:12] much uh uh zayna
+[43:15] a lot of things are going right
+[43:16] apparently at darlington which is which
+[43:18] is great
+[43:19] which is which is really really uh
+[43:21] positive and uh
+[43:23] and uh your your presentation will uh um
+[43:27] encourage us to look uh even more
+[43:28] closely at how you how you're doing it
+[43:31] uh whether whether the one team culture
+[43:34] is a specific canadian phenomenon or
+[43:37] whether it can be replicated also uh
+[43:40] elsewhere
+[43:41] uh certainly things like like uh
+[43:44] transparency and uh
+[43:46] and uh a good good
+[43:48] forward planning and taking a proactive
+[43:51] approach some of these things are very
+[43:53] clearly uh uh transferable others as if
+[43:56] perhaps
+[43:58] more
+[43:58] difficult but who knows and we'll we'll
+[44:01] certainly look at it with great interest
+[44:02] thank you very much
+[44:04] uh
+[44:05] we will now move on to uh to another a
+[44:08] very uh distinguished speaker and very
+[44:11] very high profile project
+[44:13] uh the next speaker will be sean
+[44:15] schaeler who is managing director at uh
+[44:17] southern company and responsible for
+[44:20] nuclear development
+[44:22] and uh he has worked in a senior
+[44:25] leadership capacity for the past uh
+[44:28] 13 years at the vogel plant at the vogel
+[44:32] plant which is which is clearly
+[44:34] a one of the
+[44:36] most high profile new build projects
+[44:39] in the uh in the oecd countries
+[44:43] and uh we we definitely look forward uh
+[44:47] to to hear about what what went well at
+[44:50] vogel uh what went perhaps or what what
+[44:53] posed challenges
+[44:54] uh at vogel at at some point and and how
+[44:57] they were overcome and sean also has
+[45:00] experience uh from the other side if i
+[45:03] may say so of the of the contract in uh
+[45:06] in in construction so he's very very
+[45:08] well placed
+[45:10] to
+[45:10] uh understand us better the vocal
+[45:13] project
+[45:14] with that sean over to you please
+[45:17] so thank you yong
+[45:18] first off i'd like to say that i'm very
+[45:20] happy to be able to attend this webinar
+[45:22] today
+[45:24] and found the comments and input from my
+[45:26] fellow panel colleagues to be
+[45:28] very interesting and informative
+[45:30] um i can promise everyone as far as the
+[45:33] attendees to the webinar we haven't
+[45:34] shared these presentations with one
+[45:36] another uh but it's very interesting
+[45:38] they're very interesting to me
+[45:40] that there are a lot of common themes
+[45:42] that i'm gonna uh not only reinforce
+[45:45] from the previous uh attendees but uh
+[45:48] add to as well and so i i do not have
+[45:51] any slides today so i'm going to be
+[45:52] speaking extemporaneously
+[45:54] from the heart on this on the subject
+[45:56] there's kind of really three areas that
+[45:58] i will be speaking on today
+[46:00] the first is i tend to
+[46:02] want to give some context so as to frame
+[46:04] the perspective of my comments then i'd
+[46:07] like to discuss the importance of
+[46:09] upfront planning and due diligence by
+[46:11] the parties prior to the selection of a
+[46:13] contract model
+[46:15] and this was echoed in some of these
+[46:16] earlier presentations as well i would be
+[46:18] remiss i think if we were talking about
+[46:20] contract structures and incentives that
+[46:22] we didn't spend at least a few minutes
+[46:24] discussing
+[46:25] the foundational aspects of large-scale
+[46:27] capital project management
+[46:29] this early stage front-end planning and
+[46:31] decision-making truly sets the stage for
+[46:33] project success because the contract
+[46:35] delivery model simply wraps around that
+[46:37] planning
+[46:39] then lastly i'd like to talk about our
+[46:40] current approach at playing vocal and
+[46:42] what has worked for us regarding
+[46:44] contract model and incentives
+[46:46] so
+[46:46] as i mentioned i'm the managing director
+[46:48] with southern company nuclear services
+[46:50] which is part of southern company we're
+[46:52] a utility based in southeastern united
+[46:54] states southern and its alabama power
+[46:58] southern nuclear operating company its
+[46:59] co-owners are currently the
+[47:00] owner-operated licensee of over 6000
+[47:02] megawatts of nuclear generating capacity
+[47:05] in addition to our existing nuclear
+[47:07] operating fleet as mentioned we are
+[47:08] processing completing plant vocal units
+[47:10] three and four in georgia these this
+[47:12] will be the first greenfield new nuclear
+[47:15] units brought online in the united
+[47:16] states in over 35 years
+[47:18] by 2023 we'll have two westinghouse
+[47:21] ap1000 reactors operational vocal making
+[47:24] it the single largest generating
+[47:26] facility in the united states and
+[47:27] bringing our total nuclear generating
+[47:29] capacity over 8 000 megawatts very
+[47:32] simply in the owner contractual co uh
+[47:34] commercial relationship
+[47:35] we're the owners
+[47:37] and so by nature the work that we've
+[47:38] performed at vogue 3 and 4 we've been
+[47:40] through several successes and challenges
+[47:42] and we've developed our experience our
+[47:44] institutional knowledge as i like to say
+[47:46] a particular set of skills in nuclear
+[47:48] project development as well as acquiring
+[47:50] a significant number of lessons learned
+[47:52] along the way
+[47:54] so recently we began to share those
+[47:55] lessons learned experience with other
+[47:57] like-minded utilities and governmental
+[47:58] entities worldwide helping advise the
+[48:00] leadership in the project teams and what
+[48:02] can be at times a challenging journey
+[48:05] as mentioned previously no one here
+[48:06] today is likely to say that new nuclear
+[48:09] project development is easy
+[48:11] many here know that it's absolutely
+[48:13] necessary and worthwhile to achieve the
+[48:15] clean energy goals that we all aspire to
+[48:17] we have walked quite a bit in the shoes
+[48:19] of a project developer and now we're
+[48:21] helping others with that journey as well
+[48:24] so
+[48:25] the second part is what we've talked
+[48:27] that i'd like to speak on today is
+[48:28] upfront planning and due diligence and
+[48:30] it's been mentioned previously
+[48:32] it's difficult to get in a detailed
+[48:34] discussion in this short period but i do
+[48:36] think it could be addressed at a high
+[48:37] level
+[48:38] in conversations such as this one and
+[48:40] with others i often get asked some form
+[48:42] of the same question
+[48:44] what is the best contract model for
+[48:46] quote unquote my project it's also it's
+[48:48] often phrased as a multiple choice
+[48:50] question epc epcm
+[48:52] contract for difference cost price cost
+[48:55] plus excuse me incentives and it's
+[48:57] proposed in a way that makes it a
+[48:59] separate decision
+[49:00] at least from an owner's perspective
+[49:01] that must be made alongside a host of
+[49:03] other project decisions like choosing a
+[49:05] technology or licensing map
+[49:07] the opposite in fact is true
+[49:09] the selection of a project delivery
+[49:10] model is the culmination of multiple
+[49:12] decisions fact gathering and upfront
+[49:15] planning it's very much an integrated
+[49:16] decision
+[49:18] it and another assumption is what made
+[49:20] what
+[49:21] that's often made is what did it did not
+[49:23] work well for us at vogue
+[49:25] obviously had the same effect
+[49:27] for the project in question not
+[49:29] necessarily that's not necessarily true
+[49:32] and so i give the same answer that i
+[49:33] often hear from my esteemed colleagues
+[49:35] in the legal profession that i work
+[49:36] alongside
+[49:38] for the record i'm not a lawyer myself
+[49:39] but i work with them quite a bit
+[49:41] and the answer i give is it depends and
+[49:44] then there's a letdown when i give that
+[49:46] answer
+[49:47] folks we're expecting a simple secret
+[49:48] formula contracting and project success
+[49:51] that that can be applied universally
+[49:54] uh and that's
+[49:55] it's it's starting to it's possible to a
+[49:57] certain extent but each project has its
+[49:59] own unique set of challenges
+[50:01] and so
+[50:02] in my experience the project delivery
+[50:04] model and the associated commercial
+[50:06] strategy and sentence really is the
+[50:08] wraparound
+[50:09] of your overall project execution
+[50:10] strategy the delivery model is an
+[50:13] extension of that strategy rather than
+[50:15] the foundation for it
+[50:17] your core project strategy meaning the
+[50:19] allocation of project risk the division
+[50:21] of responsibilities or defined work
+[50:23] scope the ability to identify and
+[50:25] mitigate project risks significantly
+[50:27] impasse that selection
+[50:29] there needs to be a rigorous process
+[50:31] also the contract is a series of terms
+[50:33] and conditions and definitions that are
+[50:34] wrapped around it of your core strategy
+[50:38] so if you have successful core project
+[50:39] strategy your delivery model again
+[50:41] becomes an extension of that success
+[50:43] rather than the other way around
+[50:46] the analogy i make and then we had a
+[50:48] restaurant theme earlier i'm going to
+[50:49] continue on with that the analogy i make
+[50:51] is the project deliverables or contract
+[50:53] models are much like a wine list at a
+[50:54] good restaurant
+[50:56] i'm not an expert on wine but i'm fairly
+[50:57] certain there's only a few basic kinds
+[50:59] of wine red white rose sparkling and
+[51:01] probably a few others that i'm that i'm
+[51:03] missing as well that to me is analogous
+[51:05] to epc
+[51:07] epcm cost plus incentives
+[51:10] contract for difference
+[51:12] now wines can be broken to nearly
+[51:14] infinite array of variations based on
+[51:16] region and winemaker ventures etcetera
+[51:18] and oftentimes commercial legal teams
+[51:21] and various parties can outsmart
+[51:22] themselves in the creation of
+[51:24] permutations and variations of core
+[51:26] project delivery models that have been
+[51:27] in place for hundreds of years
+[51:29] so bringing the analogy to its
+[51:31] conclusion one of the most important
+[51:32] aspects of selecting a wine at dinner is
+[51:34] what
+[51:35] what will you be pairing it with
+[51:37] so the analogy comes full circle what is
+[51:40] the right contract model well it's
+[51:42] what's paired with your project delivery
+[51:43] model answering a question and people
+[51:46] ask that i'd really ask a series i
+[51:47] answer their question with a series of
+[51:49] questions what's the status of the
+[51:51] project that we govern what's the amount
+[51:52] of upfront project planning that's been
+[51:54] completed at the time of contract
+[51:56] formulation
+[51:57] objective evaluation
+[52:00] detailed planning
+[52:01] de-risking
+[52:02] and time are all essential to the
+[52:05] parties
+[52:06] to reach the right selection of that
+[52:08] project delivery model
+[52:10] the timing of the work maturity the
+[52:12] design the certainty of licensing the
+[52:14] amount of first of kind activities and
+[52:15] evolutions those are all just a few
+[52:17] examples
+[52:18] of that upfront objective evaluation of
+[52:21] planning that has to be done prior to
+[52:23] that selection
+[52:25] one other item that hasn't been
+[52:27] mentioned today
+[52:28] like to mention is another example of
+[52:30] diligence
+[52:31] and that is related to the capabilities
+[52:33] of owners
+[52:35] a lot of the the conversation we've had
+[52:37] today is certainly a project gene
+[52:40] uh certainly want to have the right the
+[52:41] best athletes but the capabilities of
+[52:43] the owners
+[52:44] are sometimes minimized or overestimated
+[52:47] or overlooked
+[52:48] during contract formulation
+[52:50] it's interesting to me
+[52:52] ae firms and nuclear construction
+[52:53] contractors have a very specific skill
+[52:55] set and owners
+[52:57] on by and large do a very good job of
+[52:59] vetting
+[53:00] and rigorously qualifying these vendors
+[53:03] prior to selections
+[53:05] but in the same breath owners need to
+[53:07] apply the standards to themselves as
+[53:09] well
+[53:10] you need to be able to hold up a mirror
+[53:12] be able to to accurately objectively
+[53:16] clear-eyed assess their capabilities
+[53:18] you know as an aside in conversations
+[53:21] that i've had with ae firms technology
+[53:23] providers construction contractors what
+[53:25] i've heard from them is what's needed in
+[53:28] these type of projects it's a capable
+[53:30] customer or what's referred to in the uk
+[53:33] as an intelligent customer
+[53:35] and i think more often than not
+[53:37] that is overlooked
+[53:38] uh when it comes to the project team
+[53:42] an owner is used to
+[53:43] the expertise coming in but you just
+[53:46] just as much need to evaluate your
+[53:47] expertise of yourselves and your
+[53:49] capabilities and that will also guide
+[53:51] you to that project delivery model
+[53:54] and so industry guidance out there today
+[53:56] talks about collaborative versus
+[53:57] computational contracting strategies i
+[53:59] agree
+[54:00] but a collaboration is only as good as
+[54:02] its weak as linked
+[54:04] owners must take
+[54:06] their responsibilities and capabilities
+[54:08] when coming to they must take that into
+[54:10] account when coming in to the table
+[54:12] and defining that so
+[54:14] adequately detailing and defining your
+[54:16] risk
+[54:17] eliminating optimism bias and turning it
+[54:20] into what i call realism bias
+[54:23] aligning the risk with those who can
+[54:24] best manage the project risk if you can
+[54:26] successfully do that and all the
+[54:27] variations that come with that
+[54:29] only then will be the correct project
+[54:32] project contract model and incentive
+[54:33] structures present themselves to you
+[54:35] clearly
+[54:36] then you can make a truly informed
+[54:37] decision
+[54:39] so lastly i'd like to talk a little bit
+[54:41] about what we've done at vogel
+[54:43] and what has worked for us regarding our
+[54:45] contract model and incentives
+[54:47] at vogel it's well documented we started
+[54:49] with an epc fixed price agreement which
+[54:52] had a clear allocation of project
+[54:54] schedule and cost risk that was assigned
+[54:56] to the contractor
+[54:58] our con one the contractor was fully
+[55:00] willing to take and did so
+[55:02] they took that risk right up until the
+[55:04] point they were no longer able to bear
+[55:06] that risk i had to seek for protections
+[55:09] for the project
+[55:11] so up until that point
+[55:13] on our project we had at least from a
+[55:15] commercial standpoint what i can safely
+[55:17] say in hindsight now was a
+[55:19] confrontational contract strategy
+[55:21] because it was really that strategy that
+[55:23] fixed price was focused on both sides
+[55:25] trying to protect their business and
+[55:27] investment interests
+[55:29] uh to to the best of their capabilities
+[55:32] and it caused quite a bit of um
+[55:35] uh
+[55:36] disagreement between the parties
+[55:38] transparency
+[55:40] was was not where it could be on the
+[55:41] project
+[55:43] agility was not
+[55:44] uh where it needed to be on the project
+[55:47] the best athlete at times because we
+[55:49] were locked into a fixed price agreement
+[55:51] was not
+[55:52] had the best roles and responsibilities
+[55:54] on the project
+[55:56] so
+[55:57] we had a decision point since we were a
+[55:59] project that was already out of the
+[56:00] ground and underway we had to rapidly
+[56:02] assess number one could we complete
+[56:04] the project which we proved to ourselves
+[56:06] we could
+[56:07] and we received approval from our public
+[56:09] service commission under an rab model by
+[56:12] the way to continue that work
+[56:14] and we also had to prove to ourselves
+[56:16] are we ready as owners to accept the
+[56:19] responsibilities and essentially accept
+[56:21] the project risk
+[56:23] someone mentioned earlier the project
+[56:24] risk was always with owners whether it
+[56:26] was under the epc agreement now it is
+[56:29] truly and very clearly with the project
+[56:31] schedule and cost risk from a primary
+[56:33] standpoint is with owners
+[56:35] and so what we quickly realized
+[56:38] in order to finish this project we
+[56:39] needed a collaborative contracting and
+[56:42] project management approach we're going
+[56:43] to finish successfully
+[56:45] and so as i mentioned the primary cost
+[56:47] and schedule risk has now shifted to us
+[56:49] as owners
+[56:51] the primary control of the project has
+[56:53] shifted to us as owners but what we did
+[56:55] was establish an integrated organization
+[56:57] with owners in the lead
+[56:59] facilitating the teamwork facilitating
+[57:01] that open open communications and being
+[57:03] the primary reporting entity for the
+[57:05] project
+[57:06] and we developed an integrated plan
+[57:08] interfaces and transitions with
+[57:10] our uh design and procurement contractor
+[57:13] our ae firm
+[57:15] and with our construction contract we
+[57:17] are very much an inter an integrator
+[57:20] and the lead for the project moving
+[57:22] forward
+[57:23] so we've created a fair and flexible
+[57:25] contracting framework that allows for
+[57:29] the status of the construction and
+[57:30] design maturity that we had it's a
+[57:32] hybrid contracting strategy we've
+[57:35] aligned the project risk with those who
+[57:36] can best manage the risk
+[57:38] and our technology head provider has
+[57:39] primary responsibility for design
+[57:41] completion construction has primary
+[57:43] responsibility for construction and some
+[57:45] contract managers
+[57:46] management excuse me so again it's a
+[57:48] collaborative versus contracting
+[57:50] approach our contractors still have what
+[57:51] we like to call skin in the game there's
+[57:54] meaningful schedule milestones there's
+[57:55] meaningful cost targets that incentives
+[57:58] are tied to the achievement of those
+[58:00] targets
+[58:02] and to
+[58:03] these the contractors within their scope
+[58:05] of work have control over that scope of
+[58:07] work but again are being primarily
+[58:09] directed by our team as owners
+[58:12] so
+[58:13] in conclusion
+[58:16] these are highly complex and challenging
+[58:17] projects
+[58:19] we've learned the lesson that true
+[58:21] partnership is required to make these a
+[58:22] success
+[58:24] and with clear-eyed objective analysis
+[58:26] of all the participants
+[58:28] adequate time for project planning and a
+[58:31] collaborative project execution strategy
+[58:32] in place
+[58:34] the contract and project delivery model
+[58:35] has become an extension of that
+[58:37] successful process
+[58:39] john that's my comments for today and
+[58:40] appreciate it
+[58:44] yes uh thank you very much uh sean there
+[58:47] there was a lot a lot in there in your
+[58:50] in your presentation uh which which i in
+[58:53] in another occasion i would i would like
+[58:55] to
+[58:56] to go uh uh uh to dig a little bit
+[58:59] deeper and perhaps once we sort of get
+[59:01] our project on the way we'll definitely
+[59:03] get back to you and also to zayna and to
+[59:05] milton to to simon
+[59:07] uh uh on on on more more detailed
+[59:10] questions
+[59:11] just just sort of one one thought
+[59:14] uh um
+[59:15] in both instances we heard about this
+[59:18] this integrated approach the
+[59:20] collaborative approach
+[59:22] uh um are we talking
+[59:24] about sort of structures that are
+[59:26] basically
+[59:28] vertically integrated for for
+[59:30] for some limited amount of time
+[59:32] uh these are not the old uh monopolies
+[59:35] of old uh which which we know from the
+[59:38] textbooks but but nevertheless there's
+[59:40] very much sort of a
+[59:42] a
+[59:43] an idea of sort of sort of one structure
+[59:46] that is really uh
+[59:48] that is really accomplishing that and
+[59:51] then inside you you have your
+[59:52] hierarchies and your mechanisms and your
+[59:54] incentive schemes
+[59:56] rather than
+[59:58] normal commercial or normal standard uh
+[1:00:00] commercial uh
+[1:00:02] contracts uh which which will then
+[1:00:06] apparently lead to to to some sort of of
+[1:00:09] of confrontation probably because some
+[1:00:11] of the uh some of the
+[1:00:16] topics or some of the issues can only
+[1:00:18] imperfectly be
+[1:00:20] be defined and
+[1:00:21] then lead to two ambiguities and to
+[1:00:24] informational asymmetries and then that
+[1:00:26] confrontational style which is of course
+[1:00:28] the style of perfect competition and
+[1:00:30] cost efficiency and so forth and so
+[1:00:32] forth
+[1:00:34] that doesn't work so well
+[1:00:35] um
+[1:00:37] but but well these are these are clearly
+[1:00:40] topics that will make us think
+[1:00:42] and
+[1:00:43] in the meantime we'll be moving on to
+[1:00:45] jane jane
+[1:00:46] gibson uh i hope i do uh pronounce your
+[1:00:49] name right and it's not gibson but
+[1:00:51] you'll correct me if
+[1:00:52] that's necessary it seems to be gibson
+[1:00:54] great and your business development
+[1:00:56] director at jacobs who is of course uh a
+[1:01:01] a tire one uh contractor in many
+[1:01:05] nuclear nuclear projects
+[1:01:07] and
+[1:01:08] you have a long background in commercial
+[1:01:11] management not only in the nuclear
+[1:01:13] industry but also in the defense
+[1:01:15] industry so you can also compare
+[1:01:17] approaches in across different
+[1:01:19] industries
+[1:01:20] and i would very much look very much
+[1:01:22] forward to your remarks but also if you
+[1:01:24] sort of could could very briefly uh
+[1:01:27] comment on this sort of uh opposition
+[1:01:29] that sort of emerged between sort of the
+[1:01:32] integrative approach and the contractual
+[1:01:35] uh approach which i imagine for a
+[1:01:37] contractor is still the right approach
+[1:01:40] but we'll hear from you over to you jane
+[1:01:43] yeah so thanks jan and uh it's been
+[1:01:45] really interesting listening to the
+[1:01:46] other participants because i think
+[1:01:50] yes i'll give a contractor's perspective
+[1:01:52] but i will pick up on lots of the same
+[1:01:54] things and so if i just sort of dive
+[1:01:57] into what i was going to say i think
+[1:01:59] they'll pick up and you'll hear what we
+[1:02:01] at jacobs have got to say on some of
+[1:02:03] those same things
+[1:02:04] so i'll just uh just share my screen
+[1:02:07] okay so
+[1:02:09] today as i said i'm going to provide a
+[1:02:11] perspective from a member of the nuclear
+[1:02:13] supply chain and specifically what i'm
+[1:02:15] going to do is provide an overview of
+[1:02:18] the main types of contractual
+[1:02:19] arrangements including how they deal
+[1:02:21] with risk and incentives and how
+[1:02:23] relevant they are today and i'll give
+[1:02:25] some thoughts regarding the kind of
+[1:02:27] arrangements that we think the map the
+[1:02:29] market is and should be moving towards
+[1:02:32] so
+[1:02:32] just really briefly so jacobs has a rich
+[1:02:35] nuclear heritage having been involved in
+[1:02:37] nuclear globally and across all stages
+[1:02:40] of the life cycle from new ability to
+[1:02:42] decommissioning for 60 years or over 60
+[1:02:45] years
+[1:02:46] um and at jacobs the future of nuclear
+[1:02:48] is really important to us as a company
+[1:02:51] and so we're committed to working
+[1:02:52] closely with our clients to develop
+[1:02:54] contract models that deliver the many
+[1:02:56] benefits that nuclear brings including
+[1:02:59] energy security socio-economic benefits
+[1:03:02] and of course the environmental benefits
+[1:03:05] and i'm really pleased to be speaking
+[1:03:06] alongside everyone today at a time that
+[1:03:08] appears to be an inflection point for
+[1:03:10] new large-scale nuclear
+[1:03:12] and and what what we're going to say is
+[1:03:14] to capitalize on the current momentum as
+[1:03:17] an industry we think we need clients
+[1:03:19] investors governments and contractors to
+[1:03:22] come together to demonstrate that we can
+[1:03:25] consistently deliver new nuclear bills
+[1:03:27] with cost and schedule certainty and in
+[1:03:30] a worst-case scenario failure to do so
+[1:03:33] and called resulting gigawatt nuclear
+[1:03:36] becoming obsolete
+[1:03:39] so
+[1:03:39] i'm going to talk a little bit about
+[1:03:41] some of the contracting models and i
+[1:03:43] think i'll repeat some things that
+[1:03:45] others have already said and but it is
+[1:03:47] important to say that different
+[1:03:49] countries have different nuclear
+[1:03:51] histories and different supply chains
+[1:03:53] and different funding
+[1:03:55] options available and therefore
+[1:03:57] contracting structures will ultimately
+[1:03:59] be influenced by the available
+[1:04:00] capability and capacity
+[1:04:03] and so in some countries such as korea
+[1:04:05] there is epc capability where the owner
+[1:04:08] buys the complete solution and transfers
+[1:04:11] nearly all project risks to a prem
+[1:04:12] contractor um but for most countries
+[1:04:15] it's fair to say there are a few
+[1:04:16] contractors with epc epc capability
+[1:04:20] and it doesn't always come with the
+[1:04:22] promise cost certainty as others on the
+[1:04:24] panel have already alluded to
+[1:04:26] and a high premium is paid by the client
+[1:04:29] due to the perceived transfer of risk
+[1:04:32] but ultimately the client retains the
+[1:04:34] sometimes all too real risk for
+[1:04:36] contractor failure and so the reality is
+[1:04:38] that for many epc approaches just down
+[1:04:41] to notch
+[1:04:42] and certainly in the uk before it was
+[1:04:44] cancelled the wilford project changed
+[1:04:46] its intended delivery strategy from epc
+[1:04:50] to a client-led multi-contract approach
+[1:04:52] as it couldn't achieve the required
+[1:04:54] transfer of risk at an affordable price
+[1:04:58] so in the uk traditional models are no
+[1:05:01] longer feasible due to gaps in the new
+[1:05:04] bill program following policy change in
+[1:05:06] the 90s which resulted in size well b
+[1:05:09] being the first and only of a planned
+[1:05:11] fleet of pws
+[1:05:13] which had an obvious impact on the uk's
+[1:05:15] nuclear supply chain so as a result here
+[1:05:18] in the uk as in many other countries we
+[1:05:21] don't tend to have suppliers with the
+[1:05:23] full multi-disciplinary capability
+[1:05:25] capacity and our corporate risk appetite
+[1:05:28] to be accountable for all the the works
+[1:05:31] and services required for a new build
+[1:05:33] which in turn necessitates the delivery
+[1:05:35] model which enables the range of supply
+[1:05:38] chain partners to deliver together
+[1:05:40] effectively
+[1:05:42] support for more new build came here in
+[1:05:44] the mid-2000s and for a period we
+[1:05:47] experimented with building new nuclear
+[1:05:49] capacity
+[1:05:50] without government support
+[1:05:52] but it became evident that the market
+[1:05:54] can't sustain a new build without it
+[1:05:56] plans developments at both wilfred and
+[1:05:59] more sad sites have failed to proceed
+[1:06:02] for various reasons for and a bit an
+[1:06:05] inability to transfer risk to the supply
+[1:06:07] chain at an affordable price
+[1:06:09] and the commercial difficulty faced by
+[1:06:12] private organizations in funding the
+[1:06:14] projects over long durations up to final
+[1:06:16] investment decision played a significant
+[1:06:18] role
+[1:06:20] so a fragmented supply chain and the
+[1:06:23] need for government support and the
+[1:06:25] corresponding government involvement in
+[1:06:27] delivery that that brings are two key
+[1:06:29] drivers that uk contracting structures
+[1:06:31] have to accommodate it
+[1:06:33] and the challenge therefore is to find a
+[1:06:36] model that allows the owner to
+[1:06:37] effectively bring together multiple
+[1:06:40] delivery partners ensuring that risk
+[1:06:42] sharing is optimized between the
+[1:06:44] contracts of the owner investors and
+[1:06:46] government
+[1:06:47] and this is where the multi-contract
+[1:06:49] delivery models on the slide allow for a
+[1:06:52] more tailored approach to balancing both
+[1:06:54] the control and the risk retained by the
+[1:06:57] owner investors and government
+[1:07:00] the multi-contract delivery model can be
+[1:07:02] seen as a continuum where the owner can
+[1:07:04] directly contract with and integrate a
+[1:07:07] greater or smaller number of scopes
+[1:07:09] obviously the more scopes to manage the
+[1:07:11] greater the integration rates and the
+[1:07:13] grades to the management burden on the
+[1:07:15] client
+[1:07:17] the key package multi-contract delivery
+[1:07:19] model in the middle of the slide in
+[1:07:21] which the client lets approximately
+[1:07:23] eight to ten key packages and often
+[1:07:25] procures support from others in the form
+[1:07:27] of an owner's engineer
+[1:07:29] an architect engineer and a program
+[1:07:32] management contractor to manage the
+[1:07:34] integration is the in our view is the
+[1:07:37] optimal version of this model
+[1:07:40] and we are now seeing this approach
+[1:07:42] being considered as well see based on a
+[1:07:44] refinement and taken from learning from
+[1:07:47] the experience that hinckley points see
+[1:07:50] where the client has a fair great number
+[1:07:52] of interfaces to manage
+[1:07:54] and while the client typically retains
+[1:07:57] more risk on paper than in an epc model
+[1:08:01] this risk is managed by packaging scopes
+[1:08:03] to match suppliers core capabilities
+[1:08:05] which allocates risk to the party best
+[1:08:07] able to manage the risks and also um as
+[1:08:11] others have related to with more risks
+[1:08:13] shared between the contractor and the
+[1:08:15] client they are more likely to come
+[1:08:17] together to address problems earlier at
+[1:08:19] a point where they can be more easily
+[1:08:21] resolved
+[1:08:23] so
+[1:08:24] one one other benefit and it's a really
+[1:08:26] key one of the multi-contract delivery
+[1:08:28] model is the ability to identify the key
+[1:08:31] participants in the project with most
+[1:08:34] influence
+[1:08:35] over the success of the project and to
+[1:08:37] develop a collaborative alliance style
+[1:08:39] arrangement which incentivizes and
+[1:08:42] rewards successful outcomes and drives
+[1:08:45] all that all alliance participants to
+[1:08:48] manage risks collectively instead of
+[1:08:50] allocating blame
+[1:08:52] this is an approach which is gathering
+[1:08:54] momentum and yielding successes not just
+[1:08:57] in nuclear but in other complex mega
+[1:09:00] projects in other sectors
+[1:09:02] so when a reliance is suitable
+[1:09:06] so we see you know trends in the uk for
+[1:09:08] government working more closely with
+[1:09:09] industry in the delivery of complex and
+[1:09:12] high-risk government-led contracts and
+[1:09:15] as alliance agreements typically don't
+[1:09:17] provide for further allocation of risk
+[1:09:19] to the supply chain beyond the incentive
+[1:09:22] arrangements
+[1:09:23] they are particularly appropriate where
+[1:09:25] the nature of the project is such that
+[1:09:28] the client will retain material project
+[1:09:30] risk
+[1:09:31] or for regulatory reasons
+[1:09:34] needs to remain involved in the project
+[1:09:36] at a greater level than a traditional
+[1:09:38] approach to risk allocation would
+[1:09:40] support
+[1:09:41] and with significant investments at this
+[1:09:43] kind of scale governments and utilities
+[1:09:46] are looking for more than delivery to
+[1:09:48] cost schedule and quality
+[1:09:50] and other benefits featuring the value
+[1:09:52] equation in our experience such as
+[1:09:55] leveling up across regions and other
+[1:09:57] types of social impacts and we have many
+[1:10:00] examples of government clients procuring
+[1:10:02] alliance-based deliveries as they
+[1:10:05] recognise their potential to provide
+[1:10:07] better holistic solutions than more
+[1:10:09] transactional models
+[1:10:11] the earliest adopters of collaborative
+[1:10:13] models here in the uk were the oil gas
+[1:10:15] mega projects in the nazi closely
+[1:10:18] followed by major utilities projects
+[1:10:20] include including roads water and rail
+[1:10:24] many of which we
+[1:10:25] um are or have been directly involved in
+[1:10:28] at jacobs and certainly collaboration
+[1:10:30] has long been a feature within the uk's
+[1:10:32] existing nuclear and decommissioning
+[1:10:35] markets and again at jacobs we're
+[1:10:37] involved in many of these long-term
+[1:10:39] alliance arrangements and personally i
+[1:10:41] have the privilege of being heavily
+[1:10:43] involved in the tendering and
+[1:10:44] mobilization of a recent 20-year
+[1:10:47] major project alliance at summerfield
+[1:10:50] um
+[1:10:52] and alliance contracting is really
+[1:10:54] particularly suitable in multi-party
+[1:10:56] delivery structures for highly complex
+[1:10:58] high-risk projects
+[1:11:00] such as those seen in nuclear as a means
+[1:11:02] of seeking to manage and mitigate
+[1:11:04] interface risks
+[1:11:08] so just a few points on
+[1:11:11] allowing there's lots to say about
+[1:11:12] alliances but just a few things to pick
+[1:11:14] out so alliances show a number of key
+[1:11:17] features typically um including the fact
+[1:11:19] that the client will typically have two
+[1:11:21] roles uh the first is the participant
+[1:11:24] within the alliance and then also as the
+[1:11:27] project owner on behalf of the investors
+[1:11:29] outside of the alliance and therefore
+[1:11:31] effective alliance in requires an
+[1:11:34] investment in team culture that can
+[1:11:36] positively exploit the participation of
+[1:11:38] owner and contractor to jointly mitigate
+[1:11:41] myths and to drive outstanding outcomes
+[1:11:43] all the common features that we see
+[1:11:45] generally include the formation of an
+[1:11:47] alliance based on express commitments of
+[1:11:50] cooperation and trust and the alignment
+[1:11:53] of the party's objectives and commercial
+[1:11:55] interests
+[1:11:56] and the establishment of appropriate
+[1:11:58] governance structures such as an
+[1:12:00] alliance board
+[1:12:02] and an alliance team drawn from each of
+[1:12:04] the alliance participants on a best
+[1:12:06] athlete basis and also a commitment to
+[1:12:09] act on a best festival project basis
+[1:12:12] um under no blame and no dispute
+[1:12:15] provisions and then finally aligned with
+[1:12:17] this appropriately focused and funded
+[1:12:20] financial incentive arrangements that
+[1:12:23] reward outcomes are usually viewed as
+[1:12:25] being necessary to ensure the full
+[1:12:28] corporate commitments of each of the
+[1:12:29] alliance participants
+[1:12:32] and the overall purpose of an alliance
+[1:12:34] arrangement is to identify those with
+[1:12:36] most influence over the ultimate success
+[1:12:39] of the project and to incentivize them
+[1:12:42] to work together to deliver successful
+[1:12:44] outcomes so that all parties win all
+[1:12:46] these together
+[1:12:48] incentive arrangements can be complex
+[1:12:50] and will be designed to best suit the
+[1:12:51] project but typically alliance
+[1:12:54] participants have paid actual costs plus
+[1:12:56] incentive payments which are aligned to
+[1:12:59] overall program drivers and other
+[1:13:01] critical success factors often
+[1:13:04] incentives can be earned based on a
+[1:13:06] combination of individual performance
+[1:13:08] and collective performance but most of
+[1:13:11] the incentive to be earned is
+[1:13:14] selective outcome-based measures
+[1:13:16] and from a contractor's point of view
+[1:13:19] there are a number of questions that we
+[1:13:20] consider when we have the opportunity to
+[1:13:22] link our rewards to outcomes
+[1:13:25] and they include things like the level
+[1:13:27] of definition of the outcome that is to
+[1:13:29] be achieved and how involved we've been
+[1:13:32] in
+[1:13:33] developing that definition how much real
+[1:13:35] control we will have over the delivery
+[1:13:38] decisions in practice
+[1:13:40] how aligns the other participants
+[1:13:43] to the same objectives um does the
+[1:13:46] incentive recognise the different
+[1:13:48] drivers and seeks to align them and do
+[1:13:50] they drive the right behaviors just to
+[1:13:52] highlight a few of the things that we
+[1:13:54] would look at
+[1:13:57] so
+[1:13:58] alliance-based approaches can be a
+[1:14:00] solution for the delivery of complex
+[1:14:03] high-risk mega-projects which require
+[1:14:04] the collective efforts of a number of
+[1:14:06] stakeholders
+[1:14:08] but we
+[1:14:09] we do think we can and should go further
+[1:14:12] so if we envisage another continuum with
+[1:14:14] a traditional transactional approach at
+[1:14:16] one end and a fully joined
+[1:14:18] high-performing collaborative team at
+[1:14:20] the other
+[1:14:21] there's room for the alliances that we
+[1:14:23] see in the uk's nuclear industry to move
+[1:14:25] further still along that continuum
+[1:14:29] alliance in requires a shift in
+[1:14:30] behavioral approaches and the shift in
+[1:14:33] mindset from client and contractor to
+[1:14:35] genuine partners
+[1:14:37] and it's not always easy to make this
+[1:14:39] shift and in our experience the risk of
+[1:14:41] falling back into more traditional
+[1:14:43] client and contractor roles
+[1:14:45] is often present to some degree
+[1:14:48] so we think close to alignment is key to
+[1:14:51] avoiding this risk
+[1:14:52] at jacobs we want to work closely with
+[1:14:55] our clients
+[1:14:56] early on in the journey while solutions
+[1:14:58] are initially being developed
+[1:15:00] contractors were often disconnected from
+[1:15:03] other key project stakeholders such as
+[1:15:05] regulators government agencies and
+[1:15:08] investors and so an opportunity is lost
+[1:15:10] there to respond with agility to their
+[1:15:12] needs
+[1:15:14] we are committed to the long-term future
+[1:15:16] of the nuclear industry and whilst our
+[1:15:19] shareholders have certain expectations
+[1:15:22] we are not driven solely by our ability
+[1:15:24] to make money on individual projects but
+[1:15:27] rather by exploring innovative solutions
+[1:15:31] to ensure sustainable returns for the
+[1:15:33] long haul and in the case of nuclear
+[1:15:36] this means finding models that deliver
+[1:15:37] cost and schedule certainty to maximize
+[1:15:40] the likelihood of future builds
+[1:15:42] so we want owners and investors online
+[1:15:44] to consider the value that will be
+[1:15:46] realised by bringing prime contractors
+[1:15:48] to the table at an even earlier stage
+[1:15:51] and really exploring our respective
+[1:15:53] drivers and building together a delivery
+[1:15:56] model which reflects the full benefit of
+[1:15:58] our
+[1:15:59] jointly pooled expertise and resources
+[1:16:02] we think there's an opportunity to
+[1:16:03] unlock better project outcomes by
+[1:16:06] aligning early genuinely collaborating
+[1:16:09] on all decisions including how and when
+[1:16:11] to invest resources
+[1:16:13] operating with full openness and
+[1:16:15] transparency
+[1:16:16] and through commitment to a single cost
+[1:16:19] and schedule baseline for all providing
+[1:16:21] for true alignment of objectives drivers
+[1:16:24] and rewards across stakeholders
+[1:16:27] so
+[1:16:28] to briefly summarise
+[1:16:30] as an industry we need to continue the
+[1:16:32] direction of travel towards pulling
+[1:16:34] together and embracing alliance models
+[1:16:36] and effective risk allocation and
+[1:16:38] sharing
+[1:16:39] a truly collaborative approach will
+[1:16:41] recognise the unique strengths
+[1:16:43] capabilities and resources of the owner
+[1:16:46] investors government under delivery
+[1:16:48] partners with genuine insured control
+[1:16:51] over delivery outcomes ownership of
+[1:16:53] risks and entitlement rewards
+[1:16:56] thank you
+[1:16:57] great
+[1:16:59] thank you very much
+[1:17:00] jane
+[1:17:01] well we'll certainly come back to the
+[1:17:03] alliance approach uh in the questions i
+[1:17:06] already see a question uh to that but uh
+[1:17:09] i'm i'm uh quite uh i shall say uh it's
+[1:17:13] quite noticeable
+[1:17:15] that the three experiences we heard from
+[1:17:18] industry
+[1:17:19] pretty much go in the in the same
+[1:17:21] direction of that integrated alliance
+[1:17:24] building
+[1:17:25] a collaborative approach that basically
+[1:17:28] no longer sees a
+[1:17:30] divergence of interest but very much
+[1:17:33] will sink together we'll swim together
+[1:17:35] and we'll we'll just need to make it
+[1:17:37] work
+[1:17:38] um
+[1:17:40] we'll we'll come back to the discussion
+[1:17:42] um our next speaker
+[1:17:44] will be
+[1:17:45] john parsons
+[1:17:47] uh he is the executive director at the
+[1:17:51] uh center for energy environmental
+[1:17:53] policy research the c
+[1:17:56] e e r well known for those of us who
+[1:18:00] work in that in that in that field at
+[1:18:02] mit
+[1:18:04] massachusetts institute of technology
+[1:18:05] and of course he's professor at the
+[1:18:07] sloan school of management professor of
+[1:18:09] finance
+[1:18:10] and uh his uh his many many uh
+[1:18:13] publications in the field of finance and
+[1:18:15] energy
+[1:18:16] are are are all well known to or at
+[1:18:20] least to us who
+[1:18:21] would uh work in in a similar and
+[1:18:23] similar fields in particular his latest
+[1:18:26] the future of nuclear energy from from
+[1:18:30] 2019 that set out many of the issues uh
+[1:18:34] that we're discussing uh today
+[1:18:37] and so also our our webinar today to
+[1:18:40] some extent builds on that earlier work
+[1:18:44] uh john can you sort of start drawing
+[1:18:47] together
+[1:18:48] of what we have heard until now and
+[1:18:51] whether this sort of enthusiasm for a
+[1:18:54] collaboration partnership and
+[1:18:56] integration in the industry
+[1:18:58] is sort of covered by
+[1:19:01] what
+[1:19:02] your view from from a more sort of
+[1:19:05] academic perspective would also validate
+[1:19:08] over to you john
+[1:19:10] great thank you very much john and it's
+[1:19:12] a pleasure to be here um it's been very
+[1:19:15] fascinating to listen to these
+[1:19:17] contributions um it's a great bit of
+[1:19:20] work that the nea has been working on
+[1:19:22] this area for quite a while and making
+[1:19:25] very good contributions
+[1:19:27] i'm going to talk without any slides and
+[1:19:30] i i will try to do as jan requested to
+[1:19:32] pull a couple of things
+[1:19:34] together
+[1:19:35] i'm going to say first
+[1:19:37] putting aside contractual uh assignments
+[1:19:40] of risks and constructual structures i
+[1:19:43] think many of the speakers here have
+[1:19:45] made very good points
+[1:19:46] that the contractual structure is really
+[1:19:49] only one piece of the puzzle
+[1:19:52] all of the preparation
+[1:19:54] i would also say all of the capacity to
+[1:19:57] manage projects or if not being the
+[1:19:59] manager to engage on projects
+[1:20:03] as a participant of an alliance as an
+[1:20:05] owner
+[1:20:06] working with the contract manager or
+[1:20:08] what have you that capacity building is
+[1:20:11] obviously really key
+[1:20:13] and you have to apply that capacity
+[1:20:16] building to a project
+[1:20:18] that actually promises to have low
+[1:20:20] enough costs
+[1:20:22] in the end
+[1:20:24] having a good contract structure is not
+[1:20:26] going to make up for the lack of
+[1:20:28] capacity it's not going to make up for
+[1:20:31] an expensive project it's not going to
+[1:20:33] fix your problems
+[1:20:35] but it may it can be a partner in
+[1:20:38] avoiding problems
+[1:20:40] if the rest of your
+[1:20:42] arrangements are deep and
+[1:20:44] sound having said that let me focus on
+[1:20:47] project structure and risk assignments
+[1:20:50] and i'm going to talk about three
+[1:20:52] different types of risk that i think
+[1:20:53] it's really useful to distinguish
+[1:20:57] the first type of risk i'm going to call
+[1:20:59] market risk
+[1:21:00] and i think of that as the day-to-day
+[1:21:02] fluctuations of the price in the
+[1:21:05] electricity market for example here in
+[1:21:08] the united states in many of our markets
+[1:21:10] natural gas plants are on the margin
+[1:21:13] many of the times and as natural gas
+[1:21:15] prices fluctuate up and down
+[1:21:18] electricity prices also fluctuate up and
+[1:21:20] down other factors come to bear as well
+[1:21:23] we have parts of the united states that
+[1:21:25] don't have very significant load growth
+[1:21:28] so their prices are lower than other
+[1:21:30] places
+[1:21:32] those market price risks are one
+[1:21:35] category of the risk that you could
+[1:21:37] shift into contract
+[1:21:39] when hinckley c was being negotiated
+[1:21:42] and the contracts for different
+[1:21:44] structure was being
+[1:21:46] evangelized
+[1:21:47] the focus was put on market price risk
+[1:21:50] and the advertisement was if we shift
+[1:21:53] the market price risk to the government
+[1:21:56] that will lower the cost of this power
+[1:21:59] of this new nuclear power plant and
+[1:22:01] that's the best way to make it deliver
+[1:22:05] a second kind of risk
+[1:22:07] which has been the focus here a lot is
+[1:22:09] construction
+[1:22:10] cost risk
+[1:22:12] and as we started off with
+[1:22:15] simon
+[1:22:16] the rab model is a way of removing some
+[1:22:19] of the construction cost risk from the
+[1:22:21] vendor
+[1:22:22] and is being advertised as a way to
+[1:22:24] lower the cost of the overall project
+[1:22:28] i want to also bring up a third risk
+[1:22:30] that we haven't mentioned here
+[1:22:32] i'm going to call it public commitment
+[1:22:36] private investors and public authorities
+[1:22:38] are going to invest let's say 12 billion
+[1:22:41] dollars in a new power plant
+[1:22:44] once they finish building it
+[1:22:47] it's going to take years to produce the
+[1:22:49] profit that to recoup that investment
+[1:22:52] will the rules of the game change after
+[1:22:55] you finish completing building the plant
+[1:22:58] we have many examples where they have
+[1:23:01] we have countries that have decided to
+[1:23:03] exit nuclear entirely and
+[1:23:06] retire plants early
+[1:23:08] we have examples of other countries that
+[1:23:10] have levied taxes
+[1:23:13] special specialty taxes targeting only
+[1:23:16] nuclear power plants uh for example on
+[1:23:18] the nuclear fuel
+[1:23:20] we also have other situations where the
+[1:23:23] rules of the marketplace have been
+[1:23:25] jiggered and
+[1:23:27] the expected return on the project has
+[1:23:29] been lowered because for example here in
+[1:23:32] the united states we subsidize competing
+[1:23:35] technologies
+[1:23:37] outside of the market but we don't
+[1:23:39] provide the same subsidies uh
+[1:23:42] to nuclear when we're looking for
+[1:23:43] low-carbon energy for example
+[1:23:46] those subsidies that are channeled
+[1:23:47] outside of the market
+[1:23:49] drive the wholesale price down and are
+[1:23:52] one reason we have some existing nuclear
+[1:23:55] plants that have been closed prematurely
+[1:23:58] because it's no longer profitable even
+[1:24:00] though those plants are clearly very
+[1:24:03] economical
+[1:24:04] clearly very valuable assets
+[1:24:07] but the
+[1:24:08] regulatory structure
+[1:24:10] has been changed to undermine the
+[1:24:12] financial viability
+[1:24:15] so those three types of risks are very
+[1:24:17] different types of risks and which one
+[1:24:19] is most important maybe they're all
+[1:24:22] important but what are we trying to
+[1:24:24] target
+[1:24:25] i mentioned a minute ago that the
+[1:24:27] hinckley
+[1:24:28] c contract was advertised as shifting
+[1:24:33] market risk to the state
+[1:24:36] but i think if i think the contract for
+[1:24:38] difference structure of the hinckley c
+[1:24:41] uh contract was a complete diversion
+[1:24:45] from what was actually going on
+[1:24:47] it was kind of like the magician who
+[1:24:48] wants you looking over here when the
+[1:24:50] real act is going on over there
+[1:24:53] if you look at the
+[1:24:56] contract of hinckley point c
+[1:24:58] you will find
+[1:25:00] there are many many many uh details the
+[1:25:03] fine print if you will
+[1:25:05] that speak to the third risk i described
+[1:25:07] the public commitment
+[1:25:10] so for example there are footnotes in
+[1:25:12] the or fine uh print language in the
+[1:25:16] contract
+[1:25:17] that lay out if the government
+[1:25:20] levies new taxes
+[1:25:22] then the price is going to be adjusted
+[1:25:24] to guarantee that the investors will get
+[1:25:26] the same return that they had originally
+[1:25:28] anticipated
+[1:25:30] that's an example of
+[1:25:32] a contract structure dealing with this
+[1:25:35] public commitment risk
+[1:25:37] so in my opinion
+[1:25:39] the market risk is not an issue
+[1:25:42] here in the united states back in the
+[1:25:44] 2000s we had many
+[1:25:47] parts of our country had liberalized
+[1:25:49] wholesale electricity markets with
+[1:25:51] volatile prices
+[1:25:53] we had six gigawatts of nuclear capacity
+[1:25:57] added in those markets
+[1:26:00] because they anticipated profitability
+[1:26:03] from those investments and we have
+[1:26:05] academic research that demonstrates that
+[1:26:08] investments were more likely to may be
+[1:26:10] made in liberalized wholesale markets
+[1:26:13] than they were to be made in the
+[1:26:15] regulated asset-based markets that we
+[1:26:17] have in the united states
+[1:26:19] so i just think it's not true to
+[1:26:23] think of market risk as the problem i
+[1:26:25] think the real issue is public
+[1:26:27] commitment
+[1:26:28] now construction risk is a harder issue
+[1:26:33] clearly there's some benefit to shifting
+[1:26:35] construction risk to the vendor
+[1:26:37] we've had a some discussion here that i
+[1:26:40] agree with
+[1:26:41] that
+[1:26:42] imagining that you've somehow
+[1:26:44] disappeared the risk because you've
+[1:26:47] written up on a piece of paper that it
+[1:26:48] belongs to the vendor
+[1:26:51] is not wise
+[1:26:52] there is always some risk if the vendor
+[1:26:55] fails what are you going to do
+[1:26:58] on the other hand i think several of the
+[1:27:00] companies that did assign the risk to
+[1:27:02] the vendor are much happier than that
+[1:27:04] they did once they discovered all the
+[1:27:06] problems they're a few billion dollars
+[1:27:09] happier than if they had
+[1:27:11] assumed that risk without paying
+[1:27:13] attention uh to the vendor being unable
+[1:27:16] to do it there are always vendors who
+[1:27:18] are willing to offer services that they
+[1:27:20] can't actually perform on it's good to
+[1:27:22] have a contract structure that weeds out
+[1:27:25] some of those and also that protects you
+[1:27:27] from some of the risks
+[1:27:29] but i think it's a good point that
+[1:27:31] people have made that perhaps there's
+[1:27:33] too much risk
+[1:27:35] on vendors for projects of this size
+[1:27:38] perhaps there are public authorities who
+[1:27:40] have to have some skin in the game
+[1:27:42] so i think the construction risk is a
+[1:27:44] much more complicated
+[1:27:46] issue
+[1:27:48] one of the
+[1:27:49] attendees to this
+[1:27:50] workshop has already put in a question
+[1:27:53] asking about advanced reactors
+[1:27:55] in our future of nuclear study we
+[1:27:57] pointed out that
+[1:27:59] the public has a benefit from the
+[1:28:02] development of these new reactors
+[1:28:04] the public wants to provide some kinds
+[1:28:06] of
+[1:28:08] some of the capital should provide some
+[1:28:10] of the capital for these
+[1:28:13] on the other hand
+[1:28:14] we really want the
+[1:28:16] developers of these new reactors to have
+[1:28:20] skin in the game
+[1:28:21] about what they're proposing to spend
+[1:28:23] public dollars on and so we recommended
+[1:28:26] ways for the
+[1:28:28] risk of the new development to be held
+[1:28:31] by the
+[1:28:32] developers while at the same time the
+[1:28:34] public could be promising significant
+[1:28:36] returns should they be able to carry out
+[1:28:40] their um commitment but it's a very
+[1:28:42] complex
+[1:28:43] uh issue so i think if we move forward
+[1:28:46] with things like rab i think we need to
+[1:28:49] try to be more clear-eyed
+[1:28:51] i think it would be good for some of my
+[1:28:54] question got raised oh it's good to use
+[1:28:56] rab because politically people can't see
+[1:28:59] how much of the risk is being moved
+[1:29:01] that may be true
+[1:29:04] but it would be nice if among academics
+[1:29:06] we would try to identify how much of
+[1:29:09] that risk how costly is the moving of
+[1:29:11] that risk and where is the benefit
+[1:29:14] but i think it's a very complex issue a
+[1:29:17] difficult one uh and it really requires
+[1:29:21] uh sensitive and experienced people
+[1:29:25] to
+[1:29:26] bring good judgment to the question and
+[1:29:29] find the right balance
+[1:29:31] with that i'll look forward to the
+[1:29:33] discussion in the question and answer
+[1:29:35] session
+[1:29:38] thank you very much uh uh john uh i i
+[1:29:42] uh agree with you on on the point that
+[1:29:45] uh we sometimes confuse uh market risk
+[1:29:47] uh and and and political risk which is
+[1:29:50] to some extent shifting the baseline of
+[1:29:52] the market and then explained on the
+[1:29:54] market but in reality the political
+[1:29:56] framework has changed um
+[1:29:58] but uh on on the rob and we'll certainly
+[1:30:01] have a discussion at one at one point in
+[1:30:03] the future with
+[1:30:05] with you and simon and michelle and and
+[1:30:08] others
+[1:30:09] uh i mean uh as an as an economist uh um
+[1:30:14] i i i'm still wedded to this idea of the
+[1:30:17] the famous aerolind theorem basically if
+[1:30:20] you can spread the
+[1:30:21] the risk around smoothly enough then
+[1:30:23] nobody really feels it and uh and
+[1:30:27] overall society gains but i i also don't
+[1:30:30] understand the limits to that but
+[1:30:32] definitely there's a discussion to be to
+[1:30:34] be had and and uh i look i look forward
+[1:30:37] uh to that
+[1:30:39] with that uh we come to the uh uh final
+[1:30:42] uh uh speaker of the of the panel
+[1:30:45] uh it's uh my colleague michelle
+[1:30:48] bertelemy from the nuclear energy agency
+[1:30:51] uh who is uh
+[1:30:53] energy analyst nuclear energy analyst
+[1:30:55] and leads a number of important projects
+[1:30:59] on on the economics of nuclear and
+[1:31:04] the red car study he was one of the two
+[1:31:06] co-authors that was very successful
+[1:31:09] works also on on on new nuclear i mean
+[1:31:12] new technical
+[1:31:14] smrs
+[1:31:15] gen 4
+[1:31:16] and the fuel cycle and before joining
+[1:31:19] the nea
+[1:31:21] michelle
+[1:31:22] was responsible for
+[1:31:24] economic studies at the french
+[1:31:27] cea the commissariat for uh atomic
+[1:31:31] energy
+[1:31:32] uh michelle uh you'll briefly give an a
+[1:31:36] pointer on on our work and then the
+[1:31:39] remaining time will
+[1:31:40] have the questions of which we already
+[1:31:43] have a number of very interesting ones
+[1:31:45] michelle over to you please
+[1:31:47] thank you jan good afternoon to all
+[1:31:49] it's a pleasure to
+[1:31:51] join such a distinguished panel uh have
+[1:31:54] the
+[1:31:55] great challenge of coming after a lot of
+[1:31:58] very insightful presentations
+[1:32:00] and what i'm
+[1:32:02] trying to do
+[1:32:04] in a
+[1:32:05] short presentation
+[1:32:07] is to bring together some
+[1:32:10] of
+[1:32:11] the arguments we've heard for the last
+[1:32:14] hour and a half
+[1:32:15] and link that to some of our recent and
+[1:32:18] ongoing work
+[1:32:20] and at nea
+[1:32:22] in such a way that helped to you know
+[1:32:24] link this issue
+[1:32:26] you know from a conceptual level
+[1:32:28] to really a more practical approach and
+[1:32:32] hopefully
+[1:32:33] some policy-relevant implications
+[1:32:39] i'll start with a simple
+[1:32:41] chart uh
+[1:32:43] that we have in one of our recent
+[1:32:44] reports that jan talked about red cost
+[1:32:47] uh it's uh essentially highlights what
+[1:32:50] we all know that nuclear
+[1:32:53] power economics is dominated by the cost
+[1:32:55] of capital
+[1:32:57] nuclear power plants or some of the most
+[1:32:58] capital intensive uh projects we have to
+[1:33:01] build
+[1:33:03] and uh and and and we can clearly see
+[1:33:06] here the relationship between the cost
+[1:33:08] of capital and the level of cost of
+[1:33:10] electricity so then
+[1:33:12] when we think about these issues and we
+[1:33:14] discuss them we tend to say okay so
+[1:33:16] there's an issue with the cost of our
+[1:33:18] capital what should we do well we need
+[1:33:20] to address the financing
+[1:33:22] and you can see here some examples of
+[1:33:25] financing approach
+[1:33:26] uh
+[1:33:27] you know you can have a purely merchant
+[1:33:29] approach which has never really happened
+[1:33:31] for for nuclear on the right hand side
+[1:33:34] then if you go further down
+[1:33:36] you may be around where uh hindu ponzi
+[1:33:39] got signed off
+[1:33:41] with its contract for difference and all
+[1:33:44] the
+[1:33:44] footnotes that
+[1:33:45] [Music]
+[1:33:47] was referred to earlier and then you
+[1:33:51] know the discussion today is how do we
+[1:33:53] move further to the left uh towards
+[1:33:56] regretting models such as rab
+[1:33:58] and indeed in such approaches you have
+[1:34:00] to deal not only with marketers but also
+[1:34:03] find ways
+[1:34:04] to tackle constraint risks
+[1:34:07] all of that is true
+[1:34:09] but doing all of that i've only talked
+[1:34:12] about financing
+[1:34:13] and a key point i want to make is that
+[1:34:17] you know financial framework should not
+[1:34:19] be looked at
+[1:34:21] on its own independently of a range of
+[1:34:25] other key strategic decisions for
+[1:34:26] nuclear project in particular the
+[1:34:28] ownership model
+[1:34:30] and and the procurement arrangement and
+[1:34:33] uh
+[1:34:34] to some extent you know we often hear
+[1:34:36] there is an issue with financing well
+[1:34:38] maybe there is not necessarily an issue
+[1:34:40] with financing but they were an issue
+[1:34:41] with all the uh parts
+[1:34:44] and that were not tackled and particular
+[1:34:46] that may not have been tackled early on
+[1:34:49] uh when you were defining your key
+[1:34:51] objectives for for your project
+[1:34:54] so having said that uh what can we say
+[1:34:57] about key principle for efficient risk
+[1:35:00] allocation and i hope
+[1:35:02] you will see on this slide some
+[1:35:04] topics that have already been touched
+[1:35:05] upon by the previous speakers
+[1:35:09] first this is a point i just made which
+[1:35:11] is that
+[1:35:12] in the end the cost of capital
+[1:35:14] will reflect uh risk allocation
+[1:35:17] decisions
+[1:35:19] and that will be done so not only
+[1:35:22] through your framework but also through
+[1:35:25] a range of other contractual
+[1:35:26] arrangements and in particular
+[1:35:29] how do you set up your approximate
+[1:35:31] strategy
+[1:35:33] and what sort of ownership model you
+[1:35:35] want and there are there are
+[1:35:36] there are trade-offs
+[1:35:38] and and links between all of them that
+[1:35:41] really need to be understood from from
+[1:35:43] the start
+[1:35:47] next
+[1:35:47] how do you
+[1:35:49] allocate risk and what sort of key
+[1:35:51] principles should you follow
+[1:35:53] and often
+[1:35:54] it starts with a lot of common sense
+[1:35:57] and this mantra that you need to
+[1:35:59] allocate the risk to the parties that
+[1:36:01] it's basically to
+[1:36:02] manage it and there's a lot of truth a
+[1:36:05] lot of merit in this
+[1:36:07] but it's only
+[1:36:09] yet again a part of the story this is
+[1:36:12] only
+[1:36:13] accented the question is what you
+[1:36:16] exposed if you know you you hit some
+[1:36:19] some problems
+[1:36:20] well there you need to make sure that
+[1:36:22] the way you've allocated the risk means
+[1:36:24] that the parties are able to absorb this
+[1:36:27] risk and to some extent we've heard that
+[1:36:29] from sean about vogel you know
+[1:36:32] they were very happy with the project
+[1:36:34] approach up to the point where some of
+[1:36:36] the key contractors went bankrupt so
+[1:36:40] there there is basically one key
+[1:36:42] trade-off
+[1:36:43] another key
+[1:36:45] point is
+[1:36:46] we know
+[1:36:48] that this
+[1:36:50] project regardless would be incredibly
+[1:36:53] complex
+[1:36:54] and that means from an economic
+[1:36:56] perspective they come with very high uh
+[1:36:58] transaction costs and that contracts
+[1:37:00] will always be incomplete as much as you
+[1:37:02] bring in your best lawyers
+[1:37:03] they are always you're always going to
+[1:37:05] hit some challenges
+[1:37:07] and and that means what you we should be
+[1:37:10] concerned about is not only
+[1:37:13] did i give the risk to the best party
+[1:37:16] who can manage it extend their export
+[1:37:19] but also
+[1:37:20] uh are we aligning incentives here or
+[1:37:22] are we
+[1:37:23] uh just setting the stage for lawyers to
+[1:37:28] set up claims when we hit problems
+[1:37:30] and and and i think
+[1:37:33] if we look at uh at a recent positive
+[1:37:36] card project
+[1:37:37] there is a handful of evidence that
+[1:37:39] sometimes this has been the case
+[1:37:41] and the last point i want to bring in
+[1:37:43] here and maybe this one is a bit more
+[1:37:44] speculative
+[1:37:46] and we can go back to into the q a is
+[1:37:48] that
+[1:37:49] in practice do the party
+[1:37:51] does a party has to bear all the risk to
+[1:37:54] be incentivized
+[1:37:55] uh
+[1:37:57] potentially not uh potentially not
+[1:37:59] because what we also heard earlier is
+[1:38:01] that there is a lot that goes into a
+[1:38:03] project in terms of leadership uh in
+[1:38:06] term of of uh the leadership of the
+[1:38:09] project management team uh and uh and
+[1:38:12] and this consideration
+[1:38:14] uh you know are not all going to be
+[1:38:17] ruled by what is written in contract
+[1:38:20] and so if you take those into
+[1:38:21] consideration you can also find a better
+[1:38:24] better better compromise
+[1:38:27] now having
+[1:38:29] put these issues at a conceptual level i
+[1:38:31] wanted to link that to
+[1:38:33] also
+[1:38:34] how do we go about it in in in practice
+[1:38:37] and here's something we've paid close
+[1:38:40] attention at n year over the last few
+[1:38:42] years
+[1:38:42] is on making sure we learn lessons from
+[1:38:47] a recent
+[1:38:48] first of a kind project
+[1:38:50] in particular
+[1:38:52] for
+[1:38:53] today's webinar
+[1:38:54] they do offer a lot of valuable lessons
+[1:38:58] when it comes to how do we
+[1:39:00] approach contractual arrangements
+[1:39:03] in particular
+[1:39:05] when the thing we've heard already again
+[1:39:08] is is how some of the fixed cost
+[1:39:10] contractual arrangements
+[1:39:12] didn't
+[1:39:13] lead to alignment of incentives
+[1:39:16] and what we can see
+[1:39:17] there is that a couple of things happen
+[1:39:20] when you do that
+[1:39:22] first early on in fact
+[1:39:25] you have what we sometimes refer to a
+[1:39:27] margin on margin effect meaning that
+[1:39:31] contractor
+[1:39:32] gonna have to take some risk margin for
+[1:39:34] accepting to take more of the risk
+[1:39:36] if the contractor is trying to
+[1:39:39] shift more of the risks further down the
+[1:39:40] supply chain
+[1:39:42] well the subcontractor is gonna have to
+[1:39:44] take risk margins and you're gonna
+[1:39:46] multiply margin and margin
+[1:39:48] and at the end of the day first of all
+[1:39:50] the risk has not disappeared as we know
+[1:39:52] and heard and second of all you end up
+[1:39:55] with the cost of the project which
+[1:39:57] reflects the misalignment of risks
+[1:40:00] rather than the true course of the
+[1:40:02] project itself
+[1:40:04] and the only point i've already
+[1:40:07] made is that if the risk does master
+[1:40:08] allies well uh you up for some serious
+[1:40:12] litigations and that in fact in itself
+[1:40:16] can make matter worse
+[1:40:21] having said that what should we do uh
+[1:40:23] and uh i was very happy to to hear
+[1:40:25] several of the other speakers touch on
+[1:40:27] on some of these uh
+[1:40:30] considerations
+[1:40:32] uh in particular on the importance of
+[1:40:34] engaging the suppression early
+[1:40:36] learning incentives have already said
+[1:40:39] and in particular in sharing risk and
+[1:40:42] rewards and and here um you know we we
+[1:40:45] know in particular
+[1:40:47] that you know alliance models uh or
+[1:40:51] extended enterprise model for instance
+[1:40:53] that has been used successfully in the
+[1:40:55] airspace industry
+[1:40:57] can can help to address these issues
+[1:41:00] and so key questions is
+[1:41:03] how if and how i meant and this more how
+[1:41:05] because we have some data that is
+[1:41:06] possible how
+[1:41:08] can we
+[1:41:09] apply those uh to nuclear projects in a
+[1:41:12] particular euclidean project
+[1:41:15] now i will
+[1:41:16] finish with a pointer on one more
+[1:41:20] issue
+[1:41:21] um
+[1:41:22] because so far we've talked about
+[1:41:23] managing things through contracts
+[1:41:26] the other side of that coin is
+[1:41:29] managing that through
+[1:41:32] changes in the way your supply chain is
+[1:41:35] organized and particular
+[1:41:37] when and how should you
+[1:41:39] choose to uh virtually integrate
+[1:41:42] yourself with yourself
+[1:41:44] here i think it's useful to go one step
+[1:41:46] back to a more conceptual uh level uh
+[1:41:49] and from the you know economic work on
+[1:41:52] total cost
+[1:41:53] we can indeed identify some key
+[1:41:55] conditions uh that will uh lead us to
+[1:41:58] prefer uh or to choose to vertically uh
+[1:42:01] integrate
+[1:42:03] your your project or your
+[1:42:05] your industry
+[1:42:07] and substitute from contractual
+[1:42:09] relationships
+[1:42:10] in particular there's a key
+[1:42:12] trailer here between the level of
+[1:42:14] specificity of an asset and the
+[1:42:16] frequency of transactions
+[1:42:17] and if you have an asset which is highly
+[1:42:19] specific and frequently and with high
+[1:42:22] level of frequent transaction this is
+[1:42:24] typically where you will want to vert
+[1:42:26] vertical integrate your uh your project
+[1:42:29] or your
+[1:42:31] industry
+[1:42:32] uh having said that uh
+[1:42:35] in between this is a lot of different
+[1:42:37] models
+[1:42:38] different approaches we don't have time
+[1:42:40] to uh explore all of those in details
+[1:42:43] today but i'll just point out the fact
+[1:42:46] and this is very important for the new
+[1:42:48] class sector that if we think at a very
+[1:42:50] high level about
+[1:42:53] large nuclear power plants versus smr
+[1:42:56] and or advanced model reactors
+[1:43:00] you can see from the
+[1:43:01] outset that probably
+[1:43:04] this consideration means that the supply
+[1:43:05] chain is going to be
+[1:43:07] set up differently
+[1:43:09] and uh and as part of our work at nea
+[1:43:11] you know we start to see that clearly
+[1:43:13] there is need to start considering uh
+[1:43:16] you know what would be the right
+[1:43:17] industrial structure for for smr which
+[1:43:20] in turn has
+[1:43:21] both an implication
+[1:43:23] contractual approaches
+[1:43:29] with that i'll stop now
+[1:43:31] and look forward to the time we have for
+[1:43:33] the q a
+[1:43:34] great
+[1:43:36] thank you very much uh michelle uh that
+[1:43:39] was a good overview of the work that we
+[1:43:41] are doing that we hope to do
+[1:43:43] and uh look forward to working with you
+[1:43:45] in the coming months on these issues
+[1:43:48] um we move now to the
+[1:43:51] question and answer session and it will
+[1:43:53] be short because we will finish it at
+[1:43:56] around four o'clock uh paris time as we
+[1:43:59] as we said in about 15 minutes
+[1:44:02] many questions were actually already
+[1:44:04] answered directly by you in particular
+[1:44:06] by by simon thank you very much for that
+[1:44:09] that is uh very good and and i'm sure
+[1:44:12] the the people asked the questions
+[1:44:14] uh got the answers they were looking
+[1:44:17] forward to however there are two
+[1:44:19] questions
+[1:44:20] um that are that are being uh
+[1:44:23] addressed to sean and i'll read them out
+[1:44:26] together and and because they can be
+[1:44:28] answered together and um
+[1:44:31] we'll start with those
+[1:44:32] and sean the first one is from matt
+[1:44:34] crozad
+[1:44:36] and uh he says you make an interesting
+[1:44:38] observation that the resident
+[1:44:40] capabilities of the owner are often
+[1:44:42] ignored that was a human capital uh a
+[1:44:46] building that was mentioned several
+[1:44:47] times
+[1:44:48] but then the question is had that been
+[1:44:50] considered from the outset of the
+[1:44:52] project do you think the initial
+[1:44:54] approach to risk allocation and
+[1:44:56] contracting would have been different
+[1:45:00] and immediately the second one coming
+[1:45:03] from anne mclaughlin if you had started
+[1:45:05] out with that collaborative risk sharing
+[1:45:08] model that you now have implemented
+[1:45:11] would you have been able to get the
+[1:45:12] vocal for a project through the board
+[1:45:15] and through regulators at the time
+[1:45:18] so uh two two very interesting uh
+[1:45:20] questions please go ahead sean and
+[1:45:22] anybody else might want to chime in
+[1:45:24] afterwards
+[1:45:25] sure so i'll address the the first one
+[1:45:27] first in
+[1:45:29] you know it would the
+[1:45:31] would we considered the approach
+[1:45:33] differently if we had the capabilities
+[1:45:35] at the time and i think the answer to
+[1:45:37] that is yes but you have to in hindsight
+[1:45:40] being 2020
+[1:45:41] uh you know when you're looking at uh
+[1:45:44] approximately 12 13 years ago
+[1:45:46] we were really considering you know what
+[1:45:48] type of commercial relationship we had
+[1:45:50] in the u.s we had roughly at that point
+[1:45:53] you know
+[1:45:54] a 20 or 30 year gap in nuclear new
+[1:45:56] construction uh that was ongoing so so
+[1:45:58] the resources in the skill sets
+[1:46:01] uh were not
+[1:46:03] refined really on multiple parties in
+[1:46:05] the us because of that because of that
+[1:46:07] gap and time frame now if if we were
+[1:46:10] going today i think we've developed
+[1:46:12] those skill sets our contractors have
+[1:46:14] developed and refined their skill sets
+[1:46:16] and i think for other new projects
+[1:46:17] worldwide they will be able to
+[1:46:19] capitalize on the momentum that you've
+[1:46:21] seen from the projects that we've had
+[1:46:23] here and others that aren't represented
+[1:46:24] today so you're seeing a building of a
+[1:46:27] momentum there a building of human
+[1:46:29] capacity that i think is very much
+[1:46:31] applicable there
+[1:46:33] to the second question um
+[1:46:36] i think really the essence of that
+[1:46:37] question is did does your contract
+[1:46:39] delivery model affect uh how the board
+[1:46:42] and the regulators make their decision
+[1:46:45] and i would say
+[1:46:46] to a small extent what the what the
+[1:46:48] board and regulators what our regulators
+[1:46:50] are looking for looking for cost
+[1:46:51] certainty looking for schedule certainty
+[1:46:53] they're looking for us to deliver best
+[1:46:54] value to to our ratepayers and to our
+[1:46:56] customers the contracting strategy and
+[1:46:59] methodology is is one aspect of that but
+[1:47:02] it's by no means the key factor it's
+[1:47:04] it's how what level of confidence can
+[1:47:06] you project
+[1:47:07] to achieve cost and schedule also
+[1:47:10] okay thank you very much
+[1:47:11] very clear answers to to to interesting
+[1:47:14] questions and interesting answers
+[1:47:16] anybody else would like to come in on
+[1:47:17] this
+[1:47:21] if that's not the case i would like to
+[1:47:24] repose a question to jane that she has
+[1:47:27] already answered in the direct chat but
+[1:47:30] i think it's an it's a question that is
+[1:47:32] uh
+[1:47:33] of such interest to all of us who are
+[1:47:35] struggling to what is exactly happening
+[1:47:38] with this alliance approach
+[1:47:40] and uh jane you can basically just read
+[1:47:43] out what you what you wrote in your your
+[1:47:45] answer
+[1:47:47] but i'll just read out the question by
+[1:47:49] mike lewis
+[1:47:50] jane can you provide any comment on the
+[1:47:53] contractor paradox
+[1:47:55] of alliancing at project level and
+[1:47:58] corporate board drive for market share
+[1:48:00] and profits
+[1:48:02] is there a necessary culture change here
+[1:48:04] and i think it goes to the heart of many
+[1:48:06] of the issues we've discussed today so
+[1:48:08] perhaps you could just say the answer is
+[1:48:10] that you already wrote
+[1:48:12] yeah i mean i will do and then i think
+[1:48:14] it's a good question
+[1:48:15] and so what i've thought i said in my
+[1:48:18] answer is that you know
+[1:48:20] we we do as contractors we care about
+[1:48:23] um the long-term future not just
+[1:48:25] snapshots in time in terms of market
+[1:48:28] share so
+[1:48:29] because of the particularly fragmented
+[1:48:32] nature of the uk supply chain we do
+[1:48:34] think the multi-party model is the only
+[1:48:36] valuable delivery model in the uk at
+[1:48:38] this time and they're the only one
+[1:48:41] that's got the potential to support a
+[1:48:43] long-term program and if there is no
+[1:48:45] long-term programme there's no market
+[1:48:47] share for anyone and not conversely if
+[1:48:49] we can secure the long-term future then
+[1:48:52] there's enough market share to go around
+[1:48:54] and then i think on the question of
+[1:48:55] culture change and partnering and
+[1:48:58] alliancing with our competitors
+[1:49:00] and you know we reflected on
+[1:49:03] say 10 years ago when the concept of
+[1:49:06] alliance in and forming joint ventures
+[1:49:08] and partnerships with competitors was
+[1:49:10] was new and soft and unheard of and then
+[1:49:15] when it started to come out it was you
+[1:49:17] know it was
+[1:49:18] you know some people reacted in horror
+[1:49:20] it's a little bit scary but actually
+[1:49:21] it's now the default position for many
+[1:49:23] projects it's almost business as usual
+[1:49:26] partnering with competitors and
+[1:49:29] and as i've said we might therefore
+[1:49:30] argue that the culture change is already
+[1:49:32] well underway and we're just on that
+[1:49:35] journey
+[1:49:37] okay
+[1:49:38] uh
+[1:49:39] thank you very much that that's that's a
+[1:49:42] real challenge also for us as economists
+[1:49:44] we understand the market we understand
+[1:49:46] the
+[1:49:47] the uh the hierarchy the the enterprise
+[1:49:51] but uh this is sort of well to use a
+[1:49:54] fashionable word hybrid alliance
+[1:49:56] approach um we sometimes struggle but
+[1:49:59] we're also learning so this is a
+[1:50:02] this is a very uh very very good scene
+[1:50:06] thank you very much
+[1:50:07] there was also one uh question
+[1:50:11] more to the
+[1:50:14] more to sort of the
+[1:50:16] interplay between
+[1:50:18] the
+[1:50:20] project developer and
+[1:50:23] and the government or or um
+[1:50:25] the role of government
+[1:50:27] um
+[1:50:29] dianne would you like to uh pose it or
+[1:50:32] you prefer that uh
+[1:50:35] i
+[1:50:36] deal with it
+[1:50:40] go ahead
+[1:50:41] all right i'm happy happy to pose that
+[1:50:42] and thank you for the opportunity
+[1:50:44] and
+[1:50:45] first of all thank you to everybody for
+[1:50:48] these really interesting panel remarks
+[1:50:51] um and and and the scope of of people's
+[1:50:54] remarks has really spread across a
+[1:50:56] number of interrelated issues and not
+[1:50:58] strictly speaking just contractual
+[1:51:00] arrangements and how we design uh
+[1:51:03] efficient uh incentives in contracting
+[1:51:06] but you've touched on very closely
+[1:51:09] related topics of management
+[1:51:12] business structure strategic
+[1:51:14] partnerships um
+[1:51:16] and financing and my question maybe
+[1:51:19] interweaves a little bit uh mainly it's
+[1:51:22] aimed at milt but i i would welcome the
+[1:51:24] views of of others on the panel as well
+[1:51:27] i my question is this um there are two
+[1:51:30] very large uh projects they're not
+[1:51:32] nuclear new build projects but they're
+[1:51:34] refurbishment projects in canada right
+[1:51:36] now one is being advanced by opg at
+[1:51:39] darlington we heard from uh from from
+[1:51:42] opg from zenna today and there's another
+[1:51:45] project of a similar magnitude being
+[1:51:47] advanced by bruce power
+[1:51:49] um and some of what these projects have
+[1:51:51] in common is sort of uh they have
+[1:51:53] similar can-do fleets similar aging
+[1:51:56] fleets and similar supply chains um at
+[1:52:00] timelines and the magnitude of the
+[1:52:02] investments is similar but there are
+[1:52:04] some differences that go to um business
+[1:52:07] arrangements um that go to the
+[1:52:09] governance models and the respective
+[1:52:11] roles of government and private sector
+[1:52:13] in the in the operations of the two
+[1:52:15] plants one is under opg which is a in
+[1:52:19] canada called the crown corporation
+[1:52:21] which has a particular um
+[1:52:23] it's a particular flavor of a government
+[1:52:24] institution in canada the other is a
+[1:52:26] public-private partnership with a
+[1:52:28] different role for the private sector
+[1:52:30] and so i wonder if this creates an
+[1:52:32] opportunity to sort of
+[1:52:34] glean any lessons learned are there any
+[1:52:36] any interesting lessons learned from
+[1:52:39] uh from the differences between uh how
+[1:52:42] these two models are are are progressing
+[1:52:45] and that could help us understand
+[1:52:47] efficient contracting
+[1:52:49] well
+[1:52:51] thanks dan and that's a that's a good
+[1:52:52] question and i was heavily involved in
+[1:52:54] both and
+[1:52:55] uh i think i i wrote one answer in the
+[1:52:58] chat i'll try and answer it a little bit
+[1:53:00] differently
+[1:53:01] here i think part of the issue is there
+[1:53:04] are many areas where there's differences
+[1:53:05] there are many areas where their things
+[1:53:07] are the same and part of
+[1:53:10] the understanding has to go to
+[1:53:12] we have this sort of
+[1:53:15] pre-established sense of
+[1:53:17] this model means this and this model
+[1:53:19] means that right and and they they must
+[1:53:22] be different but the devil's in the
+[1:53:24] details so for example
+[1:53:26] opg is a provincially regulated utility
+[1:53:30] its shares are owned by the government
+[1:53:32] and it has a you know a standard
+[1:53:35] uh north american regulatory model where
+[1:53:37] it has to get its costs approved by the
+[1:53:39] the rate regulator and costs that are
+[1:53:42] deemed not prudent have to be swallowed
+[1:53:44] by the shareholder who in this case
+[1:53:47] is the government the bruce power
+[1:53:50] agreement because bruce power is a
+[1:53:51] private sector operator their agreement
+[1:53:54] is with their counterparty who's the
+[1:53:56] system operator the independent
+[1:53:58] electricity system operator of ontario
+[1:54:00] and theirs is a contract for difference
+[1:54:02] model actually it's very similar
+[1:54:04] and structured to the hinckley c
+[1:54:07] but with a number of differences one is
+[1:54:09] they have the benefit of that model is
+[1:54:11] for an eight unit operating
+[1:54:13] fleet so it makes it much more
+[1:54:16] easy to manage what the cost of energy
+[1:54:18] should be they always have revenues
+[1:54:20] coming in it's not like a new build
+[1:54:22] where
+[1:54:23] you have you know no revenues coming in
+[1:54:25] until the plan's complete but
+[1:54:28] when that contract evolved the nature of
+[1:54:31] that contract for difference in terms of
+[1:54:33] the risk sharing is very very different
+[1:54:36] than hinckley point c so they still have
+[1:54:38] a structure where
+[1:54:40] they have the ability to
+[1:54:43] work out and set the price of each
+[1:54:45] refurbishment
+[1:54:46] as they come up and then those go into
+[1:54:49] the rate
+[1:54:50] that's paid by the customer rather than
+[1:54:53] you know how it started the original
+[1:54:55] contract of bruce in 2005 was sort of a
+[1:54:58] standard
+[1:55:00] power purchase agreement type contract
+[1:55:01] we're going to refurbish four units at
+[1:55:03] bruce a
+[1:55:04] we think the cost of building them is x
+[1:55:07] so we're going to start charging for the
+[1:55:10] price of power
+[1:55:12] you know this price of power subject
+[1:55:14] escalation and that's the model what we
+[1:55:16] learned when we renegotiated the
+[1:55:18] contract is that just because you have a
+[1:55:21] power purchase agreement that doesn't
+[1:55:22] mean the model has to be
+[1:55:24] that the price of power is eight or it's
+[1:55:27] eight plus escalation you can still pass
+[1:55:30] through whatever risks you want in
+[1:55:33] theory a power purchase agreement just
+[1:55:34] means you have somebody that wants to
+[1:55:37] sell power and somebody that wants to
+[1:55:38] buy it you could agree on any basis for
+[1:55:41] the price and so there was a lot of
+[1:55:42] evolution
+[1:55:44] in the bruce agreement that said well
+[1:55:46] yeah because again it's different from a
+[1:55:47] traditional new build because they're
+[1:55:49] doing six refurbishments with the last
+[1:55:51] one starting in 2030. and you know in
+[1:55:54] 2015 they said well
+[1:55:56] we know what needs to be done and i can
+[1:55:59] tell you this pump needs to be replaced
+[1:56:01] but you would have to pay me much too
+[1:56:04] much today
+[1:56:05] to say
+[1:56:06] guarantee the price of what a pump i'm
+[1:56:08] going to buy in 2031 is going to be and
+[1:56:11] so we manage that so that
+[1:56:13] they do have an ability to
+[1:56:16] you know do the work the same as opg get
+[1:56:19] prepared
+[1:56:20] develop the project and then only when
+[1:56:22] the project meets a certain criteria is
+[1:56:25] the cost of that project reviewed and
+[1:56:27] the cost put into the rate base now that
+[1:56:29] that's not a rate based but the rate and
+[1:56:31] the now the difference is once they fix
+[1:56:33] that cost they take the risk of overruns
+[1:56:36] opg it's difference once they fix that
+[1:56:39] cost they still have to convince you
+[1:56:42] know if overruns happen and they're
+[1:56:44] allowed by the regulator they may be
+[1:56:45] allowed but i think the most important
+[1:56:47] thing is that the two utilities have a
+[1:56:49] collaboration agreement and they're
+[1:56:51] helping each other be successful and
+[1:56:53] they're learning from each other in
+[1:56:55] terms of the models
+[1:56:57] that they're doing because you know
+[1:56:59] zenna talked about lessons learned and
+[1:57:01] we have to remember lessons learned
+[1:57:03] there are two words there right
+[1:57:05] there are a lot of lessons coming from
+[1:57:06] projects but that doesn't mean that
+[1:57:08] somebody actually learned them learned
+[1:57:10] is an active verb and you need to be
+[1:57:12] able to demonstrate
+[1:57:14] that the person who has to implement the
+[1:57:16] next thing
+[1:57:17] actually learn that lesson and can put
+[1:57:19] it into practice anyway i'll stop there
+[1:57:21] because i'm using it the rest of the
+[1:57:22] time
+[1:57:25] thank you very much uh milt that was a
+[1:57:28] was a very uh how should i say a a good
+[1:57:31] uh case study uh to to conclude our our
+[1:57:34] afternoon that that
+[1:57:36] brought up a lot a lot of uh very
+[1:57:40] thought-provoking uh uh comments and uh
+[1:57:43] we'll try to to learn
+[1:57:45] and sit there very nicely we'll try to
+[1:57:48] learn the lessons that were
+[1:57:50] transmitted this afternoon to us uh
+[1:57:53] through through that through that panel
+[1:57:56] and i would very much uh uh like to uh
+[1:58:00] uh like to thank all the uh seven
+[1:58:02] panelists uh who had uh
+[1:58:05] from different perspectives but some
+[1:58:07] nevertheless there was some convergence
+[1:58:09] and we need to sort of put that into
+[1:58:11] words and and and sort of really
+[1:58:14] uh uh really work work that out what i
+[1:58:17] what i tend to do
+[1:58:18] is uh is to ask
+[1:58:20] everybody at the at the very end
+[1:58:24] of of an afternoon to to open uh to open
+[1:58:28] their microphones
+[1:58:29] uh uh and to to give a little applause
+[1:58:33] to your to your fellow speakers and
+[1:58:36] that is always very nice so if you could
+[1:58:39] quickly do that that would then be my
+[1:58:42] final word many thanks to you thanks a
+[1:58:44] lot
+[1:58:48] great with that uh thank you very much
+[1:58:50] and jan uh perhaps you wanted to say uh
+[1:58:53] some some final word also otherwise
+[1:58:56] thank you and goodbye
+[1:58:58] no i'll just i'll just echo your thanks
+[1:59:00] and uh we've it's certainly a lot to
+[1:59:03] think about a lot of interesting uh
+[1:59:05] perspectives um which we will absolutely
+[1:59:08] be uh taking into account as we move
+[1:59:11] forward in our own program of work at
+[1:59:12] the nea
+[1:59:14] and and always happy to partner with if
+[1:59:16] neck on this this great series so uh see
+[1:59:19] you at the next one

@@ -1,0 +1,755 @@
+YouTube transcript
+Video ID: gzdLdNRaPKc
+Language: en
+Captions: auto-generated
+Retrieved with: youtube-transcript-api (caption track, not the browser transcript panel)
+Tracks: en(asr)
+
+[0:00] In my many travels, I've learned that
+[0:01] the nuclear industry is unbelievably
+[0:03] riskaverse. [music] Safety culture is
+[0:06] the culture. That's a good thing when
+[0:08] you work with such energetic
+[0:09] infrastructure. The emphasis on safety
+[0:11] above all else is also surely
+[0:13] exacerbated by what was only until very
+[0:15] recently the worst PR record of any
+[0:17] industry ever. Today, nuclear is finally
+[0:21] looking up from what I've been told was
+[0:22] a kind of informal keep your head down,
+[0:24] [music] pay no attention to us policy.
+[0:27] However, it's bringing with it a relic.
+[0:29] A part of safety culture that is
+[0:31] actually too [music] safe to be
+[0:32] practical at a time when a new reactor
+[0:35] seems to be commissioned every day.
+[0:37] Nuclear scientists and engineers will
+[0:38] say it to themselves in journals. They
+[0:40] [music] will whisper it to me off the
+[0:42] record. What the public doesn't know is
+[0:44] that the fundamental assumption of
+[0:46] radiation safety and therefore nuclear
+[0:48] regulation simply isn't true. And this
+[0:51] lie is holding us back.
+[0:59] The nuclear industry is in between a
+[1:01] spicy rock and a hard place. Almost
+[1:03] every single one of the scientists,
+[1:04] [music] engineers, and officials I've
+[1:06] met agrees with what I'm about to say.
+[1:08] But for professional and political
+[1:10] reasons, they can't say it themselves.
+[1:12] What's clear from reading all the
+[1:13] reports and studies I'm about to
+[1:15] summarize is that many in the nuclear
+[1:17] space are desperately trying to get the
+[1:19] word out to the public about something
+[1:20] they see as painfully obvious. and
+[1:23] obviously painful. I was drawn to
+[1:25] nuclear for this very reason. The
+[1:27] science and the technology was to me so
+[1:30] clearly misunderstood and unfairly
+[1:32] maligned that it called out to me for
+[1:34] better science communication. So in that
+[1:36] same spirit of honest evaluation and
+[1:38] education, I'm trying to get their word
+[1:40] out because I do believe this has harmed
+[1:43] and continues to harm the public in
+[1:45] increasingly important ways. I trust my
+[1:48] friends in the nuclear industry to know
+[1:50] the line that I'm walking.
+[1:54] Linear no threshold is a model that
+[1:56] correlates effective radiation dose in
+[1:58] human tissue with incidence of cancer.
+[2:01] It is linear which means starting from
+[2:04] zero dose any amount of radiation
+[2:06] received proportionately increases the
+[2:08] rate of [music] cancer development. Less
+[2:10] at low doses more at higher doses. It
+[2:13] has no threshold distinguishing it from
+[2:16] other models that only begin the
+[2:17] relationship above a certain threshold
+[2:19] of dose. In nuclear regulation and
+[2:22] radiation protection all over the world,
+[2:24] linear no threshold is the law of the
+[2:27] land. It [music] quote was adopted by
+[2:29] national and international advisory
+[2:31] bodies in the 1950s [music] and has
+[2:33] guided radiation protection policies
+[2:35] worldwide since then. It is the bedrock
+[2:38] of both regulatory policy and a paradigm
+[2:40] shared by an entire school of inquiry in
+[2:43] radiation science. L&T is easy to
+[2:45] understand. More radiation, more risk.
+[2:48] [music] It's also easy to put into
+[2:50] regulatory practice. Since any radiation
+[2:52] is harmful, make your technology or
+[2:54] medical imaging device or power plant as
+[2:57] atomically quiet as possible. Make
+[2:59] [music] any potential dose as low as
+[3:02] reasonably achievable or all. The
+[3:05] simplicity of LNT and its corollary ARA
+[3:07] keep it the official policy of most
+[3:09] nuclear regulatory bodies. This is
+[3:12] despite the fact that [music] quote few
+[3:15] in the radiation science community
+[3:16] endorse this LNT model of lowd dose
+[3:19] radiation [music] effects. The
+[3:21] foundational data sets for linear no
+[3:23] threshold come from the only [music]
+[3:25] case we have of large populations of
+[3:27] people getting hit with large doses of
+[3:29] radiation. The atomic bomb survivors in
+[3:32] Hiroshima and Nagasaki. And for the
+[3:35] large doses the Japanese endured LNT
+[3:38] works. cancer risk does increase
+[3:40] linearly. However, what makes this model
+[3:43] maybe the most controversial topic in
+[3:46] all of nuclear is that the straight line
+[3:48] was drawn for survivors of weapons of
+[3:50] mass destruction. What about down here
+[3:54] for humans that weren't unlucky enough
+[3:55] to be in Japan in 1945? [music]
+[3:58] For those of us with radon in our
+[3:59] basement or those of us who get a CT
+[4:02] scan or travel on planes a lot or live
+[4:05] in a high elevation city. What about low
+[4:08] doses? Where's the data on that? Over
+[4:11] the decades, L&T and ARA have encouraged
+[4:14] lower and lower recommended rates for
+[4:16] both the nuclear industry and [music]
+[4:18] the public. Without knowing anything
+[4:20] else, this doesn't seem like a problem.
+[4:22] Governments and organizations around the
+[4:24] world are learning more and more about
+[4:26] the low levels of radiation that most
+[4:28] people will experience and are adjusting
+[4:30] regulations accordingly. Right?
+[4:32] Actually, no. This trend is not based on
+[4:36] observed harms or biological realities.
+[4:39] And this unscientific iteration has had
+[4:42] devastating consequences.
+[4:46] Radiation is natural and omnipresent.
+[4:49] There's uranium, thorium, and their
+[4:51] daughters in the ground. There's tridium
+[4:53] in the water. Between 1 and 100 cosmic
+[4:56] rays from space are passing through you
+[4:58] every second. There's radioactive
+[5:00] potassium 40 in every single one of your
+[5:02] cells. When the Earth first formed,
+[5:05] there was even more radiation than there
+[5:07] is now. As elements with shorter half-
+[5:09] livives had not yet decayed, and the
+[5:10] atmosphere had not yet gained its full
+[5:12] protective thickness. Life on Earth had
+[5:15] to evolve under this high radiative
+[5:17] pressure. Tubiana at Al put it simply,
+[5:20] quote, "The life of aerobic organisms
+[5:22] would have been impossible without
+[5:24] defenses. Organisms on Earth developed
+[5:27] in a bath of ionizing radiation and
+[5:29] solar ultraviolet radiation and evolved
+[5:31] defenses and repair mechanisms to deal
+[5:33] with this selective pressure. They had
+[5:35] to. This fundamental fact of Earthling
+[5:38] biology is incompatible with linear no
+[5:40] threshold. If any amount of radiation is
+[5:43] harmful, how could single cell life
+[5:44] arise under constant radiation,
+[5:47] especially when it was much higher 3
+[5:48] billion years ago? How could
+[5:50] multisellular organisms with any
+[5:52] appreciable lifespan like you or me
+[5:55] survive such a carcinogenic environment?
+[5:58] While L&T proponents will say correctly
+[6:00] that low doses of radiation cause
+[6:02] observable damage in your DNA, your DNA
+[6:05] is damaged even more by natural sources
+[6:08] inside of your body and it's repaired
+[6:10] just fine in most cases [music]
+[6:12] tens of thousands of times per day. The
+[6:15] single biggest problem with LNT is that
+[6:18] evolution and your body's natural repair
+[6:20] mechanisms are [music] completely
+[6:22] ignored in every recommendation and
+[6:24] regulation, which impractically [music]
+[6:25] and untenably skews radiation limits for
+[6:28] the public and for the nuclear industry.
+[6:31] Here's an example. Most of you will have
+[6:33] seen a chart like this. Recommended
+[6:35] levels of radiation not to exceed per
+[6:37] year or even per career or per lifetime.
+[6:40] [music] When I was first learning about
+[6:42] radiation, this naturally made me think
+[6:44] that its damage to the body is
+[6:46] cumulative and therefore there was some
+[6:49] absolute limit on the amount of say
+[6:51] walking around the lowdosese areas of
+[6:53] Chernobyl that I could do. Indeed, L&T
+[6:55] [music] fundamentally assumes that
+[6:57] radiation dose and damage are
+[6:59] cumulative. What else are we supposed to
+[7:02] think when a limit is listed as per year
+[7:04] or per lifetime?
+[7:07] But if radiation damage is cumulative,
+[7:09] how can millions of radiation therapy
+[7:12] patients a year receive total doses that
+[7:14] would be lethal many times over? Well,
+[7:18] it's because those doses are given to a
+[7:20] patient over days and weeks, not all at
+[7:22] once, allowing healthy tissue to
+[7:24] recover. We've done it this way for
+[7:26] decades because doctors and scientists
+[7:28] know that human cellular repair
+[7:30] mechanisms can handle it. They've seen
+[7:33] radiation damage not accumulate
+[7:36] firsthand. If linear no threshold were
+[7:39] true, radiation therapy [music] wouldn't
+[7:41] work. But it does for millions of people
+[7:44] all over the world every year. This
+[7:47] isn't simply a disagreement [music]
+[7:49] between government agencies or a
+[7:51] squabble between regulatory bodies. It's
+[7:53] mutually exclusive. Either any dose is
+[7:56] dangerous and cumulative or radiation
+[7:59] therapy [music] works. Go ahead and ask
+[8:01] any oncologist about the latter if you
+[8:03] want to. Radiation scientists do not
+[8:06] hide their frustration with the obvious
+[8:08] incompatibility here. Read the
+[8:10] literature for even a moment and you'll
+[8:12] see L&T called anti-scientific,
+[8:15] a myth. I will not hesitate to say that
+[8:18] the L&T is the [music] greatest
+[8:20] scientific scandal of the 20th century.
+[8:23] These are very loud words in a field
+[8:25] that has been traditionally very quiet.
+[8:28] Their confidence comes from the fact
+[8:29] that not only do the data not support
+[8:32] linear no threshold at low doses, they
+[8:34] demonstrate [music]
+[8:35] the opposite, that radiation can be
+[8:38] beneficial. But this is [music]
+[8:40] apparently a fact the public isn't ready
+[8:43] for.
+[8:46] Radiation is natural, but it's not
+[8:48] distributed equally. Some places on
+[8:50] Earth have more uranium and or thorium
+[8:52] in the ground. [music] Some places are
+[8:54] higher in elevation and therefore closer
+[8:56] to the cosmic rays from space. Linear no
+[8:59] threshold should say then [music] that
+[9:01] people living in extremely high
+[9:03] background radiation areas like
+[9:05] Colorado, India, China, Brazil or Iran
+[9:09] should have higher rates of cancer.
+[9:12] [music] Instead, Dr. Jeffrey A. Seagull
+[9:14] notes that quote in contrast to L&T
+[9:17] based predictions several high
+[9:19] background radiation areas have the same
+[9:21] [music] or lower cancer rates compared
+[9:24] with nearby areas with lower background
+[9:26] rates. In Ramsar, Iran, the annual dose
+[9:30] from a radium 226 laded environment is
+[9:33] 260 millverts per year. This is more
+[9:37] than five times the annual dose limit
+[9:40] for a nuclear industry worker in the
+[9:42] United States. 40 times higher than the
+[9:44] average annual dose in the United States
+[9:46] from natural sources and 260 times
+[9:49] higher than the recommended artificial
+[9:51] dose limit. So if LNT is true, why isn't
+[9:56] Ramsar Iran absolutely [music]
+[9:58] crippled by cancer rates? Why aren't any
+[10:02] literally zero of these locations
+[10:04] proving [music] the predictions of the
+[10:06] model? and not just proving it, showing
+[10:09] the opposite, that low doses of
+[10:11] radiation can lower a population's
+[10:13] [music]
+[10:14] cancer rate. Thousands of peer-reviewed
+[10:16] publications disprove the LNT theory
+[10:19] that [music] harm is proportionate to
+[10:21] radiation even at low exposures.
+[10:23] Thousands isn't [music] hyperbole. It's
+[10:26] a mountain of evidence. Why don't we
+[10:29] know as much about these studies as we
+[10:31] do about the radiation limits on every
+[10:33] chart you've ever seen that they
+[10:35] completely refute? It's because they
+[10:37] counter the current regulatory stance
+[10:39] the world over. This [music] point
+[10:41] begets belaboring. This is a graph of
+[10:44] leukemia in the survivors of the
+[10:45] Hiroshima bombing in 1945. [music]
+[10:48] It shows a reduction in cancer rates
+[10:50] below a threshold dose. This graph shows
+[10:53] the fate of the famous radium girls.
+[10:55] Zero cancers in 2,383
+[10:59] cases below a threshold dose. Here is
+[11:01] the survival of lymphosaroma patients
+[11:04] treated with enough radiation to cause
+[11:06] radiation sickness. The therapeutic
+[11:08] effect [music] was similar to
+[11:10] chemotherapy.
+[11:11] This is cancer mortality for
+[11:13] tuberculosis patients. It's lower if
+[11:16] they were repeatedly imaged with low
+[11:18] doses of radiation. Cancer mortality for
+[11:21] residents evacuated from villages near
+[11:23] the MAK nuclear weapons facility
+[11:25] incident. Lower for residents who were
+[11:28] irdiated below a threshold. Lung cancer
+[11:31] mortality versus radon levels in the
+[11:33] United States [music] corrected for
+[11:34] smoking. Lower the more radon there is
+[11:38] survival of non-hodkkins lymphoma
+[11:40] patients who had whole body lowd dose
+[11:43] radiation therapy versus those that did
+[11:45] not. Cancer mortality for radiologists
+[11:48] compared to doctors that did not work
+[11:50] with radiation. Lower cancer in nuclear
+[11:53] shipyard workers lower than those with
+[11:56] zero radiation dose. Additional cancers
+[11:58] created in radiation therapy patients
+[12:01] lower below a threshold dose. [music]
+[12:03] Cancers in residents of apartment
+[12:05] buildings in Taiwan that were
+[12:06] accidentally built with widespread
+[12:08] [music] cobalt 60 contamination. A
+[12:11] reduction in cancer compared to the
+[12:13] normal rate. Finally, solid cancer
+[12:16] mortality in atomic bomb survivors.
+[12:18] [music] A data set similar to the one
+[12:19] that defines the predictions of linear
+[12:22] no threshold. cancer [music] deaths
+[12:24] lower than the general population below
+[12:26] a threshold dose. Let me repeat that.
+[12:29] The most up-to-date [music] analysis of
+[12:31] atomic bomb survivors shows that they
+[12:34] developed and died from fewer cancers
+[12:37] [music] than those who did not receive
+[12:39] any radiation at all. Fewer.
+[12:43] This conclusion should sound completely
+[12:46] crazy to you, but as former nuclear
+[12:48] engineer for the state of Massachusetts,
+[12:50] Jim Muckerhyde claimed, quote, "No
+[12:53] evidence of adverse effects for human
+[12:55] beings exists in [music] hundreds of
+[12:57] low, moderate, and even high radiation
+[13:00] dose populations that in any way
+[13:02] confirms the L&T premise. It makes
+[13:05] perfect biological sense. Organisms on
+[13:08] Earth evolved under a selective pressure
+[13:10] from natural radiation. And so part of
+[13:12] that evolution was developing defense
+[13:14] mechanisms for it. [music] If an animal
+[13:16] like you with this genetic legacy is
+[13:18] exposed to radiation above normal.
+[13:21] Therefore, it makes sense that those
+[13:23] defense mechanisms in the immune system
+[13:25] all the way down to your DNA might kick
+[13:28] into gear, reducing and maybe even
+[13:30] reversing damage to the body. radiation
+[13:34] actually preventing harmful [music]
+[13:35] outcomes like we saw in every one of the
+[13:37] studies we just went through is the
+[13:39] concept of radiation hormmesis.
+[13:42] Hormmesis describes beneficial health
+[13:44] effects from low-level radiation below a
+[13:46] threshold. It's most famously associated
+[13:48] with Dr. TD Lucky, Professor Ammeritis
+[13:51] of the University of Missouri School of
+[13:53] Medicine, who has collected over 2,000
+[13:55] papers demonstrating the effect. Today,
+[13:58] an estimated 40% of applicable studies
+[14:01] show hormmesis in cell cultures and live
+[14:03] animals. Indeed, the studies we showed
+[14:06] earlier don't just refute linear no
+[14:08] threshold, they support [music]
+[14:10] radiation hormmesis, lower cancer rates
+[14:13] in all cases. Again, this makes sense if
+[14:15] biological repair mechanisms are
+[14:17] acknowledged. It's not dissimilar from
+[14:19] any medicine that can [music] be
+[14:20] beneficial at low doses but dangerous at
+[14:23] high doses. No doctor would say that
+[14:25] because you can overdose on aspirin,
+[14:27] it's too dangerous to take for your
+[14:29] headache. Radiation hormesis is not just
+[14:32] cancer. Studies also show beneficial
+[14:34] effects like [music] increased lifespans
+[14:36] below a threshold dose. Jim Muckerhide
+[14:39] again explains [music] that quote, "In
+[14:40] 1963, the Atomic Energy Commission
+[14:43] repeatedly confirmed lower mortality in
+[14:45] guinea pigs, rats, and mice [music]
+[14:47] radiated at low dose. In 1964, the cows
+[14:50] exposed to about 150 rads after the
+[14:53] Trinity bomb in 1946 were all quietly
+[14:56] euthanized because of extreme old age.
+[14:59] Hormesis is even more controversial than
+[15:01] linear no threshold, but it's still an
+[15:04] important piece of the puzzle. To me, it
+[15:06] feels like if any regulatory body is
+[15:08] going to make a change, they will
+[15:09] acknowledge a threshold-based model
+[15:11] before going all the way over to [music]
+[15:13] Ormesis. This threshold that we've been
+[15:15] alluding to this whole time is very well
+[15:18] established. Among humans, there is no
+[15:21] evidence of a carcinogenic effect for
+[15:22] acute irradiation at doses less than 100
+[15:26] millisevers and for protracted
+[15:27] irradiation at doses less than 500
+[15:30] millisevers. An acute dose of 100
+[15:33] milliseceverts is the single most
+[15:35] referenced number you will see for the
+[15:36] point at which doses start to slightly
+[15:38] increase lifetime cancer risk. Even the
+[15:41] brilliant XKCD will highlight it. But
+[15:44] just like all similar charts, [music] if
+[15:46] this threshold is applied with a linear
+[15:48] no threshold context, this is meant to
+[15:51] be a yearly cumulative limit. [music]
+[15:54] And so with 100 milliseverts and a
+[15:56] healthy safety factor in mind, the
+[15:58] Nuclear Regulatory Commission recommends
+[16:00] an annual dose for the public of 1
+[16:02] millisever per year, excluding
+[16:05] background radiation and medical
+[16:06] diagnostics. This is the hourly
+[16:09] recommended rate we get if we average
+[16:11] out this dose of 1 milliseceiver over an
+[16:13] entire year without acknowledging
+[16:15] biological repair mechanisms. This is
+[16:18] the same average rate right [music] now
+[16:20] in Ramsar. It's 270 times higher. 36,000
+[16:25] people live long lives with zero
+[16:27] radiation induced effects in Iran
+[16:29] [music] where the yearly doses are
+[16:30] higher than that on the surface of Mars.
+[16:34] If LNT is true, how can we ignore
+[16:37] background radiation differences [music]
+[16:38] this large? Differences that push beyond
+[16:41] a safe dose if damage is in fact
+[16:44] cumulative. Well, in 1960, that wasn't
+[16:47] the National Council on Radiation
+[16:49] Protection's problem. An abdomen CT
+[16:51] [music] scan can deliver 10 times the
+[16:54] effective dose in seconds that you
+[16:56] shouldn't get in an entire year, and
+[16:59] that's [music] just excluded. Should you
+[17:01] get that test your doctor recommended or
+[17:03] not? [music] If you take the established
+[17:06] 100 millisecever threshold dose and
+[17:08] discard LNT for the reality of
+[17:11] biological repair, repair that starts
+[17:13] within hours and continues for months,
+[17:16] everything makes a lot more sense. Dr.
+[17:18] Robert Hargraves notices that intensive
+[17:20] radiation doses of 100 millisevers have
+[17:23] [music] a 100% safety record. A dose
+[17:26] rate safety limit of 100 microceverts
+[17:29] per hour would be more scientifically
+[17:31] [music] defensible. The very first
+[17:34] radiation standards were similarly
+[17:35] higher. 80 micro severts per hour was
+[17:38] first suggested in 1934. And quote, "No
+[17:42] one has been identifiably injured by
+[17:44] radiation while working within the first
+[17:46] numerical standard set by the NCP."
+[17:48] >> [music]
+[17:49] >> These numbers themselves are less
+[17:51] important than the fact that they can be
+[17:52] orders of magnitude higher than current
+[17:55] recommendations, making the low doses of
+[17:57] radiation most of us experience every
+[17:59] day far less scary and more
+[18:01] understandable. I can honestly tell you
+[18:03] that pouring over this data has
+[18:06] completely changed how I reflect on the
+[18:08] rates I experienced in Chernobyl and
+[18:10] Fukushima. I would view them entirely
+[18:13] differently today and I would change the
+[18:15] tone of my videos if I was making them
+[18:17] now.
+[18:19] Given the significant amount of evidence
+[18:21] in support of higher radiation limits
+[18:23] and hormesis, Dr. Lucky even supported
+[18:25] the idea that you could [music] in fact
+[18:27] be radiation deficient, that you could
+[18:30] actually need more radiation in your
+[18:32] life, not less. But even setting aside
+[18:35] this more bombastic claim, it seems very
+[18:37] clear from everything we've gone through
+[18:39] so far that quote, "The L&T fails at
+[18:42] every level, [music]
+[18:43] molecular, cellular, microorganism,
+[18:46] animal, and human." I will [music] admit
+[18:49] that I've fallen for these failures. In
+[18:52] our half-life history about Eban Buyers
+[18:54] and the Radium Girls, I unnecessarily
+[18:56] focused on their eye-catching, gruesome
+[18:58] fates. [music] I was paring most media
+[19:00] that gives the impression that every
+[19:02] radium girl either got cancer or
+[19:04] otherwise died [music] horribly. But
+[19:06] that wasn't even close to the case. In
+[19:08] fact, out of over 2,300 [music]
+[19:11] cases of radium dial painters studied,
+[19:14] there were only 96 cancers identified.
+[19:16] That's of course 96 [music] too many.
+[19:19] And this was indeed a tragedy of
+[19:20] workplace conditions and safety
+[19:22] regulations that needed to be told. But
+[19:24] that number is still just 4%. What I
+[19:27] could have said is that despite the
+[19:29] significant body burden of thousands of
+[19:31] radium girls, the vast majority of them,
+[19:34] [music] 96% had no health effects at
+[19:38] all. And as we saw, there were [music]
+[19:40] zero cases of cancer below a threshold
+[19:42] dose. I also made it seem like I even
+[19:44] [music] buyers, the famous socialite who
+[19:46] ingested an impressive amount of the
+[19:48] radioactive drink rat died from [music]
+[19:51] terrible acute radiation syndrome when
+[19:54] again James Muckerhyde points out,
+[19:56] quote, "The truth is that Buyers did not
+[19:58] die of cancer. Buyers had been the
+[20:01] victim of the equivalent of a drug
+[20:02] overdose. Buyers was poisoned by
+[20:05] ingesting a large amount of a heavy
+[20:07] metal, radium, and apparently didn't die
+[20:09] from radiation induced cancer. I could
+[20:12] have framed this by acknowledging
+[20:13] buyer's unfortunate fate [music] while
+[20:15] emphasizing that literally thousands
+[20:17] upon thousands of other Ratithor
+[20:19] customers who drank more moderate
+[20:21] amounts, including the inventor himself,
+[20:24] did not have any health effects similar
+[20:26] to buyers. These changes in framing
+[20:28] would have made the body's ability to
+[20:30] adapt to [music] radiation more
+[20:32] impressive than depressing. I'm humbly
+[20:35] asking you to forgive me for playing
+[20:36] into the [music] fear and misinformation
+[20:38] that linear no threshold-like thinking
+[20:40] creates. And I know I'm being dramatic,
+[20:42] but misguided fear of radiation can and
+[20:46] already [music] has had terrible
+[20:48] consequences.
+[20:53] We don't need to go through thousands of
+[20:55] studies to show you that overly strict
+[20:56] and biologically unfounded radiation
+[20:59] regulations have harmed more than
+[21:01] they've helped. We only need two
+[21:03] statistics. On March 11th, 2011, [music]
+[21:07] a combined earthquake and tsunami
+[21:08] devastated the east coast of Japan,
+[21:10] causing the single greatest 1-day loss
+[21:12] of life since the bombs were dropped in
+[21:14] 1945. The Fukushima Dichi nuclear power
+[21:18] plant then melted down three separate
+[21:19] times, belching a plume of fision
+[21:22] products that soon rained down
+[21:23] throughout the Fukushima Prefecture.
+[21:26] Because the rates were well above what
+[21:28] L&T considers safe, 160,000 people were
+[21:32] evacuated and stayed evacuated to
+[21:35] varying degrees for over a decade. It is
+[21:38] now estimated that over 2,300
+[21:41] people died as a result of this
+[21:43] displacement. According to Japan's own
+[21:46] reporting, the evacuation of Fukushima
+[21:49] was not justified.
+[21:51] You can watch that full story here.
+[21:54] Chernobyl [music] is the place where
+[21:56] linear no threshold should prove itself.
+[21:58] The exclusion zone put up in 1986
+[22:00] [music]
+[22:01] should have saved lives. L&T's
+[22:04] recommendations across Europe should
+[22:05] have quelled fears. That's what [music]
+[22:07] the model is for.
+[22:10] Instead, we know today that Chernobyl
+[22:12] was not a cancer catastrophe. It was a
+[22:15] meltdown of mental health. Quote, "The
+[22:18] Chernobyl accident showed that
+[22:20] overestimating radiation risks could be
+[22:22] more detrimental than underestimating
+[22:24] them. Misinformation partially led to
+[22:26] traumatic evacuations of about 200,000
+[22:29] individuals and an estimated [music]
+[22:31] 1,250
+[22:32] suicides. This is more than 10 times the
+[22:36] high-end [music] estimates for the
+[22:37] number of excess thyroid cancers
+[22:39] correlated with the disaster. And it got
+[22:42] so much worse.
+[22:44] In the months following the explosion in
+[22:46] Ukraine, pregnant women across Europe,
+[22:49] thinking that any amount of radiation is
+[22:51] mutagenic, chose to save an entire
+[22:54] generation of children with between
+[22:56] 100,000 and 200,000 elective abortions.
+[23:02] There is no fact that I know in this
+[23:04] space [music] that is as simultaneously
+[23:06] heartbreaking and infuriating.
+[23:09] The radiation rates that caused this
+[23:11] panic do look terrifying on a map like
+[23:13] this if you don't know what you're
+[23:15] looking at. Finland looks like it had
+[23:17] something to worry about right inside
+[23:20] that scary orange blob of cesium 137.
+[23:23] It's only scary if you don't know that
+[23:25] the rate indicated is less than the
+[23:27] background radiation rate in Finland.
+[23:30] This communication can only cause fear
+[23:32] if you assume that any radiation is
+[23:34] harmful, that [music] linear no
+[23:36] threshold is true. But we know it can't
+[23:38] be. If we took this map and corrected
+[23:41] its color scale so that only radiation
+[23:44] rates above established threshold doses
+[23:46] were shown, the colors on this map today
+[23:49] would look a little different. Like this
+[23:53] what those mothers wouldn't have given
+[23:54] for this image. There's one more lie
+[23:57] about Chernobyl that deserves to be
+[23:59] destroyed.
+[24:00] Because linear no threshold extrapolates
+[24:03] known cancer relationships at high doses
+[24:05] all the way down to zero dose. [music]
+[24:07] It calculates increases in cancer at low
+[24:09] doses even if they would be too
+[24:11] infrequent or literally impossible to
+[24:14] observe. This extrapolation is called
+[24:16] the collective dose. Something that
+[24:19] regulatory bodies actively use as a
+[24:21] metric for [music] risk. Dr. Robert
+[24:23] Hargraves gives the example that quote
+[24:25] regulators L&T model predicts a worker
+[24:28] legally exposed to 0.05
+[24:30] severs would have [music] a.5% excess
+[24:33] chance of cancer. Thus, by L&T
+[24:36] proportionality, 1,000 so exposed
+[24:38] workers would have five excess cancers.
+[24:41] This 50 millisever calculation ignores
+[24:44] established 100 millisecever threshold
+[24:46] doses and slaps a [music] risk on it
+[24:48] anyway. And if you apply this
+[24:50] extrapolated risk to enough people, you
+[24:53] will get by simple math some scaryl
+[24:55] looking numbers. But of course, a large
+[24:58] dose to members of a small group is not
+[25:00] equivalent to a small dose to members of
+[25:02] a large group. Even if the collective
+[25:04] dose is the same, using collective dose
+[25:07] for radiation regulation is the same as
+[25:09] saying something like this. The lethal
+[25:12] median dose per kilogram for the
+[25:14] caffeine in your [music] coffee is 192
+[25:16] mg per kilogram. A 72 kg person would
+[25:20] therefore have to have 138 cups of
+[25:23] coffee to have a 50% chance of dying
+[25:25] from caffeine toxicity. But that also
+[25:28] means linearly speaking a point4 chance
+[25:31] of dying per cup [music] of coffee.
+[25:33] Right? And since over a billion people
+[25:36] drink at least one cup of coffee every
+[25:38] day, we should expect something like 4.8
+[25:42] million caffeine overdoses every single
+[25:44] day. This is obviously ridiculous, but
+[25:47] it's exactly how you get the ridiculous
+[25:49] estimates for fatal cancers in
+[25:51] Chernobyl's liquidators. Up to 60,000
+[25:54] deaths among liquidators based on
+[25:56] collective dose. That signal should have
+[25:59] been pretty strong among the lowd dose
+[26:01] noise, shouldn't it? When you don't
+[26:04] extrapolate with collective dose and
+[26:06] instead do an analysis like this one
+[26:08] that actually examined and studied
+[26:11] 67,568
+[26:13] emergency workers who worked in the
+[26:15] Chernobyl exclusion zone between 1986
+[26:18] and 1987 you find quote no increase in
+[26:22] the mortality from all cancers among the
+[26:24] emergency workers as compared to the
+[26:26] baseline mortality in Russian men. In
+[26:30] fact, like the studies of the apartments
+[26:31] in Taiwan, nuclear shipyard workers, and
+[26:34] atomic bomb survivors, Chernobyl's
+[26:36] long-term recovery workers seem to have
+[26:38] a lower overall cancer and mortality
+[26:41] rate compared to the average Russian
+[26:43] male. I'll repeat that. Lower cancer
+[26:46] mortality if you worked sensibly at an
+[26:48] exploded nuclear reactor in 1986. The
+[26:52] huge discrepancy here, the fact that you
+[26:54] can find Chernobyl statistics that say
+[26:56] both less than 150 total deaths from
+[26:59] thyroid cancer and acute radiation
+[27:01] syndrome and greater than 100,000 deaths
+[27:05] from continentwide fallout means that
+[27:08] there has to be something wrong with the
+[27:10] model that you're using. And that model
+[27:13] is linear no threshold.
+[27:17] It's time for those of us who care about
+[27:19] nuclear technologies [music] to tell the
+[27:21] truth. The bedrock of nuclear regulatory
+[27:24] policy is a ruinous [music]
+[27:26] anti-scientific stasis. It is refuted by
+[27:30] published epidemiology and radiation
+[27:32] biology. It is not a practical basis for
+[27:35] [music] formulating radiation protection
+[27:37] standards. It is empirically false.
+[27:42] No convincing epidemiologic [music] data
+[27:44] support the L&T relationship. Instead,
+[27:46] quote, regulators should abandon
+[27:48] cumulative [music] year-long dose limits
+[27:50] and instead set dose rate limits
+[27:52] consistent with biological repair times.
+[27:55] Credit where credit is due. The current
+[27:57] United States [music] administration
+[27:59] recently gave some nuclear- related
+[28:00] executive orders that call out linear no
+[28:03] threshold directly. They rightly
+[28:05] identify in my mind that such
+[28:06] regulations hinder the US's ability to
+[28:08] compete in the nuclear industry and on
+[28:10] the world [music] stage. L&T and ARA
+[28:13] cost time, money, and political
+[28:15] advantage. It would be much easier to
+[28:17] get more reactors up and running for
+[28:18] carbon-f free energy if radiation
+[28:20] [music] limits came more in line with
+[28:22] biological realities. For now, observers
+[28:25] of the industry are cautiously
+[28:27] optimistic about these executive orders,
+[28:29] whether they agree [music] politically
+[28:31] or not. But for others like state
+[28:33] nuclear engineer Jim Muckerhyde, [music]
+[28:35] the orders don't go far enough. They
+[28:37] don't recognize that this is about
+[28:38] scientific truth, not [music] just
+[28:40] saving on construction costs. Before he
+[28:43] died, he wanted to get it all out in the
+[28:45] open. The LNT hypothesis [music]
+[28:47] is a fiction maintained by a closed,
+[28:50] biased interest group at massive cost to
+[28:52] the taxpayers, electric rateayers, and
+[28:55] medically insured public. Hundreds of
+[28:57] billions of dollars [music] are now
+[28:58] being uselessly expended solely on the
+[29:01] basis of L&T justified radiation
+[29:03] protection policies while the public is
+[29:06] misled to believe that these
+[29:08] expenditures are protecting public
+[29:10] health.
+[29:12] Misled no longer.
+[29:15] Until next time.
+[29:29] >> [music]
+[29:42] [music]
