@@ -32,6 +32,16 @@
   - 53 credential URLs to recheck (`Credential_Review.csv`).
   - The 13 role-matched claimants are for the researcher to confirm.
 
+## 7 December 2026: journal figures
+
+- New Figma page "Journal figures" with six figures drawn 174 mm wide (1740 px), smallest text 8 pt at that width:
+  - Figure 1: study flow (methods).
+  - Figures 2 to 5: codes by group, evidence by position, positions of each scientist, positions by role.
+  - Figure S1: code co-occurrence.
+- PNGs in `Journal_Figures/`. They are placed with captions and in-text references in `Methodology_Draft_Q1.md`, `Findings_by_Research_Question.md` and the Google Doc.
+- For submission, export each frame from Figma as PDF or PNG at 3x. The PNGs here are 254 dpi at 174 mm.
+- The network chart is not in the journal set, because its labels cannot reach 8 pt at 174 mm.
+
 ## Earlier log
 
 Updated 30 November 2026, Asia/Dhaka.

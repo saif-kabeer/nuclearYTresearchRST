@@ -40,13 +40,17 @@ Unit: people. Each cell is the share of different speakers in the group (n in br
 
 **Finding 1.1. Physical/nuclear speakers judge nuclear power as safe, affordable, low-carbon supply.** When they state a judgement, 79% tie it to low-carbon electricity, 54% to economics and 44% to reliability, but only 13% to waste and 17% to justice. In their single-speaker videos, safety (81%), economics (79%) and low-carbon electricity (77%) lead, and biodiversity comes last (23%).
 
-**Finding 1.2. Climate and ecological speakers widen the boundary.** All eight tie their judgement to low-carbon electricity, and justice (38%) is more frequent than among physical/nuclear speakers (17%). At document level the gap is wider: biodiversity appears in 65% of their videos against 30% of physical/nuclear videos, and water and resource use in 76% against 47%.
+**Finding 1.2. Climate and ecological speakers widen the boundary.** All eight tie their judgement to low-carbon electricity, and justice (38%) is more frequent than among physical/nuclear speakers (17%). At document level the gap is wider (Figure 2): biodiversity appears in 65% of their videos against 30% of physical/nuclear videos, and water and resource use in 76% against 47%.
 
 **Finding 1.3. Interdisciplinary speakers cover waste, justice and security.** Two of the three raise waste, justice, safety and energy security in their judgements, and none raises reliability. Every interdisciplinary video contains economics, waste, energy security and justice, and seven of the eight contain low-carbon electricity.
 
 **Finding 1.4. Other-field speakers tie their judgements to cost most often.** Economic viability (81%) is their most frequent dimension on evaluative passages, ahead of low-carbon electricity (71%), justice (48%) and reliability (43%). In their single-speaker videos low-carbon electricity appears for 44% of speakers, against 77% of physical/nuclear speakers.
 
 **Interpretation.** The groups differ less in whether a dimension is mentioned than in where they draw the boundary of the assessment. Physical/nuclear speakers evaluate the power plant and its electricity. Climate, ecological and interdisciplinary speakers extend the evaluation to ecosystems, resources and future generations, and other-field speakers to cost and fairness. This fits the epistemic-cultures expectation that each field defines its object of assessment differently.
+
+![Figure 2](../../Journal_Figures/Figure2_codes_by_group.png)
+
+**Figure 2. Codes by scientist group (document level).** Bars give the share of videos with at least one speaker from the group that contain the code at least once; the black tick gives the same share across all 300 videos. Percentages are printed where the group differs from the corpus by 10 points or more. A video counts in every group present among its speakers, so a code may come from a co-speaker. Analytic codings (n = 15,240).
 
 ## RQ2. Which evidence and epistemic resources do the groups use?
 
@@ -68,7 +72,11 @@ Unit: people in videos with one listed speaker (n in brackets).
 
 **Finding 2.2. Other-field and interdisciplinary speakers lean on published studies and uncertainty.** In single-speaker videos, 78% of other-field speakers cite published studies and 72% discuss uncertainty, against 49% and 60% of physical/nuclear speakers. At document level, 88% of interdisciplinary videos cite published studies and 88% discuss uncertainty.
 
-**Finding 2.3. Evidence type differs by position.** Counted over MAXQDA position segments, Sustainable segments overlap more often with models and scenarios (18% against 5% of Unsustainable segments), published studies (22% against 10%) and empirical observations (13% against 5%). Unsustainable segments overlap more with uncertainty and limitations (11% against 5%). Conditional segments cite published studies (24%), models (21%) and uncertainty (21%) more than any other position, which fits an argument built on conditions.
+**Finding 2.3. Evidence type differs by position.** Counted over MAXQDA position segments (Figure 3), Sustainable segments overlap more often with models and scenarios (18% against 5% of Unsustainable segments), published studies (22% against 10%) and empirical observations (13% against 5%). Unsustainable segments overlap more with uncertainty and limitations (11% against 5%). Conditional segments cite published studies (24%), models (21%) and uncertainty (21%) more than any other position, which fits an argument built on conditions.
+
+![Figure 3](../../Journal_Figures/Figure3_evidence_by_position.png)
+
+**Figure 3. Evidence codes on position passages.** Share of MAXQDA position segments that overlap each evidence code at least once. S, Sustainable (n = 165); C, Conditional (n = 33); U, Unsustainable (n = 61); M, Unclear or mixed (n = 10, hollow marker). The line spans the lowest to the highest of S, C and U.
 
 **Finding 2.4. Evidence codes seldom fall on the evaluative passage itself.** In View A, no evidence code reaches more than 33% of speakers in any group, and most are under 20%. View A covers only the passage that carries the position code. Where else in the video the evidence appears was not measured, and Views A and B differ in unit and sample, so they are not compared directly.
 
@@ -112,15 +120,19 @@ Unit: position decisions (270 in all). A statement shared by two speakers counts
 | Field not stated | 75 | 44 (37) | 6 (6) | 22 (14) | 3 (2) |
 | Unresolved | 12 | 5 | 3 | 4 | 0 |
 
-**Finding 4.1. Physical/nuclear scientists construct nuclear power as sustainable.** 76% of their position statements (84 of 111) are Sustainable, from 39 different people. The 11 Unsustainable statements come from four people; two of them, Arjun Makhijani (5) and Amory Lovins (4), account for nine.
+**Finding 4.1. Physical/nuclear scientists construct nuclear power as sustainable.** 76% of their position statements (84 of 111) are Sustainable (Figure 4), from 39 different people. The 11 Unsustainable statements come from four people; two of them, Arjun Makhijani (5) and Amory Lovins (4), account for nine.
 
 **Finding 4.2. Critical positions in the smaller scientist groups come from a few individuals.** All 7 interdisciplinary Unsustainable statements come from M. V. Ramana and Dr Ian Fairlie; the third interdisciplinary speaker, Jessica Lovering, is Conditional. The 4 Unsustainable climate statements come from Mark Jacobson, while Atte Harjanne (caption wording) is Sustainable and Dr Logan Mitchell Conditional. The biological/ecological group has four Sustainable speakers and one critic, Dr Sandra Steingraber. With three to five people making position statements in each group, these results describe individuals, not disciplines.
 
 **Finding 4.3. Other-field scientists include both supporters and critics.** Their 47 statements include 26 Sustainable (10 people), 10 Conditional (9), 9 Unsustainable (5) and 2 Unclear or mixed. The critics include Dr Gordon Edwards, Paul Dorfman and Dr Tracy Glynn.
 
+![Figure 4](../../Journal_Figures/Figure4_positions_by_scientist.png)
+
+**Figure 4. Positions of each scientist.** One row per person (84 scientists whose field is stated in a video or verified by an external profile), grouped by field; one dot per attributed position statement. Role is the role stated in the video, not the field. Speakers with no stated field (57 people, 75 statements) and 12 statements with no resolved speaker are not shown.
+
 **Finding 4.4. Conditional positions are spread thinly.** The 11 physical/nuclear Conditional statements come from 10 different speakers. Conditional segments most often overlap with economic viability (67%), safety and health (45%), radioactive waste (27%) and uncertainty (21%). These are the issues on which the conditions are set.
 
-**Finding 4.5. Supporters and critics share the carbon argument but weigh it against different criteria.** Low-carbon electricity accompanies 70% of Sustainable and 66% of Unsustainable segments. The two positions then diverge:
+**Finding 4.5. Supporters and critics share the carbon argument but weigh it against different criteria.** Low-carbon electricity accompanies 70% of Sustainable and 66% of Unsustainable segments. The two positions then diverge (co-occurrence of all codes in Figure S1):
 
 | Dimension overlapping the position segment | Sustainable (165) | Unsustainable (61) |
 |---|---|---|
@@ -129,7 +141,11 @@ Unit: position decisions (270 in all). A statement shared by two speakers counts
 | Justice and intergenerational impacts | 24% | 30% |
 | Economic viability | 43% | 57% |
 
-**Finding 4.6. Positions by institutional role.** All 21 attributed statements by officials and regulators are Sustainable, as are 22 of 26 by engineers and technical practitioners and 21 of 24 by industry speakers. Academics are divided (31 Sustainable, 12 Conditional, 22 Unsustainable, 7 Unclear), and advocates are mostly critical (10 Sustainable, 2 Conditional, 18 Unsustainable). Leaving out the 12 unresolved and 2 shared statements, 256 statements are classified by role. For 25 of them the speaker's role is not identified (15 Sustainable, 4 Conditional, 6 Unsustainable). These are distributions of statements; no test compares role with discipline, and speakers who make several statements are not weighted.
+**Finding 4.6. Positions by institutional role.** All 21 attributed statements by officials and regulators are Sustainable (Figure 5), as are 22 of 26 by engineers and technical practitioners and 21 of 24 by industry speakers. Academics are divided (31 Sustainable, 12 Conditional, 22 Unsustainable, 7 Unclear), and advocates are mostly critical (10 Sustainable, 2 Conditional, 18 Unsustainable). Leaving out the 12 unresolved and 2 shared statements, 256 statements are classified by role. For 25 of them the speaker's role is not identified (15 Sustainable, 4 Conditional, 6 Unsustainable). These are distributions of statements; no test compares role with discipline, and speakers who make several statements are not weighted.
+
+![Figure 5](../../Journal_Figures/Figure5_positions_by_role.png)
+
+**Figure 5. Positions by speaker role.** 256 position statements with one attributed speaker; counts are printed inside segments where space allows. Role is the role stated in the video, not the field. Twelve unresolved and two shared statements are excluded.
 
 **Interpretation.** Discipline shapes position mainly through the dominance of physical/nuclear speakers in the corpus: 119 of the 212 scientists are in that group. Within the small climate, ecological and interdisciplinary groups, positions depend on particular individuals. The role distributions (official, engineer, academic, advocate) suggest that institutional location is worth analysing alongside epistemic culture. Comparing the two would need the same set of statements with repeated speakers taken into account.
 
@@ -141,3 +157,9 @@ Unit: position decisions (270 in all). A statement shared by two speakers counts
 4. **Document-level shares.** These count documents, so a code may come from a co-speaker outside the group. View A covers only evaluative passages and View B only single-speaker videos; no interdisciplinary speaker has a single-speaker video.
 5. **Units.** Tables 1 to 3 count people; Table 4 counts position decisions; the segment overlaps in Findings 2.3 and 4.4 to 4.5 count MAXQDA position segments (269). The two position totals differ by one: in record 66, six Sustainable decisions are held in four MAXQDA codings, and in record 127 one Unsustainable decision is held in two.
 6. **Attribution.** 81 attributions rest on a role description or on context in the captions; 12 remain unresolved and are left out. Coding was done by a single coder, so no intercoder agreement statistic is available (see Methodology 3.7).
+
+## Supplementary figure
+
+![Figure S1](../../Journal_Figures/FigureS1_code_cooccurrence.png)
+
+**Figure S1. Co-occurrence of codes.** Each cell is the number of pairs of overlapping codings of the two codes in the same document (the MAXQDA Code Relations rule), from the 15,240 analytic codings; shading on a square-root scale from 0 to 574 pairs. Squares mark the code category.
