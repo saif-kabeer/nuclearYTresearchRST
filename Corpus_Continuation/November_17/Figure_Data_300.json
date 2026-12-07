@@ -9,16 +9,16 @@
   "Sustainable": {
    "Statistics and quantitative comparisons": 44,
    "Energy security and resilience": 42,
-   "Models and scenarios": 30,
    "Low-carbon electricity": 115,
-   "Radioactive waste": 18,
-   "Safety and health": 45,
    "Published studies and assessments": 36,
+   "Safety and health": 45,
+   "Models and scenarios": 30,
+   "Radioactive waste": 18,
    "Authorization": 48,
-   "Uncertainty and limitations": 8,
-   "Rationalization": 25,
    "Reliability": 63,
+   "Uncertainty and limitations": 8,
    "Water and resource use": 42,
+   "Rationalization": 25,
    "Biodiversity and ecosystems": 26,
    "Standards of evidence and disciplinary boundaries": 19,
    "Economic viability": 71,
@@ -32,17 +32,17 @@
    "Statistics and quantitative comparisons": 18,
    "Radioactive waste": 20,
    "Energy security and resilience": 18,
-   "Low-carbon electricity": 40,
    "Published studies and assessments": 6,
    "Economic viability": 35,
+   "Low-carbon electricity": 40,
    "Uncertainty and limitations": 7,
    "Authorization": 18,
    "Empirical observations and experiments": 3,
    "Justice and intergenerational impacts": 18,
    "Safety and health": 15,
    "Professional experience": 3,
-   "Biodiversity and ecosystems": 6,
    "Moral evaluation": 10,
+   "Biodiversity and ecosystems": 6,
    "Water and resource use": 14,
    "Models and scenarios": 3,
    "Standards of evidence and disciplinary boundaries": 6,
@@ -52,16 +52,16 @@
   },
   "Conditional sustainability": {
    "Uncertainty and limitations": 7,
+   "Moral evaluation": 2,
+   "Radioactive waste": 9,
    "Economic viability": 22,
    "Justice and intergenerational impacts": 3,
-   "Radioactive waste": 9,
-   "Moral evaluation": 2,
-   "Rationalization": 6,
+   "Reliability": 6,
    "Low-carbon electricity": 17,
    "Safety and health": 15,
-   "Reliability": 6,
-   "Models and scenarios": 7,
+   "Rationalization": 6,
    "Published studies and assessments": 8,
+   "Models and scenarios": 7,
    "Authorization": 10,
    "Statistics and quantitative comparisons": 4,
    "Empirical observations and experiments": 1,
@@ -72,18 +72,18 @@
    "Professional experience": 1
   },
   "Unclear or mixed": {
+   "Standards of evidence and disciplinary boundaries": 2,
    "Low-carbon electricity": 7,
    "Rationalization": 7,
-   "Standards of evidence and disciplinary boundaries": 2,
    "Moral evaluation": 1,
    "Radioactive waste": 3,
-   "Safety and health": 5,
    "Uncertainty and limitations": 2,
+   "Safety and health": 5,
    "Statistics and quantitative comparisons": 3,
-   "Authorization": 1,
    "Economic viability": 3,
-   "Energy security and resilience": 1,
+   "Authorization": 1,
    "Reliability": 1,
+   "Energy security and resilience": 1,
    "Empirical observations and experiments": 1,
    "Published studies and assessments": 1,
    "Water and resource use": 2,
@@ -2171,6 +2171,89 @@
    ]
   }
  ],
+ "profile_inventory": {
+  "year": {
+   "2023": [
+    53,
+    3501,
+    52
+   ],
+   "2022": [
+    60,
+    3056,
+    66
+   ],
+   "2025": [
+    47,
+    2107,
+    21
+   ],
+   "2026": [
+    71,
+    3432,
+    55
+   ],
+   "2024": [
+    37,
+    1253,
+    22
+   ],
+   "2021": [
+    32,
+    2295,
+    53
+   ]
+  },
+  "length": {
+   "under 1,000": [
+    59,
+    651,
+    11
+   ],
+   "6,000–10,000": [
+    44,
+    3040,
+    48
+   ],
+   "1,000–3,000": [
+    51,
+    1268,
+    28
+   ],
+   "more than 10,000": [
+    99,
+    8417,
+    160
+   ],
+   "3,000–6,000": [
+    47,
+    2268,
+    22
+   ]
+  },
+  "speakers": {
+   "1 speaker": [
+    135,
+    4976,
+    55
+   ],
+   "2 speakers": [
+    73,
+    3879,
+    69
+   ],
+   "3–4 speakers": [
+    52,
+    3629,
+    80
+   ],
+   "5 or more": [
+    40,
+    3160,
+    65
+   ]
+  }
+ },
  "profile": {
   "year": {
    "2023": [

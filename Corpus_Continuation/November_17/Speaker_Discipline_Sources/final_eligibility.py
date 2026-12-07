@@ -153,7 +153,7 @@ assert c == {'Retained': 226, 'Replacement': 74}, c
 for f, data in (('Eligibility_Final_300.csv', rows), ('Evidence_Ledger.csv', ledger), ('Eligibility_Final_Review.csv', review)):
     with open(f, 'w', newline='', encoding='utf-8') as fh:
         w = csv.DictWriter(fh, fieldnames=list(data[0]), lineterminator='\n'); w.writeheader(); w.writerows(data)
-TSV = Path(__file__).parent / 'credential_access_check.tsv'
+TSV = Path(__file__).parent / 'credential_access_check.tsv'   # HTTP access check of recorded credential URLs, 7 Dec 2026
 if TSV.exists():
     chk = {r['Recorded credential URL']: r['HTTP result'] for r in csv.DictReader(open(TSV), delimiter='\t')}
     bad = collections.defaultdict(set)

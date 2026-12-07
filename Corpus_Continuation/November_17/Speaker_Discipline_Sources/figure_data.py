@@ -63,6 +63,14 @@ for dim, f in (('year', lambda r: status[r]['published_date'][:4]), ('length', l
     for r in records:
         k = f(r); c[k][0] += 1; c[k][1] += codn[r]; c[k][2] += posn[r]
     prof[dim] = dict(c)
+codn_all = collections.Counter(rec(d) for d, *_ in G['cod_all'])
+prof_inv = {}
+for dim, f in (('year', lambda r: status[r]['published_date'][:4]), ('length', lambda r: band(recw[r])), ('speakers', lambda r: sb(nspk[r]))):
+    c = collections.defaultdict(lambda: [0, 0, 0])
+    for r in records:
+        k = f(r); c[k][0] += 1; c[k][1] += codn_all[r]; c[k][2] += posn[r]
+    prof_inv[dim] = dict(c)
+out['profile_inventory'] = prof_inv   # what the Figma corpus profile shows (all 15,644 saved codings)
 out['profile'] = prof; out['totals'] = {'videos': len(records), 'codings_inventory': len(G['cod_all']), 'codings_analytic': sum(codn.values()), 'positions': sum(posn.values())}
 out['units'] = {'profile': 'codings counts analytic codings (keyword pass left out); positions counts MAXQDA position segments', 'heat': 'overlapping segment pairs between two codes in the same document, analytic codings only', 'docshare': 'percent of documents in the group with the code at least once (analytic codings)', 'seg/ov': 'MAXQDA position segments and the codes overlapping them (analytic codings)', 'table4': '[statements, different people] by canonical group; a shared statement counts once per group', 'role': 'position decisions with one attributed speaker'}
 # heatmap: overlapping segment pairs between two codes in a document (the MAXQDA Code Relations rule, checked equal on the

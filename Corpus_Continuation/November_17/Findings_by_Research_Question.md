@@ -17,7 +17,7 @@ Document-level shares are given as supporting evidence. A document counts in a g
 |---|---|
 | RQ1 Dimensions | Physical/nuclear speakers judge nuclear power on low-carbon output, cost, safety and reliability. Climate, ecological and interdisciplinary speakers widen the frame to justice, waste, water and ecosystems. Other-field speakers tie their judgements to cost most often. |
 | RQ2 Evidence | In their own talk, physical/nuclear speakers rely on observations, models, professional experience and claims about what counts as valid evidence. Other-field speakers rely more on statistics, published studies and uncertainty. Evidence codes seldom fall on the evaluative passage itself. |
-| RQ3 Legitimation | Scientists appeal to authority in their talk but rarely on the judgement itself. Moral evaluation is more frequent among climate, ecological and other-field speakers and accompanies critical judgements; narratives accompany supportive ones. |
+| RQ3 Legitimation | Scientists often appeal to authority in their own videos; on evaluative passages, no legitimation strategy reaches more than a third of the speakers in any group. Moral evaluation is more frequent among climate, ecological and other-field speakers and accompanies critical judgements; narratives accompany supportive ones. |
 | RQ4 Position | 84 of 111 physical/nuclear position statements are Sustainable, from 39 people. Unsustainable judgements in the scientist groups come from a few named individuals. All 21 statements by officials and regulators are Sustainable. |
 
 ## RQ1. Which sustainability dimensions do the groups emphasise?
@@ -85,7 +85,7 @@ Unit: people (n in brackets), as in Table 1.
 | Moral evaluation | 8% | 30% | 25% | 0% | 19% | 44% |
 | Mythopoesis | 13% | 35% | 0% | 33% | 14% | 28% |
 
-**Finding 3.1. Scientists appeal to authority, but seldom on the judgement itself.** In single-speaker videos, where every passage is the scientist's own, 67% of physical/nuclear and 61% of other-field speakers appeal to expertise or institutions. On the evaluative passage itself the share falls to 23% and 33%. At document level authorization is present in 66% to 100% of videos in every group, part of it supplied by hosts introducing the scientist.
+**Finding 3.1. Scientists appeal to authority in their own videos.** In single-speaker videos, where every passage is the scientist's own, 67% of physical/nuclear and 61% of other-field speakers appeal to expertise or institutions. On evaluative passages (View A, a different set of speakers and passages) the shares are 23% and 33%. At document level authorization is present in 66% to 100% of videos in every group, part of it supplied by hosts introducing the scientist.
 
 **Finding 3.2. Moral evaluation is more frequent outside the physical/nuclear group.** It accompanies the judgements of 25% of climate and ecological speakers and 19% of other-field speakers, against 8% of physical/nuclear speakers. At document level it appears in 71% of climate and ecological and 75% of interdisciplinary videos, against 31% of physical/nuclear videos. At segment level it accompanies 16% of Unsustainable and 11% of Sustainable evaluations.
 
@@ -93,7 +93,7 @@ Unit: people (n in brackets), as in Table 1.
 
 **Finding 3.4. Rationalization marks unsettled judgements.** Arguments from practical consequences accompany 70% of Unclear or mixed segments, against 15% to 18% of the other positions. In single-speaker videos it is used by 53% of physical/nuclear and 61% of other-field speakers.
 
-**Interpretation.** Legitimation varies less than content. Scientists justify their judgements mainly with experience and evidence given around the judgement. What separates the groups is what they add: critics and ecologically oriented speakers add normative standards, while supporters add narratives.
+**Interpretation.** Legitimation varies less than content. On the evaluative passages themselves, no legitimation strategy reaches more than a third of the speakers in any group. What separates the groups is what they add: critics and ecologically oriented speakers add normative standards, while supporters add narratives.
 
 ## RQ4. How does disciplinary affiliation shape the overall position?
 
@@ -114,11 +114,11 @@ Unit: position decisions (270 in all). A statement shared by two speakers counts
 
 **Finding 4.1. Physical/nuclear scientists construct nuclear power as sustainable.** 76% of their position statements (84 of 111) are Sustainable, from 39 different people. The 11 Unsustainable statements come from four people; two of them, Arjun Makhijani (5) and Amory Lovins (4), account for nine.
 
-**Finding 4.2. Critical positions in the smaller scientist groups come from a few individuals.** All 7 interdisciplinary Unsustainable segments come from M. V. Ramana and Dr Ian Fairlie; the third interdisciplinary speaker, Jessica Lovering, is Conditional. The 4 Unsustainable climate segments come from Mark Jacobson, while Atte Harjanne (caption wording) is Sustainable and Dr Logan Mitchell Conditional. The biological/ecological group has four Sustainable speakers and one critic, Dr Sandra Steingraber. With three to five people making position statements in each group, these results describe individuals, not disciplines.
+**Finding 4.2. Critical positions in the smaller scientist groups come from a few individuals.** All 7 interdisciplinary Unsustainable statements come from M. V. Ramana and Dr Ian Fairlie; the third interdisciplinary speaker, Jessica Lovering, is Conditional. The 4 Unsustainable climate statements come from Mark Jacobson, while Atte Harjanne (caption wording) is Sustainable and Dr Logan Mitchell Conditional. The biological/ecological group has four Sustainable speakers and one critic, Dr Sandra Steingraber. With three to five people making position statements in each group, these results describe individuals, not disciplines.
 
 **Finding 4.3. Other-field scientists include both supporters and critics.** Their 47 statements include 26 Sustainable (10 people), 10 Conditional (9), 9 Unsustainable (5) and 2 Unclear or mixed. The critics include Dr Gordon Edwards, Paul Dorfman and Dr Tracy Glynn.
 
-**Finding 4.4. Conditional positions are spread thinly.** The 11 physical/nuclear Conditional segments come from 10 different speakers. Conditional segments most often overlap with economic viability (67%), safety and health (45%), radioactive waste (27%) and uncertainty (21%). These are the issues on which the conditions are set.
+**Finding 4.4. Conditional positions are spread thinly.** The 11 physical/nuclear Conditional statements come from 10 different speakers. Conditional segments most often overlap with economic viability (67%), safety and health (45%), radioactive waste (27%) and uncertainty (21%). These are the issues on which the conditions are set.
 
 **Finding 4.5. Supporters and critics share the carbon argument but weigh it against different criteria.** Low-carbon electricity accompanies 70% of Sustainable and 66% of Unsustainable segments. The two positions then diverge:
 
