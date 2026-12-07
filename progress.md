@@ -2,7 +2,7 @@
 
 ## Current state (7 December 2026)
 
-- **Active MAXQDA project:** `Corpus_Continuation/November_17/Nuclear_Sustainability_Scientists_300.mqda`. It holds 300 documents and 15,644 saved codings. Results use 14,167 analytic codings, which leave out the 1,477 codings from the initial keyword pass.
+- **Active MAXQDA project:** `Corpus_Continuation/November_17/Nuclear_Sustainability_Scientists_300.mqda`. It holds 300 documents and 15,644 saved codings. Results use 15,240 analytic codings, which leave out the 404 keyword-pass codings that no contextual passage confirmed (the other 1,073 keyword codings are pieces of contextual passages and stay).
 - **Final manifest:** `Final_Corpus_300.csv` and `Eligibility_Final_300.csv`, with `Evidence_Ledger.csv` (one person per cue) and `Eligibility_Final_Review.csv` (items for a human check). `Eligibility_300.csv` is the historical screening of the first 300 documents (226 / 74).
 - **Speakers:** `Speaker_Disciplines.csv` holds the evidence in each video (`discipline_group`) and the field for each person (`canonical_group`). `Statement_Speakers.csv` has one row per position statement and speaker.
 - **Rebuild, from `Corpus_Continuation/November_17`, in this order:**

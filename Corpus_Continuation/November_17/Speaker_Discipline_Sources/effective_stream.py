@@ -4,15 +4,18 @@ Run from Corpus_Continuation/November_17. Three rules live here so every script 
 
 1. Native codings: the latest version row of each coding (max TID), minus codings deleted in MAXQDA (undo_Marker).
    Group moves write extra version rows, so reading Codings without max(TID) double-counts.
-2. Analytic codings: native codings minus the initial keyword pass. Native coding IDs 1-1711 are the first import,
-   in the order of RST_Review/Coding_ledger_all_imported.csv (row n = coding ID n). Each match is checked by video
-   ID and code name; a mismatch stops the run. Rows with method explicit_topic_expression are the keyword pass and
-   are left out; passage_assessed rows stay.
+2. Analytic codings: native codings minus keyword-only codings. Native coding IDs 1-1711 are the first import, in
+   the order of RST_Review/Coding_ledger_all_imported.csv (row n = coding ID n); each match is checked by video ID and
+   code name, and a mismatch stops the run. Rows with method explicit_topic_expression are the keyword pass. The
+   contextual importer (build_contextual.py) leaves out text that already holds the same code, so where a contextual
+   passage covers a keyword hit, that hit's coding is the piece of the passage and keeps its early ID. A keyword-pass
+   coding whose text lies inside a contextual assignment of the same video and code is therefore kept; the rest
+   (keyword-only) are left out. passage_assessed rows stay.
 3. Effective decision stream: the unnumbered first batch (Contextual_Review/) first, then the numbered batches in
    numeric order. A correction batch replaces its source batches for the records it covers (REPLACES). Records join
    to the project by video ID, so the pilot document named without a record number (record 1) is included.
 """
-import collections, csv, glob, sqlite3
+import collections, csv, glob, re, sqlite3
 from pathlib import Path
 
 PROJECT = 'Nuclear_Sustainability_Scientists_300.mqda'
@@ -45,9 +48,26 @@ def project():
     return docs, doc_rec, native
 
 
-def keyword_ids(native):
-    """IDs of native codings from the initial keyword pass, checked row by row against the ledger."""
+def _norm(t):
+    return re.sub(r'\W+', ' ', t.lower()).strip()
+
+
+def contextual_texts():
+    """(video_id, code) -> normalised texts of contextual assignments in the effective batches."""
+    out = collections.defaultdict(list)
+    replaced = {o for olds in REPLACES.values() for o in olds}
+    for f in glob.glob('Contextual_Review*/Contextual_Assignments.csv'):
+        if f.split('/')[0] in replaced: continue
+        for a in csv.DictReader(open(f, encoding='utf-8-sig')):
+            out[(a['video_id'], a['code'])].append(_norm(a['text']))
+    return out
+
+
+def keyword_ids(native, confirmed=False):
+    """IDs of keyword-pass codings, checked row by row against the ledger. confirmed=False: keyword-only codings
+    (left out of results); confirmed=True: keyword-pass codings that are pieces of contextual passages."""
     led = list(csv.DictReader(open(LEDGER, encoding='utf-8-sig')))
+    ctx = contextual_texts()
     vid = {r['video_id'] for r in led}
     out, bad = set(), []
     for x in native:
@@ -56,7 +76,9 @@ def keyword_ids(native):
         if r['video_id'] not in x['doc'] or r['code_path'].split('\\')[-1] != x['code']:
             bad.append(x['id'])
         elif r['method'] == KEYWORD_METHOD:
-            out.add(x['id'])
+            t = _norm(r['text'])
+            inside = any(t and t in c for c in ctx[(r['video_id'], x['code'])])
+            if inside == confirmed: out.add(x['id'])
     if bad: raise SystemExit(f'{len(bad)} early codings do not match the ledger row of the same number: {bad[:10]}')
     return out
 
@@ -91,10 +113,11 @@ def decisions(records=None):
 
 if __name__ == '__main__':
     docs, doc_rec, native = project()
-    k = keyword_ids(native)
+    k = keyword_ids(native); kc = keyword_ids(native, confirmed=True)
     recs = set(doc_rec.values())
     d = decisions(recs)
-    print(f'documents {len(docs)}; native codings {len(native)}; keyword-pass codings {len(k)}; analytic codings {len(native) - len(k)}')
+    print(f'documents {len(docs)}; native codings {len(native)}; keyword-pass codings {len(k) + len(kc)} '
+          f'({len(kc)} inside contextual passages, {len(k)} keyword-only); analytic codings {len(native) - len(k)}')
     print(f'effective decision rows in project records {len(d)}; from the unnumbered batch {sum(x["batch"] == "Contextual_Review" for x in d)}'
           f'; record 1 rows {sum(x["record"] == "1" for x in d)}; batches 92-96 rows for 316-320 '
           f'{sum(x["record"] in {"316","317","318","319","320"} and x["batch"] in REPLACES["Contextual_Review_106"] for x in d)}')

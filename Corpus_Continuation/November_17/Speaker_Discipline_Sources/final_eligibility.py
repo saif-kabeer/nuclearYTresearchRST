@@ -8,7 +8,11 @@ Sources (read only):
 - Replacement_Import/replacement_selection.csv: the reviewed decision for each of the 74 replacements.
 - The effective decision stream (effective_stream.py) and Speaker_Disciplines.csv.
 
+A person counts as a scientist in a video when their field is stated or verified there, or when it is verified in
+another video and this video names the same person (canonical_group; checks in identity_review.csv).
+
 Writes
+- Credential_Review.csv: credential URLs that did not load in the 7 Dec 2026 access check, with the records that use them.
 - Eligibility_Final_300.csv: one row per final video, joined by video ID, with the qualifying cue and the scientist who makes it.
 - Evidence_Ledger.csv: one row per person per final video: the claimant of the qualifying cue, then other verified scientists.
 - Eligibility_Final_Review.csv: rows whose evidence needs a human check. Corpus membership is never changed here.
@@ -31,9 +35,9 @@ dec = collections.defaultdict(list)
 for d in es.decisions(set(project)): dec[d['record']].append(d)
 snap = {r[0]: r for r in json.load(open('../speakers_snapshot.json'))['values'][1:] if r}
 # Verified in the live-source check (7 Dec 2026): sources that tie the person to this video.
-VIDEO_SOURCE = {('1', 'SP001'): 'https://www.ans.org/news/2025-09-23/article-7400/youtube-videos-looking-at-nuclear-science/ (names Tyler Folse as the channel presenter and a nuclear engineer)',
-                ('360', 'SP006'): 'https://startalkmedia.com/show/solving-ais-energy-problem-with-kathryn-huff/ (names Kathryn Huff as the guest)',
-                ('332', 'ialenti'): 'https://www.youtube.com/watch?v=eANt2qGKqv0 (webinar description names him); https://www.humboldt.edu/environmental-studies/vincent-ialenti (anthropology PhD, DOE siting work)'}
+VIDEO_SOURCE = {('1', 'SP001'): 'Earlier verified profile SP001 (speakers_snapshot.json); ANS names Tyler Folse as a nuclear engineer but does not name the channel',
+                ('360', 'SP006'): 'https://startalkmedia.com/show/solving-ais-energy-problem-with-kathryn-huff/ (names Kathryn Huff as the guest, a nuclear engineer)',
+                ('332', 'ialenti'): "Captions give a social scientist at DOE's Office of Integrated Waste Management; https://www.humboldt.edu/environmental-studies/vincent-ialenti gives the same DOE consent-based siting work"}
 CREDENTIAL = {('332', 'ialenti'): 'https://www.humboldt.edu/environmental-studies/vincent-ialenti'}
 # Claimant settled by matching the role in the cue passage to one listed scientist's stated role (checked 7 Dec 2026).
 ROLE_MATCH = {'52': ('spencer wheatley', "'risk researcher' = risk researcher at ETH Zurich"),
@@ -42,6 +46,7 @@ ROLE_MATCH = {'52': ('spencer wheatley', "'risk researcher' = risk researcher at
               '137': ("kieran o'brien", "first speaker on system adequacy and grid alerts = former grid operator managing director"),
               '138': ('fahid majidi', "'laboratory director' = director of an EM national laboratory"),
               '171': ('douglas bowen', "presenter on criticality safety work at Paducah, Los Alamos and ORNL = ORNL speaker; Krahn chairs"),
+              '191': ('magwood', "'NEA director general' = Bill Magwood, Director-General of the OECD NEA"),
               '193': ('row347:patricia', "'national laboratory speaker' = national laboratory programme director"),
               '198': ('martin king; paul roberts', "'guests' = both start-up engineers (shared passage)"),
               '236': ('jennifer yule', "'industry institute vice president' = Jennifer Yule"),
@@ -80,15 +85,16 @@ def surname(n):
 
 
 def canonical(o):
+    """Documented name where the verified-profile snapshot holds one; otherwise the name as recorded."""
     if re.fullmatch(r'SP0\d\d', o['person_key']) and o['person_key'] in snap: return snap[o['person_key']][1]
-    return re.sub(r'\s*\((caption|captions).*?\)', '', o['speaker_entry']).strip()
+    return o['speaker_entry']
 
 
 rows, ledger, review = [], [], []
 for r in sorted(project, key=int):
     vid = status[r]['video_id']
     if vid not in project[r]: sys.exit(f'{r}: video ID {vid} not in document name {project[r]}')
-    sci = [o for o in spk[r] if o['discipline_group'] in SCI]
+    sci = [o for o in spk[r] if o['canonical_group'] in SCI]   # person's field; evidence in this video kept in the ledger
     if r in repl:
         source = 'Replacement'
         m = re.search(r'evidence (\S+)$', repl[r]['reason']); cue = m[1] if m else ''
@@ -139,5 +145,16 @@ assert c == {'Retained': 226, 'Replacement': 74}, c
 for f, data in (('Eligibility_Final_300.csv', rows), ('Evidence_Ledger.csv', ledger), ('Eligibility_Final_Review.csv', review)):
     with open(f, 'w', newline='', encoding='utf-8') as fh:
         w = csv.DictWriter(fh, fieldnames=list(data[0]), lineterminator='\n'); w.writeheader(); w.writerows(data)
+TSV = Path(__file__).parent / 'credential_access_check.tsv'
+if TSV.exists():
+    chk = {r['Recorded credential URL']: r['HTTP result'] for r in csv.DictReader(open(TSV), delimiter='\t')}
+    bad = collections.defaultdict(set)
+    for o in ledger:
+        if chk.get(o['credential_url'], '200') != '200': bad[(o['credential_url'], chk[o['credential_url']], o['canonical_name'])].add(o['shortlist_no'])
+    with open('Credential_Review.csv', 'w', newline='', encoding='utf-8') as fh:
+        w = csv.writer(fh, lineterminator='\n'); w.writerow(['credential_url', 'access_check', 'person', 'records', 'note'])
+        for (u, h, n), rs in sorted(bad.items(), key=lambda x: x[0][2]):
+            w.writerow([u, h, n, ' '.join(sorted(rs, key=int)), 'Reachability only; the credential is not in doubt until its institution is checked'])
+    print(len(bad), 'credential URLs to recheck')
 print(len(rows), 'videos', dict(c), '|', len(ledger), 'evidence rows |', len(review), 'for review')
 print(collections.Counter(x['claimant_basis'].split(':')[0] for x in rows))

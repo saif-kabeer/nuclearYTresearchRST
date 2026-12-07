@@ -28,7 +28,8 @@ for i, name in docs.items():
             gaps.append(f"{n}: {o['name_as_captioned']} profile without credential URL")
     if not e or e['cue_resolves'] != 'yes': gaps.append(f'{n}: no resolving evidence cue')
     source = SRC[e['source']] or ('Extension draw (301-320)' if int(n) > 300 else 'Original shortlist')
-    label = lambda o: o['canonical_name'] + (f" (captions: {o['name_as_captioned']})" if o['name_as_captioned'] != o['canonical_name'] else '')
+    bare = lambda n: re.sub(r'^(Dr|Professor|Prof)\.? ', '', n)
+    label = lambda o: o['name_as_captioned'] if bare(o['name_as_captioned']).startswith(bare(o['canonical_name'])) else f"{o['canonical_name']} (captions: {o['name_as_captioned']})"
     rows.append(dict(
         shortlist_no=n, video_id=vid, title=s['title'], channel=s['channel'], video_url=s['video_url'],
         published_date=s['published_date'], source=source,

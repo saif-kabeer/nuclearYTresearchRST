@@ -2,7 +2,7 @@
 
 Run in MAXQDA Analytics Pro 27.0.0 on `Nuclear_Sustainability_Scientists_300.mqda` after replacement batch 110. The project held 300 documents, each with at least one verified scientist, and 15,644 codings. All 2,400 discipline variable values (300 documents x 8 variables) matched `Discipline_Document_Variables.txt`.
 
-**Scope: native inventory.** Both exports count every saved coding, including the 1,477 codings from the initial keyword pass, which are dimension codes only. The reported results leave that pass out: `Discipline_Analysis.md` and `Figure_Data_300.json` recalculate the same overlap rule on the 14,167 analytic codings. Position counts are not affected, because the keyword pass assigned no position codes.
+**Scope: native inventory.** Both exports count every saved coding, including 404 dimension codings from the initial keyword pass that no contextual passage confirmed. The reported results leave those out: `Discipline_Analysis.md` and `Figure_Data_300.json` recalculate the same overlap rule on the 15,240 analytic codings. Position counts are not affected, because the keyword pass assigned no position codes.
 
 The earlier exports in `../MAXQDA_Analysis_Exports/` belong to the first 300-document corpus, before the eligibility check, and are kept for the audit trail.
 

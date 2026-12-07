@@ -6,7 +6,7 @@ Branch `audit-fixes` from commit `aed0fd7`. The native MAXQDA project, `RST_Revi
 
 | Audit finding | Reproduced on aed0fd7 | Fix |
 |---|---|---|
-| Keyword pass counted in results | Yes. Native IDs 1–1711 match the ledger row for row (1,612 active: 1,477 keyword, 135 assessed, 0 mismatches) | `effective_stream.analytic()` leaves out the 1,477; 15,644 kept as saved inventory |
+| Keyword pass counted in results | Partly. Native IDs 1–1711 match the ledger row for row (1,612 active: 1,477 keyword, 135 assessed, 0 mismatches). But the contextual importer left out text that already held the same code, so 1,073 keyword codings are the pieces of contextual passages that cover them (no keyword coding overlaps a separate coding of its code). Dropping all 1,477, as the audit proposed, removed contextual coding: four contextual decisions (CARB in records 6, 19, 21, 68) then had no coding left | `effective_stream.analytic()` leaves out only the 404 keyword codings that no contextual passage of the same code contains; 15,644 kept as saved inventory |
 | Unnumbered first batch skipped | Yes. 72 decisions in project records | The loader reads it first |
 | Pilot record 1 dropped by name split | Yes, in View B | Records join by video ID |
 | Batches 92–96 mixed with 106 in View B | Yes | Batch 106 replaces 92–96 for records 316–320 |
@@ -21,7 +21,7 @@ Branch `audit-fixes` from commit `aed0fd7`. The native MAXQDA project, `RST_Revi
 
 | Measure | Before | After |
 |---|---|---|
-| Codings in results | 15,644 | 14,167 (15,644 saved) |
+| Codings in results | 15,644 | 15,240 (15,644 saved) |
 | View B physical/nuclear people (videos) | 41 (84) | 43 (104) |
 | View B other field people (videos) | 16 (24) | 18 (26) |
 | View B physical/nuclear: models / professional experience | 73% / 61% | 67% / 56% |
@@ -35,37 +35,56 @@ Branch `audit-fixes` from commit `aed0fd7`. The native MAXQDA project, `RST_Revi
 | No stated field (people) | 350 | 339 |
 | Scientists | 212 | 212 |
 | Position decisions / MAXQDA position segments | 270 / 269 | 270 / 269 |
-| Low-carbon on Sustainable / Unsustainable segments | 71% / 69% | 67% / 59% |
-| Reliability on Sustainable / Unsustainable segments | 41% / 7% | 36% / 5% |
-| Waste on Sustainable / Unsustainable segments | 13% / 36% | 9% / 31% |
+| Low-carbon on Sustainable / Unsustainable segments | 71% / 69% | 70% / 66% |
+| Reliability on Sustainable / Unsustainable segments | 41% / 7% | 38% / 7% |
+| Waste on Sustainable / Unsustainable segments | 13% / 36% | 11% / 33% |
+| Interdisciplinary documents with low-carbon electricity | 100% | 88% |
 | Models on Sustainable / Unsustainable segments | 18% / 5% | 18% / 5% (unchanged) |
 | Final corpus: verified-profile rows without URL | 74 | 0 |
 | Person dots in the figure data | 82 | 84 |
 
-The audit's scratch checkpoint for View B was 43 and 18. The corrected analysis gives the same numbers. In View A, physical/nuclear and other-field counts rise because four people (Magwood, Franovich, Laufer, Verma) and five people (Edwards, Dorfman, Keefer, Hoff, True) keep their verified field in videos where it is not stated.
+The audit's scratch checkpoint for View B was 43 and 18. The corrected analysis gives the same numbers. In View A, physical/nuclear and other-field counts rise because Laufer (physical/nuclear) and Edwards, Dorfman and Barnes (other field) keep their verified field in videos where it is not stated, so their statements there move out of Field not stated.
 
 ## Final eligibility manifest
 
-There are 300 unique videos: 226 retained and 74 replacements. Every evidence cue resolves to a passage in the effective decision stream. The claimant is settled as follows:
+There are 300 unique videos: 226 retained and 74 replacements. Every evidence cue resolves to a passage in the effective decision stream. A person counts as a scientist in a video under their canonical group. The claimant of the qualifying cue is settled as follows:
 
 | How the claimant is settled | Videos |
 |---|---|
-| Only verified scientist in the video | 266 |
-| Named in the cue passage | 16 |
-| Matched by the role described in the passage | 12 |
-| Still open | 6 |
+| Only verified scientist in the video | 257 |
+| Named in the cue passage | 22 |
+| Matched by the role described in the passage | 13 |
+| Named in the eligibility decision | 3 |
+| Still open | 5 |
 
 The six re-screen exceptions the audit lists (321, 339, 343, 377, 386, 438) all resolve.
 
-## For a human check (`Eligibility_Final_Review.csv`, `Speaker_Discipline_Sources/identity_review.csv`)
+## Decisions for a human check
 
-- **Claimant not settled:**
+- **Claimant not settled** (`Eligibility_Final_Review.csv`):
   - Record 56 B5: Christer or Lawson.
   - Record 98 B5: "research fellow".
   - Record 116 B6: "first professor". Both candidates are physical/nuclear, so eligibility is unaffected.
   - Record 172 at 6:14: Arthur or Chris.
-  - Record 191 at 0:03: the passage is by the NEA director general, Magwood. He is not a listed scientist in that video, so the cue may need to move to a Huff or Wanner passage.
   - Record 256 at 7:04: "keynote", probably Makhijani.
-- **Name-only identity links:** Barnes (record 79) and Verma (record 332).
+- **Claimants matched by role (13, please confirm):**
+  - 52 Wheatley
+  - 69 Lovins
+  - 132 Stanky
+  - 137 O'Brien (topic, not a stated role)
+  - 138 Majidi
+  - 171 Bowen (topic, not a stated role)
+  - 191 Magwood
+  - 193 Patricia
+  - 198 King and Roberts
+  - 236 Yule
+  - 237 Quinlan
+  - 238 Lyman
+  - 264 Franovich
+- **Identity:** Verma in record 332 is linked by name only (`Speaker_Discipline_Sources/identity_review.csv`). Barnes in record 79 is settled: the video is on her own channel, as in records 207 and 259.
 - **Audio flags:** records 1, 117 and 360 (quotation wording, turn boundaries, name spelling).
-- **Credential URLs:** 49 were blocked, timed out or returned 404 in the access check. None was removed. Ialenti's Cornell page (404) was replaced by the Humboldt page.
+- **Credential URLs** (`Credential_Review.csv`): 53 person-URL pairs did not load in the access check. Reachability only; none was removed.
+- **Sources checked on 7 Dec 2026:**
+  - Humboldt (Ialenti), StarTalk and Illinois (Huff), and ANS (Folse) all load and support the stated credentials.
+  - ANS does not name Folse's channel. His link to these videos rests on the earlier verified profile SP001.
+  - The webinar description for record 332 could not be read.

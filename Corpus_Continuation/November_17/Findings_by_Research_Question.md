@@ -1,6 +1,6 @@
 # Findings by research question (draft, 7 December 2026)
 
-This draft follows the methodology in `Methodology_Draft_Q1.md` and reports the final corpus of 300 videos, each with at least one verified scientist. All figures are descriptive and come from `Speaker_Level_Analysis.md`, `Discipline_Analysis.md`, `Statement_Speakers.csv` and `Figure_Data_300.json`. They use the 14,167 contextually assessed codings: the 1,477 codings from the initial keyword pass are left out, although they remain in the saved MAXQDA project (15,644 codings in all). The groups outside the physical/nuclear sciences are small, so the patterns are provisional.
+This draft follows the methodology in `Methodology_Draft_Q1.md` and reports the final corpus of 300 videos, each with at least one verified scientist. All figures are descriptive and come from `Speaker_Level_Analysis.md`, `Discipline_Analysis.md`, `Statement_Speakers.csv` and `Figure_Data_300.json`. They use the 15,240 contextually assessed codings. The 404 codings from the initial keyword pass that no contextual passage confirmed are left out, although they remain in the saved MAXQDA project (15,644 codings in all). The groups outside the physical/nuclear sciences are small, so the patterns are provisional.
 
 **How to read the tables.** The main tables count **different speakers**, so a person who appears in many videos counts once (full tables in `Speaker_Level_Analysis.md`). There are two views:
 
@@ -118,16 +118,16 @@ Unit: position decisions (270 in all). A statement shared by two speakers counts
 
 **Finding 4.3. Other-field scientists include both supporters and critics.** Their 47 statements include 26 Sustainable (10 people), 10 Conditional (9), 9 Unsustainable (5) and 2 Unclear or mixed. The critics include Dr Gordon Edwards, Paul Dorfman and Dr Tracy Glynn.
 
-**Finding 4.4. Conditional positions are spread thinly.** The 11 physical/nuclear Conditional segments come from 10 different speakers. Conditional segments most often overlap with economic viability (67%), safety and health (42%), radioactive waste (27%) and uncertainty (21%). These are the issues on which the conditions are set.
+**Finding 4.4. Conditional positions are spread thinly.** The 11 physical/nuclear Conditional segments come from 10 different speakers. Conditional segments most often overlap with economic viability (67%), safety and health (45%), radioactive waste (27%) and uncertainty (21%). These are the issues on which the conditions are set.
 
-**Finding 4.5. Supporters and critics share the carbon argument but weigh it against different criteria.** Low-carbon electricity accompanies 67% of Sustainable and 59% of Unsustainable segments. The two positions then diverge:
+**Finding 4.5. Supporters and critics share the carbon argument but weigh it against different criteria.** Low-carbon electricity accompanies 70% of Sustainable and 66% of Unsustainable segments. The two positions then diverge:
 
 | Dimension overlapping the position segment | Sustainable (165) | Unsustainable (61) |
 |---|---|---|
-| Reliability | 36% | 5% |
-| Radioactive waste | 9% | 31% |
+| Reliability | 38% | 7% |
+| Radioactive waste | 11% | 33% |
 | Justice and intergenerational impacts | 24% | 30% |
-| Economic viability | 42% | 57% |
+| Economic viability | 43% | 57% |
 
 **Finding 4.6. Positions by institutional role.** All 21 attributed statements by officials and regulators are Sustainable, as are 22 of 26 by engineers and technical practitioners and 21 of 24 by industry speakers. Academics are divided (31 Sustainable, 12 Conditional, 22 Unsustainable, 7 Unclear), and advocates are mostly critical (10 Sustainable, 2 Conditional, 18 Unsustainable). Leaving out the 12 unresolved and 2 shared statements, 256 statements are classified by role. For 25 of them the speaker's role is not identified (15 Sustainable, 4 Conditional, 6 Unsustainable). These are distributions of statements; no test compares role with discipline, and speakers who make several statements are not weighted.
 
