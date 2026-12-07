@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Caitlin Stronell (captions 'caitlyn strawnell', 'stronell')
+identity_basis: captions
+field_stated_in_captions: not stated (addressed as 'dr'; the description gives a Ph.D. in political studies from Jawaharlal Nehru University and a researcher post at the Citizens' Nuclear Information Center)
+evidence_block: B14 Caitlin Stronell says nuclear plants and reprocessing facilities routinely release large amounts of tritium under a 'safety myth', and pumping poison into the environment for future generations must end.

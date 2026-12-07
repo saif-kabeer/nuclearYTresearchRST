@@ -28,7 +28,9 @@ cols = pool['columns']
 source = {r[cols.index('Video ID')].lstrip("'"): dict(zip(cols, r)) for r in pool['rows']}
 
 paras = []
-rows = list(csv.DictReader(open(OUT / 'replacement_selection.csv', encoding='utf-8')))
+import sys
+BLOCKS_ONLY = len(sys.argv) > 2 and sys.argv[1] == '--blocks-only'   # candidates.csv: write block files only, for coding
+rows = list(csv.DictReader(open(sys.argv[2] if BLOCKS_ONLY else OUT / 'replacement_selection.csv', encoding='utf-8')))
 NOV = ROOT / 'November_17'
 def read(path):
     with path.open(encoding='utf-8-sig', newline='') as f:
@@ -38,6 +40,8 @@ def write(path, fields, data):
         w = csv.DictWriter(f, fieldnames=fields, extrasaction='ignore', restval=''); w.writeheader(); w.writerows(data)
 review_fields, review = read(NOV / 'Contextual_Review_Status.csv')
 status_fields, status = read(NOV / 'corpus_status.csv')
+old_review = {r['shortlist_no']: r for r in review if int(r['shortlist_no']) >= 321}   # replacement rows already written keep their state
+old_status = {r['shortlist_no']: r for r in status if int(r['shortlist_no']) >= 321}
 review = [r for r in review if int(r['shortlist_no']) < 321]   # replacement rows are rebuilt from the selection
 status = [r for r in status if int(r['shortlist_no']) < 321]
 for row in rows:
@@ -45,6 +49,10 @@ for row in rows:
     meta_row = source[vid]
     file = ROOT / 'browser_exports_extension' / f'{vid}.txt'
     meta, cues = parse(file)
+    if not BLOCKS_ONLY and str(number) in old_review:   # already prepared (and possibly imported): keep its rows, leave it out of the new RTF
+        review.append(old_review[str(number)]); status.append(old_status[str(number)]); continue
+    m = re.search(r'^Retrieved with: (.+?)(?: \(.*)?$', file.read_text(encoding='utf-8'), re.M)
+    retrieved = m[1] if m else 'youtube-transcript-api'
     title = meta_row['Title']
     name = re.sub(' {2,}', ' ', f"{number:03}_{vid}_{re.sub(r'[^A-Za-z0-9 _-]', '', title)[:42].strip()}"[:63])  # MAXQDA collapses repeated spaces in names
     paras.extend([
@@ -52,7 +60,7 @@ for row in rows:
         f"Source: {meta_row['Video URL']} | Shortlist: {number}",
         f"Channel: {meta_row['Channel']} | Publication date in source sheet: {meta_row['Published at (UTC)']}",
         'Contributor listed in source sheet: Not recorded (replacement record). This metadata does not identify every passage speaker.',
-        f"Caption source: YouTube caption track retrieved with youtube-transcript-api. Language: {meta['Language']}. Captions: {meta['Captions']}.",
+        f"Caption source: YouTube captions retrieved with {retrieved}. Language: {meta['Language']}. Captions: {meta['Captions']}.",
         'Timing: source cue start times only, rounded down to the second. End times and subsecond timing are not supplied. Whitespace normalized; wording retained.',
         'Coding pass: contextual review only (no keyword pass). Caption wording retained. Selected as a replacement with a verified scientist (eligibility rules, 6 December 2026).',
     ])
@@ -63,6 +71,8 @@ for row in rows:
         paras.append(text)
         view.append(f'B{n} [{cues[a]["timestamp"]}] {text}')
     (OUT / 'blocks' / f'{number}_{vid}.txt').write_text('\n'.join(view) + '\n', encoding='utf-8')
+    if BLOCKS_ONLY:
+        continue
     common = dict(shortlist_no=str(number), video_id=vid, title=title)
     review.append(dict(common, collection_state='Replacement import', native_document=name, native_assignments='0',
         caption_review_scope='Full available captions', contextual_batches='Replacement_Import/coding',
@@ -74,6 +84,8 @@ for row in rows:
         eligibility_status='Eligible (verified scientist, own-words claim)', collection_state='Replacement import',
         raw_path=f'browser_exports_extension/{vid}.txt', first_cue_start=cues[0]['timestamp'], last_cue_start=cues[-1]['timestamp']))
 
+if BLOCKS_ONLY:
+    print(len(rows), 'block files written'); sys.exit(0)
 (OUT / 'Replacement_Transcripts.rtf').write_text(
     '{\\rtf1\\ansi\\ansicpg1252\\deff0\\uc1{\\fonttbl{\\f0 Calibri;}}\\f0\\fs22\n' + escape('\n'.join(paras)) + '\\par\n}', encoding='ascii')
 write(NOV / 'Contextual_Review_Status.csv', review_fields, review)

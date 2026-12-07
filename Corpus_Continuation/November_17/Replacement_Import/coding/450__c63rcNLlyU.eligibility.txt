@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Philip Holt (captions; also 'Philip Halt')
+identity_basis: captions
+field_stated_in_captions: 'a nuclear engineer'; 'holds a master's in nuclear engineering from the University of Cambridge, UK' (B3-B4)
+evidence_block: B11 Philip Holt says nuclear is green and environmentally sound, using the least land, materials and mining per kilowatt hour, with carbon emissions on par with wind and solar.

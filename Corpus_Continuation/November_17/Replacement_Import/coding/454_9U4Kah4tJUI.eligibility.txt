@@ -1,0 +1,5 @@
+decision: Eligible
+scientist: Paul Howdle (captions 'paul' only)
+identity_basis: description
+field_stated_in_captions: 'a chartered engineer and a fellow in the institute of engineering and technology and institute of mechanical engineers' (B3); 'head of engineering um at rolls-royce' SMR (B4)
+evidence_block: B81 Paul says the perceived risk of nuclear is disproportionate to the real risk, fossil air pollution causes millions of deaths a year, and removing boron gives zero discharges of tritiated water.

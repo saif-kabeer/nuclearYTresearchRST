@@ -1,0 +1,5 @@
+decision: Not eligible
+scientist: none (the speaker is named only in the description, as Kevin Warnke, an NEI government affairs director; no science degree or research role is stated)
+identity_basis: description
+field_stated_in_captions: not stated
+evidence_block: none
