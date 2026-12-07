@@ -18,10 +18,10 @@ Each person is counted under one discipline group. For 11 people whose field is 
 
 | Research question | What the data show |
 |---|---|
-| RQ1 | When they evaluate nuclear power, physical/nuclear speakers most often refer to low-carbon electricity (41 of 52 people). The eight climate and ecological speakers and the three interdisciplinary speakers more often raise justice, waste or security, but each of these patterns rests on two or three people. |
+| RQ1 | When they evaluate nuclear power, physical/nuclear speakers most often refer to low-carbon electricity (41 of 52 people). Climate and ecological speakers refer to justice more often (3 of 8 people), and two of the three interdisciplinary speakers raise waste, justice and security. Each pattern rests on two or three people. Biodiversity is more frequent in videos with a climate or ecological speaker, but that is a video-level result and may come from other speakers. |
 | RQ2 | In their own single-speaker videos, physical/nuclear speakers more often cite observations and professional experience; other-field speakers more often cite published studies and uncertainty. Evidence codes seldom fall on the evaluative passage itself. |
 | RQ3 | Appeals to authority are frequent in scientists' own videos but appear on the evaluative passage for at most a third of the speakers in any group. Moral evaluation is more common outside the physical/nuclear group, again among few people. |
-| RQ4 | Physical/nuclear speakers make most of the Sustainable statements (84 of 111, from 39 people). Every critical pattern in the smaller groups comes from one or two people. Positions also follow institutional role, and a few repeated speakers supply many statements. The study can describe how positions are distributed across disciplinary groups but cannot isolate an effect of discipline. |
+| RQ4 | Of the 111 position statements attributed to physical/nuclear speakers, 84 were coded Sustainable and came from 39 people. Every critical pattern in the smaller groups comes from one or two people. Within the physical/nuclear group, positions vary by institutional role, and four people make 29 of its 84 Sustainable statements. The study can describe how positions are distributed across disciplinary groups but cannot isolate an effect of discipline. |
 
 ## RQ1. What dimensions of sustainability do physical/nuclear, climate and biological/ecological scientists emphasise when communicating about nuclear energy?
 
@@ -65,7 +65,7 @@ Unit: people. View A covers evaluative statements and View B single-speaker vide
 
 **Figure 2. Codes by scientist group (video level).** Bars give the share of videos with at least one speaker from the group that contain the code at least once. The black tick gives the same share across all 300 videos. Percentages are printed where the group differs from the corpus by 10 points or more. A video counts in every group present among its speakers, so a code may come from any speaker in the video, including a host.
 
-**Interpretation.** The groups differ less in whether a dimension is mentioned than in which dimensions accompany their judgements. Physical/nuclear speakers evaluate the plant and its electricity. The few climate, ecological and interdisciplinary speakers more often bring in justice, waste and ecosystems, and other-field speakers bring in cost. This is consistent with the expectation, from the epistemic-cultures perspective, that fields define their object of assessment differently. With groups of three to eight people, it cannot be read as a property of those fields.
+**Interpretation.** The groups differ less in whether a dimension is mentioned than in which dimensions accompany their judgements. Physical/nuclear speakers evaluate the plant and its electricity. On evaluative passages, climate and ecological speakers more often refer to justice (3 of 8), the interdisciplinary speakers to waste, justice and security (2 of 3 each), and other-field speakers to cost. Ecosystems are more frequent only at video level, where a host or co-speaker may have raised them. At speaker level, 2 of 8 climate and ecological speakers refer to biodiversity, against 12 of 52 physical/nuclear speakers. This is consistent with the expectation, from the epistemic-cultures perspective, that fields define their object of assessment differently. With groups of three to eight people, it cannot be read as a property of those fields.
 
 ## RQ2. What types of scientific evidence and epistemic resources do different scientific communities use to construct claims about nuclear-energy sustainability?
 
@@ -143,7 +143,7 @@ Unit: people, as in Table 1.
 - Arguments from practical consequences accompany 7 of the 10 Unclear or mixed segments, against 15% to 18% of the other positions.
 - In single-speaker videos, 23 of 43 physical/nuclear and 11 of 18 other-field speakers use it.
 
-**Interpretation.** Legitimation varies less than content. On the evaluative passages themselves, no legitimation strategy reaches more than a third of the speakers in any group. The groups differ most in what accompanies critical and supportive judgements: moral evaluation with critical ones, narratives with supportive ones. These are segment-level associations.
+**Interpretation.** Legitimation varies less than content. On the evaluative passages themselves, no legitimation strategy reaches more than a third of the speakers in any group. Across all position segments, moral evaluation accompanies critical judgements more often and narratives accompany supportive ones. These segment-level associations describe passages from all speakers, not differences between disciplines. At speaker level the counts by discipline are small: narratives accompany the evaluations of 7 of 52 physical/nuclear speakers and of no climate or ecological speaker.
 
 ## RQ4. How does disciplinary affiliation shape the construction of nuclear energy as sustainable, conditionally sustainable or unsustainable?
 
@@ -167,13 +167,13 @@ Unit: position decisions (270 in all). A statement shared by two speakers counts
 - Four people make 29 of the 84: Tim Gregory (10), Anil Kakodkar (7), Kathryn Huff (6) and Tyler Folse (6). Tyler Folse also appears in 41 of the 300 videos.
 - The 11 Unsustainable statements come from four people. Two of them, Arjun Makhijani (5) and Amory Lovins (4), make 9.
 
-**Finding 4.2. Supporters and critics both invoke low-carbon electricity, but the extracts show they do not use it in the same way.**
-- Low-carbon electricity overlaps 115 of 165 Sustainable segments (70%) and 40 of 61 Unsustainable segments (66%).
+**Finding 4.2. Low-carbon electricity recurs in both supportive and critical passages, and the attributed extracts show scientists using it in different ways.**
+- Counted over all 269 position segments, from every speaker, including hosts, speakers with no stated field and unresolved speakers, low-carbon electricity overlaps 115 of 165 Sustainable segments (70%) and 40 of 61 Unsustainable segments (66%). These counts describe passages, not scientists.
 - An overlap shows only that the consideration is coded in the same passage. It does not show that both sides accept the same premise or give it the same weight.
 - What accompanies it differs. Among the 115 Sustainable segments that also carry low-carbon electricity, 48 overlap reliability and 12 overlap radioactive waste. Among the 40 Unsustainable ones, 3 overlap reliability, 10 overlap waste and 28 overlap economic viability.
-- Across all position segments the same contrast holds, as the table below shows.
+- Across all position segments, from all speakers, the same contrast holds, as the table below shows.
 
-| Dimension overlapping the position segment | Sustainable (n = 165) | Unsustainable (n = 61) |
+| Dimension overlapping the position segment (all speakers) | Sustainable (n = 165) | Unsustainable (n = 61) |
 |---|---|---|
 | Low-carbon electricity | 115 (70%) | 40 (66%) |
 | Reliability | 63 (38%) | 4 (7%) |
@@ -181,7 +181,7 @@ Unit: position decisions (270 in all). A statement shared by two speakers counts
 | Economic viability | 71 (43%) | 35 (57%) |
 | Justice and intergenerational impacts | 39 (24%) | 18 (30%) |
 
-The coded extracts show at least two different uses of the same consideration.
+For scientists specifically, the attributed extracts show at least three uses of the same consideration.
 
 - **Supportive use: low carbon as one benefit of firm supply.** Philip Holt, who holds a nuclear-engineering degree and speaks for an advocacy group, places it among other benefits: "It is also low carbon or carbon-f free on par with wind and solar at the very least. [...] It's good for the grid. It brings technical attributes like dispatchability, frequency response, a bunch of other factors that some of our other variable options can't bring" (record 450, 5:35–6:45).
 - **Critical use: the premise accepted, then outweighed.** Peter Lund, a professor of engineering physics, accepts the premise and then outweighs it: "if you look on the whole fuel cycle, so so it produce rather waste, radioactive waste, which is long-term waste, thousands of years [...] It's definitely carbon free, no question, the physics show that. But you have other things which I I haven't been solved" (record 127, 0:04–0:56).
@@ -214,7 +214,7 @@ These results describe individuals, not disciplines.
 - The 11 physical/nuclear Conditional statements come from 10 different speakers.
 - At segment level, Conditional segments most often overlap with economic viability (22 of 33), safety and health (15), radioactive waste (9) and uncertainty (7).
 
-**Finding 4.6. Positions also follow institutional role, and role and discipline overlap.**
+**Finding 4.6. Positions also vary by institutional role, and role and discipline overlap.**
 - Of the 256 statements with one attributed speaker (Figure 5):
   - all 21 by officials and regulators are Sustainable, as are 22 of 26 by engineers and 21 of 24 by industry speakers;
   - academics are divided (31 Sustainable, 12 Conditional, 22 Unsustainable, 7 Unclear);
@@ -230,9 +230,9 @@ These results describe individuals, not disciplines.
 ### Answer to RQ4
 
 **What the distributions show.** In this corpus, disciplinary affiliation is associated with position mainly through who appears.
-- Physical/nuclear scientists are 119 of the 212 scientists and make 111 of the attributed statements, three quarters of them Sustainable.
+- Physical/nuclear scientists are 119 of the 212 scientists. Of the 111 position statements attributed to them, 84 (76%) were coded Sustainable.
 - The critical positions in the climate, ecological and interdisciplinary groups are real but rest on one or two people each.
-- Supporters and critics draw on the same low-carbon consideration but set it beside different ones: reliability on one side, waste and cost on the other (Finding 4.2).
+- Across all position segments, low-carbon electricity recurs in both supportive and critical passages, beside reliability in supportive ones and waste and cost in critical ones (Finding 4.2). Among the attributed scientists, one critic accepts the low-carbon premise and another disputes the comparison.
 
 **What the study cannot show.** The data cannot separate the influence of discipline from three other sources of the same pattern:
 - **Institutional role.** Within the physical/nuclear group, positions divide by role in the same way as across the corpus (Finding 4.6).
@@ -243,14 +243,14 @@ The answer to RQ4 is therefore descriptive. Disciplinary groups differ in their 
 
 ## Discussion and conclusion
 
-**Low-carbon electricity is shared ground.** It appears on both sides of the debate (70% of Sustainable and 66% of Unsustainable segments). What separates supporters and critics is what they set beside it.
+**Low-carbon electricity recurs in both supportive and critical passages.** Across all position segments, from all speakers, it overlaps 70% of Sustainable and 66% of Unsustainable segments. What differs is what the passages set beside it.
 - Supportive passages pair it with reliability and firm supply.
 - Critical passages pair it with waste, cost and time.
-- In at least one coded case a critic explicitly accepts the low-carbon premise before setting it aside, and in another a critic disputes the comparison itself.
+- Among the attributed scientists the distinction matters: Peter Lund accepts the low-carbon premise before setting it aside, while Mark Jacobson disputes the comparison itself.
 
-For science communication, this suggests that public disagreement among scientists about nuclear power is less about the carbon premise than about how to weigh it against other dimensions. The coding cannot show how often each kind of weighing occurs.
+For science communication, this suggests that the low-carbon premise alone does not separate supportive from critical passages. Among the scientists quoted, disagreement turns either on how to weigh the premise against other dimensions or on the premise itself. The coding cannot show how often each occurs.
 
-**The disciplinary pattern is narrower than a comparison of epistemic cultures would require.** Physical/nuclear speakers dominate the corpus and mostly evaluate nuclear power as sustainable. The smaller scientist groups are represented by a handful of people whose positions can be named individually. Role and repeated appearances account for much of the pattern. The study therefore documents which scientists are heard on YouTube and how their positions are distributed. It does not show that discipline determines position.
+**The disciplinary pattern is narrower than a comparison of epistemic cultures would require.** Physical/nuclear speakers dominate the corpus and mostly evaluate nuclear power as sustainable. The smaller scientist groups are represented by a handful of people whose positions can be named individually. Within the physical/nuclear group, positions varied by institutional role, and four people contributed 29 of its 84 Sustainable statements. The study did not estimate how much of the pattern either factor explains. The study therefore documents which scientists are heard on YouTube and how their positions are distributed. It does not show that discipline determines position.
 
 ## Limitations
 
