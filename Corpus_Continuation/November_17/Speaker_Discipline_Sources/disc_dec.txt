@@ -578,7 +578,7 @@
 609 O A x economics (PhD)
 611 O A x environmental social science (PhD)
 616 O A x environmental and energy policy (PhD political science)
-633 O Y x political science and statistics (PhD)
+807 O Y x political science and statistics (PhD)
 621 O S x civil and environmental engineering (BS)
 625 O S x civil and environmental engineering (BS)
 626 O S x civil and environmental engineering (BS)
@@ -589,5 +589,56 @@
 596 O A r social science research on the Fukushima disaster and consent-based siting (captions: assistant professor, Laval University)
 604 O A s finance research (captions: professor of finance, University of Cambridge)
 620 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
-631 P E r naval nuclear engineering (captions: nuclear systems manager, reactor primary component design)
-632 P E r naval nuclear engineering (captions: senior engineer, 23 years in the submarine service)
+805 P E r naval nuclear engineering (captions: nuclear systems manager, reactor primary component design)
+806 P E r naval nuclear engineering (captions: senior engineer, 23 years in the submarine service)
+631 C S x atmospheric physics (PhD)
+635 O S x civil and environmental engineering (BS)
+636 O S x civil and environmental engineering (BS)
+638 O S x civil and environmental engineering (BS)
+641 P A x nuclear engineering (PhD)
+646 O V x mathematics (PhD); external profile
+653 P X x nuclear reactor safety and design research (postdoctoral, UC Berkeley)
+655 P Y x nuclear engineering
+657 P Y x nuclear fusion engineering (PhD)
+660 P Y x nuclear engineering
+664 P Y x nuclear fusion engineering (PhD)
+669 P Y x nuclear engineering
+673 P Y x nuclear engineering
+674 P K x nuclear safety (PhD geotechnical engineering; ANSTO OPAL reactor)
+677 P K x nuclear safety (PhD geotechnical engineering; ANSTO OPAL reactor)
+679 O X x mechanical engineering (MS)
+680 P X x nuclear engineering (BS)
+685 P Y x nuclear engineering
+686 O Y x energy systems research (postgraduate physics)
+690 O Y x energy systems research (postgraduate physics)
+692 O Y x energy systems research (postgraduate physics)
+694 O Y x energy systems research (postgraduate physics)
+697 I Y x engineering and public policy
+706 P E x civil engineering (nuclear plant)
+709 P K x mechanical engineering (nuclear regulation)
+710 P A x nuclear science and engineering
+720 B A x ecology / environmental biology
+728 P K x nuclear engineering
+733 P G x physics
+739 C G x meteorology
+754 P K x nuclear engineering
+771 P G x reactor physics
+775 P Y x nuclear engineering
+786 P E x nuclear engineering
+787 O G x mechanical engineering (BS); NRC historian
+790 P A x nuclear engineering
+794 P A x mechanical engineering
+796 P V x nuclear engineering
+802 P E x mechanical engineering (chartered)
+637 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
+640 P G v SP006; identity from the video description, which names Dr Kathryn Huff
+642 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
+652 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
+658 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
+663 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
+667 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
+668 P E v SP001; identity from the channel: the presenter is Tyler Folse, owner of T. Folse Nuclear
+742 P G v SP006; named in the captions
+632 O S x civil and environmental engineering (BS)
+662 P Y x nuclear fusion engineering (PhD)
+666 P Y x nuclear fusion engineering (PhD)
