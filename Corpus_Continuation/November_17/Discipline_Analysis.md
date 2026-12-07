@@ -87,11 +87,11 @@ Codes overlapping position-coded segments (percentage of position segments that 
 
 | Group | Unique persons | Records |
 |---|---|---|
-| Physical/nuclear | 122 | 208 |
+| Physical/nuclear | 120 | 208 |
 | Climate | 9 | 11 |
 | Biological/ecological | 8 | 6 |
 | Interdisciplinary | 5 | 8 |
-| Other field | 73 | 85 |
+| Other field | 71 | 85 |
 | Non-science field | 3 | 2 |
 | Field not stated | 350 | 159 |
 
@@ -109,7 +109,7 @@ Segments by the attributed speaker's discipline group, with the number of differ
 | Climate | 8 | 3 (1) | 4 (1) | 1 (1) | 0 (0) |
 | Biological/ecological | 8 | 5 (4) | 3 (1) | 0 (0) | 0 (0) |
 | Interdisciplinary | 8 | 0 (0) | 7 (2) | 1 (1) | 0 (0) |
-| Other field | 44 | 26 (11) | 7 (5) | 9 (8) | 2 (2) |
+| Other field | 44 | 26 (10) | 7 (5) | 9 (8) | 2 (2) |
 | Non-science field | 2 | 1 (1) | 0 (0) | 1 (1) | 0 (0) |
 | Field not stated | 80 | 46 (38) | 24 (16) | 7 (7) | 3 (2) |
 | Unresolved | 12 | 5 (0) | 4 (0) | 3 (0) | 0 (0) |
