@@ -7,18 +7,18 @@
  },
  "ov": {
   "Sustainable": {
-   "Published studies and assessments": 36,
+   "Models and scenarios": 30,
    "Statistics and quantitative comparisons": 44,
    "Low-carbon electricity": 117,
-   "Energy security and resilience": 44,
-   "Models and scenarios": 30,
-   "Safety and health": 45,
    "Radioactive waste": 21,
+   "Safety and health": 45,
+   "Published studies and assessments": 36,
+   "Energy security and resilience": 44,
    "Authorization": 48,
    "Rationalization": 25,
+   "Uncertainty and limitations": 8,
    "Water and resource use": 42,
    "Reliability": 68,
-   "Uncertainty and limitations": 8,
    "Biodiversity and ecosystems": 26,
    "Standards of evidence and disciplinary boundaries": 19,
    "Economic viability": 71,
@@ -32,12 +32,12 @@
    "Statistics and quantitative comparisons": 18,
    "Radioactive waste": 22,
    "Energy security and resilience": 18,
-   "Low-carbon electricity": 42,
-   "Published studies and assessments": 6,
    "Safety and health": 16,
+   "Published studies and assessments": 6,
    "Economic viability": 35,
-   "Water and resource use": 18,
+   "Low-carbon electricity": 42,
    "Uncertainty and limitations": 7,
+   "Water and resource use": 18,
    "Authorization": 18,
    "Justice and intergenerational impacts": 18,
    "Empirical observations and experiments": 3,
@@ -52,39 +52,39 @@
   },
   "Conditional sustainability": {
    "Moral evaluation": 2,
-   "Economic viability": 22,
-   "Uncertainty and limitations": 7,
    "Justice and intergenerational impacts": 3,
+   "Uncertainty and limitations": 7,
    "Radioactive waste": 10,
+   "Economic viability": 22,
    "Rationalization": 6,
    "Low-carbon electricity": 18,
-   "Reliability": 6,
    "Safety and health": 16,
-   "Published studies and assessments": 8,
+   "Reliability": 6,
    "Models and scenarios": 7,
+   "Published studies and assessments": 8,
    "Authorization": 10,
    "Statistics and quantitative comparisons": 4,
-   "Energy security and resilience": 5,
    "Empirical observations and experiments": 1,
+   "Energy security and resilience": 5,
    "Water and resource use": 4,
    "Mythopoesis": 4,
    "Standards of evidence and disciplinary boundaries": 1,
    "Professional experience": 1
   },
   "Unclear or mixed": {
-   "Low-carbon electricity": 7,
    "Standards of evidence and disciplinary boundaries": 2,
    "Rationalization": 7,
-   "Moral evaluation": 1,
+   "Low-carbon electricity": 7,
    "Justice and intergenerational impacts": 1,
-   "Safety and health": 5,
+   "Moral evaluation": 1,
    "Radioactive waste": 3,
    "Uncertainty and limitations": 2,
+   "Safety and health": 5,
+   "Economic viability": 3,
    "Authorization": 1,
    "Statistics and quantitative comparisons": 3,
-   "Economic viability": 3,
-   "Energy security and resilience": 1,
    "Reliability": 1,
+   "Energy security and resilience": 1,
    "Empirical observations and experiments": 1,
    "Published studies and assessments": 1,
    "Water and resource use": 2,
@@ -212,7 +212,7 @@
   "Physical/nuclear": {
    "Sustainable": [
     82,
-    39
+    38
    ],
    "Unsustainable": [
     11,
@@ -907,12 +907,20 @@
    ]
   },
   {
-   "key": "dewan",
+   "key": "SP021",
    "group": "Physical/nuclear",
    "name": "Unnamed speaker",
    "role": "Academic/researcher",
-   "videos": 1,
+   "videos": 2,
    "dots": [
+    [
+     "Sustainable",
+     "direct"
+    ],
+    [
+     "Sustainable",
+     "direct"
+    ],
     [
      "Sustainable",
      "direct"
@@ -1725,23 +1733,6 @@
     ],
     [
      "Unclear or mixed",
-     "direct"
-    ]
-   ]
-  },
-  {
-   "key": "SP021",
-   "group": "Physical/nuclear",
-   "name": "Leslie Dewan",
-   "role": "Industry/executive",
-   "videos": 1,
-   "dots": [
-    [
-     "Sustainable",
-     "direct"
-    ],
-    [
-     "Sustainable",
      "direct"
     ]
    ]

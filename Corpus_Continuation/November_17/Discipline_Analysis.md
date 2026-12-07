@@ -87,7 +87,7 @@ Codes overlapping position-coded segments (percentage of position segments that 
 
 | Group | Unique persons | Records |
 |---|---|---|
-| Physical/nuclear | 120 | 208 |
+| Physical/nuclear | 119 | 208 |
 | Climate | 9 | 11 |
 | Biological/ecological | 8 | 6 |
 | Interdisciplinary | 5 | 8 |
@@ -105,7 +105,7 @@ Segments by the attributed speaker's discipline group, with the number of differ
 
 | Speaker group | Segments | Sustainable | Unsustainable | Conditional sustainability | Unclear or mixed |
 |---|---|---|---|---|---|
-| Physical/nuclear | 109 | 82 (39) | 11 (4) | 11 (10) | 5 (4) |
+| Physical/nuclear | 109 | 82 (38) | 11 (4) | 11 (10) | 5 (4) |
 | Climate | 8 | 3 (1) | 4 (1) | 1 (1) | 0 (0) |
 | Biological/ecological | 8 | 5 (4) | 3 (1) | 0 (0) | 0 (0) |
 | Interdisciplinary | 8 | 0 (0) | 7 (2) | 1 (1) | 0 (0) |
