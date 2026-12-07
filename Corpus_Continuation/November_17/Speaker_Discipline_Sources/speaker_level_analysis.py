@@ -82,7 +82,7 @@ out = ['# Speaker-level analysis by discipline group', '',
        'with the code at least once, so a speaker who appears in many videos counts once. Climate and biological/ecological speakers are '
        'merged because each group is very small. No statistical tests are applied.', '',
        '- **View A, evaluative statements.** Codes on the same passage as a speaker\'s own position code (Sustainable, Conditional, '
-       'Unsustainable, Unclear). Unresolved attributions are left out. Role- and context-based attributions are still proposals for review.',
+       'Unsustainable, Unclear). Unresolved attributions are left out.',
        '- **View B, single-speaker videos.** All coded passages in videos with exactly one listed speaker, credited to that speaker.', '']
 for title, V, extra in [('View A: evaluative statements', A, A_seg), ('View B: single-speaker videos', B, B_rec)]:
     M = [(n, merge(V, gs), sum(extra[g] for g in gs)) for n, gs in COLS]

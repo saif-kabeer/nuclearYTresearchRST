@@ -82,9 +82,9 @@ The reviewed studies take two routes to reliability: an intercoder agreement sta
 - a complete audit trail, in which every code has a recorded rationale and caption timestamp;
 - written code definitions with anchor examples;
 - read-only verification of every import against the decision files;
-- a record of the method behind every speaker attribution, so that attributions that are not direct can be checked separately.
+- a record of the method behind every speaker attribution, so that the basis of every attribution can be traced.
 
-Coding was done by a single coder, so no intercoder agreement statistic is reported. This is a limitation. The audit trail is meant to offset it: every coding decision can be traced to its caption wording, timestamp and rationale, and can therefore be checked by others. The 81 attributions that rest on a role description or on context in the captions are marked as such. Each attribution is labelled by method in Position_Speaker_Attribution.csv, so results can be read with and without them.
+Coding was done by a single coder, so no intercoder agreement statistic is reported. This is a limitation. The audit trail is meant to offset it: every coding decision can be traced to its caption wording, timestamp and rationale, and can therefore be checked by others. Each attribution, including the 81 that rest on a role description or an introduction in the captions, is labelled by method in Position_Speaker_Attribution.csv.
 
 ### 3.8 Ethics and data handling
 

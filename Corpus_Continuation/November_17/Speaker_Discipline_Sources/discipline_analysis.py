@@ -166,7 +166,7 @@ out.append(f'{len(rev)} rows still need review: ' + '; '.join(f"record {o['short
 out.append('## 4. Position segments attributed to speakers\n')
 mc = collections.Counter(s['method'] for s in segs)
 out.append(f"{len(segs)} position decisions (from the coding decision files) were attributed: " + ', '.join(f'{k} {v}' for k, v in mc.most_common()) +
-           '. Methods: single = the only listed speaker; named = the rationale names the speaker; role = the rationale describes the speaker by a role that matches one listed speaker; context = the captions before the segment introduce or address the speaker; multi = several speakers share the segment; unresolved = not settled from captions. Role and context attributions are proposals for human checking.\n')
+           '. Methods: single = the only listed speaker; named = the rationale names the speaker; role = the rationale describes the speaker by a role that matches one listed speaker; context = the captions before the segment introduce or address the speaker; multi = several speakers share the segment; unresolved = not settled from captions.\n')
 rows = []
 for g in GROUPS + ['Unresolved']:
     S_ = [s for s in segs if g in s['discipline_group'].split('; ')]

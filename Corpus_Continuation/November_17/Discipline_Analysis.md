@@ -99,7 +99,7 @@ Codes overlapping position-coded segments (percentage of position segments that 
 
 ## 4. Position segments attributed to speakers
 
-270 position decisions (from the coding decision files) were attributed: named 121, role 56, single 54, context 25, unresolved 12, multi 2. Methods: single = the only listed speaker; named = the rationale names the speaker; role = the rationale describes the speaker by a role that matches one listed speaker; context = the captions before the segment introduce or address the speaker; multi = several speakers share the segment; unresolved = not settled from captions. Role and context attributions are proposals for human checking.
+270 position decisions (from the coding decision files) were attributed: named 121, role 56, single 54, context 25, unresolved 12, multi 2. Methods: single = the only listed speaker; named = the rationale names the speaker; role = the rationale describes the speaker by a role that matches one listed speaker; context = the captions before the segment introduce or address the speaker; multi = several speakers share the segment; unresolved = not settled from captions.
 
 Segments by the attributed speaker's discipline group, with the number of different speakers in brackets:
 
