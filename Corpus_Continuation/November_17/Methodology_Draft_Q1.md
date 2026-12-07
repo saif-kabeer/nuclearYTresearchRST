@@ -43,7 +43,7 @@ Each person was assigned one discipline group: Physical/nuclear, Climate, Biolog
 
 ### 3.4 Coding frame
 
-The coding frame was built deductively from the research questions and the literature, and then refined inductively during a pilot. This combined approach is standard in the studies reviewed (Drexler et al., 2022; Müller & Kruse, 2021; Nowack et al., 2025; Sabbe & Parotte, 2026). The frame has five main categories and 32 subcategories:
+The coding frame was built deductively from the research questions and the literature, and then refined inductively during a pilot. This combined approach is standard in the studies reviewed (Drexler et al., 2022; Müller & Kruse, 2021; Nowack et al., 2025; Sabbe & Parotte, 2026). The frame has five main categories and 32 subcategories (Figure 2):
 
 | Main category | Subcategories | Source |
 |---|---|---|
@@ -57,6 +57,10 @@ Each subcategory has a written definition, inclusion and exclusion rules, and an
 
 - A position code is assigned only when a speaker gives an explicit overall evaluation of nuclear power. A favourable or critical remark about one dimension, such as cost, is coded under that dimension and receives no position code.
 - A legitimation code is assigned only when the strategy works as a justification in context. An expert's name mentioned in passing is not coded as authorization.
+
+![Figure 2](../../Journal_Figures/Figure2_coding_frame.png)
+
+**Figure 2. Coding frame.** Each coded passage is one evaluative or justificatory claim by one speaker and can carry codes from several categories. Colours mark the five main categories and match the later figures; the four positions use the colours of Figures 5 and 6. The decision rules for legitimation and position codes are given at the foot.
 
 ### 3.5 Coding unit and procedure
 

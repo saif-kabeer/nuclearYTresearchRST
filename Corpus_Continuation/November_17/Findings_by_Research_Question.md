@@ -49,7 +49,7 @@ Unit: people. View A covers evaluative statements and View B single-speaker vide
 **Finding 1.2. Climate and ecological speakers refer to justice more often, but they are eight people.**
 - All 8 tie their judgement to low-carbon electricity.
 - 3 of the 8 refer to justice, against 9 of 52 physical/nuclear speakers.
-- At video level the contrast is wider (Figure 2). Biodiversity appears in 11 of the 17 videos with a climate or ecological speaker (65%), against 63 of 208 videos with a physical/nuclear speaker (30%). Water and resource use appears in 13 of 17 (76%) against 98 of 208 (47%).
+- At video level the contrast is wider (Figure 3). Biodiversity appears in 11 of the 17 videos with a climate or ecological speaker (65%), against 63 of 208 videos with a physical/nuclear speaker (30%). Water and resource use appears in 13 of 17 (76%) against 98 of 208 (47%).
 - These video-level counts include codes from hosts and co-speakers. They do not show that the climate or ecological scientist raised the topic.
 
 **Finding 1.3. The interdisciplinary pattern is the pattern of three people.**
@@ -61,9 +61,9 @@ Unit: people. View A covers evaluative statements and View B single-speaker vide
 - On evaluative passages, economic viability is the most frequent dimension (17 of 21 speakers, 81%). It comes ahead of low-carbon electricity (15, 71%), justice (10, 48%) and reliability (9, 43%).
 - In their single-speaker videos, low-carbon electricity appears for 8 of 18 speakers (44%), against 33 of 43 physical/nuclear speakers (77%).
 
-![Figure 2](../../Journal_Figures/Figure2_codes_by_group.png)
+![Figure 3](../../Journal_Figures/Figure3_codes_by_group.png)
 
-**Figure 2. Codes by scientist group (video level).** Bars give the share of videos with at least one speaker from the group that contain the code at least once. The black tick gives the same share across all 300 videos. Percentages are printed where the group differs from the corpus by 10 points or more. A video counts in every group present among its speakers, so a code may come from any speaker in the video, including a host.
+**Figure 3. Codes by scientist group (video level).** Bars give the share of videos with at least one speaker from the group that contain the code at least once. The black tick gives the same share across all 300 videos. Percentages are printed where the group differs from the corpus by 10 points or more. A video counts in every group present among its speakers, so a code may come from any speaker in the video, including a host.
 
 **Interpretation.** The groups differ less in whether a dimension is mentioned than in which dimensions accompany their judgements. Physical/nuclear speakers evaluate the plant and its electricity. On evaluative passages, climate and ecological speakers more often refer to justice (3 of 8), the interdisciplinary speakers to waste, justice and security (2 of 3 each), and other-field speakers to cost. Ecosystems are more frequent only at video level, where a host or co-speaker may have raised them. At speaker level, 2 of 8 climate and ecological speakers refer to biodiversity, against 12 of 52 physical/nuclear speakers. This is consistent with the expectation, from the epistemic-cultures perspective, that fields define their object of assessment differently. With groups of three to eight people, it cannot be read as a property of those fields.
 
@@ -96,15 +96,15 @@ The climate or bio/eco column gives counts only, because n = 4.
 - No interdisciplinary speaker has a single-speaker video. At video level, published studies and uncertainty each appear in 7 of their 8 videos, which includes codes from co-speakers.
 
 **Finding 2.3. Evidence type differs by position (segment level).**
-- Counted over position segments (Figure 3), Sustainable segments more often overlap with models and scenarios (30 of 165, 18%, against 3 of 61 Unsustainable segments, 5%).
+- Counted over position segments (Figure 4), Sustainable segments more often overlap with models and scenarios (30 of 165, 18%, against 3 of 61 Unsustainable segments, 5%).
 - They also more often overlap with published studies (36, 22%, against 6, 10%) and empirical observations (21, 13%, against 3, 5%).
 - Unsustainable segments more often overlap with uncertainty and limitations (7 of 61, 11%, against 8 of 165, 5%).
 - Conditional segments overlap with published studies in 8 of 33 (24%), against 36 of 165 Sustainable (22%) and 6 of 61 Unsustainable segments (10%). They overlap with models and scenarios in 7 of 33 (21%), against 18% and 5%, and with uncertainty and limitations in 7 of 33 (21%), against 11% of Unsustainable and 5% of Sustainable segments.
 - These are counts of passages, and one speaker can supply several.
 
-![Figure 3](../../Journal_Figures/Figure3_evidence_by_position.png)
+![Figure 4](../../Journal_Figures/Figure4_evidence_by_position.png)
 
-**Figure 3. Evidence codes on position passages (segment level).** Share of position segments that overlap each evidence code at least once.
+**Figure 4. Evidence codes on position passages (segment level).** Share of position segments that overlap each evidence code at least once.
 - S, Sustainable (n = 165); C, Conditional (n = 33); U, Unsustainable (n = 61); M, Unclear or mixed (n = 10, hollow marker).
 - The line spans the lowest to the highest of S, C and U.
 
@@ -163,7 +163,7 @@ Unit: position decisions (270 in all). A statement shared by two speakers counts
 | Unresolved | 12 | 5 | 3 | 4 | 0 |
 
 **Finding 4.1. Physical/nuclear scientists mostly evaluate nuclear power as sustainable, and a few of them supply much of that pattern.**
-- 84 of their 111 position statements (76%) are Sustainable, from 39 different people (Figure 4).
+- 84 of their 111 position statements (76%) are Sustainable, from 39 different people (Figure 5).
 - Four people make 29 of the 84: Tim Gregory (10), Anil Kakodkar (7), Kathryn Huff (6) and Tyler Folse (6). Tyler Folse also appears in 41 of the 300 videos.
 - The 11 Unsustainable statements come from four people. Two of them, Arjun Makhijani (5) and Amory Lovins (4), make 9.
 
@@ -206,16 +206,16 @@ These results describe individuals, not disciplines.
 - Their 47 statements include 26 Sustainable (10 people), 10 Conditional (9), 9 Unsustainable (5) and 2 Unclear or mixed.
 - Gordon Edwards (3), Paul Dorfman (2) and Tracy Glynn (2) make 7 of the 9 Unsustainable statements.
 
-![Figure 4](../../Journal_Figures/Figure4_positions_by_scientist.png)
+![Figure 5](../../Journal_Figures/Figure5_positions_by_scientist.png)
 
-**Figure 4. Positions of each scientist (speaker level).** One row per person (84 scientists whose field is stated in a video or verified by an external profile), grouped by field; one dot per attributed position statement. Role is the role stated in the video, not the field. Speakers with no stated field (57 people, 75 statements) and 12 statements with no resolved speaker are not shown.
+**Figure 5. Positions of each scientist (speaker level).** One row per person (84 scientists whose field is stated in a video or verified by an external profile), grouped by field; one dot per attributed position statement. Role is the role stated in the video, not the field. Speakers with no stated field (57 people, 75 statements) and 12 statements with no resolved speaker are not shown.
 
 **Finding 4.5. Conditional positions are spread thinly.**
 - The 11 physical/nuclear Conditional statements come from 10 different speakers.
 - At segment level, Conditional segments most often overlap with economic viability (22 of 33), safety and health (15), radioactive waste (9) and uncertainty (7).
 
 **Finding 4.6. Positions also vary by institutional role, and role and discipline overlap.**
-- Of the 256 statements with one attributed speaker (Figure 5):
+- Of the 256 statements with one attributed speaker (Figure 6):
   - all 21 by officials and regulators are Sustainable, as are 22 of 26 by engineers and 21 of 24 by industry speakers;
   - academics are divided (31 Sustainable, 12 Conditional, 22 Unsustainable, 7 Unclear);
   - advocates are mostly critical (10 Sustainable, 2 Conditional, 18 Unsustainable);
@@ -223,9 +223,9 @@ These results describe individuals, not disciplines.
 - Within the physical/nuclear group the same split appears. Officials (14 of 14 statements), industry speakers (14 of 14) and engineers (18 of 20) are Sustainable. The 11 Unsustainable statements come from people speaking as a policy analyst (Makhijani), academics (Lovins, Lund) and an advocate (Lyman).
 - These are distributions of statements. No test compares role with discipline, and speakers who make several statements are not weighted.
 
-![Figure 5](../../Journal_Figures/Figure5_positions_by_role.png)
+![Figure 6](../../Journal_Figures/Figure6_positions_by_role.png)
 
-**Figure 5. Positions by speaker role (statement level).** 256 position statements with one attributed speaker; counts are printed inside segments where space allows. Role is the role stated in the video, not the field. Twelve unresolved and two shared statements are excluded.
+**Figure 6. Positions by speaker role (statement level).** 256 position statements with one attributed speaker; counts are printed inside segments where space allows. Role is the role stated in the video, not the field. Twelve unresolved and two shared statements are excluded.
 
 ### Answer to RQ4
 
@@ -255,7 +255,7 @@ For science communication, this suggests that the low-carbon premise alone does 
 ## Limitations
 
 1. **Small groups.** The climate, biological/ecological and interdisciplinary groups have five to nine people each, and only three to five of them make a position statement. No statistical tests were run.
-2. **Repeated speakers.** Tyler Folse appears in 41 videos and Kyle Hill in 12. Speaker-level results (Tables 1 to 3, the bracketed numbers in Table 4, and Figure 4) should take precedence over segment counts.
+2. **Repeated speakers.** Tyler Folse appears in 41 videos and Kyle Hill in 12. Speaker-level results (Tables 1 to 3, the bracketed numbers in Table 4, and Figure 5) should take precedence over segment counts.
 3. **Format and length.** Videos of more than 10,000 words contribute 59% of position segments.
 4. **Units.**
    - Tables 1 to 3 count people, Table 4 counts position decisions, and Findings 2.3, 3.2 to 3.4, 4.2 and 4.5 count position segments.
