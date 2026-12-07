@@ -41,6 +41,8 @@ Unit: people. View A covers evaluative statements and View B single-speaker vide
 | Justice and intergenerational impacts | 9 (17%) | 17 (40%) | 3 (38%) | 2 (67%) | 10 (48%) | 9 (50%) |
 | Radioactive waste | 7 (13%) | 24 (56%) | 1 (12%) | 2 (67%) | 5 (24%) | 7 (39%) |
 
+Note. Other field covers speakers with a stated science, engineering or research qualification outside the physical/nuclear, climate, biological/ecological and interdisciplinary groups. View A (21): engineering 9 (mechanical, electrical, materials, mining, civil and environmental, power grid, energy conversion, energy transition); energy and policy research 3; earth sciences 2 (geology, geophysics); medicine 2; social science 2 (sociology of technology, environment and society); mathematics 1; physics 1; philosophy of technology and science 1. View B (18): engineering 8 (mechanical, electrical, materials, structural, civil and environmental, energy conversion); earth sciences 5 (geology, geoscience, geophysics, environmental geoscience); chemistry and materials research 2; medicine 1; energy systems research 1; physics 1.
+
 **Finding 1.1. Physical/nuclear speakers tie their judgements to low-carbon supply.**
 - On their evaluative passages, 41 of 52 physical/nuclear speakers (79%) refer to low-carbon electricity, 28 (54%) to economics and 23 (44%) to reliability.
 - Only 7 (13%) refer to waste and 9 (17%) to justice.
