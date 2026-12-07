@@ -88,3 +88,27 @@ The six re-screen exceptions the audit lists (321, 339, 343, 377, 386, 438) all 
   - Humboldt (Ialenti), StarTalk and Illinois (Huff), and ANS (Folse) all load and support the stated credentials.
   - ANS does not name Folse's channel. His link to these videos rests on the earlier verified profile SP001.
   - The webinar description for record 332 could not be read.
+
+## Live copies updated and read back (7 Dec 2026)
+
+- **Google Doc:**
+  - 36 prose edits; table cells in Tables 1 to 4 and the Finding 4.5 table; four unit lines; new caveat 5 (Units).
+  - Read back: matches `Methodology_Draft_Q1.md` and `Findings_by_Research_Question.md`.
+- **Google Sheet:**
+  - Final corpus tab, columns H to K (scientists, groups, verification, profile URLs) for 290 rows, and the apostrophe titles of records 26, 80 and 386.
+  - Summary now labels 15,644 as the saved inventory and adds 15,240 analysed codings.
+  - Read back: all 300 × 14 cells equal `Final_Corpus_300.csv`.
+- **Figma (Final 300 page):**
+  - Poster: counts, position bars and overlap bars.
+  - Dot plot:
+    - Laufer and Barnes added.
+    - Edwards and Dorfman dots added.
+    - Sanchez labelled "Advocate · record 117".
+    - Video counts updated.
+  - Groups chart: bars, ticks and gap labels.
+  - Heatmap: recoloured from analytic codings with the same √ scale.
+  - Network: nodes, links and labels.
+  - Funnel: "2,436 outside the initial screening; some were considered for replacements".
+  - Profile: labelled as the saved inventory.
+  - Evidence and role charts: no values changed.
+  - Read back: no stale values, no text under 13 px, no overflow.

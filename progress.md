@@ -15,6 +15,23 @@
 - **Check the loader:** `python3 Speaker_Discipline_Sources/effective_stream.py`.
 - **Archived:** the 280-document project (`Nuclear_Sustainability_Continuation.mqda`), `HANDOFF_CURRENT.md` (122-document practice copy) and `MAXQDA_Analysis_Exports/` (before the rebuild). The entries below record the sequence of work and keep their own scope.
 
+## 7 December 2026: audit fixes (branch `audit-fixes`)
+
+- **Fixes:**
+  - `effective_stream.py` now reads the first batch and joins records by video ID.
+  - Batch 106 replaces batches 92 to 96 for records 316 to 320.
+  - The 404 keyword-only codings are left out. The other 1,073 keyword codings are pieces of contextual passages and stay.
+  - Speakers are kept paired per statement (`Statement_Speakers.csv`), and each person has one canonical group.
+  - New final eligibility manifest, evidence ledger and review queues; credential URLs backfilled.
+- **Checkpoint:** View B is now physical/nuclear 43 people in 104 videos and other field 18 in 26.
+- **Live copies:** the Doc, the Sheet and Figma were updated and read back.
+- **Details:** `Corpus_Continuation/November_17/Audit_Fix_Report.md`.
+- **Open:**
+  - The five claimants in `Eligibility_Final_Review.csv`.
+  - Verma in record 332 is linked by name only.
+  - 53 credential URLs to recheck (`Credential_Review.csv`).
+  - The 13 role-matched claimants are for the researcher to confirm.
+
 ## Earlier log
 
 Updated 30 November 2026, Asia/Dhaka.

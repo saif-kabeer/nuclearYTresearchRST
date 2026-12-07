@@ -58,6 +58,13 @@ AUDIO = {'1': 'Audio checked 7 Dec 2026: supports the sequence of resource-durat
          '360': 'Audio checked 7 Dec 2026: 3:36-4:19 supports B25; the transcript garbles the mortality unit. Check before quoting.'}
 
 
+def carried_url(o):
+    """Profile URL from the record where a carried field was verified."""
+    if o['canonical_basis'] == 'this video': return ''
+    src = o['canonical_basis'].rsplit(' ', 1)[-1]
+    return next((x['profile_url'] for x in spk[src] if x['person_key'] == o['person_key'] and x['profile_url']), '')
+
+
 def num(c):
     m = re.fullmatch(r'([A-Z])(\d+)', c or '')
     return (m[1], int(m[2])) if m else None
@@ -133,8 +140,9 @@ for r in sorted(project, key=int):
         for o in os_:
             ledger.append(dict(shortlist_no=r, video_id=vid, role=role, cue=cue if role == 'claimant' else '', person_key=o['person_key'],
                                canonical_name=canonical(o), name_as_captioned=o['speaker_entry'], group=o['canonical_group'],
-                               evidence_in_video=o['discipline_group'], confidence=o['confidence'],
-                               credential_url=CREDENTIAL.get((r, o['person_key'])) or o['profile_url'],
+                               evidence_in_video=o['discipline_group'],
+                               confidence=o['confidence'] if o['canonical_basis'] == 'this video' else o['canonical_basis'].capitalize(),
+                               credential_url=CREDENTIAL.get((r, o['person_key'])) or o['profile_url'] or carried_url(o),
                                video_link=VIDEO_SOURCE.get((r, o['person_key'])) or o['video_link'] or o['basis'],
                                degree_or_role=o['degree_or_role'] or o['field_evidence']))
     if flags: review.append(dict(shortlist_no=r, video_id=vid, cue=cue, issue='; '.join(flags)))
