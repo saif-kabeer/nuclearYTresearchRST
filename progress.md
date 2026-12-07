@@ -42,6 +42,24 @@
 - For submission, export each frame from Figma as PDF or PNG at 3x. The PNGs here are 254 dpi at 174 mm.
 - The network chart is not in the journal set, because its labels cannot reach 8 pt at 174 mm.
 
+## 7 December 2026: manuscript revision for submission
+
+- **Methods and findings revised** in the markdown files and the Google Doc; the research questions are unchanged.
+- **Findings:**
+  - Every result is labelled as people, videos or position segments, with counts before percentages for groups under 25.
+  - The RQ4 answer is given directly and narrowed.
+  - The low-carbon finding is now Finding 4.2, with two quotations from stored caption text (records 450 and 127).
+  - A discussion and conclusion section is added.
+- **Methods:**
+  - The record for the first 508 screened videos has no reproducible selection rule; this is now stated.
+  - Assessed videos have a median length of 9.8 minutes, against 2.4 for the rest.
+  - The single-coder checks are described with their limits.
+- **New numbers** (computed from existing files):
+  - per-speaker counts for Tables 1 to 3;
+  - low-carbon co-occurrence within Sustainable (115) and Unsustainable (40) segments;
+  - contributor concentration;
+  - role by discipline within the physical/nuclear group.
+
 ## Earlier log
 
 Updated 30 November 2026, Asia/Dhaka.
