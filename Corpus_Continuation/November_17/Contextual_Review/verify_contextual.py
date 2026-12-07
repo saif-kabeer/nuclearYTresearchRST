@@ -23,7 +23,7 @@ def read_project(path):
         assignments = Counter(
             (' '.join(documents[document].split()), codes[code], start, end)  # MAXQDA collapses repeated spaces in document names
             for document, code, start, end in connection.execute(
-                'SELECT TextID,WordID,SegPos1X,SegPos2X FROM Codings WHERE ID NOT IN (SELECT RowID FROM undo_Marker WHERE TopicID=10 AND FieldID=0 AND Exist=0)'
+                'SELECT TextID,WordID,SegPos1X,SegPos2X FROM (SELECT *, max(TID) FROM Codings GROUP BY ID) WHERE ID NOT IN (SELECT RowID FROM undo_Marker WHERE TopicID=10 AND FieldID=0 AND Exist=0)'
             )
         )
     connection.close()

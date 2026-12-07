@@ -8,25 +8,25 @@ A document counts in a group if at least one speaker in it belongs to that group
 
 | Group | Documents | With any position | Sustainable | Unsustainable | Conditional sustainability | Unclear or mixed |
 |---|---|---|---|---|---|---|
-| Physical/nuclear | 172 | 70 | 53 | 7 | 12 | 5 |
-| Climate | 9 | 6 | 2 | 4 | 1 | 1 |
-| Biological/ecological | 5 | 4 | 3 | 1 | 0 | 0 |
-| Interdisciplinary | 7 | 4 | 1 | 4 | 0 | 0 |
-| Other field | 74 | 30 | 16 | 7 | 8 | 3 |
+| Physical/nuclear | 208 | 82 | 62 | 12 | 14 | 5 |
+| Climate | 11 | 7 | 3 | 4 | 1 | 1 |
+| Biological/ecological | 6 | 5 | 4 | 1 | 0 | 0 |
+| Interdisciplinary | 8 | 5 | 2 | 4 | 1 | 0 |
+| Other field | 85 | 34 | 18 | 7 | 11 | 3 |
 | Non-science field | 2 | 2 | 1 | 0 | 1 | 1 |
-| Field not stated | 125 | 72 | 46 | 18 | 13 | 5 |
-| All documents | 249 | 107 | 71 | 21 | 20 | 8 |
+| Field not stated | 159 | 89 | 60 | 21 | 19 | 5 |
+| All documents | 300 | 126 | 85 | 26 | 26 | 8 |
 
 By `scientist_groups_present` (the MAXQDA document variable):
 
 | scientist_groups_present | Documents | With any position | Sustainable | Unsustainable | Conditional sustainability | Unclear or mixed |
 |---|---|---|---|---|---|---|
-| Physical/nuclear | 156 | 64 | 49 | 6 | 11 | 4 |
-| Other field | 58 | 24 | 13 | 5 | 7 | 2 |
+| Physical/nuclear | 192 | 76 | 58 | 11 | 13 | 4 |
+| Other field | 69 | 28 | 15 | 5 | 10 | 2 |
 | Physical/nuclear; Other field | 14 | 5 | 3 | 1 | 1 | 1 |
-| Interdisciplinary | 6 | 4 | 1 | 4 | 0 | 0 |
-| Climate | 6 | 4 | 1 | 3 | 1 | 1 |
-| Biological/ecological | 5 | 4 | 3 | 1 | 0 | 0 |
+| Climate | 8 | 5 | 2 | 3 | 1 | 1 |
+| Interdisciplinary | 7 | 5 | 2 | 4 | 1 | 0 |
+| Biological/ecological | 6 | 5 | 4 | 1 | 0 | 0 |
 | Climate; Other field | 2 | 1 | 0 | 1 | 0 | 0 |
 | Physical/nuclear; Interdisciplinary | 1 | 0 | 0 | 0 | 0 | 0 |
 | Physical/nuclear; Climate | 1 | 1 | 1 | 0 | 0 | 0 |
@@ -35,84 +35,84 @@ By `scientist_groups_present` (the MAXQDA document variable):
 
 Percentage of documents in each group that contain the code at least once.
 
-| Code | Physical/nuclear (n=172) | Climate or Biological/ecological (n=14) | Interdisciplinary (n=7) | Other field (n=74) |
+| Code | Physical/nuclear (n=208) | Climate or Biological/ecological (n=17) | Interdisciplinary (n=8) | Other field (n=85) |
 |---|---|---|---|---|
-| Authorization | 72% | 93% | 100% | 82% |
-| Biodiversity and ecosystems | 30% | 79% | 86% | 36% |
-| Economic viability | 76% | 79% | 100% | 84% |
-| Empirical observations and experiments | 55% | 43% | 71% | 64% |
-| Energy security and resilience | 61% | 64% | 100% | 69% |
-| Justice and intergenerational impacts | 47% | 71% | 100% | 58% |
-| Low-carbon electricity | 66% | 93% | 100% | 72% |
-| Models and scenarios | 55% | 71% | 57% | 55% |
-| Moral evaluation | 34% | 79% | 71% | 43% |
-| Mythopoesis | 40% | 71% | 43% | 45% |
-| Professional experience | 47% | 43% | 57% | 49% |
-| Published studies and assessments | 55% | 64% | 100% | 73% |
-| Radioactive waste | 60% | 50% | 100% | 70% |
-| Rationalization | 66% | 71% | 43% | 69% |
-| Reliability | 51% | 86% | 57% | 61% |
-| Safety and health | 86% | 79% | 100% | 86% |
-| Standards of evidence and disciplinary boundaries | 59% | 57% | 43% | 61% |
-| Statistics and quantitative comparisons | 80% | 93% | 100% | 86% |
-| Uncertainty and limitations | 66% | 71% | 86% | 72% |
-| Water and resource use | 51% | 93% | 86% | 69% |
+| Authorization | 66% | 88% | 100% | 78% |
+| Biodiversity and ecosystems | 30% | 65% | 88% | 33% |
+| Economic viability | 76% | 76% | 100% | 84% |
+| Empirical observations and experiments | 53% | 47% | 75% | 61% |
+| Energy security and resilience | 61% | 65% | 100% | 62% |
+| Justice and intergenerational impacts | 50% | 71% | 100% | 52% |
+| Low-carbon electricity | 67% | 94% | 100% | 69% |
+| Models and scenarios | 49% | 65% | 50% | 54% |
+| Moral evaluation | 31% | 71% | 75% | 41% |
+| Mythopoesis | 36% | 59% | 50% | 42% |
+| Professional experience | 42% | 41% | 62% | 45% |
+| Published studies and assessments | 50% | 53% | 88% | 74% |
+| Radioactive waste | 58% | 53% | 100% | 67% |
+| Rationalization | 72% | 76% | 50% | 69% |
+| Reliability | 54% | 88% | 62% | 59% |
+| Safety and health | 86% | 76% | 88% | 84% |
+| Standards of evidence and disciplinary boundaries | 52% | 47% | 38% | 60% |
+| Statistics and quantitative comparisons | 80% | 94% | 100% | 87% |
+| Uncertainty and limitations | 61% | 71% | 88% | 68% |
+| Water and resource use | 51% | 76% | 88% | 64% |
 
 Codes overlapping position-coded segments (percentage of position segments that overlap the code at least once):
 
-| Code | Sustainable (n=141) | Unsustainable (n=52) | Conditional sustainability (n=25) | Unclear or mixed (n=10) |
+| Code | Sustainable (n=165) | Unsustainable (n=61) | Conditional sustainability (n=33) | Unclear or mixed (n=10) |
 |---|---|---|---|---|
-| Authorization | 32% | 31% | 36% | 10% |
+| Authorization | 29% | 30% | 30% | 10% |
 | Biodiversity and ecosystems | 16% | 10% | 0% | 10% |
-| Economic viability | 46% | 56% | 68% | 30% |
-| Empirical observations and experiments | 14% | 4% | 4% | 10% |
-| Energy security and resilience | 29% | 29% | 20% | 10% |
-| Justice and intergenerational impacts | 22% | 33% | 8% | 10% |
-| Low-carbon electricity | 72% | 73% | 48% | 70% |
-| Models and scenarios | 21% | 6% | 20% | 0% |
-| Moral evaluation | 12% | 17% | 8% | 10% |
-| Mythopoesis | 12% | 4% | 16% | 0% |
-| Professional experience | 4% | 6% | 0% | 0% |
-| Published studies and assessments | 23% | 12% | 24% | 10% |
-| Radioactive waste | 12% | 35% | 36% | 30% |
-| Rationalization | 14% | 13% | 16% | 70% |
-| Reliability | 44% | 8% | 20% | 10% |
-| Safety and health | 27% | 25% | 56% | 50% |
-| Standards of evidence and disciplinary boundaries | 13% | 12% | 4% | 20% |
-| Statistics and quantitative comparisons | 26% | 25% | 16% | 30% |
-| Uncertainty and limitations | 6% | 13% | 28% | 20% |
-| Water and resource use | 25% | 27% | 16% | 20% |
+| Economic viability | 43% | 57% | 67% | 30% |
+| Empirical observations and experiments | 13% | 5% | 3% | 10% |
+| Energy security and resilience | 27% | 30% | 15% | 10% |
+| Justice and intergenerational impacts | 24% | 30% | 9% | 10% |
+| Low-carbon electricity | 71% | 69% | 55% | 70% |
+| Models and scenarios | 18% | 5% | 21% | 0% |
+| Moral evaluation | 11% | 16% | 6% | 10% |
+| Mythopoesis | 10% | 3% | 12% | 0% |
+| Professional experience | 4% | 5% | 3% | 0% |
+| Published studies and assessments | 22% | 10% | 24% | 10% |
+| Radioactive waste | 13% | 36% | 30% | 30% |
+| Rationalization | 15% | 16% | 18% | 70% |
+| Reliability | 41% | 7% | 18% | 10% |
+| Safety and health | 27% | 26% | 48% | 50% |
+| Standards of evidence and disciplinary boundaries | 12% | 10% | 3% | 20% |
+| Statistics and quantitative comparisons | 27% | 30% | 12% | 30% |
+| Uncertainty and limitations | 5% | 11% | 21% | 20% |
+| Water and resource use | 25% | 30% | 12% | 20% |
 
 ## 3. Speaker discipline review
 
 | Group | Unique persons | Records |
 |---|---|---|
-| Physical/nuclear | 106 | 175 |
-| Climate | 7 | 9 |
-| Biological/ecological | 7 | 5 |
-| Interdisciplinary | 4 | 7 |
-| Other field | 70 | 77 |
+| Physical/nuclear | 119 | 211 |
+| Climate | 9 | 11 |
+| Biological/ecological | 8 | 6 |
+| Interdisciplinary | 4 | 8 |
+| Other field | 72 | 88 |
 | Non-science field | 12 | 9 |
-| Field not stated | 325 | 195 |
+| Field not stated | 436 | 229 |
 
 0 rows still need review: .
 
 ## 4. Position segments attributed to speakers
 
-232 position decisions (from the coding decision files) were attributed: named 85, role 55, single 54, context 25, unresolved 11, multi 2. Methods: single = the only listed speaker; named = the rationale names the speaker; role = the rationale describes the speaker by a role that matches one listed speaker; context = the captions before the segment introduce or address the speaker; multi = several speakers share the segment; unresolved = not settled from captions. Role and context attributions are proposals for human checking.
+273 position decisions (from the coding decision files) were attributed: named 121, single 57, role 56, context 25, unresolved 12, multi 2. Methods: single = the only listed speaker; named = the rationale names the speaker; role = the rationale describes the speaker by a role that matches one listed speaker; context = the captions before the segment introduce or address the speaker; multi = several speakers share the segment; unresolved = not settled from captions. Role and context attributions are proposals for human checking.
 
 Segments by the attributed speaker's discipline group, with the number of different speakers in brackets:
 
 | Speaker group | Segments | Sustainable | Unsustainable | Conditional sustainability | Unclear or mixed |
 |---|---|---|---|---|---|
-| Physical/nuclear | 104 | 78 (36) | 8 (4) | 12 (10) | 6 (4) |
+| Physical/nuclear | 112 | 83 (39) | 11 (4) | 12 (10) | 6 (4) |
 | Climate | 8 | 3 (1) | 4 (1) | 1 (1) | 0 (0) |
-| Biological/ecological | 6 | 3 (3) | 3 (1) | 0 (0) | 0 (0) |
-| Interdisciplinary | 7 | 0 (0) | 7 (2) | 0 (0) | 0 (0) |
-| Other field | 39 | 24 (10) | 7 (5) | 6 (6) | 2 (2) |
+| Biological/ecological | 8 | 5 (4) | 3 (1) | 0 (0) | 0 (0) |
+| Interdisciplinary | 8 | 0 (0) | 7 (2) | 1 (1) | 0 (0) |
+| Other field | 44 | 26 (11) | 7 (5) | 9 (8) | 2 (2) |
 | Non-science field | 2 | 1 (1) | 0 (0) | 1 (1) | 0 (0) |
-| Field not stated | 56 | 31 (26) | 18 (13) | 4 (4) | 3 (2) |
-| Unresolved | 11 | 5 (0) | 4 (0) | 2 (0) | 0 (0) |
+| Field not stated | 80 | 46 (38) | 24 (16) | 7 (7) | 3 (2) |
+| Unresolved | 12 | 5 (0) | 4 (0) | 3 (0) | 0 (0) |
 
 Segments attributed to speakers in the scientist groups:
 
@@ -282,5 +282,21 @@ Segments attributed to speakers in the scientist groups:
 | 336 | B68 | Conditional sustainability | Martin King | Physical/nuclear | named |
 | 345 | B16 | Conditional sustainability | Kyle Hill | Other field | named |
 | 346 | B16 | Sustainable | Kyle Hill | Other field | single |
+| 374 | B1 | Unsustainable | Unnamed speaker | Physical/nuclear | single |
+| 374 | B6 | Unsustainable | Unnamed speaker | Physical/nuclear | single |
+| 378 | B11 | Unsustainable | Unnamed speaker | Physical/nuclear | single |
+| 383 | B12 | Sustainable | Mark Nelson | Physical/nuclear | named |
+| 385 | B6 | Sustainable | joanne lackenby | Physical/nuclear | named |
+| 387 | B3 | Sustainable | Brett coogleness (captions; description Bret Kugelmass) | Other field | named |
+| 387 | B12 | Conditional sustainability | Brett coogleness (captions; description Bret Kugelmass) | Other field | named |
+| 387 | B14 | Conditional sustainability | Brett coogleness (captions; description Bret Kugelmass) | Other field | named |
+| 388 | B30 | Sustainable | Maria Corsnik (captions; description Maria Korsnick) | Physical/nuclear | named |
+| 391 | B2 | Sustainable | Aiden Morrison | Other field | named |
+| 392 | B4 | Conditional sustainability | Aiden Morrison | Other field | named |
+| 396 | B47 | Conditional sustainability | Jessica lovering (captions; Jessica Lovering) | Interdisciplinary | named |
+| 413 | B59 | Sustainable | Larkin Mosscrop | Biological/ecological | named |
+| 413 | B75 | Sustainable | Larkin Mosscrop | Biological/ecological | named |
+| 416 | B105 | Sustainable | Sama Bilbao Leon (captions) | Physical/nuclear | named |
+| 450 | B11 | Sustainable | Philip Holt (captions; also Philip Halt in B7 and Mr. Holtz in B112) | Physical/nuclear | named |
 
 Decision rows and MAXQDA position codings differ for these record and code pairs (decision rows, codings), usually because adjacent decisions were merged into one coding or a coding came from an earlier route: 66 Sustainable (6, 4); 127 Unsustainable (1, 2); 318 Unclear or mixed (2, 1); 318 Sustainable (2, 1); 319 Conditional sustainability (2, 1).

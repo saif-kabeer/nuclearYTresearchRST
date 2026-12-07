@@ -93,7 +93,7 @@ if __name__ == '__main__':
     connection = sqlite3.connect((root / 'Nuclear_Sustainability_Scientists_300.mqda').as_uri() + '?mode=ro&immutable=1', uri=True)
     names = dict(connection.execute('SELECT ID,Name FROM Texts'))
     matched = mismatched = 0
-    for document, start, end, length, preview in connection.execute('SELECT TextID,SegPos1X,SegPos2X,Area,Preview FROM Codings WHERE ID NOT IN (SELECT RowID FROM undo_Marker WHERE TopicID=10 AND FieldID=0 AND Exist=0)'):
+    for document, start, end, length, preview in connection.execute('SELECT TextID,SegPos1X,SegPos2X,Area,Preview FROM (SELECT *, max(TID) FROM Codings GROUP BY ID) WHERE ID NOT IN (SELECT RowID FROM undo_Marker WHERE TopicID=10 AND FieldID=0 AND Exist=0)'):
         text = texts.get(names.get(document))
         if text is None:
             continue

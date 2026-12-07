@@ -402,3 +402,9 @@ The 300-document corpus was coded before the protocol's full-review and speaker-
   - `verify_contextual.py`: 300 documents, 15,644 assignments, all 1,680 new assignments equal to the native batch, all code text verified, no whitespace trimming. Document sizes outside the batch are unchanged.
   - The 74 replacement rows in `Contextual_Review_Status.csv` and `corpus_status.csv` now show their MAXQDA document, assignment count and batch.
   - The corpus is complete: 226 original eligible videos and 74 replacements, each with a verified scientist.
+- **Document variables for the final 300 (7 December 2026).**
+  - The 103 documents that sat outside any document group were moved into a new group, "Group 7", because MAXQDA's variable import does not update documents outside a group.
+  - Moving them made MAXQDA store a second copy of each of their 5,557 codings under a new TID. The coding scripts (`discipline_analysis.py`, `original_text.py`, `build_contextual.py`, `update_review_status.py`, `verify_contextual.py`) now read only the latest copy of each coding. Distinct codings: 15,644.
+  - `Discipline_Document_Variables.xlsx` (now with `spk_non_science_field`) was imported. Read-only check after closing the project: all 2,400 values (300 documents x 8 variables) match the file.
+  - Six batch-110 position passages were given speaker attributions in `position_attribution.txt` (caption spellings differ from the names in the rationales; one turn is unmarked and stays unresolved).
+  - `Discipline_Analysis.md` and `Speaker_Level_Analysis.md` regenerated for the 300-document project.

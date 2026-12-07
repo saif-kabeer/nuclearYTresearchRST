@@ -12,7 +12,7 @@ c = sqlite3.connect(P.as_uri() + '?mode=ro&immutable=1', uri=True)
 docs = {i: n for i, _, n in c.execute('SELECT ID,TID,Name FROM Texts ORDER BY TID')}
 codes = {i: n for i, _, n in c.execute('SELECT ID,TID,Name FROM Codewords ORDER BY TID')}
 cod = [(docs[t], codes[w], a, b) for t, w, a, b in c.execute(
-    'SELECT TextID,WordID,SegPos1X,SegPos2X FROM Codings WHERE ID NOT IN '
+    'SELECT TextID,WordID,SegPos1X,SegPos2X FROM (SELECT *, max(TID) FROM Codings GROUP BY ID) WHERE ID NOT IN '
     '(SELECT RowID FROM undo_Marker WHERE TopicID=10 AND FieldID=0 AND Exist=0)')]
 docgroup = {}
 for n, g in c.execute('SELECT t.Name, g.Name FROM (SELECT ID,GroupID,Name,max(TID) FROM Texts GROUP BY ID) t '

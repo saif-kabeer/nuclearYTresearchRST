@@ -113,3 +113,9 @@
 311|B54|1|named|Sovakool (caption wording)
 311|B56|1|named|Sovakool (caption wording)
 335|B16|2|role|rationale says the host
+383|B34|-|unresolved|speaker turn not marked in the captions
+385|B6|0|named|Joanne Lackenby named in the rationale; speaker row in lower-case caption wording
+387|B3|1|named|Bret Kugelmass named in the rationale; speaker row in caption wording
+387|B12|1|named|Bret Kugelmass named in the rationale; speaker row in caption wording
+387|B14|1|named|Bret Kugelmass named in the rationale; speaker row in caption wording
+420|B29|6|role|Rosatom director general
