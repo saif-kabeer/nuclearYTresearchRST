@@ -1,3 +1,5 @@
+> **Archived (7 December 2026).** This handoff describes the 122-document practice copy and is kept for its framing and codebook notes. The current state is at the top of `progress.md`.
+
 # Current research handoff
 
 Updated 10 November 2026, Bangladesh time. This supersedes earlier progress counts in `HANDOFF.md` and the 9 November continuation notes. Retain the original handoff for research framing and codebook definitions.

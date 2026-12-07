@@ -3,8 +3,9 @@
 A document is eligible when at least one verified scientist discusses nuclear sustainability
 in their own words. Reads Speaker_Disciplines.csv, Position_Speaker_Attribution.csv, every
 Contextual_Review*/decisions.psv and manual decisions in eligibility_manual.psv
-(shortlist_no|decision|scientist|cue|reason). Writes Eligibility_300.csv and
-Eligibility_Review_Queue.csv (documents that need a caption check).
+(shortlist_no|decision|scientist|cue|reason). Writes Eligibility_Rescreen.csv and
+Eligibility_Rescreen_Review_Queue.csv (documents that need a caption check). Eligibility_300.csv is the historical
+screening of the first 300 documents (226 / 74) and is never overwritten; the final manifest is final_eligibility.py.
 
 Run from November_17: python3 Speaker_Discipline_Sources/eligibility.py
 """
@@ -103,9 +104,9 @@ for doc in sorted(speakers, key=int):
         queue.append(dict(base, speakers='; '.join(r['speaker_entry'] for r in sp), coded_passages=len(coded)))
 
 cols = ['shortlist_no', 'video_id', 'decision', 'method', 'evidence_cue', 'scientists', 'groups', 'reason']
-with open(BASE / 'Eligibility_300.csv', 'w', newline='', encoding='utf-8') as f:
+with open(BASE / 'Eligibility_Rescreen.csv', 'w', newline='', encoding='utf-8') as f:
     w = csv.DictWriter(f, fieldnames=cols, lineterminator='\n'); w.writeheader(); w.writerows(rows)
-with open(BASE / 'Eligibility_Review_Queue.csv', 'w', newline='', encoding='utf-8') as f:
+with open(BASE / 'Eligibility_Rescreen_Review_Queue.csv', 'w', newline='', encoding='utf-8') as f:
     w = csv.DictWriter(f, fieldnames=['shortlist_no', 'video_id', 'scientists', 'groups', 'speakers', 'coded_passages'], lineterminator='\n')
     w.writeheader(); w.writerows(queue)
 c = collections.Counter(r['decision'] for r in rows)

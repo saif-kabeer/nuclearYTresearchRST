@@ -1,0 +1,273 @@
+batch,shortlist_no,first,last,position,shared,person_key,speaker,discipline_group,canonical_group,role_type,method
+Contextual_Review_09,164,49:29,50:30,Sustainable,1,sueion,Unnamed lecturer,Physical/nuclear,Physical/nuclear,Academic/researcher,single
+Contextual_Review_13,232,42:29,43:24,Sustainable,1,rishi kumar sharma,Rishi Kumar Sharma,Physical/nuclear,Physical/nuclear,Engineer/technical practitioner,context
+Contextual_Review_16,194,31:18,34:37,Sustainable,1,row356:aaron,Aaron (caption wording),Field not stated,Field not stated,Professional body,role
+Contextual_Review_19,208,43:29,44:50,Sustainable,1,assil halimi,Assil Halimi,Physical/nuclear,Physical/nuclear,Student,context
+Contextual_Review_19,208,54:51,56:45,Sustainable,1,assil halimi,Assil Halimi,Physical/nuclear,Physical/nuclear,Student,context
+Contextual_Review_21,257,28:35,30:28,Unsustainable,1,lyman,Dr Edwin Lyman,Physical/nuclear,Physical/nuclear,Advocate/activist,named
+Contextual_Review_23,223,5:28,7:13,Sustainable,1,bret kugelmass,Bret Kugelmass,Other field,Other field,Industry/executive,context
+Contextual_Review_25,206,10:56,11:34,Unsustainable,1,SP015,M. V. Ramana,Interdisciplinary,Interdisciplinary,Academic/researcher,context
+Contextual_Review_25,206,36:01,36:48,Unsustainable,1,deb katz,Deb Katz,Field not stated,Field not stated,Advocate/activist,context
+Contextual_Review_25,275,2:46,4:14,Sustainable,1,nelson,Mark Nelson,Physical/nuclear,Physical/nuclear,Industry/executive,role
+Contextual_Review_26,154,10:29,13:42,Sustainable,1,tomasz nowacki,Tomasz Nowacki (caption wording 'thomas novaki'),Field not stated,Field not stated,Official/regulator,role
+Contextual_Review_26,154,20:25,21:02,Sustainable,1,SP006,Katie Huff,Physical/nuclear,Physical/nuclear,Official/regulator,context
+Contextual_Review_26,154,1:03:22,1:06:17,Sustainable,0,,Unresolved,Unresolved,Unresolved,,unresolved
+Contextual_Review_27,236,42:05,42:57,Sustainable,1,stein,Adam Stein,Physical/nuclear,Physical/nuclear,Policy analyst/think tank,context
+Contextual_Review_28,173,48:02,52:28,Conditional sustainability,0,,Unresolved,Unresolved,Unresolved,,unresolved
+Contextual_Review_28,191,11:12,11:52,Sustainable,1,tomas ehler,Tomas Ehler (caption wording 'thomas eller'),Field not stated,Field not stated,Politician,role
+Contextual_Review_28,191,19:07,21:08,Sustainable,1,tomas ehler,Tomas Ehler (caption wording 'thomas eller'),Field not stated,Field not stated,Politician,context
+Contextual_Review_28,191,1:11:24,1:12:25,Sustainable,1,row567:dr,Dr (caption wording 'already piagg'),Field not stated,Field not stated,Official/regulator,context
+Contextual_Review_28,191,1:16:38,1:19:22,Sustainable,1,row567:dr,Dr (caption wording 'already piagg'),Field not stated,Field not stated,Official/regulator,role
+Contextual_Review_28,191,1:26:03,1:26:20,Sustainable,1,cameron,Diane Cameron,Field not stated,Field not stated,Official/regulator,context
+Contextual_Review_29,212,6:35,7:37,Sustainable,1,row381:paul,Paul (caption wording),Physical/nuclear,Physical/nuclear,Engineer/technical practitioner,context
+Contextual_Review_29,212,1:12:07,1:13:57,Sustainable,1,row383:mikhail,Mikhail (caption wording),Field not stated,Field not stated,Industry/executive,role
+Contextual_Review_29,212,1:19:39,1:21:40,Sustainable,1,claire turgoose,Claire Turgoose (caption wording),Field not stated,Field not stated,Industry/executive,role
+Contextual_Review_29,193,42:21,43:46,Sustainable,0,,Unresolved,Unresolved,Unresolved,,unresolved
+Contextual_Review_30,144,6:05,6:37,Sustainable,1,SP014,Adi Paterson (caption wording 'Eddie Patterson'),Physical/nuclear,Physical/nuclear,Professional body,context
+Contextual_Review_30,144,14:48,15:23,Sustainable,1,james flay,James Flay,Field not stated,Field not stated,Engineer/technical practitioner,context
+Contextual_Review_30,144,43:57,45:51,Sustainable,0,,Unresolved,Unresolved,Unresolved,,unresolved
+Contextual_Review_30,144,1:21:05,1:22:53,Sustainable,0,,Unresolved,Unresolved,Unresolved,,unresolved
+Contextual_Review_30,144,1:41:57,1:48:00,Sustainable,1,warren mundine,Warren Mundine,Field not stated,Field not stated,Industry/executive,role
+Contextual_Review_30,256,0:05,1:19,Unsustainable,0,,Unresolved,Unresolved,Unresolved,,unresolved
+Contextual_Review_30,256,47:05,49:34,Unsustainable,0,,Unresolved,Unresolved,Unresolved,,unresolved
+Contextual_Review_30,256,2:10:04,2:11:46,Unsustainable,0,,Unresolved,Unresolved,Unresolved,,unresolved
+Contextual_Review_33,127,B2,B3,Unsustainable,1,lund,Unnamed speaker,Physical/nuclear,Physical/nuclear,Academic/researcher,single
+Contextual_Review_34,85,B1,B1,Unsustainable,1,SP011,Mark Jacobson,Climate,Climate,Academic/researcher,single
+Contextual_Review_34,85,B9,B9,Unsustainable,1,SP011,Mark Jacobson,Climate,Climate,Academic/researcher,single
+Contextual_Review_34,15,B4,B4,Conditional sustainability,1,elizabeth sooby,Elizabeth Sooby,Physical/nuclear,Physical/nuclear,Academic/researcher,single
+Contextual_Review_34,6,B15,B15,Sustainable,1,SP001,Unidentified commentator,Physical/nuclear,Physical/nuclear,Engineer/technical practitioner,single
+Contextual_Review_34,108,B3,B4,Sustainable,1,pamela jones,Dr Pamela Jones,Biological/ecological,Biological/ecological,Advocate/activist,role
+Contextual_Review_35,80,B1,B2,Sustainable,1,SP012,Nigel Marks,Physical/nuclear,Physical/nuclear,Academic/researcher,single
+Contextual_Review_35,25,B1,B2,Sustainable,1,SP006,Unnamed official,Physical/nuclear,Physical/nuclear,Official/regulator,single
+Contextual_Review_35,87,B1,B2,Sustainable,1,SP013,Barry Brook,Biological/ecological,Biological/ecological,Academic/researcher,role
+Contextual_Review_35,87,B3,B6,Sustainable,1,zion,Zion Lights,Field not stated,Field not stated,Advocate/activist,role
+Contextual_Review_35,128,B1,B2,Sustainable,1,SP014,Dr Adi Paterson (caption wording 'Dr ad Patterson'),Physical/nuclear,Physical/nuclear,Industry/executive,single
+Contextual_Review_35,126,B1,B1,Sustainable,1,john harry,Dr John Harry (caption wording),Physical/nuclear,Physical/nuclear,Professional body,role
+Contextual_Review_35,126,B2,B2,Unsustainable,1,david sweeney,David Sweeney,Field not stated,Field not stated,Policy analyst/think tank,role
+Contextual_Review_36,40,B1,B3,Sustainable,1,morrison,Aidan Morrison (captions 'Aiden Morrison'),Other field,Other field,Policy analyst/think tank,single
+Contextual_Review_36,40,B9,B9,Sustainable,1,morrison,Aidan Morrison (captions 'Aiden Morrison'),Other field,Other field,Policy analyst/think tank,single
+Contextual_Review_36,42,B15,B22,Conditional sustainability,1,row55:unnamed professor,Unnamed professor,Physical/nuclear,Physical/nuclear,Academic/researcher,single
+Contextual_Review_36,39,B1,B4,Sustainable,1,row51:unnamed speaker,Unnamed speaker,Physical/nuclear,Physical/nuclear,Academic/researcher,single
+Contextual_Review_36,106,B7,B8,Conditional sustainability,1,daniel kammen,Daniel Kammen,Other field,Other field,Academic/researcher,role
+Contextual_Review_37,55,B1,B3,Sustainable,1,jonas kristiansen nøland,Jonas Kristiansen Nøland (captions 'Yas Christian nand'),Other field,Other field,Academic/researcher,single
+Contextual_Review_37,55,B8,B11,Sustainable,1,jonas kristiansen nøland,Jonas Kristiansen Nøland (captions 'Yas Christian nand'),Other field,Other field,Academic/researcher,single
+Contextual_Review_37,117,B10,B13,Sustainable,2,row225:richard,Richard (host),Field not stated,Field not stated,Host/journalist/presenter,multi
+Contextual_Review_37,117,B10,B13,Sustainable,2,gillam sanchez,Gillam Sanchez (caption wording),Physical/nuclear,Physical/nuclear,Advocate/activist,multi
+Contextual_Review_37,67,B2,B7,Unsustainable,1,makhijani,Arjun Makhijani,Physical/nuclear,Physical/nuclear,Policy analyst/think tank,role
+Contextual_Review_37,67,B10,B16,Unsustainable,1,makhijani,Arjun Makhijani,Physical/nuclear,Physical/nuclear,Policy analyst/think tank,role
+Contextual_Review_37,77,B1,B2,Sustainable,1,SP021,Unnamed speaker,Physical/nuclear,Physical/nuclear,Academic/researcher,single
+Contextual_Review_38,27,B11,B13,Sustainable,1,SP006,Dr Katy Huff,Physical/nuclear,Physical/nuclear,Official/regulator,context
+Contextual_Review_38,5,B9,B10,Sustainable,1,row5:elena,Elena (caption wording),Physical/nuclear,Physical/nuclear,Science communicator,single
+Contextual_Review_38,5,B11,B11,Unclear or mixed,1,row5:elena,Elena (caption wording),Physical/nuclear,Physical/nuclear,Science communicator,single
+Contextual_Review_38,16,B14,B16,Sustainable,1,SP001,Tyler Folse (captions 'Tower Falls'),Physical/nuclear,Physical/nuclear,Engineer/technical practitioner,single
+Contextual_Review_38,51,B15,B17,Conditional sustainability,1,hans fynbo,Professor Hans Fynbo,Physical/nuclear,Physical/nuclear,Academic/researcher,single
+Contextual_Review_39,17,B1,B4,Sustainable,1,SP005,Tim Gregory,Physical/nuclear,Physical/nuclear,Academic/researcher,single
+Contextual_Review_39,17,B22,B26,Sustainable,1,SP005,Tim Gregory,Physical/nuclear,Physical/nuclear,Academic/researcher,single
+Contextual_Review_39,59,B55,B61,Sustainable,1,kylehill,Unnamed science communicator,Other field,Other field,Science communicator,single
+Contextual_Review_40,116,B26,B31,Sustainable,2,ram prasad prajapati,Professor Ram Prasad Prajapati,Physical/nuclear,Physical/nuclear,Academic/researcher,multi
+Contextual_Review_40,116,B26,B31,Sustainable,2,suraj kumar sinha,Professor Suraj Kumar Sinha,Physical/nuclear,Physical/nuclear,Academic/researcher,multi
+Contextual_Review_40,20,B33,B37,Sustainable,1,daniel speyer,Daniel Speyer (captions 'Daniel Spire'),Physical/nuclear,Physical/nuclear,Engineer/technical practitioner,single
+Contextual_Review_41,24,B1,B3,Sustainable,1,plimer,Professor Ian Plimer (captions 'Ian pler'),Other field,Other field,Academic/researcher,single
+Contextual_Review_41,79,B27,B33,Conditional sustainability,1,barnes,Rosie Barnes,Field not stated,Other field,Science communicator,role
+Contextual_Review_41,99,B25,B26,Unsustainable,1,dorfman,Dr Paul Dorfman,Field not stated,Other field,Academic/researcher,role
+Contextual_Review_41,99,B27,B28,Sustainable,1,nelson,Mark Nelson,Physical/nuclear,Physical/nuclear,Industry/executive,role
+Contextual_Review_42,35,B37,B41,Sustainable,1,SP001,Tyler Folse (captions 'Tyler Folz'),Physical/nuclear,Physical/nuclear,Engineer/technical practitioner,single
+Contextual_Review_42,97,B43,B45,Conditional sustainability,1,row177:yakob,Dr Yakob (caption wording),Other field,Other field,Science communicator,single
+Contextual_Review_43,34,B31,B34,Sustainable,1,row45:unnamed video journalist,Unnamed video journalist (clip),Field not stated,Field not stated,Host/journalist/presenter,role
+Contextual_Review_44,14,B55,B57,Sustainable,1,SP001,Tyler Folse (captions 'Tyler Foote'),Physical/nuclear,Physical/nuclear,Engineer/technical practitioner,single
+Contextual_Review_44,29,B1,B3,Unsustainable,1,row36:unnamed podcast host,Unnamed podcast host,Field not stated,Field not stated,Host/journalist/presenter,role
+Contextual_Review_44,29,B32,B36,Unsustainable,1,dorfman,Paul Dorfman,Other field,Other field,Academic/researcher,role
+Contextual_Review_45,13,B36,B37,Conditional sustainability,1,SP001,Tyler Folse (captions 'Tyler folz'),Physical/nuclear,Physical/nuclear,Engineer/technical practitioner,single
+Contextual_Review_45,53,B11,B12,Sustainable,1,jennifer ajaneda,Jennifer Ajaneda (caption wording),Physical/nuclear,Physical/nuclear,Engineer/technical practitioner,single
+Contextual_Review_45,53,B18,B20,Sustainable,1,jennifer ajaneda,Jennifer Ajaneda (caption wording),Physical/nuclear,Physical/nuclear,Engineer/technical practitioner,single
+Contextual_Review_45,53,B63,B64,Sustainable,1,jennifer ajaneda,Jennifer Ajaneda (caption wording),Physical/nuclear,Physical/nuclear,Engineer/technical practitioner,single
+Contextual_Review_46,105,B27,B28,Sustainable,1,adam lauther,Adam Lauther (caption wording),Field not stated,Field not stated,Host/journalist/presenter,role
+Contextual_Review_46,105,B41,B43,Sustainable,1,petrosky,Jim Petroski,Physical/nuclear,Physical/nuclear,Academic/researcher,role
+Contextual_Review_47,33,B34,B37,Sustainable,1,row43:anand,Anand (captions),Physical/nuclear,Physical/nuclear,Academic/researcher,context
+Contextual_Review_47,33,B38,B38,Sustainable,1,row43:anand,Anand (captions),Physical/nuclear,Physical/nuclear,Academic/researcher,context
+Contextual_Review_47,43,B47,B51,Sustainable,1,row56:guido,Guido (first name only),Biological/ecological,Biological/ecological,Advocate/activist,role
+Contextual_Review_47,43,B61,B63,Sustainable,1,row57:unnamed second presenter,Unnamed second presenter,Field not stated,Field not stated,Academic/researcher,role
+Contextual_Review_47,43,B66,B69,Sustainable,1,row57:unnamed second presenter,Unnamed second presenter,Field not stated,Field not stated,Academic/researcher,role
+Contextual_Review_49,7,B32,B33,Sustainable,1,SP001,Tyler Folse (captions 'Tyler false'),Physical/nuclear,Physical/nuclear,Engineer/technical practitioner,single
+Contextual_Review_49,7,B42,B44,Sustainable,1,SP001,Tyler Folse (captions 'Tyler false'),Physical/nuclear,Physical/nuclear,Engineer/technical practitioner,single
+Contextual_Review_49,52,B179,B180,Unclear or mixed,1,wendy zukerman,Wendy Zukerman,Field not stated,Field not stated,Host/journalist/presenter,role
+Contextual_Review_50,3,B34,B37,Sustainable,1,robin taylor,Robin Taylor,Physical/nuclear,Physical/nuclear,Academic/researcher,role
+Contextual_Review_50,3,B68,B69,Sustainable,1,row2:colin,Colin (first name only),Field not stated,Field not stated,Academic/researcher,role
+Contextual_Review_50,60,B93,B98,Unsustainable,1,SP011,Professor Mark Jacobson,Climate,Climate,Academic/researcher,role
+Contextual_Review_51,46,B63,B69,Sustainable,1,alex wheeler,Alex Wheeler,Physical/nuclear,Physical/nuclear,Engineer/technical practitioner,role
+Contextual_Review_51,46,B74,B74,Sustainable,1,alex wheeler,Alex Wheeler,Physical/nuclear,Physical/nuclear,Engineer/technical practitioner,role
+Contextual_Review_51,48,B4,B6,Unsustainable,1,ian fairlie,Dr Ian Fairlie (captions 'fairley'),Interdisciplinary,Interdisciplinary,Academic/researcher,context
+Contextual_Review_51,48,B18,B20,Unsustainable,1,ian fairlie,Dr Ian Fairlie (captions 'fairley'),Interdisciplinary,Interdisciplinary,Academic/researcher,context
+Contextual_Review_51,48,B36,B37,Unsustainable,1,rekmans,"Lorraine Rekmans (captions 'reckman's', 'rackmans')",Field not stated,Field not stated,Politician,role
+Contextual_Review_52,36,B95,B103,Sustainable,1,lassina zerbo,Dr Lassina Zerbo (captions 'Talasina Zarbo'),Other field,Other field,Official/regulator,single
+Contextual_Review_52,36,B250,B253,Sustainable,1,lassina zerbo,Dr Lassina Zerbo (captions 'Talasina Zarbo'),Other field,Other field,Official/regulator,single
+Contextual_Review_54,89,B42,B42,Conditional sustainability,0,,Unresolved,Unresolved,Unresolved,,unresolved
+Contextual_Review_56,103,B13,B15,Sustainable,1,trudy harrison,Trudy Harrison,Field not stated,Field not stated,Politician,role
+Contextual_Review_56,103,B107,B110,Sustainable,1,SP005,Dr Tim Gregory,Physical/nuclear,Physical/nuclear,Science communicator,role
+Contextual_Review_56,72,B1,B4,Sustainable,1,SP006,Dr Katy Huff,Physical/nuclear,Physical/nuclear,Official/regulator,role
+Contextual_Review_57,37,B78,B82,Unsustainable,1,SP015,Dr Ramana,Interdisciplinary,Interdisciplinary,Academic/researcher,context
+Contextual_Review_57,37,B98,B101,Unsustainable,1,SP015,Dr Ramana,Interdisciplinary,Interdisciplinary,Academic/researcher,context
+Contextual_Review_57,26,B2,B4,Sustainable,1,kakodkar,Dr Anil Kakodkar (captions 'kakoda'),Physical/nuclear,Physical/nuclear,Official/regulator,role
+Contextual_Review_57,26,B57,B62,Sustainable,1,kakodkar,Dr Anil Kakodkar (captions 'kakoda'),Physical/nuclear,Physical/nuclear,Official/regulator,role
+Contextual_Review_58,100,B7,B8,Sustainable,1,david ulevich,David Ulevich (caption wording 'David ovich'),Field not stated,Field not stated,Industry/executive,role
+Contextual_Review_58,100,B54,B56,Sustainable,1,SP006,Dr Katherine Huff,Physical/nuclear,Physical/nuclear,Official/regulator,role
+Contextual_Review_58,100,B62,B63,Sustainable,1,SP006,Dr Katherine Huff,Physical/nuclear,Physical/nuclear,Official/regulator,role
+Contextual_Review_61,90,B1,B2,Sustainable,1,suniva rose,Suniva Rose (caption wording),Physical/nuclear,Physical/nuclear,Advocate/activist,role
+Contextual_Review_61,90,B5,B8,Sustainable,1,christian barnard,Christian Barnard,Field not stated,Field not stated,Advocate/activist,role
+Contextual_Review_61,90,B11,B12,Sustainable,0,,Unresolved,Unresolved,Unresolved,,unresolved
+Contextual_Review_62,31,B62,B64,Sustainable,1,kakodkar,Professor Anil Kakodkar (captions 'Kakutkar'),Physical/nuclear,Physical/nuclear,Official/regulator,role
+Contextual_Review_62,31,B68,B72,Sustainable,1,kakodkar,Professor Anil Kakodkar (captions 'Kakutkar'),Physical/nuclear,Physical/nuclear,Official/regulator,role
+Contextual_Review_62,31,B101,B101,Sustainable,1,kakodkar,Professor Anil Kakodkar (captions 'Kakutkar'),Physical/nuclear,Physical/nuclear,Official/regulator,role
+Contextual_Review_62,31,B102,B105,Sustainable,1,kakodkar,Professor Anil Kakodkar (captions 'Kakutkar'),Physical/nuclear,Physical/nuclear,Official/regulator,role
+Contextual_Review_62,31,B106,B107,Sustainable,1,kakodkar,Professor Anil Kakodkar (captions 'Kakutkar'),Physical/nuclear,Physical/nuclear,Official/regulator,role
+Contextual_Review_62,31,B127,B128,Sustainable,1,row40:unnamed chair,Unnamed chair,Field not stated,Field not stated,Host/journalist/presenter,role
+Contextual_Review_66,119,B1,B2,Sustainable,1,row227:filipe,Filipe (host),Field not stated,Field not stated,Advocate/activist,role
+Contextual_Review_66,119,B47,B48,Unsustainable,1,SP015,M. V. Ramana,Interdisciplinary,Interdisciplinary,Academic/researcher,named
+Contextual_Review_66,119,B52,B53,Unsustainable,1,linda pentz gunter,Linda Pentz Gunter,Field not stated,Field not stated,Advocate/activist,named
+Contextual_Review_66,119,B56,B56,Unsustainable,1,linda pentz gunter,Linda Pentz Gunter,Field not stated,Field not stated,Advocate/activist,named
+Contextual_Review_66,119,B58,B60,Unsustainable,1,linda pentz gunter,Linda Pentz Gunter,Field not stated,Field not stated,Advocate/activist,named
+Contextual_Review_66,119,B63,B64,Unsustainable,1,SP015,M. V. Ramana,Interdisciplinary,Interdisciplinary,Academic/researcher,named
+Contextual_Review_66,119,B78,B79,Unsustainable,0,,Unresolved,Unresolved,Unresolved,,unresolved
+Contextual_Review_66,119,B80,B83,Unsustainable,1,linda pentz gunter,Linda Pentz Gunter,Field not stated,Field not stated,Advocate/activist,named
+Contextual_Review_68,78,B96,B98,Unclear or mixed,1,richard wolfson,Richard Wolfson,Physical/nuclear,Physical/nuclear,Academic/researcher,named
+Contextual_Review_68,78,B121,B124,Unclear or mixed,1,richard wolfson,Richard Wolfson,Physical/nuclear,Physical/nuclear,Academic/researcher,named
+Contextual_Review_69,102,B2,B3,Unsustainable,1,renee vogelsang,Renee Vogelsang (caption wording),Field not stated,Field not stated,Advocate/activist,role
+Contextual_Review_69,102,B29,B30,Unsustainable,1,sandra steingraber,Dr Sandra Steingraber,Biological/ecological,Biological/ecological,Advocate/activist,named
+Contextual_Review_69,102,B32,B34,Unsustainable,1,sandra steingraber,Dr Sandra Steingraber,Biological/ecological,Biological/ecological,Advocate/activist,named
+Contextual_Review_69,102,B35,B37,Unsustainable,1,sandra steingraber,Dr Sandra Steingraber,Biological/ecological,Biological/ecological,Advocate/activist,named
+Contextual_Review_71,111,B63,B65,Unclear or mixed,1,anura wijayapala,Professor Anura Wijayapala,Other field,Other field,Academic/researcher,named
+Contextual_Review_71,111,B68,B70,Conditional sustainability,1,anura wijayapala,Professor Anura Wijayapala,Other field,Other field,Academic/researcher,named
+Contextual_Review_73,120,B15,B17,Sustainable,1,kelvin kemm,Kelvin Kemm (caption wording),Physical/nuclear,Physical/nuclear,Industry/executive,named
+Contextual_Review_73,120,B24,B27,Sustainable,1,kelvin kemm,Kelvin Kemm (caption wording),Physical/nuclear,Physical/nuclear,Industry/executive,named
+Contextual_Review_73,120,B91,B93,Sustainable,1,kelvin kemm,Kelvin Kemm (caption wording),Physical/nuclear,Physical/nuclear,Industry/executive,named
+Contextual_Review_73,120,B100,B104,Sustainable,1,kelvin kemm,Kelvin Kemm (caption wording),Physical/nuclear,Physical/nuclear,Industry/executive,named
+Contextual_Review_73,120,B111,B113,Sustainable,1,kelvin kemm,Kelvin Kemm (caption wording),Physical/nuclear,Physical/nuclear,Industry/executive,named
+Contextual_Review_74,96,B3,B3,Sustainable,1,stein,Dr Adam Stein,Physical/nuclear,Physical/nuclear,Policy analyst/think tank,single
+Contextual_Review_75,8,B6,B8,Sustainable,1,keefer,Dr Chris Keefer,Other field,Other field,Physician/health,named
+Contextual_Review_75,8,B12,B13,Unsustainable,1,edwards,Dr Gordon Edwards,Other field,Other field,Advocate/activist,named
+Contextual_Review_75,8,B63,B68,Sustainable,1,edwards,Dr Gordon Edwards,Other field,Other field,Advocate/activist,named
+Contextual_Review_75,8,B171,B176,Unsustainable,1,edwards,Dr Gordon Edwards,Other field,Other field,Advocate/activist,named
+Contextual_Review_77,47,B6,B8,Unclear or mixed,1,rafaela hillerbrand,Professor Rafaela Hillerbrand (captions 'hillaband'),Other field,Other field,Academic/researcher,named
+Contextual_Review_77,47,B18,B20,Conditional sustainability,1,walter tromm,"Dr Walter Tromm (captions 'thomas balter', addressed as 'walter')",Physical/nuclear,Physical/nuclear,Academic/researcher,named
+Contextual_Review_77,47,B26,B27,Conditional sustainability,1,eberhard umbach,Professor Eberhard Umbach (captions 'eberhard umar'),Physical/nuclear,Physical/nuclear,Academic/researcher,named
+Contextual_Review_77,47,B79,B80,Conditional sustainability,1,anna veronika wendland,Dr Anna Veronika Wendland (captions 'anavionica wendlandt'),Non-science field,Non-science field,Academic/researcher,named
+Contextual_Review_79,91,B40,B42,Unsustainable,1,rekmans,Lorraine Rekmans,Field not stated,Field not stated,Politician,named
+Contextual_Review_79,91,B48,B49,Unsustainable,1,tracy glynn,Dr Tracy Glynn,Other field,Other field,Academic/researcher,named
+Contextual_Review_79,91,B83,B85,Unsustainable,1,edwards,Dr Gordon Edwards,Field not stated,Other field,Advocate/activist,named
+Contextual_Review_79,91,B88,B90,Unsustainable,1,tracy glynn,Dr Tracy Glynn,Other field,Other field,Academic/researcher,named
+Contextual_Review_81,66,B6,B9,Sustainable,1,heather hoff,Heather Hoff,Other field,Other field,Engineer/technical practitioner,named
+Contextual_Review_81,66,B15,B16,Sustainable,1,heather hoff,Heather Hoff,Other field,Other field,Engineer/technical practitioner,named
+Contextual_Review_81,66,B20,B20,Sustainable,1,row115:tyrone,Tyrone (host),Field not stated,Field not stated,Advocate/activist,role
+Contextual_Review_81,66,B78,B79,Sustainable,1,joanne lackenby,Dr Joanne Lackenby,Physical/nuclear,Physical/nuclear,Professional body,named
+Contextual_Review_81,66,B79,B81,Sustainable,1,heather hoff,Heather Hoff,Other field,Other field,Engineer/technical practitioner,named
+Contextual_Review_81,66,B81,B83,Sustainable,1,row115:tyrone,Tyrone (host),Field not stated,Field not stated,Advocate/activist,role
+Contextual_Review_83,101,B6,B6,Sustainable,1,row191:todd,Todd (caption wording 'Todd almond almond digger'),Field not stated,Field not stated,Policy analyst/think tank,named
+Contextual_Review_83,101,B9,B9,Sustainable,1,christine king,Christine King,Physical/nuclear,Physical/nuclear,Official/regulator,named
+Contextual_Review_83,101,B46,B47,Sustainable,1,laufer,Mike Laufer,Field not stated,Physical/nuclear,Industry/executive,named
+Contextual_Review_83,101,B57,B58,Sustainable,1,laufer,Mike Laufer,Field not stated,Physical/nuclear,Industry/executive,named
+Contextual_Review_84,69,B9,B9,Unsustainable,1,tim judson,Tim Judson,Field not stated,Field not stated,Advocate/activist,named
+Contextual_Review_84,69,B25,B25,Unsustainable,1,leona morgan,Leona Morgan,Field not stated,Field not stated,Advocate/activist,named
+Contextual_Review_84,69,B57,B57,Unsustainable,1,amory lovins,Amory Lovins (captions 'anne-marie levins'),Physical/nuclear,Physical/nuclear,Academic/researcher,context
+Contextual_Review_84,69,B69,B70,Unsustainable,1,amory lovins,Amory Lovins (captions 'anne-marie levins'),Physical/nuclear,Physical/nuclear,Academic/researcher,context
+Contextual_Review_84,69,B72,B73,Unsustainable,1,amory lovins,Amory Lovins (captions 'anne-marie levins'),Physical/nuclear,Physical/nuclear,Academic/researcher,context
+Contextual_Review_84,69,B75,B75,Unsustainable,1,amory lovins,Amory Lovins (captions 'anne-marie levins'),Physical/nuclear,Physical/nuclear,Academic/researcher,context
+Contextual_Review_84,69,B78,B80,Unsustainable,1,tim judson,Tim Judson,Field not stated,Field not stated,Advocate/activist,named
+Contextual_Review_85,124,B17,B18,Sustainable,1,tim stone,Tim Stone,Field not stated,Field not stated,Industry/executive,named
+Contextual_Review_85,124,B27,B28,Sustainable,1,rob parker,Rob Parker,Physical/nuclear,Physical/nuclear,Engineer/technical practitioner,named
+Contextual_Review_85,124,B42,B42,Sustainable,1,rob parker,Rob Parker,Physical/nuclear,Physical/nuclear,Engineer/technical practitioner,named
+Contextual_Review_85,124,B56,B56,Sustainable,1,helen cook,Helen Cook,Non-science field,Non-science field,Legal professional,named
+Contextual_Review_85,124,B98,B98,Sustainable,1,tony irwin,Tony Irwin,Field not stated,Field not stated,Science communicator,named
+Contextual_Review_88,57,B83,B84,Conditional sustainability,1,olena lapenko,Olena Lapenko,Other field,Other field,Engineer/technical practitioner,named
+Contextual_Review_88,57,B104,B105,Sustainable,1,pedro villagra delgado,Ambassador Pedro Villagra Delgado,Field not stated,Field not stated,Official/regulator,named
+Contextual_Review_88,57,B173,B173,Conditional sustainability,1,zvinakwa kachur,Zvinakwa Kachur (caption wording),Field not stated,Field not stated,Academic/researcher,named
+Contextual_Review_89,63,B11,B11,Sustainable,1,row107:chris,Chris,Other field,Other field,Physician/health,named
+Contextual_Review_89,63,B43,B44,Sustainable,1,row107:chris,Chris,Other field,Other field,Physician/health,named
+Contextual_Review_89,63,B65,B66,Sustainable,1,row107:chris,Chris,Other field,Other field,Physician/health,named
+Contextual_Review_90,121,B3,B4,Sustainable,1,morrison,Aidan Morrison,Other field,Other field,Policy analyst/think tank,named
+Contextual_Review_90,121,B5,B6,Sustainable,1,morrison,Aidan Morrison,Other field,Other field,Policy analyst/think tank,named
+Contextual_Review_90,121,B404,B405,Sustainable,1,morrison,Aidan Morrison,Other field,Other field,Policy analyst/think tank,named
+Contextual_Review_91,44,B15,B16,Sustainable,1,SP005,Tim (first name only; author of 'Going Nuclear'),Physical/nuclear,Physical/nuclear,Academic/researcher,single
+Contextual_Review_91,44,B24,B25,Sustainable,1,SP005,Tim (first name only; author of 'Going Nuclear'),Physical/nuclear,Physical/nuclear,Academic/researcher,single
+Contextual_Review_91,44,B61,B62,Sustainable,1,SP005,Tim (first name only; author of 'Going Nuclear'),Physical/nuclear,Physical/nuclear,Academic/researcher,single
+Contextual_Review_91,44,B124,B124,Sustainable,1,SP005,Tim (first name only; author of 'Going Nuclear'),Physical/nuclear,Physical/nuclear,Academic/researcher,single
+Contextual_Review_91,44,B297,B299,Sustainable,1,SP005,Tim (first name only; author of 'Going Nuclear'),Physical/nuclear,Physical/nuclear,Academic/researcher,single
+Contextual_Review_91,44,B486,B488,Sustainable,1,SP005,Tim (first name only; author of 'Going Nuclear'),Physical/nuclear,Physical/nuclear,Academic/researcher,single
+Contextual_Review_91,44,B634,B634,Sustainable,1,SP005,Tim (first name only; author of 'Going Nuclear'),Physical/nuclear,Physical/nuclear,Academic/researcher,single
+Contextual_Review_98,314,B29,B30,Unclear or mixed,1,david ruzic,Professor David Ruzic (caption wording 'ruzick'),Physical/nuclear,Physical/nuclear,Academic/researcher,single
+Contextual_Review_98,314,B30,B32,Sustainable,1,david ruzic,Professor David Ruzic (caption wording 'ruzick'),Physical/nuclear,Physical/nuclear,Academic/researcher,single
+Contextual_Review_99,312,B33,B34,Unsustainable,1,clint mccrae,Clint McCrae,Field not stated,Field not stated,Advocate/activist,named
+Contextual_Review_99,312,B37,B38,Unsustainable,1,nick fitz morris,Nick Fitz Morris (caption wording),Other field,Other field,Engineer/technical practitioner,named
+Contextual_Review_99,312,B80,B80,Unsustainable,1,crystal tubils,Crystal Tubils (caption wording),Field not stated,Field not stated,Advocate/activist,named
+Contextual_Review_100,311,B11,B12,Conditional sustainability,1,carmen faldez,Carmen Faldez (caption wording),Field not stated,Field not stated,Advocate/activist,named
+Contextual_Review_100,311,B31,B33,Unclear or mixed,1,benjamin sovacool,Dr Benjamin Sovacool (caption wording),Field not stated,Field not stated,Academic/researcher,named
+Contextual_Review_100,311,B54,B55,Unclear or mixed,1,benjamin sovacool,Dr Benjamin Sovacool (caption wording),Field not stated,Field not stated,Academic/researcher,named
+Contextual_Review_100,311,B56,B57,Unsustainable,1,benjamin sovacool,Dr Benjamin Sovacool (caption wording),Field not stated,Field not stated,Academic/researcher,named
+Contextual_Review_100,311,B84,B87,Conditional sustainability,1,logan mitchell,Dr Logan Mitchell,Climate,Climate,Advocate/activist,named
+Contextual_Review_101,309,B3,B4,Sustainable,1,row542:ali,Ali (caption wording),Physical/nuclear,Physical/nuclear,Academic/researcher,named
+Contextual_Review_101,309,B27,B28,Sustainable,1,row542:ali,Ali (caption wording),Physical/nuclear,Physical/nuclear,Academic/researcher,named
+Contextual_Review_101,308,B151,B153,Conditional sustainability,1,kemp,R. Scott Kemp,Physical/nuclear,Physical/nuclear,Academic/researcher,single
+Contextual_Review_104,303,B9,B10,Sustainable,1,atte harjanne,Atte Harjanne (caption wording),Climate,Climate,Politician,named
+Contextual_Review_104,303,B24,B25,Sustainable,1,atte harjanne,Atte Harjanne (caption wording),Climate,Climate,Politician,named
+Contextual_Review_104,303,B36,B38,Sustainable,1,row525:alice,Alice (caption wording 'kunya da silva'),Physical/nuclear,Physical/nuclear,Engineer/technical practitioner,named
+Contextual_Review_104,303,B111,B112,Sustainable,1,atte harjanne,Atte Harjanne (caption wording),Climate,Climate,Politician,named
+Contextual_Review_104,303,B115,B116,Sustainable,1,row525:alice,Alice (caption wording 'kunya da silva'),Physical/nuclear,Physical/nuclear,Engineer/technical practitioner,named
+Contextual_Review_104,302,B9,B10,Sustainable,1,SP014,Dr Adi Paterson (caption wording),Physical/nuclear,Physical/nuclear,Industry/executive,named
+Contextual_Review_104,302,B32,B33,Sustainable,1,plimer,Professor Ian Plimer (caption wording),Other field,Other field,Academic/researcher,named
+Contextual_Review_106,319,B29,B30,Conditional sustainability,1,benmiles,Unnamed presenter,Physical/nuclear,Physical/nuclear,Science communicator,single
+Contextual_Review_106,318,B12,B14,Sustainable,1,row558:elina,Elina,Physical/nuclear,Physical/nuclear,Science communicator,single
+Contextual_Review_106,318,B16,B18,Unclear or mixed,1,row558:elina,Elina,Physical/nuclear,Physical/nuclear,Science communicator,single
+Contextual_Review_108,158,2:15,2:47,Sustainable,1,SP021,Leslie Dewan,Physical/nuclear,Physical/nuclear,Industry/executive,named
+Contextual_Review_108,158,31:55,32:24,Sustainable,1,SP021,Leslie Dewan,Physical/nuclear,Physical/nuclear,Industry/executive,named
+Contextual_Review_108,221,15:18,16:36,Unsustainable,1,SP011,Mark Jacobson,Climate,Climate,Academic/researcher,named
+Contextual_Review_109,323,B38,B39,Sustainable,1,keefer,Dr Chris kefir,Other field,Other field,Physician/health,named
+Contextual_Review_109,325,B58,B59,Unsustainable,1,odonnell,Dr. Susan O'Donnell,Other field,Other field,Academic/researcher,named
+Contextual_Review_109,328,B58,B60,Sustainable,1,whyte,Dennis Whyte,Physical/nuclear,Physical/nuclear,Academic/researcher,named
+Contextual_Review_109,328,B326,B331,Conditional sustainability,1,whyte,Dennis Whyte,Physical/nuclear,Physical/nuclear,Academic/researcher,named
+Contextual_Review_109,328,B401,B402,Conditional sustainability,1,whyte,Dennis Whyte,Physical/nuclear,Physical/nuclear,Academic/researcher,named
+Contextual_Review_109,330,B16,B18,Sustainable,1,keefer,Chris Kiefer (caption wording),Other field,Other field,Physician/health,named
+Contextual_Review_109,333,B4,B6,Conditional sustainability,1,chalmers,Mark chers (caption wording; also 'Mark Chalmers'),Other field,Other field,Industry/executive,named
+Contextual_Review_109,335,B16,B17,Conditional sustainability,1,radica movar,radica movar (caption wording),Field not stated,Field not stated,Unidentified,role
+Contextual_Review_109,336,B68,B69,Conditional sustainability,1,martin king,Martin King,Physical/nuclear,Physical/nuclear,Engineer/technical practitioner,named
+Contextual_Review_109,345,B16,B17,Conditional sustainability,1,kylehill,Kyle Hill,Other field,Other field,Science communicator,named
+Contextual_Review_109,346,B16,B17,Sustainable,1,kylehill,Kyle Hill,Other field,Other field,Science communicator,single
+Contextual_Review_110,374,B1,B2,Unsustainable,1,makhijani,Unnamed speaker,Physical/nuclear,Physical/nuclear,Policy analyst/think tank,single
+Contextual_Review_110,374,B6,B6,Unsustainable,1,makhijani,Unnamed speaker,Physical/nuclear,Physical/nuclear,Policy analyst/think tank,single
+Contextual_Review_110,378,B11,B12,Unsustainable,1,makhijani,Unnamed speaker,Physical/nuclear,Physical/nuclear,Policy analyst/think tank,single
+Contextual_Review_110,383,B3,B4,Unsustainable,1,tobias pollock,Tobias Pollock (captions; description Tobias Holle),Field not stated,Field not stated,Unidentified,named
+Contextual_Review_110,383,B12,B13,Sustainable,1,nelson,Mark Nelson,Physical/nuclear,Physical/nuclear,Policy analyst/think tank,named
+Contextual_Review_110,383,B14,B15,Unsustainable,1,tobias pollock,Tobias Pollock (captions; description Tobias Holle),Field not stated,Field not stated,Unidentified,named
+Contextual_Review_110,383,B19,B20,Unsustainable,1,tobias pollock,Tobias Pollock (captions; description Tobias Holle),Field not stated,Field not stated,Unidentified,named
+Contextual_Review_110,383,B27,B28,Conditional sustainability,1,tobias pollock,Tobias Pollock (captions; description Tobias Holle),Field not stated,Field not stated,Unidentified,named
+Contextual_Review_110,383,B34,B34,Conditional sustainability,0,,Unresolved,Unresolved,Unresolved,,unresolved
+Contextual_Review_110,383,B35,B36,Unsustainable,1,tobias pollock,Tobias Pollock (captions; description Tobias Holle),Field not stated,Field not stated,Unidentified,named
+Contextual_Review_110,385,B6,B6,Sustainable,1,joanne lackenby,joanne lackenby,Physical/nuclear,Physical/nuclear,Professional body,named
+Contextual_Review_110,387,B3,B4,Sustainable,1,bret kugelmass,Brett coogleness (captions; description Bret Kugelmass),Other field,Other field,Industry/executive,named
+Contextual_Review_110,387,B12,B13,Conditional sustainability,1,bret kugelmass,Brett coogleness (captions; description Bret Kugelmass),Other field,Other field,Industry/executive,named
+Contextual_Review_110,387,B14,B15,Conditional sustainability,1,bret kugelmass,Brett coogleness (captions; description Bret Kugelmass),Other field,Other field,Industry/executive,named
+Contextual_Review_110,388,B30,B30,Sustainable,1,korsnick,Maria Corsnik (captions; description Maria Korsnick),Physical/nuclear,Physical/nuclear,Industry/executive,named
+Contextual_Review_110,390,B52,B52,Conditional sustainability,1,simon holes acc cour,Simon holes ACC cour (captions; Simon Holmes à Court),Field not stated,Field not stated,Unidentified,named
+Contextual_Review_110,391,B2,B3,Sustainable,1,morrison,Aiden Morrison,Other field,Other field,Policy analyst/think tank,named
+Contextual_Review_110,392,B4,B6,Conditional sustainability,1,morrison,Aiden Morrison,Other field,Other field,Policy analyst/think tank,named
+Contextual_Review_110,396,B4,B5,Sustainable,1,michael schellenberger,Michael schellenberger (captions; Michael Shellenberger),Field not stated,Field not stated,Unidentified,named
+Contextual_Review_110,396,B47,B48,Conditional sustainability,1,jessica lovering,Jessica lovering (captions; Jessica Lovering),Interdisciplinary,Interdisciplinary,Policy analyst/think tank,named
+Contextual_Review_110,413,B59,B60,Sustainable,1,larkin mosscrop,Larkin Mosscrop,Biological/ecological,Biological/ecological,Academic/researcher,named
+Contextual_Review_110,413,B75,B75,Sustainable,1,larkin mosscrop,Larkin Mosscrop,Biological/ecological,Biological/ecological,Academic/researcher,named
+Contextual_Review_110,416,B105,B106,Sustainable,1,sama bilbao leon,Sama Bilbao Leon (captions),Physical/nuclear,Physical/nuclear,Professional body,named
+Contextual_Review_110,418,B7,B8,Sustainable,1,rafael grossi,Rafael Grossi (captions 'Rafael Mariano'),Field not stated,Field not stated,Unidentified,named
+Contextual_Review_110,418,B11,B12,Sustainable,1,voices in the opening video,Voices in the opening video,Field not stated,Field not stated,Unidentified,named
+Contextual_Review_110,418,B20,B21,Sustainable,1,kazakh minister,Kazakh minister (captions 'khalifadan'),Field not stated,Field not stated,Unidentified,named
+Contextual_Review_110,420,B1,B1,Sustainable,1,voices in the opening video,Voices in the opening video,Field not stated,Field not stated,Unidentified,named
+Contextual_Review_110,420,B25,B27,Conditional sustainability,1,olga agaierova,Olga Agaierova (captions),Field not stated,Field not stated,Unidentified,named
+Contextual_Review_110,420,B29,B30,Sustainable,1,rosatom director general,Rosatom director general (captions 'alexei lika'),Field not stated,Field not stated,Unidentified,role
+Contextual_Review_110,420,B83,B84,Sustainable,1,fiona riley,Fiona Riley (captions),Field not stated,Field not stated,Unidentified,named
+Contextual_Review_110,421,B19,B21,Sustainable,1,row773:eno,Eno (captions 'anobot agoro'),Field not stated,Field not stated,Unidentified,named
+Contextual_Review_110,421,B59,B60,Sustainable,1,row773:eno,Eno (captions 'anobot agoro'),Field not stated,Field not stated,Unidentified,named
+Contextual_Review_110,421,B61,B61,Sustainable,1,kirsty goen,Kirsty Goen (captions),Field not stated,Field not stated,Unidentified,named
+Contextual_Review_110,422,B9,B10,Unsustainable,1,tobias pauley,Tobias Pauley (captions),Field not stated,Field not stated,Unidentified,named
+Contextual_Review_110,423,B19,B19,Sustainable,1,miguel trenco lopez,Miguel Trenco Lopez (captions 'miguel trenco lopez'),Field not stated,Field not stated,Unidentified,named
+Contextual_Review_110,423,B40,B41,Sustainable,1,row785:nancy,Nancy (captions 'nancy and beria'),Field not stated,Field not stated,Unidentified,named
+Contextual_Review_110,423,B79,B79,Sustainable,1,miguel trenco lopez,Miguel Trenco Lopez (captions 'miguel trenco lopez'),Field not stated,Field not stated,Unidentified,named
+Contextual_Review_110,423,B80,B80,Sustainable,1,cerilyn thomas,"Cerilyn Thomas (captions 'sarah lynn thomas', 'cerilyn thomas')",Field not stated,Field not stated,Unidentified,named
+Contextual_Review_110,450,B11,B12,Sustainable,1,philip holt,Philip Holt (captions; also Philip Halt in B7 and Mr. Holtz in B112),Physical/nuclear,Physical/nuclear,Advocate/activist,named
+Contextual_Review_110,450,B30,B31,Unsustainable,1,john leforge,John Leforge (captions),Field not stated,Field not stated,Unidentified,named
+Contextual_Review_110,454,B77,B78,Sustainable,1,mikhail beau,Mikhail Beau (captions 'mikhail beau'; the description names Mikal Boe),Field not stated,Field not stated,Unidentified,named

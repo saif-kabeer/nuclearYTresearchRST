@@ -2,71 +2,71 @@
  "seg": {
   "Sustainable": 165,
   "Unclear or mixed": 10,
-  "Unsustainable": 61,
-  "Conditional sustainability": 33
+  "Conditional sustainability": 33,
+  "Unsustainable": 61
  },
  "ov": {
   "Sustainable": {
-   "Models and scenarios": 30,
-   "Statistics and quantitative comparisons": 44,
-   "Low-carbon electricity": 117,
-   "Radioactive waste": 21,
-   "Safety and health": 45,
-   "Published studies and assessments": 36,
-   "Energy security and resilience": 44,
-   "Authorization": 48,
+   "Reliability": 60,
    "Rationalization": 25,
+   "Low-carbon electricity": 110,
+   "Statistics and quantitative comparisons": 44,
    "Uncertainty and limitations": 8,
-   "Water and resource use": 42,
-   "Reliability": 68,
-   "Biodiversity and ecosystems": 26,
-   "Standards of evidence and disciplinary boundaries": 19,
-   "Economic viability": 71,
+   "Water and resource use": 41,
    "Mythopoesis": 17,
+   "Authorization": 48,
+   "Standards of evidence and disciplinary boundaries": 19,
+   "Economic viability": 70,
+   "Published studies and assessments": 36,
+   "Biodiversity and ecosystems": 25,
+   "Safety and health": 45,
    "Empirical observations and experiments": 21,
    "Moral evaluation": 18,
+   "Energy security and resilience": 42,
    "Justice and intergenerational impacts": 39,
-   "Professional experience": 6
+   "Models and scenarios": 30,
+   "Professional experience": 6,
+   "Radioactive waste": 15
   },
   "Unsustainable": {
-   "Statistics and quantitative comparisons": 18,
-   "Radioactive waste": 22,
-   "Energy security and resilience": 18,
-   "Safety and health": 16,
-   "Published studies and assessments": 6,
-   "Economic viability": 35,
-   "Low-carbon electricity": 42,
-   "Uncertainty and limitations": 7,
-   "Water and resource use": 18,
+   "Low-carbon electricity": 36,
    "Authorization": 18,
-   "Justice and intergenerational impacts": 18,
-   "Empirical observations and experiments": 3,
    "Professional experience": 3,
-   "Moral evaluation": 10,
-   "Biodiversity and ecosystems": 6,
-   "Models and scenarios": 3,
-   "Standards of evidence and disciplinary boundaries": 6,
-   "Reliability": 4,
+   "Radioactive waste": 19,
    "Rationalization": 10,
+   "Economic viability": 35,
+   "Statistics and quantitative comparisons": 18,
+   "Energy security and resilience": 18,
+   "Safety and health": 15,
+   "Standards of evidence and disciplinary boundaries": 6,
+   "Biodiversity and ecosystems": 6,
+   "Justice and intergenerational impacts": 18,
+   "Moral evaluation": 10,
+   "Published studies and assessments": 6,
+   "Reliability": 3,
+   "Empirical observations and experiments": 3,
+   "Water and resource use": 13,
+   "Uncertainty and limitations": 7,
+   "Models and scenarios": 3,
    "Mythopoesis": 2
   },
   "Conditional sustainability": {
-   "Moral evaluation": 2,
-   "Justice and intergenerational impacts": 3,
-   "Uncertainty and limitations": 7,
-   "Radioactive waste": 10,
-   "Economic viability": 22,
+   "Reliability": 5,
    "Rationalization": 6,
-   "Low-carbon electricity": 18,
-   "Safety and health": 16,
-   "Reliability": 6,
-   "Models and scenarios": 7,
-   "Published studies and assessments": 8,
+   "Low-carbon electricity": 17,
+   "Safety and health": 14,
+   "Uncertainty and limitations": 7,
+   "Radioactive waste": 9,
    "Authorization": 10,
-   "Statistics and quantitative comparisons": 4,
-   "Empirical observations and experiments": 1,
+   "Economic viability": 22,
    "Energy security and resilience": 5,
+   "Published studies and assessments": 8,
+   "Models and scenarios": 7,
+   "Empirical observations and experiments": 1,
    "Water and resource use": 4,
+   "Justice and intergenerational impacts": 3,
+   "Moral evaluation": 2,
+   "Statistics and quantitative comparisons": 4,
    "Mythopoesis": 4,
    "Standards of evidence and disciplinary boundaries": 1,
    "Professional experience": 1
@@ -75,16 +75,15 @@
    "Standards of evidence and disciplinary boundaries": 2,
    "Rationalization": 7,
    "Low-carbon electricity": 7,
-   "Justice and intergenerational impacts": 1,
-   "Moral evaluation": 1,
    "Radioactive waste": 3,
    "Uncertainty and limitations": 2,
    "Safety and health": 5,
    "Economic viability": 3,
-   "Authorization": 1,
    "Statistics and quantitative comparisons": 3,
+   "Authorization": 1,
    "Reliability": 1,
    "Energy security and resilience": 1,
+   "Moral evaluation": 1,
    "Empirical observations and experiments": 1,
    "Published studies and assessments": 1,
    "Water and resource use": 2,
@@ -100,20 +99,20 @@
    "Empirical observations and experiments": 53,
    "Energy security and resilience": 61,
    "Justice and intergenerational impacts": 50,
-   "Low-carbon electricity": 67,
+   "Low-carbon electricity": 65,
    "Models and scenarios": 49,
    "Moral evaluation": 31,
    "Mythopoesis": 36,
    "Professional experience": 42,
    "Published studies and assessments": 50,
-   "Radioactive waste": 58,
+   "Radioactive waste": 57,
    "Rationalization": 72,
    "Reliability": 54,
-   "Safety and health": 86,
+   "Safety and health": 85,
    "Standards of evidence and disciplinary boundaries": 52,
    "Statistics and quantitative comparisons": 80,
    "Uncertainty and limitations": 61,
-   "Water and resource use": 51
+   "Water and resource use": 47
   },
   "Climate or bio/eco": {
    "n": 17,
@@ -131,7 +130,7 @@
    "Published studies and assessments": 53,
    "Radioactive waste": 53,
    "Rationalization": 76,
-   "Reliability": 88,
+   "Reliability": 82,
    "Safety and health": 76,
    "Standards of evidence and disciplinary boundaries": 47,
    "Statistics and quantitative comparisons": 94,
@@ -146,7 +145,7 @@
    "Empirical observations and experiments": 75,
    "Energy security and resilience": 100,
    "Justice and intergenerational impacts": 100,
-   "Low-carbon electricity": 100,
+   "Low-carbon electricity": 88,
    "Models and scenarios": 50,
    "Moral evaluation": 75,
    "Mythopoesis": 50,
@@ -159,30 +158,30 @@
    "Standards of evidence and disciplinary boundaries": 38,
    "Statistics and quantitative comparisons": 100,
    "Uncertainty and limitations": 88,
-   "Water and resource use": 88
+   "Water and resource use": 75
   },
   "Other field": {
    "n": 85,
    "Authorization": 78,
    "Biodiversity and ecosystems": 33,
-   "Economic viability": 84,
+   "Economic viability": 82,
    "Empirical observations and experiments": 61,
    "Energy security and resilience": 62,
    "Justice and intergenerational impacts": 52,
-   "Low-carbon electricity": 69,
+   "Low-carbon electricity": 68,
    "Models and scenarios": 54,
    "Moral evaluation": 41,
    "Mythopoesis": 42,
    "Professional experience": 45,
    "Published studies and assessments": 74,
-   "Radioactive waste": 67,
+   "Radioactive waste": 66,
    "Rationalization": 69,
-   "Reliability": 59,
+   "Reliability": 58,
    "Safety and health": 84,
    "Standards of evidence and disciplinary boundaries": 60,
    "Statistics and quantitative comparisons": 87,
    "Uncertainty and limitations": 68,
-   "Water and resource use": 64
+   "Water and resource use": 60
   },
   "All 300": {
    "n": 300,
@@ -192,27 +191,27 @@
    "Empirical observations and experiments": 54,
    "Energy security and resilience": 61,
    "Justice and intergenerational impacts": 51,
-   "Low-carbon electricity": 69,
+   "Low-carbon electricity": 67,
    "Models and scenarios": 49,
    "Moral evaluation": 36,
    "Mythopoesis": 38,
    "Professional experience": 42,
    "Published studies and assessments": 56,
-   "Radioactive waste": 61,
+   "Radioactive waste": 59,
    "Rationalization": 71,
-   "Reliability": 57,
+   "Reliability": 56,
    "Safety and health": 84,
    "Standards of evidence and disciplinary boundaries": 52,
    "Statistics and quantitative comparisons": 82,
    "Uncertainty and limitations": 63,
-   "Water and resource use": 56
+   "Water and resource use": 52
   }
  },
  "table4": {
   "Physical/nuclear": {
    "Sustainable": [
-    82,
-    38
+    84,
+    39
    ],
    "Unsustainable": [
     11,
@@ -287,12 +286,12 @@
     10
    ],
    "Unsustainable": [
-    7,
+    9,
     5
    ],
    "Conditional sustainability": [
-    9,
-    8
+    10,
+    9
    ],
    "Unclear or mixed": [
     2,
@@ -319,16 +318,16 @@
   },
   "Field not stated": {
    "Sustainable": [
-    46,
-    38
+    44,
+    37
    ],
    "Unsustainable": [
-    24,
-    16
+    22,
+    14
    ],
    "Conditional sustainability": [
-    7,
-    7
+    6,
+    6
    ],
    "Unclear or mixed": [
     3,
@@ -421,11 +420,13 @@
    "group": "Physical/nuclear",
    "name": "Unnamed lecturer",
    "role": "Academic/researcher",
+   "first_record": "164",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "164"
     ]
    ]
   },
@@ -434,11 +435,13 @@
    "group": "Physical/nuclear",
    "name": "Rishi Kumar Sharma",
    "role": "Engineer/technical practitioner",
+   "first_record": "232",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "proposed"
+     "introduced before passage",
+     "232"
     ]
    ]
   },
@@ -447,15 +450,18 @@
    "group": "Physical/nuclear",
    "name": "Assil Halimi",
    "role": "Student",
+   "first_record": "208",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "proposed"
+     "introduced before passage",
+     "208"
     ],
     [
      "Sustainable",
-     "proposed"
+     "introduced before passage",
+     "208"
     ]
    ]
   },
@@ -464,11 +470,13 @@
    "group": "Physical/nuclear",
    "name": "Dr Edwin Lyman",
    "role": "Advocate/activist",
+   "first_record": "257",
    "videos": 6,
    "dots": [
     [
      "Unsustainable",
-     "direct"
+     "named in passage",
+     "257"
     ]
    ]
   },
@@ -477,23 +485,28 @@
    "group": "Other field",
    "name": "Bret Kugelmass",
    "role": "Industry/executive",
+   "first_record": "223",
    "videos": 2,
    "dots": [
     [
      "Sustainable",
-     "proposed"
+     "introduced before passage",
+     "223"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "387"
     ],
     [
      "Conditional sustainability",
-     "direct"
+     "named in passage",
+     "387"
     ],
     [
      "Conditional sustainability",
-     "direct"
+     "named in passage",
+     "387"
     ]
    ]
   },
@@ -502,27 +515,33 @@
    "group": "Interdisciplinary",
    "name": "M. V. Ramana",
    "role": "Academic/researcher",
+   "first_record": "206",
    "videos": 4,
    "dots": [
     [
      "Unsustainable",
-     "proposed"
+     "introduced before passage",
+     "206"
     ],
     [
      "Unsustainable",
-     "proposed"
+     "introduced before passage",
+     "37"
     ],
     [
      "Unsustainable",
-     "proposed"
+     "introduced before passage",
+     "37"
     ],
     [
      "Unsustainable",
-     "direct"
+     "named in passage",
+     "119"
     ],
     [
      "Unsustainable",
-     "direct"
+     "named in passage",
+     "119"
     ]
    ]
   },
@@ -531,19 +550,23 @@
    "group": "Physical/nuclear",
    "name": "Mark Nelson",
    "role": "Industry/executive",
+   "first_record": "275",
    "videos": 9,
    "dots": [
     [
      "Sustainable",
-     "proposed"
+     "role stated",
+     "275"
     ],
     [
      "Sustainable",
-     "proposed"
+     "role stated",
+     "99"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "383"
     ]
    ]
   },
@@ -552,31 +575,38 @@
    "group": "Physical/nuclear",
    "name": "Katie Huff",
    "role": "Official/regulator",
+   "first_record": "154",
    "videos": 9,
    "dots": [
     [
      "Sustainable",
-     "proposed"
+     "introduced before passage",
+     "154"
     ],
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "25"
     ],
     [
      "Sustainable",
-     "proposed"
+     "introduced before passage",
+     "27"
     ],
     [
      "Sustainable",
-     "proposed"
+     "role stated",
+     "72"
     ],
     [
      "Sustainable",
-     "proposed"
+     "role stated",
+     "100"
     ],
     [
      "Sustainable",
-     "proposed"
+     "role stated",
+     "100"
     ]
    ]
   },
@@ -585,15 +615,18 @@
    "group": "Physical/nuclear",
    "name": "Adam Stein",
    "role": "Policy analyst/think tank",
+   "first_record": "236",
    "videos": 2,
    "dots": [
     [
      "Sustainable",
-     "proposed"
+     "introduced before passage",
+     "236"
     ],
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "96"
     ]
    ]
   },
@@ -602,11 +635,13 @@
    "group": "Physical/nuclear",
    "name": "Paul (caption wording)",
    "role": "Engineer/technical practitioner",
+   "first_record": "212",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "proposed"
+     "introduced before passage",
+     "212"
     ]
    ]
   },
@@ -615,19 +650,23 @@
    "group": "Physical/nuclear",
    "name": "Adi Paterson (caption wording 'Eddie Patterson')",
    "role": "Professional body",
+   "first_record": "144",
    "videos": 6,
    "dots": [
     [
      "Sustainable",
-     "proposed"
+     "introduced before passage",
+     "144"
     ],
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "128"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "302"
     ]
    ]
   },
@@ -636,11 +675,13 @@
    "group": "Physical/nuclear",
    "name": "Unnamed speaker",
    "role": "Academic/researcher",
+   "first_record": "127",
    "videos": 1,
    "dots": [
     [
      "Unsustainable",
-     "direct"
+     "only speaker",
+     "127"
     ]
    ]
   },
@@ -649,23 +690,28 @@
    "group": "Climate",
    "name": "Mark Jacobson",
    "role": "Academic/researcher",
+   "first_record": "85",
    "videos": 4,
    "dots": [
     [
      "Unsustainable",
-     "direct"
+     "only speaker",
+     "85"
     ],
     [
      "Unsustainable",
-     "direct"
+     "only speaker",
+     "85"
     ],
     [
      "Unsustainable",
-     "proposed"
+     "role stated",
+     "60"
     ],
     [
      "Unsustainable",
-     "direct"
+     "named in passage",
+     "221"
     ]
    ]
   },
@@ -674,11 +720,13 @@
    "group": "Physical/nuclear",
    "name": "Elizabeth Sooby",
    "role": "Academic/researcher",
+   "first_record": "15",
    "videos": 1,
    "dots": [
     [
      "Conditional sustainability",
-     "direct"
+     "only speaker",
+     "15"
     ]
    ]
   },
@@ -687,35 +735,43 @@
    "group": "Physical/nuclear",
    "name": "Unidentified commentator",
    "role": "Engineer/technical practitioner",
+   "first_record": "6",
    "videos": 41,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "6"
     ],
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "16"
     ],
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "35"
     ],
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "14"
     ],
     [
      "Conditional sustainability",
-     "direct"
+     "only speaker",
+     "13"
     ],
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "7"
     ],
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "7"
     ]
    ]
   },
@@ -724,11 +780,13 @@
    "group": "Biological/ecological",
    "name": "Dr Pamela Jones",
    "role": "Advocate/activist",
+   "first_record": "108",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "proposed"
+     "role stated",
+     "108"
     ]
    ]
   },
@@ -737,11 +795,13 @@
    "group": "Physical/nuclear",
    "name": "Nigel Marks",
    "role": "Academic/researcher",
+   "first_record": "80",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "80"
     ]
    ]
   },
@@ -750,11 +810,13 @@
    "group": "Biological/ecological",
    "name": "Barry Brook",
    "role": "Academic/researcher",
+   "first_record": "87",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "proposed"
+     "role stated",
+     "87"
     ]
    ]
   },
@@ -763,11 +825,13 @@
    "group": "Physical/nuclear",
    "name": "Dr John Harry (caption wording)",
    "role": "Professional body",
+   "first_record": "126",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "proposed"
+     "role stated",
+     "126"
     ]
    ]
   },
@@ -776,35 +840,43 @@
    "group": "Other field",
    "name": "Aidan Morrison (captions 'Aiden Morrison')",
    "role": "Policy analyst/think tank",
+   "first_record": "40",
    "videos": 6,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "40"
     ],
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "40"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "121"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "121"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "121"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "391"
     ],
     [
      "Conditional sustainability",
-     "direct"
+     "named in passage",
+     "392"
     ]
    ]
   },
@@ -813,11 +885,13 @@
    "group": "Physical/nuclear",
    "name": "Unnamed professor",
    "role": "Academic/researcher",
+   "first_record": "42",
    "videos": 1,
    "dots": [
     [
      "Conditional sustainability",
-     "direct"
+     "only speaker",
+     "42"
     ]
    ]
   },
@@ -826,11 +900,13 @@
    "group": "Physical/nuclear",
    "name": "Unnamed speaker",
    "role": "Academic/researcher",
+   "first_record": "39",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "39"
     ]
    ]
   },
@@ -839,11 +915,13 @@
    "group": "Other field",
    "name": "Daniel Kammen",
    "role": "Academic/researcher",
+   "first_record": "106",
    "videos": 1,
    "dots": [
     [
      "Conditional sustainability",
-     "proposed"
+     "role stated",
+     "106"
     ]
    ]
   },
@@ -852,15 +930,18 @@
    "group": "Other field",
    "name": "Jonas Kristiansen Nøland (captions 'Yas Christian nand')",
    "role": "Academic/researcher",
+   "first_record": "55",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "55"
     ],
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "55"
     ]
    ]
   },
@@ -868,12 +949,14 @@
    "key": "gillam sanchez",
    "group": "Physical/nuclear",
    "name": "Gillam Sanchez (caption wording)",
-   "role": "Host/journalist/presenter",
+   "role": "Advocate/activist",
+   "first_record": "117",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "proposed"
+     "shared statement",
+     "117"
     ]
    ]
   },
@@ -882,27 +965,33 @@
    "group": "Physical/nuclear",
    "name": "Arjun Makhijani",
    "role": "Policy analyst/think tank",
+   "first_record": "67",
    "videos": 6,
    "dots": [
     [
      "Unsustainable",
-     "proposed"
+     "role stated",
+     "67"
     ],
     [
      "Unsustainable",
-     "proposed"
+     "role stated",
+     "67"
     ],
     [
      "Unsustainable",
-     "direct"
+     "only speaker",
+     "374"
     ],
     [
      "Unsustainable",
-     "direct"
+     "only speaker",
+     "374"
     ],
     [
      "Unsustainable",
-     "direct"
+     "only speaker",
+     "378"
     ]
    ]
   },
@@ -911,19 +1000,23 @@
    "group": "Physical/nuclear",
    "name": "Unnamed speaker",
    "role": "Academic/researcher",
+   "first_record": "77",
    "videos": 2,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "77"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "158"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "158"
     ]
    ]
   },
@@ -932,15 +1025,18 @@
    "group": "Physical/nuclear",
    "name": "Elena (caption wording)",
    "role": "Science communicator",
+   "first_record": "5",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "5"
     ],
     [
      "Unclear or mixed",
-     "direct"
+     "only speaker",
+     "5"
     ]
    ]
   },
@@ -949,11 +1045,13 @@
    "group": "Physical/nuclear",
    "name": "Professor Hans Fynbo",
    "role": "Academic/researcher",
+   "first_record": "51",
    "videos": 1,
    "dots": [
     [
      "Conditional sustainability",
-     "direct"
+     "only speaker",
+     "51"
     ]
    ]
   },
@@ -962,47 +1060,58 @@
    "group": "Physical/nuclear",
    "name": "Tim Gregory",
    "role": "Academic/researcher",
+   "first_record": "17",
    "videos": 3,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "17"
     ],
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "17"
     ],
     [
      "Sustainable",
-     "proposed"
+     "role stated",
+     "103"
     ],
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "44"
     ],
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "44"
     ],
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "44"
     ],
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "44"
     ],
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "44"
     ],
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "44"
     ],
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "44"
     ]
    ]
   },
@@ -1011,19 +1120,23 @@
    "group": "Other field",
    "name": "Unnamed science communicator",
    "role": "Science communicator",
+   "first_record": "59",
    "videos": 12,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "59"
     ],
     [
      "Conditional sustainability",
-     "direct"
+     "named in passage",
+     "345"
     ],
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "346"
     ]
    ]
   },
@@ -1032,11 +1145,13 @@
    "group": "Physical/nuclear",
    "name": "Professor Ram Prasad Prajapati",
    "role": "Academic/researcher",
+   "first_record": "116",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "proposed"
+     "shared statement",
+     "116"
     ]
    ]
   },
@@ -1045,11 +1160,13 @@
    "group": "Physical/nuclear",
    "name": "Professor Suraj Kumar Sinha",
    "role": "Academic/researcher",
+   "first_record": "116",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "proposed"
+     "shared statement",
+     "116"
     ]
    ]
   },
@@ -1058,11 +1175,13 @@
    "group": "Physical/nuclear",
    "name": "Daniel Speyer (captions 'Daniel Spire')",
    "role": "Engineer/technical practitioner",
+   "first_record": "20",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "20"
     ]
    ]
   },
@@ -1071,15 +1190,53 @@
    "group": "Other field",
    "name": "Professor Ian Plimer (captions 'Ian pler')",
    "role": "Academic/researcher",
+   "first_record": "24",
    "videos": 3,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "24"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "302"
+    ]
+   ]
+  },
+  {
+   "key": "barnes",
+   "group": "Other field",
+   "name": "Rosie Barnes",
+   "role": "Science communicator",
+   "first_record": "79",
+   "videos": 3,
+   "dots": [
+    [
+     "Conditional sustainability",
+     "role stated",
+     "79"
+    ]
+   ]
+  },
+  {
+   "key": "dorfman",
+   "group": "Other field",
+   "name": "Dr Paul Dorfman",
+   "role": "Academic/researcher",
+   "first_record": "99",
+   "videos": 2,
+   "dots": [
+    [
+     "Unsustainable",
+     "role stated",
+     "99"
+    ],
+    [
+     "Unsustainable",
+     "role stated",
+     "29"
     ]
    ]
   },
@@ -1088,24 +1245,13 @@
    "group": "Other field",
    "name": "Dr Yakob (caption wording)",
    "role": "Science communicator",
+   "first_record": "97",
    "videos": 1,
    "dots": [
     [
      "Conditional sustainability",
-     "direct"
-    ]
-   ]
-  },
-  {
-   "key": "dorfman",
-   "group": "Other field",
-   "name": "Paul Dorfman",
-   "role": "Academic/researcher",
-   "videos": 1,
-   "dots": [
-    [
-     "Unsustainable",
-     "proposed"
+     "only speaker",
+     "97"
     ]
    ]
   },
@@ -1114,19 +1260,23 @@
    "group": "Physical/nuclear",
    "name": "Jennifer Ajaneda (caption wording)",
    "role": "Engineer/technical practitioner",
+   "first_record": "53",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "53"
     ],
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "53"
     ],
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "53"
     ]
    ]
   },
@@ -1135,11 +1285,13 @@
    "group": "Physical/nuclear",
    "name": "Jim Petroski",
    "role": "Academic/researcher",
+   "first_record": "105",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "proposed"
+     "role stated",
+     "105"
     ]
    ]
   },
@@ -1148,15 +1300,18 @@
    "group": "Physical/nuclear",
    "name": "Anand (captions)",
    "role": "Academic/researcher",
+   "first_record": "33",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "proposed"
+     "introduced before passage",
+     "33"
     ],
     [
      "Sustainable",
-     "proposed"
+     "introduced before passage",
+     "33"
     ]
    ]
   },
@@ -1165,11 +1320,13 @@
    "group": "Biological/ecological",
    "name": "Guido (first name only)",
    "role": "Advocate/activist",
+   "first_record": "43",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "proposed"
+     "role stated",
+     "43"
     ]
    ]
   },
@@ -1178,11 +1335,13 @@
    "group": "Physical/nuclear",
    "name": "Robin Taylor",
    "role": "Academic/researcher",
+   "first_record": "3",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "proposed"
+     "role stated",
+     "3"
     ]
    ]
   },
@@ -1191,15 +1350,18 @@
    "group": "Physical/nuclear",
    "name": "Alex Wheeler",
    "role": "Engineer/technical practitioner",
+   "first_record": "46",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "proposed"
+     "role stated",
+     "46"
     ],
     [
      "Sustainable",
-     "proposed"
+     "role stated",
+     "46"
     ]
    ]
   },
@@ -1208,15 +1370,18 @@
    "group": "Interdisciplinary",
    "name": "Dr Ian Fairlie (captions 'fairley')",
    "role": "Academic/researcher",
+   "first_record": "48",
    "videos": 1,
    "dots": [
     [
      "Unsustainable",
-     "proposed"
+     "introduced before passage",
+     "48"
     ],
     [
      "Unsustainable",
-     "proposed"
+     "introduced before passage",
+     "48"
     ]
    ]
   },
@@ -1225,15 +1390,18 @@
    "group": "Other field",
    "name": "Dr Lassina Zerbo (captions 'Talasina Zarbo')",
    "role": "Official/regulator",
+   "first_record": "36",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "36"
     ],
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "36"
     ]
    ]
   },
@@ -1242,35 +1410,43 @@
    "group": "Physical/nuclear",
    "name": "Dr Anil Kakodkar (captions 'kakoda')",
    "role": "Official/regulator",
+   "first_record": "26",
    "videos": 3,
    "dots": [
     [
      "Sustainable",
-     "proposed"
+     "role stated",
+     "26"
     ],
     [
      "Sustainable",
-     "proposed"
+     "role stated",
+     "26"
     ],
     [
      "Sustainable",
-     "proposed"
+     "role stated",
+     "31"
     ],
     [
      "Sustainable",
-     "proposed"
+     "role stated",
+     "31"
     ],
     [
      "Sustainable",
-     "proposed"
+     "role stated",
+     "31"
     ],
     [
      "Sustainable",
-     "proposed"
+     "role stated",
+     "31"
     ],
     [
      "Sustainable",
-     "proposed"
+     "role stated",
+     "31"
     ]
    ]
   },
@@ -1279,11 +1455,13 @@
    "group": "Physical/nuclear",
    "name": "Suniva Rose (caption wording)",
    "role": "Advocate/activist",
+   "first_record": "90",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "proposed"
+     "role stated",
+     "90"
     ]
    ]
   },
@@ -1292,15 +1470,18 @@
    "group": "Physical/nuclear",
    "name": "Richard Wolfson",
    "role": "Academic/researcher",
+   "first_record": "78",
    "videos": 1,
    "dots": [
     [
      "Unclear or mixed",
-     "direct"
+     "named in passage",
+     "78"
     ],
     [
      "Unclear or mixed",
-     "direct"
+     "named in passage",
+     "78"
     ]
    ]
   },
@@ -1309,19 +1490,23 @@
    "group": "Biological/ecological",
    "name": "Dr Sandra Steingraber",
    "role": "Advocate/activist",
+   "first_record": "102",
    "videos": 1,
    "dots": [
     [
      "Unsustainable",
-     "direct"
+     "named in passage",
+     "102"
     ],
     [
      "Unsustainable",
-     "direct"
+     "named in passage",
+     "102"
     ],
     [
      "Unsustainable",
-     "direct"
+     "named in passage",
+     "102"
     ]
    ]
   },
@@ -1330,15 +1515,18 @@
    "group": "Other field",
    "name": "Professor Anura Wijayapala",
    "role": "Academic/researcher",
+   "first_record": "111",
    "videos": 1,
    "dots": [
     [
      "Unclear or mixed",
-     "direct"
+     "named in passage",
+     "111"
     ],
     [
      "Conditional sustainability",
-     "direct"
+     "named in passage",
+     "111"
     ]
    ]
   },
@@ -1347,27 +1535,33 @@
    "group": "Physical/nuclear",
    "name": "Kelvin Kemm (caption wording)",
    "role": "Industry/executive",
+   "first_record": "120",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "120"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "120"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "120"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "120"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "120"
     ]
    ]
   },
@@ -1376,19 +1570,23 @@
    "group": "Other field",
    "name": "Dr Chris Keefer",
    "role": "Physician/health",
-   "videos": 4,
+   "first_record": "8",
+   "videos": 5,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "8"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "323"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "330"
     ]
    ]
   },
@@ -1397,19 +1595,28 @@
    "group": "Other field",
    "name": "Dr Gordon Edwards",
    "role": "Advocate/activist",
-   "videos": 2,
+   "first_record": "8",
+   "videos": 3,
    "dots": [
     [
      "Unsustainable",
-     "direct"
+     "named in passage",
+     "8"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "8"
     ],
     [
      "Unsustainable",
-     "direct"
+     "named in passage",
+     "8"
+    ],
+    [
+     "Unsustainable",
+     "named in passage",
+     "91"
     ]
    ]
   },
@@ -1418,11 +1625,13 @@
    "group": "Other field",
    "name": "Professor Rafaela Hillerbrand (captions 'hillaband')",
    "role": "Academic/researcher",
+   "first_record": "47",
    "videos": 1,
    "dots": [
     [
      "Unclear or mixed",
-     "direct"
+     "named in passage",
+     "47"
     ]
    ]
   },
@@ -1431,11 +1640,13 @@
    "group": "Physical/nuclear",
    "name": "Dr Walter Tromm (captions 'thomas balter', addressed as 'walter')",
    "role": "Academic/researcher",
+   "first_record": "47",
    "videos": 1,
    "dots": [
     [
      "Conditional sustainability",
-     "direct"
+     "named in passage",
+     "47"
     ]
    ]
   },
@@ -1444,11 +1655,13 @@
    "group": "Physical/nuclear",
    "name": "Professor Eberhard Umbach (captions 'eberhard umar')",
    "role": "Academic/researcher",
+   "first_record": "47",
    "videos": 1,
    "dots": [
     [
      "Conditional sustainability",
-     "direct"
+     "named in passage",
+     "47"
     ]
    ]
   },
@@ -1457,15 +1670,18 @@
    "group": "Other field",
    "name": "Dr Tracy Glynn",
    "role": "Academic/researcher",
+   "first_record": "91",
    "videos": 1,
    "dots": [
     [
      "Unsustainable",
-     "direct"
+     "named in passage",
+     "91"
     ],
     [
      "Unsustainable",
-     "direct"
+     "named in passage",
+     "91"
     ]
    ]
   },
@@ -1474,19 +1690,23 @@
    "group": "Other field",
    "name": "Heather Hoff",
    "role": "Engineer/technical practitioner",
-   "videos": 1,
+   "first_record": "66",
+   "videos": 3,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "66"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "66"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "66"
     ]
    ]
   },
@@ -1495,15 +1715,18 @@
    "group": "Physical/nuclear",
    "name": "Dr Joanne Lackenby",
    "role": "Professional body",
+   "first_record": "66",
    "videos": 3,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "66"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "385"
     ]
    ]
   },
@@ -1512,11 +1735,33 @@
    "group": "Physical/nuclear",
    "name": "Christine King",
    "role": "Official/regulator",
+   "first_record": "101",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "101"
+    ]
+   ]
+  },
+  {
+   "key": "laufer",
+   "group": "Physical/nuclear",
+   "name": "Mike Laufer",
+   "role": "Industry/executive",
+   "first_record": "101",
+   "videos": 3,
+   "dots": [
+    [
+     "Sustainable",
+     "named in passage",
+     "101"
+    ],
+    [
+     "Sustainable",
+     "named in passage",
+     "101"
     ]
    ]
   },
@@ -1525,23 +1770,28 @@
    "group": "Physical/nuclear",
    "name": "Amory Lovins (captions 'anne-marie levins')",
    "role": "Academic/researcher",
+   "first_record": "69",
    "videos": 1,
    "dots": [
     [
      "Unsustainable",
-     "proposed"
+     "introduced before passage",
+     "69"
     ],
     [
      "Unsustainable",
-     "proposed"
+     "introduced before passage",
+     "69"
     ],
     [
      "Unsustainable",
-     "proposed"
+     "introduced before passage",
+     "69"
     ],
     [
      "Unsustainable",
-     "proposed"
+     "introduced before passage",
+     "69"
     ]
    ]
   },
@@ -1550,15 +1800,18 @@
    "group": "Physical/nuclear",
    "name": "Rob Parker",
    "role": "Engineer/technical practitioner",
+   "first_record": "124",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "124"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "124"
     ]
    ]
   },
@@ -1567,11 +1820,13 @@
    "group": "Other field",
    "name": "Olena Lapenko",
    "role": "Engineer/technical practitioner",
+   "first_record": "57",
    "videos": 1,
    "dots": [
     [
      "Conditional sustainability",
-     "direct"
+     "named in passage",
+     "57"
     ]
    ]
   },
@@ -1580,19 +1835,23 @@
    "group": "Other field",
    "name": "Chris",
    "role": "Physician/health",
+   "first_record": "63",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "63"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "63"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "63"
     ]
    ]
   },
@@ -1601,15 +1860,18 @@
    "group": "Physical/nuclear",
    "name": "Professor David Ruzic (caption wording 'ruzick')",
    "role": "Academic/researcher",
+   "first_record": "314",
    "videos": 1,
    "dots": [
     [
      "Unclear or mixed",
-     "direct"
+     "only speaker",
+     "314"
     ],
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "314"
     ]
    ]
   },
@@ -1618,11 +1880,13 @@
    "group": "Other field",
    "name": "Nick Fitz Morris (caption wording)",
    "role": "Engineer/technical practitioner",
+   "first_record": "312",
    "videos": 1,
    "dots": [
     [
      "Unsustainable",
-     "direct"
+     "named in passage",
+     "312"
     ]
    ]
   },
@@ -1631,11 +1895,13 @@
    "group": "Climate",
    "name": "Dr Logan Mitchell",
    "role": "Advocate/activist",
+   "first_record": "311",
    "videos": 1,
    "dots": [
     [
      "Conditional sustainability",
-     "direct"
+     "named in passage",
+     "311"
     ]
    ]
   },
@@ -1644,15 +1910,18 @@
    "group": "Physical/nuclear",
    "name": "Ali (caption wording)",
    "role": "Academic/researcher",
+   "first_record": "309",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "309"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "309"
     ]
    ]
   },
@@ -1661,11 +1930,13 @@
    "group": "Physical/nuclear",
    "name": "R. Scott Kemp",
    "role": "Academic/researcher",
+   "first_record": "308",
    "videos": 4,
    "dots": [
     [
      "Conditional sustainability",
-     "direct"
+     "only speaker",
+     "308"
     ]
    ]
   },
@@ -1674,19 +1945,23 @@
    "group": "Climate",
    "name": "Atte Harjanne (caption wording)",
    "role": "Politician",
+   "first_record": "303",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "303"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "303"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "303"
     ]
    ]
   },
@@ -1695,15 +1970,18 @@
    "group": "Physical/nuclear",
    "name": "Alice (caption wording 'kunya da silva')",
    "role": "Engineer/technical practitioner",
+   "first_record": "303",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "303"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "303"
     ]
    ]
   },
@@ -1712,11 +1990,13 @@
    "group": "Physical/nuclear",
    "name": "Unnamed presenter",
    "role": "Science communicator",
+   "first_record": "319",
    "videos": 4,
    "dots": [
     [
      "Conditional sustainability",
-     "direct"
+     "only speaker",
+     "319"
     ]
    ]
   },
@@ -1725,15 +2005,18 @@
    "group": "Physical/nuclear",
    "name": "Elina",
    "role": "Science communicator",
+   "first_record": "318",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "only speaker",
+     "318"
     ],
     [
      "Unclear or mixed",
-     "direct"
+     "only speaker",
+     "318"
     ]
    ]
   },
@@ -1742,11 +2025,13 @@
    "group": "Other field",
    "name": "Dr. Susan O'Donnell",
    "role": "Academic/researcher",
+   "first_record": "325",
    "videos": 1,
    "dots": [
     [
      "Unsustainable",
-     "direct"
+     "named in passage",
+     "325"
     ]
    ]
   },
@@ -1755,32 +2040,38 @@
    "group": "Physical/nuclear",
    "name": "Dennis Whyte",
    "role": "Academic/researcher",
+   "first_record": "328",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "328"
     ],
     [
      "Conditional sustainability",
-     "direct"
+     "named in passage",
+     "328"
     ],
     [
      "Conditional sustainability",
-     "direct"
+     "named in passage",
+     "328"
     ]
    ]
   },
   {
    "key": "chalmers",
    "group": "Other field",
-   "name": "Mark chers (caption wording",
+   "name": "Mark chers (caption wording; also 'Mark Chalmers')",
    "role": "Industry/executive",
+   "first_record": "333",
    "videos": 1,
    "dots": [
     [
      "Conditional sustainability",
-     "direct"
+     "named in passage",
+     "333"
     ]
    ]
   },
@@ -1789,37 +2080,43 @@
    "group": "Physical/nuclear",
    "name": "Martin King",
    "role": "Engineer/technical practitioner",
+   "first_record": "336",
    "videos": 2,
    "dots": [
     [
      "Conditional sustainability",
-     "direct"
+     "named in passage",
+     "336"
     ]
    ]
   },
   {
    "key": "korsnick",
    "group": "Physical/nuclear",
-   "name": "Maria Corsnik (captions",
+   "name": "Maria Corsnik (captions; description Maria Korsnick)",
    "role": "Industry/executive",
+   "first_record": "388",
    "videos": 4,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "388"
     ]
    ]
   },
   {
    "key": "jessica lovering",
    "group": "Interdisciplinary",
-   "name": "Jessica lovering (captions",
+   "name": "Jessica lovering (captions; Jessica Lovering)",
    "role": "Policy analyst/think tank",
-   "videos": 1,
+   "first_record": "396",
+   "videos": 2,
    "dots": [
     [
      "Conditional sustainability",
-     "direct"
+     "named in passage",
+     "396"
     ]
    ]
   },
@@ -1828,15 +2125,18 @@
    "group": "Biological/ecological",
    "name": "Larkin Mosscrop",
    "role": "Academic/researcher",
+   "first_record": "413",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "413"
     ],
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "413"
     ]
    ]
   },
@@ -1845,24 +2145,28 @@
    "group": "Physical/nuclear",
    "name": "Sama Bilbao Leon (captions)",
    "role": "Professional body",
+   "first_record": "416",
    "videos": 2,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "416"
     ]
    ]
   },
   {
    "key": "philip holt",
    "group": "Physical/nuclear",
-   "name": "Philip Holt (captions",
+   "name": "Philip Holt (captions; also Philip Halt in B7 and Mr. Holtz in B112)",
    "role": "Advocate/activist",
+   "first_record": "450",
    "videos": 1,
    "dots": [
     [
      "Sustainable",
-     "direct"
+     "named in passage",
+     "450"
     ]
    ]
   }
@@ -1871,666 +2175,675 @@
   "year": {
    "2023": [
     53,
-    3501,
+    3190,
     52
    ],
    "2022": [
     60,
-    3056,
+    2786,
     66
    ],
    "2025": [
     47,
-    2107,
+    1977,
     21
    ],
    "2026": [
     71,
-    3432,
+    3148,
     55
    ],
    "2024": [
     37,
-    1253,
+    1135,
     22
    ],
    "2021": [
     32,
-    2295,
+    1931,
     53
    ]
   },
   "length": {
    "under 1,000": [
     59,
-    651,
+    635,
     11
    ],
    "6,000–10,000": [
     44,
-    3040,
+    2747,
     48
    ],
    "1,000–3,000": [
     51,
-    1268,
+    1177,
     28
    ],
    "more than 10,000": [
     99,
-    8417,
+    7479,
     160
    ],
    "3,000–6,000": [
     47,
-    2268,
+    2129,
     22
    ]
   },
   "speakers": {
    "1 speaker": [
     135,
-    4976,
+    4703,
     55
    ],
    "2 speakers": [
     73,
-    3879,
+    3432,
     69
    ],
    "3–4 speakers": [
     52,
-    3629,
+    3139,
     80
    ],
    "5 or more": [
     40,
-    3160,
+    2893,
     65
    ]
   }
  },
  "totals": {
   "videos": 300,
-  "codings": 15644,
+  "codings_inventory": 15644,
+  "codings_analytic": 14167,
   "positions": 269
  },
+ "units": {
+  "profile": "codings counts analytic codings (keyword pass left out); positions counts MAXQDA position segments",
+  "heat": "overlapping segment pairs between two codes in the same document, analytic codings only",
+  "docshare": "percent of documents in the group with the code at least once (analytic codings)",
+  "seg/ov": "MAXQDA position segments and the codes overlapping them (analytic codings)",
+  "table4": "[statements, different people] by canonical group; a shared statement counts once per group",
+  "role": "position decisions with one attributed speaker"
+ },
  "heat": {
-  "Low-carbon electricity|Low-carbon electricity": 0,
-  "Low-carbon electricity|Reliability": 394,
-  "Low-carbon electricity|Radioactive waste": 181,
-  "Low-carbon electricity|Safety and health": 296,
-  "Low-carbon electricity|Biodiversity and ecosystems": 92,
-  "Low-carbon electricity|Water and resource use": 194,
-  "Low-carbon electricity|Economic viability": 558,
-  "Low-carbon electricity|Energy security and resilience": 229,
-  "Low-carbon electricity|Justice and intergenerational impacts": 195,
-  "Low-carbon electricity|Empirical observations and experiments": 101,
-  "Low-carbon electricity|Models and scenarios": 210,
-  "Low-carbon electricity|Statistics and quantitative comparisons": 464,
-  "Low-carbon electricity|Published studies and assessments": 231,
-  "Low-carbon electricity|Professional experience": 54,
-  "Low-carbon electricity|Uncertainty and limitations": 168,
-  "Low-carbon electricity|Standards of evidence and disciplinary boundaries": 122,
-  "Low-carbon electricity|Authorization": 347,
-  "Low-carbon electricity|Rationalization": 352,
-  "Low-carbon electricity|Moral evaluation": 109,
-  "Low-carbon electricity|Mythopoesis": 74,
-  "Low-carbon electricity|Sustainable": 181,
-  "Low-carbon electricity|Conditional sustainability": 21,
-  "Low-carbon electricity|Unsustainable": 67,
-  "Low-carbon electricity|Unclear or mixed": 8,
-  "Reliability|Low-carbon electricity": 394,
-  "Reliability|Reliability": 0,
-  "Reliability|Radioactive waste": 55,
-  "Reliability|Safety and health": 140,
-  "Reliability|Biodiversity and ecosystems": 31,
-  "Reliability|Water and resource use": 93,
-  "Reliability|Economic viability": 375,
-  "Reliability|Energy security and resilience": 133,
-  "Reliability|Justice and intergenerational impacts": 70,
-  "Reliability|Empirical observations and experiments": 63,
-  "Reliability|Models and scenarios": 143,
-  "Reliability|Statistics and quantitative comparisons": 222,
-  "Reliability|Published studies and assessments": 98,
-  "Reliability|Professional experience": 40,
-  "Reliability|Uncertainty and limitations": 79,
-  "Reliability|Standards of evidence and disciplinary boundaries": 94,
-  "Reliability|Authorization": 136,
-  "Reliability|Rationalization": 204,
-  "Reliability|Moral evaluation": 34,
-  "Reliability|Mythopoesis": 21,
-  "Reliability|Sustainable": 87,
-  "Reliability|Conditional sustainability": 6,
-  "Reliability|Unsustainable": 5,
-  "Reliability|Unclear or mixed": 1,
-  "Radioactive waste|Low-carbon electricity": 181,
-  "Radioactive waste|Reliability": 55,
-  "Radioactive waste|Radioactive waste": 0,
-  "Radioactive waste|Safety and health": 480,
-  "Radioactive waste|Biodiversity and ecosystems": 81,
-  "Radioactive waste|Water and resource use": 154,
-  "Radioactive waste|Economic viability": 297,
-  "Radioactive waste|Energy security and resilience": 178,
-  "Radioactive waste|Justice and intergenerational impacts": 331,
-  "Radioactive waste|Empirical observations and experiments": 115,
-  "Radioactive waste|Models and scenarios": 166,
-  "Radioactive waste|Statistics and quantitative comparisons": 384,
-  "Radioactive waste|Published studies and assessments": 186,
-  "Radioactive waste|Professional experience": 100,
-  "Radioactive waste|Uncertainty and limitations": 211,
-  "Radioactive waste|Standards of evidence and disciplinary boundaries": 112,
-  "Radioactive waste|Authorization": 366,
-  "Radioactive waste|Rationalization": 233,
-  "Radioactive waste|Moral evaluation": 111,
-  "Radioactive waste|Mythopoesis": 91,
-  "Radioactive waste|Sustainable": 32,
-  "Radioactive waste|Conditional sustainability": 12,
-  "Radioactive waste|Unsustainable": 38,
-  "Radioactive waste|Unclear or mixed": 6,
-  "Safety and health|Low-carbon electricity": 296,
-  "Safety and health|Reliability": 140,
-  "Safety and health|Radioactive waste": 480,
-  "Safety and health|Safety and health": 0,
-  "Safety and health|Biodiversity and ecosystems": 116,
-  "Safety and health|Water and resource use": 183,
-  "Safety and health|Economic viability": 381,
-  "Safety and health|Energy security and resilience": 275,
-  "Safety and health|Justice and intergenerational impacts": 162,
-  "Safety and health|Empirical observations and experiments": 184,
-  "Safety and health|Models and scenarios": 230,
-  "Safety and health|Statistics and quantitative comparisons": 427,
-  "Safety and health|Published studies and assessments": 209,
-  "Safety and health|Professional experience": 156,
-  "Safety and health|Uncertainty and limitations": 311,
-  "Safety and health|Standards of evidence and disciplinary boundaries": 369,
-  "Safety and health|Authorization": 432,
-  "Safety and health|Rationalization": 575,
-  "Safety and health|Moral evaluation": 96,
-  "Safety and health|Mythopoesis": 107,
-  "Safety and health|Sustainable": 49,
-  "Safety and health|Conditional sustainability": 19,
-  "Safety and health|Unsustainable": 16,
-  "Safety and health|Unclear or mixed": 6,
-  "Biodiversity and ecosystems|Low-carbon electricity": 92,
-  "Biodiversity and ecosystems|Reliability": 31,
-  "Biodiversity and ecosystems|Radioactive waste": 81,
-  "Biodiversity and ecosystems|Safety and health": 116,
-  "Biodiversity and ecosystems|Biodiversity and ecosystems": 0,
-  "Biodiversity and ecosystems|Water and resource use": 123,
-  "Biodiversity and ecosystems|Economic viability": 62,
-  "Biodiversity and ecosystems|Energy security and resilience": 28,
-  "Biodiversity and ecosystems|Justice and intergenerational impacts": 64,
-  "Biodiversity and ecosystems|Empirical observations and experiments": 30,
-  "Biodiversity and ecosystems|Models and scenarios": 32,
-  "Biodiversity and ecosystems|Statistics and quantitative comparisons": 71,
-  "Biodiversity and ecosystems|Published studies and assessments": 40,
-  "Biodiversity and ecosystems|Professional experience": 11,
-  "Biodiversity and ecosystems|Uncertainty and limitations": 40,
-  "Biodiversity and ecosystems|Standards of evidence and disciplinary boundaries": 37,
-  "Biodiversity and ecosystems|Authorization": 59,
-  "Biodiversity and ecosystems|Rationalization": 57,
-  "Biodiversity and ecosystems|Moral evaluation": 30,
-  "Biodiversity and ecosystems|Mythopoesis": 17,
-  "Biodiversity and ecosystems|Sustainable": 28,
-  "Biodiversity and ecosystems|Conditional sustainability": 0,
-  "Biodiversity and ecosystems|Unsustainable": 6,
-  "Biodiversity and ecosystems|Unclear or mixed": 1,
-  "Water and resource use|Low-carbon electricity": 194,
-  "Water and resource use|Reliability": 93,
-  "Water and resource use|Radioactive waste": 154,
-  "Water and resource use|Safety and health": 183,
-  "Water and resource use|Biodiversity and ecosystems": 123,
-  "Water and resource use|Water and resource use": 0,
-  "Water and resource use|Economic viability": 168,
-  "Water and resource use|Energy security and resilience": 107,
-  "Water and resource use|Justice and intergenerational impacts": 145,
-  "Water and resource use|Empirical observations and experiments": 39,
-  "Water and resource use|Models and scenarios": 53,
-  "Water and resource use|Statistics and quantitative comparisons": 184,
-  "Water and resource use|Published studies and assessments": 63,
-  "Water and resource use|Professional experience": 34,
-  "Water and resource use|Uncertainty and limitations": 88,
-  "Water and resource use|Standards of evidence and disciplinary boundaries": 54,
-  "Water and resource use|Authorization": 117,
-  "Water and resource use|Rationalization": 216,
-  "Water and resource use|Moral evaluation": 41,
-  "Water and resource use|Mythopoesis": 24,
-  "Water and resource use|Sustainable": 49,
-  "Water and resource use|Conditional sustainability": 4,
-  "Water and resource use|Unsustainable": 22,
-  "Water and resource use|Unclear or mixed": 2,
-  "Economic viability|Low-carbon electricity": 558,
-  "Economic viability|Reliability": 375,
-  "Economic viability|Radioactive waste": 297,
-  "Economic viability|Safety and health": 381,
-  "Economic viability|Biodiversity and ecosystems": 62,
-  "Economic viability|Water and resource use": 168,
-  "Economic viability|Economic viability": 0,
-  "Economic viability|Energy security and resilience": 325,
-  "Economic viability|Justice and intergenerational impacts": 262,
-  "Economic viability|Empirical observations and experiments": 135,
-  "Economic viability|Models and scenarios": 246,
-  "Economic viability|Statistics and quantitative comparisons": 516,
-  "Economic viability|Published studies and assessments": 203,
-  "Economic viability|Professional experience": 107,
-  "Economic viability|Uncertainty and limitations": 278,
-  "Economic viability|Standards of evidence and disciplinary boundaries": 198,
-  "Economic viability|Authorization": 388,
-  "Economic viability|Rationalization": 537,
-  "Economic viability|Moral evaluation": 102,
-  "Economic viability|Mythopoesis": 78,
-  "Economic viability|Sustainable": 84,
-  "Economic viability|Conditional sustainability": 24,
-  "Economic viability|Unsustainable": 39,
-  "Economic viability|Unclear or mixed": 3,
-  "Energy security and resilience|Low-carbon electricity": 229,
-  "Energy security and resilience|Reliability": 133,
-  "Energy security and resilience|Radioactive waste": 178,
-  "Energy security and resilience|Safety and health": 275,
-  "Energy security and resilience|Biodiversity and ecosystems": 28,
-  "Energy security and resilience|Water and resource use": 107,
-  "Energy security and resilience|Economic viability": 325,
-  "Energy security and resilience|Energy security and resilience": 0,
-  "Energy security and resilience|Justice and intergenerational impacts": 103,
-  "Energy security and resilience|Empirical observations and experiments": 68,
-  "Energy security and resilience|Models and scenarios": 91,
-  "Energy security and resilience|Statistics and quantitative comparisons": 197,
-  "Energy security and resilience|Published studies and assessments": 82,
-  "Energy security and resilience|Professional experience": 42,
-  "Energy security and resilience|Uncertainty and limitations": 113,
-  "Energy security and resilience|Standards of evidence and disciplinary boundaries": 81,
-  "Energy security and resilience|Authorization": 219,
-  "Energy security and resilience|Rationalization": 268,
-  "Energy security and resilience|Moral evaluation": 70,
-  "Energy security and resilience|Mythopoesis": 58,
-  "Energy security and resilience|Sustainable": 52,
-  "Energy security and resilience|Conditional sustainability": 5,
-  "Energy security and resilience|Unsustainable": 18,
-  "Energy security and resilience|Unclear or mixed": 2,
-  "Justice and intergenerational impacts|Low-carbon electricity": 195,
-  "Justice and intergenerational impacts|Reliability": 70,
-  "Justice and intergenerational impacts|Radioactive waste": 331,
-  "Justice and intergenerational impacts|Safety and health": 162,
-  "Justice and intergenerational impacts|Biodiversity and ecosystems": 64,
-  "Justice and intergenerational impacts|Water and resource use": 145,
-  "Justice and intergenerational impacts|Economic viability": 262,
-  "Justice and intergenerational impacts|Energy security and resilience": 103,
-  "Justice and intergenerational impacts|Justice and intergenerational impacts": 0,
-  "Justice and intergenerational impacts|Empirical observations and experiments": 65,
-  "Justice and intergenerational impacts|Models and scenarios": 44,
-  "Justice and intergenerational impacts|Statistics and quantitative comparisons": 144,
-  "Justice and intergenerational impacts|Published studies and assessments": 100,
-  "Justice and intergenerational impacts|Professional experience": 33,
-  "Justice and intergenerational impacts|Uncertainty and limitations": 87,
-  "Justice and intergenerational impacts|Standards of evidence and disciplinary boundaries": 70,
-  "Justice and intergenerational impacts|Authorization": 208,
-  "Justice and intergenerational impacts|Rationalization": 144,
-  "Justice and intergenerational impacts|Moral evaluation": 149,
-  "Justice and intergenerational impacts|Mythopoesis": 28,
-  "Justice and intergenerational impacts|Sustainable": 40,
-  "Justice and intergenerational impacts|Conditional sustainability": 3,
-  "Justice and intergenerational impacts|Unsustainable": 28,
-  "Justice and intergenerational impacts|Unclear or mixed": 1,
-  "Empirical observations and experiments|Low-carbon electricity": 101,
-  "Empirical observations and experiments|Reliability": 63,
-  "Empirical observations and experiments|Radioactive waste": 115,
-  "Empirical observations and experiments|Safety and health": 184,
-  "Empirical observations and experiments|Biodiversity and ecosystems": 30,
-  "Empirical observations and experiments|Water and resource use": 39,
-  "Empirical observations and experiments|Economic viability": 135,
-  "Empirical observations and experiments|Energy security and resilience": 68,
-  "Empirical observations and experiments|Justice and intergenerational impacts": 65,
-  "Empirical observations and experiments|Empirical observations and experiments": 0,
-  "Empirical observations and experiments|Models and scenarios": 73,
-  "Empirical observations and experiments|Statistics and quantitative comparisons": 151,
-  "Empirical observations and experiments|Published studies and assessments": 62,
-  "Empirical observations and experiments|Professional experience": 29,
-  "Empirical observations and experiments|Uncertainty and limitations": 75,
-  "Empirical observations and experiments|Standards of evidence and disciplinary boundaries": 75,
-  "Empirical observations and experiments|Authorization": 118,
-  "Empirical observations and experiments|Rationalization": 111,
-  "Empirical observations and experiments|Moral evaluation": 21,
-  "Empirical observations and experiments|Mythopoesis": 19,
-  "Empirical observations and experiments|Sustainable": 21,
-  "Empirical observations and experiments|Conditional sustainability": 1,
-  "Empirical observations and experiments|Unsustainable": 3,
-  "Empirical observations and experiments|Unclear or mixed": 1,
-  "Models and scenarios|Low-carbon electricity": 210,
-  "Models and scenarios|Reliability": 143,
-  "Models and scenarios|Radioactive waste": 166,
-  "Models and scenarios|Safety and health": 230,
-  "Models and scenarios|Biodiversity and ecosystems": 32,
-  "Models and scenarios|Water and resource use": 53,
-  "Models and scenarios|Economic viability": 246,
-  "Models and scenarios|Energy security and resilience": 91,
-  "Models and scenarios|Justice and intergenerational impacts": 44,
-  "Models and scenarios|Empirical observations and experiments": 73,
-  "Models and scenarios|Models and scenarios": 0,
-  "Models and scenarios|Statistics and quantitative comparisons": 167,
-  "Models and scenarios|Published studies and assessments": 109,
-  "Models and scenarios|Professional experience": 23,
-  "Models and scenarios|Uncertainty and limitations": 131,
-  "Models and scenarios|Standards of evidence and disciplinary boundaries": 101,
-  "Models and scenarios|Authorization": 134,
-  "Models and scenarios|Rationalization": 105,
-  "Models and scenarios|Moral evaluation": 15,
-  "Models and scenarios|Mythopoesis": 15,
-  "Models and scenarios|Sustainable": 31,
-  "Models and scenarios|Conditional sustainability": 7,
-  "Models and scenarios|Unsustainable": 3,
-  "Models and scenarios|Unclear or mixed": 0,
-  "Statistics and quantitative comparisons|Low-carbon electricity": 464,
-  "Statistics and quantitative comparisons|Reliability": 222,
-  "Statistics and quantitative comparisons|Radioactive waste": 384,
-  "Statistics and quantitative comparisons|Safety and health": 427,
-  "Statistics and quantitative comparisons|Biodiversity and ecosystems": 71,
-  "Statistics and quantitative comparisons|Water and resource use": 184,
-  "Statistics and quantitative comparisons|Economic viability": 516,
-  "Statistics and quantitative comparisons|Energy security and resilience": 197,
-  "Statistics and quantitative comparisons|Justice and intergenerational impacts": 144,
-  "Statistics and quantitative comparisons|Empirical observations and experiments": 151,
-  "Statistics and quantitative comparisons|Models and scenarios": 167,
-  "Statistics and quantitative comparisons|Statistics and quantitative comparisons": 0,
-  "Statistics and quantitative comparisons|Published studies and assessments": 195,
-  "Statistics and quantitative comparisons|Professional experience": 87,
-  "Statistics and quantitative comparisons|Uncertainty and limitations": 194,
-  "Statistics and quantitative comparisons|Standards of evidence and disciplinary boundaries": 161,
-  "Statistics and quantitative comparisons|Authorization": 231,
-  "Statistics and quantitative comparisons|Rationalization": 504,
-  "Statistics and quantitative comparisons|Moral evaluation": 62,
-  "Statistics and quantitative comparisons|Mythopoesis": 59,
-  "Statistics and quantitative comparisons|Sustainable": 45,
-  "Statistics and quantitative comparisons|Conditional sustainability": 4,
-  "Statistics and quantitative comparisons|Unsustainable": 19,
-  "Statistics and quantitative comparisons|Unclear or mixed": 3,
-  "Published studies and assessments|Low-carbon electricity": 231,
-  "Published studies and assessments|Reliability": 98,
-  "Published studies and assessments|Radioactive waste": 186,
-  "Published studies and assessments|Safety and health": 209,
-  "Published studies and assessments|Biodiversity and ecosystems": 40,
-  "Published studies and assessments|Water and resource use": 63,
-  "Published studies and assessments|Economic viability": 203,
-  "Published studies and assessments|Energy security and resilience": 82,
-  "Published studies and assessments|Justice and intergenerational impacts": 100,
-  "Published studies and assessments|Empirical observations and experiments": 62,
-  "Published studies and assessments|Models and scenarios": 109,
-  "Published studies and assessments|Statistics and quantitative comparisons": 195,
-  "Published studies and assessments|Published studies and assessments": 0,
-  "Published studies and assessments|Professional experience": 22,
-  "Published studies and assessments|Uncertainty and limitations": 90,
-  "Published studies and assessments|Standards of evidence and disciplinary boundaries": 99,
-  "Published studies and assessments|Authorization": 211,
-  "Published studies and assessments|Rationalization": 144,
-  "Published studies and assessments|Moral evaluation": 49,
-  "Published studies and assessments|Mythopoesis": 42,
-  "Published studies and assessments|Sustainable": 36,
-  "Published studies and assessments|Conditional sustainability": 8,
-  "Published studies and assessments|Unsustainable": 6,
-  "Published studies and assessments|Unclear or mixed": 1,
-  "Professional experience|Low-carbon electricity": 54,
-  "Professional experience|Reliability": 40,
-  "Professional experience|Radioactive waste": 100,
-  "Professional experience|Safety and health": 156,
-  "Professional experience|Biodiversity and ecosystems": 11,
-  "Professional experience|Water and resource use": 34,
-  "Professional experience|Economic viability": 107,
-  "Professional experience|Energy security and resilience": 42,
-  "Professional experience|Justice and intergenerational impacts": 33,
-  "Professional experience|Empirical observations and experiments": 29,
-  "Professional experience|Models and scenarios": 23,
-  "Professional experience|Statistics and quantitative comparisons": 87,
-  "Professional experience|Published studies and assessments": 22,
-  "Professional experience|Professional experience": 0,
-  "Professional experience|Uncertainty and limitations": 42,
-  "Professional experience|Standards of evidence and disciplinary boundaries": 60,
-  "Professional experience|Authorization": 81,
-  "Professional experience|Rationalization": 122,
-  "Professional experience|Moral evaluation": 20,
-  "Professional experience|Mythopoesis": 30,
-  "Professional experience|Sustainable": 6,
-  "Professional experience|Conditional sustainability": 1,
-  "Professional experience|Unsustainable": 3,
-  "Professional experience|Unclear or mixed": 0,
-  "Uncertainty and limitations|Low-carbon electricity": 168,
-  "Uncertainty and limitations|Reliability": 79,
-  "Uncertainty and limitations|Radioactive waste": 211,
-  "Uncertainty and limitations|Safety and health": 311,
-  "Uncertainty and limitations|Biodiversity and ecosystems": 40,
-  "Uncertainty and limitations|Water and resource use": 88,
-  "Uncertainty and limitations|Economic viability": 278,
-  "Uncertainty and limitations|Energy security and resilience": 113,
-  "Uncertainty and limitations|Justice and intergenerational impacts": 87,
-  "Uncertainty and limitations|Empirical observations and experiments": 75,
-  "Uncertainty and limitations|Models and scenarios": 131,
-  "Uncertainty and limitations|Statistics and quantitative comparisons": 194,
-  "Uncertainty and limitations|Published studies and assessments": 90,
-  "Uncertainty and limitations|Professional experience": 42,
-  "Uncertainty and limitations|Uncertainty and limitations": 0,
-  "Uncertainty and limitations|Standards of evidence and disciplinary boundaries": 214,
-  "Uncertainty and limitations|Authorization": 165,
-  "Uncertainty and limitations|Rationalization": 348,
-  "Uncertainty and limitations|Moral evaluation": 36,
-  "Uncertainty and limitations|Mythopoesis": 39,
-  "Uncertainty and limitations|Sustainable": 9,
-  "Uncertainty and limitations|Conditional sustainability": 7,
-  "Uncertainty and limitations|Unsustainable": 7,
-  "Uncertainty and limitations|Unclear or mixed": 2,
-  "Standards of evidence and disciplinary boundaries|Low-carbon electricity": 122,
-  "Standards of evidence and disciplinary boundaries|Reliability": 94,
-  "Standards of evidence and disciplinary boundaries|Radioactive waste": 112,
-  "Standards of evidence and disciplinary boundaries|Safety and health": 369,
-  "Standards of evidence and disciplinary boundaries|Biodiversity and ecosystems": 37,
-  "Standards of evidence and disciplinary boundaries|Water and resource use": 54,
-  "Standards of evidence and disciplinary boundaries|Economic viability": 198,
-  "Standards of evidence and disciplinary boundaries|Energy security and resilience": 81,
-  "Standards of evidence and disciplinary boundaries|Justice and intergenerational impacts": 70,
-  "Standards of evidence and disciplinary boundaries|Empirical observations and experiments": 75,
-  "Standards of evidence and disciplinary boundaries|Models and scenarios": 101,
-  "Standards of evidence and disciplinary boundaries|Statistics and quantitative comparisons": 161,
-  "Standards of evidence and disciplinary boundaries|Published studies and assessments": 99,
-  "Standards of evidence and disciplinary boundaries|Professional experience": 60,
-  "Standards of evidence and disciplinary boundaries|Uncertainty and limitations": 214,
-  "Standards of evidence and disciplinary boundaries|Standards of evidence and disciplinary boundaries": 0,
-  "Standards of evidence and disciplinary boundaries|Authorization": 213,
-  "Standards of evidence and disciplinary boundaries|Rationalization": 279,
-  "Standards of evidence and disciplinary boundaries|Moral evaluation": 58,
-  "Standards of evidence and disciplinary boundaries|Mythopoesis": 52,
-  "Standards of evidence and disciplinary boundaries|Sustainable": 19,
-  "Standards of evidence and disciplinary boundaries|Conditional sustainability": 1,
-  "Standards of evidence and disciplinary boundaries|Unsustainable": 6,
-  "Standards of evidence and disciplinary boundaries|Unclear or mixed": 2,
-  "Authorization|Low-carbon electricity": 347,
-  "Authorization|Reliability": 136,
-  "Authorization|Radioactive waste": 366,
-  "Authorization|Safety and health": 432,
-  "Authorization|Biodiversity and ecosystems": 59,
-  "Authorization|Water and resource use": 117,
-  "Authorization|Economic viability": 388,
-  "Authorization|Energy security and resilience": 219,
-  "Authorization|Justice and intergenerational impacts": 208,
-  "Authorization|Empirical observations and experiments": 118,
-  "Authorization|Models and scenarios": 134,
-  "Authorization|Statistics and quantitative comparisons": 231,
-  "Authorization|Published studies and assessments": 211,
-  "Authorization|Professional experience": 81,
-  "Authorization|Uncertainty and limitations": 165,
-  "Authorization|Standards of evidence and disciplinary boundaries": 213,
   "Authorization|Authorization": 0,
-  "Authorization|Rationalization": 203,
+  "Authorization|Biodiversity and ecosystems": 57,
+  "Authorization|Economic viability": 363,
+  "Authorization|Empirical observations and experiments": 118,
+  "Authorization|Energy security and resilience": 201,
+  "Authorization|Justice and intergenerational impacts": 175,
+  "Authorization|Low-carbon electricity": 273,
+  "Authorization|Models and scenarios": 134,
   "Authorization|Moral evaluation": 69,
   "Authorization|Mythopoesis": 43,
+  "Authorization|Professional experience": 81,
+  "Authorization|Published studies and assessments": 211,
+  "Authorization|Radioactive waste": 216,
+  "Authorization|Rationalization": 203,
+  "Authorization|Reliability": 125,
+  "Authorization|Safety and health": 383,
+  "Authorization|Standards of evidence and disciplinary boundaries": 213,
+  "Authorization|Statistics and quantitative comparisons": 231,
+  "Authorization|Uncertainty and limitations": 165,
+  "Authorization|Water and resource use": 94,
   "Authorization|Sustainable": 54,
-  "Authorization|Conditional sustainability": 11,
   "Authorization|Unsustainable": 18,
+  "Authorization|Conditional sustainability": 11,
   "Authorization|Unclear or mixed": 1,
-  "Rationalization|Low-carbon electricity": 352,
-  "Rationalization|Reliability": 204,
-  "Rationalization|Radioactive waste": 233,
-  "Rationalization|Safety and health": 575,
-  "Rationalization|Biodiversity and ecosystems": 57,
-  "Rationalization|Water and resource use": 216,
-  "Rationalization|Economic viability": 537,
-  "Rationalization|Energy security and resilience": 268,
-  "Rationalization|Justice and intergenerational impacts": 144,
-  "Rationalization|Empirical observations and experiments": 111,
-  "Rationalization|Models and scenarios": 105,
-  "Rationalization|Statistics and quantitative comparisons": 504,
-  "Rationalization|Published studies and assessments": 144,
-  "Rationalization|Professional experience": 122,
-  "Rationalization|Uncertainty and limitations": 348,
-  "Rationalization|Standards of evidence and disciplinary boundaries": 279,
-  "Rationalization|Authorization": 203,
-  "Rationalization|Rationalization": 0,
-  "Rationalization|Moral evaluation": 120,
-  "Rationalization|Mythopoesis": 111,
-  "Rationalization|Sustainable": 27,
-  "Rationalization|Conditional sustainability": 6,
-  "Rationalization|Unsustainable": 10,
-  "Rationalization|Unclear or mixed": 8,
-  "Moral evaluation|Low-carbon electricity": 109,
-  "Moral evaluation|Reliability": 34,
-  "Moral evaluation|Radioactive waste": 111,
-  "Moral evaluation|Safety and health": 96,
-  "Moral evaluation|Biodiversity and ecosystems": 30,
-  "Moral evaluation|Water and resource use": 41,
-  "Moral evaluation|Economic viability": 102,
-  "Moral evaluation|Energy security and resilience": 70,
-  "Moral evaluation|Justice and intergenerational impacts": 149,
-  "Moral evaluation|Empirical observations and experiments": 21,
-  "Moral evaluation|Models and scenarios": 15,
-  "Moral evaluation|Statistics and quantitative comparisons": 62,
-  "Moral evaluation|Published studies and assessments": 49,
-  "Moral evaluation|Professional experience": 20,
-  "Moral evaluation|Uncertainty and limitations": 36,
-  "Moral evaluation|Standards of evidence and disciplinary boundaries": 58,
+  "Biodiversity and ecosystems|Authorization": 57,
+  "Biodiversity and ecosystems|Biodiversity and ecosystems": 0,
+  "Biodiversity and ecosystems|Economic viability": 60,
+  "Biodiversity and ecosystems|Empirical observations and experiments": 29,
+  "Biodiversity and ecosystems|Energy security and resilience": 27,
+  "Biodiversity and ecosystems|Justice and intergenerational impacts": 56,
+  "Biodiversity and ecosystems|Low-carbon electricity": 60,
+  "Biodiversity and ecosystems|Models and scenarios": 32,
+  "Biodiversity and ecosystems|Moral evaluation": 30,
+  "Biodiversity and ecosystems|Mythopoesis": 15,
+  "Biodiversity and ecosystems|Professional experience": 10,
+  "Biodiversity and ecosystems|Published studies and assessments": 38,
+  "Biodiversity and ecosystems|Radioactive waste": 60,
+  "Biodiversity and ecosystems|Rationalization": 55,
+  "Biodiversity and ecosystems|Reliability": 28,
+  "Biodiversity and ecosystems|Safety and health": 101,
+  "Biodiversity and ecosystems|Standards of evidence and disciplinary boundaries": 37,
+  "Biodiversity and ecosystems|Statistics and quantitative comparisons": 68,
+  "Biodiversity and ecosystems|Uncertainty and limitations": 40,
+  "Biodiversity and ecosystems|Water and resource use": 100,
+  "Biodiversity and ecosystems|Sustainable": 26,
+  "Biodiversity and ecosystems|Unsustainable": 6,
+  "Biodiversity and ecosystems|Conditional sustainability": 0,
+  "Biodiversity and ecosystems|Unclear or mixed": 1,
+  "Economic viability|Authorization": 363,
+  "Economic viability|Biodiversity and ecosystems": 60,
+  "Economic viability|Economic viability": 0,
+  "Economic viability|Empirical observations and experiments": 127,
+  "Economic viability|Energy security and resilience": 293,
+  "Economic viability|Justice and intergenerational impacts": 227,
+  "Economic viability|Low-carbon electricity": 435,
+  "Economic viability|Models and scenarios": 218,
+  "Economic viability|Moral evaluation": 96,
+  "Economic viability|Mythopoesis": 77,
+  "Economic viability|Professional experience": 100,
+  "Economic viability|Published studies and assessments": 190,
+  "Economic viability|Radioactive waste": 206,
+  "Economic viability|Rationalization": 535,
+  "Economic viability|Reliability": 299,
+  "Economic viability|Safety and health": 353,
+  "Economic viability|Standards of evidence and disciplinary boundaries": 188,
+  "Economic viability|Statistics and quantitative comparisons": 483,
+  "Economic viability|Uncertainty and limitations": 274,
+  "Economic viability|Water and resource use": 146,
+  "Economic viability|Sustainable": 75,
+  "Economic viability|Unsustainable": 37,
+  "Economic viability|Conditional sustainability": 23,
+  "Economic viability|Unclear or mixed": 3,
+  "Empirical observations and experiments|Authorization": 118,
+  "Empirical observations and experiments|Biodiversity and ecosystems": 29,
+  "Empirical observations and experiments|Economic viability": 127,
+  "Empirical observations and experiments|Empirical observations and experiments": 0,
+  "Empirical observations and experiments|Energy security and resilience": 65,
+  "Empirical observations and experiments|Justice and intergenerational impacts": 60,
+  "Empirical observations and experiments|Low-carbon electricity": 90,
+  "Empirical observations and experiments|Models and scenarios": 73,
+  "Empirical observations and experiments|Moral evaluation": 21,
+  "Empirical observations and experiments|Mythopoesis": 19,
+  "Empirical observations and experiments|Professional experience": 29,
+  "Empirical observations and experiments|Published studies and assessments": 62,
+  "Empirical observations and experiments|Radioactive waste": 77,
+  "Empirical observations and experiments|Rationalization": 111,
+  "Empirical observations and experiments|Reliability": 60,
+  "Empirical observations and experiments|Safety and health": 168,
+  "Empirical observations and experiments|Standards of evidence and disciplinary boundaries": 75,
+  "Empirical observations and experiments|Statistics and quantitative comparisons": 151,
+  "Empirical observations and experiments|Uncertainty and limitations": 75,
+  "Empirical observations and experiments|Water and resource use": 37,
+  "Empirical observations and experiments|Sustainable": 21,
+  "Empirical observations and experiments|Unsustainable": 3,
+  "Empirical observations and experiments|Conditional sustainability": 1,
+  "Empirical observations and experiments|Unclear or mixed": 1,
+  "Energy security and resilience|Authorization": 201,
+  "Energy security and resilience|Biodiversity and ecosystems": 27,
+  "Energy security and resilience|Economic viability": 293,
+  "Energy security and resilience|Empirical observations and experiments": 65,
+  "Energy security and resilience|Energy security and resilience": 0,
+  "Energy security and resilience|Justice and intergenerational impacts": 87,
+  "Energy security and resilience|Low-carbon electricity": 182,
+  "Energy security and resilience|Models and scenarios": 85,
+  "Energy security and resilience|Moral evaluation": 69,
+  "Energy security and resilience|Mythopoesis": 54,
+  "Energy security and resilience|Professional experience": 42,
+  "Energy security and resilience|Published studies and assessments": 78,
+  "Energy security and resilience|Radioactive waste": 120,
+  "Energy security and resilience|Rationalization": 264,
+  "Energy security and resilience|Reliability": 109,
+  "Energy security and resilience|Safety and health": 245,
+  "Energy security and resilience|Standards of evidence and disciplinary boundaries": 81,
+  "Energy security and resilience|Statistics and quantitative comparisons": 190,
+  "Energy security and resilience|Uncertainty and limitations": 113,
+  "Energy security and resilience|Water and resource use": 84,
+  "Energy security and resilience|Sustainable": 46,
+  "Energy security and resilience|Unsustainable": 18,
+  "Energy security and resilience|Conditional sustainability": 5,
+  "Energy security and resilience|Unclear or mixed": 1,
+  "Justice and intergenerational impacts|Authorization": 175,
+  "Justice and intergenerational impacts|Biodiversity and ecosystems": 56,
+  "Justice and intergenerational impacts|Economic viability": 227,
+  "Justice and intergenerational impacts|Empirical observations and experiments": 60,
+  "Justice and intergenerational impacts|Energy security and resilience": 87,
+  "Justice and intergenerational impacts|Justice and intergenerational impacts": 0,
+  "Justice and intergenerational impacts|Low-carbon electricity": 151,
+  "Justice and intergenerational impacts|Models and scenarios": 38,
+  "Justice and intergenerational impacts|Moral evaluation": 132,
+  "Justice and intergenerational impacts|Mythopoesis": 28,
+  "Justice and intergenerational impacts|Professional experience": 32,
+  "Justice and intergenerational impacts|Published studies and assessments": 89,
+  "Justice and intergenerational impacts|Radioactive waste": 201,
+  "Justice and intergenerational impacts|Rationalization": 143,
+  "Justice and intergenerational impacts|Reliability": 62,
+  "Justice and intergenerational impacts|Safety and health": 148,
+  "Justice and intergenerational impacts|Standards of evidence and disciplinary boundaries": 59,
+  "Justice and intergenerational impacts|Statistics and quantitative comparisons": 134,
+  "Justice and intergenerational impacts|Uncertainty and limitations": 82,
+  "Justice and intergenerational impacts|Water and resource use": 106,
+  "Justice and intergenerational impacts|Sustainable": 39,
+  "Justice and intergenerational impacts|Unsustainable": 21,
+  "Justice and intergenerational impacts|Conditional sustainability": 3,
+  "Justice and intergenerational impacts|Unclear or mixed": 0,
+  "Low-carbon electricity|Authorization": 273,
+  "Low-carbon electricity|Biodiversity and ecosystems": 60,
+  "Low-carbon electricity|Economic viability": 435,
+  "Low-carbon electricity|Empirical observations and experiments": 90,
+  "Low-carbon electricity|Energy security and resilience": 182,
+  "Low-carbon electricity|Justice and intergenerational impacts": 151,
+  "Low-carbon electricity|Low-carbon electricity": 0,
+  "Low-carbon electricity|Models and scenarios": 163,
+  "Low-carbon electricity|Moral evaluation": 90,
+  "Low-carbon electricity|Mythopoesis": 58,
+  "Low-carbon electricity|Professional experience": 41,
+  "Low-carbon electricity|Published studies and assessments": 172,
+  "Low-carbon electricity|Radioactive waste": 113,
+  "Low-carbon electricity|Rationalization": 343,
+  "Low-carbon electricity|Reliability": 299,
+  "Low-carbon electricity|Safety and health": 233,
+  "Low-carbon electricity|Standards of evidence and disciplinary boundaries": 104,
+  "Low-carbon electricity|Statistics and quantitative comparisons": 375,
+  "Low-carbon electricity|Uncertainty and limitations": 143,
+  "Low-carbon electricity|Water and resource use": 136,
+  "Low-carbon electricity|Sustainable": 125,
+  "Low-carbon electricity|Unsustainable": 44,
+  "Low-carbon electricity|Conditional sustainability": 17,
+  "Low-carbon electricity|Unclear or mixed": 7,
+  "Models and scenarios|Authorization": 134,
+  "Models and scenarios|Biodiversity and ecosystems": 32,
+  "Models and scenarios|Economic viability": 218,
+  "Models and scenarios|Empirical observations and experiments": 73,
+  "Models and scenarios|Energy security and resilience": 85,
+  "Models and scenarios|Justice and intergenerational impacts": 38,
+  "Models and scenarios|Low-carbon electricity": 163,
+  "Models and scenarios|Models and scenarios": 0,
+  "Models and scenarios|Moral evaluation": 15,
+  "Models and scenarios|Mythopoesis": 15,
+  "Models and scenarios|Professional experience": 23,
+  "Models and scenarios|Published studies and assessments": 109,
+  "Models and scenarios|Radioactive waste": 103,
+  "Models and scenarios|Rationalization": 105,
+  "Models and scenarios|Reliability": 106,
+  "Models and scenarios|Safety and health": 208,
+  "Models and scenarios|Standards of evidence and disciplinary boundaries": 101,
+  "Models and scenarios|Statistics and quantitative comparisons": 167,
+  "Models and scenarios|Uncertainty and limitations": 131,
+  "Models and scenarios|Water and resource use": 44,
+  "Models and scenarios|Sustainable": 31,
+  "Models and scenarios|Unsustainable": 3,
+  "Models and scenarios|Conditional sustainability": 7,
+  "Models and scenarios|Unclear or mixed": 0,
   "Moral evaluation|Authorization": 69,
-  "Moral evaluation|Rationalization": 120,
+  "Moral evaluation|Biodiversity and ecosystems": 30,
+  "Moral evaluation|Economic viability": 96,
+  "Moral evaluation|Empirical observations and experiments": 21,
+  "Moral evaluation|Energy security and resilience": 69,
+  "Moral evaluation|Justice and intergenerational impacts": 132,
+  "Moral evaluation|Low-carbon electricity": 90,
+  "Moral evaluation|Models and scenarios": 15,
   "Moral evaluation|Moral evaluation": 0,
   "Moral evaluation|Mythopoesis": 33,
+  "Moral evaluation|Professional experience": 20,
+  "Moral evaluation|Published studies and assessments": 49,
+  "Moral evaluation|Radioactive waste": 76,
+  "Moral evaluation|Rationalization": 120,
+  "Moral evaluation|Reliability": 29,
+  "Moral evaluation|Safety and health": 93,
+  "Moral evaluation|Standards of evidence and disciplinary boundaries": 58,
+  "Moral evaluation|Statistics and quantitative comparisons": 62,
+  "Moral evaluation|Uncertainty and limitations": 36,
+  "Moral evaluation|Water and resource use": 38,
   "Moral evaluation|Sustainable": 18,
-  "Moral evaluation|Conditional sustainability": 2,
   "Moral evaluation|Unsustainable": 10,
+  "Moral evaluation|Conditional sustainability": 2,
   "Moral evaluation|Unclear or mixed": 1,
-  "Mythopoesis|Low-carbon electricity": 74,
-  "Mythopoesis|Reliability": 21,
-  "Mythopoesis|Radioactive waste": 91,
-  "Mythopoesis|Safety and health": 107,
-  "Mythopoesis|Biodiversity and ecosystems": 17,
-  "Mythopoesis|Water and resource use": 24,
-  "Mythopoesis|Economic viability": 78,
-  "Mythopoesis|Energy security and resilience": 58,
-  "Mythopoesis|Justice and intergenerational impacts": 28,
-  "Mythopoesis|Empirical observations and experiments": 19,
-  "Mythopoesis|Models and scenarios": 15,
-  "Mythopoesis|Statistics and quantitative comparisons": 59,
-  "Mythopoesis|Published studies and assessments": 42,
-  "Mythopoesis|Professional experience": 30,
-  "Mythopoesis|Uncertainty and limitations": 39,
-  "Mythopoesis|Standards of evidence and disciplinary boundaries": 52,
   "Mythopoesis|Authorization": 43,
-  "Mythopoesis|Rationalization": 111,
+  "Mythopoesis|Biodiversity and ecosystems": 15,
+  "Mythopoesis|Economic viability": 77,
+  "Mythopoesis|Empirical observations and experiments": 19,
+  "Mythopoesis|Energy security and resilience": 54,
+  "Mythopoesis|Justice and intergenerational impacts": 28,
+  "Mythopoesis|Low-carbon electricity": 58,
+  "Mythopoesis|Models and scenarios": 15,
   "Mythopoesis|Moral evaluation": 33,
   "Mythopoesis|Mythopoesis": 0,
+  "Mythopoesis|Professional experience": 30,
+  "Mythopoesis|Published studies and assessments": 42,
+  "Mythopoesis|Radioactive waste": 53,
+  "Mythopoesis|Rationalization": 111,
+  "Mythopoesis|Reliability": 16,
+  "Mythopoesis|Safety and health": 103,
+  "Mythopoesis|Standards of evidence and disciplinary boundaries": 52,
+  "Mythopoesis|Statistics and quantitative comparisons": 59,
+  "Mythopoesis|Uncertainty and limitations": 39,
+  "Mythopoesis|Water and resource use": 21,
   "Mythopoesis|Sustainable": 17,
-  "Mythopoesis|Conditional sustainability": 4,
   "Mythopoesis|Unsustainable": 2,
+  "Mythopoesis|Conditional sustainability": 4,
   "Mythopoesis|Unclear or mixed": 0,
-  "Sustainable|Low-carbon electricity": 181,
-  "Sustainable|Reliability": 87,
-  "Sustainable|Radioactive waste": 32,
-  "Sustainable|Safety and health": 49,
-  "Sustainable|Biodiversity and ecosystems": 28,
-  "Sustainable|Water and resource use": 49,
-  "Sustainable|Economic viability": 84,
-  "Sustainable|Energy security and resilience": 52,
-  "Sustainable|Justice and intergenerational impacts": 40,
-  "Sustainable|Empirical observations and experiments": 21,
-  "Sustainable|Models and scenarios": 31,
-  "Sustainable|Statistics and quantitative comparisons": 45,
-  "Sustainable|Published studies and assessments": 36,
-  "Sustainable|Professional experience": 6,
-  "Sustainable|Uncertainty and limitations": 9,
-  "Sustainable|Standards of evidence and disciplinary boundaries": 19,
+  "Professional experience|Authorization": 81,
+  "Professional experience|Biodiversity and ecosystems": 10,
+  "Professional experience|Economic viability": 100,
+  "Professional experience|Empirical observations and experiments": 29,
+  "Professional experience|Energy security and resilience": 42,
+  "Professional experience|Justice and intergenerational impacts": 32,
+  "Professional experience|Low-carbon electricity": 41,
+  "Professional experience|Models and scenarios": 23,
+  "Professional experience|Moral evaluation": 20,
+  "Professional experience|Mythopoesis": 30,
+  "Professional experience|Professional experience": 0,
+  "Professional experience|Published studies and assessments": 22,
+  "Professional experience|Radioactive waste": 61,
+  "Professional experience|Rationalization": 122,
+  "Professional experience|Reliability": 30,
+  "Professional experience|Safety and health": 141,
+  "Professional experience|Standards of evidence and disciplinary boundaries": 60,
+  "Professional experience|Statistics and quantitative comparisons": 87,
+  "Professional experience|Uncertainty and limitations": 42,
+  "Professional experience|Water and resource use": 28,
+  "Professional experience|Sustainable": 6,
+  "Professional experience|Unsustainable": 3,
+  "Professional experience|Conditional sustainability": 1,
+  "Professional experience|Unclear or mixed": 0,
+  "Published studies and assessments|Authorization": 211,
+  "Published studies and assessments|Biodiversity and ecosystems": 38,
+  "Published studies and assessments|Economic viability": 190,
+  "Published studies and assessments|Empirical observations and experiments": 62,
+  "Published studies and assessments|Energy security and resilience": 78,
+  "Published studies and assessments|Justice and intergenerational impacts": 89,
+  "Published studies and assessments|Low-carbon electricity": 172,
+  "Published studies and assessments|Models and scenarios": 109,
+  "Published studies and assessments|Moral evaluation": 49,
+  "Published studies and assessments|Mythopoesis": 42,
+  "Published studies and assessments|Professional experience": 22,
+  "Published studies and assessments|Published studies and assessments": 0,
+  "Published studies and assessments|Radioactive waste": 113,
+  "Published studies and assessments|Rationalization": 144,
+  "Published studies and assessments|Reliability": 81,
+  "Published studies and assessments|Safety and health": 191,
+  "Published studies and assessments|Standards of evidence and disciplinary boundaries": 99,
+  "Published studies and assessments|Statistics and quantitative comparisons": 195,
+  "Published studies and assessments|Uncertainty and limitations": 90,
+  "Published studies and assessments|Water and resource use": 51,
+  "Published studies and assessments|Sustainable": 36,
+  "Published studies and assessments|Unsustainable": 6,
+  "Published studies and assessments|Conditional sustainability": 8,
+  "Published studies and assessments|Unclear or mixed": 1,
+  "Radioactive waste|Authorization": 216,
+  "Radioactive waste|Biodiversity and ecosystems": 60,
+  "Radioactive waste|Economic viability": 206,
+  "Radioactive waste|Empirical observations and experiments": 77,
+  "Radioactive waste|Energy security and resilience": 120,
+  "Radioactive waste|Justice and intergenerational impacts": 201,
+  "Radioactive waste|Low-carbon electricity": 113,
+  "Radioactive waste|Models and scenarios": 103,
+  "Radioactive waste|Moral evaluation": 76,
+  "Radioactive waste|Mythopoesis": 53,
+  "Radioactive waste|Professional experience": 61,
+  "Radioactive waste|Published studies and assessments": 113,
+  "Radioactive waste|Radioactive waste": 0,
+  "Radioactive waste|Rationalization": 221,
+  "Radioactive waste|Reliability": 39,
+  "Radioactive waste|Safety and health": 317,
+  "Radioactive waste|Standards of evidence and disciplinary boundaries": 80,
+  "Radioactive waste|Statistics and quantitative comparisons": 256,
+  "Radioactive waste|Uncertainty and limitations": 147,
+  "Radioactive waste|Water and resource use": 106,
+  "Radioactive waste|Sustainable": 17,
+  "Radioactive waste|Unsustainable": 23,
+  "Radioactive waste|Conditional sustainability": 9,
+  "Radioactive waste|Unclear or mixed": 3,
+  "Rationalization|Authorization": 203,
+  "Rationalization|Biodiversity and ecosystems": 55,
+  "Rationalization|Economic viability": 535,
+  "Rationalization|Empirical observations and experiments": 111,
+  "Rationalization|Energy security and resilience": 264,
+  "Rationalization|Justice and intergenerational impacts": 143,
+  "Rationalization|Low-carbon electricity": 343,
+  "Rationalization|Models and scenarios": 105,
+  "Rationalization|Moral evaluation": 120,
+  "Rationalization|Mythopoesis": 111,
+  "Rationalization|Professional experience": 122,
+  "Rationalization|Published studies and assessments": 144,
+  "Rationalization|Radioactive waste": 221,
+  "Rationalization|Rationalization": 0,
+  "Rationalization|Reliability": 203,
+  "Rationalization|Safety and health": 569,
+  "Rationalization|Standards of evidence and disciplinary boundaries": 279,
+  "Rationalization|Statistics and quantitative comparisons": 504,
+  "Rationalization|Uncertainty and limitations": 348,
+  "Rationalization|Water and resource use": 216,
+  "Rationalization|Sustainable": 27,
+  "Rationalization|Unsustainable": 10,
+  "Rationalization|Conditional sustainability": 6,
+  "Rationalization|Unclear or mixed": 8,
+  "Reliability|Authorization": 125,
+  "Reliability|Biodiversity and ecosystems": 28,
+  "Reliability|Economic viability": 299,
+  "Reliability|Empirical observations and experiments": 60,
+  "Reliability|Energy security and resilience": 109,
+  "Reliability|Justice and intergenerational impacts": 62,
+  "Reliability|Low-carbon electricity": 299,
+  "Reliability|Models and scenarios": 106,
+  "Reliability|Moral evaluation": 29,
+  "Reliability|Mythopoesis": 16,
+  "Reliability|Professional experience": 30,
+  "Reliability|Published studies and assessments": 81,
+  "Reliability|Radioactive waste": 39,
+  "Reliability|Rationalization": 203,
+  "Reliability|Reliability": 0,
+  "Reliability|Safety and health": 113,
+  "Reliability|Standards of evidence and disciplinary boundaries": 77,
+  "Reliability|Statistics and quantitative comparisons": 193,
+  "Reliability|Uncertainty and limitations": 78,
+  "Reliability|Water and resource use": 78,
+  "Reliability|Sustainable": 67,
+  "Reliability|Unsustainable": 3,
+  "Reliability|Conditional sustainability": 5,
+  "Reliability|Unclear or mixed": 1,
+  "Safety and health|Authorization": 383,
+  "Safety and health|Biodiversity and ecosystems": 101,
+  "Safety and health|Economic viability": 353,
+  "Safety and health|Empirical observations and experiments": 168,
+  "Safety and health|Energy security and resilience": 245,
+  "Safety and health|Justice and intergenerational impacts": 148,
+  "Safety and health|Low-carbon electricity": 233,
+  "Safety and health|Models and scenarios": 208,
+  "Safety and health|Moral evaluation": 93,
+  "Safety and health|Mythopoesis": 103,
+  "Safety and health|Professional experience": 141,
+  "Safety and health|Published studies and assessments": 191,
+  "Safety and health|Radioactive waste": 317,
+  "Safety and health|Rationalization": 569,
+  "Safety and health|Reliability": 113,
+  "Safety and health|Safety and health": 0,
+  "Safety and health|Standards of evidence and disciplinary boundaries": 347,
+  "Safety and health|Statistics and quantitative comparisons": 400,
+  "Safety and health|Uncertainty and limitations": 290,
+  "Safety and health|Water and resource use": 155,
+  "Safety and health|Sustainable": 48,
+  "Safety and health|Unsustainable": 15,
+  "Safety and health|Conditional sustainability": 14,
+  "Safety and health|Unclear or mixed": 5,
+  "Standards of evidence and disciplinary boundaries|Authorization": 213,
+  "Standards of evidence and disciplinary boundaries|Biodiversity and ecosystems": 37,
+  "Standards of evidence and disciplinary boundaries|Economic viability": 188,
+  "Standards of evidence and disciplinary boundaries|Empirical observations and experiments": 75,
+  "Standards of evidence and disciplinary boundaries|Energy security and resilience": 81,
+  "Standards of evidence and disciplinary boundaries|Justice and intergenerational impacts": 59,
+  "Standards of evidence and disciplinary boundaries|Low-carbon electricity": 104,
+  "Standards of evidence and disciplinary boundaries|Models and scenarios": 101,
+  "Standards of evidence and disciplinary boundaries|Moral evaluation": 58,
+  "Standards of evidence and disciplinary boundaries|Mythopoesis": 52,
+  "Standards of evidence and disciplinary boundaries|Professional experience": 60,
+  "Standards of evidence and disciplinary boundaries|Published studies and assessments": 99,
+  "Standards of evidence and disciplinary boundaries|Radioactive waste": 80,
+  "Standards of evidence and disciplinary boundaries|Rationalization": 279,
+  "Standards of evidence and disciplinary boundaries|Reliability": 77,
+  "Standards of evidence and disciplinary boundaries|Safety and health": 347,
+  "Standards of evidence and disciplinary boundaries|Standards of evidence and disciplinary boundaries": 0,
+  "Standards of evidence and disciplinary boundaries|Statistics and quantitative comparisons": 161,
+  "Standards of evidence and disciplinary boundaries|Uncertainty and limitations": 214,
+  "Standards of evidence and disciplinary boundaries|Water and resource use": 51,
+  "Standards of evidence and disciplinary boundaries|Sustainable": 19,
+  "Standards of evidence and disciplinary boundaries|Unsustainable": 6,
+  "Standards of evidence and disciplinary boundaries|Conditional sustainability": 1,
+  "Standards of evidence and disciplinary boundaries|Unclear or mixed": 2,
+  "Statistics and quantitative comparisons|Authorization": 231,
+  "Statistics and quantitative comparisons|Biodiversity and ecosystems": 68,
+  "Statistics and quantitative comparisons|Economic viability": 483,
+  "Statistics and quantitative comparisons|Empirical observations and experiments": 151,
+  "Statistics and quantitative comparisons|Energy security and resilience": 190,
+  "Statistics and quantitative comparisons|Justice and intergenerational impacts": 134,
+  "Statistics and quantitative comparisons|Low-carbon electricity": 375,
+  "Statistics and quantitative comparisons|Models and scenarios": 167,
+  "Statistics and quantitative comparisons|Moral evaluation": 62,
+  "Statistics and quantitative comparisons|Mythopoesis": 59,
+  "Statistics and quantitative comparisons|Professional experience": 87,
+  "Statistics and quantitative comparisons|Published studies and assessments": 195,
+  "Statistics and quantitative comparisons|Radioactive waste": 256,
+  "Statistics and quantitative comparisons|Rationalization": 504,
+  "Statistics and quantitative comparisons|Reliability": 193,
+  "Statistics and quantitative comparisons|Safety and health": 400,
+  "Statistics and quantitative comparisons|Standards of evidence and disciplinary boundaries": 161,
+  "Statistics and quantitative comparisons|Statistics and quantitative comparisons": 0,
+  "Statistics and quantitative comparisons|Uncertainty and limitations": 194,
+  "Statistics and quantitative comparisons|Water and resource use": 165,
+  "Statistics and quantitative comparisons|Sustainable": 45,
+  "Statistics and quantitative comparisons|Unsustainable": 19,
+  "Statistics and quantitative comparisons|Conditional sustainability": 4,
+  "Statistics and quantitative comparisons|Unclear or mixed": 3,
+  "Uncertainty and limitations|Authorization": 165,
+  "Uncertainty and limitations|Biodiversity and ecosystems": 40,
+  "Uncertainty and limitations|Economic viability": 274,
+  "Uncertainty and limitations|Empirical observations and experiments": 75,
+  "Uncertainty and limitations|Energy security and resilience": 113,
+  "Uncertainty and limitations|Justice and intergenerational impacts": 82,
+  "Uncertainty and limitations|Low-carbon electricity": 143,
+  "Uncertainty and limitations|Models and scenarios": 131,
+  "Uncertainty and limitations|Moral evaluation": 36,
+  "Uncertainty and limitations|Mythopoesis": 39,
+  "Uncertainty and limitations|Professional experience": 42,
+  "Uncertainty and limitations|Published studies and assessments": 90,
+  "Uncertainty and limitations|Radioactive waste": 147,
+  "Uncertainty and limitations|Rationalization": 348,
+  "Uncertainty and limitations|Reliability": 78,
+  "Uncertainty and limitations|Safety and health": 290,
+  "Uncertainty and limitations|Standards of evidence and disciplinary boundaries": 214,
+  "Uncertainty and limitations|Statistics and quantitative comparisons": 194,
+  "Uncertainty and limitations|Uncertainty and limitations": 0,
+  "Uncertainty and limitations|Water and resource use": 83,
+  "Uncertainty and limitations|Sustainable": 9,
+  "Uncertainty and limitations|Unsustainable": 7,
+  "Uncertainty and limitations|Conditional sustainability": 7,
+  "Uncertainty and limitations|Unclear or mixed": 2,
+  "Water and resource use|Authorization": 94,
+  "Water and resource use|Biodiversity and ecosystems": 100,
+  "Water and resource use|Economic viability": 146,
+  "Water and resource use|Empirical observations and experiments": 37,
+  "Water and resource use|Energy security and resilience": 84,
+  "Water and resource use|Justice and intergenerational impacts": 106,
+  "Water and resource use|Low-carbon electricity": 136,
+  "Water and resource use|Models and scenarios": 44,
+  "Water and resource use|Moral evaluation": 38,
+  "Water and resource use|Mythopoesis": 21,
+  "Water and resource use|Professional experience": 28,
+  "Water and resource use|Published studies and assessments": 51,
+  "Water and resource use|Radioactive waste": 106,
+  "Water and resource use|Rationalization": 216,
+  "Water and resource use|Reliability": 78,
+  "Water and resource use|Safety and health": 155,
+  "Water and resource use|Standards of evidence and disciplinary boundaries": 51,
+  "Water and resource use|Statistics and quantitative comparisons": 165,
+  "Water and resource use|Uncertainty and limitations": 83,
+  "Water and resource use|Water and resource use": 0,
+  "Water and resource use|Sustainable": 42,
+  "Water and resource use|Unsustainable": 14,
+  "Water and resource use|Conditional sustainability": 4,
+  "Water and resource use|Unclear or mixed": 2,
   "Sustainable|Authorization": 54,
-  "Sustainable|Rationalization": 27,
+  "Sustainable|Biodiversity and ecosystems": 26,
+  "Sustainable|Economic viability": 75,
+  "Sustainable|Empirical observations and experiments": 21,
+  "Sustainable|Energy security and resilience": 46,
+  "Sustainable|Justice and intergenerational impacts": 39,
+  "Sustainable|Low-carbon electricity": 125,
+  "Sustainable|Models and scenarios": 31,
   "Sustainable|Moral evaluation": 18,
   "Sustainable|Mythopoesis": 17,
+  "Sustainable|Professional experience": 6,
+  "Sustainable|Published studies and assessments": 36,
+  "Sustainable|Radioactive waste": 17,
+  "Sustainable|Rationalization": 27,
+  "Sustainable|Reliability": 67,
+  "Sustainable|Safety and health": 48,
+  "Sustainable|Standards of evidence and disciplinary boundaries": 19,
+  "Sustainable|Statistics and quantitative comparisons": 45,
+  "Sustainable|Uncertainty and limitations": 9,
+  "Sustainable|Water and resource use": 42,
   "Sustainable|Sustainable": 0,
-  "Sustainable|Conditional sustainability": 0,
   "Sustainable|Unsustainable": 0,
+  "Sustainable|Conditional sustainability": 0,
   "Sustainable|Unclear or mixed": 1,
-  "Conditional sustainability|Low-carbon electricity": 21,
-  "Conditional sustainability|Reliability": 6,
-  "Conditional sustainability|Radioactive waste": 12,
-  "Conditional sustainability|Safety and health": 19,
-  "Conditional sustainability|Biodiversity and ecosystems": 0,
-  "Conditional sustainability|Water and resource use": 4,
-  "Conditional sustainability|Economic viability": 24,
-  "Conditional sustainability|Energy security and resilience": 5,
-  "Conditional sustainability|Justice and intergenerational impacts": 3,
-  "Conditional sustainability|Empirical observations and experiments": 1,
-  "Conditional sustainability|Models and scenarios": 7,
-  "Conditional sustainability|Statistics and quantitative comparisons": 4,
-  "Conditional sustainability|Published studies and assessments": 8,
-  "Conditional sustainability|Professional experience": 1,
-  "Conditional sustainability|Uncertainty and limitations": 7,
-  "Conditional sustainability|Standards of evidence and disciplinary boundaries": 1,
-  "Conditional sustainability|Authorization": 11,
-  "Conditional sustainability|Rationalization": 6,
-  "Conditional sustainability|Moral evaluation": 2,
-  "Conditional sustainability|Mythopoesis": 4,
-  "Conditional sustainability|Sustainable": 0,
-  "Conditional sustainability|Conditional sustainability": 0,
-  "Conditional sustainability|Unsustainable": 0,
-  "Conditional sustainability|Unclear or mixed": 0,
-  "Unsustainable|Low-carbon electricity": 67,
-  "Unsustainable|Reliability": 5,
-  "Unsustainable|Radioactive waste": 38,
-  "Unsustainable|Safety and health": 16,
-  "Unsustainable|Biodiversity and ecosystems": 6,
-  "Unsustainable|Water and resource use": 22,
-  "Unsustainable|Economic viability": 39,
-  "Unsustainable|Energy security and resilience": 18,
-  "Unsustainable|Justice and intergenerational impacts": 28,
-  "Unsustainable|Empirical observations and experiments": 3,
-  "Unsustainable|Models and scenarios": 3,
-  "Unsustainable|Statistics and quantitative comparisons": 19,
-  "Unsustainable|Published studies and assessments": 6,
-  "Unsustainable|Professional experience": 3,
-  "Unsustainable|Uncertainty and limitations": 7,
-  "Unsustainable|Standards of evidence and disciplinary boundaries": 6,
   "Unsustainable|Authorization": 18,
-  "Unsustainable|Rationalization": 10,
+  "Unsustainable|Biodiversity and ecosystems": 6,
+  "Unsustainable|Economic viability": 37,
+  "Unsustainable|Empirical observations and experiments": 3,
+  "Unsustainable|Energy security and resilience": 18,
+  "Unsustainable|Justice and intergenerational impacts": 21,
+  "Unsustainable|Low-carbon electricity": 44,
+  "Unsustainable|Models and scenarios": 3,
   "Unsustainable|Moral evaluation": 10,
   "Unsustainable|Mythopoesis": 2,
+  "Unsustainable|Professional experience": 3,
+  "Unsustainable|Published studies and assessments": 6,
+  "Unsustainable|Radioactive waste": 23,
+  "Unsustainable|Rationalization": 10,
+  "Unsustainable|Reliability": 3,
+  "Unsustainable|Safety and health": 15,
+  "Unsustainable|Standards of evidence and disciplinary boundaries": 6,
+  "Unsustainable|Statistics and quantitative comparisons": 19,
+  "Unsustainable|Uncertainty and limitations": 7,
+  "Unsustainable|Water and resource use": 14,
   "Unsustainable|Sustainable": 0,
-  "Unsustainable|Conditional sustainability": 0,
   "Unsustainable|Unsustainable": 0,
+  "Unsustainable|Conditional sustainability": 0,
   "Unsustainable|Unclear or mixed": 0,
-  "Unclear or mixed|Low-carbon electricity": 8,
-  "Unclear or mixed|Reliability": 1,
-  "Unclear or mixed|Radioactive waste": 6,
-  "Unclear or mixed|Safety and health": 6,
-  "Unclear or mixed|Biodiversity and ecosystems": 1,
-  "Unclear or mixed|Water and resource use": 2,
-  "Unclear or mixed|Economic viability": 3,
-  "Unclear or mixed|Energy security and resilience": 2,
-  "Unclear or mixed|Justice and intergenerational impacts": 1,
-  "Unclear or mixed|Empirical observations and experiments": 1,
-  "Unclear or mixed|Models and scenarios": 0,
-  "Unclear or mixed|Statistics and quantitative comparisons": 3,
-  "Unclear or mixed|Published studies and assessments": 1,
-  "Unclear or mixed|Professional experience": 0,
-  "Unclear or mixed|Uncertainty and limitations": 2,
-  "Unclear or mixed|Standards of evidence and disciplinary boundaries": 2,
+  "Conditional sustainability|Authorization": 11,
+  "Conditional sustainability|Biodiversity and ecosystems": 0,
+  "Conditional sustainability|Economic viability": 23,
+  "Conditional sustainability|Empirical observations and experiments": 1,
+  "Conditional sustainability|Energy security and resilience": 5,
+  "Conditional sustainability|Justice and intergenerational impacts": 3,
+  "Conditional sustainability|Low-carbon electricity": 17,
+  "Conditional sustainability|Models and scenarios": 7,
+  "Conditional sustainability|Moral evaluation": 2,
+  "Conditional sustainability|Mythopoesis": 4,
+  "Conditional sustainability|Professional experience": 1,
+  "Conditional sustainability|Published studies and assessments": 8,
+  "Conditional sustainability|Radioactive waste": 9,
+  "Conditional sustainability|Rationalization": 6,
+  "Conditional sustainability|Reliability": 5,
+  "Conditional sustainability|Safety and health": 14,
+  "Conditional sustainability|Standards of evidence and disciplinary boundaries": 1,
+  "Conditional sustainability|Statistics and quantitative comparisons": 4,
+  "Conditional sustainability|Uncertainty and limitations": 7,
+  "Conditional sustainability|Water and resource use": 4,
+  "Conditional sustainability|Sustainable": 0,
+  "Conditional sustainability|Unsustainable": 0,
+  "Conditional sustainability|Conditional sustainability": 0,
+  "Conditional sustainability|Unclear or mixed": 0,
   "Unclear or mixed|Authorization": 1,
-  "Unclear or mixed|Rationalization": 8,
+  "Unclear or mixed|Biodiversity and ecosystems": 1,
+  "Unclear or mixed|Economic viability": 3,
+  "Unclear or mixed|Empirical observations and experiments": 1,
+  "Unclear or mixed|Energy security and resilience": 1,
+  "Unclear or mixed|Justice and intergenerational impacts": 0,
+  "Unclear or mixed|Low-carbon electricity": 7,
+  "Unclear or mixed|Models and scenarios": 0,
   "Unclear or mixed|Moral evaluation": 1,
   "Unclear or mixed|Mythopoesis": 0,
+  "Unclear or mixed|Professional experience": 0,
+  "Unclear or mixed|Published studies and assessments": 1,
+  "Unclear or mixed|Radioactive waste": 3,
+  "Unclear or mixed|Rationalization": 8,
+  "Unclear or mixed|Reliability": 1,
+  "Unclear or mixed|Safety and health": 5,
+  "Unclear or mixed|Standards of evidence and disciplinary boundaries": 2,
+  "Unclear or mixed|Statistics and quantitative comparisons": 3,
+  "Unclear or mixed|Uncertainty and limitations": 2,
+  "Unclear or mixed|Water and resource use": 2,
   "Unclear or mixed|Sustainable": 1,
-  "Unclear or mixed|Conditional sustainability": 0,
   "Unclear or mixed|Unsustainable": 0,
+  "Unclear or mixed|Conditional sustainability": 0,
   "Unclear or mixed|Unclear or mixed": 0
  }
 }

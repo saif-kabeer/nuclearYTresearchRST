@@ -8,7 +8,8 @@ position is attributed to in Position_Speaker_Attribution.csv. Unresolved segmen
 View B (single-speaker videos): every coded passage in a record with exactly one listed speaker, credited to that speaker.
 Both views count persons (person_key), so a speaker who appears in many videos counts once.
 """
-import collections, csv, glob
+import collections, csv, sys
+from pathlib import Path
 
 L = {'CARB': 'Low-carbon electricity', 'REL': 'Reliability', 'WASTE': 'Radioactive waste', 'SAFE': 'Safety and health',
      'BIO': 'Biodiversity and ecosystems', 'LAND': 'Water and resource use', 'ECON': 'Economic viability',
@@ -24,37 +25,31 @@ POSC = {'SUST': 'Sustainable', 'UNSUST': 'Unsustainable', 'COND': 'Conditional s
 COLS = [('Physical/nuclear', {'Physical/nuclear'}), ('Climate or bio/eco', {'Climate', 'Biological/ecological'}),
         ('Interdisciplinary', {'Interdisciplinary'}), ('Other field', {'Other field'}), ('Field not stated', {'Field not stated'})]
 
-rows = []  # (batch, record, first, last, codes)
-in_project = {r['Document name'].split('_')[0].lstrip('0') for r in csv.DictReader(open('Discipline_Document_Variables.txt', encoding='utf-8-sig'), delimiter='\t')}
-for f in sorted(glob.glob('Contextual_Review_*/decisions.psv'), key=lambda x: int(x.split('_')[-1].split('/')[0])):
-    for l in open(f):
-        if l.startswith('#') or not l.strip(): continue
-        p = l.rstrip('\n').split('|')
-        if p[0] not in in_project: continue   # record not in the scientist-only project
-        rows.append((f.split('/')[0], p[0], p[1], p[2], set(p[3].split())))
+sys.path.insert(0, str(Path(__file__).parent))
+import effective_stream as es
+_, doc_rec, _ = es.project()
+in_project = set(doc_rec.values())   # joined by video ID, so the pilot document (record 1) is included
+rows = [(d['batch'], d['record'], d['first'], d['last'], d['codes']) for d in es.decisions(in_project)]
 latest = {}   # a correction batch can repeat a passage and position; the latest batch's row stands
 for b, r, a, z, cs in rows:
     for k in POSC:
         if k in cs: latest[(r, a, z, k)] = b
 
-# ---- View A
+# ---- View A: one row per statement and speaker, so each person keeps their own group
 att = collections.defaultdict(list)
-for s in csv.DictReader(open('Position_Speaker_Attribution.csv')):
+for s in csv.DictReader(open('Statement_Speakers.csv')):
     att[(s['batch'], s['shortlist_no'], s['first'], s['last'], s['position'])].append(s)
 A = collections.defaultdict(lambda: collections.defaultdict(set))  # group -> person -> codes
-A_seg = collections.Counter()
+A_seg = collections.defaultdict(set)                                # group -> statements
 for b, r, a, z, cs in rows:
     for k, v in POSC.items():
         if k not in cs or latest[(r, a, z, k)] != b: continue
         q = att.get((b, r, a, z, v))
         if not q: raise SystemExit(f'no attribution for {b} {r} {a} {v}')
-        s = q.pop(0)
-        if s['discipline_group'] == 'Unresolved': continue
-        ks, gs = s['person_key'].split('; '), s['discipline_group'].split('; ')
-        for i, key in enumerate(ks):
-            g = gs[i] if len(gs) == len(ks) else gs[0]
-            A[g][key] |= cs & set(L)
-            A_seg[g] += 1
+        for s in q:
+            if s['discipline_group'] == 'Unresolved': continue
+            A[s['canonical_group']][s['person_key']] |= cs & set(L)
+            A_seg[s['canonical_group']].add((b, r, a, k))
 
 # ---- View B
 spk = list(csv.DictReader(open('Speaker_Disciplines.csv')))
@@ -67,8 +62,8 @@ for r, os_ in byrec.items():
     o = os_[0]
     codes = set().union(*[cs for _, rr, _, _, cs in rows if rr == r]) & set(L) if any(rr == r for _, rr, _, _, _ in rows) else set()
     if not codes: continue
-    B[o['discipline_group']][o['person_key']] |= codes
-    B_rec[o['discipline_group']] += 1
+    B[o['canonical_group']][o['person_key']] |= codes
+    B_rec[o['canonical_group']] += 1
 
 def merge(V, gs):
     out = {}
@@ -85,7 +80,7 @@ out = ['# Speaker-level analysis by discipline group', '',
        'Unsustainable, Unclear). Unresolved attributions are left out.',
        '- **View B, single-speaker videos.** All coded passages in videos with exactly one listed speaker, credited to that speaker.', '']
 for title, V, extra in [('View A: evaluative statements', A, A_seg), ('View B: single-speaker videos', B, B_rec)]:
-    M = [(n, merge(V, gs), sum(extra[g] for g in gs)) for n, gs in COLS]
+    M = [(n, merge(V, gs), len(set().union(*(extra[g] for g in gs))) if V is A else sum(extra[g] for g in gs)) for n, gs in COLS]
     out.append(f'## {title}')
     out.append('')
     unit = 'segments' if V is A else 'videos'

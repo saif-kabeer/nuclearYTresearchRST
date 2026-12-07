@@ -3,26 +3,26 @@
 Run from Corpus_Continuation/November_17:  python3 Speaker_Discipline_Sources/discipline_analysis.py
 Writes Position_Speaker_Attribution.csv, Discipline_Document_Variables.txt/.xlsx and Discipline_Analysis.md.
 """
-import collections, csv, glob, re, sqlite3, zipfile
+import collections, csv, re, sys, zipfile
 from pathlib import Path
 from xml.sax.saxutils import escape
+sys.path.insert(0, str(Path(__file__).parent))
+import effective_stream as es
 
-P = Path('Nuclear_Sustainability_Scientists_300.mqda').resolve()
-c = sqlite3.connect(P.as_uri() + '?mode=ro&immutable=1', uri=True)
-docs = {i: n for i, _, n in c.execute('SELECT ID,TID,Name FROM Texts ORDER BY TID')}
-codes = {i: n for i, _, n in c.execute('SELECT ID,TID,Name FROM Codewords ORDER BY TID')}
-cod = [(docs[t], codes[w], a, b) for t, w, a, b in c.execute(
-    'SELECT TextID,WordID,SegPos1X,SegPos2X FROM (SELECT *, max(TID) FROM Codings GROUP BY ID) WHERE ID NOT IN '
-    '(SELECT RowID FROM undo_Marker WHERE TopicID=10 AND FieldID=0 AND Exist=0)')]
+docs_by_id, doc_rec, native = es.project()
+docs = {i: n for i, n in docs_by_id.items()}
+cod_all = [(x['doc'], x['code'], x['start'], x['end']) for x in native]           # saved inventory
+cod = [(x['doc'], x['code'], x['start'], x['end']) for x in es.analytic(native)]  # contextual results only
+c = es.connect()
 docgroup = {}
 for n, g in c.execute('SELECT t.Name, g.Name FROM (SELECT ID,GroupID,Name,max(TID) FROM Texts GROUP BY ID) t '
                       'LEFT JOIN (SELECT ID,Name FROM Textgroups GROUP BY ID) g ON g.ID=t.GroupID'):
     docgroup[n] = g
 spk = list(csv.DictReader(open('Speaker_Disciplines.csv')))
-vid2rec = {o['video_id']: o['shortlist_no'] for o in spk}
+name_rec = {docs[i]: r for i, r in doc_rec.items()}
 def rec(name):
-    return next(r for v, r in vid2rec.items() if v in name)
-rec2doc = {rec(n): n for n in docs.values()}
+    return name_rec[name]
+rec2doc = {r: n for n, r in name_rec.items()}
 byrec = collections.defaultdict(list)
 for o in spk: byrec[o['shortlist_no']].append(o)
 grp = collections.defaultdict(set)
@@ -77,21 +77,16 @@ for l in open('Speaker_Discipline_Sources/position_attribution.txt'):
     if l.startswith('#') or not l.strip(): continue
     r, first, idx, method, note = l.rstrip('\n').split('|')
     manual[(r, first)] = (idx, method, note)
-segs = []; unattributed = []
-DEC = sorted(glob.glob('Contextual_Review_*/decisions.psv'), key=lambda x: int(x.split('_')[-1].split('/')[0]))
+segs = []; unattributed = []; long = []
+DEC = es.decisions(set(rec2doc))
 latest = {}   # a correction batch can repeat a passage and position; count it once, from the latest batch
-for f in DEC:
-    for l in open(f):
-        if l.startswith('#') or not l.strip(): continue
-        p = l.rstrip('\n').split('|')
-        for k in PC:
-            if k in p[3].split(): latest[(p[0], p[1], p[2], k)] = f
-for f in DEC:
-    for l in open(f):
-        if l.startswith('#') or not l.strip(): continue
-        p = l.rstrip('\n').split('|')
+for d in DEC:
+    for k in PC:
+        if k in d['codes']: latest[(d['record'], d['first'], d['last'], k)] = d['batch']
+for d in DEC:
+        f, p = d['batch'], [d['record'], d['first'], d['last'], ' '.join(sorted(d['codes'])), d['rationale']]
         for k, v in PC.items():
-            if k not in p[3].split() or latest[(p[0], p[1], p[2], k)] != f: continue
+            if k not in d['codes'] or latest[(p[0], p[1], p[2], k)] != f: continue
             r = p[0]; cands = byrec[r]
             if r not in rec2doc: continue   # record not in the scientist-only project
             hits = [o for o in cands if any(re.search(r'\b' + re.escape(t) + r'\b', p[4]) for t in toks(o['speaker_entry']))]
@@ -104,15 +99,24 @@ for f in DEC:
                 who, method, note = hits, 'named', 'speaker named in the coding rationale'
             else:
                 unattributed.append(f'{r}|{p[1]}|{p[4][:110]}'); continue
-            segs.append(dict(batch=f.split('/')[0], shortlist_no=r, document_name=rec2doc[r], first=p[1], last=p[2], position=v,
+            segs.append(dict(batch=f, shortlist_no=r, document_name=rec2doc[r], first=p[1], last=p[2], position=v,
                              speaker='; '.join(o['speaker_entry'] for o in who) or 'Unresolved',
-                             discipline_group='; '.join(sorted({o['discipline_group'] for o in who})) or 'Unresolved',
-                             role_type='; '.join(sorted({o['role_type'] for o in who})),
+                             discipline_group='; '.join(o['discipline_group'] for o in who) or 'Unresolved',
+                             role_type='; '.join(o['role_type'] for o in who),
                              person_key='; '.join(o['person_key'] for o in who), method=method, note=note, rationale=p[4]))
+            for o in who or [dict(person_key='', speaker_entry='Unresolved', discipline_group='Unresolved', role_type='')]:
+                long.append(dict(batch=f, shortlist_no=r, first=p[1], last=p[2], position=v, shared=len(who), person_key=o['person_key'],
+                                 speaker=o['speaker_entry'], discipline_group=o['discipline_group'], canonical_group=o.get('canonical_group', 'Unresolved'), role_type=o['role_type'], method=method))
 if unattributed:
     raise SystemExit('unattributed position segments:\n' + '\n'.join(unattributed))
 with open('Position_Speaker_Attribution.csv', 'w', newline='') as f:
     w = csv.DictWriter(f, fieldnames=list(segs[0]), lineterminator='\n'); w.writeheader(); w.writerows(segs)
+# One row per statement and speaker, so each person keeps their own group and role. Consumers read this file.
+with open('Statement_Speakers.csv', 'w', newline='') as f:
+    w = csv.DictWriter(f, fieldnames=list(long[0]), lineterminator='\n'); w.writeheader(); w.writerows(long)
+for r_, n_, g_, ro_ in [('117', 'row225:richard', 'Field not stated', 'Host/journalist/presenter'), ('117', 'gillam sanchez', 'Physical/nuclear', 'Advocate/activist'),
+                         ('116', 'ram prasad prajapati', 'Physical/nuclear', 'Academic/researcher'), ('116', 'suraj kumar sinha', 'Physical/nuclear', 'Academic/researcher')]:
+    assert any(x['shortlist_no'] == r_ and x['person_key'] == n_ and x['discipline_group'] == g_ and x['role_type'] == ro_ for x in long), (r_, n_)
 
 # ---- report
 out = []
@@ -125,6 +129,7 @@ for d, cn, a, b in cod:
     if cn in POS: posdoc[rec(d)].add(cn)
 out.append('# Discipline analysis: continuation corpus\n')
 out.append('Generated by `Speaker_Discipline_Sources/discipline_analysis.py` from the MAXQDA project (read-only), `Speaker_Disciplines.csv` and the coding decision files. Counts are documents or segments as labelled; no statistical tests are applied because the scientist groups are very small.\n')
+out.append(f'**Coding base.** The saved project holds {len(cod_all):,} codings (inventory). The initial keyword pass ({len(cod_all) - len(cod):,} codings, matched one by one to `RST_Review/Coding_ledger_all_imported.csv`) is left out of every table below, which use the {len(cod):,} contextually assessed codings. Position decisions come from the effective decision stream: the first, unnumbered batch, then the numbered batches, with batch 106 replacing batches 92 to 96 for records 316 to 320.\n')
 out.append('## 1. Position by discipline group (documents)\n')
 out.append('A document counts in a group if at least one speaker in it belongs to that group. A document can count in several groups, and its position codes may come from a different speaker; section 4 attributes positions to speakers.\n')
 rows = []
@@ -143,7 +148,7 @@ for d, cn, a, b in cod: docc[rec(d)].add(cn)
 cols = [('Physical/nuclear', lambda r: 'Physical/nuclear' in grp[r]), ('Climate or Biological/ecological', lambda r: bool(grp[r] & {'Climate', 'Biological/ecological'})),
         ('Interdisciplinary', lambda r: 'Interdisciplinary' in grp[r]), ('Other field', lambda r: 'Other field' in grp[r])]
 sets = [(n, [r for r in records if f(r)]) for n, f in cols]
-out.append('Percentage of documents in each group that contain the code at least once.\n')
+out.append('Unit: documents. Each cell is the percentage of documents in the group (n in the header) that contain the code at least once; a document counts in every group present among its speakers, and any speaker in it can contribute the code.\n')
 table(['Code'] + [f'{n} (n={len(s)})' for n, s in sets], [[cn] + [f'{100 * sum(1 for r in s if cn in docc[r]) / len(s):.0f}%' for _, s in sets] for cn in OTHER])
 bydoc = collections.defaultdict(list)
 for d, cn, a, b in cod: bydoc[d].append((cn, a, b))
@@ -153,30 +158,27 @@ for d, L in bydoc.items():
         if p not in POS: continue
         seg[p] += 1
         for cn in {cn for cn, x, y in L if cn in OTHER and x < b and y > a}: ov[p][cn] += 1
-out.append('Codes overlapping position-coded segments (percentage of position segments that overlap the code at least once):\n')
+out.append('Unit: MAXQDA position segments. Each cell is the percentage of position-coded segments (n in the header) whose text range overlaps the code at least once.\n')
 table(['Code'] + [f'{p} (n={seg[p]})' for p in POS], [[cn] + [f'{100 * ov[p][cn] / seg[p]:.0f}%' for p in POS] for cn in OTHER])
 out.append('## 3. Speaker discipline review\n')
 inproj = [o for o in spk if o['shortlist_no'] in rec2doc]   # speakers in documents of the project only
-pk = {}
-for o in inproj: pk.setdefault((o['person_key'], o['discipline_group']), o)
-cnt = collections.Counter(g for _, g in pk)
-table(['Group', 'Unique persons', 'Records'], [[g, cnt[g], len({o['shortlist_no'] for o in inproj if o['discipline_group'] == g})] for g in GROUPS])
+pk = {o['person_key']: o['canonical_group'] for o in inproj}
+cnt = collections.Counter(pk.values())
+out.append(f'Unit: people (person_key), each counted once under their canonical group: the field stated or verified for that person, carried to videos where it is not stated (`canonical_basis` in `Speaker_Disciplines.csv`; checks in `Speaker_Discipline_Sources/identity_review.csv`). Records: documents with at least one speaker in the group. {len(pk)} distinct people; the groups sum to {sum(cnt.values())}.\n')
+table(['Group', 'Unique persons', 'Records'], [[g, cnt[g], len({o['shortlist_no'] for o in inproj if o['canonical_group'] == g})] for g in GROUPS])
 rev = [o for o in spk if o['needs_review']]
-out.append(f'{len(rev)} rows still need review: ' + '; '.join(f"record {o['shortlist_no']} {o['speaker_entry']} ({o['field_evidence']})" for o in rev) + '.\n')
+if rev: out.append(f'{len(rev)} rows still need review: ' + '; '.join(f"record {o['shortlist_no']} {o['speaker_entry']} ({o['field_evidence']})" for o in rev) + '.\n')
 out.append('## 4. Position segments attributed to speakers\n')
 mc = collections.Counter(s['method'] for s in segs)
 out.append(f"{len(segs)} position decisions (from the coding decision files) were attributed: " + ', '.join(f'{k} {v}' for k, v in mc.most_common()) +
            '. Methods: single = the only listed speaker; named = the rationale names the speaker; role = the rationale describes the speaker by a role that matches one listed speaker; context = the captions before the segment introduce or address the speaker; multi = several speakers share the segment; unresolved = not settled from captions.\n')
 rows = []
 for g in GROUPS + ['Unresolved']:
-    S_ = [s for s in segs if g in s['discipline_group'].split('; ')]
-    def own(s):
-        # Pair each person in a shared segment with their own group, so a co-speaker from another group is not counted here.
-        ks, gs = s['person_key'].split('; '), s['discipline_group'].split('; ')
-        return [k for i, k in enumerate(ks) if k and (gs[i] if len(gs) == len(ks) else gs[0]) == g]
-    persons = lambda p: len({k for s in S_ if s['position'] == p for k in own(s)})
-    rows.append([g, len(S_)] + [f"{sum(1 for s in S_ if s['position'] == p)} ({persons(p)})" for p in POS])
-out.append('Segments by the attributed speaker\'s discipline group, with the number of different speakers in brackets:\n')
+    mine = [x for x in long if x['canonical_group'] == g]   # one row per statement and speaker, person's canonical group
+    st = lambda p: {(x['batch'], x['shortlist_no'], x['first'], x['last']) for x in mine if x['position'] == p}
+    ppl = lambda p: len({x['person_key'] for x in mine if x['position'] == p and x['person_key']})
+    rows.append([g, len({(x['batch'], x['shortlist_no'], x['first'], x['last'], x['position']) for x in mine})] + [f"{len(st(p))} ({ppl(p)})" for p in POS])
+out.append('Unit: position decisions (statements), by each attributed speaker\'s canonical group, with the number of different speakers in brackets. A statement shared by two speakers counts once in each of their groups.\n')
 table(['Speaker group', 'Segments'] + POS, rows)
 sci = [s for s in segs if set(s['discipline_group'].split('; ')) & set(SCI)]
 out.append('Segments attributed to speakers in the scientist groups:\n')

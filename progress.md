@@ -1,5 +1,22 @@
 # Nuclear sustainability research continuation
 
+## Current state (7 December 2026)
+
+- **Active MAXQDA project:** `Corpus_Continuation/November_17/Nuclear_Sustainability_Scientists_300.mqda`. It holds 300 documents and 15,644 saved codings. Results use 14,167 analytic codings, which leave out the 1,477 codings from the initial keyword pass.
+- **Final manifest:** `Final_Corpus_300.csv` and `Eligibility_Final_300.csv`, with `Evidence_Ledger.csv` (one person per cue) and `Eligibility_Final_Review.csv` (items for a human check). `Eligibility_300.csv` is the historical screening of the first 300 documents (226 / 74).
+- **Speakers:** `Speaker_Disciplines.csv` holds the evidence in each video (`discipline_group`) and the field for each person (`canonical_group`). `Statement_Speakers.csv` has one row per position statement and speaker.
+- **Rebuild, from `Corpus_Continuation/November_17`, in this order:**
+  1. `python3 Speaker_Discipline_Sources/build_disc.py Speaker_Discipline_Sources Speaker_Disciplines.csv`
+  2. `python3 Speaker_Discipline_Sources/discipline_analysis.py`
+  3. `python3 Speaker_Discipline_Sources/speaker_level_analysis.py`
+  4. `python3 Speaker_Discipline_Sources/final_eligibility.py`
+  5. `python3 Speaker_Discipline_Sources/final_corpus.py`
+  6. `python3 Speaker_Discipline_Sources/figure_data.py`
+- **Check the loader:** `python3 Speaker_Discipline_Sources/effective_stream.py`.
+- **Archived:** the 280-document project (`Nuclear_Sustainability_Continuation.mqda`), `HANDOFF_CURRENT.md` (122-document practice copy) and `MAXQDA_Analysis_Exports/` (before the rebuild). The entries below record the sequence of work and keep their own scope.
+
+## Earlier log
+
 Updated 30 November 2026, Asia/Dhaka.
 
 The working MAXQDA project contains 280 unique documents and 14,948 assignments, including the earlier keyword indexing. Batches 01–91 have been imported and verified. Full caption review covers all 280 transcripts: every newer caption track and all 122 originally imported transcripts. Speaker eligibility, speaker attribution, audio checks, the 20 unresolved source records and the final disciplinary comparison remain open.

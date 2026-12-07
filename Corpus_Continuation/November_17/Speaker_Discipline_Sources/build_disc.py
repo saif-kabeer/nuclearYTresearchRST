@@ -45,14 +45,34 @@ for i,r in enumerate(rows):
         if g=='O' and re.search(r'(?i)\b(law|legal|counsel|philosoph|ethics|history)\b',note): g='Z'  # field stated but not a science
         o.update(discipline_group=G[g],secondary_group=SEC.get(i,''),role_type=R[ro],field_evidence=note,evidence_basis=basis,confidence=C[c],needs_review='yes' if (i in REV or 'grouped' in note) else '',person_key=key)
         out_rows.append(o)
-cols=list(rows[0].keys())+['speaker_entry','discipline_group','secondary_group','role_type','field_evidence','evidence_basis','confidence','needs_review','person_key','profile_url','video_link','degree_or_role','verified_on']
+# Verified profiles (confidence v) carry their credential URL from speakers_snapshot.json.
+import json
+SNAP={r[0]:r for r in json.load(open(S+'/../../speakers_snapshot.json'))['values'][1:] if r}
+for o in out_rows:
+    if o['confidence']=='Verified profile' and not o['profile_url']:
+        sn=SNAP[o['person_key']]; o['profile_url']=sn[6]; o['degree_or_role']=o['degree_or_role'] or sn[3]
+# canonical_group: one field per person. discipline_group stays the evidence in this video; a person whose field is
+# stated or verified in another video takes that field here, with the source record in canonical_basis.
+# Name-only links (no matching affiliation in this video) are listed in Speaker_Discipline_Sources/identity_review.csv.
+byk=collections.defaultdict(list)
+for o in out_rows: byk[o['person_key']].append(o)
+for k,os_ in byk.items():
+    known={o['discipline_group'] for o in os_ if o['confidence']!='Not applicable'}
+    if len(known)>1: sys.exit(f'person {k} has conflicting fields {known}')
+    for o in os_:
+        if o['confidence']!='Not applicable' or not known:
+            o['canonical_group'],o['canonical_basis']=o['discipline_group'],'this video'
+        else:
+            src=next(x for x in os_ if x['confidence']!='Not applicable')
+            o['canonical_group'],o['canonical_basis']=src['discipline_group'],f"same person, field from record {src['shortlist_no']}"
+cols=list(rows[0].keys())+['speaker_entry','discipline_group','secondary_group','role_type','field_evidence','evidence_basis','confidence','needs_review','person_key','profile_url','video_link','degree_or_role','verified_on','canonical_group','canonical_basis']
 w=csv.DictWriter(open(out,'w',newline=''),fieldnames=cols,lineterminator='\n'); w.writeheader(); w.writerows(out_rows)
 print(len(rows),'source rows ->',len(out_rows),'speaker rows')
 named=[o for o in out_rows if o['role_type']!='Unidentified']
 print('rows by group:',collections.Counter(o['discipline_group'] for o in out_rows))
 u={}
 for o in out_rows: u.setdefault(o['person_key'],o)
-print('unique persons by group:',collections.Counter(o['discipline_group'] for o in u.values()))
+print('unique persons by canonical group:',collections.Counter(o['canonical_group'] for o in u.values()))
 sci={}
 for o in out_rows:
     if o['discipline_group'] in ('Physical/nuclear','Climate','Biological/ecological','Interdisciplinary'):

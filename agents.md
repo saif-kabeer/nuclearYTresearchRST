@@ -26,7 +26,7 @@ The working file `Nuclear_Sustainability_Scientists_300.mqda` must always be com
 
 ## Reading the MAXQDA database
 
-When MAXQDA deletes a coding it does not remove the row from the `Codings` table. It flags the row in `undo_Marker` with TopicID 10, FieldID 0 and Exist 0. Every read-only query that counts or compares codings must exclude those rows: `... FROM Codings WHERE ID NOT IN (SELECT RowID FROM undo_Marker WHERE TopicID=10 AND FieldID=0 AND Exist=0)`. The scripts in `November_17/Contextual_Review` already do this. MAXQDA writes deletions to the file only when the project is closed.
+When MAXQDA deletes a coding it does not remove the row from the `Codings` table. It flags the row in `undo_Marker` with TopicID 10, FieldID 0 and Exist 0. Every read-only query that counts or compares codings must exclude those rows: `... FROM Codings WHERE ID NOT IN (SELECT RowID FROM undo_Marker WHERE TopicID=10 AND FieldID=0 AND Exist=0)`. The scripts in `November_17/Contextual_Review` already do this. MAXQDA writes deletions to the file only when the project is closed. Moving documents between groups also writes extra version rows for the same coding ID, so read only the latest row of each ID: `FROM (SELECT *, max(TID) FROM Codings GROUP BY ID) WHERE ID NOT IN (...)`. Reporting scripts get both rules, the keyword-pass exclusion and the effective decision stream from `November_17/Speaker_Discipline_Sources/effective_stream.py`; use it rather than writing new queries.
 
 Codes follow the codebook definitions in HANDOFF.md:
 - **Published studies (PUB):** identifiable studies, reports or surveys only, not public opinion in general.

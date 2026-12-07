@@ -1,7 +1,9 @@
 """Build Final_Corpus_300.csv (one row per document in the scientist-only project) and check every record.
 
-Run from Corpus_Continuation/November_17. Fails if a record has no verified scientist, an external-profile
-row lacks its URL or video link, or no evidence cue is recorded.
+Run from Corpus_Continuation/November_17 after final_eligibility.py. Scientists, cues and credential URLs come from
+Eligibility_Final_300.csv and Evidence_Ledger.csv (claimant of the qualifying cue first; names as documented, with the
+caption wording in brackets where it differs). codings is the saved MAXQDA inventory per document.
+Fails if a record has no verified scientist, a profile-based row lacks its credential URL, or no evidence cue resolves.
 """
 import collections, csv, re, sqlite3, sys
 
@@ -11,38 +13,30 @@ cnt = collections.Counter(t for (t,) in con.execute(
     'SELECT TextID FROM (SELECT *, max(TID) FROM Codings GROUP BY ID) '
     'WHERE ID NOT IN (SELECT RowID FROM undo_Marker WHERE TopicID=10 AND FieldID=0 AND Exist=0)'))
 status = {r['video_id']: r for r in csv.DictReader(open('corpus_status.csv', encoding='utf-8-sig'))}
-elig = {r['shortlist_no']: r for r in csv.DictReader(open('Eligibility_300.csv', encoding='utf-8-sig'))}
-sel = {r['shortlist_no']: r for r in csv.DictReader(open('Replacement_Import/replacement_selection.csv', encoding='utf-8-sig'))}
-spk = collections.defaultdict(list)
-for o in csv.DictReader(open('Speaker_Disciplines.csv')): spk[o['shortlist_no']].append(o)
-SCI = {'Physical/nuclear', 'Climate', 'Biological/ecological', 'Interdisciplinary', 'Other field'}
+elig = {r['shortlist_no']: r for r in csv.DictReader(open('Eligibility_Final_300.csv', encoding='utf-8'))}
+led = collections.defaultdict(list)
+for o in csv.DictReader(open('Evidence_Ledger.csv', encoding='utf-8')): led[o['shortlist_no']].append(o)
+SRC = {'Retained': None, 'Replacement': 'Replacement (321-455)'}
 
 rows, gaps = [], []
 for i, name in docs.items():
     vid = next(v for v in status if v in name)
-    s = status[vid]; n = s['shortlist_no']
-    sci = [o for o in spk[n] if o['discipline_group'] in SCI]
-    if not sci: gaps.append(f'{n}: no scientist row')
-    for o in sci:
-        if o['confidence'] == 'External profile' and not (o['profile_url'] and o['video_link']):
-            gaps.append(f"{n}: {o['speaker_entry']} external profile without URL or video link")
-    if n in sel:
-        source = 'Replacement (321-455)'
-        m = re.search(r'evidence (B\d+)', sel[n]['reason']); cue = m[1] if m else ''
-    else:
-        source = 'Extension draw (301-320)' if int(n) > 300 else 'Original shortlist'
-        e = elig.get(n)
-        if not e or e['decision'] != 'Eligible': gaps.append(f'{n}: not marked Eligible in Eligibility_300.csv')
-        cue = e['evidence_cue'] if e else ''
-    if not cue: gaps.append(f'{n}: no evidence cue')
+    s = status[vid]; n = s['shortlist_no']; e = elig.get(n); L = led[n]
+    if not L: gaps.append(f'{n}: no scientist row')
+    for o in L:
+        if o['confidence'] in ('External profile', 'Verified profile') and not o['credential_url']:
+            gaps.append(f"{n}: {o['name_as_captioned']} profile without credential URL")
+    if not e or e['cue_resolves'] != 'yes': gaps.append(f'{n}: no resolving evidence cue')
+    source = SRC[e['source']] or ('Extension draw (301-320)' if int(n) > 300 else 'Original shortlist')
+    label = lambda o: o['canonical_name'] + (f" (captions: {o['name_as_captioned']})" if o['name_as_captioned'] != o['canonical_name'] else '')
     rows.append(dict(
         shortlist_no=n, video_id=vid, title=s['title'], channel=s['channel'], video_url=s['video_url'],
         published_date=s['published_date'], source=source,
-        verified_scientists='; '.join(dict.fromkeys(o['speaker_entry'] for o in sci)),
-        scientist_groups='; '.join(sorted({o['discipline_group'] for o in sci})),
-        verification='; '.join(sorted({o['confidence'] for o in sci})),
-        profile_urls=' '.join(dict.fromkeys(o['profile_url'] for o in sci if o['profile_url'])),
-        evidence_cue=cue, maxqda_document=name, codings=cnt[i]))
+        verified_scientists='; '.join(dict.fromkeys(label(o) for o in L)),
+        scientist_groups='; '.join(sorted({o['group'] for o in L})),
+        verification='; '.join(sorted({o['confidence'] for o in L})),
+        profile_urls=' '.join(dict.fromkeys(o['credential_url'] for o in L if o['credential_url'])),
+        evidence_cue=e['evidence_cue'], maxqda_document=name, codings=cnt[i]))
 rows.sort(key=lambda r: int(r['shortlist_no']))
 with open('Final_Corpus_300.csv', 'w', newline='', encoding='utf-8') as f:
     w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
