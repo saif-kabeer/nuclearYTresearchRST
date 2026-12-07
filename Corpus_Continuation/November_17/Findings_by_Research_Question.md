@@ -99,7 +99,7 @@ The climate or bio/eco column gives counts only, because n = 4.
 - Counted over position segments (Figure 3), Sustainable segments more often overlap with models and scenarios (30 of 165, 18%, against 3 of 61 Unsustainable segments, 5%).
 - They also more often overlap with published studies (36, 22%, against 6, 10%) and empirical observations (21, 13%, against 3, 5%).
 - Unsustainable segments more often overlap with uncertainty and limitations (7 of 61, 11%, against 8 of 165, 5%).
-- Conditional segments (33) cite published studies (8), models (7) and uncertainty (7) at least as often as any other position.
+- Conditional segments overlap with published studies in 8 of 33 (24%), against 36 of 165 Sustainable (22%) and 6 of 61 Unsustainable segments (10%). They overlap with models and scenarios in 7 of 33 (21%), against 18% and 5%, and with uncertainty and limitations in 7 of 33 (21%), against 11% of Unsustainable and 5% of Sustainable segments.
 - These are counts of passages, and one speaker can supply several.
 
 ![Figure 3](../../Journal_Figures/Figure3_evidence_by_position.png)
@@ -229,7 +229,7 @@ These results describe individuals, not disciplines.
 
 ### Answer to RQ4
 
-**What the distributions show.** In this corpus, disciplinary affiliation is associated with position mainly through who appears.
+**What the distributions show.** The distribution of positions differed across the disciplinary groups represented in this sample.
 - Physical/nuclear scientists are 119 of the 212 scientists. Of the 111 position statements attributed to them, 84 (76%) were coded Sustainable.
 - The critical positions in the climate, ecological and interdisciplinary groups are real but rest on one or two people each.
 - Across all position segments, low-carbon electricity recurs in both supportive and critical passages, beside reliability in supportive ones and waste and cost in critical ones (Finding 4.2). Among the attributed scientists, one critic accepts the low-carbon premise and another disputes the comparison.
@@ -248,7 +248,7 @@ The answer to RQ4 is therefore descriptive. Disciplinary groups differ in their 
 - Critical passages pair it with waste, cost and time.
 - Among the attributed scientists the distinction matters: Peter Lund accepts the low-carbon premise before setting it aside, while Mark Jacobson disputes the comparison itself.
 
-For science communication, this suggests that the low-carbon premise alone does not separate supportive from critical passages. Among the scientists quoted, disagreement turns either on how to weigh the premise against other dimensions or on the premise itself. The coding cannot show how often each occurs.
+For science communication, this suggests that the low-carbon premise alone does not separate supportive from critical passages. In the attributed examples, disagreement turns either on how to weigh the premise against other dimensions or on the premise itself. The coding cannot show how often each occurs.
 
 **The disciplinary pattern is narrower than a comparison of epistemic cultures would require.** Physical/nuclear speakers dominate the corpus and mostly evaluate nuclear power as sustainable. The smaller scientist groups are represented by a handful of people whose positions can be named individually. Within the physical/nuclear group, positions varied by institutional role, and four people contributed 29 of its 84 Sustainable statements. The study did not estimate how much of the pattern either factor explains. The study therefore documents which scientists are heard on YouTube and how their positions are distributed. It does not show that discipline determines position.
 
