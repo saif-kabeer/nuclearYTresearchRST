@@ -78,12 +78,20 @@ for l in open('Speaker_Discipline_Sources/position_attribution.txt'):
     r, first, idx, method, note = l.rstrip('\n').split('|')
     manual[(r, first)] = (idx, method, note)
 segs = []; unattributed = []
-for f in sorted(glob.glob('Contextual_Review_*/decisions.psv'), key=lambda x: int(x.split('_')[-1].split('/')[0])):
+DEC = sorted(glob.glob('Contextual_Review_*/decisions.psv'), key=lambda x: int(x.split('_')[-1].split('/')[0]))
+latest = {}   # a correction batch can repeat a passage and position; count it once, from the latest batch
+for f in DEC:
+    for l in open(f):
+        if l.startswith('#') or not l.strip(): continue
+        p = l.rstrip('\n').split('|')
+        for k in PC:
+            if k in p[3].split(): latest[(p[0], p[1], p[2], k)] = f
+for f in DEC:
     for l in open(f):
         if l.startswith('#') or not l.strip(): continue
         p = l.rstrip('\n').split('|')
         for k, v in PC.items():
-            if k not in p[3].split(): continue
+            if k not in p[3].split() or latest[(p[0], p[1], p[2], k)] != f: continue
             r = p[0]; cands = byrec[r]
             if r not in rec2doc: continue   # record not in the scientist-only project
             hits = [o for o in cands if any(re.search(r'\b' + re.escape(t) + r'\b', p[4]) for t in toks(o['speaker_entry']))]
@@ -148,10 +156,11 @@ for d, L in bydoc.items():
 out.append('Codes overlapping position-coded segments (percentage of position segments that overlap the code at least once):\n')
 table(['Code'] + [f'{p} (n={seg[p]})' for p in POS], [[cn] + [f'{100 * ov[p][cn] / seg[p]:.0f}%' for p in POS] for cn in OTHER])
 out.append('## 3. Speaker discipline review\n')
+inproj = [o for o in spk if o['shortlist_no'] in rec2doc]   # speakers in documents of the project only
 pk = {}
-for o in spk: pk.setdefault(o['person_key'], o)
-cnt = collections.Counter(o['discipline_group'] for o in pk.values())
-table(['Group', 'Unique persons', 'Records'], [[g, cnt[g], len({o['shortlist_no'] for o in spk if o['discipline_group'] == g})] for g in GROUPS])
+for o in inproj: pk.setdefault((o['person_key'], o['discipline_group']), o)
+cnt = collections.Counter(g for _, g in pk)
+table(['Group', 'Unique persons', 'Records'], [[g, cnt[g], len({o['shortlist_no'] for o in inproj if o['discipline_group'] == g})] for g in GROUPS])
 rev = [o for o in spk if o['needs_review']]
 out.append(f'{len(rev)} rows still need review: ' + '; '.join(f"record {o['shortlist_no']} {o['speaker_entry']} ({o['field_evidence']})" for o in rev) + '.\n')
 out.append('## 4. Position segments attributed to speakers\n')

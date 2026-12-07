@@ -32,6 +32,10 @@ for f in sorted(glob.glob('Contextual_Review_*/decisions.psv'), key=lambda x: in
         p = l.rstrip('\n').split('|')
         if p[0] not in in_project: continue   # record not in the scientist-only project
         rows.append((f.split('/')[0], p[0], p[1], p[2], set(p[3].split())))
+latest = {}   # a correction batch can repeat a passage and position; the latest batch's row stands
+for b, r, a, z, cs in rows:
+    for k in POSC:
+        if k in cs: latest[(r, a, z, k)] = b
 
 # ---- View A
 att = collections.defaultdict(list)
@@ -41,7 +45,7 @@ A = collections.defaultdict(lambda: collections.defaultdict(set))  # group -> pe
 A_seg = collections.Counter()
 for b, r, a, z, cs in rows:
     for k, v in POSC.items():
-        if k not in cs: continue
+        if k not in cs or latest[(r, a, z, k)] != b: continue
         q = att.get((b, r, a, z, v))
         if not q: raise SystemExit(f'no attribution for {b} {r} {a} {v}')
         s = q.pop(0)

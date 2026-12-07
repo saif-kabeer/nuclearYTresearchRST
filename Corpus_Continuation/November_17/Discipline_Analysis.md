@@ -87,25 +87,25 @@ Codes overlapping position-coded segments (percentage of position segments that 
 
 | Group | Unique persons | Records |
 |---|---|---|
-| Physical/nuclear | 119 | 211 |
+| Physical/nuclear | 122 | 208 |
 | Climate | 9 | 11 |
 | Biological/ecological | 8 | 6 |
-| Interdisciplinary | 4 | 8 |
-| Other field | 72 | 88 |
-| Non-science field | 12 | 9 |
-| Field not stated | 436 | 229 |
+| Interdisciplinary | 5 | 8 |
+| Other field | 73 | 85 |
+| Non-science field | 3 | 2 |
+| Field not stated | 350 | 159 |
 
 0 rows still need review: .
 
 ## 4. Position segments attributed to speakers
 
-273 position decisions (from the coding decision files) were attributed: named 121, single 57, role 56, context 25, unresolved 12, multi 2. Methods: single = the only listed speaker; named = the rationale names the speaker; role = the rationale describes the speaker by a role that matches one listed speaker; context = the captions before the segment introduce or address the speaker; multi = several speakers share the segment; unresolved = not settled from captions. Role and context attributions are proposals for human checking.
+270 position decisions (from the coding decision files) were attributed: named 121, role 56, single 54, context 25, unresolved 12, multi 2. Methods: single = the only listed speaker; named = the rationale names the speaker; role = the rationale describes the speaker by a role that matches one listed speaker; context = the captions before the segment introduce or address the speaker; multi = several speakers share the segment; unresolved = not settled from captions. Role and context attributions are proposals for human checking.
 
 Segments by the attributed speaker's discipline group, with the number of different speakers in brackets:
 
 | Speaker group | Segments | Sustainable | Unsustainable | Conditional sustainability | Unclear or mixed |
 |---|---|---|---|---|---|
-| Physical/nuclear | 112 | 83 (39) | 11 (4) | 12 (10) | 6 (4) |
+| Physical/nuclear | 109 | 82 (39) | 11 (4) | 11 (10) | 5 (4) |
 | Climate | 8 | 3 (1) | 4 (1) | 1 (1) | 0 (0) |
 | Biological/ecological | 8 | 5 (4) | 3 (1) | 0 (0) | 0 (0) |
 | Interdisciplinary | 8 | 0 (0) | 7 (2) | 1 (1) | 0 (0) |
@@ -249,9 +249,6 @@ Segments attributed to speakers in the scientist groups:
 | 44 | B297 | Sustainable | Tim (first name only; author of 'Going Nuclear') | Physical/nuclear | single |
 | 44 | B486 | Sustainable | Tim (first name only; author of 'Going Nuclear') | Physical/nuclear | single |
 | 44 | B634 | Sustainable | Tim (first name only; author of 'Going Nuclear') | Physical/nuclear | single |
-| 319 | B29 | Conditional sustainability | Unnamed presenter | Physical/nuclear | single |
-| 318 | B12 | Sustainable | Elina | Physical/nuclear | single |
-| 318 | B16 | Unclear or mixed | Elina | Physical/nuclear | single |
 | 314 | B29 | Unclear or mixed | Professor David Ruzic (caption wording 'ruzick') | Physical/nuclear | single |
 | 314 | B30 | Sustainable | Professor David Ruzic (caption wording 'ruzick') | Physical/nuclear | single |
 | 312 | B37 | Unsustainable | Nick Fitz Morris (caption wording) | Other field | named |
@@ -299,4 +296,4 @@ Segments attributed to speakers in the scientist groups:
 | 416 | B105 | Sustainable | Sama Bilbao Leon (captions) | Physical/nuclear | named |
 | 450 | B11 | Sustainable | Philip Holt (captions; also Philip Halt in B7 and Mr. Holtz in B112) | Physical/nuclear | named |
 
-Decision rows and MAXQDA position codings differ for these record and code pairs (decision rows, codings), usually because adjacent decisions were merged into one coding or a coding came from an earlier route: 66 Sustainable (6, 4); 127 Unsustainable (1, 2); 318 Unclear or mixed (2, 1); 318 Sustainable (2, 1); 319 Conditional sustainability (2, 1).
+Decision rows and MAXQDA position codings differ for these record and code pairs (decision rows, codings), usually because adjacent decisions were merged into one coding or a coding came from an earlier route: 66 Sustainable (6, 4); 127 Unsustainable (1, 2).
