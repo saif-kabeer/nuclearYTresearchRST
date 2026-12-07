@@ -20,7 +20,8 @@ sources = [
     continuation / 'Browser_batch' / 'browser_transcripts_coded.rtf',
     continuation.parent / 'First_Transcript_Pilot' / 'Ready_to_import' / 'uXVuhLJQpLg_coded_transcript.rtf',
     root / 'Extension_Import' / 'Extension_Transcripts.rtf',  # records 301-320 (extension draw)
-    root / 'Replacement_Import' / 'Replacement_Transcripts.rtf',  # records from 321 (scientist-only replacements)
+    root / 'Replacement_Import' / 'Replacement_Transcripts_109.rtf',  # replacement batch 109 (23 records)
+    root / 'Replacement_Import' / 'Replacement_Transcripts.rtf',  # replacement batch 110 (51 records)
 ]
 token = re.compile(r'\\par\n?|\\u(-?\d+)\?|\\([\\{}])|([{}\r\n])|(.)', re.S)
 block_header = re.compile(r'^\[(?:\d\d:\d\d:\d\d\.\d{3} - \d\d:\d\d:\d\d\.\d{3}|[\d:]+; last cue starts [\d:]+)\] \S+_B(\d{4}) \| Caption cues \d+-\d+$', re.M)

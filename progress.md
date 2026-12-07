@@ -396,3 +396,9 @@ The 300-document corpus was coded before the protocol's full-review and speaker-
   - `verify_contextual.py`: 249 documents, 13,964 assignments, all 978 new assignments equal to the native batch, all code text verified, no whitespace trimming.
   - MAXQDA collapses repeated spaces in document names on import. `prepare_replacements.py` now collapses them too, and `verify_contextual.py` compares names with spaces normalised.
   - The coding scripts (`build_contextual.py`, `original_text.py`, `verify_contextual.py`, `update_review_status.py`) now read the scientist-only project.
+- **Replacement batch 110 imported (7 December 2026).**
+  - The remaining 51 eligible replacements (351-454) were imported as structured text (`Replacement_Transcripts.rtf`). Batch 109's transcripts are kept as `Replacement_Transcripts_109.rtf`, and `original_text.py` reads both files.
+  - Batch 110 (`Contextual_Review_110`, 706 decision rows, 1,680 assignments) was transferred by Teamwork. One one-character length prompt (record 454) was accepted as before.
+  - `verify_contextual.py`: 300 documents, 15,644 assignments, all 1,680 new assignments equal to the native batch, all code text verified, no whitespace trimming. Document sizes outside the batch are unchanged.
+  - The 74 replacement rows in `Contextual_Review_Status.csv` and `corpus_status.csv` now show their MAXQDA document, assignment count and batch.
+  - The corpus is complete: 226 original eligible videos and 74 replacements, each with a verified scientist.
