@@ -42,7 +42,7 @@ for i,r in enumerate(rows):
         if c=='x' and not (pr[0] and pr[1]): sys.exit(f'row {i} {name}: confidence x needs profile_url and video_link in profiles.psv')
         o=dict(r); o['speaker_entry']=name
         o.update(profile_url=pr[0],video_link=pr[1],degree_or_role=pr[2],verified_on=pr[3])
-        if g=='O' and re.search(r'(?i)\b(law|legal|counsel|philosoph|ethics|history)\b',note): g='Z'  # field stated but not a science
+        if g=='O' and re.search(r'(?i)\b(law|legal|counsel|ethics|history)\b',note): g='Z'  # field stated but not a science
         o.update(discipline_group=G[g],secondary_group=SEC.get(i,''),role_type=R[ro],field_evidence=note,evidence_basis=basis,confidence=C[c],needs_review='yes' if (i in REV or 'grouped' in note) else '',person_key=key)
         out_rows.append(o)
 # Verified profiles (confidence v) carry their credential URL from speakers_snapshot.json.

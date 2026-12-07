@@ -15,7 +15,6 @@ A document counts in a group if at least one speaker in it belongs to that group
 | Biological/ecological | 6 | 5 | 4 | 1 | 0 | 0 |
 | Interdisciplinary | 8 | 5 | 2 | 4 | 1 | 0 |
 | Other field | 85 | 34 | 18 | 7 | 11 | 3 |
-| Non-science field | 2 | 2 | 1 | 0 | 1 | 1 |
 | Field not stated | 159 | 89 | 60 | 21 | 19 | 5 |
 | All documents | 300 | 126 | 85 | 26 | 26 | 8 |
 
@@ -96,8 +95,9 @@ Unit: people (person_key), each counted once under their canonical group: the fi
 | Biological/ecological | 8 | 6 |
 | Interdisciplinary | 5 | 9 |
 | Other field | 71 | 90 |
-| Non-science field | 3 | 2 |
 | Field not stated | 339 | 158 |
+
+3 people in law, ethics or history are not scientists and are not listed.
 
 ## 4. Position segments attributed to speakers
 
@@ -112,9 +112,10 @@ Unit: position decisions (statements), by each attributed speaker's canonical gr
 | Biological/ecological | 8 | 5 (4) | 3 (1) | 0 (0) | 0 (0) |
 | Interdisciplinary | 8 | 0 (0) | 7 (2) | 1 (1) | 0 (0) |
 | Other field | 47 | 26 (10) | 9 (5) | 10 (9) | 2 (2) |
-| Non-science field | 2 | 1 (1) | 0 (0) | 1 (1) | 0 (0) |
 | Field not stated | 75 | 44 (37) | 22 (14) | 6 (6) | 3 (2) |
 | Unresolved | 12 | 5 (0) | 4 (0) | 3 (0) | 0 (0) |
+
+2 statements by speakers in law, ethics or history are left out.
 
 Segments attributed to speakers in the scientist groups:
 

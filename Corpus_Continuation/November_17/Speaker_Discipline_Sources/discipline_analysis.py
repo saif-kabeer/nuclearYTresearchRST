@@ -31,6 +31,7 @@ for o in spk: grp[o['shortlist_no']].add(o['discipline_group'])
 POS = ['Sustainable', 'Unsustainable', 'Conditional sustainability', 'Unclear or mixed']
 SCI = ['Physical/nuclear', 'Climate', 'Biological/ecological', 'Interdisciplinary', 'Other field']
 GROUPS = SCI + ['Non-science field', 'Field not stated']
+REPORT = SCI + ['Field not stated']   # law, ethics and history speakers are not scientists and are left out of the tables
 AFF = {'Academic or research institution', 'Advocacy group, NGO or think tank', 'Industry or commercial organisation',
        'Unidentified or affiliation not stated', 'Government agency or regulator', 'Independent communicator',
        'Media or journalist', 'Politician or party official'}
@@ -133,7 +134,7 @@ out.append(f'**Coding base.** The saved project holds {len(cod_all):,} codings (
 out.append('## 1. Position by discipline group (documents)\n')
 out.append('A document counts in a group if at least one speaker in it belongs to that group. A document can count in several groups, and its position codes may come from a different speaker; section 4 attributes positions to speakers.\n')
 rows = []
-for g in GROUPS + ['All documents']:
+for g in REPORT + ['All documents']:
     R = [r for r in records if g == 'All documents' or g in grp[r]]
     rows.append([g, len(R), sum(1 for r in R if posdoc[r])] + [sum(1 for r in R if p in posdoc[r]) for p in POS])
 table(['Group', 'Documents', 'With any position'] + POS, rows)
@@ -165,7 +166,8 @@ inproj = [o for o in spk if o['shortlist_no'] in rec2doc]   # speakers in docume
 pk = {o['person_key']: o['canonical_group'] for o in inproj}
 cnt = collections.Counter(pk.values())
 out.append(f'Unit: people (person_key), each counted once under their canonical group: the field stated or verified for that person, carried to videos where it is not stated (`canonical_basis` in `Speaker_Disciplines.csv`; checks in `Speaker_Discipline_Sources/identity_review.csv`). Records: documents with at least one speaker in the group. {len(pk)} distinct people; the groups sum to {sum(cnt.values())}.\n')
-table(['Group', 'Unique persons', 'Records'], [[g, cnt[g], len({o['shortlist_no'] for o in inproj if o['canonical_group'] == g})] for g in GROUPS])
+table(['Group', 'Unique persons', 'Records'], [[g, cnt[g], len({o['shortlist_no'] for o in inproj if o['canonical_group'] == g})] for g in REPORT])
+out.append(f"{cnt['Non-science field']} people in law, ethics or history are not scientists and are not listed.\n")
 rev = [o for o in spk if o['needs_review']]
 if rev: out.append(f'{len(rev)} rows still need review: ' + '; '.join(f"record {o['shortlist_no']} {o['speaker_entry']} ({o['field_evidence']})" for o in rev) + '.\n')
 out.append('## 4. Position segments attributed to speakers\n')
@@ -173,13 +175,14 @@ mc = collections.Counter(s['method'] for s in segs)
 out.append(f"{len(segs)} position decisions (from the coding decision files) were attributed: " + ', '.join(f'{k} {v}' for k, v in mc.most_common()) +
            '. Methods: single = the only listed speaker; named = the rationale names the speaker; role = the rationale describes the speaker by a role that matches one listed speaker; context = the captions before the segment introduce or address the speaker; multi = several speakers share the segment; unresolved = not settled from captions.\n')
 rows = []
-for g in GROUPS + ['Unresolved']:
+for g in REPORT + ['Unresolved']:
     mine = [x for x in long if x['canonical_group'] == g]   # one row per statement and speaker, person's canonical group
     st = lambda p: {(x['batch'], x['shortlist_no'], x['first'], x['last']) for x in mine if x['position'] == p}
     ppl = lambda p: len({x['person_key'] for x in mine if x['position'] == p and x['person_key']})
     rows.append([g, len({(x['batch'], x['shortlist_no'], x['first'], x['last'], x['position']) for x in mine})] + [f"{len(st(p))} ({ppl(p)})" for p in POS])
 out.append('Unit: position decisions (statements), by each attributed speaker\'s canonical group, with the number of different speakers in brackets. A statement shared by two speakers counts once in each of their groups.\n')
 table(['Speaker group', 'Segments'] + POS, rows)
+out.append(f"{len({(x['batch'], x['shortlist_no'], x['first'], x['last'], x['position']) for x in long if x['canonical_group'] == 'Non-science field'})} statements by speakers in law, ethics or history are left out.\n")
 sci = [s for s in segs if set(s['discipline_group'].split('; ')) & set(SCI)]
 out.append('Segments attributed to speakers in the scientist groups:\n')
 table(['Record', 'Stamp', 'Position', 'Speaker', 'Group', 'Method'], [[s['shortlist_no'], s['first'], s['position'], s['speaker'], s['discipline_group'], s['method']] for s in sci])

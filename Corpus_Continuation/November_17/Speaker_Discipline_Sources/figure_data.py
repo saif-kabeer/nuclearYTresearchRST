@@ -25,7 +25,7 @@ def per_group(g):
         if x['canonical_group'] == g and x['person_key']:
             c[x['position']].add(stmt(x)); ppl[x['position']].add(x['person_key'])   # a shared statement counts once per group
     return {p: [len(c[p]), len(ppl[p])] for p in POS}
-out['table4'] = {g: per_group(g) for g in SCI + ['Non-science field', 'Field not stated']}
+out['table4'] = {g: per_group(g) for g in SCI + ['Field not stated']}
 out['table4']['Unresolved'] = {p: [sum(1 for s in segs if s['method'] == 'unresolved' and s['position'] == p), 0] for p in POS}
 role = collections.defaultdict(collections.Counter)
 for x in LONG:   # statements with one attributed speaker

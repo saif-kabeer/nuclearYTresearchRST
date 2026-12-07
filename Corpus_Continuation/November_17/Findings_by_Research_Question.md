@@ -151,7 +151,7 @@ Unit: people, as in Table 1.
 
 **Table 4. Position statements attributed to speakers, by discipline group (number of different speakers in brackets)**
 
-Unit: position decisions (270 in all). A statement shared by two speakers counts once in each of their groups. The 12 unresolved statements are listed separately.
+Unit: position decisions (270 in all). A statement shared by two speakers counts once in each of their groups. The 12 unresolved statements are listed separately. Two statements by speakers in law, ethics or history are left out.
 
 | Speaker group | Statements | Sustainable | Conditional | Unsustainable | Unclear or mixed |
 |---|---|---|---|---|---|
@@ -160,7 +160,6 @@ Unit: position decisions (270 in all). A statement shared by two speakers counts
 | Biological/ecological | 8 | 5 (4) | 0 | 3 (1) | 0 |
 | Interdisciplinary | 8 | 0 | 1 (1) | 7 (2) | 0 |
 | Other field | 47 | 26 (10) | 10 (9) | 9 (5) | 2 (2) |
-| Non-science field | 2 | 1 (1) | 1 (1) | 0 | 0 |
 | Field not stated | 75 | 44 (37) | 6 (6) | 22 (14) | 3 (2) |
 | Unresolved | 12 | 5 | 3 | 4 | 0 |
 
