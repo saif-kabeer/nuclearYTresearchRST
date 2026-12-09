@@ -8,7 +8,8 @@ POS, OTHER, records, grp, docc, ov, seg, segs, rec, cod = (G[k] for k in ('POS',
 SCI = ['Physical/nuclear', 'Climate', 'Biological/ecological', 'Interdisciplinary', 'Other field']
 out = {}
 # segment-level overlaps (position passages x other codes)
-out['seg'] = dict(seg); out['ov'] = {p: dict(ov[p]) for p in POS}
+out['seg'] = dict(seg); out['ov'] = {p: dict(ov[p]) for p in POS}   # passages by scientists only
+out['seg_all'] = dict(G['seg_all']); out['ov_all'] = {p: dict(G['ov_all'][p]) for p in POS}   # every speaker, kept for reference
 # document shares by group (+ all 300)
 cols = {'Physical/nuclear': lambda r: 'Physical/nuclear' in grp[r], 'Climate or bio/eco': lambda r: bool(grp[r] & {'Climate', 'Biological/ecological'}),
         'Interdisciplinary': lambda r: 'Interdisciplinary' in grp[r], 'Other field': lambda r: 'Other field' in grp[r], 'All 300': lambda r: True}
@@ -25,11 +26,12 @@ def per_group(g):
         if x['canonical_group'] == g and x['person_key']:
             c[x['position']].add(stmt(x)); ppl[x['position']].add(x['person_key'])   # a shared statement counts once per group
     return {p: [len(c[p]), len(ppl[p])] for p in POS}
-out['table4'] = {g: per_group(g) for g in SCI + ['Field not stated']}
-out['table4']['Unresolved'] = {p: [sum(1 for s in segs if s['method'] == 'unresolved' and s['position'] == p), 0] for p in POS}
+out['table4'] = {g: per_group(g) for g in SCI}
+out['table4_not_shown'] = {'Field not stated': per_group('Field not stated'),
+                           'Unresolved': {p: [sum(1 for s in segs if s['method'] == 'unresolved' and s['position'] == p), 0] for p in POS}}
 role = collections.defaultdict(collections.Counter)
-for x in LONG:   # statements with one attributed speaker
-    if x['method'] in ('unresolved', 'multi'): continue
+for x in LONG:   # statements with one attributed speaker who is a scientist
+    if x['method'] in ('unresolved', 'multi') or x['canonical_group'] not in SCI: continue
     role[x['role_type']][x['position']] += 1
 out['role'] = {r: dict(c) for r, c in role.items()}
 # per-speaker dots for scientist groups
@@ -72,7 +74,7 @@ for dim, f in (('year', lambda r: status[r]['published_date'][:4]), ('length', l
     prof_inv[dim] = dict(c)
 out['profile_inventory'] = prof_inv   # what the Figma corpus profile shows (all 15,644 saved codings)
 out['profile'] = prof; out['totals'] = {'videos': len(records), 'codings_inventory': len(G['cod_all']), 'codings_analytic': sum(codn.values()), 'positions': sum(posn.values())}
-out['units'] = {'profile': 'codings counts analytic codings (keyword pass left out); positions counts MAXQDA position segments', 'heat': 'overlapping segment pairs between two codes in the same document, analytic codings only', 'docshare': 'percent of documents in the group with the code at least once (analytic codings)', 'seg/ov': 'MAXQDA position segments and the codes overlapping them (analytic codings)', 'table4': '[statements, different people] by canonical group; a shared statement counts once per group', 'role': 'position decisions with one attributed speaker'}
+out['units'] = {'profile': 'codings counts analytic codings (keyword pass left out); positions counts MAXQDA position segments', 'heat': 'overlapping segment pairs between two codes in the same document, analytic codings only', 'docshare': 'percent of documents in the group with the code at least once (analytic codings)', 'seg/ov': 'MAXQDA position segments by scientists and the codes overlapping them (analytic codings); seg_all/ov_all are the same for every speaker', 'table4': '[statements, different people] by scientist group; a shared statement counts once per group; table4_not_shown holds the groups left out', 'role': 'position decisions with one attributed speaker who is a scientist'}
 # heatmap: overlapping segment pairs between two codes in a document (the MAXQDA Code Relations rule, checked equal on the
 # full inventory), computed on analytic codings so the keyword pass is left out
 by = collections.defaultdict(list)

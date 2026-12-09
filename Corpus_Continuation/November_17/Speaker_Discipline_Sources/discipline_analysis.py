@@ -153,13 +153,38 @@ out.append('Unit: documents. Each cell is the percentage of documents in the gro
 table(['Code'] + [f'{n} (n={len(s)})' for n, s in sets], [[cn] + [f'{100 * sum(1 for r in s if cn in docc[r]) / len(s):.0f}%' for _, s in sets] for cn in OTHER])
 bydoc = collections.defaultdict(list)
 for d, cn, a, b in cod: bydoc[d].append((cn, a, b))
-ov = collections.defaultdict(collections.Counter); seg = collections.Counter()
-for d, L in bydoc.items():
-    for p, a, b in L:
-        if p not in POS: continue
-        seg[p] += 1
-        for cn in {cn for cn, x, y in L if cn in OTHER and x < b and y > a}: ov[p][cn] += 1
-out.append('Unit: MAXQDA position segments. Each cell is the percentage of position-coded segments (n in the header) whose text range overlaps the code at least once.\n')
+# Each position coding belongs to one statement: the decision whose passage text begins with the coding's text.
+# A passage is a scientist's when at least one speaker of its statement is in a scientist group.
+import glob
+preview = {i: (t or '') for i, t, _ in c.execute('SELECT ID, Preview, max(TID) FROM Codings GROUP BY ID')}
+replaced = {o for olds in es.REPLACES.values() for o in olds}
+asg = collections.defaultdict(list)
+for fn in glob.glob('Contextual_Review*/Contextual_Assignments.csv'):
+    if fn.split('/')[0] in replaced: continue
+    for a_ in csv.DictReader(open(fn, encoding='utf-8-sig')):
+        if a_['code'] in POS: asg[(a_['shortlist_no'], a_['code'])].append((fn.split('/')[0], a_['first_cue'], a_['last_cue'], es._norm(a_['text'])))
+stmt_speakers = collections.defaultdict(list)
+for x in long: stmt_speakers[(x['batch'], x['shortlist_no'], x['first'], x['last'], x['position'])].append(x)
+analytic_ids = {x['id'] for x in es.analytic(native)}
+sci_passage = set(); passage_stmt = {}
+for x in native:
+    if x['code'] not in POS or x['id'] not in analytic_ids: continue
+    t = es._norm(preview[x['id']])
+    hits = [k for k in ((b_, x['record'], f_, l_, x['code']) for b_, f_, l_, tx in asg[(x['record'], x['code'])] if t[:60] in tx or tx[:60] in t) if k in stmt_speakers]
+    if len(hits) != 1: raise SystemExit(f"position coding {x['id']} (record {x['record']}) matches {len(hits)} statements")
+    passage_stmt[(x['doc'], x['code'], x['start'], x['end'])] = hits[0]
+    if any(s_['canonical_group'] in SCI for s_ in stmt_speakers[hits[0]]): sci_passage.add((x['doc'], x['code'], x['start'], x['end']))
+def overlaps(keep):
+    ov_ = collections.defaultdict(collections.Counter); seg_ = collections.Counter()
+    for d, L in bydoc.items():
+        for p, a, b in L:
+            if p not in POS or not keep((d, p, a, b)): continue
+            seg_[p] += 1
+            for cn in {cn for cn, x, y in L if cn in OTHER and x < b and y > a}: ov_[p][cn] += 1
+    return ov_, seg_
+ov_all, seg_all = overlaps(lambda k: True)            # every position passage, any speaker
+ov, seg = overlaps(lambda k: k in sci_passage)        # reported: passages by scientists only
+out.append(f'Unit: MAXQDA position segments by scientists ({sum(seg.values())} of the {sum(seg_all.values())} position segments; the rest are by speakers with no stated field, in law, ethics or history, or not resolved). Each cell is the percentage of these segments (n in the header) whose text range overlaps the code at least once.\n')
 table(['Code'] + [f'{p} (n={seg[p]})' for p in POS], [[cn] + [f'{100 * ov[p][cn] / seg[p]:.0f}%' for p in POS] for cn in OTHER])
 out.append('## 3. Speaker discipline review\n')
 inproj = [o for o in spk if o['shortlist_no'] in rec2doc]   # speakers in documents of the project only
@@ -175,14 +200,15 @@ mc = collections.Counter(s['method'] for s in segs)
 out.append(f"{len(segs)} position decisions (from the coding decision files) were attributed: " + ', '.join(f'{k} {v}' for k, v in mc.most_common()) +
            '. Methods: single = the only listed speaker; named = the rationale names the speaker; role = the rationale describes the speaker by a role that matches one listed speaker; context = the captions before the segment introduce or address the speaker; multi = several speakers share the segment; unresolved = not settled from captions.\n')
 rows = []
-for g in REPORT + ['Unresolved']:
+for g in SCI:
     mine = [x for x in long if x['canonical_group'] == g]   # one row per statement and speaker, person's canonical group
     st = lambda p: {(x['batch'], x['shortlist_no'], x['first'], x['last']) for x in mine if x['position'] == p}
     ppl = lambda p: len({x['person_key'] for x in mine if x['position'] == p and x['person_key']})
     rows.append([g, len({(x['batch'], x['shortlist_no'], x['first'], x['last'], x['position']) for x in mine})] + [f"{len(st(p))} ({ppl(p)})" for p in POS])
 out.append('Unit: position decisions (statements), by each attributed speaker\'s canonical group, with the number of different speakers in brackets. A statement shared by two speakers counts once in each of their groups.\n')
 table(['Speaker group', 'Segments'] + POS, rows)
-out.append(f"{len({(x['batch'], x['shortlist_no'], x['first'], x['last'], x['position']) for x in long if x['canonical_group'] == 'Non-science field'})} statements by speakers in law, ethics or history are left out.\n")
+nst = lambda g: len({(x['batch'], x['shortlist_no'], x['first'], x['last'], x['position']) for x in long if x['canonical_group'] == g})
+out.append(f"Not listed: {nst('Field not stated')} statements by speakers with no stated field, {nst('Unresolved')} with no resolved speaker and {nst('Non-science field')} by speakers in law, ethics or history.\n")
 sci = [s for s in segs if set(s['discipline_group'].split('; ')) & set(SCI)]
 out.append('Segments attributed to speakers in the scientist groups:\n')
 table(['Record', 'Stamp', 'Position', 'Speaker', 'Group', 'Method'], [[s['shortlist_no'], s['first'], s['position'], s['speaker'], s['discipline_group'], s['method']] for s in sci])

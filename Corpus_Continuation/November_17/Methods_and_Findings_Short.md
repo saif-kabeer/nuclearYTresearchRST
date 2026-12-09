@@ -1,6 +1,6 @@
 # Contesting sustainable nuclear energy: scientists on YouTube
 
-Methods and findings, short version, 8 December 2026.
+Methods and findings, short version, 9 December 2026.
 
 ## Methods
 
@@ -46,11 +46,11 @@ A position code is given only for an overall judgement of nuclear power; a remar
 
 **Figure 2. Coding frame.** Each coded passage is one evaluative or justificatory claim by one speaker and can carry codes from several categories. Colours mark the five main categories and match the later figures. The decision rules for legitimation and position codes are given at the foot.
 
-The unit of coding is one claim by one speaker, and a passage can carry several codes. For each passage the coder recorded the wording, time, speaker and a reason for each code, and imported the decisions into MAXQDA (VERBI Software, 2026). Of the 15,644 codings in the project, 15,240 are analysed; the other 404 come from an earlier keyword search and were not confirmed by the full reading. Of the 270 position statements, 175 were linked to a speaker directly, 81 through a role description or introduction, 12 could not be linked and 2 are shared.
+The unit of coding is one claim by one speaker, and a passage can carry several codes. For each passage the coder recorded the wording, time, speaker and a reason for each code, and imported the decisions into MAXQDA (VERBI Software, 2026). Of the 15,644 codings in the project, 15,240 are analysed; the other 404 come from an earlier keyword search and were not confirmed by the full reading. Of the 270 position statements, 175 were linked to a speaker directly, 81 through a role description or introduction, 12 could not be linked and 2 are shared. Scientists made 182 of them, and only these are analysed.
 
 ### Analysis
 
-All results are counts; no statistical tests were run, because the climate, biological/ecological and interdisciplinary groups have five to nine people each. Results are reported at three levels. At the people level, each speaker counts once, in two views: View A looks only at the passage where a speaker states their overall position, and View B looks at everything said in videos with one listed speaker, so that every passage is that scientist's own. At the video level, results include what hosts and other speakers said, so they describe videos, not scientists. At the passage level, we count the 269 coded passages that carry a position (270 statements, as a few statements share or span passages) and the codes that overlap them; one speaker can supply many passages. Climate and biological/ecological speakers are combined at the people level because each group is very small.
+All results are counts; no statistical tests were run, because the climate, biological/ecological and interdisciplinary groups have five to nine people each. Results are reported at three levels. At the people level, each speaker counts once, in two views: View A looks only at the passage where a speaker states their overall position, and View B looks at everything said in videos with one listed speaker, so that every passage is that scientist's own. At the video level, results include what hosts and other speakers said, so they describe videos, not scientists. At the passage level, we count the 182 coded passages in which a scientist states a position and the codes that overlap them; one speaker can supply many passages. Position statements by speakers with no stated field, or with no resolved speaker, are left out. Climate and biological/ecological speakers are combined at the people level because each group is very small.
 
 ### Quality checks and ethics
 
@@ -108,11 +108,11 @@ Unit: people in videos with one listed speaker (View B). The n in each column he
 
 In their own videos, physical/nuclear scientists most often draw on observations and experiments (33 of 43, 77%) and on professional experience (24, 56%), and 28 (65%) argue about what counts as valid evidence, for example by setting measured risk against perceived risk. Other-field scientists more often cite published studies (14 of 18, 78%, against 49% of physical/nuclear speakers) and discuss uncertainty (13, 72%, against 60%), and fewer draw on professional experience (4, 22%).
 
-Evidence also differs by position (Figure 4). Passages that judge nuclear power sustainable more often draw on models and scenarios (18%, against 5% of unsustainable passages), published studies (22% against 10%) and observations (13% against 5%). Unsustainable passages more often raise uncertainty and limitations (11% against 5%). Conditional passages draw on published studies (24%), models (21%) and uncertainty (21%). One speaker can supply several passages. Evidence codes seldom fall on the position passage itself: in View A, no evidence code reaches more than a third of the speakers in any group.
+Evidence also differs by position (Figure 4). Passages that judge nuclear power sustainable more often draw on models and scenarios (21%, against 9% of unsustainable passages), published studies (23% against 11%) and observations (13% against 3%). Unsustainable passages more often raise uncertainty and limitations (9% against 4%). Conditional passages draw on published studies (22%), models (22%) and uncertainty (22%). One speaker can supply several passages. Evidence codes seldom fall on the position passage itself: in View A, no evidence code reaches more than a third of the speakers in any group.
 
 ![Figure 4](../../Journal_Figures/Figure4_evidence_by_position.png)
 
-**Figure 4. Evidence codes on position passages (segment level).** Share of position segments that overlap each evidence code at least once: S, Sustainable (n = 165); C, Conditional (n = 33); U, Unsustainable (n = 61); M, Unclear or mixed (n = 10, hollow marker). The line spans the lowest to the highest of S, C and U.
+**Figure 4. Evidence codes on position passages (segment level).** Share of scientists' position segments that overlap each evidence code at least once: S, Sustainable (n = 117); C, Conditional (n = 23); U, Unsustainable (n = 35); M, Unclear or mixed (n = 7, hollow marker). The line spans the lowest to the highest of S, C and U.
 
 ### RQ3. How do scientists justify their claims?
 
@@ -127,13 +127,13 @@ Unit: people, as in Table 1.
 | Moral evaluation | 4 (8%) | 13 (30%) | 2 (25%) | 0 | 4 (19%) | 8 (44%) |
 | Mythopoesis | 7 (13%) | 15 (35%) | 0 | 1 (33%) | 3 (14%) | 5 (28%) |
 
-Scientists often appeal to expertise or institutions in their own videos (29 of 43 physical/nuclear and 11 of 18 other-field speakers), but less often on the passage where they state their position (12 of 52 and 7 of 21). Moral arguments are more common outside the physical/nuclear group, among few people: 2 of 8 climate and ecological speakers and 4 of 21 other-field speakers use them, against 4 of 52 physical/nuclear speakers. Across all position passages, moral arguments accompany 16% of unsustainable and 11% of sustainable passages. Stories with a lesson, such as the cost of an earlier phase-out, accompany 10% of sustainable and 12% of conditional passages but only 3% of unsustainable ones. Arguments from practical consequences accompany 7 of the 10 unclear or mixed passages. Overall, justification varies less than content: on the position passages themselves, no strategy reaches more than a third of the speakers in any group.
+Scientists often appeal to expertise or institutions in their own videos (29 of 43 physical/nuclear and 11 of 18 other-field speakers), but less often on the passage where they state their position (12 of 52 and 7 of 21). Moral arguments are more common outside the physical/nuclear group, among few people: 2 of 8 climate and ecological speakers and 4 of 21 other-field speakers use them, against 4 of 52 physical/nuclear speakers. Across scientists' position passages, moral arguments are no more common in unsustainable passages (6%) than in sustainable ones (11%). Stories with a lesson, such as the cost of an earlier phase-out, accompany 10% of sustainable and 9% of conditional passages but only 3% of unsustainable ones. Arguments from practical consequences accompany 5 of the 7 unclear or mixed passages. Overall, justification varies less than content: on the position passages themselves, no strategy reaches more than a third of the speakers in any group.
 
 ### RQ4. How do positions differ by discipline?
 
-**Table 4. Position statements attributed to speakers, by discipline group (number of different speakers in brackets)**
+**Table 4. Position statements attributed to scientists, by discipline group (number of different speakers in brackets)**
 
-Unit: position statements (270). A shared statement counts in each speaker's group; two statements by speakers in law, ethics or history are left out.
+Unit: position statements by scientists (182 of 270). Not shown: 75 statements by speakers with no stated field, 12 with no resolved speaker and 2 by speakers in law, ethics or history.
 
 | Speaker group | Statements | Sustainable | Conditional | Unsustainable | Unclear or mixed |
 |---|---|---|---|---|---|
@@ -142,8 +142,6 @@ Unit: position statements (270). A shared statement counts in each speaker's gro
 | Biological/ecological | 8 | 5 (4) | 0 | 3 (1) | 0 |
 | Interdisciplinary | 8 | 0 | 1 (1) | 7 (2) | 0 |
 | Other field | 47 | 26 (10) | 10 (9) | 9 (5) | 2 (2) |
-| Field not stated | 75 | 44 (37) | 6 (6) | 22 (14) | 3 (2) |
-| Unresolved | 12 | 5 | 3 | 4 | 0 |
 
 Physical/nuclear scientists mostly present nuclear power as sustainable: 84 of their 111 position statements (76%), from 39 different people (Figure 5). A few people supply much of this: Tim Gregory (10), Anil Kakodkar (7), Kathryn Huff (6) and Tyler Folse (6) make 29 of the 84, and Tyler Folse appears in 41 of the 300 videos. Its 11 unsustainable statements come from four people; Arjun Makhijani (5) and Amory Lovins (4) make nine of them. In the smaller groups, critical positions come from one or two people each: M. V. Ramana (5) and Ian Fairlie (2) make all seven interdisciplinary unsustainable statements, Mark Jacobson all four climate ones and Sandra Steingraber all three biological/ecological ones. Other-field scientists include supporters (26 sustainable statements from 10 people) and critics (9 unsustainable from 5).
 
@@ -151,17 +149,17 @@ Physical/nuclear scientists mostly present nuclear power as sustainable: 84 of t
 
 **Figure 5. Positions of each scientist (speaker level).** One row per person (84 scientists whose field is stated in a video or verified by an external profile), grouped by field; one dot per attributed position statement. Speakers with no stated field (57 people, 75 statements) and 12 unresolved statements are not shown.
 
-Low-carbon electricity appears on both sides. Across all 269 position passages, from all speakers, it accompanies 115 of 165 sustainable passages (70%) and 40 of 61 unsustainable ones (66%). What differs is what sits beside it (Figure 7): reliability accompanies 38% of sustainable passages but 7% of unsustainable ones, radioactive waste 11% against 33%, and cost 43% against 57%. Philip Holt, who holds a nuclear-engineering degree and speaks for an advocacy group, lists it among the benefits of steady supply: "It is also low carbon or carbon-f free on par with wind and solar at the very least" (record 450). Peter Lund, a professor of engineering physics, accepts the point but sets long-lived waste against it: "It's definitely carbon free, no question, the physics show that. But you have other things which I I haven't been solved" (record 127). Mark Jacobson, an atmospheric scientist, disputes the comparison itself on construction time, cost and emissions (record 85). Quotations keep the caption wording.
+Low-carbon electricity appears on both sides. Across the 182 position passages by scientists, it accompanies 83 of 117 sustainable passages (71%) and 22 of 35 unsustainable ones (63%). What differs is what sits beside it (Figure 7): reliability accompanies 37% of sustainable passages but 6% of unsustainable ones, radioactive waste 11% against 29%, and cost 44% against 57%. Philip Holt, who holds a nuclear-engineering degree and speaks for an advocacy group, lists it among the benefits of steady supply: "It is also low carbon or carbon-f free on par with wind and solar at the very least" (record 450). Peter Lund, a professor of engineering physics, accepts the point but sets long-lived waste against it: "It's definitely carbon free, no question, the physics show that. But you have other things which I I haven't been solved" (record 127). Mark Jacobson, an atmospheric scientist, disputes the comparison itself on construction time, cost and emissions (record 85). Quotations keep the caption wording.
 
-Positions also vary by the speaker's role (Figure 6). Of the 256 statements with one attributed speaker, all 21 by officials and regulators are sustainable, as are 22 of 26 by engineers and 21 of 24 by industry speakers. Academics are divided (31 sustainable, 12 conditional, 22 unsustainable, 7 unclear), and advocates are mostly critical (18 unsustainable, 10 sustainable, 2 conditional). For 25 statements the role is not identified. The same split appears inside the physical/nuclear group.
+Positions also vary by the speaker's role (Figure 6). Of the 180 statements with one attributed scientist, all 16 by officials and regulators are sustainable, as are 21 of 25 by engineers and 16 of 19 by industry speakers. Academics are divided (28 sustainable, 10 conditional, 21 unsustainable, 5 unclear), and advocates lean critical (7 unsustainable, 5 sustainable, 1 conditional). The same split appears inside the physical/nuclear group.
 
 ![Figure 6](../../Journal_Figures/Figure6_positions_by_role.png)
 
-**Figure 6. Positions by speaker role (statement level).** 256 position statements with one attributed speaker; counts are printed inside segments where space allows. Role is the role stated in the video, not the field. Twelve unresolved and two shared statements are excluded.
+**Figure 6. Positions by speaker role (statement level).** 180 position statements with one attributed scientist; counts are printed inside segments where space allows. Role is the role stated in the video, not the field. Two shared statements are excluded.
 
 ![Figure 7](../../Journal_Figures/Figure7_relational_network.png)
 
-**Figure 7. Speaker groups, positions and codes.** Left links join each speaker group to the positions its statements take (269 statements; a shared statement counts in each group). Right links join each position to the codes on the same passage (269 position passages; a passage can carry several codes). Circle area and line width show counts. Dashed circles are speakers outside the discipline comparison.
+**Figure 7. Scientist groups, positions and codes.** Left links join each scientist group to the positions its statements take (182 statements). Right links join each position to the codes on the same passage (182 position passages by scientists; a passage can carry several codes). Circle area and line width show counts.
 
 In answer to RQ4, positions differ across disciplinary groups, but the study cannot separate discipline from institutional role, from the repeated appearances of a few speakers, or from a sample in which nuclear-engineering voices are common. The answer is therefore descriptive: it does not show that discipline shapes positions independently of role and individuals.
 

@@ -59,30 +59,30 @@ Unit: documents. Each cell is the percentage of documents in the group (n in the
 | Uncertainty and limitations | 61% | 71% | 88% | 68% |
 | Water and resource use | 47% | 76% | 75% | 60% |
 
-Unit: MAXQDA position segments. Each cell is the percentage of position-coded segments (n in the header) whose text range overlaps the code at least once.
+Unit: MAXQDA position segments by scientists (182 of the 269 position segments; the rest are by speakers with no stated field, in law, ethics or history, or not resolved). Each cell is the percentage of these segments (n in the header) whose text range overlaps the code at least once.
 
-| Code | Sustainable (n=165) | Unsustainable (n=61) | Conditional sustainability (n=33) | Unclear or mixed (n=10) |
+| Code | Sustainable (n=117) | Unsustainable (n=35) | Conditional sustainability (n=23) | Unclear or mixed (n=7) |
 |---|---|---|---|---|
-| Authorization | 29% | 30% | 30% | 10% |
-| Biodiversity and ecosystems | 16% | 10% | 0% | 10% |
-| Economic viability | 43% | 57% | 67% | 30% |
-| Empirical observations and experiments | 13% | 5% | 3% | 10% |
-| Energy security and resilience | 25% | 30% | 15% | 10% |
-| Justice and intergenerational impacts | 24% | 30% | 9% | 0% |
-| Low-carbon electricity | 70% | 66% | 52% | 70% |
-| Models and scenarios | 18% | 5% | 21% | 0% |
-| Moral evaluation | 11% | 16% | 6% | 10% |
-| Mythopoesis | 10% | 3% | 12% | 0% |
-| Professional experience | 4% | 5% | 3% | 0% |
-| Published studies and assessments | 22% | 10% | 24% | 10% |
-| Radioactive waste | 11% | 33% | 27% | 30% |
-| Rationalization | 15% | 16% | 18% | 70% |
-| Reliability | 38% | 7% | 18% | 10% |
-| Safety and health | 27% | 25% | 45% | 50% |
-| Standards of evidence and disciplinary boundaries | 12% | 10% | 3% | 20% |
-| Statistics and quantitative comparisons | 27% | 30% | 12% | 30% |
-| Uncertainty and limitations | 5% | 11% | 21% | 20% |
-| Water and resource use | 25% | 23% | 12% | 20% |
+| Authorization | 25% | 34% | 26% | 14% |
+| Biodiversity and ecosystems | 13% | 6% | 0% | 14% |
+| Economic viability | 44% | 57% | 70% | 43% |
+| Empirical observations and experiments | 13% | 3% | 4% | 14% |
+| Energy security and resilience | 21% | 37% | 13% | 14% |
+| Justice and intergenerational impacts | 22% | 20% | 9% | 0% |
+| Low-carbon electricity | 71% | 63% | 48% | 71% |
+| Models and scenarios | 21% | 9% | 22% | 0% |
+| Moral evaluation | 11% | 6% | 9% | 14% |
+| Mythopoesis | 10% | 3% | 9% | 0% |
+| Professional experience | 4% | 9% | 4% | 0% |
+| Published studies and assessments | 23% | 11% | 22% | 0% |
+| Radioactive waste | 11% | 29% | 26% | 29% |
+| Rationalization | 15% | 23% | 17% | 71% |
+| Reliability | 37% | 6% | 13% | 14% |
+| Safety and health | 26% | 20% | 39% | 57% |
+| Standards of evidence and disciplinary boundaries | 9% | 17% | 4% | 14% |
+| Statistics and quantitative comparisons | 25% | 34% | 13% | 29% |
+| Uncertainty and limitations | 4% | 9% | 22% | 0% |
+| Water and resource use | 23% | 14% | 9% | 14% |
 
 ## 3. Speaker discipline review
 
@@ -112,10 +112,8 @@ Unit: position decisions (statements), by each attributed speaker's canonical gr
 | Biological/ecological | 8 | 5 (4) | 3 (1) | 0 (0) | 0 (0) |
 | Interdisciplinary | 8 | 0 (0) | 7 (2) | 1 (1) | 0 (0) |
 | Other field | 47 | 26 (10) | 9 (5) | 10 (9) | 2 (2) |
-| Field not stated | 75 | 44 (37) | 22 (14) | 6 (6) | 3 (2) |
-| Unresolved | 12 | 5 (0) | 4 (0) | 3 (0) | 0 (0) |
 
-2 statements by speakers in law, ethics or history are left out.
+Not listed: 75 statements by speakers with no stated field, 12 with no resolved speaker and 2 by speakers in law, ethics or history.
 
 Segments attributed to speakers in the scientist groups:
 

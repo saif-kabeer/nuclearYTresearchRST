@@ -1,24 +1,113 @@
 {
  "seg": {
+  "Sustainable": 117,
+  "Unclear or mixed": 7,
+  "Unsustainable": 35,
+  "Conditional sustainability": 23
+ },
+ "ov": {
+  "Sustainable": {
+   "Energy security and resilience": 25,
+   "Statistics and quantitative comparisons": 29,
+   "Safety and health": 30,
+   "Models and scenarios": 24,
+   "Low-carbon electricity": 83,
+   "Radioactive waste": 13,
+   "Published studies and assessments": 27,
+   "Water and resource use": 27,
+   "Uncertainty and limitations": 5,
+   "Rationalization": 18,
+   "Reliability": 43,
+   "Biodiversity and ecosystems": 15,
+   "Standards of evidence and disciplinary boundaries": 11,
+   "Authorization": 29,
+   "Economic viability": 51,
+   "Mythopoesis": 12,
+   "Empirical observations and experiments": 15,
+   "Moral evaluation": 13,
+   "Justice and intergenerational impacts": 26,
+   "Professional experience": 5
+  },
+  "Unsustainable": {
+   "Statistics and quantitative comparisons": 12,
+   "Energy security and resilience": 13,
+   "Radioactive waste": 10,
+   "Low-carbon electricity": 22,
+   "Economic viability": 20,
+   "Published studies and assessments": 4,
+   "Uncertainty and limitations": 3,
+   "Authorization": 12,
+   "Justice and intergenerational impacts": 7,
+   "Empirical observations and experiments": 1,
+   "Safety and health": 7,
+   "Professional experience": 3,
+   "Moral evaluation": 2,
+   "Biodiversity and ecosystems": 2,
+   "Models and scenarios": 3,
+   "Standards of evidence and disciplinary boundaries": 6,
+   "Reliability": 2,
+   "Rationalization": 8,
+   "Water and resource use": 5,
+   "Mythopoesis": 1
+  },
+  "Conditional sustainability": {
+   "Economic viability": 16,
+   "Uncertainty and limitations": 5,
+   "Justice and intergenerational impacts": 2,
+   "Moral evaluation": 2,
+   "Radioactive waste": 6,
+   "Safety and health": 9,
+   "Rationalization": 4,
+   "Low-carbon electricity": 11,
+   "Reliability": 3,
+   "Models and scenarios": 5,
+   "Published studies and assessments": 5,
+   "Authorization": 6,
+   "Energy security and resilience": 3,
+   "Empirical observations and experiments": 1,
+   "Water and resource use": 2,
+   "Statistics and quantitative comparisons": 3,
+   "Standards of evidence and disciplinary boundaries": 1,
+   "Mythopoesis": 2,
+   "Professional experience": 1
+  },
+  "Unclear or mixed": {
+   "Low-carbon electricity": 5,
+   "Standards of evidence and disciplinary boundaries": 1,
+   "Rationalization": 5,
+   "Moral evaluation": 1,
+   "Statistics and quantitative comparisons": 2,
+   "Economic viability": 3,
+   "Authorization": 1,
+   "Safety and health": 4,
+   "Energy security and resilience": 1,
+   "Reliability": 1,
+   "Radioactive waste": 2,
+   "Empirical observations and experiments": 1,
+   "Biodiversity and ecosystems": 1,
+   "Water and resource use": 1
+  }
+ },
+ "seg_all": {
   "Sustainable": 165,
   "Unclear or mixed": 10,
   "Unsustainable": 61,
   "Conditional sustainability": 33
  },
- "ov": {
+ "ov_all": {
   "Sustainable": {
-   "Safety and health": 45,
-   "Radioactive waste": 18,
-   "Models and scenarios": 30,
    "Energy security and resilience": 42,
    "Statistics and quantitative comparisons": 44,
-   "Published studies and assessments": 36,
+   "Safety and health": 45,
+   "Models and scenarios": 30,
    "Low-carbon electricity": 115,
+   "Radioactive waste": 18,
+   "Published studies and assessments": 36,
    "Authorization": 48,
-   "Uncertainty and limitations": 8,
-   "Reliability": 63,
-   "Rationalization": 25,
    "Water and resource use": 42,
+   "Uncertainty and limitations": 8,
+   "Rationalization": 25,
+   "Reliability": 63,
    "Biodiversity and ecosystems": 26,
    "Standards of evidence and disciplinary boundaries": 19,
    "Economic viability": 71,
@@ -30,11 +119,11 @@
   },
   "Unsustainable": {
    "Statistics and quantitative comparisons": 18,
-   "Radioactive waste": 20,
    "Energy security and resilience": 18,
+   "Radioactive waste": 20,
    "Low-carbon electricity": 40,
-   "Published studies and assessments": 6,
    "Economic viability": 35,
+   "Published studies and assessments": 6,
    "Uncertainty and limitations": 7,
    "Authorization": 18,
    "Justice and intergenerational impacts": 18,
@@ -42,8 +131,8 @@
    "Safety and health": 15,
    "Professional experience": 3,
    "Water and resource use": 14,
-   "Biodiversity and ecosystems": 6,
    "Moral evaluation": 10,
+   "Biodiversity and ecosystems": 6,
    "Models and scenarios": 3,
    "Standards of evidence and disciplinary boundaries": 6,
    "Reliability": 4,
@@ -51,15 +140,15 @@
    "Mythopoesis": 2
   },
   "Conditional sustainability": {
-   "Uncertainty and limitations": 7,
-   "Radioactive waste": 9,
-   "Justice and intergenerational impacts": 3,
    "Economic viability": 22,
+   "Uncertainty and limitations": 7,
+   "Justice and intergenerational impacts": 3,
    "Moral evaluation": 2,
-   "Reliability": 6,
+   "Radioactive waste": 9,
    "Safety and health": 15,
    "Rationalization": 6,
    "Low-carbon electricity": 17,
+   "Reliability": 6,
    "Models and scenarios": 7,
    "Published studies and assessments": 8,
    "Authorization": 10,
@@ -72,18 +161,18 @@
    "Professional experience": 1
   },
   "Unclear or mixed": {
-   "Rationalization": 7,
    "Low-carbon electricity": 7,
    "Standards of evidence and disciplinary boundaries": 2,
+   "Rationalization": 7,
    "Moral evaluation": 1,
    "Safety and health": 5,
    "Radioactive waste": 3,
    "Uncertainty and limitations": 2,
-   "Authorization": 1,
    "Statistics and quantitative comparisons": 3,
    "Economic viability": 3,
-   "Reliability": 1,
+   "Authorization": 1,
    "Energy security and resilience": 1,
+   "Reliability": 1,
    "Empirical observations and experiments": 1,
    "Published studies and assessments": 1,
    "Water and resource use": 2,
@@ -297,7 +386,9 @@
     2,
     2
    ]
-  },
+  }
+ },
+ "table4_not_shown": {
   "Field not stated": {
    "Sustainable": [
     44,
@@ -337,63 +428,49 @@
  },
  "role": {
   "Academic/researcher": {
-   "Sustainable": 31,
-   "Unsustainable": 22,
-   "Conditional sustainability": 12,
-   "Unclear or mixed": 7
+   "Sustainable": 28,
+   "Unsustainable": 21,
+   "Conditional sustainability": 10,
+   "Unclear or mixed": 5
   },
   "Engineer/technical practitioner": {
-   "Sustainable": 22,
+   "Sustainable": 21,
    "Conditional sustainability": 3,
    "Unsustainable": 1
-  },
-  "Professional body": {
-   "Sustainable": 6
   },
   "Student": {
    "Sustainable": 2
   },
   "Advocate/activist": {
-   "Unsustainable": 18,
-   "Sustainable": 10,
-   "Conditional sustainability": 2
+   "Unsustainable": 7,
+   "Sustainable": 5,
+   "Conditional sustainability": 1
   },
   "Industry/executive": {
-   "Sustainable": 21,
+   "Sustainable": 16,
    "Conditional sustainability": 3
   },
   "Official/regulator": {
-   "Sustainable": 21
+   "Sustainable": 16
   },
   "Policy analyst/think tank": {
-   "Sustainable": 10,
-   "Unsustainable": 6,
+   "Sustainable": 9,
+   "Unsustainable": 5,
    "Conditional sustainability": 2
   },
-  "Politician": {
-   "Sustainable": 6,
-   "Unsustainable": 2
+  "Professional body": {
+   "Sustainable": 5
   },
   "Science communicator": {
-   "Sustainable": 6,
+   "Sustainable": 5,
    "Unclear or mixed": 2,
    "Conditional sustainability": 4
-  },
-  "Host/journalist/presenter": {
-   "Sustainable": 3,
-   "Unsustainable": 1,
-   "Unclear or mixed": 1
   },
   "Physician/health": {
    "Sustainable": 6
   },
-  "Legal professional": {
-   "Sustainable": 1
-  },
-  "Unidentified": {
-   "Conditional sustainability": 4,
-   "Unsustainable": 6,
-   "Sustainable": 15
+  "Politician": {
+   "Sustainable": 3
   }
  },
  "dots": [
@@ -2329,9 +2406,9 @@
   "profile": "codings counts analytic codings (keyword pass left out); positions counts MAXQDA position segments",
   "heat": "overlapping segment pairs between two codes in the same document, analytic codings only",
   "docshare": "percent of documents in the group with the code at least once (analytic codings)",
-  "seg/ov": "MAXQDA position segments and the codes overlapping them (analytic codings)",
-  "table4": "[statements, different people] by canonical group; a shared statement counts once per group",
-  "role": "position decisions with one attributed speaker"
+  "seg/ov": "MAXQDA position segments by scientists and the codes overlapping them (analytic codings); seg_all/ov_all are the same for every speaker",
+  "table4": "[statements, different people] by scientist group; a shared statement counts once per group; table4_not_shown holds the groups left out",
+  "role": "position decisions with one attributed speaker who is a scientist"
  },
  "heat": {
   "Authorization|Authorization": 0,
