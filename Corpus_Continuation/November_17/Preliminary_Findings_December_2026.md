@@ -36,7 +36,7 @@ Draft for discussion. The figures are descriptive and are not tested statistical
 
 ### Limitations
 
-- Captions are machine-generated, and names and numbers are often wrong in them. Quotations keep the caption wording, and corrections are flagged.
+- Captions are machine-generated, and names and numbers are often wrong in them. Speakers' words are paraphrased from the captions.
 - 81 attributions rest on a role description or an introduction in the captions rather than a sole speaker or a name; their method is recorded.
 - Speakers who recur across many videos weigh heavily in segment counts: one person appears in 41 videos. Comparisons that count each speaker once are in `Speaker_Level_Analysis.md`.
 - The climate, biological and interdisciplinary groups have between 5 and 9 people each.

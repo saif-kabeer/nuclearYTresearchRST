@@ -78,7 +78,7 @@ Counts are descriptive. No significance tests were run, because the climate, bio
 - **Videos (video level).** This is the share of videos with a speaker from a group that contain a code, counting each code once per video. In panels and interviews a code may come from any speaker, including a host, so video-level results are not attributed to individual scientists.
 - **Position segments (segment level).** These are the coded passages in which a scientist states a position, together with the codes that overlap them. Scientists hold 182 of the 269 position segments; the other 87, by speakers with no stated field, speakers in law, ethics or history, or speakers who could not be resolved, are left out. Overlaps follow the MAXQDA Code Relations rule, recounted on the analysed codings.
 
-Document variables recorded each video's discipline groups and speaker roles so that codes could be cross-tabulated by group, as in Kinski and Ripoll Servent (2022) and Ohlendorf et al. (2023). For groups of fewer than 25 people, counts are reported before percentages. Position totals differ by unit: there are 270 position decisions and 269 position segments, because in record 66 six Sustainable decisions are held in four codings and in record 127 one Unsustainable decision is held in two. Scientists made 182 of the decisions (118 Sustainable, 23 Conditional, 34 Unsustainable, 7 Unclear or mixed), held in 182 segments (117, 23, 35 and 7). Quotations were taken only from the caption wording stored with coded passages, with the stored speaker attribution and cue time.
+Document variables recorded each video's discipline groups and speaker roles so that codes could be cross-tabulated by group, as in Kinski and Ripoll Servent (2022) and Ohlendorf et al. (2023). For groups of fewer than 25 people, counts are reported before percentages. Position totals differ by unit: there are 270 position decisions and 269 position segments, because in record 66 six Sustainable decisions are held in four codings and in record 127 one Unsustainable decision is held in two. Scientists made 182 of the decisions (118 Sustainable, 23 Conditional, 34 Unsustainable, 7 Unclear or mixed), held in 182 segments (117, 23, 35 and 7). Passages cited in the findings are paraphrased from the caption wording stored with coded passages, with the stored speaker attribution and cue time.
 
 ### 3.7 Trustworthiness and reliability
 
@@ -96,7 +96,7 @@ No second coder coded any part of the corpus. No intercoder agreement statistic 
 
 ### 3.8 Ethics and data handling
 
-All videos are publicly available. Speakers are named only where they appear in a public professional capacity. Quotations reproduce the caption wording, with corrections flagged, and no personal data beyond what speakers state in the videos is recorded. The study involves no participants, so ethics committee review was not required.
+All videos are publicly available. Speakers are named only where they appear in a public professional capacity. Speakers' words are paraphrased from the captions, and no personal data beyond what speakers state in the videos is recorded. The study involves no participants, so ethics committee review was not required.
 
 ---
 

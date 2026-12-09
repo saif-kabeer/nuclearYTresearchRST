@@ -44,7 +44,7 @@ A position code is given only for an overall judgement of nuclear power; a remar
 
 ![Figure 2](../../Journal_Figures/Figure2_coding_frame.png)
 
-**Figure 2. Coding frame.** Each coded passage is one evaluative or justificatory claim by one speaker and can carry codes from several categories. Colours mark the five main categories and match the later figures. The decision rules for legitimation and position codes are given at the foot.
+**Figure 2. Coding frame.** Each coded passage is one evaluative or justificatory claim by one speaker and can carry codes from several categories. Colours mark the five main categories and match the later figures.
 
 The unit of coding is one claim by one speaker, and a passage can carry several codes. For each passage the coder recorded the wording, time, speaker and a reason for each code, and imported the decisions into MAXQDA (VERBI Software, 2026). Of the 15,644 codings in the project, 15,240 are analysed; the other 404 come from an earlier keyword search and were not confirmed by the full reading. Of the 270 position statements, 175 were linked to a speaker directly, 81 through a role description or introduction, 12 could not be linked and 2 are shared. Scientists made 182 of them, and only these are analysed.
 
@@ -54,7 +54,7 @@ All results are counts; no statistical tests were run, because the climate, biol
 
 ### Quality checks and ethics
 
-One person did all screening and coding, so no agreement between coders can be reported. Every decision is stored with its wording, time and reason so others can check it, and credentials were checked against external sources. Speakers and quotations come from automatic captions and have not been checked against the audio. All videos are public, speakers are named only in their professional role, and the study has no participants.
+One person did all screening and coding, so no agreement between coders can be reported. Every decision is stored with its wording, time and reason so others can check it, and credentials were checked against external sources. Speaker turns come from automatic captions and have not been checked against the audio. All videos are public, speakers are named only in their professional role, and the study has no participants.
 
 ## Findings
 
@@ -86,7 +86,7 @@ All eight climate and ecological speakers tie their view to low-carbon electrici
 
 ![Figure 3](../../Journal_Figures/Figure3_codes_by_group.png)
 
-**Figure 3. Codes by scientist group (video level).** Bars give the share of videos with a speaker from the group that contain the code; the black tick gives the share across all 300 videos. Percentages are printed where the group differs by 10 points or more. A code may come from any speaker in the video, including a host.
+**Figure 3. Codes by scientist group (video level).** Bars give the share of videos with a speaker from the group that contain the code; the black tick gives the share across all 300 videos. A code may come from any speaker in the video, including a host.
 
 In short, physical/nuclear scientists judge the power plant and its electricity, while the smaller groups more often bring in justice, waste or cost. This fits the epistemic-cultures idea, but with groups of three to eight people it cannot be read as a property of those fields.
 
@@ -149,7 +149,7 @@ Physical/nuclear scientists mostly present nuclear power as sustainable: 84 of t
 
 **Figure 5. Positions of each scientist (speaker level).** One row per person (84 scientists whose field is stated in a video or verified by an external profile), grouped by field; one dot per attributed position statement. Speakers with no stated field (57 people, 75 statements) and 12 unresolved statements are not shown.
 
-Low-carbon electricity appears on both sides. Across the 182 position passages by scientists, it accompanies 83 of 117 sustainable passages (71%) and 22 of 35 unsustainable ones (63%). What differs is what sits beside it (Figure 7): reliability accompanies 37% of sustainable passages but 6% of unsustainable ones, radioactive waste 11% against 29%, and cost 44% against 57%. Philip Holt, who holds a nuclear-engineering degree and speaks for an advocacy group, lists it among the benefits of steady supply: "It is also low carbon or carbon-f free on par with wind and solar at the very least" (record 450). Peter Lund, a professor of engineering physics, accepts the point but sets long-lived waste against it: "It's definitely carbon free, no question, the physics show that. But you have other things which I I haven't been solved" (record 127). Mark Jacobson, an atmospheric scientist, disputes the comparison itself on construction time, cost and emissions (record 85). Quotations keep the caption wording.
+Low-carbon electricity appears on both sides. Across the 182 position passages by scientists, it accompanies 83 of 117 sustainable passages (71%) and 22 of 35 unsustainable ones (63%). What differs is what sits beside it (Figure 7): reliability accompanies 37% of sustainable passages but 6% of unsustainable ones, radioactive waste 11% against 29%, and cost 44% against 57%. Philip Holt, who holds a nuclear-engineering degree and speaks for an advocacy group, lists it among the benefits of steady supply (record 450). Peter Lund, a professor of engineering physics, accepts that nuclear power is carbon free but sets long-lived waste against it (record 127). Mark Jacobson, an atmospheric scientist, disputes the comparison itself on construction time, cost and emissions (record 85).
 
 Positions also vary by the speaker's role (Figure 6). Of the 180 statements with one attributed scientist, all 16 by officials and regulators are sustainable, as are 21 of 25 by engineers and 16 of 19 by industry speakers. Academics are divided (28 sustainable, 10 conditional, 21 unsustainable, 5 unclear), and advocates lean critical (7 unsustainable, 5 sustainable, 1 conditional). The same split appears inside the physical/nuclear group.
 

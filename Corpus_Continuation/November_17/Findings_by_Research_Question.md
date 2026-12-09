@@ -184,11 +184,11 @@ Note. Not shown: 75 statements by speakers with no stated field, 12 with no reso
 
 The attributed extracts show at least three uses of the same consideration.
 
-- **Supportive use: low carbon as one benefit of firm supply.** Philip Holt, who holds a nuclear-engineering degree and speaks for an advocacy group, places it among other benefits: "It is also low carbon or carbon-f free on par with wind and solar at the very least. [...] It's good for the grid. It brings technical attributes like dispatchability, frequency response, a bunch of other factors that some of our other variable options can't bring" (record 450, 5:35–6:45).
-- **Critical use: the premise accepted, then outweighed.** Peter Lund, a professor of engineering physics, accepts the premise and then outweighs it: "if you look on the whole fuel cycle, so so it produce rather waste, radioactive waste, which is long-term waste, thousands of years [...] It's definitely carbon free, no question, the physics show that. But you have other things which I I haven't been solved" (record 127, 0:04–0:56).
+- **Supportive use: low carbon as one benefit of firm supply.** Philip Holt, who holds a nuclear-engineering degree and speaks for an advocacy group, places it among other benefits of nuclear power: it is low carbon, on a par with wind and solar, and it brings grid services such as dispatchability and frequency response that variable sources do not (record 450, 5:35–6:45).
+- **Critical use: the premise accepted, then outweighed.** Peter Lund, a professor of engineering physics, accepts the premise and then outweighs it: nuclear power is carbon free, he says, but over the whole fuel cycle it produces long-lived radioactive waste, and other problems remain unsolved (record 127, 0:04–0:56).
 - **A third use: the premise disputed.** In a third coded passage, an atmospheric scientist (Mark Jacobson, record 85) disputes the comparison itself. He sets nuclear power against wind and solar on construction time, cost and emissions.
 
-The quotations keep the caption wording, including caption errors ("carbon-f free"), and have not been checked against the audio. They illustrate the range of uses. They do not measure how often each use occurs, because the coding records the consideration, not how a speaker weighs it.
+These passages are paraphrased from the automatic captions, which have not been checked against the audio. They illustrate the range of uses. They do not measure how often each use occurs, because the coding records the consideration, not how a speaker weighs it.
 
 **Finding 4.3. Critical positions in the smaller scientist groups come from one or two people each.**
 
@@ -268,7 +268,7 @@ For science communication, this suggests that the low-carbon premise alone does 
    - Video-level results include codes from every speaker in a video.
 5. **Attribution and captions.**
    - 81 attributions rest on a role description or on an introduction in the captions, and 12 remain unresolved and are left out. The 75 statements by speakers with no stated field are also left out; some of these speakers may be scientists whose field the video does not state.
-   - Speakers, turns and quotations come from automatic captions and have not been checked against the audio.
+   - Speakers, turns and the paraphrased passages come from automatic captions and have not been checked against the audio.
 6. **Sample and coding.**
    - The first stage of screening did not follow a recorded, reproducible selection rule; the methods explain this.
    - All coding was done by one coder, and no independent check of coding judgements was made.
