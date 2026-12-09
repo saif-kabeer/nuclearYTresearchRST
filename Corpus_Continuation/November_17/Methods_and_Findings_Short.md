@@ -1,6 +1,6 @@
 # Contesting sustainable nuclear energy: scientists on YouTube
 
-Methods and findings, short version, 8 December 2026. The discussion, conclusion and limitations follow separately.
+Methods and findings, short version, 8 December 2026.
 
 ## Methods
 
