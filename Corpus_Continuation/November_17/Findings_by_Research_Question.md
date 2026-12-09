@@ -209,7 +209,7 @@ These results describe individuals, not disciplines.
 
 ![Figure 5](../../Journal_Figures/Figure5_positions_by_scientist.png)
 
-**Figure 5. Positions of each scientist (speaker level).** One row per person (84 scientists whose field is stated in a video or verified by an external profile), grouped by field; one dot per attributed position statement. Role is the role stated in the video, not the field. Speakers with no stated field (57 people, 75 statements) and 12 statements with no resolved speaker are not shown.
+**Figure 5. Positions of each scientist (speaker level).** One row per person (84 scientists whose field is stated in a video or verified by an external profile), grouped by field; one dot per attributed position statement. Role is the role stated in the video, not the field. Speakers with no stated field (57 people, 75 statements) and 12 statements with no resolved speaker are not shown. A statement shared by two scientists is shown once for each, so the 182 statements appear as 183 dots.
 
 **Finding 4.5. Conditional positions are spread thinly.**
 - The 11 physical/nuclear Conditional statements come from 10 different speakers.

@@ -147,7 +147,7 @@ Physical/nuclear scientists mostly present nuclear power as sustainable: 84 of t
 
 ![Figure 5](../../Journal_Figures/Figure5_positions_by_scientist.png)
 
-**Figure 5. Positions of each scientist (speaker level).** One row per person (84 scientists whose field is stated in a video or verified by an external profile), grouped by field; one dot per attributed position statement. Speakers with no stated field (57 people, 75 statements) and 12 unresolved statements are not shown.
+**Figure 5. Positions of each scientist (speaker level).** One row per person (84 scientists whose field is stated in a video or verified by an external profile), grouped by field; one dot per attributed position statement. Speakers with no stated field (57 people, 75 statements) and 12 unresolved statements are not shown. A statement shared by two scientists is shown once for each, so the 182 statements appear as 183 dots.
 
 Low-carbon electricity appears on both sides. Across the 182 position passages by scientists, it accompanies 83 of 117 sustainable passages (71%) and 22 of 35 unsustainable ones (63%). What differs is what sits beside it (Figure 7): reliability accompanies 37% of sustainable passages but 6% of unsustainable ones, radioactive waste 11% against 29%, and cost 44% against 57%. Philip Holt, who holds a nuclear-engineering degree and speaks for an advocacy group, lists it among the benefits of steady supply (record 450). Peter Lund, a professor of engineering physics, accepts that nuclear power is carbon free but sets long-lived waste against it (record 127). Mark Jacobson, an atmospheric scientist, disputes the comparison itself on construction time, cost and emissions (record 85).
 
