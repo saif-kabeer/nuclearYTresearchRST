@@ -15,6 +15,25 @@
 - **Check the loader:** `python3 Speaker_Discipline_Sources/effective_stream.py`.
 - **Archived:** the 280-document project (`Nuclear_Sustainability_Continuation.mqda`), `HANDOFF_CURRENT.md` (122-document practice copy) and `MAXQDA_Analysis_Exports/` (before the rebuild). The entries below record the sequence of work and keep their own scope.
 
+## 15 December 2026: full manuscript in the WIREs template
+
+- **New files** in `Corpus_Continuation/November_17`:
+  - `Manuscript_WIREs.md`: the full manuscript source. Dr Amir's introduction and literature review (from `Introduction- SCOM.docx`) are condensed and joined to the methods and findings, with a new abstract, discussion and conclusion.
+  - `Manuscript_WIREs.docx`: the same text in the WIREs article template, with Figures 1 to 7 embedded.
+  - `Manuscript_WIREs_Supporting.md` and `Manuscript_WIREs_Supporting_Information.docx`: Table S1 and Figure S1.
+  - `build_wires_docx.py`: builds each Word file from its source and the WIREs template (`python3 build_wires_docx.py SOURCE.md TEMPLATE.docx OUTPUT.docx`).
+- **Tables and figures.** The coding-frame table and Table 4 are removed (Figures 2, 5 and 7 carry them; the Table 4 counts are in the text). Tables 1 and 3 are merged into one Table 1. Table 2 moved to the supporting information as Table S1. Captions are shortened.
+- **References.** The 43 records embedded in Dr Amir's file were checked by DOI. Changes: Burkhardt-Holm (2025) is Gutting et al. (2025); Balanzó et al. (2023) is Balanzó-Guzmán and Ramos-Mejía (2023); Präger et al. is 2024; Russo et al. is 2023; Hel (2018) is van der Hel (2018). Yue et al. (2022) is retracted and was removed. Miller (2017) was removed from the trade-offs sentence. Pidgeon (2008) and Truelove (2012) were in the citation data but not in the visible text and are not listed.
+- **Expanded (same day).** Background, discussion and conclusion lengthened from Dr Amir's original text and the existing findings; body 5,305 words, against the WIREs average of 6,000 for an Advanced Review. One sidebar added ("Four ways to justify a claim", 173 words). Discussion now has four subsections.
+- **Google Doc reading copy (same day).** "Contesting sustainable nuclear energy: WIREs manuscript (reading copy)" (https://docs.google.com/document/d/1ct5NEWaEwhxgJKUKaaVDVeEklFz-H97FjFFZt5DJtEI/edit), made by uploading the Word file with single line spacing. It is for Dr Amir to read and comment on. `Manuscript_WIREs.md` remains the source; comments go into the markdown, then the Word file and the Doc are rebuilt. Not shared with anyone yet.
+- **Not changed.** `Methods_and_Findings_Short.md`, `Findings_by_Research_Question.md` and both Google Docs.
+- **Open.**
+  - WIREs publishes reviews, not original research. The researcher chose WIREs Energy and Environment and the category Advanced Review (15 December 2026); the category is written in the manuscript.
+  - Authors: Riasat Muhammad Amir first (BRAC Business School, BRAC University; ORCID iD 0009-0009-8696-7469, taken from his ORCID record and the Crossref record of his 2024 paper), N M Saif Kabir second (Department of Computer Science and Engineering, School of Data and Sciences, BRAC University; ORCID iD 0009-0001-1606-1508). Both emails, the corresponding author, conflict of interest, funding and acknowledgments are still marked in yellow in the Word file.
+  - Graphical abstract (15 December 2026): Figma frame "Graphical abstract. Infographic: shared premise, different priorities (2128 px)" on the "Journal figures" page. It shows the shared premise (low-carbon electricity, 71% and 63% of passages) and two panels with paired bars: Sustainable (reliability 37% against 6%) and Unsustainable (cost 57% against 44%, radioactive waste 29% against 11%). PNG at 2128 x 1197 px, 300 dpi, in `Journal_Figures/Graphical_abstract.png` and `Journal_Figures/submission/`. The width matches the graphical abstracts in the current issue of WIREs Energy and Environment. Caption is 48 words. An earlier slope-chart frame is kept beside it in Figma and is not used.
+  - Dr Amir to confirm the Russo et al. (2023) and Mahmood et al. (2020) citations and the removal of Yue et al. and Miller.
+  - The Word files were checked by schema validation and a Quick Look preview, not opened in Word.
+
 ## 7 December 2026: audit fixes (branch `audit-fixes`)
 
 - **Fixes:**

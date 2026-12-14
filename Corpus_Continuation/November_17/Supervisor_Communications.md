@@ -45,6 +45,16 @@ Sent from Gmail to Dr Amir's BRAC University address.
 >
 > Whenever convenient, I would be grateful for a short meeting to discuss next steps. Thank you, Sir.
 
+## 15 December 2026: full manuscript for WIREs (WhatsApp, drafted, not sent)
+
+Send with `Manuscript_WIREs.docx` and `Manuscript_WIREs_Supporting_Information.docx`.
+
+> Assalamu alaikum Sir, this is Saif. The full paper is ready in the WIREs template, files attached. I shortened your sections to fit the word limit and removed two references (one retracted, one off topic).
+>
+> One concern: WIREs says it takes review articles, not original research, and wants a proposal first.
+>
+> I have put you as first author, with BRAC Business School and your ORCID iD. Please check these, and tell me which email to use and who should be corresponding author. Shall I send the proposal, or will you read the paper first? Thank you, Sir.
+
 ## Open items
 
 - **Figma access.** The Figma file sits in the Blasphemy Studios drafts. Dr Amir can open the link only after link access is set to "Anyone with the link can view".
